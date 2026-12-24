@@ -3,16 +3,16 @@
   "hash": "61273c4fbbf2",
   "answers": [
     {
-      "id": "MCQ-TCP-01089.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01089.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000. Under an equally weighted three-factor formula, moving payroll from a high-tax state to a low-tax state shifts income between them, and the saving is the shifted income times the difference in rates.\n\n**$20,000.** This is the answer. State A's payroll factor falls 30 points, which lowers its share by 30 ÷ 3 = 10 points, from 61.67% to 51.67%, and raises State B's by the same 10 points. That moves 10% × $4,000,000 = $400,000 of income from a 9% state to a 4% state: 5% × $400,000 = $20,000.\n\n**$36,000.** This is State A's saving alone, 9% × $400,000. The income does not escape tax: State B taxes it at 4%, adding $16,000, so the net saving is $36,000 - $16,000 = $20,000.\n\n**$60,000.** This applies the full 30-point drop in the payroll factor to the income: 30% × $4,000,000 × 5%. Payroll is only one of three equally weighted factors, so a 30-point change in it moves each state's share by 10 points.\n\n**$400,000.** This is the income that moves from State A to State B, not the tax on it. The saving is the 5-point rate difference times that income.\n\n| State | Share before | Share after | Tax before | Tax after |\n|---|---|---|---|---|\n| A (9%) | 61.67% | 51.67% | $222,000 | $186,000 |\n| B (4%) | 38.33% | 48.33% | $61,333 | $77,333 |\n| Total | | | $283,333 | $263,333 |",
+      "text": "The answer is $20,000. Moving payroll shifts income from State A to State B, and the saving is that income times the rate difference.\n\n**$20,000.** This is the answer. State A's payroll factor falls 30 points, so its share falls 30 ÷ 3 = 10 points. That shifts 10% × $4,000,000 = $400,000, saving (9% - 4%) × $400,000 = $20,000.\n\n**$36,000.** This is State A's saving alone, 9% × $400,000. State B taxes the income at 4%, adding $16,000.\n\n**$60,000.** This applies all 30 points to income. Payroll is one of three factors, so the share moves only 10 points.\n\n**$400,000.** This is the income shifted, not the tax saved.",
       "followups": [
         "What if both states used a single sales factor?",
         "How would moving property instead of payroll compare?",
         "Why doesn't the $6,000,000 total payroll matter here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01089.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01089.mcq-explain-choices": 1,
+    "MCQ-TCP-01089.mcq-explain-choices": 2,
     "MCQ-TCP-01089.mcq-concept": 1,
     "MCQ-TCP-01089.mcq-steps": 1
   }

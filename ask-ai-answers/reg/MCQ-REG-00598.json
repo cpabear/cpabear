@@ -3,16 +3,16 @@
   "hash": "ce4a123a5735",
   "answers": [
     {
-      "id": "MCQ-REG-00598.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00598.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is interest on bonds issued by a city. All four items are excluded from gross income, but only tax-exempt interest is still reported: the amount in box 8 of Form 1099-INT goes on line 2a, outside total income, because it counts in provisional income when Social Security benefits are taxed.\n\n**A cash gift from a parent.** Gifts are excluded under §102 and are not reported on the recipient's Form 1040. A large gift may require the parent to file a gift tax return, but nothing goes on the child's return.\n\n**Life insurance proceeds paid at death.** These are excluded under §101 and do not appear on Form 1040. Only a taxable piece, such as interest on proceeds paid in installments, is reported.\n\n**Damages received for a broken leg.** Compensatory damages for a physical injury are excluded under §104(a)(2) and are not reported. Punitive damages would be different: they are taxable, on Schedule 1, line 8z.\n\n**Interest on bonds issued by a city.** This is the answer. Municipal bond interest is excluded under §103, but it has its own line, 2a. That line sits outside total income, so it adds nothing to AGI, yet it gives the Social Security computation the tax-exempt interest it needs, since provisional income includes it.\n\nSo a reviewer who finds a gift, life insurance proceeds, or physical injury damages on Schedule 1 should take them off, and a reviewer who finds box 8 interest missing from line 2a should put it on.",
+      "text": "The answer is interest on bonds issued by a city. All four items are excluded from gross income, but only tax-exempt interest still goes on Form 1040, on line 2a.\n\n**A cash gift from a parent.** Gifts are excluded, and the recipient does not report them. A large gift may require the parent to file a gift tax return.\n\n**Life insurance proceeds paid at death.** These are excluded and not reported. Only a taxable piece, such as interest on installment payments, appears.\n\n**Damages received for a broken leg.** Compensatory damages for a physical injury are excluded and not reported. Punitive damages would be taxable.\n\n**Interest on bonds issued by a city.** This is the answer. Line 2a is outside total income, so it adds nothing to AGI. It is reported because it counts in provisional income when Social Security benefits are taxed.",
       "followups": [
         "How can tax-exempt interest make Social Security benefits taxable?",
         "Where do exempt-interest dividends from a fund go?",
         "Are punitive damages for a physical injury excluded too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00598.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00598.mcq-explain-choices": 1,
+    "MCQ-REG-00598.mcq-explain-choices": 2,
     "MCQ-REG-00598.mcq-concept": 1,
     "MCQ-REG-00598.mcq-remember": 1
   }

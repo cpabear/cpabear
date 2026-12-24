@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00033",
+  "hash": "450e0574d969",
+  "answers": [
+    {
+      "id": "TBS-BAR-00033.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "In a sale and leaseback, the seller-lessee records a sale only if the buyer really obtains control of the asset. The leaseback's classification is a key test.\n\n- **Finance leaseback.** The seller has not given up control, so there is no sale. The asset stays on the books, and the cash is a financial liability.\n- **Operating leaseback.** The transfer can be a sale, here with title passing and no repurchase option. The seller records the gain or loss and a lease.\n- **Off-market price.** Measure the sale at fair value. A shortfall in price is prepaid rent, and an excess is financing.\n\nSo each of Brightwater's three leasebacks is classified first, using the usual five criteria. See [Sale and Leaseback Transactions](/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions).",
+      "followups": [
+        "How is a price above fair value treated?",
+        "Why does a repurchase option matter?",
+        "How does the buyer-lessor account for a failed sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00033.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Transaction A (first table, B2).** The 5-year term is 20% of the 25-year life, and the payments are worth 32% of fair value. It is an operating lease, so the transfer is a sale.\n2. **Transaction B (B3).** The term is 20% of the life, and the payments are worth 21% of fair value. It is also an operating lease and a sale.\n3. **Transaction C (B4).** The leaseback covers all 6 remaining years, so it is a finance lease and not a sale.\n4. **Warehouse sale (entry 1).** Remove the $2,400,000 cost and $1,000,000 depreciation. Gain is $2,000,000 - $1,400,000 = $600,000. The liability and right-of-use asset are $150,000 × 4.212364 = $631,855.\n5. **Outlet sale (entry 2).** Measure the gain at fair value: $1,000,000 - $600,000 = $400,000. The lease liability is $60,000 × 3.465106 = $207,906. The $100,000 price shortfall is prepaid rent, so the right-of-use asset is $307,906.\n6. **Equipment (entry 3).** With no sale, debit Cash and credit Financial liability for $700,000.\n7. **First payment (entry 4).** Interest is $700,000 × 6% = $42,000. The remaining $100,355 of the $142,355 payment repays the liability.\n8. **Warehouse lease expense (second table, B2).** An operating lease with level rent has a straight-line cost of $150,000.\n9. **Warehouse liability (B3).** The liability grows by a year of interest at 6% and falls by the payment: $631,855 × 1.06 - $150,000 = $519,766.\n\n```journal\nDr. Cash[a] 2,000,000\nDr. Accumulated depreciation[ca] 1,000,000\nDr. Right-of-use asset[a] 631,855\nCr. Buildings[a] 2,400,000\nCr. Lease liability[l] 631,855\nCr. Gain on sale of assets[g] 600,000\n```\n\n```journal\nDr. Cash[a] 900,000\nDr. Accumulated depreciation[ca] 500,000\nDr. Right-of-use asset[a] 307,906\nCr. Buildings[a] 1,100,000\nCr. Lease liability[l] 207,906\nCr. Gain on sale of assets[g] 400,000\n```\n\n```journal\nDr. Interest expense[x] 42,000\nDr. Financial liability[l] 100,355\nCr. Cash[a] 142,355\n```",
+      "followups": [
+        "Why isn't any gain on the warehouse deferred?",
+        "What happens to the equipment's depreciation after a failed sale?",
+        "Why is the outlet's shortfall added to the right-of-use asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00033.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Sale and Leaseback Summary.** For each deal, compare the leaseback term with the remaining life, and the payments with fair value. Compare the sale price with fair value, and check whether the rent is at market. Cost and accumulated depreciation are for removing an asset if it was sold. Note Riverside's July 1 date.\n\n**Present Value Factors.** Pick the factor that matches each leaseback's term.\n\n**Email from Chief Financial Officer.** The 6% borrowing rate and the 75% and 90% policy are for classification and measurement. The failed-sale instruction applies only if you conclude a deal is not a sale. The credit line repayment and the bank relationship change nothing.",
+      "followups": [
+        "What makes a leaseback a finance lease?",
+        "Which discount rate does a lessee use?",
+        "Why compare the sale price with fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00033.tbs-concept": 1,
+    "TBS-BAR-00033.tbs-steps": 1,
+    "TBS-BAR-00033.tbs-exhibits": 1
+  }
+}

@@ -3,33 +3,33 @@
   "hash": "96b419b85062",
   "answers": [
     {
-      "id": "MCQ-AUD-00435.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00435.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the auditor cannot rely on the related controls as planned without more work. The custodian designed its controls assuming every customer reconciles its investment records to the custodian's statements monthly. Kodiak stopped doing that in March, so the control objectives in the report may not be achieved for Kodiak, however well the custodian's own controls worked.\n\n**None, because the service auditor found no deviations in the custodian's controls.** The service auditor tested the custodian's controls, not Kodiak's. A clean report shows the custodian did its part; it says nothing about whether Kodiak did its part.\n\n**The auditor cannot rely on the related controls as planned without more work.** This is the answer. The monthly reconciliation is a complementary user entity control (CUEC), a control the service organization assumes its customers perform, listed in the system description. With the reconciliations missing from March on, Kodiak's auditor obtains more evidence another way, for example by confirming holdings with the custodian at year-end.\n\n**The auditor should obtain a Type 1 report covering the period after March.** A Type 1 report covers design as of a date and gives no evidence of operation. And the gap is at Kodiak, not at the custodian, so no report on the custodian can fill it.\n\n**The service auditor must modify its opinion to reflect Kodiak's missing control.** The service auditor reports on the custodian's controls for all its customers. One customer's failure to perform its own controls does not change that report.\n\nThe full-year report with no deviations is the trap here. The timing and the test results were never the problem; the missing piece is at Kodiak.",
+      "text": "The answer is that the auditor cannot rely on the related controls as planned without more work. The custodian's controls assume customers reconcile monthly, and Kodiak stopped in March.\n\n**None, because the service auditor found no deviations in the custodian's controls.** The service auditor tested the custodian's controls, not Kodiak's reconciliations.\n\n**The auditor cannot rely on the related controls as planned without more work.** This is the answer. The reconciliation is a complementary user entity control, so other evidence is needed, such as confirming holdings at year-end.\n\n**The auditor should obtain a Type 1 report covering the period after March.** A Type 1 report gives no evidence that controls operated, and the gap is at Kodiak.\n\n**The service auditor must modify its opinion to reflect Kodiak's missing control.** One customer's failure does not change a report on the custodian.",
       "followups": [
         "Who is responsible for performing the CUECs?",
         "Does the auditor test CUECs when Kodiak performs them?",
         "What other CUECs might an investment custodian list?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00435.mcq-concept.v1",
+      "id": "MCQ-AUD-00435.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests complementary user entity controls (CUECs) and why a clean SOC report is not enough on its own.\n\nThe idea: a service organization's controls are designed as one half of a pair. The service organization does its part, and it assumes each customer does a few things of its own, such as reconciling records or limiting access to an online portal. If a customer skips its half, the controls may not achieve their objectives for that customer, no matter how well the service organization performs.\n\nThe rule: the system description lists the CUECs. The user auditor determines whether the user entity has those controls and tests them if it plans to rely on the related controls at the service organization. When they are missing, the auditor cannot rely on those controls without more testing and does more substantive work instead.\n\n| Party | Role with CUECs |\n|---|---|\n| Service organization management | Identifies the CUECs in its description |\n| User entity management | Designs and operates the CUECs |\n| User auditor | Determines whether they are in place, and tests them when relying on the related controls |\n\nKodiak's custodian has a full-year report with no deviations, so the custodian's half is fine. But Kodiak stopped its monthly reconciliations in March, so the control objectives may not be achieved for Kodiak from then on. The auditor cannot rely on the related controls as planned without more work, such as confirming holdings with the custodian at year-end. See [Complementary User Entity Controls](/aud/internal-control/soc-reports#complementary-user-entity-controls).",
+      "text": "A service organization's controls often assume each customer does a few things itself, such as reconciling records. These are complementary user entity controls (CUECs), listed in the system description. If a customer skips them, the control objectives may not be achieved for that customer, however well the service organization performs.\n\nSo the user auditor checks that the CUECs exist and tests them if it plans to rely on the related controls. If they are missing, it cannot rely on those controls without more work.\n\nKodiak's custodian did its part, but Kodiak's missing reconciliations since March undercut reliance. See [Complementary User Entity Controls](/aud/internal-control/soc-reports#complementary-user-entity-controls).",
       "followups": [
         "What CUECs did the chapter's custodian example list?",
         "How is a CUEC different from a subservice organization control?",
         "Could a missing CUEC ever change the auditor's opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00435.mcq-explain-choices": 1,
-    "MCQ-AUD-00435.mcq-concept": 1,
+    "MCQ-AUD-00435.mcq-explain-choices": 2,
+    "MCQ-AUD-00435.mcq-concept": 2,
     "MCQ-AUD-00435.mcq-remember": 1
   }
 }

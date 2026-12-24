@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00085.mcq-concept.v1",
+      "id": "MCQ-TCP-00085.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how capital losses cross between the short-term and long-term groups, and what that does to a loss's value.\n\nIn plain English: a loss is worth whatever rate the gain it ends up erasing would have paid. Netting happens in two stages. First, short-term items net against each other and long-term items net against each other. Then, if one group ends with a net loss and the other with a net gain, the loss offsets the gain. Only after both stages does any net capital loss reach ordinary income, and then only $3,000 a year.\n\nThat gives the chapter's rule of thumb: a long-term loss is worth only the capital gain rate while long-term gains remain to absorb it. With none, it is worth the rate on the short-term gain it crosses over to.\n\n| Group | Before netting | After netting |\n|---|---:|---:|\n| Short-term | $15,000 gain | $0 |\n| Long-term | ($15,000) loss | $0 |\n\nPeyton's long-term group holds nothing but the loss, so the whole $15,000 crosses over and erases the short-term gain, which would have been taxed at Peyton's 32% ordinary rate. No net capital loss is left, so the $3,000 limit never applies. The saving is 32% × $15,000 = $4,800. See [Which Loss to Harvest](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#which-loss-to-harvest).",
+      "text": "A loss is worth the rate on the gain it ends up erasing.\n\nNetting works in stages. Short-term items net together, and long-term items net together. If one group has a net loss and the other a net gain, the loss offsets the gain. Only then can a net capital loss offset ordinary income, up to $3,000.\n\nWith no long-term gains, Peyton's loss reaches short-term gain, so it is worth 32%.\n\nSee [Which Loss to Harvest](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#which-loss-to-harvest).",
       "followups": [
         "What if Fund Y had been bought eight months ago?",
         "How does this change when long-term gains exist?",
         "Can a net short-term loss cross over the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00085.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00085.mcq-explain-choices": 1,
-    "MCQ-TCP-00085.mcq-concept": 1,
+    "MCQ-TCP-00085.mcq-concept": 2,
     "MCQ-TCP-00085.mcq-steps": 1
   }
 }

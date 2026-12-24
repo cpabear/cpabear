@@ -3,33 +3,33 @@
   "hash": "38e848315aeb",
   "answers": [
     {
-      "id": "MCQ-AUD-00874.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00874.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unmodified opinion on the balance sheet. Auditing a single financial statement is a narrower reporting objective, not a scope limitation.\n\n**An unmodified opinion on the balance sheet.** This is the answer. AU-C 805 governs audits of a single financial statement. Kodiak gave full access to its records and personnel, the auditor performed every procedure it considered necessary, and the audit found no material misstatements. The evidence supports the statement the auditor was engaged to audit, so the opinion is unmodified.\n\n**A qualified opinion, because the other statements were not audited.** Not auditing statements the engagement does not cover is not a scope limitation. A scope limitation arises when the auditor cannot obtain the evidence it needs for what it reports on, and nothing limited the evidence about the balance sheet.\n\n**An adverse opinion, because the other statements are not presented.** A single financial statement with its notes can be presented fairly in accordance with GAAP. Leaving out statements the engagement does not cover is not a departure from the framework.\n\n**A disclaimer of opinion, because a complete set was not audited.** A disclaimer is for a pervasive inability to obtain evidence. The auditor obtained all the evidence it needed for the balance sheet.\n\nThe buyer's $8 million offer is there to distract. The price of the company has nothing to do with whether the balance sheet is fairly presented.",
+      "text": "The answer is an unmodified opinion on the balance sheet. Auditing one statement is a narrower reporting objective, not a scope limitation.\n\n**An unmodified opinion on the balance sheet.** This is the answer. AU-C 805 applies. Kodiak gave full access, the auditor did all it considered necessary, and there were no material misstatements.\n\n**A qualified opinion, because the other statements were not audited.** A scope limitation is a failure to get evidence for what is reported on. Nothing limited balance sheet evidence.\n\n**An adverse opinion, because the other statements are not presented.** A single statement with its notes can be fairly presented under GAAP.\n\n**A disclaimer of opinion, because a complete set was not audited.** A disclaimer is for a pervasive lack of evidence, and there was none.",
       "followups": [
         "Can one statement be fairly presented without the others?",
         "Could the auditor also report on one account alone?",
         "What if Kodiak had restricted access to some records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00874.mcq-concept.v1",
+      "id": "MCQ-AUD-00874.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests audits of a single financial statement under AU-C 805.\n\nSometimes the engagement itself covers less than a complete set of financial statements. A buyer may want only an audited balance sheet, or a licensor only an audited schedule of the royalties it is owed. AU-C 805 governs audits of a single financial statement or of a specific element, account, or item of a financial statement.\n\nThe key idea is the difference between a narrower objective and a limited scope:\n\n| | Narrower reporting objective | Scope limitation |\n|---|---|---|\n| What happens | The engagement covers only part of the statements | The auditor cannot obtain evidence for what it reports on |\n| Effect on the opinion | None; the opinion can be unmodified | A qualified opinion or a disclaimer |\n\nAs long as the auditor's access to the records is not limited and it performs every procedure it considers necessary, auditing the balance sheet alone is simply a narrower objective. Materiality is set for the statement being reported on, usually lower than materiality for the complete set, so the work on it may be more extensive than in an audit of the complete set.\n\nKodiak's buyer asked for an audited balance sheet, Kodiak gave full access, the auditor performed every procedure it considered necessary, and the audit found no material misstatements. So the auditor expresses an unmodified opinion on the balance sheet. See [Reporting on a Single Statement or Element](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-on-a-single-statement-or-element).",
+      "text": "AU-C 805 governs audits of a single financial statement or a specific element, account, or item.\n\nThe key difference is between a narrower objective and a limited scope. A narrower objective covers only part of the statements, and the opinion can be unmodified. A scope limitation means the auditor cannot get evidence for what it reports on, and leads to a qualified opinion or disclaimer.\n\nKodiak gave full access, so this is just a narrower objective. Materiality is set for the statement reported on, usually lower, so the work may be more extensive. See [Reporting on a Single Statement or Element](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-on-a-single-statement-or-element).",
       "followups": [
         "Why is materiality usually lower for one statement?",
         "Which standard governs audits of a single element?",
         "Can a single statement get an opinion after a disclaimer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00874.mcq-explain-choices": 1,
-    "MCQ-AUD-00874.mcq-concept": 1,
+    "MCQ-AUD-00874.mcq-explain-choices": 2,
+    "MCQ-AUD-00874.mcq-concept": 2,
     "MCQ-AUD-00874.mcq-remember": 1
   }
 }

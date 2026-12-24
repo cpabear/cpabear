@@ -3,33 +3,33 @@
   "hash": "d2fc5b64b272",
   "answers": [
     {
-      "id": "MCQ-ISC-00708.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00708.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is inside until the file reaches the bank, with the bank's work outside. Creating and transmitting the direct deposit file are Panda's own processing, and protecting the file in transit is part of meeting Panda's security commitments. Once the bank has it, the processing is the bank's.\n\n**Outside entirely, since the bank is the one that pays the employees.** The bank moves the money, but Panda creates the file and sends it, and the file holds employees' bank account numbers and net pay. Both steps are needed to provide the payroll service and to meet Panda's security commitments, so they cannot be outside.\n\n**Inside until the file reaches the bank; the bank's work outside.** This is the answer. Panda's system covers the file from creation through transmission, so the description presents the controls that protect it on the way. The bank's own processing is part of the bank's system. The chapter's Bear Co. example draws the same line: the direct deposit file is inside through transmission, and the bank's processing is outside.\n\n**Inside until the file is created; sending it to the bank outside.** Transmission is still Panda's. A file of account numbers and pay must be protected until it reaches the bank, so sending it lies inside the boundaries. Stopping the boundary at creation would leave the riskiest step, the transfer, out of the report.\n\n**Inside through the bank's processing, since employees must be paid.** Employees must be paid, but the bank's processing is part of the bank's own system, governed by the bank's controls. Panda's service ends when the file reaches the bank.\n\nPanda's 900 employers do not affect the answer.",
+      "text": "The answer is inside until the file reaches the bank, with the bank's work outside. Creating and sending the file are Panda's processing, and protecting it is part of its security commitments.\n\n**Outside entirely, since the bank is the one that pays the employees.** Panda creates and sends a file holding bank account numbers and net pay, so those steps are inside.\n\n**Inside until the file reaches the bank; the bank's work outside.** This is the answer. The chapter's Bear Co. example draws the same line.\n\n**Inside until the file is created; sending it to the bank outside.** Transmission is still Panda's, and the file must be protected until it arrives.\n\n**Inside through the bank's processing, since employees must be paid.** The bank's processing is part of the bank's own system.",
       "followups": [
         "Which commitments make the transmission part of the system?",
         "Where does Panda's system begin on the input side?",
         "What controls would protect the file in transit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00708.mcq-concept.v1",
+      "id": "MCQ-ISC-00708.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where a system's boundary falls at the point where data leaves it.\n\nThe idea: every system has edges, where data comes in and where it goes out. The boundary at each edge should take in everything the service organization does with the data and stop where someone else's system takes over. A payroll file is Panda's responsibility while Panda is creating and sending it, and the bank's once the bank has it.\n\nThe rule: the boundaries are the aspects of the infrastructure, software, people, procedures, and data needed to provide the services and meet the commitments. The chapter's Bear Co. payroll example marks the two edges of a payroll system: data arrives ready to process (the employers' own timekeeping systems are outside), and the direct deposit file is inside through transmission, with the bank's processing outside.\n\n| Step | Whose work | Inside Panda's boundaries? |\n|---|---|---|\n| Payroll application creates the direct deposit file | Panda's | Yes |\n| Panda transmits the file to its bank | Panda's | Yes, the file must be protected in transit |\n| The bank moves the money to employees' accounts | The bank's | No |\n\nThe direct deposit file holds employees' bank account numbers and net pay, so Panda's security commitments reach every step until the bank receives it. So the description treats the process as inside until the file reaches the bank, with the bank's work outside. See [Worked Example: Bear Co.'s Payroll System](/isc/soc-engagements/the-system-description#worked-example-bear-cos-payroll-system).",
+      "text": "A system's boundary at each edge takes in everything the service organization does with the data and stops where someone else's system takes over.\n\nThe boundaries cover what is needed to provide the services and meet commitments. In the chapter's example, data arrives ready to process, and the direct deposit file is inside through transmission, with the bank's processing outside.\n\nSo Panda's creation and transmission of the file, which holds bank account numbers and net pay, are inside. The bank's movement of money is not.\n\nSee [Worked Example: Bear Co.'s Payroll System](/isc/soc-engagements/the-system-description#worked-example-bear-cos-payroll-system).",
       "followups": [
         "Why are employers' timekeeping systems outside the boundaries?",
         "Does the bank's processing need a mention in the description?",
         "Which Bear Co. items mark the system's edges?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00708.mcq-explain-choices": 1,
-    "MCQ-ISC-00708.mcq-concept": 1,
+    "MCQ-ISC-00708.mcq-explain-choices": 2,
+    "MCQ-ISC-00708.mcq-concept": 2,
     "MCQ-ISC-00708.mcq-remember": 1
   }
 }

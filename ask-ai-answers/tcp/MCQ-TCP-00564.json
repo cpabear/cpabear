@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00564.mcq-concept.v2",
+      "id": "MCQ-TCP-00564.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the §382 limitation and the one planning tool in the chapter that can raise it: recognized built-in gain.\n\nIn plain English, after an ownership change, a loss corporation can use its old NOLs only at a fixed yearly pace, set by what it was worth when the change happened. That pace does not speed up because the business does well afterward. But if the corporation already held appreciated assets at the change, selling them within 5 years lets it use more NOLs, because that gain built up before the change.\n\nThe rules:\n\n- **§382 limitation:** the value of the stock immediately before the ownership change times the long-term tax-exempt rate.\n- The NOL deduction is the smaller of that limitation and 80% of taxable income.\n- With a **net unrealized built-in gain**, built-in gains recognized within 5 years after the change increase the limitation for the year recognized.\n\n| Polar's 2027 | Amount |\n|---|---:|\n| §382 limitation: $4,000,000 × 3.5% | $140,000 |\n| 80% limit: 80% × $1,000,000 | 800,000 |\n| Limit that controls | $140,000 |\n\nThe $140,000 is the binding cap. More income moves only the 80% figure, and a lower rate or a value measured after the change cannot raise the cap. Recognizing a built-in gain on land is the one choice that lets Polar use more pre-change NOLs in 2027. See [Section 382 Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#section-382-planning).",
+      "text": "After an ownership change, §382 caps yearly use of pre-change NOLs:\n\n- **Limitation:** stock value immediately before the change × long-term tax-exempt rate.\n- The deduction is the smaller of that and 80% of taxable income.\n- With a **net unrealized built-in gain**, built-in gains recognized within 5 years raise the limitation that year.\n\nPolar's limitation is $4,000,000 × 3.5% = $140,000, far below 80% of expected income. So more income does not help, and later changes in value or rates do not raise it. Only recognizing built-in gain does. See [Section 382 Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#section-382-planning).",
       "followups": [
         "How much tax can Polar's NOLs save each year?",
         "Does the 80% limit still apply after the change?",
         "How many years would $3,000,000 of NOLs take to use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00564.mcq-explain-choices": 2,
-    "MCQ-TCP-00564.mcq-concept": 2,
+    "MCQ-TCP-00564.mcq-concept": 3,
     "MCQ-TCP-00564.mcq-remember": 1
   }
 }

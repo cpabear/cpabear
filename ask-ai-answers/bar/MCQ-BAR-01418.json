@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01418.mcq-concept.v1",
+      "id": "MCQ-BAR-01418.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a single transaction moves liquidity measures, and why working capital and a ratio can respond differently to the same transaction.\n\nWorking capital is current assets minus current liabilities, a difference. The current ratio is current assets divided by current liabilities, a quotient. When cash pays a current liability, both sides fall by the same amount. A difference does not change when the same amount comes out of both parts. A ratio does, and the direction depends on where it starts: a ratio above 1.0 rises, a ratio below 1.0 falls, and a ratio of exactly 1.0 stays put.\n\nThe reason is proportion. Taking $150,000 from the larger of the two parts is a smaller percentage change than taking it from the smaller part. Polar's current liabilities ($1,200,000) exceed its current assets ($900,000), so the payment cuts current assets by 16.7% and current liabilities by only 12.5%. The ratio falls from 0.75 to $750,000 ÷ $1,050,000 = 0.71, while working capital stays at a negative $300,000.\n\nThe chapter shows the other case with Panda, whose current ratio of 2.00 rises to 2.20 when it pays $1,000,000 of payables, while its quick ratio, which starts below 1.0, falls. See [Working Capital and How It Is Measured](/bar/business-analysis-prospective/working-capital-management#working-capital-and-how-it-is-measured).",
+      "text": "Working capital is current assets minus current liabilities. Paying a current liability with cash lowers both equally, so working capital does not change. The current ratio is a division, so it does change.\n\nA ratio above 1.0 rises, a ratio below 1.0 falls, and 1.0 stays put. The same dollars are a bigger share of the smaller side.\n\nPolar's ratio starts at 0.75, below 1.0, so it falls. See [Working Capital and How It Is Measured](/bar/business-analysis-prospective/working-capital-management#working-capital-and-how-it-is-measured).",
       "followups": [
         "Does buying inventory with cash change the current ratio?",
         "Why is inventory left out of the quick ratio?",
         "What does a quick ratio below 1.0 tell an analyst?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01418.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01418.mcq-explain-choices": 1,
-    "MCQ-BAR-01418.mcq-concept": 1,
+    "MCQ-BAR-01418.mcq-concept": 2,
     "MCQ-BAR-01418.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f98910d6eed9",
   "answers": [
     {
-      "id": "MCQ-REG-00042.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00042.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is issuing and renewing the permits CPA firms need to practice. A state board of accountancy is a government agency that controls the right to practice, for firms as well as individuals. The AICPA is a voluntary association that controls its own membership.\n\n**Writing the Code of Professional Conduct that binds members.** This is the AICPA's work. Its Code binds only its voluntary members. A board's authority comes from statute instead and reaches every licensee in the state, whether or not that person belongs to the AICPA.\n\n**Issuing and renewing the permits CPA firms need to practice.** This is the answer. Boards license firms as well as individuals. Under the Uniform Accountancy Act approach, a firm with an office in the state needs a permit from the board if it performs attest services or uses the title \"CPA\" or \"CPA firm\". The board renews the permit on conditions: the firm must meet the ownership rules, and a firm that performs attest or compilation services must undergo peer review.\n\n**Administering the peer review program most boards rely on.** This is the trap, because peer review involves both bodies. The board requires peer review as a condition of renewing a firm's permit. But the program most boards rely on is the AICPA's: the AICPA sets its standards and oversees it, and for most firms a state CPA society administers the reviews. Requiring peer review is the board's role; administering it is not.\n\n**Expelling members who violate the Code of Professional Conduct.** Expulsion from membership is the AICPA's strongest sanction. A board acts on licenses and permits, with sanctions from reprimand to revocation. An expelled member keeps the license unless the board itself acts, although the expulsion may lead the board to open its own investigation.",
+      "text": "The answer is issuing and renewing the permits CPA firms need to practice. A state board controls the right to practice, for firms as well as individuals. The AICPA controls only its own membership.\n\n**Writing the Code of Professional Conduct that binds members.** The AICPA writes it, and it binds only AICPA members.\n\n**Issuing and renewing the permits CPA firms need to practice.** This is the answer. The board also sets conditions for renewal, such as the ownership rules and peer review.\n\n**Administering the peer review program most boards rely on.** Boards require peer review, but the program is the AICPA's. For most firms, a state CPA society administers the reviews.\n\n**Expelling members who violate the Code of Professional Conduct.** Expulsion is the AICPA's sanction. A board acts on licenses and permits.",
       "followups": [
         "Which firms need a system review rather than an engagement review?",
         "What ownership rules must a firm meet for a permit?",
         "Can the AICPA revoke a CPA's license?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00042.mcq-concept.v2",
+      "id": "MCQ-REG-00042.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between a state board of accountancy and the AICPA, two bodies that both shape a CPA's professional life but get their power from different places.\n\nA **state board of accountancy** is a government agency created by its jurisdiction's accountancy law, so its rules have the force of law. It controls who may practice: it grants and renews individual licenses and firm permits, sets the requirements for them, and disciplines licensees, up to revocation. The **AICPA** is a voluntary professional association. Its rules reach only its members, and its strongest sanction is expulsion from membership.\n\n| Function | State board | AICPA |\n|---|---|---|\n| Individual licenses and firm permits | Issues and renews them | None |\n| Code of Professional Conduct | None | Writes it, for its members |\n| Peer review | Requires it to renew a firm's permit | Sets the program's standards and oversees it |\n| Discipline | Reprimand through revocation of a license | Expulsion from membership |\n\nPeer review is the one function they share, and they share it in different roles. Most boards rely on the AICPA's program, and for most firms a state CPA society, not the board or the AICPA itself, administers the reviews.\n\nOf the four choices, only issuing and renewing firm permits belongs to the board alone. See [How State Boards Fit With Other Regulators](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators).",
+      "text": "A **state board of accountancy** is a government agency, so its rules have the force of law. It controls who may practice. The **AICPA** is a voluntary association, so its rules reach only its members.\n\n| Function | State board | AICPA |\n|---|---|---|\n| Individual licenses and firm permits | Issues and renews them | None |\n| Code of Professional Conduct | None | Writes it, for its members |\n| Peer review | Requires it to renew a firm's permit | Sets the program's standards and oversees it |\n| Discipline | Reprimand through revocation of a license | Expulsion from membership |\n\nPeer review involves both. The board requires it, but most boards rely on the AICPA's program, and for most firms a state CPA society administers the reviews.\n\nOnly firm permits belong to the board alone. See [How State Boards Fit With Other Regulators](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators).",
       "followups": [
         "How often must a firm undergo peer review?",
         "Does a firm that only prepares tax returns need peer review?",
         "Do board rules bind a CPA who is not an AICPA member?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00042.mcq-explain-choices": 2,
-    "MCQ-REG-00042.mcq-concept": 2,
+    "MCQ-REG-00042.mcq-explain-choices": 3,
+    "MCQ-REG-00042.mcq-concept": 3,
     "MCQ-REG-00042.mcq-remember": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00924.mcq-concept.v1",
+      "id": "MCQ-FAR-00924.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "Two ideas combine here. First, under the allowance method, credit loss expense is not computed directly. The aging sets the allowance's required balance, and the expense is whatever brings the allowance from its balance before adjustment to that required balance. Second, the aging has to be right. A subledger error, such as an invoice listed twice, has a downstream effect: it inflates the aging and so the required allowance. The chapter's checklist puts it plainly: the allowance is recomputed on the corrected aging.\n\n| Allowance for credit losses | Amount |\n|---|---:|\n| Beginning balance, credit | $9,000 |\n| Less: write-offs | (12,000) |\n| Add: recovery reinstated | 2,000 |\n| Balance before adjustment | $1,000 debit |\n| Required balance, corrected aging | $11,000 credit |\n| Credit loss expense | $12,000 |\n\nThe recovery adds to the allowance because reinstating the account debits receivables and credits the allowance before the cash is recorded. The duplicate $5,000 invoice sits in the over-90-days bucket at 30%, so removing it lowers the required balance by $1,500, from $12,500 to $11,000.\n\nBecause the allowance starts from a debit balance, the expense must first cover that $1,000 and then build the $11,000 credit, so the expense is $12,000. Polar's own exercise in the chapter works the same way: a $1,000 debit balance before adjustment and a required balance from the corrected aging. See [Corrected Schedules and Entries](/far/accounting-basics/reconciliations-and-rollforwards#corrected-schedules-and-entries).",
+      "text": "Under the allowance method, the aging sets the required allowance balance. Expense is whatever moves the allowance from its balance before adjustment to that figure.\n\nThe aging must be right first. A $5,000 invoice listed twice inflates the requirement by 30% of $5,000, or $1,500.\n\n| Allowance for credit losses | Amount |\n|---|---:|\n| Beginning balance, credit | $9,000 |\n| Less: write-offs | (12,000) |\n| Add: recovery reinstated | 2,000 |\n| Balance before adjustment | $1,000 debit |\n| Required balance, corrected aging | $11,000 credit |\n| Credit loss expense | $12,000 |\n\nA debit balance before adjustment is added to the required balance. A recovery adds to the allowance, because reinstating the account credits it.\n\nSee [Corrected Schedules and Entries](/far/accounting-basics/reconciliations-and-rollforwards#corrected-schedules-and-entries).",
       "followups": [
         "How should Polar fix the duplicate in the subledger?",
         "Why does a recovery go through receivables first?",
         "What if the allowance had a credit balance before adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00924.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00924.mcq-explain-choices": 1,
-    "MCQ-FAR-00924.mcq-concept": 1,
+    "MCQ-FAR-00924.mcq-concept": 2,
     "MCQ-FAR-00924.mcq-steps": 1
   }
 }

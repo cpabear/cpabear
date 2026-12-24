@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00901.mcq-concept.v1",
+      "id": "MCQ-ISC-00901.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how referential integrity is applied when a relationship crosses two systems.\n\nA foreign key works only inside one database: it can refer to a table the same database holds, not to a table in another system. So when customers live in a CRM and orders in an order system, the usual design copies the customer list into the order system through an interface, often nightly, and declares the foreign key to the copy.\n\nThe copy then becomes the weak point, so the control has two parts. The foreign key keeps every order pointing to a customer in the copy. A regular reconciliation of the copy to the CRM, comparing record counts and the customer numbers themselves, shows that the copy is complete and current.\n\nApplied to Grizzly: the foreign key does its job, so no order can name a customer missing from the copy. But a reconciliation of counts alone is blind to offsetting errors. If the copy still holds a customer the CRM has removed and lacks one the CRM has added, both sides show 2,480. Orders for the removed customer keep being accepted, outside the credit department's approval. Comparing the customer numbers would list both differences.\n\nSee [Links Between Databases](/isc/data-management/relational-databases#links-between-databases).",
+      "text": "A foreign key works only inside one database, so a CRM's customers are copied into the order system, and Orders refers to the copy. The copy is then the weak point.\n\nSo pair the foreign key with a reconciliation of counts **and** customer numbers. Counts alone miss offsetting errors: one extra customer and one missing leave the totals equal. Comparing the numbers lists both. Grizzly checks only the counts, so a removed customer's orders could still be accepted without anyone noticing. See [Links Between Databases](/isc/data-management/relational-databases#links-between-databases).",
       "followups": [
         "How is an orphan check run across two systems?",
         "What if the order system kept no copy at all?",
         "Why can't a foreign key refer to another database?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00901.mcq-explain-choices": 1,
-    "MCQ-ISC-00901.mcq-concept": 1
+    "MCQ-ISC-00901.mcq-concept": 2
   }
 }

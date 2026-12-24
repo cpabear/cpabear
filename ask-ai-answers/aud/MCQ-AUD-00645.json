@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00645.mcq-concept.v1",
+      "id": "MCQ-AUD-00645.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where PPS sampling fits and where it does not. PPS treats each recorded dollar as a sampling unit, so an item's chance of selection is proportional to its recorded amount. That one design choice explains both its strengths and its weakness.\n\n| PPS is well suited to | PPS is poorly suited to |\n|---|---|\n| Testing for overstatement, such as the existence of receivables | Testing for understatement, such as the completeness of payables |\n| Populations with few expected misstatements | Populations with many expected misstatements |\n| Populations dominated by large items, which it emphasizes automatically | Items recorded at small amounts, at zero, or not at all |\n\nThe weakness follows from the design. Items recorded at small amounts are unlikely to be selected, and items recorded at zero or not recorded at all cannot be. An understated account is understated because dollars are missing from the records, and PPS cannot draw a dollar that is not there. Credit balances in a debit population also need separate treatment.\n\nFor Bear Co., testing the existence of receivables, a population with few expected misstatements, and inventory dominated by a few large items all play to PPS's strengths. Testing the completeness of accounts payable looks for liabilities that are understated or missing, so PPS is least appropriate there. See [Advantages and Disadvantages](/aud/audit-sampling/sampling-for-substantive-tests#advantages-and-disadvantages).",
+      "text": "PPS treats each recorded dollar as a sampling unit, so an item's chance of selection is proportional to its recorded amount.\n\n| PPS suits | PPS suits poorly |\n|---|---|\n| Overstatement, such as existence of receivables | Understatement, such as completeness of payables |\n| Few expected misstatements | Many expected misstatements |\n| Balances dominated by large items | Items recorded small, at zero, or not at all |\n\nPPS cannot draw a dollar that is missing from the records. Credit balances in a debit population also need separate treatment.\n\nSo testing completeness of Bear's payables, which looks for missing liabilities, is the poor fit. See [Advantages and Disadvantages](/aud/audit-sampling/sampling-for-substantive-tests#advantages-and-disadvantages).",
       "followups": [
         "Why doesn't PPS need an estimate of the standard deviation?",
         "Can PPS selection begin before the population is complete?",
         "What makes PPS efficient when few misstatements are expected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00645.mcq-explain-choices": 1,
-    "MCQ-AUD-00645.mcq-concept": 1,
+    "MCQ-AUD-00645.mcq-concept": 2,
     "MCQ-AUD-00645.mcq-remember": 1
   }
 }

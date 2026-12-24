@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "To the cash partner, this is the only method that always works, since it does not depend on the partnership having other deductions to move. At a 24% rate, $5,000 a year is worth $1,200 to Pat.\n\nThe other partner pays for it. Sam owes tax each year on income that never arrives as cash, and may be surprised by it on the first K-1. It is not an extra tax over time, though. Sam avoided tax on a gain when contributing the equipment, and this brings that gain in a little each year. Someone short of cash may prefer to wait for the sale, and should say so before agreeing.",
+          "text": "Remedial allocation always works, since it needs no other deductions. At 24%, Pat gains $1,200 a year. Sam pays by reporting income with no cash, gradually recognizing the gain avoided at contribution. Someone short of cash should say so before agreeing.",
           "followups": [
             "What gain is left for Sam when the equipment is sold?",
             "What does the ceiling rule limit?",
@@ -186,7 +186,7 @@
       "versions": {
         "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-plain": 1,
         "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-example": 1,
-        "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-matters": 1
+        "tcp-tax-planning-for-partnerships.remedial-allocation-computation.card-matters": 2
       }
     },
     {
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-example.v1",
+          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-example.v2",
           "preset": "card-example",
-          "text": "Riley contributes land worth $150,000, with a basis of $50,000, to Kodiak Partners in January of Year 1.\n\n- **Kodiak pays Riley $150,000 in September of Year 1.** That is 8 months later and matches the land's value. It is presumed to be a sale, and Riley has a $100,000 gain.\n- **Kodiak pays Riley $150,000 in June of Year 4,** out of three good years of profit. More than two years have passed, so it is presumed not to be a sale.\n\nSuppose the partners had agreed in Year 1 that Riley would get the $150,000 in Year 4 no matter what. The IRS could use that agreement to show a sale anyway.",
+          "text": "Riley contributes land worth $150,000, basis $50,000, in January of Year 1.\n\n- **Paid $150,000 in September, Year 1:** presumed a sale, with a $100,000 gain.\n- **Paid $150,000 in June, Year 4,** from later profits: presumed not a sale.\n\nBut a Year 1 promise to pay in Year 4 regardless could still prove a sale.",
           "followups": [
             "How could Riley rebut the first presumption?",
             "What if Riley received only $75,000 in September?",
@@ -876,9 +876,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-matters.v2",
           "preset": "card-matters",
-          "text": "A partner who counts on two tax-free steps may find one taxable sale. On land worth $150,000 with a basis of $50,000, that is a $100,000 gain, or $20,000 of tax at 20%, for a year in which they reported nothing.\n\nThe time limit cuts both ways. Partners sometimes think the two-year mark makes any later payment safe. It only changes who has to prove the point, and a side letter that promised the cash from the start can prove it. Equally, a partner who takes an ordinary profit payment in the first year is not doomed, if the records show that it depended on how the business did.",
+          "text": "A partner expecting two tax-free steps may find one taxable sale: a $100,000 gain, or $20,000 of tax at 20%, on land worth $150,000 with $50,000 basis. Waiting over two years only shifts the burden of proof, and a side letter can defeat it.",
           "followups": [
             "Does business risk between the steps matter?",
             "Is cash above outside basis taxed even without this rule?",
@@ -890,8 +890,8 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-example": 1,
-        "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-matters": 1
+        "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-example": 2,
+        "tcp-tax-planning-for-partnerships.disguised-sale-presumption.card-matters": 2
       }
     },
     {
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-matters.v1",
+          "id": "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-matters.v2",
           "preset": "card-matters",
-          "text": "Silence is a choice, and it goes against the person leaving. Many partners sign an agreement when young and read it again at retirement, when the ones who stay have no reason to change it.\n\nThere is room for a bargain, though. Say goodwill is worth $90,000, capital gain is taxed at 20%, and everyone's ordinary rate is 35%. With goodwill in the agreement, the retiree keeps $72,000, and the payment costs the others the full $90,000. With no goodwill clause and $120,000 paid instead, the retiree keeps $78,000, and the others pay $78,000 after their deduction. Both sides do better, but only if they talk before the terms are set.",
+          "text": "Silence in the agreement turns goodwill into ordinary income for the retiree. There is room to bargain. With 20% capital gain and 35% ordinary rates, a $90,000 goodwill payment under the clause leaves the retiree $72,000 and costs the others $90,000. Paying $120,000 without the clause leaves the retiree $78,000 and costs the others only $78,000 after their deduction, so both sides gain.",
           "followups": [
             "Why do the continuing partners prefer Section 736(a)?",
             "How are other property payments taxed?",
@@ -1032,7 +1032,7 @@
       "versions": {
         "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-plain": 1,
         "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-example": 1,
-        "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-matters": 1
+        "tcp-tax-planning-for-partnerships.retirement-payments-for-goodwill.card-matters": 2
       }
     }
   ]

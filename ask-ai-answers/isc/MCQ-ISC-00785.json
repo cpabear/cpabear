@@ -3,33 +3,33 @@
   "hash": "f30b4c078aa2",
   "answers": [
     {
-      "id": "MCQ-ISC-00785.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00785.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an operating deviation, since no hold existed on the due date. The control required deletion by March 1 unless a hold was in place, and the hold did not arrive until April 15.\n\n**As neither, since a valid legal hold now applies to the data.** The hold does make keeping the data proper from April 15 on. But the control is tested at the moment it had to act. On March 1, when deletion was due, there was no hold, so the data should have been deleted then.\n\n**As a design deficiency, since a hold can be placed at any time.** A control that allows legal holds is suitably designed; the exception for holds is part of what makes it workable. The problem is not the design but that this client's data was not deleted when no hold existed.\n\n**As an operating deviation, since no hold existed on the due date.** This is the answer. A suitably designed control did not operate as designed: deletion was due March 1, nothing excused it, and the data was still present in June. The hold that arrived six weeks later explains why the data is kept now, not why it was kept then. The item is reported in the results as a deviation.\n\n**As neither, since the general counsel approved and recorded the hold.** The approval and the register entry are exactly what the service auditor looks for, and they show a valid hold. But they came after the deletion due date. A later hold does not cover the earlier failure to delete.\n\nThis is why, in Case 4, the service auditor confirmed that the hold notices were dated before the deletion dates, not only that they were approved and recorded.",
+      "text": "The answer is an operating deviation, since no hold existed on the due date. Deletion was due March 1, and the hold came April 15.\n\n**As neither, since a valid legal hold now applies to the data.** The hold justifies keeping the data only from April 15. On March 1 it should have been deleted.\n\n**As a design deficiency, since a hold can be placed at any time.** Allowing holds is part of a sound design. The failure was not deleting when no hold existed.\n\n**As an operating deviation, since no hold existed on the due date.** This is the answer. The control did not operate as designed, and the results report it.\n\n**As neither, since the general counsel approved and recorded the hold.** Those show a valid hold, but one placed too late to excuse the failure.",
       "followups": [
         "What if the hold had been dated February 25?",
         "Should Bear now delete the data despite the hold?",
         "How would this deviation read in the results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00785.mcq-concept.v1",
+      "id": "MCQ-ISC-00785.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a documented exception, here a legal hold, excuses an item from a control.\n\nThe idea: Bear's control has a built-in exception. Data is deleted within 90 days after a contract ends unless the general counsel has placed it on legal hold. An item kept under a valid hold is the control working as designed, so it is neither a design deficiency nor an operating deviation. But the exception has to apply at the moment the control was supposed to act. A hold placed later can make keeping the data proper from then on; it cannot reach back and excuse the missed deletion.\n\nThe rule: an item kept under a valid legal hold is handled as the control provides only if the hold was in place when the deletion was due. That is why the service auditor checks three things about each hold notice:\n\n| Check | Bear's item |\n|---|---|\n| Approved by the general counsel | Yes |\n| Recorded in the legal hold register | Yes |\n| Dated before the deletion due date | No: due March 1, hold dated April 15 |\n\nTwo of the three checks pass, but the date fails, and it is the one that decides the question. On March 1 no hold existed, the data should have been deleted, and it was not. A suitably designed control that did not operate as designed is an operating deviation, reported in the results.\n\nCase 4 shows the other side: Polar Inc.'s two legal holds were dated before the deletion dates, so those items were not exceptions. See [Case 4: Confidentiality and Privacy](/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy).",
+      "text": "A legal hold excuses data from deletion only if it was in place when the deletion was due. A later hold can justify keeping data from then on. It cannot excuse the missed deletion.\n\nSo the service auditor checks three things about a hold:\n\n| Check | Bear's item |\n|---|---|\n| Approved by the general counsel | Yes |\n| Recorded in the legal hold register | Yes |\n| Dated before the deletion due date | No: due March 1, hold dated April 15 |\n\nThe date fails, so this is an operating deviation, reported in the results.\n\nSee [Case 4: Confidentiality and Privacy](/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy).",
       "followups": [
         "What if the hold notice had no approval at all?",
         "Does the lawsuit change the item's classification at all?",
         "How does the service auditor decide if the cause is isolated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00785.mcq-explain-choices": 1,
-    "MCQ-ISC-00785.mcq-concept": 1,
+    "MCQ-ISC-00785.mcq-explain-choices": 2,
+    "MCQ-ISC-00785.mcq-concept": 2,
     "MCQ-ISC-00785.mcq-remember": 1
   }
 }

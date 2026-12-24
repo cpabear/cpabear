@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00047",
+  "hash": "b4ed8cf5c327",
+  "answers": [
+    {
+      "id": "TBS-FAR-00047.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Fair value is a market-based exit price, so it does not depend on the holder's plans.\n\n- **Approaches.** The market approach uses prices of comparable items. The income approach discounts future amounts. The cost approach uses adjusted replacement cost.\n- **Hierarchy.** Level 1 is quoted prices for identical items in active markets. Level 2 is other observable inputs. Level 3 is unobservable inputs. The lowest-level significant input sets the level.\n- **Highest and best use.** A nonfinancial asset is valued at a use that is possible, legal, and financially feasible.\n- **Principal market.** Use its price, without deducting transaction fees.\n\nKingsbridge's items each turn on one of these rules. See [Fair Value Hierarchy](/far/special-topics-and-transactions/fair-value-measurement#fair-value-hierarchy).",
+      "followups": [
+        "What makes an input observable?",
+        "When is the most advantageous market used?",
+        "What is highest and best use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00047.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Tarrant bonds (B2, C2).** Matrix pricing uses comparable securities, so it is the market approach. Similar bonds' quoted prices are observable, so it is Level 2.\n2. **Galloway note (B3, C3).** Discounting cash flows is the income approach. The payments and Galloway's traded bond yield are observable, so it is Level 2.\n3. **Verity shares (B4, C4).** Discounted cash flows are the income approach. Management's projections are unobservable and significant, so it is Level 3.\n4. **Bottling line (B5, C5).** Replacement cost less wear and obsolescence is the cost approach. The engineers' 45% deduction is unobservable and significant, so it is Level 3.\n5. **Route 9 property (second table, B2).** The Appraisal of Route 9 Property shows residential use is not legally allowed. Retail brings $3,600,000 - $300,000 demolition = $3,300,000. That beats $2,400,000 as a warehouse, despite management's plans.\n6. **Keystone tokens (second table, B3).** Exchange X has the most volume, so it is the principal market. Fees are not deducted, so fair value is 400 × $2,050 = $820,000.",
+      "followups": [
+        "Why is the Galloway note not Level 3?",
+        "Why does management's intended use not matter?",
+        "Why are transaction fees ignored in fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00047.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Valuation Summary.** It covers the first table. For each item, note the technique to pick the approach. Then judge whether the main inputs are observable or the company's own. Look at how much each input drives the result, since that decides the level.\n\n**Appraisal of Route 9 Property.** This is for the property row. Check whether each use is allowed by zoning, what a buyer would pay, and what it would cost, including any demolition. Decide what role management's intention plays.\n\n**Crypto Asset Market Data.** This is for the token row. Find the principal market from the trading volume. Decide how transaction fees are treated. The purchase price of $1,800 a token changes nothing.",
+      "followups": [
+        "How is the principal market identified?",
+        "What are the three valuation approaches?",
+        "How is the level of a measurement decided?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00047.tbs-concept": 1,
+    "TBS-FAR-00047.tbs-steps": 1,
+    "TBS-FAR-00047.tbs-exhibits": 1
+  }
+}

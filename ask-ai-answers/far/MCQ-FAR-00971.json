@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00971.mcq-steps.v1",
+      "id": "MCQ-FAR-00971.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find cash paid for equipment.** Additions less the note-financed machine: $300,000 - $80,000 = $220,000.\n2. **Find the book value of the equipment sold.** $60,000 - $45,000 = $15,000.\n3. **Find the proceeds.** Book value plus the gain: $15,000 + $5,000 = $20,000.\n4. **Net the section.** $220,000 paid - $20,000 received = $200,000 net cash used.\n5. **Present it.** Purchases of $220,000 and proceeds of $20,000 go on separate lines. The $80,000 machine and its note go in the noncash investing and financing disclosure, and the $5,000 gain is subtracted from net income in operating activities under the indirect method, so the proceeds are not counted twice.\n\nThe answer is $200,000.\n\nOn the exam, a gain or loss tells you the proceeds when the question does not: proceeds equal book value plus a gain, or less a loss.",
+      "text": "1. **Find cash paid.** $300,000 - $80,000 note-financed = $220,000.\n2. **Find the book value sold.** $60,000 - $45,000 = $15,000.\n3. **Find the proceeds.** $15,000 + $5,000 gain = $20,000.\n4. **Net the section.** $220,000 - $20,000 = **$200,000** used.\n\nThe two amounts go on separate lines, and the $80,000 note is a noncash disclosure.",
       "followups": [
         "What if the sale had produced a $5,000 loss?",
         "What if the machine were bought with stock instead?",
         "What if the equipment had sold for its book value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00971.mcq-explain-choices": 1,
     "MCQ-FAR-00971.mcq-concept": 1,
-    "MCQ-FAR-00971.mcq-steps": 1
+    "MCQ-FAR-00971.mcq-steps": 2
   }
 }

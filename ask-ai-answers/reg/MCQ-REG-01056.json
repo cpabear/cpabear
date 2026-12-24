@@ -3,16 +3,16 @@
   "hash": "b47bcd92b1fe",
   "answers": [
     {
-      "id": "MCQ-REG-01056.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01056.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $71,450. A written binding contract signed before January 20, 2025, makes the machine property acquired before that date, and such property follows the old phase-down schedule, which allows no bonus depreciation for property placed in service after 2026.\n\n**$71,450.** This is the answer. With no bonus depreciation and no Section 179 election, only regular MACRS applies: $500,000 × 14.29% = $71,450.\n\n**$157,160.** This uses 20% bonus depreciation, $100,000, plus MACRS on the remaining $400,000, $57,160. Twenty percent is the rate for pre-2025 acquisitions placed in service in 2026. The machine went into service in 2027, when the phase-down rate is zero.\n\n**$242,870.** This uses 40% bonus depreciation, $200,000, plus MACRS on the remaining $300,000, $42,870. Forty percent is the rate for pre-2025 acquisitions placed in service in 2025, two years too early for this machine.\n\n**$500,000.** This applies the permanent 100% rate, which covers only property acquired after January 19, 2025. Delivery in 2027 does not change the acquisition date; the December 2024 contract fixes it.\n\n| Placed in service | Acquired before January 20, 2025 | Acquired after January 19, 2025 |\n|---|---:|---:|\n| 2025 | 40% | 100% |\n| 2026 | 20% | 100% |\n| 2027 and later | 0% | 100% |\n\nThe supplier's delay cost Panda the 20% bonus depreciation it would have had if the machine had arrived in 2026.",
+      "text": "The answer is $71,450. Panda signed a binding contract before January 20, 2025, so the machine counts as acquired then. It follows the old phase-down schedule, which gives no bonus depreciation after 2026.\n\n**$71,450.** This is the answer. With no bonus depreciation or Section 179, only regular MACRS applies: $500,000 × 14.29% = $71,450.\n\n**$157,160.** This takes 20% bonus depreciation, $100,000, plus MACRS on the other $400,000, $57,160. But 20% is for property placed in service in 2026. For 2027 the rate is zero.\n\n**$242,870.** This takes 40% bonus depreciation, $200,000, plus MACRS on the other $300,000, $42,870. But 40% is for property placed in service in 2025.\n\n**$500,000.** The permanent 100% rate covers only property acquired after January 19, 2025. The December 2024 contract fixes the acquisition date, even though delivery came in 2027.",
       "followups": [
         "What if Panda had signed the contract in February 2025?",
         "Could Panda expense the machine under Section 179?",
         "How does a taxpayer elect out of bonus depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01056.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01056.mcq-explain-choices": 1,
+    "MCQ-REG-01056.mcq-explain-choices": 2,
     "MCQ-REG-01056.mcq-concept": 1,
     "MCQ-REG-01056.mcq-steps": 1
   }

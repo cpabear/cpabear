@@ -985,7 +985,7 @@ Bear Co. is an S corporation. Its Schedule M-1, prepared from a book-tax workpap
 - \$6,000 of officer wages reported on line 8 instead of line 7
   > Both lines are deductions on page 1, so the mistake changes neither ordinary business income nor line 18.
 
-Schedule K, line 18, adds up the income and deduction items on Schedule K, so moving an item between page 1 and Schedule K changes ordinary business income but not line 18. Only an error that turns a nondeductible expense into a deduction, or the reverse, changes line 18. A penalty is never deductible (§162(f)); deducting it lowers line 18 by \$6,000, while Schedule M-1 correctly adds it back.
+Schedule K, line 18, adds up the income and deduction items on Schedule K, so moving an item between page 1 and Schedule K changes ordinary business income but not line 18. Of these errors, only the one that deducts a nondeductible expense changes line 18. A penalty is never deductible (§162(f)); deducting it lowers line 18 by \$6,000, while Schedule M-1 correctly adds it back.
 
 </MultipleChoice>
 

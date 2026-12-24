@@ -3,33 +3,33 @@
   "hash": "c4626f082a69",
   "answers": [
     {
-      "id": "MCQ-ISC-00798.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00798.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Section III, Description of the System. The CUECs are part of management's description, which lists them so that user entities and their auditors know what is expected of them.\n\n**Section I, Independent Service Auditor's Report.** This section is easy to pick because it does talk about CUECs. It explains that the description includes them, that the service auditor did not evaluate them, and that the opinion is conditioned on user entities applying them. But it refers to the CUECs; it does not list them.\n\n**Section II, Management's Assertion.** Management's assertion states management's conclusions about the description and the controls, such as that the description is fairly presented. The CUECs themselves are content of the description, not of the assertion.\n\n**Section III, Description of the System.** This is the answer. A SOC 1® description covers the services provided, classes of transactions, processing procedures, records and reports, control objectives and controls, CUECs, and subservice organizations. Grizzly's auditor finds there the controls Grizzly must perform, such as reconciling payroll registers to its general ledger.\n\n**Section V, Other Information.** Section V is optional material from management that the opinion does not cover, such as responses to exceptions. CUECs belong in the description, which the opinion does cover, because the opinion is conditioned on them.\n\nOnce Grizzly's auditor has the list from Section III, it must consider whether Grizzly actually performs those controls before relying on Bear Co.'s.",
+      "text": "The answer is Section III, Description of the System. The CUECs are part of management's description.\n\n**Section I, Independent Service Auditor's Report.** It mentions that the description includes CUECs and that the opinion is conditioned on them. It does not list them.\n\n**Section II, Management's Assertion.** The assertion states management's conclusions about the description and controls. CUECs are description content.\n\n**Section III, Description of the System.** This is the answer. The description covers services, transaction classes, processing procedures, records, control objectives, controls, CUECs, and subservice organizations.\n\n**Section V, Other Information.** This is optional material the opinion does not cover, such as responses to exceptions. The opinion is conditioned on CUECs, which belong in the description.",
       "followups": [
         "What does Section IV of a SOC 1® report contain?",
         "How does the opinion refer to the CUECs?",
         "Are CSOCs listed in the same section?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00798.mcq-concept.v1",
+      "id": "MCQ-ISC-00798.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the standard layout of a SOC 1® report and where each piece of information lives.\n\nSOC reports are commonly organized in five sections. The numbering is convention, not a requirement, but the content is consistent:\n\n| Section | Title | What it holds |\n|---|---|---|\n| I | Independent Service Auditor's Report | Scope, responsibilities, inherent limitations, and the opinion |\n| II | Management's Assertion | Management's written assertion about the description and the controls |\n| III | Description of the System | Services, classes of transactions, processing procedures, records and reports, control objectives and controls, CUECs, subservice organizations |\n| IV | Control Objectives, Controls, and Tests | The objectives and controls; in a Type 2 report, the tests and results |\n| V | Other Information (optional) | Management's information not covered by the opinion |\n\nThe principle that sorts them: the description is management's account of the system, so anything that is part of how the system works, including what it expects user entities to do, goes there. The service auditor's report speaks about the description, and the assertion states management's conclusions about it.\n\nComplementary user entity controls are controls Bear Co.'s system assumes its customers perform. Grizzly's auditor needs the list to check whether Grizzly performs them. Because the CUECs are part of how Bear Co.'s system is designed to work, they are listed in the description, Section III. See [SOC 1® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-report).",
+      "text": "SOC reports are commonly organized in five sections. The numbering is convention, but the content is consistent.\n\n| Section | Title | What it holds |\n|---|---|---|\n| I | Independent Service Auditor's Report | Scope, responsibilities, limitations, opinion |\n| II | Management's Assertion | Assertion about description and controls |\n| III | Description of the System | Services, processing, control objectives and controls, CUECs, subservice organizations |\n| IV | Control Objectives, Controls, and Tests | Objectives, controls, and tests and results (Type 2) |\n| V | Other Information (optional) | Management information not covered by the opinion |\n\nCUECs are part of how the system is designed to work, so they go in the description.\n\nSee [SOC 1® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-report).",
       "followups": [
         "How does a SOC 2® description differ from a SOC 1® one?",
         "Does the opinion cover Section III?",
         "What happens if the description leaves out a CUEC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00798.mcq-explain-choices": 1,
-    "MCQ-ISC-00798.mcq-concept": 1,
+    "MCQ-ISC-00798.mcq-explain-choices": 2,
+    "MCQ-ISC-00798.mcq-concept": 2,
     "MCQ-ISC-00798.mcq-remember": 1
   }
 }

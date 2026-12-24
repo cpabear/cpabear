@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01585.mcq-concept.v1",
+      "id": "MCQ-BAR-01585.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the highly inflationary economy override in ASC 830.\n\nThe idea: translation at the current rate works only when the functional currency holds its value. In a country with very high inflation, the local currency loses value fast, and translating a building at the current rate would shrink its dollar amount because of the currency alone. Remeasurement keeps the building at its historical dollar cost.\n\nThe rule: an economy is highly inflationary when cumulative inflation over a three-year period is approximately 100% or more, with the annual rates compounded. The statements of a foreign entity in such an economy are remeasured as if the reporting currency were its functional currency, using the temporal method, whatever the indicators say, and the remeasurement gain or loss goes to net income.\n\nApplied here: cumulative inflation of 150% makes the economy highly inflationary, so the indicators that point to the LCU are overridden. The building is nonmonetary and keeps its $0.05 historical rate. Its net carrying amount after three years is LCU 20,000,000 - LCU 3,000,000 = LCU 17,000,000, and LCU 17,000,000 × $0.05 = $850,000. At the current rate it would be only $170,000, the \"disappearing plant\" problem.\n\nSee [Highly Inflationary Economies](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies).",
+      "text": "A fast-falling currency would shrink a building's dollar amount under translation. So in a highly inflationary economy, U.S. GAAP remeasures the subsidiary as if the dollar were its functional currency, whatever the indicators say.\n\nHighly inflationary means cumulative, compounded three-year inflation of about 100% or more. Nonmonetary assets and their depreciation then keep historical rates, and the remeasurement gain or loss goes to net income.\n\nSee [Highly Inflationary Economies](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies).",
       "followups": [
         "Is the 100% threshold a bright line?",
         "What happens when the economy stops being highly inflationary?",
         "Where does the remeasurement gain or loss go here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01585.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01585.mcq-explain-choices": 1,
-    "MCQ-BAR-01585.mcq-concept": 1,
+    "MCQ-BAR-01585.mcq-concept": 2,
     "MCQ-BAR-01585.mcq-steps": 1
   }
 }

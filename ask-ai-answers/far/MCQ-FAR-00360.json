@@ -3,16 +3,16 @@
   "hash": "15b97ca92327",
   "answers": [
     {
-      "id": "MCQ-FAR-00360.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00360.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $300,000. Only the first suit is accrued, at the minimum of its range.\n\n**$300,000.** This is the answer. The first suit is probable and estimable, and because counsel names no amount in the $300,000 to $900,000 range as a better estimate than any other, Bear accrues the $300,000 minimum. It discloses a reasonably possible additional loss of up to $900,000 - $300,000 = $600,000. The second suit is only reasonably possible, so Bear discloses it with its $100,000 to $250,000 range and records nothing.\n\n**$400,000.** This adds the low end of the second suit's range: $300,000 + $100,000. A reasonably possible loss is disclosed with its range but not accrued, even when a range is available.\n\n**$600,000.** This is the midpoint of the first range: ($300,000 + $900,000) / 2 = $600,000. When no amount in a range is a better estimate than any other, the accrual is the minimum. A midpoint is never accrued just because it sits in the middle.\n\n**$900,000.** This accrues the top of the first range. Bear accrues the minimum and puts the possible excess in the notes.\n\nThe $1,500,000 the plaintiff seeks is there to distract: a demand is not an estimate of the loss, and neither the accrual nor the disclosure uses it. The fact that insurance covers neither suit simply means there is no recovery to recognize.",
+      "text": "The answer is $300,000. Only the first suit is accrued, at the low end of its range.\n\n**$300,000.** This is the answer. The loss is probable with no best estimate, so accrue the minimum. Disclose up to $600,000 more, and disclose the second suit.\n\n**$400,000.** This adds $100,000 for the second suit. A reasonably possible loss is disclosed, not accrued.\n\n**$600,000.** This is the midpoint of the first range. With no best estimate, the minimum is accrued.\n\n**$900,000.** This accrues the top of the range. The amount above the minimum goes in the notes.",
       "followups": [
         "What if counsel named $500,000 as most likely?",
         "What does Bear disclose about the second suit?",
         "Why is the minimum used instead of the midpoint?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00360.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00360.mcq-steps.v1",
+      "id": "MCQ-FAR-00360.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the suits by likelihood.** The first is probable, so it may be accrued. The second is reasonably possible but not probable, so it is disclosed only.\n2. **Measure the first suit.** The range is $300,000 to $900,000, and no amount is a better estimate than any other, so accrue the minimum: $300,000.\n3. **Set aside the plaintiff's demand.** The $1,500,000 sought is not an estimate of the loss.\n4. **Check for insurance.** Neither suit is insured, so there is no receivable, and the liability is $300,000 in any case.\n5. **Add the accruals.** $300,000 + $0 = $300,000.\n6. **Note the disclosures.** Up to $900,000 - $300,000 = $600,000 of additional loss on the first suit, and the $100,000 to $250,000 range on the second.\n\nOn the exam, scan a range question for words like \"best estimate\" or \"most likely.\" If they are missing, accrue the low end.",
+      "text": "1. **Sort the suits.** The first is probable. The second is only reasonably possible, so it is disclosed only.\n2. **Measure the first.** No best estimate exists, so take the minimum, **$300,000**.\n3. **Disclose** up to $900,000 - $300,000 = $600,000 more on the first suit, and the second suit's range.\n\nThe $1,500,000 demand is not an estimate, and there is no insurance to recognize.",
       "followups": [
         "What if the first suit were insured?",
         "Does the $1,500,000 demand appear in the notes?",
         "What if a settlement came before the statements were issued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00360.mcq-explain-choices": 1,
+    "MCQ-FAR-00360.mcq-explain-choices": 2,
     "MCQ-FAR-00360.mcq-concept": 1,
-    "MCQ-FAR-00360.mcq-steps": 1
+    "MCQ-FAR-00360.mcq-steps": 2
   }
 }

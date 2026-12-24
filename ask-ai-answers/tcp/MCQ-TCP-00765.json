@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00765.mcq-concept.v1",
+      "id": "MCQ-TCP-00765.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how boot is netted in a like-kind exchange when both a liability and cash change hands.\n\nGain in a like-kind exchange is recognized only to the extent of net boot received. Boot includes cash and other property received, and liabilities the other party assumed or paid off, netted against liabilities the client assumed and cash it paid. A mortgage the other party takes over works like cash received, and cash the client pays in the same exchange gives part of that back.\n\n| Bear's exchange | Amount |\n|---|---:|\n| Warehouse received (FMV) | $700,000 |\n| Mortgage assumed by the other party | 200,000 |\n| Cash Bear paid | (100,000) |\n| Adjusted basis of the office building | (300,000) |\n| Realized gain | $500,000 |\n| Net boot received: $200,000 - $100,000 | $100,000 |\n| Gain recognized: lesser of the two | $100,000 |\n\nThe deferred gain, $500,000 - $100,000 = $400,000, is carried into the warehouse's basis: $700,000 - $400,000 = $300,000. The reviewer ties the mortgage and the cash to the closing statements for both properties and checks that the warehouse goes on the depreciation schedule at that carryover basis, not at its price.\n\nThe answer is $100,000. See [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824).",
+      "text": "In a like-kind exchange, gain is recognized only up to net boot received. A mortgage the other party takes over counts like cash received, and cash the client pays gives some of it back.\n\nBear realizes $700,000 + $200,000 - $100,000 - $300,000 = $500,000. Net boot is $200,000 - $100,000 = $100,000, so $100,000 is recognized. The deferred $400,000 reduces the warehouse's basis to $700,000 - $400,000 = $300,000. See [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824).",
       "followups": [
         "Why is the warehouse recorded at $300,000, not $700,000?",
         "What if Bear had taken on a mortgage on the warehouse?",
         "What deadlines apply if the exchange were deferred?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00765.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00765.mcq-explain-choices": 1,
-    "MCQ-TCP-00765.mcq-concept": 1,
+    "MCQ-TCP-00765.mcq-concept": 2,
     "MCQ-TCP-00765.mcq-steps": 1
   }
 }

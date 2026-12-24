@@ -3,33 +3,33 @@
   "hash": "9f8720da1c58",
   "answers": [
     {
-      "id": "MCQ-REG-00597.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00597.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to report $900 on Schedule B and deduct $1,200 on Schedule 1. The interest and the penalty go on separate lines: the full box 1 interest on Schedule B, so the return matches the form, and the whole box 2 penalty as an adjustment to income.\n\n**Report $900 on Schedule B and deduct $900 on Schedule 1.** This caps the penalty at the interest. The penalty is deductible in full, even when it is more than the interest the account earned, so this loses $300 of deduction.\n\n**Report $900 on Schedule B and deduct $1,200 on Schedule A.** This treats the penalty as an itemized deduction. It is an adjustment to income on Schedule 1, deductible whether or not the taxpayer itemizes. On Schedule A it would do Pat no good at all, since she takes the standard deduction.\n\n**Report $900 on Schedule B and deduct $1,200 on Schedule 1.** This is the answer. Schedule B agrees with the IRS's copy of the Form 1099-INT, and the full penalty reduces AGI. Compared with the draft, AGI falls by $1,200 - $900 = $300.\n\n**Leave both off the return, since the penalty exceeds the interest.** This is the draft's treatment. Leaving the form off creates a mismatch with the IRS's copy, and it gives up the $300 by which the penalty exceeds the interest.\n\nPat's standard deduction is the fact that rules out Schedule A: an adjustment to income helps her, and an itemized deduction would not.",
+      "text": "The answer is to report $900 on Schedule B and deduct $1,200 on Schedule 1. The interest and the penalty go on separate lines, each in full.\n\n**Report $900 on Schedule B and deduct $900 on Schedule 1.** The penalty is deductible in full, even when it exceeds the interest. This loses $300.\n\n**Report $900 on Schedule B and deduct $1,200 on Schedule A.** The penalty is an adjustment to income, not an itemized deduction. On Schedule A it would not help Pat, who takes the standard deduction.\n\n**Report $900 on Schedule B and deduct $1,200 on Schedule 1.** This is the answer. Schedule B matches the Form 1099-INT, and AGI ends up $1,200 - $900 = $300 lower than on the draft.\n\n**Leave both off the return, since the penalty exceeds the interest.** This mismatches the IRS's copy of the form and gives up the net $300.",
       "followups": [
         "What if the penalty were smaller than the interest?",
         "Which other items are adjustments on Schedule 1?",
         "Does a draft that reports net interest get AGI right?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00597.mcq-concept.v1",
+      "id": "MCQ-REG-00597.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a Form 1099-INT reports a cost along with income. When a depositor cashes in a certificate of deposit before it matures, the bank keeps part of the interest as a penalty. It reports the full interest in box 1 and the penalty in box 2, and the two go on different lines:\n\n| Box | Amount | Where it goes |\n|---|---:|---|\n| Box 1, interest | $900 | Schedule B, then line 2b |\n| Box 2, early withdrawal penalty | $1,200 | Schedule 1, adjustment to income |\n\nTwo features of the penalty decide this question. Because it is an adjustment to income, it is deductible whether or not the taxpayer itemizes, so Pat's standard deduction does not matter. And it is deductible in full, even when it exceeds the interest, so nothing caps it at $900.\n\nReporting the gross interest matters too. A draft that nets the two may reach the right AGI, but its Schedule B no longer matches the IRS's copy of the form. This draft is worse: by dropping both amounts, it also gives up the $1,200 - $900 = $300 by which the penalty exceeds the interest.\n\nSo Pat reports $900 on Schedule B and deducts $1,200 on Schedule 1, which lowers her AGI by $300 from the draft. See [Early Withdrawal Penalties](/reg/taxation-of-individuals/how-to-review-form-1040#early-withdrawal-penalties).",
+      "text": "When a certificate of deposit is cashed early, the bank keeps a penalty. Form 1099-INT reports the full interest in box 1 and the penalty in box 2, and they go to different places:\n\n| Box | Amount | Where it goes |\n|---|---:|---|\n| Box 1, interest | $900 | Schedule B, then line 2b |\n| Box 2, early withdrawal penalty | $1,200 | Schedule 1, adjustment to income |\n\nThe penalty is deductible whether or not the taxpayer itemizes, and in full even if it exceeds the interest. Netting the two, or dropping both, leaves Schedule B out of step with the form. See [Early Withdrawal Penalties](/reg/taxation-of-individuals/how-to-review-form-1040#early-withdrawal-penalties).",
       "followups": [
         "Would the answer change if Pat itemized?",
         "What if the bank reported only the net interest?",
         "Why does Schedule B need to match the form exactly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00597.mcq-explain-choices": 1,
-    "MCQ-REG-00597.mcq-concept": 1,
+    "MCQ-REG-00597.mcq-explain-choices": 2,
+    "MCQ-REG-00597.mcq-concept": 2,
     "MCQ-REG-00597.mcq-remember": 1
   }
 }

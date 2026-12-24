@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01181.mcq-concept.v1",
+      "id": "MCQ-BAR-01181.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the provider of a nonexchange grant recognizes expense, and what it records when it pays early.\n\nThe provider and the recipient look at the same eligibility requirements from opposite sides. When all of them are met, the recipient has revenue and the provider has expense, at the same time. When cash moves before that point, what each records depends on why recognition is waiting:\n\n| Payment | What is missing | State (provider) records | Bear City (recipient) records |\n|---|---|---|---|\n| Unrestricted aid, $1,000,000 | Nothing | Grant expense | Revenue |\n| Aid for fiscal Year 3 only, $400,000 | Time only | Deferred outflow of resources | Deferred inflow of resources |\n| Advance on a cost-reimbursement grant, $600,000 | Allowable costs | Asset (advance) | Liability (unearned revenue) |\n\nDeferred outflows and inflows are used only when the passage of time is all that is missing. When another requirement is unmet, such as incurring allowable costs, the payment is an advance: an asset for the payer and a liability for the payee.\n\nSo the state's fiscal Year 2 grant expense is the $1,000,000 of unrestricted aid. The $400,000 becomes expense in fiscal Year 3, and the $600,000 as Bear City incurs allowable costs. See [What to Record When Cash Arrives Early](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#what-to-record-when-cash-arrives-early).",
+      "text": "Provider and recipient apply the same eligibility requirements from opposite sides. What early cash becomes depends on what is missing:\n\n- **Only time:** the state records a deferred outflow, and the city a deferred inflow.\n- **Another requirement,** such as incurring costs: the state records an advance (asset), and the city a liability.\n\nSo the $400,000 becomes expense in Year 3, and the $600,000 as costs are incurred.\n\nSee [What to Record When Cash Arrives Early](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#what-to-record-when-cash-arrives-early).",
       "followups": [
         "Why is the advance an asset rather than a deferred outflow?",
         "How does Bear City report the $400,000 at year-end?",
         "Does the state record a liability for grants not yet paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01181.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01181.mcq-explain-choices": 1,
-    "MCQ-BAR-01181.mcq-concept": 1,
+    "MCQ-BAR-01181.mcq-concept": 2,
     "MCQ-BAR-01181.mcq-steps": 1
   }
 }

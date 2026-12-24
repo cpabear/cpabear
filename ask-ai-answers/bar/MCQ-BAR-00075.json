@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00075.mcq-concept.v1",
+      "id": "MCQ-BAR-00075.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how product costs move through the three inventory accounts, and where cost of goods manufactured sits in that flow.\n\nProduct costs travel in a line: Raw Materials, then Work in Process, then Finished Goods, then Cost of Goods Sold. Each account works the same way. Its beginning balance, plus what comes in, minus its ending balance, is what moves on to the next account. Cost of goods manufactured is what moves out of Work in Process into Finished Goods.\n\n| Account | Beginning + in - ending | Moves on as |\n|---|---|---|\n| Raw materials | $30,000 + $250,000 - $40,000 | $240,000 of direct materials used |\n| Work in process | $45,000 + ($240,000 + $180,000 + $150,000) - $60,000 | $555,000 of cost of goods manufactured |\n| Finished goods | $70,000 + $555,000 - $50,000 | $575,000 of cost of goods sold |\n\nThe precise rule: cost of goods manufactured = beginning work in process + direct materials used + direct labor + manufacturing overhead - ending work in process. Panda's is $555,000.\n\nThe wrong choices each stop at the wrong account or skip one. Using purchases skips the raw materials adjustment, $570,000 skips the work in process adjustment, and $575,000 carries on through finished goods to cost of goods sold. Selling and administrative expenses are period costs and never pass through these accounts at all. See [Product Costs and the Flow of Costs](/bar/business-analysis-historical/costing-methods#product-costs-and-the-flow-of-costs).",
+      "text": "Product costs move through three inventory accounts: raw materials, work in process, and finished goods. Then they become cost of goods sold. In each account, beginning balance + additions - ending balance = what moves on.\n\n**Cost of goods manufactured** is what moves from work in process to finished goods:\n\nBeginning work in process + direct materials used + direct labor + overhead - ending work in process\n\nSelling and administrative expenses are period costs and never enter these accounts.\n\nSee [Product Costs and the Flow of Costs](/bar/business-analysis-historical/costing-methods#product-costs-and-the-flow-of-costs).",
       "followups": [
         "What is the difference between prime cost and conversion cost?",
         "Where do indirect materials go in this flow?",
         "Why are selling expenses kept out of inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00075.mcq-steps.v1",
+      "id": "MCQ-BAR-00075.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find direct materials used.** Beginning raw materials plus purchases minus ending raw materials: $30,000 + $250,000 - $40,000 = $240,000. The question says all of it was direct.\n2. **Add the year's manufacturing cost.** $240,000 + $180,000 of direct labor + $150,000 of applied overhead = $570,000.\n3. **Adjust for work in process.** Add the beginning balance and subtract the ending one: $45,000 + $570,000 - $60,000 = $555,000.\n4. **Stop there.** That is cost of goods manufactured. The finished goods balances, $70,000 and $50,000, lead on to cost of goods sold, $575,000, which the question does not ask for.\n5. **Leave out period costs.** The $95,000 of selling and administrative expenses never enters the calculation.\n\nThe answer is $555,000.\n\nOn the exam, write the three inventory accounts in a row and work across them. Read the question once more before you pick an amount: cost of goods manufactured and cost of goods sold are both among the choices.",
+      "text": "1. **Find materials used.** $30,000 + $250,000 - $40,000 = $240,000.\n2. **Add manufacturing cost.** $240,000 + $180,000 + $150,000 = $570,000.\n3. **Adjust for work in process.** $45,000 + $570,000 - $60,000 = **$555,000**.\n\nStop there. Finished goods leads to cost of goods sold, $575,000, which is also a choice.",
       "followups": [
         "How would underapplied overhead change cost of goods sold?",
         "What if ending work in process had fallen instead?",
         "Why does a rise in raw materials lower materials used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00075.mcq-explain-choices": 1,
-    "MCQ-BAR-00075.mcq-concept": 1,
-    "MCQ-BAR-00075.mcq-steps": 1
+    "MCQ-BAR-00075.mcq-concept": 2,
+    "MCQ-BAR-00075.mcq-steps": 2
   }
 }

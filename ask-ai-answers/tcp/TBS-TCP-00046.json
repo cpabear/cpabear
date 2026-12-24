@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00046",
+  "hash": "d1643ac68b4f",
+  "answers": [
+    {
+      "id": "TBS-TCP-00046.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The installment method spreads gain over the years payments arrive, but depreciation recapture is all taxed in the year of sale.\n\n- **Recapture.** Report it at once, then add it to basis so it is not taxed again.\n- **Gross profit percentage.** Gross profit divided by contract price. Each principal payment is multiplied by it.\n- **Mortgage assumed.** It lowers the contract price. Only its excess over basis plus selling expenses counts as a payment, and it is added back to the contract price.\n- **Interest.** It is taxed separately and is not part of the price.\n\nHere the crane has recapture and the land has a mortgage above basis. See [Installment Sale with a Mortgage](/tcp/property-transactions/gains-and-losses-on-asset-disposition#installment-sale-with-a-mortgage).",
+      "followups": [
+        "Why can't recapture be deferred?",
+        "What does electing out change?",
+        "When is the installment method unavailable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00046.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Crane recapture (first table, B2).** The gain is $500,000 - $20,000 - $120,000 = $360,000. Recapture is limited to the $300,000 depreciation, so report $300,000 in 2026.\n2. **Percentage (B3).** Basis, commission, and recapture total $440,000. Gross profit is $500,000 - $440,000 = $60,000, and $60,000 ÷ $500,000 = 12.00%.\n3. **2026 and 2027 gain (B4, B5).** In 2026, add $12,000 on the $100,000 cash to the recapture, for $312,000. In 2027, $100,000 × 12% = $12,000.\n4. **2027 character (second table, B2).** All recapture was taxed in 2026, so choose §1231 gain.\n5. **Land contract price (third table, B2).** Start with $600,000, subtract the $200,000 mortgage, and add back its $40,000 excess over $160,000 of basis and costs: $440,000.\n6. **Land 2026 gain (B3).** Gross profit is also $440,000, so the percentage is 100%. Cash of $80,000 plus the $40,000 excess gives $120,000.\n7. **Land 2027 gain (B4).** The percentage is 100%, so all of the $80,000 principal payment received in 2027 is gain.\n8. **Payments received (fourth table, B2).** Choose the cash plus the $40,000 excess over basis plus selling expenses.",
+      "followups": [
+        "Why is the percentage 100% on the land?",
+        "How is interest on the notes taxed?",
+        "What if the mortgage were below basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00046.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Equipment Sale Agreement Summary.** Use the price, the cash and note amounts, the installment dates, and the commission for the first two tables. The interest rate tells you no interest needs to be imputed. The buyer is unrelated, and the crane was used in her rental business.\n\n**Fixed Asset Ledger Extract.** The depreciation allowed and adjusted basis drive the recapture and gross profit percentage rows for the crane.\n\n**Land Closing Statement Summary.** Use the price, mortgage, note schedule, cash, and closing costs for the last two tables, with the $150,000 basis in the text below. Decide how the mortgage affects contract price and payments. The same text says when she borrowed against the land.",
+      "followups": [
+        "What is a contract price?",
+        "Which amounts count as payments in an installment sale?",
+        "How does depreciation affect an installment sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00046.tbs-concept": 1,
+    "TBS-TCP-00046.tbs-steps": 1,
+    "TBS-TCP-00046.tbs-exhibits": 1
+  }
+}

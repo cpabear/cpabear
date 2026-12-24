@@ -3,33 +3,33 @@
   "hash": "044170ca118c",
   "answers": [
     {
-      "id": "MCQ-TCP-00274.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00274.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Kodiak Realty's 2026 loss offsets Bear Co.'s 2026 income. Letting one member's current loss reduce another member's income in the same year is the main benefit of a consolidated return.\n\n**Kodiak Realty's 2026 loss offsets Bear Co.'s 2026 income.** This is the answer. Filing separately, Kodiak Realty's $200,000 loss would become an NOL that only Kodiak Realty could carry forward against its own future income. Filing together, the loss reduces the group's 2026 income now.\n\n**Bear Co. deducts its loss on the land sale in 2026.** The land has a basis of $300,000 and a value of $250,000, so Bear Co. has a $50,000 loss. It is an intercompany loss, and intercompany losses are deferred on the same terms as gains, until Kodiak Realty sells the land outside the group or another event, such as Kodiak Realty leaving the group, triggers it. Deferring losses is one of the costs of consolidating.\n\n**Each member applies the charitable limits to its own income.** In a consolidated return, the members' contributions are added together, and the 1% floor and 10% cap are computed once, on the group's adjusted CTI.\n\n**The group may return to separate returns in 2027 at will.** The election is binding. Once the group files a consolidated return, it must keep filing them unless the IRS permits it to stop, which it does only for good cause.\n\nSo the loss offset is the only true statement of the four.",
+      "text": "The answer is that Kodiak Realty's 2026 loss offsets Bear Co.'s 2026 income. Using one member's loss against another's income right away is the main benefit of consolidating.\n\n**Kodiak Realty's 2026 loss offsets Bear Co.'s 2026 income.** This is the answer. Filing separately, the $200,000 loss would only carry forward for Kodiak Realty.\n\n**Bear Co. deducts its loss on the land sale in 2026.** The $300,000 - $250,000 = $50,000 loss is between members, so it is deferred until the land leaves the group or another trigger occurs.\n\n**Each member applies the charitable limits to its own income.** The group adds the gifts and applies the limits once.\n\n**The group may return to separate returns in 2027 at will.** The election is binding. Stopping needs IRS permission, given only for good cause.",
       "followups": [
         "When would Bear Co. finally deduct the $50,000 loss?",
         "How do group-level charitable limits help Kodiak Realty's gifts?",
         "What counts as good cause to stop consolidating?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00274.mcq-concept.v1",
+      "id": "MCQ-TCP-00274.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the trade-offs of the consolidated return election.\n\nThe idea: consolidating treats the group as one taxpayer. That brings real benefits, above all using one member's loss against another's income right away, but it comes with rules that cut both ways and a commitment that is hard to undo.\n\n| Benefits | Costs |\n|---|---|\n| One member's operating loss offsets another member's income in the same year | The election is binding; the group can stop only with IRS permission |\n| Intercompany gains are deferred | Intercompany losses are deferred too |\n| Intercompany dividends are excluded | Every member uses the parent's tax year |\n| Limits such as the charitable floor and cap are measured on group income | Every member is liable for the whole group's tax |\n\nApplied to Bear Co. and Kodiak Realty:\n\n- Kodiak Realty's $200,000 operating loss offsets Bear Co.'s 2026 income now, rather than waiting as an NOL that only Kodiak Realty could use. This is true.\n- Bear Co.'s loss on selling the land to Kodiak Realty, $300,000 - $250,000 = $50,000, is an intercompany loss, so it is deferred, not deducted in 2026.\n- The charitable limits apply once, to the group's adjusted CTI, not member by member.\n- The group cannot drop the election in 2027 without IRS permission.\n\nThat leaves the loss offset as the one true statement. See [Advantages and Disadvantages](/tcp/entity-tax-compliance/consolidated-returns#advantages-and-disadvantages).",
+      "text": "Consolidating treats the group as one taxpayer, with trade-offs:\n\n| Benefits | Costs |\n|---|---|\n| One member's operating loss offsets another member's income in the same year | The election is binding; the group can stop only with IRS permission |\n| Intercompany gains are deferred | Intercompany losses are deferred too |\n| Intercompany dividends are excluded | Every member uses the parent's tax year |\n| Limits such as the charitable floor and cap are measured on group income | Every member is liable for the whole group's tax |\n\nSo Kodiak Realty's loss helps Bear Co. now, but the $50,000 loss on the land ($300,000 basis, $250,000 value) is deferred. The charitable limits apply once, to the group's adjusted CTI (consolidated taxable income). See [Advantages and Disadvantages](/tcp/entity-tax-compliance/consolidated-returns#advantages-and-disadvantages).",
       "followups": [
         "Why are intercompany dividends simply excluded?",
         "How does stock basis avoid taxing a subsidiary's income twice?",
         "How do the SRLY rules restrict losses a member brings in?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00274.mcq-explain-choices": 1,
-    "MCQ-TCP-00274.mcq-concept": 1,
+    "MCQ-TCP-00274.mcq-explain-choices": 2,
+    "MCQ-TCP-00274.mcq-concept": 2,
     "MCQ-TCP-00274.mcq-remember": 1
   }
 }

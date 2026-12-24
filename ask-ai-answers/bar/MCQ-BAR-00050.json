@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00050.mcq-concept.v1",
+      "id": "MCQ-BAR-00050.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas from the chapter: EBITDA is not a measure of cash flow, and free cash flow starts from cash flow from operations.\n\nEBITDA is built from the income statement. To reach operating cash flow from it, three things have to come back in:\n\n- **Interest paid.** EBITDA adds back interest expense, but under GAAP the cash paid for interest is an operating outflow.\n- **Income taxes paid.** Same logic: EBITDA adds back taxes, but taxes paid are operating outflows.\n- **Changes in working capital.** EBITDA counts revenue when earned. An increase in receivables means some of it has not been collected.\n\nThen free cash flow subtracts capital expenditures:\n\n| Cub Entertainment, Year 2 | Amount |\n|---|---:|\n| EBITDA | $900,000 |\n| Less: interest paid | (70,000) |\n| Less: income taxes paid | (150,000) |\n| Less: increase in working capital | (60,000) |\n| Cash flow from operations | $620,000 |\n| Less: capital expenditures | (250,000) |\n| **Free cash flow** | **$370,000** |\n\nThe $100,000 of dividends comes out of free cash flow, not before it. Cub covers its dividend with $270,000 to spare, which is how the chapter suggests judging dividend sustainability. The answer is $370,000. See [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
+      "text": "EBITDA is not cash flow. Free cash flow starts from cash flow from operations:\n\n**Free cash flow = Cash flow from operations - Capital expenditures**\n\nTo get from EBITDA to operating cash flow here:\n\n- Subtract **interest paid**, an operating outflow under GAAP.\n- Subtract **income taxes paid**, also operating.\n- Subtract the **increase in working capital**, such as uncollected sales.\n\nDividends are a use of free cash flow, so they are not subtracted.\n\nSee [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
       "followups": [
         "Why does EBITDA overstate cash when receivables rise?",
         "How would a lender use Cub's free cash flow?",
         "When would EBITDA come close to operating cash flow?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00050.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00050.mcq-explain-choices": 1,
-    "MCQ-BAR-00050.mcq-concept": 1,
+    "MCQ-BAR-00050.mcq-concept": 2,
     "MCQ-BAR-00050.mcq-steps": 1
   }
 }

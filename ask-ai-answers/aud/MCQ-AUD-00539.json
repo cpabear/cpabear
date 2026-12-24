@@ -3,33 +3,33 @@
   "hash": "3a497b625d2f",
   "answers": [
     {
-      "id": "MCQ-AUD-00539.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00539.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that they use audited figures to judge whether the statements make sense. The overall review near the end of the audit often uses the same comparisons as planning, but with audited figures, to conclude whether the statements are consistent with the auditor's understanding of the entity.\n\n**They are optional when substantive analytical procedures were performed.** The overall review is required in every audit, whatever substantive procedures were used. Sloth's substantive analytics on revenue and payroll do not replace it.\n\n**They are the main source of substantive evidence for revenue.** The overall review is not a substantive test. Its purpose is an overall conclusion about the statements, and if it reveals a previously unrecognized risk, the auditor revises the risk assessment and performs more procedures. Substantive evidence for Sloth's revenue came from the substantive analytical procedure and any other substantive work.\n\n**They must use data broken down by month and location.** Disaggregation is how the auditor makes a substantive expectation precise. The overall review reads the statements as a whole and often relies on the same trends and ratios as planning, so no such breakdown is required.\n\n**They use audited figures to judge whether the statements make sense.** This is the answer. In planning, the auditor worked with unaudited, high-level data to point toward risks. At the end, the comparisons may look similar, but the figures have been audited, and the question is whether the amounts and relationships make sense given everything learned about the entity, its industry, and the economy.",
+      "text": "The answer is that they use audited figures to judge whether the statements make sense. The final overall review often uses the same comparisons as planning, but on audited figures.\n\n**They are optional when substantive analytical procedures were performed.** The final review is required in every audit, whatever substantive work was done.\n\n**They are the main source of substantive evidence for revenue.** The review is not a substantive test. It supports an overall conclusion on the statements.\n\n**They must use data broken down by month and location.** Detailed breakdowns make substantive expectations precise. The review reads the statements as a whole and needs none.\n\n**They use audited figures to judge whether the statements make sense.** This is the answer. Planning used unaudited data to find risks. The review asks whether the audited amounts make sense given all that was learned.",
       "followups": [
         "What happens if the final review finds a new risk?",
         "Why are planning analytics done with high-level data?",
         "Does the final review consider fraud risk again?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00539.mcq-concept.v1",
+      "id": "MCQ-AUD-00539.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the two required uses of analytical procedures differ. Both are required in every audit, and both read the statements at a high level, but they sit at opposite ends of the audit and do different jobs.\n\n| | Risk assessment (planning) | Overall review near the end |\n|---|---|---|\n| Data | Unaudited, high-level, such as annual or quarterly totals | Audited figures |\n| Purpose | Point the auditor toward risks of material misstatement | Conclude whether the statements are consistent with the auditor's understanding of the entity |\n| Typical comparisons | Trends and ratios | Often the same trends and ratios |\n| If something unusual shows up | Plan more work there | Revise the risk assessment and perform additional procedures before issuing the report |\n\nIn plain English, planning asks \"where should we look?\" and the final review asks \"now that the work is done, does the whole picture make sense?\" The auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement due to fraud.\n\nNeither use is a substantive test, and neither needs the disaggregated data that make a substantive expectation precise. Sloth's substantive analytics on revenue and payroll were a separate, optional use, so they neither replace the final review nor make it optional.\n\nSo what sets the final review apart is that it uses audited figures to judge whether the statements make sense. See [The Overall Review Near the End of the Audit](/aud/audit-evidence-and-procedures/analytical-procedures#the-overall-review-near-the-end-of-the-audit).",
+      "text": "Analytical procedures are required twice, at opposite ends of the audit:\n\n| | Risk assessment (planning) | Overall review near the end |\n|---|---|---|\n| Data | Unaudited, high-level totals | Audited figures |\n| Purpose | Find risks of material misstatement | Conclude whether the statements fit the auditor's understanding of the entity |\n| If something is unusual | Plan more work there | Revise the risk assessment and do more procedures before issuing |\n\nPlanning asks \"where should we look?\" The final review asks \"does the whole picture now make sense?\" It also considers whether results point to a new fraud risk. Neither use is a substantive test.\n\nSee [The Overall Review Near the End of the Audit](/aud/audit-evidence-and-procedures/analytical-procedures#the-overall-review-near-the-end-of-the-audit).",
       "followups": [
         "What kind of result in the final review signals fraud?",
         "Are substantive analytical procedures ever required?",
         "How precise do planning analytics need to be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00539.mcq-explain-choices": 1,
-    "MCQ-AUD-00539.mcq-concept": 1,
+    "MCQ-AUD-00539.mcq-explain-choices": 2,
+    "MCQ-AUD-00539.mcq-concept": 2,
     "MCQ-AUD-00539.mcq-remember": 1
   }
 }

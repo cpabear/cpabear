@@ -3,33 +3,33 @@
   "hash": "08ece087f183",
   "answers": [
     {
-      "id": "MCQ-AUD-00247.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00247.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the risk that management will override controls. A significant risk is usually one whose assessed inherent risk is close to the upper end of the spectrum, but some risks must be treated as significant whatever their assessment, and the fraud risks are among them.\n\n**The valuation of a large but routine accounts payable balance.** Size alone does not make a risk significant. A routine payable balance is a significant risk only if its assessed inherent risk is close to the upper end of the spectrum, and nothing here suggests that.\n\n**Payroll accuracy, where an outside service processes payroll.** Routine, high-volume processing is not a significant risk unless its assessed inherent risk is close to the upper end of the spectrum. No standard requires payroll to be treated as significant.\n\n**The risk that management will override controls.** This is the answer. Management override is a fraud risk, present in every entity, and fraud risks must always be treated as significant risks. The same goes for the presumed fraud risk in revenue recognition and for significant related party transactions outside the normal course of business.\n\n**Depreciation of standard equipment on the straight-line method.** A simple, consistent calculation involves little complexity or subjectivity, and no standard requires it to be treated as significant.\n\nThe phrase \"wherever its inherent risk falls on the spectrum\" is the key. It asks for the risk that is significant by rule, not by its rating.",
+      "text": "The answer is the risk that management will override controls. Some risks must be treated as significant whatever their assessed inherent risk, and fraud risks are among them.\n\n**The valuation of a large but routine accounts payable balance.** Size alone does not make a risk significant. Nothing suggests its inherent risk is near the top.\n\n**Payroll accuracy, where an outside service processes payroll.** No standard requires payroll to be significant. It would be only if its inherent risk were near the top.\n\n**The risk that management will override controls.** This is the answer. It is a fraud risk present in every entity, and fraud risks are always significant.\n\n**Depreciation of standard equipment on the straight-line method.** This simple calculation involves little complexity or judgment, and no standard requires it to be significant.",
       "followups": [
         "What extra work does a significant risk call for?",
         "Can a large account balance ever carry a significant risk?",
         "Which related party transactions are always significant risks?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00247.mcq-concept.v1",
+      "id": "MCQ-AUD-00247.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes a risk significant. A significant risk is an identified risk of material misstatement that meets either of two tests:\n\n- **By rating:** its assessed inherent risk is close to the upper end of the spectrum.\n- **By rule:** another standard says it must be treated as significant.\n\nThe risks that must always be treated as significant include:\n\n- The fraud risks: the presumed risk of fraud in revenue recognition and the risk of management override of controls\n- Significant related party transactions outside the normal course of business\n\nPCAOB AS 2110 defines a significant risk more briefly, as a risk of material misstatement that requires special audit consideration, and it also treats every fraud risk as significant.\n\nThe label matters because significant risks carry extra requirements: evaluating the design and implementation of the related controls, performing substantive procedures that respond specifically to each risk, and including tests of details when the response is substantive only.\n\nFor Bear Co., three of the risks could be significant only by rating, and nothing suggests their inherent risk is near the top: a routine payable, routine payroll, and simple straight-line depreciation. The risk that management will override controls is significant by rule, because it is a fraud risk. That is why the auditor must treat it as significant wherever its inherent risk falls. See [Significant Risks](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks).",
+      "text": "A risk of material misstatement is significant in either of two ways:\n\n- **By rating:** its assessed inherent risk is close to the upper end of the spectrum.\n- **By rule:** another standard says to treat it as significant.\n\nRisks significant by rule include fraud risks (such as management override and the presumed risk in revenue recognition) and significant related party transactions outside the normal course of business. PCAOB AS 2110 defines a significant risk as one needing special audit consideration, and it also treats every fraud risk as significant.\n\nSo management override is significant for Bear however it is rated.\n\nSee [Significant Risks](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks).",
       "followups": [
         "How is a significant risk different from a significant account?",
         "Why does a routine balance rarely sit near the top?",
         "Does an issuer audit treat fraud risks the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00247.mcq-explain-choices": 1,
-    "MCQ-AUD-00247.mcq-concept": 1,
+    "MCQ-AUD-00247.mcq-explain-choices": 2,
+    "MCQ-AUD-00247.mcq-concept": 2,
     "MCQ-AUD-00247.mcq-remember": 1
   }
 }

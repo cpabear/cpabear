@@ -3,33 +3,33 @@
   "hash": "9c0d29d7ccb6",
   "answers": [
     {
-      "id": "MCQ-AUD-00983.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00983.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the predecessor's report is reissued and included with the successor's report. For an issuer, the predecessor's report on the prior period is generally reissued and included in the filing with the current auditor's report, so each firm's report covers the years it audited.\n\n**The predecessor's report is reissued and included with the successor's report.** This is the answer. Grizzly's Form 10-K carries the predecessor's reissued report on Year 1 alongside the successor's report on Year 2, so readers see an opinion on each year from the firm that did the work.\n\n**The successor's report adds an other-matter paragraph on the predecessor's audit.** That is the approach for a nonissuer whose predecessor's report is not reissued. PCAOB standards do not use other-matter paragraphs; they use explanatory and emphasis paragraphs.\n\n**The successor's report names the predecessor and expresses an opinion on Year 1.** The successor did not audit Year 1, so it has no basis for an opinion on it, and its report does not take over the predecessor's.\n\n**The successor reaudits Year 1 so that a single report covers both years.** A reaudit is possible, but nothing requires one. The usual approach is to include the predecessor's reissued report.\n\nSo the two settings split. A nonissuer's successor describes the predecessor's audit in an other-matter paragraph when the predecessor's report is not reissued, while an issuer's filing generally carries both firms' reports.",
+      "text": "The answer is that the predecessor's report is reissued and included with the successor's report. For an issuer, this is generally how the prior year is covered.\n\n**The predecessor's report is reissued and included with the successor's report.** This is the answer. Readers see an opinion on each year from the firm that audited it.\n\n**The successor's report adds an other-matter paragraph on the predecessor's audit.** That is the nonissuer approach when the predecessor's report is not reissued. PCAOB standards use explanatory and emphasis paragraphs instead.\n\n**The successor's report names the predecessor and expresses an opinion on Year 1.** The successor did not audit Year 1, so it has no basis for an opinion on it.\n\n**The successor reaudits Year 1 so that a single report covers both years.** A reaudit is possible, but nothing requires one. The usual approach is to include the predecessor's report.",
       "followups": [
         "What would a nonissuer's other-matter paragraph say here?",
         "Which matters require explanatory language for an issuer?",
         "Do issuer reports ever use emphasis paragraphs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00983.mcq-concept.v1",
+      "id": "MCQ-AUD-00983.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a change of auditors shows up in comparative statements, and how issuers and nonissuers differ.\n\nThe idea: only the firm that audited a year can give an opinion on it, so when comparative statements cover a year another firm audited, the report package has to make clear who audited it. The two sets of standards handle that differently:\n\n| Setting | How the predecessor's audit of the prior year is reflected |\n|---|---|\n| Nonissuer, predecessor's report not reissued | The successor's report includes an other-matter paragraph stating that other auditors audited the prior period, with the date and type of their opinion (and the reasons, if it was modified) and the nature of any emphasis-of-matter or other-matter paragraph in their report |\n| Issuer | The predecessor's report is generally reissued and included in the filing with the successor's report on the current period |\n\nPCAOB standards do not use other-matter paragraphs at all; they use explanatory and emphasis paragraphs.\n\nGrizzly is an issuer filing a Form 10-K with comparative statements, and another firm audited Year 1. So the predecessor's report on Year 1 is generally reissued and included with the successor's report on Year 2. See [Explanatory and Emphasis Paragraphs (Issuers)](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#explanatory-and-emphasis-paragraphs-issuers).",
+      "text": "Only the firm that audited a year can opine on it, and the two sets of standards show this differently.\n\n| Setting | How the predecessor's audit of the prior year is reflected |\n|---|---|\n| Nonissuer, predecessor's report not reissued | The successor's report includes an other-matter paragraph stating that other auditors audited the prior period, with the date and type of their opinion (and the reasons, if it was modified) and the nature of any emphasis-of-matter or other-matter paragraph in their report |\n| Issuer | The predecessor's report is generally reissued and included in the filing with the successor's report on the current period |\n\nGrizzly is an issuer, so the predecessor's report on Year 1 is generally reissued.\n\nSee [Explanatory and Emphasis Paragraphs (Issuers)](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#explanatory-and-emphasis-paragraphs-issuers).",
       "followups": [
         "How is a reviewed prior year shown for a nonissuer?",
         "What does the predecessor paragraph say if its opinion was modified?",
         "What paragraphs do PCAOB standards use instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00983.mcq-explain-choices": 1,
-    "MCQ-AUD-00983.mcq-concept": 1,
+    "MCQ-AUD-00983.mcq-explain-choices": 2,
+    "MCQ-AUD-00983.mcq-concept": 2,
     "MCQ-AUD-00983.mcq-remember": 1
   }
 }

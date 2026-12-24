@@ -3,33 +3,33 @@
   "hash": "c9f0947b21c8",
   "answers": [
     {
-      "id": "MCQ-ISC-00573.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00573.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it is a personal data breach, because Bear lost the use of the data. The GDPR's definition covers the loss of personal data, not only its disclosure, and for three days Bear could not use its employees' records.\n\n**A breach, because Bear lost the use of the data.** This is the answer. Article 4(12) defines a personal data breach as a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data. Ransomware that encrypts the HR database causes a loss of availability, so it fits the definition even though no record left the network.\n\n**Not a breach, because no data left the network.** This reads the definition as covering only disclosure. Disclosure and access are the confidentiality side of the definition, but it also reaches alteration (integrity) and destruction and loss (availability). A breach can occur without any data leaving.\n\n**Not a breach, because Bear restored all of the data.** Restoring from a clean backup limits the harm, and it bears on whether Bear must notify anyone, but it does not undo what happened. Bear must at least document the breach.\n\n**A breach only if the attackers could read the data.** Reading the data would add a breach of confidentiality, but the definition does not require one. The loss of availability is enough on its own.\n\nTwo facts are there to distract. The forensic firm's finding of no exfiltration matters to the risk assessment, not to whether a breach occurred. And Bear's cyber insurance covering the restoration costs has nothing to do with the GDPR's definition.",
+      "text": "The answer is It is a personal data breach, because Bear lost the use of the data. The GDPR definition covers loss of personal data, not only disclosure.\n\n**A breach, because Bear lost the use of the data.** This is the answer. Article 4(12) covers destruction, loss, alteration, unauthorised disclosure, or access. Ransomware made the records unavailable.\n\n**Not a breach, because no data left the network.** This reads the definition as covering only disclosure. It also reaches loss, destruction, and alteration.\n\n**Not a breach, because Bear restored all of the data.** Restoring limits harm and bears on notice, but the breach still happened and must be documented.\n\n**A breach only if the attackers could read the data.** The definition does not require anyone to read the data. Losing its use is enough.",
       "followups": [
         "Must Bear notify the supervisory authority about this breach?",
         "What must Bear record when it documents the breach?",
         "Is a denial-of-service attack a personal data breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00573.mcq-concept.v1",
+      "id": "MCQ-ISC-00573.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how far the GDPR's definition of a personal data breach reaches.\n\nThe common picture of a breach is a leak: data copied out and seen by someone who should not have it. The GDPR's definition is wider. A personal data breach is \"a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data\" (Article 4(12)). Those words cover all three security properties:\n\n| Words in the definition | Security property harmed |\n|---|---|\n| Unauthorised disclosure of, or access to | Confidentiality |\n| Alteration | Integrity |\n| Destruction, loss | Availability |\n\nSo ransomware that encrypts a customer or employee database is a personal data breach even if no record leaves the network, because the controller has lost the use of the data. The chapter contrasts this with a denial-of-service attack on a public website that holds no personal data: that is an incident, but not a personal data breach, because no personal data is involved.\n\nFor Bear, the ransomware made 1,200 employees' personal data unavailable for three days. That is a loss of personal data, so it is a breach. The clean restore and the lack of exfiltration do not change that; they bear on the next question, whether the breach is likely to result in a risk to the employees and so must be reported to the supervisory authority. Either way, Bear must document it. See [Incidents and Breaches](/isc/confidentiality-privacy-and-incident-response/incident-response#incidents-and-breaches).",
+      "text": "Article 4(12) defines a personal data breach as \"a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data.\" It covers confidentiality, integrity, and availability.\n\nSo ransomware that locks up personal data is a breach even if nothing leaves the network. An attack on a website holding no personal data is an incident, not a breach.\n\nBear lost its employees' data for three days. Restoring it affects only whether notice is required, and Bear must document it.\n\nSee [Incidents and Breaches](/isc/confidentiality-privacy-and-incident-response/incident-response#incidents-and-breaches).",
       "followups": [
         "When is a GDPR breach reportable to the supervisory authority?",
         "How does HIPAA's definition of a breach differ?",
         "Is every security incident a personal data breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00573.mcq-explain-choices": 1,
-    "MCQ-ISC-00573.mcq-concept": 1,
+    "MCQ-ISC-00573.mcq-explain-choices": 2,
+    "MCQ-ISC-00573.mcq-concept": 2,
     "MCQ-ISC-00573.mcq-remember": 1
   }
 }

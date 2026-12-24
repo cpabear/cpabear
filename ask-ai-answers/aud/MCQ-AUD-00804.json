@@ -3,33 +3,33 @@
   "hash": "d71cc2d666a3",
   "answers": [
     {
-      "id": "MCQ-AUD-00804.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00804.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the relationship, the sales and their amount, and the $200,000 owed. Kodiak is owned by Bear's CFO, a member of management, so it is a related party, and ASC 850 requires the notes to disclose the nature of the relationship, a description of the transactions, their dollar amounts for the year, and the amounts due at year-end.\n\n**The relationship, the sales and their amount, and the $200,000 owed.** This is the answer. Bear's note describes the relationship with Kodiak, the $500,000 of sales during Year 1, and the $200,000 Kodiak owed at December 31, Year 1.\n\n**The relationship and the $200,000 owed, but not the sales.** This leaves out the dollar amounts of the transactions for the period. ASC 850 requires those as well as the balances owed at year-end.\n\n**The sales and a statement that they were on arm's-length terms.** An arm's-length statement is allowed only if management can substantiate it, and Bear's management cannot. The disclosure must also describe the relationship and the year-end balance.\n\n**No disclosure, because the sales were in the ordinary course of business.** The ordinary-course exception covers compensation arrangements, expense allowances, and similar items. Sales to a company the CFO owns are related party transactions, and material ones are disclosed even when selling goods is Bear's ordinary business.\n\nIf the note did claim arm's-length terms and management refused to remove the claim, the auditor would modify the opinion for a departure from GAAP.",
+      "text": "The answer is the relationship, the sales and their amount, and the $200,000 owed. Kodiak is owned by Bear's CFO, so it is a related party. ASC 850 requires the notes to give the relationship, the transactions and their amounts, and balances due.\n\n**The relationship, the sales and their amount, and the $200,000 owed.** This is the answer. The note covers the relationship, the $500,000 of Year 1 sales, and the $200,000 owed at December 31.\n\n**The relationship and the $200,000 owed, but not the sales.** The sales and their dollar amount are also required.\n\n**The sales and a statement that they were on arm's-length terms.** That statement is allowed only if management can substantiate it, and Bear's management cannot. The relationship and balance are also missing.\n\n**No disclosure, because the sales were in the ordinary course of business.** The ordinary-course exception covers compensation, expense allowances, and similar items. It does not cover material sales to a company the CFO owns.",
       "followups": [
         "What if management could substantiate arm's-length terms?",
         "Which opinion follows if the claim stays in the note?",
         "Would the CFO's salary need disclosure too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00804.mcq-concept.v1",
+      "id": "MCQ-AUD-00804.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a related party disclosure contains under ASC 850, and one sentence it may not contain.\n\nThe rule: the financial statements disclose material related party transactions, including:\n\n1. the nature of the relationship,\n2. a description of the transactions,\n3. the dollar amounts of the transactions for the period, and\n4. the balances owed at year-end.\n\nA disclosure may add that a transaction was made on terms equivalent to an arm's-length transaction only if management can substantiate that claim. Two exceptions remove items from the requirement altogether: transactions eliminated in consolidation, and compensation arrangements, expense allowances, and similar items in the ordinary course of business. Ordinary sales of goods are not in that second group.\n\nApplied to Bear:\n\n| Required item | Bear's disclosure |\n|---|---|\n| Relationship | Kodiak is owned by Bear's CFO |\n| Transactions | Sales of goods to Kodiak |\n| Dollar amounts | $500,000 of sales in Year 1 |\n| Balance owed | $200,000 at December 31, Year 1 |\n| Arm's-length claim | Not allowed: management cannot substantiate it |\n\nSo the auditor expects the relationship, the sales and their amount, and the $200,000 owed. See [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
+      "text": "A related party note must include, for material transactions:\n\n1. the nature of the relationship,\n2. a description of the transactions,\n3. the dollar amounts for the period, and\n4. the balances owed at year-end.\n\nIt may say the terms were equivalent to arm's length only if management can substantiate that.\n\nTwo things need no disclosure: transactions eliminated in consolidation, and compensation arrangements, expense allowances, and similar items in the ordinary course of business. Ordinary sales of goods are not in the second group.\n\nSo Bear discloses the relationship with Kodiak, the $500,000 of sales, and the $200,000 owed, and makes no arm's-length claim.\n\nSee [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
       "followups": [
         "How would the auditor test the $200,000 balance?",
         "What if Kodiak were a consolidated subsidiary instead?",
         "Why can't the note claim arm's-length terms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00804.mcq-explain-choices": 1,
-    "MCQ-AUD-00804.mcq-concept": 1,
+    "MCQ-AUD-00804.mcq-explain-choices": 2,
+    "MCQ-AUD-00804.mcq-concept": 2,
     "MCQ-AUD-00804.mcq-remember": 1
   }
 }

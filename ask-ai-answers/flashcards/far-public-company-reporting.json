@@ -817,9 +817,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-public-company-reporting.weighted-average-shares.card-steps.v1",
+          "id": "far-public-company-reporting.weighted-average-shares.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start with the shares there at the beginning.** 200,000 × 12/12 = 200,000.\n2. **Add the new shares for the months they were outstanding.** March through December is 10 months: 60,000 × 10/12 = 50,000.\n3. **Take off the buyback for the months the shares were gone.** September through December is 4 months: 30,000 × 4/12 = 10,000.\n4. **Combine.** 200,000 + 50,000 - 10,000 = **240,000**.\n\nThe usual slip is the month count. Shares issued on March 1 are outstanding for all of March, so it is 10 months, not 9. The other is to use 8/12 for the buyback: that is how long the shares were there, not how long they were gone.",
+          "text": "1. **Opening shares:** 200,000 × 12/12 = 200,000.\n2. **New shares, March to December:** 60,000 × 10/12 = 50,000.\n3. **Buyback, September to December:** 30,000 × 4/12 = 10,000.\n4. **Combine:** 200,000 + 50,000 - 10,000 = **240,000**.\n\nWatch the months: March 1 gives 10, and the buyback uses 4, not 8.",
           "followups": [
             "How many shares are outstanding at year-end?",
             "How would I do this period by period instead?",
@@ -843,7 +843,7 @@
       ],
       "versions": {
         "far-public-company-reporting.weighted-average-shares.card-plain": 1,
-        "far-public-company-reporting.weighted-average-shares.card-steps": 1,
+        "far-public-company-reporting.weighted-average-shares.card-steps": 2,
         "far-public-company-reporting.weighted-average-shares.card-matters": 1
       }
     },

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00801.mcq-concept.v1",
+      "id": "MCQ-TCP-00801.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the lender's side of a below-market term loan: how the original issue discount becomes interest income over the term.\n\nIn plain English, the borrower's benefit is counted all at once on the loan date, but the lender's interest is not. The lender is treated as having lent only the present value of the payment and earning interest on that amount until the payment comes due. Each year's interest is added to the balance, so the next year's interest is a little larger.\n\nThe rules:\n\n- The discount is the amount loaned minus the present value of the payment at the AFR for the loan's term.\n- The lender reports the discount as interest income as it accrues at a constant yield: each year's interest is the AFR times the balance at the start of the year.\n\n| Year | Balance at start | Interest |\n|---|---:|---:|\n| 2027 | $345,535 | $17,277 |\n| 2028 | 362,812 | 18,141 |\n| 2029 | 380,953 | 19,047 (the rest of the discount) |\n| Total | | $54,465 |\n\nThe present value is $400,000 × 0.863838 = $345,535, so the discount is $54,465. Kai is treated as receiving that $54,465 as a distribution on January 1, 2027, but Polar's 2027 interest income is only the first year's accrual, $17,277. See [Term Loans to Shareholders](/tcp/property-transactions/related-party-transactions#term-loans-to-shareholders).",
+      "text": "On a below-market term loan, the borrower's benefit counts at once, but the lender's interest accrues over the term. The lender is treated as lending only the present value of the repayment.\n\nThe discount is the loan less that present value. Each year's interest is the AFR times the opening balance, and it is added to the balance.\n\nFor Polar, present value is $400,000 × 0.863838 = $345,535, a discount of $54,465. Kai is treated as receiving that as a distribution on day one, but Polar's 2027 interest is only $345,535 × 5% = $17,277. See [Term Loans to Shareholders](/tcp/property-transactions/related-party-transactions#term-loans-to-shareholders).",
       "followups": [
         "Can Kai deduct the interest he is treated as paying?",
         "What would change if this were a gift loan?",
         "How is the up-front distribution taxed to Kai?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00801.mcq-steps.v1",
+      "id": "MCQ-TCP-00801.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the rate.** The loan runs 3 years, January 1, 2027, to December 31, 2029, so the 5% short-term AFR applies, with a factor of 0.863838.\n2. **Discount the payment.** $400,000 × 0.863838 = $345,535.\n3. **Compute the discount.** $400,000 - $345,535 = $54,465. Kai is treated as receiving this on January 1, 2027.\n4. **Accrue the first year's interest.** $345,535 × 5% = $17,277.\n\nAnswer: $17,277.\n\nTo see the constant yield at work: the 2028 balance is $345,535 + $17,277 = $362,812, and 2028's interest is $362,812 × 5% = $18,141. The rest of the discount, $54,465 - $17,277 - $18,141 = $19,047, accrues in 2029.\n\nFor the lender's interest on a term loan, multiply the rate by the present value, not by the amount loaned, and never divide the discount evenly.",
+      "text": "1. **Rate:** 3-year term, so the 5% short-term AFR, factor 0.863838.\n2. **Present value:** $400,000 × 0.863838 = $345,535.\n3. **Discount:** $400,000 - $345,535 = $54,465.\n4. **2027 interest:** $345,535 × 5% = **$17,277**.\n\nMultiply the rate by the present value, not the loan amount, and do not split the discount evenly.",
       "followups": [
         "What is Polar's interest income for 2029?",
         "How much does Kai receive as a distribution?",
         "How would a demand loan change Polar's 2027 interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00801.mcq-explain-choices": 1,
-    "MCQ-TCP-00801.mcq-concept": 1,
-    "MCQ-TCP-00801.mcq-steps": 1
+    "MCQ-TCP-00801.mcq-concept": 2,
+    "MCQ-TCP-00801.mcq-steps": 2
   }
 }

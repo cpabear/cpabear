@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01303.mcq-concept.v1",
+      "id": "MCQ-BAR-01303.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how U.S. GAAP sets the fixed overhead rate per unit when production is abnormally high.\n\nThe idea: if fixed overhead were simply divided by the units made, the cost of a unit would swing with each year's volume. GAAP anchors the rate to normal capacity, the production expected on average over a number of periods under normal circumstances. But that anchor must never put more overhead into inventory than the company spent.\n\nThe rule (ASC 330): fixed production overhead is allocated on the basis of normal capacity. When production is abnormally low, the rate per unit is not increased, and the unallocated overhead is expensed. When production is abnormally high, the rate per unit is decreased, so inventory is not carried above cost.\n\nApplied to Moon Bear: the normal-capacity rate is $600,000 ÷ 50,000 = $12. Producing 60,000 units at $12 would absorb $720,000, more than the $600,000 incurred, so the rate falls to $600,000 ÷ 60,000 = $10. Each of the 12,000 units in ending inventory carries $20 + $10 = $30, for $360,000. The $4 variable selling cost is a period cost and stays out.\n\nThe chapter's section [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs) works both a strike year and an abnormally strong year at Kodiak Partners.",
+      "text": "U.S. GAAP (ASC 330) allocates fixed production overhead on **normal capacity**, the production expected on average. The rule then works differently in unusual years:\n\n- **Abnormally low production:** the rate is not raised, and unallocated overhead is expensed.\n- **Abnormally high production:** the rate is lowered, so inventory is not carried above cost.\n\nMoon Bear's normal rate, $12, on 60,000 units would absorb more than the $600,000 spent, so the rate drops to $10.\n\nSee [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
       "followups": [
         "How are abnormal freight and spoilage treated?",
         "What happens to unallocated overhead in a low year?",
         "May actual production be used instead of normal capacity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01303.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01303.mcq-explain-choices": 1,
-    "MCQ-BAR-01303.mcq-concept": 1,
+    "MCQ-BAR-01303.mcq-concept": 2,
     "MCQ-BAR-01303.mcq-steps": 1
   }
 }

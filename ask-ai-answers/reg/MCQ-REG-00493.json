@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00493.mcq-concept.v1",
+      "id": "MCQ-REG-00493.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who loses the standard deduction, and what goes with it.\n\nAfter AGI, a taxpayer normally subtracts the **larger** of the standard deduction or itemized deductions, plus any deductions allowed with or without itemizing. Some taxpayers do not get the choice: an MFS filer whose spouse itemizes cannot use the standard deduction, and neither can a nonresident alien or a taxpayer filing a short-year return because of a change in accounting period. A married couple filing separately therefore cannot split the two methods, one spouse itemizing and the other taking the standard deduction.\n\n| Deduction | Available to Ray? | Why |\n|---|---|---|\n| Basic standard deduction ($16,100 MFS) | No | His wife itemizes |\n| Additional standard deduction for age ($1,650) | No | It is part of the standard deduction |\n| Senior deduction ($6,000) | No | Married taxpayers must file jointly |\n| Itemized deductions | Yes | $5,000 |\n\nThe senior deduction is the one candidates expect to survive, because it is allowed whether or not the taxpayer itemizes. That is true, but it has its own filing rule: a married taxpayer must file jointly, so Ray's separate return rules it out. His total deductions from AGI are $5,000. See [Standard Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#standard-deduction).",
+      "text": "Normally a taxpayer subtracts the larger of the standard or itemized deductions. But a married person filing separately whose spouse itemizes cannot use the standard deduction. Neither can nonresident aliens or filers with a short year from an accounting period change.\n\nSo Ray gets no $16,100 basic amount or $1,650 age amount. The $6,000 senior deduction needs a joint return. Only his $5,000 of itemized deductions count. See [Standard Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#standard-deduction).",
       "followups": [
         "Which other 2025-2028 deductions require a joint return?",
         "Can a dependent claim the full standard deduction?",
         "Would being blind as well give Ray anything more?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00493.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00493.mcq-explain-choices": 1,
-    "MCQ-REG-00493.mcq-concept": 1,
+    "MCQ-REG-00493.mcq-concept": 2,
     "MCQ-REG-00493.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00640.mcq-concept.v1",
+      "id": "MCQ-TCP-00640.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests liability relief as boot, and how cash paid offsets it.\n\nWhen the other party takes over the taxpayer's mortgage, the taxpayer is better off by that amount, just as if it had received cash and paid off the loan. So relief from a liability is boot received. But when the taxpayer also puts value back into the deal, by paying cash or taking on the other party's debt, the two are netted.\n\nThe rules:\n\n- Liabilities the taxpayer is relieved of are boot received.\n- They are offset by liabilities the taxpayer assumes and by cash the taxpayer pays.\n- Only net liability relief counts as boot received.\n- Cash the taxpayer receives is never offset by liabilities it assumes.\n\n| Polar | Amount |\n|---|---:|\n| Mortgage relief (boot received) | $150,000 |\n| Cash paid (boot given) | (40,000) |\n| Net boot received | $110,000 |\n| Realized gain: $590,000 + $150,000 - $40,000 - $400,000 | $300,000 |\n| Recognized gain: the lesser of the two | $110,000 |\n| Deferred gain | $190,000 |\n\nSo Polar recognizes $110,000, and the distribution center's basis stays at $400,000, its FMV less the deferred gain. The chapter's [Example 3: Liability Relief as Boot](/tcp/property-transactions/nontaxable-disposition-of-assets#example-3-liability-relief-as-boot) is the same exchange without the cash.",
+      "text": "Relief from a liability is boot received. When the other party takes over your mortgage, you are better off by that amount, as if you had received cash and paid off the loan.\n\nThe netting rules:\n\n- Liabilities the other party assumes are boot received.\n- Liabilities you assume and cash you pay offset them, so only the net relief counts.\n- Cash you receive is never offset by liabilities you assume.\n\nGain is recognized up to the net boot, but no more than the realized gain. Here Polar's $150,000 of mortgage relief less the $40,000 of cash it pays leaves $110,000 of net boot. That is below the $300,000 realized gain, so $110,000 is recognized. See [Example 3: Liability Relief as Boot](/tcp/property-transactions/nontaxable-disposition-of-assets#example-3-liability-relief-as-boot).",
       "followups": [
         "Why is mortgage relief treated like cash received?",
         "What if Polar had also assumed a mortgage of Dana's?",
         "How does Dana's side of the exchange net out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00640.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00640.mcq-explain-choices": 1,
-    "MCQ-TCP-00640.mcq-concept": 1,
+    "MCQ-TCP-00640.mcq-concept": 2,
     "MCQ-TCP-00640.mcq-steps": 1
   }
 }

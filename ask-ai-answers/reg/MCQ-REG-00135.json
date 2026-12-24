@@ -3,33 +3,33 @@
   "hash": "35086b5883b3",
   "answers": [
     {
-      "id": "MCQ-REG-00135.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00135.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Kodiak may sue on either the original $10,000 debt or the agreement for the van. An agreement to accept a substitute performance is an accord, and an accord only suspends the original obligation until it is carried out. Polar never delivered the van, so Kodiak may choose which to enforce.\n\n**Kodiak may sue on either the original $10,000 debt or the agreement for the van.** This is the answer. The accord suspended Polar's $10,000 debt. The satisfaction, delivering the van by May 1, never happened, so the debt was never discharged. Because Polar breached the accord, Kodiak may sue on the debt or enforce the accord.\n\n**Kodiak may enforce only the agreement for the van, which replaced the original debt.** This treats the agreement as a novation or other substituted contract, which replaces the old obligation at once. Kodiak agreed to accept the van in satisfaction of the debt once it was delivered, not to give up the debt in exchange for Polar's promise. That is an accord.\n\n**Kodiak may recover nothing, because the debt ended when the parties made their agreement.** Making the agreement was only the accord. The debt would have ended on satisfaction, the delivery of the van, and that never occurred.\n\n**Kodiak may recover only $8,000, because it agreed to accept that value for the debt.** Kodiak agreed to accept a van, not $8,000 in cash, and only if Polar delivered it. Once Polar breached, Kodiak is not limited to the van's value; it may sue for the full $10,000.\n\nThe debt being due and undisputed does not undo the accord. Delivering a van instead of cash is a different performance from the one Polar owed, so the accord had consideration.",
+      "text": "The answer is that Kodiak may sue on either the original $10,000 debt or the agreement for the van. An accord, an agreement to accept a substitute, only suspends the debt until it is carried out.\n\n**Kodiak may sue on either the original $10,000 debt or the agreement for the van.** This is the answer. Polar never delivered the van, so the debt was never discharged.\n\n**Kodiak may enforce only the agreement for the van, which replaced the original debt.** That would be a substituted contract. Kodiak agreed to take the van in satisfaction once delivered.\n\n**Kodiak may recover nothing, because the debt ended when the parties made their agreement.** Making the accord did not end the debt. That would take delivery of the van, which never happened.\n\n**Kodiak may recover only $8,000, because it agreed to accept that value for the debt.** Kodiak agreed to accept a van, not $8,000 cash, and only if delivered.",
       "followups": [
         "How is a novation different from an accord?",
         "What if Polar had delivered the van on time?",
         "Why did the van supply consideration for the accord?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00135.mcq-concept.v1",
+      "id": "MCQ-REG-00135.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests accord and satisfaction, one way the parties can discharge a contract by agreement.\n\nThe idea: a creditor sometimes agrees to take something other than what it is owed. The law splits that deal into two steps, and only the second one ends the debt.\n\n- **Accord:** the agreement to accept a substitute performance. It suspends the original obligation.\n- **Satisfaction:** carrying out the substitute performance. It discharges the original obligation.\n\nIf the debtor fails to perform the accord, the creditor may sue on either the original obligation or the accord. A novation or other substituted contract works differently: the new agreement itself replaces the old obligation at once.\n\n| Agreement | Original obligation ends | If the debtor does not perform |\n|---|---|---|\n| Accord | Only on satisfaction | The creditor may sue on the original obligation or the accord |\n| Novation or substituted contract | At once, when made | Only the new agreement is left to enforce |\n\nKodiak agreed to accept Polar's van \"in full satisfaction\" of the $10,000 debt, with delivery by May 1. That is an accord. Polar never delivered, so there was no satisfaction, and the $10,000 debt was never discharged. Kodiak may sue for the $10,000 or enforce the agreement for the van. See [Ways a Contract Is Discharged](/reg/business-law/contracts#ways-a-contract-is-discharged).",
+      "text": "A creditor may agree to take something other than what it is owed. The law splits this into two steps:\n\n- **Accord:** the agreement to accept a substitute performance. It suspends the original obligation.\n- **Satisfaction:** carrying out the substitute performance. It discharges the original obligation.\n\nIf the debtor fails to perform the accord, the creditor may sue on the original obligation or the accord. A novation or substituted contract instead replaces the old obligation at once.\n\nPolar never delivered the van, so there was no satisfaction, and Kodiak keeps both options.\n\nSee [Ways a Contract Is Discharged](/reg/business-law/contracts#ways-a-contract-is-discharged).",
       "followups": [
         "What is mutual rescission?",
         "How does this relate to settling a debt for less?",
         "What if the debt had been honestly disputed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00135.mcq-explain-choices": 1,
-    "MCQ-REG-00135.mcq-concept": 1,
+    "MCQ-REG-00135.mcq-explain-choices": 2,
+    "MCQ-REG-00135.mcq-concept": 2,
     "MCQ-REG-00135.mcq-remember": 1
   }
 }

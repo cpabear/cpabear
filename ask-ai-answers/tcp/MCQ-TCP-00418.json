@@ -3,28 +3,28 @@
   "hash": "c80ed6445ebc",
   "answers": [
     {
-      "id": "MCQ-TCP-00418.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00418.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3,000; $10,000. Income does not restore debt basis unless it exceeds all of the year's decreases. Grizzly's $12,000 of income is less than the $15,000 distribution, so there is no net increase, and debt basis stays where it was.\n\n**$0; $7,000.** This lets the part of the distribution that exceeds stock basis reduce debt basis: $15,000 - $12,000 = $3,000 out of debt basis, from $10,000 to $7,000. Distributions reduce only stock basis, and any excess over stock basis is capital gain.\n\n**$3,000; $10,000.** This is the answer. The net increase is $12,000 - $15,000, less than zero, so nothing restores debt basis. The $12,000 of income increases stock basis from zero to $12,000, the $15,000 distribution reduces it to zero, and $15,000 - $12,000 = $3,000 is capital gain. Debt basis stays at $10,000.\n\n**$15,000; $10,000.** This tests the distribution against the zero stock basis at the start of the year, so the whole $15,000 is gain. The year's income increases stock basis before distributions reduce it.\n\n**$15,000; $22,000.** This restores debt basis with all $12,000 of income, $10,000 + $12,000 = $22,000, leaving no stock basis for the distribution. Only a net increase, income in excess of the year's distributions and other decreases, restores debt basis.\n\nDebt basis is still $10,000 on a $25,000 note, so until a later net increase restores it, ($25,000 - $10,000) / $25,000 = 60% of every dollar Grizzly repays on the note will be gain.",
+      "text": "The answer is $3,000; $10,000. Debt basis is restored only if income exceeds the year's decreases. Here $12,000 of income is less than the $15,000 distribution.\n\n**$0; $7,000.** This lets the excess distribution reduce debt basis. Distributions never do; the excess is gain.\n\n**$3,000; $10,000.** This is the answer. The $12,000 of income goes to stock basis, the distribution uses it, and $15,000 - $12,000 = $3,000 is capital gain. Debt basis stays at $10,000.\n\n**$15,000; $10,000.** This ignores the year's income, which raises stock basis before the distribution.\n\n**$15,000; $22,000.** This adds all $12,000 of income to debt basis. Only a net increase does that, and there is none.",
       "followups": [
         "What if Grizzly had distributed only $5,000?",
         "What if Grizzly repaid $5,000 of the note?",
         "Would the gain be ordinary for an open account advance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00418.mcq-concept.v1",
+      "id": "MCQ-TCP-00418.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between income and a **net increase** when a shareholder has reduced debt basis.\n\nIn plain English, debt basis is rebuilt only by the income a corporation keeps, not by income it pays straight back out. The regulations measure that as the net increase: the amount by which the year's income items exceed all of the year's decreases, including distributions, nondeductible expenses, losses, and losses carried in from earlier years. A net increase restores debt basis first, up to the note's face. If there is no net increase, all of the income goes to stock basis, where it shelters the distribution.\n\n| Sam's 2026 | Stock basis | Debt basis |\n|---|---:|---:|\n| Beginning | $0 | $10,000 |\n| Net increase ($12,000 - $15,000, none) | | 0 |\n| Income to stock basis | 12,000 | |\n| Distribution of $15,000 | (12,000) | |\n| Ending | $0 | $10,000 |\n| Gain on the distribution | $3,000 | |\n\nThe other rule at work is that distributions never reduce debt basis. With $12,000 of stock basis and a $15,000 distribution, the $3,000 excess is capital gain, even though Sam has $10,000 of debt basis.\n\nSo Sam recognizes $3,000, and his debt basis stays at $10,000. See [S Corporation Debt Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-debt-basis).",
+      "text": "Debt basis is rebuilt only by a **net increase**: the year's income items minus all its decreases, including distributions, nondeductible expenses, and losses, even losses carried in. A net increase restores debt basis first, up to the note's face.\n\nWith no net increase, all income goes to stock basis, where it shelters the distribution. Distributions never reduce debt basis, so any excess over stock basis is capital gain.\n\nSo Sam has gain even though he has unused debt basis. See [S Corporation Debt Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-debt-basis).",
       "followups": [
         "Why does a distribution block the restoration?",
         "How does a repayment of the note create gain?",
         "What if Sam had a loss carried in?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00418.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00418.mcq-explain-choices": 1,
-    "MCQ-TCP-00418.mcq-concept": 1,
+    "MCQ-TCP-00418.mcq-explain-choices": 2,
+    "MCQ-TCP-00418.mcq-concept": 2,
     "MCQ-TCP-00418.mcq-steps": 1
   }
 }

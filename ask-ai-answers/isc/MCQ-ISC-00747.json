@@ -3,33 +3,33 @@
   "hash": "f97ae6fdc6c4",
   "answers": [
     {
-      "id": "MCQ-ISC-00747.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00747.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to check whether the setting changed during the period. With the change controls over the platform not operating effectively, the single test no longer speaks for the whole year.\n\n**Conclude that it operated effectively, based on the single test.** A test of one works for an automated control only because the control does the same thing every time until someone changes it, and the general IT controls show no one changed it without authorization. Here administrators could change platform settings without approval, and 3 of 25 sampled changes had none. So the test shows only that the setting worked on the day it was tested.\n\n**Report three deviations in the password control.** The 3 unapproved changes are deviations in the change management control and are reported there, under CC8.1. Nothing yet shows that any of them touched the password setting, so there is no evidence of a deviation in the password control itself.\n\n**Check whether the setting changed during the period.** This is the answer. When the general IT controls did not operate effectively, the service auditor needs direct evidence about the rest of the period, such as the platform's log of changes to the password setting, or tests of the control at points spread across the period. If the setting stayed at 14 characters all year, the control is supported despite the weak change controls.\n\n**Classify the password control as a design deficiency.** A setting that rejects passwords shorter than 14 characters is suitably designed for CC6.1. The open question is whether it stayed in place all period, which is a matter of operation, not design.",
+      "text": "The answer is to check whether the setting changed during the period. With weak change controls over the platform, one test no longer speaks for the whole year.\n\n**Conclude that it operated effectively, based on the single test.** A single test suffices only if nobody changed the setting without authorization. Here 3 of 25 platform changes had no approval.\n\n**Report three deviations in the password control.** Those deviations belong to change management (CC8.1). Nothing yet shows any touched the password setting.\n\n**Check whether the setting changed during the period.** This is the answer. The auditor needs direct evidence for the rest of the period, such as the platform's change log or tests spread across it.\n\n**Classify the password control as a design deficiency.** Rejecting short passwords is suitably designed. The open question is whether it stayed in place.",
       "followups": [
         "What if the log shows the setting was lowered for a while?",
         "Which general IT controls support a test of one?",
         "How are the 3 unapproved changes reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00747.mcq-concept.v1",
+      "id": "MCQ-ISC-00747.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a single test of an automated control can speak for a whole period, and what to do when it cannot.\n\nThe idea: a machine does the same thing every time until someone changes it. So if the service auditor knows the setting works today, and knows no one could have changed it without proper approval, it knows the setting worked all year. Take away the second part, and today's test says nothing about yesterday.\n\nThe rule: an automated control is tested once for each condition it is meant to handle, often called a test of one. That single test speaks for the whole period only if the general IT controls around it operated effectively all period: changes to its settings or code were authorized, tested, and approved (CC8.1), and only authorized people could make them (the logical access criteria in CC6). When those general controls did not operate effectively, the service auditor needs direct evidence about the rest of the period, such as the system's record of changes to the setting, or tests at points spread across the period. Deviations in the general controls are reported under those controls, not as deviations in the automated control.\n\nApplied to Polar:\n\n| Evidence | What it shows |\n|---|---|\n| Inspected setting; a 13-character password rejected | The control works as designed today |\n| 3 of 25 platform changes made without approval | Changes to the platform were not reliably controlled, so today's test cannot cover the year |\n\nSo the service auditor checks whether the password setting changed during the period, using the platform's change log or tests across the period. See [Testing Automated Controls](/isc/soc-engagements/evaluating-soc-2-controls#testing-automated-controls).",
+      "text": "A system does the same thing every time until someone changes it. So one test, often called a test of one, speaks for the whole period only if general IT controls were effective all period: changes were authorized, tested, and approved (CC8.1), and only authorized people could make them (CC6).\n\nIf they were not, the service auditor needs direct evidence about the rest of the period. Failures in the general controls are reported there, not against the automated control.\n\nPolar's unapproved changes mean the auditor must check the password setting across the year.\n\nSee [Testing Automated Controls](/isc/soc-engagements/evaluating-soc-2-controls#testing-automated-controls).",
       "followups": [
         "What counts as a \"condition\" in a test of one?",
         "Is the control supported if the log shows no change?",
         "Why aren't change deviations reported under CC6.1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00747.mcq-explain-choices": 1,
-    "MCQ-ISC-00747.mcq-concept": 1,
+    "MCQ-ISC-00747.mcq-explain-choices": 2,
+    "MCQ-ISC-00747.mcq-concept": 2,
     "MCQ-ISC-00747.mcq-remember": 1
   }
 }

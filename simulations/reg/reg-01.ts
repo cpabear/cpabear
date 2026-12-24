@@ -802,7 +802,7 @@ export const simulations: TbsQuestion[] = [
           cell("2. City of Dallas payment, $1,150,000 excluded from income"),
           support(
             "Neither substantial authority nor a reasonable basis",
-            "Since the 2017 amendment, the Code says that a contribution by a governmental entity is not a contribution to capital, so the payment is income. The 1990s Tax Court decisions applied the earlier law, and an authority stops counting to the extent a body with the power to do so, here Congress, has overruled or modified it. The journal article and counsel's opinion letter are not authority, so nothing supports the position, and a position that is merely arguable has no reasonable basis.",
+            "Since the 2017 amendment, the Code says that a contribution by a governmental entity is not a contribution to capital, so the payment is income. The 1990s Tax Court decisions applied the earlier law, which Congress has changed, so they no longer count as authority on this point. The journal article and counsel's opinion letter are not authority either. Nothing supports the position, and one that is merely arguable has no reasonable basis.",
           ),
           disclosure(
             "Disclosure will not help",

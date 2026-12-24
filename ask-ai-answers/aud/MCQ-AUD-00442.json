@@ -3,33 +3,33 @@
   "hash": "f21018a2cdd2",
   "answers": [
     {
-      "id": "MCQ-AUD-00442.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00442.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is whether the service organization reported any fraud affecting Kodiak. Besides evaluating the SOC report, the user auditor asks user entity management whether the service organization has reported to it, or management is otherwise aware of, any fraud, noncompliance with laws and regulations, or uncorrected misstatements affecting the user entity's financial statements.\n\n**Whether the service auditor is independent of Kodiak.** This is wrong on two counts. The independence that matters is the service auditor's independence from the service organization, and the user auditor evaluates that itself, as part of evaluating the service auditor and the report. It is not a question for Kodiak's management.\n\n**Whether the service organization reported any fraud affecting Kodiak.** This is the answer. Matters at the service organization, such as a fraud, can affect Kodiak's financial statements even when the SOC report is clean, and Kodiak's management may know of them from the service organization or otherwise. The auditor asks, then evaluates how any such matters affect the audit.\n\n**Whether Kodiak's management prepared the system description.** Service organization management, not Kodiak's, prepares the description of the system, so there is nothing to ask.\n\n**Whether Kodiak's management has tested the service organization's controls.** User entity management monitors the service organization and performs the complementary user entity controls. It is not expected to test the service organization's controls; that is the service auditor's work.\n\nThe required inquiry covers three matters: fraud, noncompliance with laws and regulations, and uncorrected misstatements. Only fraud appears among the choices.",
+      "text": "The answer is whether the service organization reported any fraud affecting Kodiak. The user auditor asks management whether it knows of fraud, noncompliance with laws and regulations, or uncorrected misstatements at the service organization that affect Kodiak.\n\n**Whether the service auditor is independent of Kodiak.** The independence that matters is from the service organization, and the user auditor evaluates that itself.\n\n**Whether the service organization reported any fraud affecting Kodiak.** This is the answer. A fraud there can affect Kodiak's statements even when the SOC report is clean, and management may know of it.\n\n**Whether Kodiak's management prepared the system description.** The service organization's management prepares it, so there is nothing to ask.\n\n**Whether Kodiak's management has tested the service organization's controls.** Testing those controls is the service auditor's work. Kodiak monitors the service organization and performs its own complementary controls.",
       "followups": [
         "Why ask Kodiak's management if the SOC report is clean?",
         "What does the auditor do if management reports a fraud?",
         "Who evaluates the service auditor's competence and independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00442.mcq-concept.v1",
+      "id": "MCQ-AUD-00442.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests an inquiry the user auditor makes of user entity management when the entity uses a service organization.\n\nThe idea: a SOC report covers the service organization's description and controls. A clean report does not rule out a problem that touched one customer's transactions: a fraud at the service organization, a violation of law in its processing, or an error it never corrected. The service organization may have reported such a matter to its customer, so the user auditor asks the customer.\n\nThe rule: the user auditor asks user entity management whether the service organization has reported to it, or management is otherwise aware of, any\n\n- fraud,\n- noncompliance with laws and regulations, or\n- uncorrected misstatements\n\naffecting the user entity's financial statements, and evaluates how any such matters affect the audit.\n\nThe other choices mix up the roles:\n\n| Matter | Whose job |\n|---|---|\n| Judging the service auditor's competence and independence from the service organization | The user auditor's own evaluation |\n| Preparing the system description | Service organization management |\n| Testing the service organization's controls | The service auditor |\n| Monitoring the service organization and performing complementary user entity controls | User entity management |\n\nSo Kodiak's auditor must ask Kodiak's management whether the service organization reported any fraud affecting Kodiak. See [Using a SOC 1 Report](/aud/internal-control/soc-reports#using-a-soc-1-report).",
+      "text": "A SOC report covers the service organization's system and controls. A clean report does not rule out a problem that touched one customer's transactions. So the user auditor asks user entity management whether the service organization has reported, or management otherwise knows of, any:\n\n- fraud,\n- noncompliance with laws and regulations, or\n- uncorrected misstatements\n\naffecting the user entity's financial statements, and evaluates the effect on the audit.\n\nThe other choices are other jobs: the user auditor evaluates the service auditor itself, and the service auditor tests the controls. So Kodiak's management is asked about fraud. See [Using a SOC 1 Report](/aud/internal-control/soc-reports#using-a-soc-1-report).",
       "followups": [
         "How would an uncorrected misstatement at the service organization matter?",
         "What are Kodiak's complementary user entity controls for?",
         "Does a clean SOC report end the user auditor's work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00442.mcq-explain-choices": 1,
-    "MCQ-AUD-00442.mcq-concept": 1,
+    "MCQ-AUD-00442.mcq-explain-choices": 2,
+    "MCQ-AUD-00442.mcq-concept": 2,
     "MCQ-AUD-00442.mcq-remember": 1
   }
 }

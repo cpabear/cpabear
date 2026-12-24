@@ -3,33 +3,33 @@
   "hash": "47dc60ab08cb",
   "answers": [
     {
-      "id": "MCQ-AUD-00857.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00857.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to perform procedures to resolve the inconsistency with the email. When a written representation conflicts with other evidence, the auditor investigates before deciding what the conflict means.\n\n**Accept the representation, because management knows its sales terms.** A representation that contradicts other evidence is a problem to investigate, not a tiebreaker in management's favor. Written representations are necessary but not sufficient, and they never override what other evidence shows.\n\n**Add an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph points readers to a matter that is properly presented and disclosed in the statements. Whether revenue on the December shipment is properly recorded is the open question, so the paragraph would settle nothing.\n\n**Disclaim an opinion, because the representation is unreliable.** This skips ahead. An effect on the opinion may follow later, if the matter cannot be resolved and the auditor's reassessment of management calls for it, but the first step is to try to resolve the inconsistency.\n\n**Perform procedures to resolve the inconsistency.** This is the answer. The auditor might confirm the return terms directly with the customer and ask the sales director and the CFO about the email. If the matter stays unresolved, the auditor reconsiders its assessment of management's competence and integrity, the reliability of the other representations and evidence, and the possible effect on the opinion.\n\nThe 4% of revenue bears on whether revenue is misstated, not on what the auditor does first.",
+      "text": "The answer is to perform procedures to resolve the inconsistency with the email. When a representation conflicts with other evidence, the auditor investigates first.\n\n**Accept the representation, because management knows its sales terms.** A representation never overrides contradicting evidence. It is necessary but not sufficient.\n\n**Add an emphasis-of-matter paragraph.** That paragraph points readers to a matter properly presented and disclosed. Whether this revenue is properly recorded is still open.\n\n**Disclaim an opinion, because the representation is unreliable.** This skips ahead. The opinion may be affected later if the matter cannot be resolved, but the auditor first tries to resolve it.\n\n**Perform procedures to resolve the inconsistency.** This is the answer. The auditor might confirm the return terms with the customer and ask the sales director and CFO about the email. If the matter stays unresolved, it reconsiders management's competence and integrity, the reliability of other representations and evidence, and the effect on the opinion.",
       "followups": [
         "What if the customer confirms the 180-day return right?",
         "How could the conflict affect other representations?",
         "When would the auditor end up disclaiming an opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00857.mcq-concept.v1",
+      "id": "MCQ-AUD-00857.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor does when a written representation conflicts with other evidence.\n\nWritten representations are necessary but not sufficient evidence. They support what the auditor finds; they do not outrank it. So when a representation and other evidence disagree, the auditor does not pick a winner. It works through a sequence:\n\n1. **Resolve.** Perform procedures to resolve the matter.\n2. **Reconsider.** If it remains unresolved, reconsider the assessment of management's competence, integrity, and ethical values, and the effect on the reliability of all representations and other evidence.\n3. **Decide the opinion.** Determine the possible effect on the opinion.\n\nThe same steps apply when the auditor has concerns about management's competence, integrity, or ethical values for other reasons.\n\nKodiak's letter says no customer has a right of return beyond 30 days, and the sales director's email grants a major customer 180 days on a large December shipment. That is a direct inconsistency, and it bears on whether Kodiak's revenue is misstated. The first move is step 1: for example, confirming the terms with the customer and asking the sales director and the CFO about the email. Accepting the letter, adding a paragraph, or disclaiming would each skip that step. See [Doubts About Reliability](/aud/completing-the-audit-and-reporting/written-representations#doubts-about-reliability).",
+      "text": "Written representations are necessary but not sufficient evidence. They support other evidence and do not outrank it. When the two disagree, the auditor follows a sequence:\n\n1. **Resolve** the matter by performing procedures.\n2. **Reconsider**, if it stays unresolved, management's competence, integrity, and ethical values, and the reliability of all representations and evidence.\n3. **Determine** the possible effect on the opinion.\n\nThe email granting a 180-day return right contradicts the letter's 30-day statement, so Kodiak's auditor starts at step 1, for example by confirming the terms with the customer. See [Doubts About Reliability](/aud/completing-the-audit-and-reporting/written-representations#doubts-about-reliability).",
       "followups": [
         "Why can't the auditor simply accept management's word?",
         "What representation about side agreements might the auditor request?",
         "Can an unresolved conflict make every representation unreliable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00857.mcq-explain-choices": 1,
-    "MCQ-AUD-00857.mcq-concept": 1,
+    "MCQ-AUD-00857.mcq-explain-choices": 2,
+    "MCQ-AUD-00857.mcq-concept": 2,
     "MCQ-AUD-00857.mcq-remember": 1
   }
 }

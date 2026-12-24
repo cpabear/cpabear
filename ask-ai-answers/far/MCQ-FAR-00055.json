@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00055.mcq-concept.v1",
+      "id": "MCQ-FAR-00055.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which costs go into the income or loss from operations of a discontinued component, and in particular when depreciation stops.\n\nOnce a component is classified as held for sale, the company expects to recover its cost by selling it, not by using it. Depreciation spreads the cost of an asset over its use, so it stops, and the assets are carried at the lower of carrying amount or fair value less costs to sell instead. Before that date, the component was held and used, and depreciation ran as usual.\n\nSo the division's results include depreciation up to the held-for-sale date and none after it:\n\n| Kodiak's software division, Year 2 | Amount |\n|---|---:|\n| Revenues | $1,800,000 |\n| Operating expenses other than depreciation | (1,500,000) |\n| Depreciation, January through June ($240,000 × 6/12) | (120,000) |\n| Pretax income from operations | 180,000 |\n| Income tax expense (25%) | (45,000) |\n| **Income from operations, net of tax** | **$135,000** |\n\nOnly depreciation and amortization stop. Interest and other expenses on the liabilities of the disposal group keep being accrued. Because fair value less costs to sell stayed above the carrying amount, there is no impairment loss. See [Depreciation, Interest, and Overhead](/far/financial-statement-presentation/income-statement#depreciation-interest-and-overhead).",
+      "text": "Depreciation spreads an asset's cost over the time it is used. Once a component is held for sale, the company expects to recover the cost by selling it, so depreciation and amortization stop. The assets are then carried at the lower of carrying amount or fair value less costs to sell.\n\nInterest and other expenses on the disposal group's liabilities are still accrued.\n\nSo Kodiak's Year 2 results include depreciation through June only. There is no impairment loss, because fair value less costs to sell stayed above carrying amount. See [Depreciation, Interest, and Overhead](/far/financial-statement-presentation/income-statement#depreciation-interest-and-overhead).",
       "followups": [
         "Why does depreciation stop when an asset is held for sale?",
         "Which interest is allocated to discontinued operations?",
         "How are the division's results for earlier years shown?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00055.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00055.mcq-explain-choices": 1,
-    "MCQ-FAR-00055.mcq-concept": 1,
+    "MCQ-FAR-00055.mcq-concept": 2,
     "MCQ-FAR-00055.mcq-steps": 1
   }
 }

@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-s-corporations.closing-books-on-termination.card-matters.v1",
+          "id": "tcp-s-corporations.closing-books-on-termination.card-matters.v2",
           "preset": "card-matters",
-          "text": "The choice can move hundreds of thousands of dollars between two very different tax bills. Income in the S part is taxed once, to the shareholders. Income in the C part is taxed at 21% and again when it is paid out. A company that did badly at the start of the year and well at the end can save or lose a great deal on the method alone.\n\nUsing the daily split after a sale of half the stock is simply wrong. The former owners would then pay tax on profits earned for the new owners, or the reverse, and every K-1 for the year would have to be corrected.",
+          "text": "The method can shift large sums between two tax regimes. S-period income is taxed once, but C-period income is taxed at 21% and again when paid out. Splitting by days after a 50% sale is wrong: owners would pay tax on others' profits, and K-1s need fixing.",
           "followups": [
             "How does the 50% test count several small sales?",
             "How do shareholders make the election?",
@@ -139,7 +139,7 @@
       "versions": {
         "tcp-s-corporations.closing-books-on-termination.card-plain": 1,
         "tcp-s-corporations.closing-books-on-termination.card-example": 1,
-        "tcp-s-corporations.closing-books-on-termination.card-matters": 1
+        "tcp-s-corporations.closing-books-on-termination.card-matters": 2
       }
     },
     {
@@ -664,9 +664,9 @@
       "hash": "2cea73c36557",
       "answers": [
         {
-          "id": "tcp-s-corporations.distribution-layers.card-plain.v1",
+          "id": "tcp-s-corporations.distribution-layers.card-plain.v2",
           "preset": "card-plain",
-          "text": "A company that used to be a C corporation has two kinds of money in it. Some was earned as an S corporation, and the owners already paid tax on it, so they can take it out free. That comes first.\n\nSome was earned in the C years, and the owners never paid their part of the tax on it. When a distribution reaches that money, it is a dividend. After that come the owner's original investment, returned tax-free, and then profit on the investment, taxed as capital gain.\n\nA company that was always an S corporation has no old layer, so the question of a dividend never comes up.",
+          "text": "An ex-C corporation holds two kinds of earnings. S-year earnings were already taxed to owners, so they come out free first. Untaxed C-year earnings come out as dividends. Then your investment returns tax-free, and any excess is capital gain. Always-S companies have no dividend layer.",
           "followups": [
             "Can the corporation change the order of the layers?",
             "What adds to AAA during the year?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "tcp-s-corporations.distribution-layers.card-plain": 1,
+        "tcp-s-corporations.distribution-layers.card-plain": 2,
         "tcp-s-corporations.distribution-layers.card-example": 1,
         "tcp-s-corporations.distribution-layers.card-matters": 1
       }

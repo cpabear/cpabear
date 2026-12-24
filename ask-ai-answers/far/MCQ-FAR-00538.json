@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00538.mcq-concept.v1",
+      "id": "MCQ-FAR-00538.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "Shipping and handling raise one question: is the shipping a separate promise to the customer, or part of getting the goods to it? The answer depends on when the customer obtains control:\n\n| Shipping performed | Treatment |\n|---|---|\n| Before the customer obtains control | Fulfillment cost, never a performance obligation |\n| After the customer obtains control | A promised service (a separate obligation), unless the entity elects to treat it as a fulfillment cost |\n\nWhen the election is made, the shipping is part of fulfilling the promise to transfer the goods. All of the price goes with the goods and is recognized when control transfers, and the shipping cost is accrued then if the shipping has not yet happened.\n\nKodiak shipped FOB shipping point on December 30, Year 1, so the customer obtained control that day, and the delivery to its warehouse happened after control passed. Without the election, Kodiak would allocate the $50,000 by standalone selling prices, $48,000 to the goods and $2,000 to delivery, and recognize the $2,000 when the goods arrived in Year 2. With the election, all $50,000 is revenue on December 30, and Kodiak accrues the $1,500 delivery cost in Year 1. See [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations).",
+      "text": "The treatment of shipping depends on when the customer gets control:\n\n| Shipping performed | Treatment |\n|---|---|\n| Before the customer obtains control | Fulfillment cost, never a performance obligation |\n| After the customer obtains control | A promised service (a separate obligation), unless the entity elects to treat it as a fulfillment cost |\n\nWith the election, the whole price is revenue when control transfers. Any shipping cost not yet incurred is accrued then.\n\nKodiak shipped FOB shipping point, so delivery came after control passed. Its election puts all $50,000 in Year 1. See [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations).",
       "followups": [
         "What journal entry accrues the delivery cost?",
         "How does FOB destination change the timing?",
         "Does the election apply to shipping before control transfers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00538.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00538.mcq-explain-choices": 1,
-    "MCQ-FAR-00538.mcq-concept": 1,
+    "MCQ-FAR-00538.mcq-concept": 2,
     "MCQ-FAR-00538.mcq-steps": 1
   }
 }

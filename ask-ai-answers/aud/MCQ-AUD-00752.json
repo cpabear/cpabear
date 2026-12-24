@@ -3,33 +3,33 @@
   "hash": "bc4814ae3e22",
   "answers": [
     {
-      "id": "MCQ-AUD-00752.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00752.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is tracing a sample of employees on the payroll register to the HR files. A ghost employee is on the payroll register but has no human resources record, because HR never authorized the hire. Starting from the people who were paid and looking for that record is the test that can find one.\n\n**Recalculating gross pay, withholdings, and net pay for a sample of employees.** Recalculation tests whether pay was computed correctly. A fictitious employee's pay can be computed perfectly, so this does not test whether the employee exists.\n\n**Tracing a sample of employees in the HR files to the payroll register.** This runs in the wrong direction for this risk. Starting from HR records tests whether authorized employees are paid, a completeness test. A fictitious employee has no HR file, so a sample drawn from HR can never select one.\n\n**Tracing a sample of employees on the payroll register to the HR files.** This is the answer. Starting from the register and looking for an HR hire authorization and an approved pay rate tests whether each payee is a real, authorized employee, a test of existence and occurrence. A ghost employee has no HR record to find.\n\n**Observing a surprise distribution of paychecks to employees.** A surprise distribution, with each employee showing identification, can expose employees who do not exist, but only where employees are paid by check. Polar pays everyone by direct deposit, so there is nothing to distribute.\n\nData analytics over the full payroll file, such as searching for employees who share a bank account or have no withholdings, can complement the test.",
+      "text": "The answer is tracing a sample of employees on the payroll register to the HR files. A ghost employee is paid but has no HR record.\n\n**Recalculating gross pay, withholdings, and net pay for a sample of employees.** This tests the math, not whether the employee exists. A fictitious employee's pay can be computed perfectly.\n\n**Tracing a sample of employees in the HR files to the payroll register.** This starts in the wrong place. A ghost has no HR file, so it can never be selected.\n\n**Tracing a sample of employees on the payroll register to the HR files.** This is the answer. It checks each payee for an HR hire authorization and approved pay rate.\n\n**Observing a surprise distribution of paychecks to employees.** That works only where employees are paid by check. Polar uses direct deposit.",
       "followups": [
         "Which data analytics help find ghost employees?",
         "Why does the clerk's access to add employees matter?",
         "What if a former employee was left on the payroll?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00752.mcq-concept.v1",
+      "id": "MCQ-AUD-00752.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the ghost employee scheme and the direction of testing that detects it.\n\nPayroll is a recurring, high-volume disbursement, so it relies on segregation of duties: human resources authorizes hiring, terminations, pay rates, and deductions; payroll records time and computes pay; the treasurer releases the money. A ghost employee is a fictitious name, or a former employee, left on the payroll so that someone can collect the pay. Polar's clerk can add employees, which breaks the separation between authorizing and recording and creates exactly that risk.\n\nThe test follows from where a ghost shows up and where it does not:\n\n| Record | Does a ghost appear? |\n|---|---|\n| Payroll register | Yes: it is paid |\n| HR files | No: HR never authorized the hire |\n\nSo the auditor starts from the payroll register and traces employees to HR hire authorizations and approved pay rates. Any payee with no HR record is a potential ghost. Tracing in the other direction, from HR to the register, tests whether authorized employees are paid, which is completeness, and cannot select an employee HR never heard of.\n\nThe other classic procedure, a surprise observation of a paycheck distribution, works only where employees are still paid by check. With direct deposit now the norm, data analytics do much of that work, such as finding employees who share a bank account or address, or have no tax withholdings. See [The Payroll Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#the-payroll-cycle).",
+      "text": "Payroll relies on segregation of duties: HR authorizes hiring and pay rates, payroll computes pay, and the treasurer releases money. A clerk who can add employees can create a ghost employee, a fake or former employee left on the payroll to collect the pay.\n\nA ghost appears in the payroll register but not in HR files. So the auditor starts from the register and traces to HR authorizations. Tracing from HR to the register tests completeness. With direct deposit, data analytics can also flag shared bank accounts or addresses, or missing withholdings. See [The Payroll Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#the-payroll-cycle).",
       "followups": [
         "What does each payroll function do in segregation of duties?",
         "Why does tracing HR to the register test completeness?",
         "How do analytical procedures apply to payroll?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00752.mcq-explain-choices": 1,
-    "MCQ-AUD-00752.mcq-concept": 1,
+    "MCQ-AUD-00752.mcq-explain-choices": 2,
+    "MCQ-AUD-00752.mcq-concept": 2,
     "MCQ-AUD-00752.mcq-remember": 1
   }
 }

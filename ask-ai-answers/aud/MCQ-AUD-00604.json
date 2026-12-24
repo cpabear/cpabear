@@ -3,33 +3,33 @@
   "hash": "b3bbab9aa372",
   "answers": [
     {
-      "id": "MCQ-AUD-00604.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00604.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is cash disbursements made in January and February, Year 2. To test completeness, the auditor samples from a population that would contain the omitted items and traces them into the records. A payable Polar failed to record at year-end usually shows up when it is paid, so payments made after year-end are where it surfaces.\n\n**Balances on the year-end accounts payable listing.** Sampling recorded balances and vouching them to support tests whether they exist and are accurate. A liability Polar failed to record is not on the listing, so it can never be selected, however large the sample.\n\n**Vendor invoices in the December purchases journal.** These purchases were already recorded. Vouching them supports the occurrence of recorded purchases, the same direction as testing the listing, and cannot reveal a purchase that was left out.\n\n**Cash disbursements in January and February, Year 2.** This is the answer. Some of those payments settle liabilities that existed at December 31, Year 1. The auditor traces each sampled payment back to the year-end records: a payment for a liability that existed at year-end but is missing from the payables listing is an unrecorded liability.\n\n**Cash disbursements in December, Year 1.** These payments settled liabilities before year-end, so those liabilities were no longer payables at December 31. They come from the wrong period to reveal an unrecorded year-end liability.",
+      "text": "The answer is cash disbursements made in January and February, Year 2. To test completeness, sample from a population that would contain any omitted payables. An unrecorded liability usually shows up when it is paid.\n\n**Balances on the year-end accounts payable listing.** This tests whether recorded balances exist. A liability left off the listing can never be selected.\n\n**Vendor invoices in the December purchases journal.** These purchases are already recorded, so testing them cannot reveal one that was left out.\n\n**Cash disbursements in January and February, Year 2.** This is the answer. The auditor traces each payment back to year-end records. A payment for a year-end debt missing from the listing is an unrecorded liability.\n\n**Cash disbursements in December, Year 1.** These liabilities were paid before year-end, so they were no longer payables at December 31.",
       "followups": [
         "What other populations can reveal unrecorded payables?",
         "How would the auditor test payables for existence?",
         "Why must the population listing be complete?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00604.mcq-concept.v1",
+      "id": "MCQ-AUD-00604.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the direction of a test. A sample can only tell the auditor about the population it was drawn from, so the population has to fit the assertion being tested.\n\n| Assertion | The worry | Sample from | Direction |\n|---|---|---|---|\n| Existence or occurrence | Recorded items that are not real | The recorded items, such as the payables listing | From the records to the support |\n| Completeness | Real items that were left out | A population that would contain the omitted items | From the source into the records |\n\nSampling the recorded payables for completeness is useless, because an omitted liability is not on the list and so can never be picked. The auditor has to start where the missing item would appear. For payables, that is usually the payment: a liability that existed at December 31 and was never recorded still has to be paid, most often in the weeks after year-end. Receiving reports and unmatched vendor invoices are other populations that would hold it.\n\nFor Polar, cash disbursements in January and February, Year 2, include payments of liabilities that existed at December 31, Year 1. Tracing them back to the year-end records can reveal one that was never recorded. The listing and the December purchases journal hold only recorded items, and December payments settled their liabilities before year-end. So the answer is the January and February disbursements. See [Choosing the Population](/aud/audit-sampling/audit-sampling-concepts#choosing-the-population).",
+      "text": "A sample tells the auditor only about the population it came from, so the population must fit what is being tested.\n\n| Assertion | The worry | Sample from | Direction |\n|---|---|---|---|\n| Existence or occurrence | Recorded items that are not real | The recorded items, such as the payables listing | From the records to the support |\n| Completeness | Real items that were left out | A population that would contain the omitted items | From the source into the records |\n\nA liability that was never recorded is not on the payables listing, so it cannot be picked there. But it still has to be paid, usually in the weeks after year-end. Receiving reports and unmatched invoices could also hold it. See [Choosing the Population](/aud/audit-sampling/audit-sampling-concepts#choosing-the-population).",
       "followups": [
         "What is the difference between vouching and tracing?",
         "How would completeness of sales be tested?",
         "What sampling unit fits a test of disbursements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00604.mcq-explain-choices": 1,
-    "MCQ-AUD-00604.mcq-concept": 1,
+    "MCQ-AUD-00604.mcq-explain-choices": 2,
+    "MCQ-AUD-00604.mcq-concept": 2,
     "MCQ-AUD-00604.mcq-remember": 1
   }
 }

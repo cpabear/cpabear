@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00015",
+  "hash": "e9c7b7c14322",
+  "answers": [
+    {
+      "id": "TBS-ISC-00015.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Reading a process model means checking where each activity gets its data, who performs it, and where its output goes.\n\n- **Controls.** A credit should match evidence that goods came back. A working approval or sequence check can stay as it is.\n- **Duties.** One person should not both record and handle cash.\n- **Waste.** Look for data keyed twice, documents nobody uses, and arrows that loop back for rework.\n- **Capacity.** The slowest step, the bottleneck, limits the whole process.\n- **Cycle time efficiency.** This is touch time, the hands-on work, divided by total elapsed time.\n\nFerncliff's model and metrics show each of these for customer returns. See [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements).",
+      "followups": [
+        "What is a rework loop?",
+        "How do you find a bottleneck?",
+        "Why separate recording from custody of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00015.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Receiving report (first table, B2).** In the Process Model, nothing flows out of the warehouse file, and ERP already holds the quantities. It is a Document that no one uses.\n2. **Returns Log (B3).** The coordinator rekeys ERP data into a spreadsheet: Duplicate entry of data already in the system.\n3. **Credit memo (B4).** It uses requested quantities, not those received, so it shows a Missing control.\n4. **Large-memo approval (B5).** ERP enforces the credit manager's approval, so it is a Control point that needs no change.\n5. **Rejected memos (B6).** The flow back to customer service is a Rework loop.\n6. **Receivables clerk (B7).** The clerk posts credits and also handles customer checks: a Segregation of duties conflict.\n7. **RA gap list (B8).** A weekly sequence check with each gap investigated is a Control point that needs no change.\n8. **Capacity (second table, B2).** From Process Metrics, only 20% of memos reach the credit manager, so 12 a day supports 12 ÷ 0.20 = 60 returns. Customer service handles the fewest, so the limit is 45.\n9. **Efficiency (B3).** Touch time from S2 to S7, without S6, is 15 + 2 + 3 + 8 + 2 = 30 minutes. Cycle time is 5 × 8 × 60 = 2,400 minutes, so 30 ÷ 2,400 = 1.25%.",
+      "followups": [
+        "How could credit memos be matched to goods received?",
+        "Why doesn't the credit manager limit the whole process?",
+        "What would raise the cycle time efficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00015.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Process Model.** This drives the first table. For each element, check its lane, where its data comes from, and whether anything flows out of it. Compare S5's source of quantities with what S2 records. Note what each person does across S7 and S8.\n\n**Process Metrics.** Use it for the second table. Compare capacities in returns per day, remembering that only some memos reach S6 and that rework is already allowed for. For efficiency, take touch times for the steps a small memo passes through, and the cycle time with its 8-hour day.\n\n**Email from Controller.** The over-credited chairs point to what to test about S5. You can skip the 12% growth, the peak-time complaint, and the unchanged returns policy.",
+      "followups": [
+        "How is cycle time efficiency defined?",
+        "What makes a sequence check useful?",
+        "What is a BPMN swimlane?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00015.tbs-concept": 1,
+    "TBS-ISC-00015.tbs-steps": 1,
+    "TBS-ISC-00015.tbs-exhibits": 1
+  }
+}

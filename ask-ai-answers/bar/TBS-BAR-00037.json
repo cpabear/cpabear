@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00037",
+  "hash": "3d7e4b6f3ec0",
+  "answers": [
+    {
+      "id": "TBS-BAR-00037.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A defined contribution plan owes each participant only the account balance. Its statements show the assets available for those balances and how they changed.\n\n- **Stable value contracts.** A fully benefit-responsive investment contract is measured at contract value, not fair value.\n- **Participant loans.** They are notes receivable at unpaid principal plus accrued interest, not investments.\n- **Forfeitures.** When they reduce the match, only the employer's own payment counts as a contribution.\n- **Disclosures.** Plan notes cover the plan's terms and investments, not defined benefit measures or the sponsor's accounting.\n\nRidgecrest's records include several figures the plan should not use. See [Defined Contribution Plan Example](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example).",
+      "followups": [
+        "Why is contract value used for stable value contracts?",
+        "How are defaulted participant loans reported?",
+        "Which disclosures apply only to defined benefit plans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00037.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Investment contract (first table, B2).** Report the Statement of Holdings contract value, $2,000,000, not the $2,060,000 fair value.\n2. **Participant loans (B3).** Start with the opening loans, add new loans, and remove repayments and defaults: $520,000 + $260,000 - $190,000 - $35,000 = $555,000.\n3. **Net assets (B4).** Add mutual funds, stock fund, contract, loans, both receivables, and cash, then subtract the $15,000 accrued expenses. The result is $22,268,000.\n4. **Employer contributions (B5).** Forfeitures reduce what Ridgecrest pays in: $1,300,000 - $60,000 = $1,240,000, including the true-up.\n5. **Benefits paid (B6).** Add cash distributions and defaulted loans: $2,050,000 + $35,000 = $2,085,000. Forfeitures stay in the plan.\n6. **Vesting and forfeitures (second table, B2).** Include this, because forfeitures affect what participants and the sponsor receive and pay.\n7. **Accumulated benefits (B3).** Omit it as required only for defined benefit plans, since participants are owed just their balances.\n8. **5% investments (B4).** Omit it, because U.S. GAAP no longer requires this disclosure.\n9. **Sponsor's expense (B5).** Omit it, because it belongs in Ridgecrest's own statements.\n10. **Fair value levels (B6).** Include this, because plan investments at fair value need fair value disclosures.",
+      "followups": [
+        "How do I check net assets with the changes?",
+        "What happens to unused forfeitures?",
+        "Why aren't forfeitures a benefit paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00037.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Plan Document Excerpt.** The forfeiture rule affects employer contributions and benefits paid. The loan default rule affects the notes receivable and benefits paid. The vesting terms and the stable value contract bear on the notes and the investment amount.\n\n**Recordkeeper's Activity Report.** Take the loan activity, contribution, forfeiture, and distribution lines for the first table. Decide which lines count as employer contributions and as benefits paid. The other additions and expenses help you check ending net assets.\n\n**Statement of Holdings.** These year-end balances build net assets. Decide which measure applies to the investment contract and to participant loans. Note that accrued expenses are a liability.",
+      "followups": [
+        "How are participant loans measured?",
+        "What makes an investment contract fully benefit-responsive?",
+        "How are forfeitures used in a plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00037.tbs-concept": 1,
+    "TBS-BAR-00037.tbs-steps": 1,
+    "TBS-BAR-00037.tbs-exhibits": 1
+  }
+}

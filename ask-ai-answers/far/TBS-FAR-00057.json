@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00057",
+  "hash": "a5985a4ca23c",
+  "answers": [
+    {
+      "id": "TBS-FAR-00057.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Revenue follows what the customer gets and when, so licenses, warranties, and contract changes each have their own test.\n\n- **Licenses.** Functional intellectual property, like standalone software, is recognized at a point in time. Symbolic property, like a brand, is recognized over time.\n- **Royalties.** A sales-based royalty on a license waits for the licensee's sales and satisfaction of the obligation.\n- **Warranties.** An assurance warranty accrues a cost. A service warranty is a separate performance obligation.\n- **Modifications.** Added distinct services at standalone price form a separate contract. Otherwise, whether the remaining goods are distinct decides prospective or catch-up treatment.\n\nCorbett's contracts each need one of these tests. See [Licenses of Intellectual Property](/far/special-topics-and-transactions/revenue-recognition#licenses-of-intellectual-property).",
+      "followups": [
+        "What makes intellectual property functional?",
+        "How is a service warranty told from an assurance warranty?",
+        "When is a modification a separate contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00057.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **FieldSense (B2, B3).** From the License Agreements, the software works alone and gets no updates. Recognize At a point in time, when the customer can first use and benefit from the license: $360,000 in Year 2.\n2. **GreenRow timing (B4, B5).** The brand depends on Corbett's ongoing support, so the fixed fee is Over time, evenly over the license period. The royalty follows As the licensee's sales occur.\n3. **GreenRow revenue (B6).** Take a fifth of the fee, $50,000, plus 3% × $1,400,000 = $42,000. The total is $92,000, including fourth-quarter sales reported later.\n4. **Warranties (second table, B2, B3).** The standard warranty only assures quality, so choose Assurance-type: accrue the expected cost of repairs when the controllers are sold. ProCare is sold separately and covers any damage, so it is Service-type, recognized over the coverage period.\n5. **Warranty amounts (B4, B5).** The liability is 600 × $40 = $24,000 less $3,100 paid, or $20,900. ProCare's 200 × $450 = $90,000 is earned over 36 months, three in Year 2: $7,500.\n6. **Weller (third table, B2, C2).** The added orchard is distinct and priced at standalone selling price, so it is As a separate contract. Revenue is $180,000 + $54,000 = $234,000.\n7. **Ashby (B3, C3).** The added months are distinct but discounted, so end the old contract and start a new one, prospectively. The remaining $264,000 over 30 months is $8,800, giving $60,000 + $52,800 = $112,800.\n8. **Delacroix (B4, C4).** The pump station is not distinct, so use a cumulative catch-up on the existing contract. Progress is $544,000 ÷ $680,000 = 80%, so cumulative revenue is $720,000. Year 1 took $320,000, leaving $400,000.",
+      "followups": [
+        "Why is Ashby's extension not a separate contract?",
+        "When would the royalty be recognized after Year 2?",
+        "How is Delacroix's Year 1 revenue computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00057.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**License Agreements.** Use this for the first table. For each license, ask what the customer receives, and whether Corbett's later activities change its value. For the royalty, check when sales happened, as against when they were reported.\n\n**Controller Sales and Warranties.** This is for the second table. For each warranty, note whether it is sold separately and what it covers. Then use units, prices, expected repair cost, repairs paid, sale date, and coverage period.\n\n**Contract Modifications.** Use this for the third table. For each customer, check whether the added work is distinct and priced at standalone selling price. Then use the dates, prices, and costs incurred.",
+      "followups": [
+        "What is a performance obligation?",
+        "What is a standalone selling price?",
+        "How does cost-based progress measure revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00057.tbs-concept": 1,
+    "TBS-FAR-00057.tbs-steps": 1,
+    "TBS-FAR-00057.tbs-exhibits": 1
+  }
+}

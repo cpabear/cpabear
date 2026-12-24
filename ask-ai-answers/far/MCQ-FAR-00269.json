@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00269.mcq-concept.v1",
+      "id": "MCQ-FAR-00269.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests transfers of debt securities between categories.\n\nClassification is set when a bond is bought, but intent can change. When it does, the security moves to its new category at its **fair value** on the transfer date, and the unrealized holding gain or loss at that moment goes where the new category would have put it:\n\n| Transfer | Unrealized gain or loss at the transfer date |\n|---|---|\n| Into trading (from AFS or HTM) | Net income at once, including any amount held in AOCI |\n| Out of trading | Already in net income, so not reversed |\n| HTM to AFS | OCI |\n| AFS to HTM | Stays in AOCI and is amortized over the remaining life as a yield adjustment |\n\nBear's bonds go from held-to-maturity to available-for-sale. AFS securities send unrealized gains to OCI, so the gain at the transfer date does too. It is measured from amortized cost, the bonds' carrying amount and the basis for their interest income: $435,000 - $420,000 = $15,000. Net income is unaffected.\n\nThe chapter also warns that moving bonds out of held-to-maturity is a serious matter: outside narrow exceptions, it calls into question the intent to hold the rest of the HTM portfolio and can taint it.\n\nThat is why the answer is $0; $15,000. See [Transfers Between Categories](/far/assets/investments#transfers-between-categories).",
+      "text": "A security moves to its new category at **fair value** on the transfer date:\n\n| Transfer | Unrealized gain or loss at the transfer date |\n|---|---|\n| Into trading (from AFS or HTM) | Net income at once, including any amount held in AOCI |\n| Out of trading | Already in net income, so not reversed |\n| HTM to AFS | OCI |\n| AFS to HTM | Stays in AOCI and is amortized over the remaining life as a yield adjustment |\n\nSo the gain is $435,000 - $420,000 = $15,000, in OCI. Leaving held-to-maturity can also taint the rest of that portfolio, outside narrow exceptions. See [Transfers Between Categories](/far/assets/investments#transfers-between-categories).",
       "followups": [
         "How is a transfer from AFS to held-to-maturity handled?",
         "Why is a transfer recorded at fair value?",
         "When can held-to-maturity bonds be sold without tainting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00269.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00269.mcq-explain-choices": 1,
-    "MCQ-FAR-00269.mcq-concept": 1,
+    "MCQ-FAR-00269.mcq-concept": 2,
     "MCQ-FAR-00269.mcq-steps": 1
   }
 }

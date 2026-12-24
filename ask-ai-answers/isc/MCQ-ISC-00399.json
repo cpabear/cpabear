@@ -3,33 +3,33 @@
   "hash": "173f5cce8544",
   "answers": [
     {
-      "id": "MCQ-ISC-00399.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00399.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Contingency Planning (CP). Backing up the billing system's data, arranging an alternate site where it can run, and testing the plan for restoring operations all serve one purpose: keeping the system running or getting it back after a disruption.\n\n**Contingency Planning (CP).** This is the answer. SP 800-53 names each family for the job its controls do, and contingency planning is the job of preparing for any disruption, from a failed server to the loss of a whole data center. System backups, alternate processing sites, and testing the contingency plan are all controls in this family.\n\n**Incident Response (IR).** Incident response covers handling security incidents, such as the malware alerts Kodiak's security team already handles. The stem mentions those alerts to make this family tempting. But a data center can become unavailable without any attack, from a fire or a power failure, and planning for that is contingency planning.\n\n**Media Protection (MP).** Backups are stored on media, which is the link that makes this choice look plausible. But Media Protection covers access to, marking, storage, transport, and sanitization of media such as drives and tapes. Making the backups, arranging an alternate site, and testing the recovery plan are contingency planning.\n\n**System and Information Integrity (SI).** This family covers controls such as fixing flaws, protecting against malicious code, and monitoring systems, which keep systems and data correct. It does not cover recovering from a disruption.",
+      "text": "The answer is Contingency Planning (CP). Backups, an alternate site, and recovery testing all keep the system running or bring it back after a disruption.\n\n**Contingency Planning (CP).** This is the answer. It prepares for any disruption, from a failed server to the loss of a data center.\n\n**Incident Response (IR).** This handles security incidents, such as the malware alerts. A data center can fail without any attack, such as from a fire or power loss, and planning for that is contingency planning.\n\n**Media Protection (MP).** Backups sit on media, but this family covers access, marking, storage, transport, and sanitization of media, not recovery.\n\n**System and Information Integrity (SI).** This covers fixing flaws, blocking malicious code, and monitoring, not recovering from a disruption.",
       "followups": [
         "How does contingency planning differ from incident response?",
         "Which family covers sanitizing old backup tapes?",
         "Which CIS Control covers backups and recovery?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00399.mcq-concept.v1",
+      "id": "MCQ-ISC-00399.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the 20 control families of NIST SP 800-53, Revision 5, and in particular the difference between preparing for a disruption and handling a security incident.\n\nThe idea: SP 800-53 groups its controls into families named for the job the controls do. When a question describes several controls, find the common purpose, and the purpose names the family.\n\nThe four families in the choices do different jobs:\n\n| Family | Its job |\n|---|---|\n| **Contingency Planning (CP)** | Keep a system running, or restore it, after any disruption |\n| Incident Response (IR) | Handle security incidents, such as malware |\n| Media Protection (MP) | Protect media such as drives and tapes: access, marking, storage, transport, sanitization |\n| System and Information Integrity (SI) | Keep systems and data correct: fix flaws, protect against malicious code, monitor |\n\nKodiak wants three things for its billing system: backups of its data, an alternate site where it can run if the data center is unavailable, and testing of the plan for restoring operations. None of them is about a particular attack. All three prepare for the system being unavailable, whatever the cause, and get it back. That common purpose is contingency planning.\n\nThe malware alerts belong to Incident Response, which Kodiak already handles separately, so they do not change where these controls are found. See [How the Catalog Is Organized](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-catalog-is-organized).",
+      "text": "SP 800-53 groups controls into families named for the job they do.\n\n| Family | Its job |\n|---|---|\n| **Contingency Planning (CP)** | Keep or restore a system after any disruption |\n| Incident Response (IR) | Handle security incidents |\n| Media Protection (MP) | Protect drives and tapes |\n| System and Information Integrity (SI) | Fix flaws, block malicious code, monitor |\n\nKodiak's backups, alternate site, and plan testing all prepare for unavailability, whatever the cause. That is contingency planning. See [How the Catalog Is Organized](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-catalog-is-organized).",
       "followups": [
         "What are the parts of each SP 800-53 control?",
         "What does the Media Protection family cover?",
         "Could a backup control be a common control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00399.mcq-explain-choices": 1,
-    "MCQ-ISC-00399.mcq-concept": 1,
+    "MCQ-ISC-00399.mcq-explain-choices": 2,
+    "MCQ-ISC-00399.mcq-concept": 2,
     "MCQ-ISC-00399.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00963.mcq-concept.v2",
+      "id": "MCQ-TCP-00963.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the SRLY limit for an NOL from before 2018, when the 80% limit did not exist.\n\nThe idea: the SRLY rule ties a new member's old losses to the income that member earns inside the group. How much of that income the loss can offset depends on the loss's own rules. Post-2017 losses can offset only 80% of income; pre-2018 losses can offset all of it.\n\nThe rule: the SRLY rule applies to a loss from a year when the member was not part of the group, and the group may deduct it only to the extent of the member's cumulative contribution to CTI. For a loss arising after 2017, the 80% limit applies to that contribution too. NOLs from tax years beginning before 2018 follow the old rules: a 2-year carryback, a 20-year carryforward, and no 80% limit. Section 382 would replace the SRLY rule only if Honey Supply had joined within six months of an ownership change.\n\nApplied here: Bear Co.'s stake rose only 10 points, so there was no ownership change, and the SRLY rule applies. Honey Supply's contribution to CTI is $120,000, and its 2016 NOL can offset all of it. The group deducts $120,000, CTI is $780,000, and $180,000 carries forward.\n\nSee [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
+      "text": "The SRLY rule limits a new member's old loss to that member's cumulative contribution to CTI. How much of that income the loss can offset depends on when the loss arose.\n\nA post-2017 loss can offset only 80% of the contribution. An NOL from a tax year beginning before 2018 has no 80% limit and has a 20-year carryforward. Section 382 would replace the SRLY rule only if the member joined within six months of an ownership change.\n\nSo Honey Supply's 2016 NOL offsets all of its $120,000 contribution. CTI is $780,000, and $180,000 carries forward.\n\nSee [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
       "followups": [
         "Does the group's own 80% limit apply here?",
         "What if Honey Supply's 2026 items were a loss?",
         "When does SRLY matter without §382?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00963.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00963.mcq-explain-choices": 2,
-    "MCQ-TCP-00963.mcq-concept": 2,
+    "MCQ-TCP-00963.mcq-concept": 3,
     "MCQ-TCP-00963.mcq-steps": 2
   }
 }

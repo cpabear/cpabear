@@ -617,9 +617,9 @@
       "hash": "02fc7e89411c",
       "answers": [
         {
-          "id": "isc-evaluating-the-system-description.overstated-backup-frequency.card-plain.v1",
+          "id": "isc-evaluating-the-system-description.overstated-backup-frequency.card-plain.v2",
           "preset": "card-plain",
-          "text": "An hourly backup is a promise that, at worst, you lose the last hour of work. A daily backup means that you could lose a whole day.\n\nSo the description tells customers something false about how a safeguard works, and false in a way that matters to them. It is not a boast, because it can be checked: look at the backup log. It is not an omission, because the subject is there, and wrong. And it is likely to change what a customer does, since a business that thinks it can lose one hour will not bother keeping its own copy of the day's orders.",
+          "text": "Hourly backups mean you lose at most an hour of work; daily backups can lose a whole day. So the description says something false about a safeguard, which the backup log can show. It matters, because a customer expecting hourly backups may not keep its own copy.",
           "followups": [
             "What if management refuses to correct the sentence?",
             "Does the daily backup itself fail a criterion?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "isc-evaluating-the-system-description.overstated-backup-frequency.card-plain": 1,
+        "isc-evaluating-the-system-description.overstated-backup-frequency.card-plain": 2,
         "isc-evaluating-the-system-description.overstated-backup-frequency.card-example": 1,
         "isc-evaluating-the-system-description.overstated-backup-frequency.card-matters": 1
       }
@@ -723,9 +723,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-the-system-description.availability-computation.card-steps.v1",
+          "id": "isc-evaluating-the-system-description.availability-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the hours the system was up.** 720 - 18 = 702 hours.\n2. **Turn that into availability.** 702 ÷ 720 = **97.5%**, against a commitment of 99.5%.\n3. **Find the downtime the commitment allows.** It tolerates 100% - 99.5% = 0.5% of the month: 0.5% × 720 = **3.6 hours**.\n4. **Compare.** 18 ÷ 3.6 = 5, so the system was down for five times the time allowed.\n\nThe slip to avoid is comparing 97.5% with 99.5% and calling it \"only 2 points short.\" The size of the miss shows up when you compare downtime with downtime. Watch the decimal in step 3 as well: 0.5% is 0.005, so the answer is 3.6 hours, not 36.",
+          "text": "1. **Hours up:** 720 - 18 = 702.\n2. **Availability:** 702 ÷ 720 = **97.5%**, against a 99.5% commitment.\n3. **Downtime allowed:** 0.5% × 720 = **3.6 hours**.\n4. **Compare:** 18 ÷ 3.6 = 5 times the allowed downtime.\n\nCompare downtime with downtime: \"2 points short\" hides the size. And 0.5% is 0.005, so it is 3.6 hours, not 36.",
           "followups": [
             "How much downtime would 99.9% allow in this month?",
             "What would three hours of downtime have meant?",
@@ -749,7 +749,7 @@
       ],
       "versions": {
         "isc-evaluating-the-system-description.availability-computation.card-plain": 1,
-        "isc-evaluating-the-system-description.availability-computation.card-steps": 1,
+        "isc-evaluating-the-system-description.availability-computation.card-steps": 2,
         "isc-evaluating-the-system-description.availability-computation.card-matters": 1
       }
     },
@@ -876,9 +876,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-the-system-description.it-general-control-objectives.card-matters.v1",
+          "id": "isc-evaluating-the-system-description.it-general-control-objectives.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose a company calculates investment fees for pension plans by software. If its report lists only the business objectives, it invites a leap: the calculation was tested, so all the fees are right. A programmer who quietly alters a rate in March breaks that chain, and nothing in the report would have shown that it was possible.\n\nThe user auditors carry the consequence. They reduce their own testing because the report looks clean, and plan members are overcharged for nine months. With objectives for access and program changes, either the controls work and the reliance is justified, or they fail and the auditors know to test the fees themselves.",
+          "text": "Say software calculates pension plan fees. Testing it proves little if a programmer can quietly change a rate. User auditors may rely on a clean report and test less, while plan members are overcharged. Access and program change objectives either support that reliance or warn auditors to test the fees themselves.",
           "followups": [
             "How do automated controls depend on IT general controls?",
             "Which part of the SOC 1 criteria covers control objectives?",
@@ -891,7 +891,7 @@
       "versions": {
         "isc-evaluating-the-system-description.it-general-control-objectives.card-plain": 1,
         "isc-evaluating-the-system-description.it-general-control-objectives.card-example": 1,
-        "isc-evaluating-the-system-description.it-general-control-objectives.card-matters": 1
+        "isc-evaluating-the-system-description.it-general-control-objectives.card-matters": 2
       }
     }
   ]

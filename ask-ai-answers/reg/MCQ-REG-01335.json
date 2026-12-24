@@ -3,45 +3,45 @@
   "hash": "5e77aa227cb1",
   "answers": [
     {
-      "id": "MCQ-REG-01335.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01335.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,000,000; $1,000,000. For qualified small business stock acquired after July 4, 2025, the exclusion steps up with the holding period, and the gain left in income only because the exclusion is partial is taxed at a maximum rate of 28%.\n\n**$0; $0.** This applies the rule for stock acquired before July 5, 2025: no exclusion unless the stock is held more than 5 years, so the whole gain would be regular long-term capital gain. Derek bought on October 1, 2025, so the tiered exclusion applies.\n\n**$1,000,000; $0.** This gets the 50% exclusion right but treats the other $1,000,000 as regular long-term capital gain, taxed at up to 20%. Gain left in income only because the exclusion is 50% or 75% is taxed at a maximum rate of 28%.\n\n**$1,000,000; $1,000,000.** This is the answer. The gain is $2,600,000 - $600,000 = $2,000,000. Derek held the stock about 3 years and 5 months, so he excludes 50%, or $1,000,000, and the other $1,000,000 is taxed at up to 28%.\n\n**$1,500,000; $500,000.** This applies the 75% exclusion, which needs at least 4 years of holding. Derek sold in March 2029, more than 6 months short of 4 years.\n\n| Holding period (stock acquired after July 4, 2025) | Exclusion |\n|---|---:|\n| At least 3 years | 50% |\n| At least 4 years | 75% |\n| At least 5 years | 100% |\n\nDerek's 20% bracket does not change the answer. It sets his rate on other long-term gain, but the taxable part of a partial exclusion is taxed at up to 28%.",
+      "text": "The answer is $1,000,000; $1,000,000. The gain is $2,600,000 - $600,000 = $2,000,000. Stock acquired after July 4, 2025, and held at least 3 years but under 4 gets a 50% exclusion. The rest of that gain is taxed at up to 28%.\n\n**$0; $0.** This uses the pre-July 5, 2025, rule requiring more than 5 years. Derek bought on October 1, 2025.\n\n**$1,000,000; $0.** The exclusion is right, but the other $1,000,000 faces the 28% maximum, not ordinary long-term rates.\n\n**$1,000,000; $1,000,000.** This is the answer: 50% excluded, and the other half at up to 28%.\n\n**$1,500,000; $500,000.** The 75% tier needs 4 years. Derek held about 3 years and 5 months.",
       "followups": [
         "What rate applies to gain above the per-company cap?",
         "What if Derek had bought the stock in 2024?",
         "When would Derek get a 100% exclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01335.mcq-concept.v2",
+      "id": "MCQ-REG-01335.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the qualified small business stock (QSBS) exclusion of §1202 for stock acquired after July 4, 2025, and the tax rate on the part of the gain that is not excluded.\n\nThe idea: the law encourages investment in small C corporations by letting noncorporate holders exclude some or all of the gain when they sell qualifying stock. The longer they hold, the more they exclude.\n\nThe rule, as the OBBBA set it for stock acquired after July 4, 2025: 50% of the gain is excluded after 3 years, 75% after 4 years, and 100% after 5 years, within a per-company cap. Gain left in income only because the exclusion is 50% or 75% is taxed at a maximum rate of 28%. Stock acquired before July 5, 2025, follows the earlier rule: it must be held more than 5 years, and then stock acquired after September 27, 2010, gets a 100% exclusion.\n\nApplied to Derek: his gain is $2,600,000 - $600,000 = $2,000,000, well under the cap. He held the stock from October 1, 2025, to March 15, 2029, at least 3 years but less than 4, so he excludes 50%, or $1,000,000. The other $1,000,000 is taxed at up to 28%, not at the 20% rate for his other long-term gains.\n\nSee [Portfolio company structure](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#portfolio-company-structure).",
+      "text": "The §1202 exclusion for qualified small business stock (QSBS) rewards longer holding. For stock acquired after July 4, 2025, OBBBA excludes:\n\n| Held | Excluded |\n|---|---:|\n| At least 3 years | 50% |\n| At least 4 years | 75% |\n| At least 5 years | 100% |\n\nA per-company cap applies. Gain taxable only because the exclusion is 50% or 75% is taxed at up to 28%. Older stock needs more than 5 years for any exclusion. Derek's 20% bracket does not set the rate on the taxable half.\n\nSee [Portfolio company structure](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#portfolio-company-structure).",
       "followups": [
         "What requirements must stock meet to be QSBS?",
         "How is the per-company cap on the exclusion figured?",
         "Why do venture investors accept a C corporation's double tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01335.mcq-steps.v2",
+      "id": "MCQ-REG-01335.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the gain.** $2,600,000 - $600,000 = $2,000,000.\n2. **Pick the rule by acquisition date.** October 1, 2025, is after July 4, 2025, so the tiered exclusion applies.\n3. **Measure the holding period.** October 1, 2025, to March 15, 2029, is about 3 years and 5 months: at least 3 years but less than 4, so 50%.\n4. **Check the cap.** The $2,000,000 gain is far below the per-company cap, so all of it is eligible.\n5. **Compute the exclusion.** 50% × $2,000,000 = $1,000,000.\n6. **Find the 28% gain.** $2,000,000 - $1,000,000 = $1,000,000 stays in income because the exclusion is partial, so it is taxed at up to 28%.\n\nDerek excludes $1,000,000, and $1,000,000 is taxed at up to 28%. On the exam, check the acquisition date first, because it decides which holding-period rule applies.",
+      "text": "1. **Gain:** $2,600,000 - $600,000 = $2,000,000, far below the cap.\n2. **Pick the rule:** bought after July 4, 2025, so tiers apply.\n3. **Holding:** about 3 years and 5 months, so 50%.\n4. **Exclude:** 50% × $2,000,000 = $1,000,000.\n5. **28% gain:** $2,000,000 - $1,000,000 = **$1,000,000**.",
       "followups": [
         "What if Derek had sold in November 2029?",
         "How would gain above the cap be taxed?",
         "Could a corporation that held the stock exclude any gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-01335.mcq-explain-choices": 2,
-    "MCQ-REG-01335.mcq-concept": 2,
-    "MCQ-REG-01335.mcq-steps": 2
+    "MCQ-REG-01335.mcq-explain-choices": 3,
+    "MCQ-REG-01335.mcq-concept": 3,
+    "MCQ-REG-01335.mcq-steps": 3
   }
 }

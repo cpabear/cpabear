@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00062",
+  "hash": "dbece3282e0d",
+  "answers": [
+    {
+      "id": "TBS-BAR-00062.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A company may show non-GAAP measures, but they must not mislead or outshine the GAAP figures.\n\n- **Reconciliation and prominence.** Each measure is reconciled to the comparable GAAP measure, which gets equal or greater prominence, with a statement of why it is useful.\n- **Misleading adjustments.** Excluding normal, recurring cash operating costs, removing one-time charges but not one-time gains, or replacing GAAP recognition with the company's own method.\n- **Titles.** A measure called EBITDA adds back only interest, taxes, depreciation, and amortization.\n- **Liquidity measures.** They may not be shown per share.\n\nRetention measures count only customers who were there at the start of the year. See [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
+      "followups": [
+        "What is the difference between Regulation G and Item 10(e)?",
+        "Why is free cash flow a liquidity measure?",
+        "How does net revenue retention exceed 100%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00062.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **EBITDA (first table, B2).** Add income tax, interest, and all depreciation and amortization from Financial Data to net income, in thousands: $13,650 + $4,550 + $2,900 + $14,800 = $35,900.\n2. **Credit agreement measure (B3).** Start with EBITDA, add back stock-based compensation, restructuring, and impairment, and remove the gain: $35,900 + $13,800 + $3,400 + $2,700 - $5,200 = $50,600. Sales office costs are not excluded.\n3. **Free cash flow (B4).** Operating cash flow less both kinds of capital spending: $48,300 - $7,400 - $6,800 = $34,100. Sale proceeds are not in the definition.\n4. **Customer retention (B5).** Remove new customers from the year-end count: 2,608 - 520 = 2,088. Divide by the starting count: 2,088 ÷ 2,400 = 87.0%.\n5. **Net revenue retention (B6).** Divide year-end ARR from January 1 customers by their starting ARR: $186,480 ÷ $168,000 = 111.0%.\n6. **Stock compensation (second table, B2).** Acceptable, with reconciliation and usefulness statement. It is paid in shares, not cash, and no rule or staff position prohibits excluding it.\n7. **Office costs (B3).** Misleading for excluding normal, recurring cash operating expenses, because Meridell opens offices every year.\n8. **Gain kept (B4).** Misleading because nonrecurring charges come out but the nonrecurring gain stays in.\n9. **Adjusted revenue (B5).** Misleading as an individually tailored recognition method, since GAAP recognizes subscriptions over the term, not at billing.\n10. **Headline (B6).** Undue prominence, because non-GAAP figures lead and revenue and net income wait until the fourth paragraph.\n11. **Per-share free cash flow (B7).** Prohibited, because a liquidity measure may not be shown per share.\n12. **Retention together (third table, B2).** Choose the answer that Meridell kept 87% of starting customers and their added spending more than replaced the revenue lost. Their ARR grew although 13% left, and new customers are excluded from both measures.",
+      "followups": [
+        "Why leave the product line gain out of adjusted earnings?",
+        "Why are new customers excluded from retention measures?",
+        "When may stock-based compensation be excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00062.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Draft Earnings Release.** Its numbered paragraphs hold the items you judge in the second table. Note the order of the figures, how adjusted revenue is defined, and the pattern of office openings across years. The reconciliation shows what was excluded, and the text below it defines free cash flow and states why management finds the measure useful.\n\n**Financial Data.** Use this for EBITDA, the credit agreement measure, and free cash flow. Include all three depreciation and amortization lines. Read the credit agreement definition closely, and check which items on the statement it names.\n\n**Customer Metrics.** The customer counts and ARR lines feed the two retention figures. The definitions say which customers belong in each, so decide where new ones fit. The employee count changes no answer.\n\n**Email from Assistant General Counsel.** Test each item in the draft against these staff positions and the Item 10(e) requirements.",
+      "followups": [
+        "What items does EBITDA add back?",
+        "What must accompany a non-GAAP measure in a release?",
+        "How is customer retention measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00062.tbs-concept": 1,
+    "TBS-BAR-00062.tbs-steps": 1,
+    "TBS-BAR-00062.tbs-exhibits": 1
+  }
+}

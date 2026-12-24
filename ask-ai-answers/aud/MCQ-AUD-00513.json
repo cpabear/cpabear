@@ -3,33 +3,33 @@
   "hash": "fc1b13ed2f28",
   "answers": [
     {
-      "id": "MCQ-AUD-00513.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00513.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the misstatement indicates the review may not be operating effectively. A misstatement that the auditor's substantive procedures find, and that a control should have prevented or detected, is evidence that the control is not operating effectively.\n\n**The misstatement indicates the review may not be operating effectively.** This is the answer. The controller approved two entries, each over $25,000, that recorded the same $180,000 accrual. Catching that kind of error is what an approval review is for, and it did not. So the auditor reconsiders its reliance on the control, assesses control risk accordingly, extends substantive procedures where needed, and evaluates the deficiency.\n\n**The control is effective, because its test found no deviations.** The control test found evidence of approval on all 40 entries sampled. That shows approvals were documented, not that the reviews were done carefully enough to catch errors. The duplicated accrual is contrary evidence the auditor must weigh, and a clean record of sign-offs does not cancel it.\n\n**The control is effective, because the misstatement was found and corrected.** The auditor's substantive procedures found the misstatement, not the control. A misstatement that the control should have caught and that only the auditor found counts against the control.\n\n**The control's effectiveness is unaffected, since it was tested separately.** When evaluating controls it relies on, the auditor considers whether misstatements found by substantive procedures indicate that those controls are not operating effectively, whatever the control tests showed. The two kinds of evidence are not kept in separate boxes.\n\nPerformance materiality of $100,000 is not what drives the conclusion. A control can fail on an error of any size; here the $180,000 duplicate simply makes the failure plain.",
+      "text": "The answer is \"The misstatement indicates the review may not be operating effectively.\" Substantive testing found an error the control should have caught.\n\n**The misstatement indicates the review may not be operating effectively.** This is the answer. The controller approved both entries recording the same $180,000 accrual. The auditor reconsiders reliance, extends substantive work as needed, and evaluates the deficiency.\n\n**The control is effective, because its test found no deviations.** The test showed approvals were documented, not that the reviews caught errors.\n\n**The control is effective, because the misstatement was found and corrected.** The auditor found it, not the control. That counts against the control.\n\n**The control's effectiveness is unaffected, since it was tested separately.** Misstatements found by substantive procedures must be weighed against the controls relied on.",
       "followups": [
         "What changes in the auditor's plan after reconsidering reliance?",
         "Would a $20,000 duplicate lead to the same conclusion?",
         "Would this be a material weakness in an integrated audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00513.mcq-concept.v1",
+      "id": "MCQ-AUD-00513.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what substantive results say about the controls the auditor relies on.\n\nTests of controls and substantive procedures answer different questions, but the answers can collide. Substantive procedures test amounts. When they find a misstatement that a control should have prevented or detected, that misstatement is evidence that the control did not work, whatever the control tests showed. So when evaluating the operating effectiveness of controls it relies on, the auditor considers whether misstatements found by its substantive procedures indicate that those controls are not operating effectively. In an integrated audit of an issuer, a material misstatement the auditor finds, in circumstances indicating the company's controls would not have detected it, is an indicator of a material weakness.\n\nThe chapter's example: Grizzly's auditor finds a $70,000 sale recorded twice, an error Grizzly's monthly review of billing exceptions should have caught, and concludes the review did not operate effectively.\n\nAt Kodiak, the control test found the controller's approval on all 40 sampled entries. But two entries the controller approved recorded the same $180,000 accrual. The approvals were documented; the review behind them did not catch a plain duplicate. That is evidence the review may not be operating effectively. The auditor reconsiders its reliance, assesses control risk accordingly, extends substantive procedures where needed, and evaluates the deficiency. See [What Substantive Results Say About Controls](/aud/audit-evidence-and-procedures/substantive-procedures#what-substantive-results-say-about-controls).",
+      "text": "A misstatement that substantive procedures find, and that a control should have prevented or detected, is evidence the control is not operating effectively. This holds even if tests of the control found no deviations. In an issuer's integrated audit, a material one that the controls would not have caught is an indicator of a material weakness.\n\nAt Kodiak, all 40 sampled entries showed approval, yet the controller approved a plain duplicate accrual. The sign-off existed, but the review failed to catch the error.\n\nSee [What Substantive Results Say About Controls](/aud/audit-evidence-and-procedures/substantive-procedures#what-substantive-results-say-about-controls).",
       "followups": [
         "Does finding no misstatements prove the review worked?",
         "How does a review's sign-off differ from its effectiveness?",
         "What does \"evaluate the deficiency\" involve here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00513.mcq-explain-choices": 1,
-    "MCQ-AUD-00513.mcq-concept": 1,
+    "MCQ-AUD-00513.mcq-explain-choices": 2,
+    "MCQ-AUD-00513.mcq-concept": 2,
     "MCQ-AUD-00513.mcq-remember": 1
   }
 }

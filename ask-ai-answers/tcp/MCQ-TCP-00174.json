@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00174.mcq-concept.v1",
+      "id": "MCQ-TCP-00174.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the full planning trade-off of giving appreciated property: estate tax saved on future growth against income tax lost on the step-up.\n\n- **Estate side.** A gift is valued when it is made. At death it enters the estate tax base as an adjusted taxable gift at that date-of-gift value, so growth after the gift escapes estate tax.\n- **Income side.** The donee takes the donor's carryover basis, so both the built-in gain and the later growth are taxed when the donee sells. Property kept until death gets a basis equal to FMV at death, and that gain is never taxed.\n\n| Lee's stock | Gift in 2026 | Kept until death |\n|---|---:|---:|\n| Amount in the estate tax base | $500,000 | $1,500,000 |\n| Son's basis | 100,000 | 1,500,000 |\n| Son's gain on a $1,500,000 sale | 1,400,000 | 0 |\n\nThe gift lowers the estate tax base by $1,000,000, saving 40% × $1,000,000 = $400,000. It raises the son's gain by $1,400,000, costing 20% × $1,400,000 = $280,000. The family comes out $400,000 - $280,000 = $120,000 ahead.\n\nThe comparison turns on growth. A large expected rise makes the gift pay; with little growth, the lost step-up can outweigh the estate tax saved. See [Giving Appreciated Property](/tcp/gift-taxation/#giving-appreciated-property).",
+      "text": "Giving appreciating property trades estate tax against income tax.\n\n- **Estate side:** the gift enters the estate tax base at its gift-date value, so later growth escapes estate tax.\n- **Income side:** the recipient takes the donor's basis and pays tax on all the gain. Property kept until death gets a basis equal to its value, so that gain is never taxed.\n\nA gift pays off when expected growth is large. With little growth, losing the step-up can cost more.\n\nSee [Giving Appreciated Property](/tcp/gift-taxation/#giving-appreciated-property).",
       "followups": [
         "Would the gift still help if Lee's estate were small?",
         "Does it matter that Lee lived more than 3 years?",
         "How would a high-basis asset change the comparison?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00174.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00174.mcq-explain-choices": 1,
-    "MCQ-TCP-00174.mcq-concept": 1,
+    "MCQ-TCP-00174.mcq-concept": 2,
     "MCQ-TCP-00174.mcq-steps": 1
   }
 }

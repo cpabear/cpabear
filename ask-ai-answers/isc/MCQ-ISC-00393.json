@@ -3,33 +3,33 @@
   "hash": "9da42f2cc11a",
   "answers": [
     {
-      "id": "MCQ-ISC-00393.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00393.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an attacker copying a file of customers' names and home addresses. A cybersecurity-related privacy event needs two things at once: a security failure, and personal data affected by it. Only this event has both.\n\n**An attacker copies a file of customers' names and home addresses.** This is the answer. The attacker breaks confidentiality, a security failure, and the data exposed describes individuals. That is where cybersecurity risk and privacy risk overlap, exactly like the chapter's example of a breach exposing personal data.\n\n**A flood of traffic takes Panda's product catalog website offline.** This is a cybersecurity event, a loss of availability. But the catalog holds no personal data, so no individual's privacy is affected. It is a cybersecurity matter only.\n\n**Panda's app, working as designed, shares shoppers' locations with advertisers.** This is a privacy problem: the sharing could cause problems for shoppers, such as being tracked. But nothing failed. The app is doing what it was built to do, so there is no security failure, and the event is a privacy matter only. The chapter's point is that privacy risk can arise without any security failure.\n\n**A software bug corrupts the quantities in Panda's inventory database.** This is an integrity failure, so it is a cybersecurity event. But inventory quantities are not personal data, so again no individual's privacy is touched.\n\nEach wrong choice has one of the two ingredients and lacks the other, which is how the question is built.",
+      "text": "The answer is an attacker copying a file of customers' names and home addresses. A cybersecurity-related privacy event needs both a security failure and affected personal data.\n\n**An attacker copies a file of customers' names and home addresses.** This is the answer. Confidentiality fails, and the data describes individuals.\n\n**A flood of traffic takes Panda's product catalog website offline.** This is a loss of availability, but no personal data is involved. It is a cybersecurity matter only.\n\n**Panda's app, working as designed, shares shoppers' locations with advertisers.** This is a privacy problem, but nothing failed, so there is no security failure.\n\n**A software bug corrupts the quantities in Panda's inventory database.** This is an integrity failure, but inventory quantities are not personal data.",
       "followups": [
         "Which Privacy Framework Function prevents events like the theft?",
         "How would Panda respond to the stolen file?",
         "What makes the location sharing a privacy risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00393.mcq-concept.v1",
+      "id": "MCQ-ISC-00393.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the starting point of the NIST Privacy Framework: how privacy risk and cybersecurity risk relate.\n\nThe two risks come from different places:\n\n- **Cybersecurity risk** comes from threats to the confidentiality, integrity, or availability of systems and data.\n- **Privacy risk** comes from data processing that causes problems for individuals, such as surveillance, discrimination, or loss of trust.\n\nThey overlap in **cybersecurity-related privacy events**, where a security failure affects personal data, such as a breach exposing customer records. Outside the overlap, each risk can exist alone. A security failure that touches no personal data is a cybersecurity matter only. And data processed exactly as designed can still harm the people it describes, which is a privacy matter only.\n\n| Event | Security failure? | Personal data? | Category |\n|---|---|---|---|\n| Attacker copies customer names and addresses | Yes (confidentiality) | Yes | Cybersecurity-related privacy event |\n| Traffic flood takes catalog offline | Yes (availability) | No | Cybersecurity only |\n| App shares locations as designed | No | Yes | Privacy only |\n| Bug corrupts inventory quantities | Yes (integrity) | No | Cybersecurity only |\n\nOnly the theft of the customer file sits in both columns, so it is the cybersecurity-related privacy event. That overlap is also why the Privacy Framework points organizations to the CSF's Detect, Respond, and Recover Functions for such events. See [NIST Privacy Framework](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework).",
+      "text": "**Cybersecurity risk** comes from threats to the confidentiality, integrity, or availability of systems and data. **Privacy risk** comes from processing that causes problems for individuals, such as surveillance.\n\nThey overlap in **cybersecurity-related privacy events**, where a security failure affects personal data. Each can also exist alone: a failure touching no personal data is only cybersecurity, and processing that works as designed yet harms people is only privacy.\n\nOnly the stolen customer file is both. See [NIST Privacy Framework](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework).",
       "followups": [
         "What does Protect-P do about events like the theft?",
         "How does the Privacy Framework define privacy risk?",
         "Why are the CSF and Privacy Framework used together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00393.mcq-explain-choices": 1,
-    "MCQ-ISC-00393.mcq-concept": 1,
+    "MCQ-ISC-00393.mcq-explain-choices": 2,
+    "MCQ-ISC-00393.mcq-concept": 2,
     "MCQ-ISC-00393.mcq-remember": 1
   }
 }

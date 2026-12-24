@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00328.mcq-concept.v1",
+      "id": "MCQ-BAR-00328.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the Black-Scholes inputs move the value of a **put** rather than a call.\n\nThe chapter's table describes a call, the right to buy. A put is the right to sell at the exercise price, and it pays off when the stock falls below that price. So most inputs move a put the opposite way from a call:\n\n| Change | Call | Put | Why, for the put |\n|---|---|---|---|\n| Higher exercise price | Lowers | Raises | The holder sells at a higher price |\n| Higher stock price | Raises | Lowers | Further out of the money |\n| Higher risk-free rate | Raises | Lowers | The exercise price received is worth less today |\n| Higher expected dividends | Lowers | Raises | Dividends lower the share price |\n| Higher volatility | Raises | Raises | Bigger swings, with the loss capped at the premium |\n\nVolatility is the exception: it raises the value of both, because either holder gains from a big move in its favor and can lose no more than the premium.\n\nFor Bear's put, a higher exercise price is the only change listed that adds value. The other three, a higher stock price, a higher risk-free rate, and lower expected dividends, all help a call and hurt a put. See [Black-Scholes Option Pricing Model](/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model).",
+      "text": "A put is the right to sell at the exercise price. It pays off when the stock falls below that price. So most inputs move a put the opposite way from a call:\n\n| Change | Call | Put |\n|---|---|---|\n| Higher exercise price | Lowers | Raises |\n| Higher stock price | Raises | Lowers |\n| Higher risk-free rate | Raises | Lowers |\n| Higher expected dividends | Lowers | Raises |\n| Higher volatility | Raises | Raises |\n\nVolatility raises both, because a holder can gain from a big move but can lose no more than the premium. See [Black-Scholes Option Pricing Model](/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model).",
       "followups": [
         "How do I find a put's intrinsic value?",
         "Why does volatility help both calls and puts?",
         "What does Black-Scholes assume about exercise timing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00328.mcq-explain-choices": 1,
-    "MCQ-BAR-00328.mcq-concept": 1,
+    "MCQ-BAR-00328.mcq-concept": 2,
     "MCQ-BAR-00328.mcq-remember": 1
   }
 }

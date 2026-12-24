@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00137.mcq-steps.v1",
+      "id": "MCQ-TCP-00137.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the disposition.** Taylor sells the entire interest, to an unrelated buyer, in a fully taxable sale. All three conditions are met, so all $70,000 of suspended losses is released.\n2. **Offset the gain on the sale first.** The gain comes from the activity itself: $70,000 - $25,000 = $45,000 left.\n3. **Offset other passive income next.** The $15,000 of net income from Taylor's other passive activity: $45,000 - $15,000 = $30,000 left.\n4. **Treat the rest as nonpassive.** The $30,000 offsets wages, interest, or any other income.\n5. **Check the total.** $25,000 + $15,000 + $30,000 = $70,000, so every dollar of the suspended losses is used in 2026. The order decides only which income each dollar offsets.\n\nAnswer: $30,000.\n\nOn the exam, when released losses are in play, subtract every passive amount in the stem before you count what reaches wages.",
+      "text": "1. **Release the losses.** Taylor sells the whole interest to an unrelated buyer in a taxable sale, so all $70,000 is freed.\n2. **Offset the sale gain.** $70,000 - $25,000 = $45,000 left.\n3. **Offset other passive income.** $45,000 - $15,000 = $30,000 left.\n4. **Treat the rest as nonpassive.** **$30,000** offsets wages and interest.\n\nSubtract every passive amount before counting what reaches wages.",
       "followups": [
         "How much of the $70,000 is used in 2026 in total?",
         "What if Taylor had no other passive income?",
         "Is the gain on the sale passive income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00137.mcq-explain-choices": 1,
     "MCQ-TCP-00137.mcq-concept": 1,
-    "MCQ-TCP-00137.mcq-steps": 1
+    "MCQ-TCP-00137.mcq-steps": 2
   }
 }

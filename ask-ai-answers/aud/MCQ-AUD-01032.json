@@ -3,33 +3,33 @@
   "hash": "7c3fa6e64d86",
   "answers": [
     {
-      "id": "MCQ-AUD-01032.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01032.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a material weakness in controls over inventory. AU-C 265 requires significant deficiencies and material weaknesses to be communicated in writing, whatever the auditor thinks of oral communication.\n\n**A material weakness in controls over inventory.** This is the answer. For internal control, the standard sets a firm rule rather than leaving the form to judgment: significant deficiencies and material weaknesses always go in writing, for a nonissuer no later than 60 days after the report release date. The auditor's view that oral communication would be adequate does not apply to them.\n\n**The planned scope and timing of the audit.** The overview of planned scope and timing may be given orally, as long as the auditor documents what was said, to whom, and when.\n\n**A disagreement with management that was later resolved.** A disagreement is a significant finding, and it must be communicated whether or not it was resolved. But under AU-C 260, significant findings go in writing only when, in the auditor's judgment, oral communication would not be adequate. Here the auditor judged it adequate.\n\n**Significant difficulties encountered during the audit.** These are significant findings too, so the same rule applies: writing only when oral communication would not be adequate, which is not the case here.\n\nThe stem's premise is what makes the question work: once the auditor has judged oral communication adequate wherever it has a choice, only the matters the standards always require in writing are left.",
+      "text": "The answer is a material weakness in controls over inventory. AU-C 265 requires significant deficiencies and material weaknesses to be communicated in writing, whatever the auditor thinks of oral communication.\n\n**A material weakness in controls over inventory.** This is the answer. The written form is fixed, not a matter of judgment. For a nonissuer, it is due no later than 60 days after the report release date.\n\n**The planned scope and timing of the audit.** This may be given orally if the auditor documents what was said, to whom, and when.\n\n**A disagreement with management that was later resolved.** It is a significant finding and must be communicated. But under AU-C 260 it goes in writing only if oral communication would not be adequate, and here it is adequate.\n\n**Significant difficulties encountered during the audit.** These are also significant findings, so writing is needed only if oral communication would not be adequate.",
       "followups": [
         "When would oral communication of a disagreement not be adequate?",
         "What must the auditor document after an oral communication?",
         "What changes for an issuer's audit committee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01032.mcq-concept.v1",
+      "id": "MCQ-AUD-01032.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the form of the auditor's communications with those charged with governance: which matters must be in writing.\n\nThe idea: most communications can be oral, because a conversation often works better than a memo, but some matters are too important to leave to a conversation. The standards draw the line differently for nonissuers and issuers.\n\n| Standard | Rule on form |\n|---|---|\n| AU-C 260 (nonissuers) | Significant findings in writing when, in the auditor's judgment, oral communication would not be adequate; other matters, such as planned scope and timing, may be oral, documenting what was said, to whom, and when |\n| AU-C 265 (nonissuers) | Significant deficiencies and material weaknesses always in writing, no later than 60 days after the report release date |\n| PCAOB standards (issuers) | Oral or written unless a rule requires writing (as Rule 3526 does for independence), and made before the auditor's report is issued |\n\nKodiak is a nonissuer, and the auditor has judged oral communication adequate for every matter the standards leave to its judgment. That removes the disagreement and the significant difficulties (significant findings under AU-C 260), and the planned scope and timing, which may always be oral. What remains is the material weakness: AU-C 265 requires it in writing regardless. See [Form and Timing](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#form-and-timing).",
+      "text": "Some matters are too important to leave to a conversation:\n\n| Standard | Rule on form |\n|---|---|\n| AU-C 260 (nonissuers) | Significant findings in writing when, in the auditor's judgment, oral communication would not be adequate; other matters, such as planned scope and timing, may be oral, documenting what was said, to whom, and when |\n| AU-C 265 (nonissuers) | Significant deficiencies and material weaknesses always in writing, no later than 60 days after the report release date |\n| PCAOB standards (issuers) | Oral or written unless a rule requires writing (as Rule 3526 does for independence), and made before the auditor's report is issued |\n\nFor Kodiak, only the material weakness must be written, under AU-C 265. See [Form and Timing](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#form-and-timing).",
       "followups": [
         "When are significant findings communicated during the audit?",
         "Is the 60-day deadline the same for issuers?",
         "Which rule requires writing for an issuer's independence matters?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01032.mcq-explain-choices": 1,
-    "MCQ-AUD-01032.mcq-concept": 1,
+    "MCQ-AUD-01032.mcq-explain-choices": 2,
+    "MCQ-AUD-01032.mcq-concept": 2,
     "MCQ-AUD-01032.mcq-remember": 1
   }
 }

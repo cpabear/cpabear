@@ -6,9 +6,9 @@
       "hash": "8690fbf91043",
       "answers": [
         {
-          "id": "far-cash-and-receivables.cash-equivalent-test.card-plain.v1",
+          "id": "far-cash-and-receivables.cash-equivalent-test.card-plain.v2",
           "preset": "card-plain",
-          "text": "Some investments are so safe and so close to paying out that owning one is nearly the same as having money in the bank. You know how much you will get, you will have it within weeks, and a change in interest rates has almost no time to move its value. Those can share a line with cash.\n\nThe three-month limit turns \"close to maturity\" into a test anyone can apply. The clock starts on the day the company buys the investment, not the day it was first issued. So even a note issued years ago can pass, if the company buys it in its last few weeks.",
+          "text": "Some investments are so safe and near payout that they are almost cash. The test is three months or less left when the company buys it, even if it was issued long ago.",
           "followups": [
             "Must every investment that passes be reported as a cash equivalent?",
             "Is a money market fund a cash equivalent?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "far-cash-and-receivables.cash-equivalent-test.card-plain": 1,
+        "far-cash-and-receivables.cash-equivalent-test.card-plain": 2,
         "far-cash-and-receivables.cash-equivalent-test.card-example": 1,
         "far-cash-and-receivables.cash-equivalent-test.card-matters": 1
       }
@@ -535,9 +535,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.check-recording-error.card-steps.v1",
+          "id": "far-cash-and-receivables.check-recording-error.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find who is wrong.** The check was for $720 and the bank will pay $720. The books say $270, so this is a book-side error.\n2. **Measure it.** The books took out too little: $720 - $270 = $450.\n3. **Choose the direction.** Cash was reduced by less than it should have been, so the book balance is too high. **Subtract $450.**\n4. **Correct the other account.** Accounts payable was also reduced by only $270 rather than $720. Debit it for the remaining $450 and credit Cash.\n\nThe slip to watch for is the direction. Ask which way the cash balance is off, not which number is larger. A handy clue: a difference that divides evenly by 9, as $450 does, often means two digits were swapped.",
+          "text": "1. **Who is wrong:** the books, so adjust the book side.\n2. **Size:** $720 - $270 = $450.\n3. **Direction:** too little was subtracted, so **subtract $450** from the book balance.\n4. **Entry:** debit accounts payable and credit cash $450.\n\nAsk which way cash is off, not which number is bigger.",
           "followups": [
             "What would a $270 check recorded as $720 require?",
             "Does this error change net income?",
@@ -561,7 +561,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.check-recording-error.card-plain": 1,
-        "far-cash-and-receivables.check-recording-error.card-steps": 1,
+        "far-cash-and-receivables.check-recording-error.card-steps": 2,
         "far-cash-and-receivables.check-recording-error.card-matters": 1
       }
     },
@@ -1569,9 +1569,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-cash-and-receivables.assignment-entry.card-steps.v1",
+          "id": "far-cash-and-receivables.assignment-entry.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Record what must be repaid:** a note payable of $40,000.\n2. **Compute the fee on the loan:** $40,000 × 1% = $400. The bank keeps it from the cash.\n3. **Find the cash received:** $40,000 - $400 = **$39,600**.\n4. **Place the fee.** It is a cost of borrowing, so debit Discount on notes payable for $400. The note is reported at $40,000 - $400 = $39,600 at first, and the $400 becomes interest expense over the term.\n5. **Move the collateral** in a second entry: debit Accounts receivable assigned and credit Accounts receivable for $50,000.\n\nThe usual slip is to take 1% of the $50,000, which gives a $500 fee. Here the bank charges on what it lends.",
+          "text": "1. **Loan:** credit notes payable $40,000.\n2. **Fee:** $40,000 × 1% = $400.\n3. **Cash:** $40,000 - $400 = **$39,600**.\n4. **Discount:** debit $400, amortized to interest expense.\n5. **Collateral:** debit receivables assigned and credit receivables $50,000.\n\nThe fee is on the loan, not the $50,000.",
           "followups": [
             "What if the fee were based on the receivables?",
             "What entry amortizes the fee?",
@@ -1595,7 +1595,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.assignment-entry.card-plain": 1,
-        "far-cash-and-receivables.assignment-entry.card-steps": 1,
+        "far-cash-and-receivables.assignment-entry.card-steps": 2,
         "far-cash-and-receivables.assignment-entry.card-matters": 1
       }
     },

@@ -3,33 +3,33 @@
   "hash": "4eaa49096604",
   "answers": [
     {
-      "id": "MCQ-AUD-00450.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00450.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Inspect the equipment, because cost alone is not a reason to skip it.\" Cost may guide a choice among procedures that give evidence of similar quality, but the difficulty, time, or cost of a procedure is not in itself a valid reason to omit a procedure for which there is no alternative.\n\n**Rely on the register and the photographs, since the trip's cost exceeds its benefit.** This treats cost as a reason to settle for less persuasive evidence, which the standards do not allow. The register is Kodiak's own record, and photographs from the controller do not show that the equipment exists at year-end or that it is the equipment recorded. Neither addresses a significant risk the way inspection does.\n\n**Inspect the equipment, because cost alone is not a reason to skip it.** This is the answer. Inspection is the only procedure that gives sufficient appropriate evidence of existence for $3,000,000 of equipment, about 30% of total assets, with a significant risk and no outside party to confirm it. The $15,000 trip is the price of the only evidence that works.\n\n**Obtain a written representation that the equipment exists and is in use.** A representation adds management's word, not independent evidence. It complements other evidence but cannot replace the procedure the risk calls for.\n\n**Qualify the opinion for a scope limitation, since inspection is too costly.** A scope limitation arises when evidence cannot be obtained, not when it is costly to obtain. Here the evidence is available by inspection, so there is no scope limitation.\n\nThe $15,000 figure is there to make the cost-benefit argument feel reasonable. On the exam, cost matters only when there is a cheaper procedure of similar quality.",
+      "text": "The answer is \"Inspect the equipment, because cost alone is not a reason to skip it.\" Cost can guide a choice between procedures that give similar evidence, but it does not justify skipping one that has no alternative.\n\n**Rely on the register and the photographs, since the trip's cost exceeds its benefit.** The register is Kodiak's own record, and photographs do not show the equipment exists at year-end. Neither addresses a significant risk as inspection does.\n\n**Inspect the equipment, because cost alone is not a reason to skip it.** This is the answer. Inspection is the only procedure that gives enough evidence for $3,000,000 of equipment, despite the $15,000 trip.\n\n**Obtain a written representation that the equipment exists and is in use.** A representation is management's word. It cannot replace the needed procedure.\n\n**Qualify the opinion for a scope limitation, since inspection is too costly.** A scope limitation means evidence cannot be obtained. Here it can, just at a cost.",
       "followups": [
         "When may the auditor pick a cheaper procedure?",
         "What if a storm made the site truly inaccessible?",
         "Why is most audit evidence persuasive rather than conclusive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00450.mcq-concept.v1",
+      "id": "MCQ-AUD-00450.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where cost fits in gathering evidence.\n\nMost audit evidence is **persuasive rather than conclusive**. The auditor tests rather than examines everything and must finish within a reasonable time and at a reasonable cost, so the goal is reasonable assurance, not certainty. That gives cost a legitimate role: when two procedures would give evidence of similar quality, the auditor may choose the less costly one.\n\nCost has a limit, though. The difficulty, time, or cost involved is **not in itself a valid reason** to omit a procedure for which there is no alternative, or to settle for evidence that is less than persuasive. If the only procedure that gives sufficient appropriate evidence is expensive, the auditor performs it.\n\n| Situation | Can cost decide? |\n|---|---|\n| Two procedures give evidence of similar quality | Yes, choose the cheaper one |\n| Only one procedure gives sufficient appropriate evidence | No, perform it |\n| Evidence cannot be obtained at all | Not a cost question: a scope limitation |\n\nAt Kodiak Partners, the $3,000,000 of equipment is about 30% of total assets, existence is a significant risk, no outside party can confirm it, and inspection is the only procedure that would work. The register, photographs, and a representation are all less persuasive substitutes, and a $15,000 trip does not make the evidence unavailable.\n\nSo the auditor inspects the equipment. See [Persuasive Evidence and the Cost of Obtaining It](/aud/audit-evidence-and-procedures/audit-evidence#persuasive-evidence-and-the-cost-of-obtaining-it).",
+      "text": "Audit evidence is mostly **persuasive rather than conclusive**, and the audit must be done at reasonable cost. So when two procedures give evidence of similar quality, the auditor may pick the cheaper one.\n\nCost has a limit. Difficulty, time, or cost is **not in itself a valid reason** to omit a procedure that has no alternative, or to accept less than persuasive evidence. If evidence truly cannot be obtained, that is a scope limitation.\n\nAt Kodiak, the equipment is large, existence is a significant risk, and only inspection works. The $15,000 trip must be made. See [Persuasive Evidence and the Cost of Obtaining It](/aud/audit-evidence-and-procedures/audit-evidence#persuasive-evidence-and-the-cost-of-obtaining-it).",
       "followups": [
         "What does reasonable assurance mean for the amount of evidence?",
         "Why is a register prepared by Kodiak less reliable?",
         "What opinion follows a real scope limitation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00450.mcq-explain-choices": 1,
-    "MCQ-AUD-00450.mcq-concept": 1,
+    "MCQ-AUD-00450.mcq-explain-choices": 2,
+    "MCQ-AUD-00450.mcq-concept": 2,
     "MCQ-AUD-00450.mcq-remember": 1
   }
 }

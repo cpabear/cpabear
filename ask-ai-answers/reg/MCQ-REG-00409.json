@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00409.mcq-concept.v1",
+      "id": "MCQ-REG-00409.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests constructive receipt, the rule that keeps a cash-method taxpayer from choosing which year to report income.\n\nIn plain English, a cash-method taxpayer reports income when she receives it, but receiving it means more than holding the money. Income is taxable when it is credited to the taxpayer's account, set apart, or otherwise made available without substantial restriction. If Dana could have had the money in 2026 just by asking for it, it is 2026 income.\n\nThe test is availability, not collection:\n\n| Item | Available in 2026? | 2026 income |\n|---|---|---:|\n| Salary | Paid | $80,000 |\n| Bonus check, available December 30 | Yes: constructively received | 5,000 |\n| Interest credited December 31 | Yes: credited to her account | 300 |\n| Client's check, received December 31 | Yes: actually received | 2,000 |\n| Bonus payable only in March 2027 | No | 0 |\n| Total | | $87,300 |\n\nThe doctrine has a limit: it does not reach an amount the payer has not yet made available. The March bonus was approved in December, but Dana could not be paid or draw on it until 2027, so it is 2027 income. See [Constructive Receipt](/reg/taxation-of-individuals/gross-income#constructive-receipt).",
+      "text": "A cash-method taxpayer cannot choose the year by delaying collection. Under constructive receipt, income is taxable when credited to the taxpayer's account, set apart, or otherwise made available without substantial restriction. The test is availability, not collection.\n\n| Item | Available in 2026? | 2026 income |\n|---|---|---:|\n| Salary | Paid | $80,000 |\n| Bonus check, available December 30 | Yes: constructively received | 5,000 |\n| Interest credited December 31 | Yes: credited to her account | 300 |\n| Client's check, received December 31 | Yes: actually received | 2,000 |\n| Bonus payable only in March 2027 | No | 0 |\n| Total | | $87,300 |\n\nThe March bonus was approved in December but not yet available, so it is 2027 income.\n\nSee [Constructive Receipt](/reg/taxation-of-individuals/gross-income#constructive-receipt).",
       "followups": [
         "How does assignment of income differ from constructive receipt?",
         "What if the December bonus check carried a substantial restriction?",
         "Is a check income when received or when cashed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00409.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00409.mcq-explain-choices": 1,
-    "MCQ-REG-00409.mcq-concept": 1,
+    "MCQ-REG-00409.mcq-concept": 2,
     "MCQ-REG-00409.mcq-steps": 1
   }
 }

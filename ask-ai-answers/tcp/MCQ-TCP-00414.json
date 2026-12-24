@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00414.mcq-concept.v2",
+      "id": "MCQ-TCP-00414.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a loss suspended under the partner's basis limit comes back in a later year.\n\nA loss suspended under §704(d) does not expire. It is treated as a loss of the next year, so it goes through that year's basis schedule in the usual order, after the year's income and distributions. It is allowed only to the extent the partner has basis left at that point.\n\nThe partner's order is increases first, then distributions, then nondeductible expenses and losses. Increases include the partner's share of income, tax-exempt income, and any increase in her share of partnership liabilities, which counts as a contribution of money.\n\n| Pat's 2027 outside basis | Amount |\n|---|---:|\n| Beginning | $0 |\n| Ordinary business income | 10,000 |\n| Tax-exempt interest | 1,000 |\n| Increase in share of liabilities ($38,000 - $30,000) | 8,000 |\n| Distribution | (4,000) |\n| Basis available for the carried loss | $15,000 |\n\nThe $24,000 carryforward can use $15,000, and $9,000 carries to 2028. Pat's basis ends at zero.\n\nThe point a reviewer checks is that the carryforward sits under the limit that suspended it and comes back in the right place in the order. Placing it ahead of the distribution would overstate the deduction and hide a gain on the distribution. See [Suspended Losses in Later Years](/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years).",
+      "text": "A loss suspended under §704(d) does not expire. It is treated as a loss of the next year and is allowed only to the extent of basis left after that year's increases and distributions.\n\nThe order is increases first, then distributions, then nondeductible expenses and losses. Increases include income, tax-exempt income, and a rise in the partner's share of liabilities, which counts as a contribution of money.\n\nSo Pat adds all three increases, subtracts her cash distribution, and deducts the carried loss up to the result. The rest carries forward. See [Suspended Losses in Later Years](/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years).",
       "followups": [
         "What if Kodiak had allocated Pat a 2027 loss too?",
         "Where does item K1 show Pat's liability increase?",
         "Does an S corporation carryforward work the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00414.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00414.mcq-explain-choices": 2,
-    "MCQ-TCP-00414.mcq-concept": 2,
+    "MCQ-TCP-00414.mcq-concept": 3,
     "MCQ-TCP-00414.mcq-steps": 2
   }
 }

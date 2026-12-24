@@ -3,33 +3,33 @@
   "hash": "72acf0cf6750",
   "answers": [
     {
-      "id": "MCQ-AUD-00882.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00882.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is by assessing the group statements' risks of material misstatement. SAS 149, the AICPA's current standard for group audits, takes a risk-based approach to deciding where component work is needed.\n\n**By auditing the complete financial statements of every subsidiary.** The standard does not call for a full audit of every component. The group auditor decides where work is needed to respond to the assessed risks for the group statements.\n\n**By treating each subsidiary above 15% of group assets as significant.** Classifying components as significant by size, such as above 15% of a chosen benchmark, was the approach of the previous AU-C 600. SAS 149 drops the concept of a significant component. Under a 15% test, the subsidiaries at 40% and 18% would both be significant, which is what makes this choice tempting.\n\n**By assessing the group statements' risks of material misstatement.** This is the answer. The group auditor identifies and assesses the risks of material misstatement of the group financial statements and plans work to respond to them, wherever in the group they arise. It also sets component performance materiality below group performance materiality to address aggregation risk.\n\n**By letting each component auditor decide what work its component needs.** The group engagement partner is responsible for the group audit and directs, supervises, and reviews the component auditors' work. Component auditors do not set the scope of the group audit.\n\nThe sizes of Cub's two largest subsidiaries matter only as they bear on the risks of material misstatement for the group.",
+      "text": "The answer is by assessing the group statements' risks of material misstatement. SAS 149 takes this risk-based approach.\n\n**By auditing the complete financial statements of every subsidiary.** No full audit of each component is required, only work that responds to group risks.\n\n**By treating each subsidiary above 15% of group assets as significant.** That was the approach under the previous AU-C 600. SAS 149 drops significant components, though the 40% and 18% subsidiaries would pass such a test.\n\n**By assessing the group statements' risks of material misstatement.** This is the answer. Work follows the risks, wherever they arise, with component performance materiality set below group level.\n\n**By letting each component auditor decide what work its component needs.** The group engagement partner directs component auditors, who do not set the scope.",
       "followups": [
         "Could the ten small subsidiaries still need audit work?",
         "When does SAS 149 take effect for the exam?",
         "What role does the group engagement partner play?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00882.mcq-concept.v1",
+      "id": "MCQ-AUD-00882.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how SAS 149 changed the way group auditors decide where to do work on components.\n\nSAS 149 revised AU-C 600 for audits of group financial statements for periods ending on or after December 15, 2026, and it is eligible for testing starting January 1, 2027.\n\n| | Previous AU-C 600 | SAS 149 |\n|---|---|---|\n| Starting point | Identify \"significant components\" | Identify and assess the risks of material misstatement of the group financial statements |\n| Where work goes | Shaped by which components are significant | Wherever needed to respond to the assessed risks |\n| Other auditors | \"Component auditor\" for any other auditor | A component auditor the group auditor involves is on the engagement team |\n\nUnder SAS 149, the group engagement partner is responsible for the group audit and the report on it. The group auditor assesses the risks for the group statements, decides where work is needed to respond to them, and sets component performance materiality below group performance materiality to address aggregation risk. Component auditors work under the group auditor's direction; they do not set the scope.\n\nCub has 12 subsidiaries: two large ones, at 40% and 18% of group assets, and ten much smaller ones. Under SAS 149, those sizes matter only as they bear on the risks of material misstatement of the group statements. The group auditor decides where work is needed by assessing those risks. See [Nonissuers Under SAS 149](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149).",
+      "text": "SAS 149 revised AU-C 600 for group audits of periods ending on or after December 15, 2026, and is eligible for testing from January 1, 2027.\n\n| | Previous AU-C 600 | SAS 149 |\n|---|---|---|\n| Starting point | Identify \"significant components\" | Assess group statement risks |\n| Other auditors | Any other auditor was a \"component auditor\" | An involved component auditor is on the engagement team |\n\nThe group auditor decides where work is needed to respond to risks and sets component performance materiality below the group level. Size matters only as it bears on risk. See [Nonissuers Under SAS 149](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149).",
       "followups": [
         "What is aggregation risk in a group audit?",
         "What did the old standard call the no-reference approach?",
         "Can the group auditor make reference to another firm's audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00882.mcq-explain-choices": 1,
-    "MCQ-AUD-00882.mcq-concept": 1,
+    "MCQ-AUD-00882.mcq-explain-choices": 2,
+    "MCQ-AUD-00882.mcq-concept": 2,
     "MCQ-AUD-00882.mcq-remember": 1
   }
 }

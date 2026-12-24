@@ -3,33 +3,33 @@
   "hash": "f799441fe090",
   "answers": [
     {
-      "id": "MCQ-AUD-00349.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00349.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is check digit. The clerk swapped the last two digits of the account number, keying 40271 as 40217, and catching transposition errors in identification numbers is exactly what a check digit is designed to do.\n\n**Check digit.** This is the answer. A check digit is computed from the other digits by a formula and stored as part of each account number. When digits are swapped, the result no longer fits the formula, so the system rejects the entry. That works even though 40217 happens to be a real customer's number, because the check is on how the digits fit together, not on whether the number appears in the customer file.\n\n**Completeness check.** A completeness check rejects a transaction with a required field left blank. The account number field was filled in, just with the wrong number, so the entry would pass.\n\n**Limit check.** A limit or range check rejects amounts outside reasonable bounds. The error was in the account number, not the amount, and an $8,400 order is an ordinary amount. The amount is there to distract, pointing toward an amount-based control.\n\n**Validity check.** This is the closest wrong answer. A validity check accepts any value on an approved list, such as existing customer numbers. It would stop a number that belongs to no customer, but 40217 is an active customer, so the transposed number passes.\n\nThat is why systems with large customer or vendor files often use both checks: the validity check stops numbers that belong to no one, and the check digit catches a valid-looking number that was keyed wrong.",
+      "text": "The answer is check digit. Keying 40271 as 40217 swaps two digits, and a check digit is built to catch that.\n\n**Check digit.** This is the answer. It is a digit computed from the other digits and stored in the account number. Swapped digits no longer fit the formula, even if the result is a real account.\n\n**Completeness check.** This rejects blank required fields. The account number was filled in, just wrongly.\n\n**Limit check.** This rejects amounts outside reasonable bounds. The error was the account number, not the $8,400 amount.\n\n**Validity check.** This accepts any value on an approved list. Account 40217 is an active customer, so it would pass.",
       "followups": [
         "What does a range check look like in practice?",
         "What would a validity check catch that a check digit misses?",
         "Is a check digit an application or general IT control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00349.mcq-concept.v1",
+      "id": "MCQ-AUD-00349.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests input controls, the application controls that make sure data entered into a system is complete, accurate, and authorized. Each input control looks at a different feature of the data, so the right one depends on the kind of error.\n\n| Control | What it does |\n|---|---|\n| Validity check | Accepts only values on an approved list, such as existing customer numbers |\n| Limit or range check | Rejects amounts outside reasonable bounds |\n| Check digit | Detects transposition errors in identification numbers |\n| Completeness check | Requires all mandatory fields before a transaction is accepted |\n| Batch totals | Compare record counts, dollar totals, or hash totals before and after entry |\n\nThe checks complement each other. A validity check accepts any value on the approved list, so it cannot catch a customer number keyed with two digits swapped if the result happens to be another customer's number. A check digit can: it is computed from the other digits and stored as part of each number, and a swap leaves digits that no longer fit the formula.\n\nBear's clerk keyed 40271 as 40217, a transposition, and 40217 belongs to another active customer. The field was filled in, so the completeness check passes; the $8,400 amount is ordinary, so the limit check passes; and 40217 is on the customer list, so the validity check passes. Only a check digit tests whether the digits themselves are consistent, so it is the control that would have rejected the entry. See [Application Controls](/aud/internal-control/information-technology-controls#application-controls).",
+      "text": "Input controls help make sure data entered is complete, accurate, and authorized. Each looks at a different feature.\n\n| Control | What it does |\n|---|---|\n| Validity check | Accepts only values on an approved list, such as existing customer numbers |\n| Limit or range check | Rejects amounts outside reasonable bounds |\n| Check digit | Detects transposition errors in identification numbers |\n| Completeness check | Requires all mandatory fields before a transaction is accepted |\n| Batch totals | Compare record counts, dollar totals, or hash totals before and after entry |\n\nA validity check cannot catch a swap that happens to produce another real number. A check digit can, because the swapped digits fail its formula. That is Bear's error. See [Application Controls](/aud/internal-control/information-technology-controls#application-controls).",
       "followups": [
         "What are processing controls, and how do they differ?",
         "What is an exception report used for?",
         "What is a hash total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00349.mcq-explain-choices": 1,
-    "MCQ-AUD-00349.mcq-concept": 1,
+    "MCQ-AUD-00349.mcq-explain-choices": 2,
+    "MCQ-AUD-00349.mcq-concept": 2,
     "MCQ-AUD-00349.mcq-remember": 1
   }
 }

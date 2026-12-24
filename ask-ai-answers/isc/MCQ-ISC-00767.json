@@ -3,33 +3,33 @@
   "hash": "da9af6606d76",
   "answers": [
     {
-      "id": "MCQ-ISC-00767.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00767.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is whether the population of terminations is complete. Tracing from an independent source, payroll's final paychecks, into the HR list shows whether any termination was left off the population the sample will be drawn from.\n\n**Whether the population of terminations is complete.** This is the answer. The HR list is information produced by Bear, and a sample can speak only for the population it is drawn from. Agreeing the list's count to the final paychecks in payroll, and tracing 10 final paychecks back to the list, would reveal a termination that payroll knows about but the list leaves out. The chapter's rule is direct: tracing items from the independent source into the list is what tests completeness.\n\n**Whether each user's access was disabled within 24 hours.** That is the test of the control itself. It is done on the sample, after it is drawn, by comparing each termination date with the date the accounts were disabled. Nothing in this procedure looks at access at all.\n\n**Whether HR approved each termination before recording it.** The procedure compares the HR list with payroll; it says nothing about approvals in HR, and approval of terminations is not the control being tested.\n\n**Whether the planned sample of 25 is large enough.** Sample size comes from how often the control operates and the tolerable and expected rates, not from this comparison.\n\nThe 210 terminations in the stem is the population size, a fact this procedure does not depend on. Only once the population is shown to be complete is the sample of 25 drawn.",
+      "text": "The answer is whether the population of terminations is complete. Tracing from payroll, an independent source, into the HR list shows whether any termination is missing.\n\n**Whether the population of terminations is complete.** This is the answer. The sample can speak only for the list it is drawn from, and payroll would reveal a departure the list omits.\n\n**Whether each user's access was disabled within 24 hours.** That is the test of the control, done on the sample. This procedure does not look at access.\n\n**Whether HR approved each termination before recording it.** Comparing the HR list with payroll checks what is missing, not who approved anything.\n\n**Whether the planned sample of 25 is large enough.** Size comes from frequency and the tolerable and expected rates, not from this comparison.",
       "followups": [
         "What other checks show the population list is reliable?",
         "What if a final paycheck had no matching termination?",
         "Why must the population be checked before sampling?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00767.mcq-concept.v1",
+      "id": "MCQ-ISC-00767.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the service auditor establishes that a population is complete before sampling from it.\n\nThe idea: a sample's results apply only to the items that could have been selected. If the termination list is missing some people, those departures can never be tested, and a clean sample says nothing about them. So before drawing anything, the service auditor checks the list against a source the HR system does not control.\n\nThe rule: before selecting anything, the service auditor evaluates whether the population is complete and accurate. The list is information produced by the service organization, so the service auditor obtains evidence about its reliability: it checks the period and filters of the query or report that produced the list, and compares the list with an independent source. Tracing items from the independent source into the list is what tests completeness.\n\nApplied to Bear Co.:\n\n| Step | What it shows |\n|---|---|\n| Agree the count on the HR list to final paychecks in payroll | The two sources report the same number of departures |\n| Trace 10 final paychecks back to the HR list | Departures payroll knows about appear on the list |\n| Then sample 25 from the list | Tests whether accounts were disabled within 24 hours |\n\nPayroll works well as the independent source because every departing employee gets a final paycheck, whether or not HR recorded the termination correctly.\n\nSo the procedure mainly tests whether the population of terminations is complete. See [Is the Population Complete?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-population-complete)",
+      "text": "A sample's results apply only to items that could have been selected. A departure missing from the list can never be tested.\n\nSo before sampling, the service auditor evaluates whether the population is complete and accurate. For a list the company produced, it checks the query's period and filters and compares it with an independent source. Tracing items from that source into the list is what tests completeness.\n\nPayroll suits Bear Co. because every departing employee gets a final paycheck, whether or not HR recorded the departure correctly.\n\nSee [Is the Population Complete?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-population-complete)",
       "followups": [
         "Would contractors show up in payroll's final paychecks?",
         "How does checking the query's period and filters help?",
         "Does the same check apply to a report a control uses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00767.mcq-explain-choices": 1,
-    "MCQ-ISC-00767.mcq-concept": 1,
+    "MCQ-ISC-00767.mcq-explain-choices": 2,
+    "MCQ-ISC-00767.mcq-concept": 2,
     "MCQ-ISC-00767.mcq-remember": 1
   }
 }

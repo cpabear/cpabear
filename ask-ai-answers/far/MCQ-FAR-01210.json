@@ -3,16 +3,16 @@
   "hash": "7f02742e6a30",
   "answers": [
     {
-      "id": "MCQ-FAR-01210.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01210.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $36,000. Maintenance included in a product's price is a separate performance obligation: it takes its share of the price, allocated by standalone selling prices, and that share is earned over the coverage period.\n\n**$24,000.** This earns a full year of the plans in Year 1: $48,000 × 12/24 = $24,000 left. The ovens were sold on July 1, so only 6 of the 24 months passed by December 31, Year 1.\n\n**$36,000.** This is the answer. Each plan's share is $4,800 × 500/5,000 = $480, or $48,000 for 100 ovens. Six months are earned, $12,000, and 18 months remain: $48,000 × 18/24 = $36,000.\n\n**$37,500.** This gives each plan its full $500 standalone price: 100 × $500 × 18/24. The bundle sells for $4,800, $200 less than the $5,000 total of standalone prices, and that discount is shared by the oven and the plan in proportion to their standalone selling prices.\n\n**$48,000.** This defers the plans' whole share and earns none of it in Year 1. Polar performed six months of maintenance in Year 1, so a quarter of the share is revenue.\n\n| Item | Amount |\n|---|---:|\n| Plans' share of the price (100 × $480) | $48,000 |\n| Earned in Year 1 (6/24) | (12,000) |\n| Unearned service revenue, December 31, Year 1 | $36,000 |\n\nThe $60 per oven for the assurance warranty, $6,000 in all, is accrued separately as warranty expense and a warranty liability.",
+      "text": "The answer is $36,000. The included maintenance plan takes its share of the price by standalone selling price. That share is earned over 24 months.\n\n**$24,000.** This earns a full year of the plans. The ovens were sold July 1, so only 6 months have passed.\n\n**$36,000.** This is the answer. The standalone prices total $4,500 + $500 = $5,000. Each plan gets $4,800 × $500 ÷ $5,000 = $480, or $48,000 in all. With 18 of 24 months left, $36,000 is unearned.\n\n**$37,500.** This gives each plan its full $500 price. The bundle discount must be shared with the oven.\n\n**$48,000.** This earns nothing in Year 1, although six months of service have been given.",
       "followups": [
         "How much revenue does Polar recognize for the ovens?",
         "What if the plan began when the assurance warranty expired?",
         "What if Polar could not separate the two kinds of coverage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01210.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01210.mcq-explain-choices": 1,
+    "MCQ-FAR-01210.mcq-explain-choices": 2,
     "MCQ-FAR-01210.mcq-concept": 1,
     "MCQ-FAR-01210.mcq-steps": 1
   }

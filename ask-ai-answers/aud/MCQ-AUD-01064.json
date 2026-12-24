@@ -3,33 +3,33 @@
   "hash": "742aa93da8cc",
   "answers": [
     {
-      "id": "MCQ-AUD-01064.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01064.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the date of the predecessor's report and the type of opinion expressed. When a predecessor audited the prior period and its report is not reissued, the successor's report includes an other-matter paragraph stating that other auditors audited the prior-period statements, the date of their report, and the type of opinion they expressed.\n\n**The predecessor firm's name, so that readers can identify it.** The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's. The stem says neither happened, so the paragraph refers only to \"other auditors.\"\n\n**The successor's own opinion on the Year 1 financial statements.** Honeycomb & Hollow did not audit Year 1, so it has no basis for an opinion on it. Its opinion covers only Year 2.\n\n**A statement that the successor reviewed the predecessor's working papers.** The successor may not base its opinion in part on the predecessor's work, so its report does not describe the predecessor's working papers or its review of them. Any such review is part of the successor's own evidence gathering, not something it reports.\n\n**The date of the predecessor's report and the type of opinion expressed.** This is the answer: here, a report dated March 3, Year 2, expressing an unmodified opinion. If the opinion had been modified, the paragraph would also give the reasons, and if the predecessor's report had included an emphasis-of-matter or other-matter paragraph, it would describe its nature.",
+      "text": "The answer is the date of the predecessor's report and the type of opinion expressed. When that report is not reissued, the successor adds an other-matter paragraph saying other auditors audited Year 1, with the date and type of opinion.\n\n**The predecessor firm's name, so that readers can identify it.** It is named only if its practice merged with or was acquired by the successor's.\n\n**The successor's own opinion on the Year 1 financial statements.** The successor did not audit Year 1, so it has no basis for an opinion on it.\n\n**A statement that the successor reviewed the predecessor's working papers.** The successor may not base its opinion on the predecessor's work, so it does not mention that review.\n\n**The date of the predecessor's report and the type of opinion expressed.** This is the answer: March 3, Year 2, unmodified. A modified opinion would need its reasons too.",
       "followups": [
         "What if the predecessor's opinion had been qualified?",
         "When may the successor name the predecessor?",
         "What changes if the predecessor reissues its report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01064.mcq-concept.v1",
+      "id": "MCQ-AUD-01064.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the successor's report says about a prior period audited by another firm.\n\nComparative statements put two years side by side, but the successor audited only one of them. Readers still need to know that the earlier year was audited and what that audit concluded, without being led to think the successor stands behind it. When the predecessor's report is **reissued**, both reports appear and the predecessor's speaks for itself. When it is **not reissued**, as for Polar, the successor's report carries an other-matter paragraph that states:\n\n- that the prior-period statements were audited by other auditors,\n- the date of their report,\n- the type of opinion expressed, and the reasons if it was modified, and\n- the nature of any emphasis-of-matter or other-matter paragraph in that report.\n\nThe successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's, and its own opinion covers only the year it audited.\n\nFollowing the chapter's example language, Honeycomb & Hollow's paragraph would read along these lines: \"The financial statements of Polar Inc. as of and for the year ended December 31, Year 1, were audited by other auditors, whose report dated March 3, Year 2, expressed an unmodified opinion on those statements.\" No firm name, no opinion of the successor's own on Year 1, and no mention of the predecessor's working papers. See [A Predecessor Audited the Prior Period](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#a-predecessor-audited-the-prior-period).",
+      "text": "Readers need to know that the earlier year was audited, without thinking the successor stands behind it. If the predecessor's report is not reissued, the successor's other-matter paragraph states:\n\n- that the prior-period statements were audited by other auditors,\n- the date of their report,\n- the type of opinion expressed, and the reasons if it was modified, and\n- the nature of any emphasis-of-matter or other-matter paragraph in that report.\n\nThe successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's, and it gives no opinion of its own on Year 1. So Polar's paragraph says other auditors audited Year 1 and expressed an unmodified opinion in a report dated March 3, Year 2. See [A Predecessor Audited the Prior Period](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#a-predecessor-audited-the-prior-period).",
       "followups": [
         "What does a reissuing predecessor do before reissuing?",
         "What if Year 1 had been restated since March 3?",
         "Does the successor review the predecessor's working papers at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01064.mcq-explain-choices": 1,
-    "MCQ-AUD-01064.mcq-concept": 1,
+    "MCQ-AUD-01064.mcq-explain-choices": 2,
+    "MCQ-AUD-01064.mcq-concept": 2,
     "MCQ-AUD-01064.mcq-remember": 1
   }
 }

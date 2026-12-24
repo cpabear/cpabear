@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.fiduciary-exemptions.card-example.v1",
+          "id": "tcp-trusts.fiduciary-exemptions.card-example.v2",
           "preset": "card-example",
-          "text": "Suppose each of three taxpayers pays out all of its income and is left with a $5,000 capital gain that stays in corpus:\n\n- **Trust that must pay out all of its income:** $5,000 - $300 = $4,700 taxable.\n- **Trust that may keep its income:** $5,000 - $100 = $4,900 taxable.\n- **Estate:** $5,000 - $600 = $4,400 taxable.\n\nNow change one fact. Suppose the first trust's instrument had said that the trustee **may** pay out the income, not that the trustee **must**. Its exemption would be $100, even in a year when it paid out every dollar.\n\nNow change a different one: the first trust still must pay out all of its income, but this year it also gives its beneficiary $2,000 of corpus. That makes it complex for the year. Its exemption is still $300.",
+          "text": "Each pays out all its income and keeps a $5,000 capital gain:\n\n- **Must pay out all income:** $5,000 - $300 = $4,700 taxable.\n- **May keep income:** $5,000 - $100 = $4,900.\n- **Estate:** $5,000 - $600 = $4,400.\n\nIf the first trust also gives $2,000 of corpus, it is complex that year but keeps $300.",
           "followups": [
             "How can a revocable trust get the estate's exemption?",
             "Does the exemption reduce what beneficiaries report?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "tcp-trusts.fiduciary-exemptions.card-plain": 1,
-        "tcp-trusts.fiduciary-exemptions.card-example": 1,
+        "tcp-trusts.fiduciary-exemptions.card-example": 2,
         "tcp-trusts.fiduciary-exemptions.card-matters": 1
       }
     },
@@ -382,9 +382,9 @@
       "hash": "a52deef96f2a",
       "answers": [
         {
-          "id": "tcp-trusts.revocable-vs-irrevocable.card-plain.v1",
+          "id": "tcp-trusts.revocable-vs-irrevocable.card-plain.v2",
           "preset": "card-plain",
-          "text": "The test is whether the grantor can change their mind. A revocable trust is like moving money to a different drawer in your own desk. It has a new label, but it is still yours: you pay tax on what it earns, and it counts as yours when you die. The one thing it does change is paperwork, because property in the trust skips the probate court.\n\nAn irrevocable trust with no strings is money that has left the house. The trust or its beneficiaries deal with the tax, and it is generally no longer yours at death. Giving it up is a gift, on the day you do it.",
+          "text": "The test is whether the grantor can take it back. A revocable trust is still yours: you pay tax on its income, and it is in your estate. It only avoids probate. An irrevocable trust with no strings is a gift. It is taxed separately and generally leaves your estate.",
           "followups": [
             "What strings bring assets back into the estate?",
             "What basis do heirs get under each trust?",
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.revocable-vs-irrevocable.card-matters.v1",
+          "id": "tcp-trusts.revocable-vs-irrevocable.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many people sign a living trust believing it saves estate tax. It does not. A family counting on it finds the whole trust in the gross estate, and by then nothing can be done.\n\nThe irrevocable trust does remove assets and their growth, at a price: the grantor can never get the property back, uses up some of the lifetime gift tax exclusion now, and gives up the new basis at death. For a client whose estate is far below the taxable level, that lost basis may cost the heirs more than the estate tax they were never going to pay. The right choice depends on the size of the estate, not on which trust sounds more serious.",
+          "text": "A living trust does not save estate tax, though many believe it does. An irrevocable trust can, but you lose the property, use gift exclusion, and give up the step-up in basis. For a small estate, that lost basis may cost heirs more than any estate tax.",
           "followups": [
             "Does a living trust save any income tax?",
             "What happens to a revocable trust at death?",
@@ -419,9 +419,9 @@
         }
       ],
       "versions": {
-        "tcp-trusts.revocable-vs-irrevocable.card-plain": 1,
+        "tcp-trusts.revocable-vs-irrevocable.card-plain": 2,
         "tcp-trusts.revocable-vs-irrevocable.card-example": 1,
-        "tcp-trusts.revocable-vs-irrevocable.card-matters": 1
+        "tcp-trusts.revocable-vs-irrevocable.card-matters": 2
       }
     },
     {
@@ -500,9 +500,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.section-645-election.card-matters.v1",
+          "id": "tcp-trusts.section-645-election.card-matters.v2",
           "preset": "card-matters",
-          "text": "The gain is mostly time and convenience: one return to prepare in place of two, and beneficiaries who can pay tax on some of the income a year later. The $600 exemption is a small extra.\n\nThe deadline is what people lose. The election is due with the estate's first income tax return, extensions included. A trustee who settles into calendar-year filing and hears about the election a year or two later has usually missed it. It also cannot be undone, so the executor and the trustee should compare both schedules before signing. For a trust that will pay everything out within a few months, the benefit may be small.",
+          "text": "The election means one return, a possible fiscal year, and a $600 exemption. But it is due with the estate's first income tax return, including extensions, and cannot be undone. A trustee who learns of it later has usually missed it, so compare both options early.",
           "followups": [
             "Which form makes the election?",
             "Why would beneficiaries like a fiscal year?",
@@ -515,7 +515,7 @@
       "versions": {
         "tcp-trusts.section-645-election.card-plain": 1,
         "tcp-trusts.section-645-election.card-example": 1,
-        "tcp-trusts.section-645-election.card-matters": 1
+        "tcp-trusts.section-645-election.card-matters": 2
       }
     },
     {
@@ -970,9 +970,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.capital-gains-in-dni.card-matters.v1",
+          "id": "tcp-trusts.capital-gains-in-dni.card-matters.v2",
           "preset": "card-matters",
-          "text": "Trusts reach the highest rates at a low income, so a gain is often cheaper on a beneficiary's return. Suppose the trust would pay 20% and the beneficiary 15%: on a $40,000 gain, that is $2,000 of difference, before the net investment income tax.\n\nA trustee cannot get there just by writing a check. If the instrument gives no authority over gains, a larger payment is only a distribution of corpus, and the trust still owes the tax. And in the final year, a preparer who follows the usual habit of leaving gains out taxes the trust on income that belongs to the beneficiaries, when there is no trust left to pay.",
+          "text": "Trusts hit top rates early, so a gain may be cheaper for a beneficiary. On $40,000, 15% instead of 20% saves $2,000. But a payment alone does not move gains without authority to do so. In the final year, leaving gains out wrongly taxes the trust on the beneficiaries' income.",
           "followups": [
             "What language gives the trustee this discretion?",
             "Do gains in DNI keep their long-term character?",
@@ -985,7 +985,7 @@
       "versions": {
         "tcp-trusts.capital-gains-in-dni.card-plain": 1,
         "tcp-trusts.capital-gains-in-dni.card-example": 1,
-        "tcp-trusts.capital-gains-in-dni.card-matters": 1
+        "tcp-trusts.capital-gains-in-dni.card-matters": 2
       }
     },
     {
@@ -1158,9 +1158,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.in-kind-distribution.card-matters.v1",
+          "id": "tcp-trusts.in-kind-distribution.card-matters.v2",
           "preset": "card-matters",
-          "text": "The choice moves $8,000 between people and between kinds of income. With the election, the trust reports an $8,000 capital gain but deducts $8,000 more of ordinary income. The beneficiary reports $8,000 more ordinary income now, and has $8,000 less gain when they sell.\n\nThat tends to pay off when the trust is at 37% and the beneficiary is at a much lower rate. It backfires when the beneficiary is also in a high bracket, or plans to hold the stock for years, because tax comes due early. And it cannot be aimed at one block of stock: the election covers everything the trust distributes in kind that year.",
+          "text": "The election shifts $8,000: the trust has an $8,000 capital gain but deducts $8,000 more of ordinary income, and the beneficiary has more ordinary income now but less gain later. It helps when the trust's rate is far higher than the beneficiary's. It covers all in-kind distributions that year.",
           "followups": [
             "Where is the election made?",
             "Is the beneficiary taxed without receiving any cash?",
@@ -1173,7 +1173,7 @@
       "versions": {
         "tcp-trusts.in-kind-distribution.card-plain": 1,
         "tcp-trusts.in-kind-distribution.card-steps": 1,
-        "tcp-trusts.in-kind-distribution.card-matters": 1
+        "tcp-trusts.in-kind-distribution.card-matters": 2
       }
     },
     {
@@ -1393,9 +1393,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-trusts.form-1041-filing.card-matters.v1",
+          "id": "tcp-trusts.form-1041-filing.card-matters.v2",
           "preset": "card-matters",
-          "text": "Trustees are often relatives doing the job once in their lives. They reason that the trust paid out everything, owes no tax, and has nothing to file. With $600 or more of gross income, that is wrong, and there can be a penalty for each K-1 that is missing even when no tax is due.\n\nThe beneficiaries feel it as well. They cannot report their share correctly until the K-1 arrives, and a trust on extension can send it as late as the end of September. By then beneficiaries must have extended their own returns or filed with a guess. A trustee who files by April 15 saves everyone a second round.",
+          "text": "Family trustees may think that paying out everything means nothing to file. With $600 of gross income, that is wrong, and missing K-1s can bring penalties. Beneficiaries need the K-1s for their own returns, so a late trust filing delays them.",
           "followups": [
             "What does the extension not extend?",
             "When must a trust make estimated payments?",
@@ -1408,7 +1408,7 @@
       "versions": {
         "tcp-trusts.form-1041-filing.card-plain": 1,
         "tcp-trusts.form-1041-filing.card-example": 1,
-        "tcp-trusts.form-1041-filing.card-matters": 1
+        "tcp-trusts.form-1041-filing.card-matters": 2
       }
     },
     {

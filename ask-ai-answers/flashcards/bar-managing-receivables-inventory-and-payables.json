@@ -100,9 +100,9 @@
       "hash": "92bdff2328f1",
       "answers": [
         {
-          "id": "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-plain.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-plain.v2",
           "preset": "card-plain",
-          "text": "Give new customers 60 days to pay, and your old customers will take 60 days too. They were content with 30, and you gain no sales from them. You just wait longer for money you were going to get anyway.\n\nThat wait is the cost people forget. No bill arrives for it. The company simply has more of its cash sitting in other people's hands, and has to borrow, or do without what that cash could have earned.\n\nSo count what the change does to **every** customer it touches. The new sales come from a few of them; the longer wait comes from all of them.",
+          "text": "Give new customers 60 days and old customers take 60 days too, though they buy no more. You wait longer for money you would have had anyway. No bill shows that cost, but the cash is tied up, so you borrow or lose its earnings. Count the longer wait on **every** affected receivable.",
           "followups": [
             "How is the carrying cost calculated?",
             "Can longer terms be offered only to new customers?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-plain": 2,
         "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-example": 1,
         "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-matters": 1
       }
@@ -617,9 +617,9 @@
       "hash": "d6d96d02807d",
       "answers": [
         {
-          "id": "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-plain.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-plain.v2",
           "preset": "card-plain",
-          "text": "If you suddenly needed four times as much milk, you would not buy four times as much on each trip **or** go to the store four times as often. The sensible answer is a bit of both: twice as much, twice as often.\n\nThat is why the order size only doubles. The added demand is shared between bigger orders and more of them, which is what the square root does.\n\nThe same logic explains the other two. If storage gets dearer, order less at a time. If placing an order gets cheaper, there is less reason to make each one large, so order small and often.",
+          "text": "Because EOQ is a square root, four times the demand means orders twice as big, placed twice as often. The extra demand is split between size and frequency. Higher holding cost means smaller orders. Cheaper ordering also means smaller, more frequent orders, since there is less reason to buy in bulk.",
           "followups": [
             "What happens to the number of orders per year?",
             "How much does doubling the holding cost change it?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-plain": 2,
         "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-example": 1,
         "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-matters": 1
       }
@@ -723,9 +723,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-example.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. looks at spare parts in blocks of 50. Storing each block costs $200 a year.\n\n| Safety stock | Shortage cost the block saves | Cost of the block | Add it? |\n|---|---:|---:|---|\n| First 50 | $500 | $200 | Yes |\n| Next 50 | $240 | $200 | Yes |\n| Next 50 | $90 | $200 | No |\n\nGrizzly stops at **100 units** and accepts that it will still run short now and then, at a cost of $90 a year or more. Going further would spend $200 to save $90.\n\nIf a shortage meant losing a customer instead of paying for a courier, the $90 might be $900, and the third block would be worth it.",
+          "text": "Grizzly Inc. holds spare parts in blocks of 50, each costing $200 a year to store.\n\n| Safety stock | Shortage cost the block saves | Cost of the block | Add it? |\n|---|---:|---:|---|\n| First 50 | $500 | $200 | Yes |\n| Next 50 | $240 | $200 | Yes |\n| Next 50 | $90 | $200 | No |\n\nGrizzly stops at **100 units** and accepts some shortages, because the third block costs $200 to save only $90. If a shortage lost a customer and that block saved $900, it would be worth adding.",
           "followups": [
             "What if storage cost $100 per block?",
             "What is Grizzly's total saving from 100 units?",
@@ -749,7 +749,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-example": 2,
         "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-matters": 1
       }
     },
@@ -852,9 +852,9 @@
       "hash": "c97db6809ed0",
       "answers": [
         {
-          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-plain.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-plain.v2",
           "preset": "card-plain",
-          "text": "A lender taking your goods as security wants to know how sure it is of finding them if you do not pay. The three arrangements are three levels of \"sure\".\n\nWith a **blanket lien**, it has a claim on whatever is in the shop, and you go on selling as usual. With a **trust receipt**, each item is on a list, by serial number, and when one sells, you pay back the loan on that one. With a **warehouse receipt**, the goods are locked up by someone else, and you get them only when the lender says so.\n\nMore certainty for the lender means more trouble for you.",
+          "text": "These are three levels of lender certainty. With a **blanket lien**, the lender has a claim on whatever inventory you have, and you sell freely. With a **trust receipt**, items are listed by serial number and you repay as each sells. With a **warehouse receipt**, someone else locks up the goods until the lender releases them.",
           "followups": [
             "Which goods suit each arrangement?",
             "What is a field warehouse?",
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-example.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-example.v2",
           "preset": "card-example",
-          "text": "Three companies need to borrow against their stock:\n\n- **Cub Co.** runs a gift shop with 4,000 different small items. Listing them would be hopeless, so its bank takes a **blanket lien**.\n- **Bear Co.** sells motorboats, each with a serial number and a $60,000 price. Its lender uses **trust receipts**: sell boat 1187 on Tuesday, repay the loan on boat 1187.\n- **Grizzly Inc.** holds 900 tons of wheat it will mill over the winter. The wheat sits in an independent warehouse, which releases a load only after the lender approves: a **warehouse receipt**.\n\nThe kind of goods nearly picks the loan. Wheat has no serial numbers, and gift items have too many.",
+          "text": "- **Cub Co.'s gift shop** has 4,000 small items, too many to list, so its bank takes a **blanket lien**.\n- **Bear Co.** sells $60,000 motorboats with serial numbers, so its lender uses **trust receipts** and is repaid as each boat sells.\n- **Grizzly Inc.** stores 900 tons of wheat in an independent warehouse, which releases loads only with the lender's approval: a **warehouse receipt**.",
           "followups": [
             "What if Bear sold a boat and did not tell the lender?",
             "Why would Grizzly accept such tight control?",
@@ -889,8 +889,8 @@
         }
       ],
       "versions": {
-        "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-plain": 2,
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-example": 2,
         "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-matters": 1
       }
     },
@@ -923,9 +923,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-matters.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-matters.v2",
           "preset": "card-matters",
-          "text": "Protection for the lender is what lets a weak borrower get a loan at all. A young company with poor credit may be refused an ordinary bank line and yet be able to borrow against grain in a guarded warehouse. Knowing that gives its owner another door to try.\n\nIt comes at a price, so the best-protected loan is not the cheapest for the borrower: warehouse fees and delays are added to the interest. A strong company that agrees to one is paying for security that its lender did not need to ask for. A lender who settles for a blanket lien from a shaky borrower has made the opposite mistake.",
+          "text": "Stronger security can get a weak borrower a loan it could not otherwise get, such as borrowing against grain in a guarded warehouse. But it costs more in fees and delays. A strong firm agreeing to a warehouse receipt pays for protection its lender did not need. A lender accepting a blanket lien from a shaky borrower takes too much risk.",
           "followups": [
             "How are warehouse fees added to the effective rate?",
             "What other loans can a weak borrower get?",
@@ -938,7 +938,7 @@
       "versions": {
         "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-plain": 1,
         "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-example": 1,
-        "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-matters": 1
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-matters": 2
       }
     },
     {
@@ -1087,9 +1087,9 @@
       "hash": "3989ae8b217f",
       "answers": [
         {
-          "id": "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-plain.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-plain.v2",
           "preset": "card-plain",
-          "text": "You lose the same discount whether you pay on day 30 or day 60. Paying on day 60 spreads that loss over more days, so per day it looks cheaper. The formula reports a lower rate and seems to be congratulating you.\n\nWhat it cannot see is the supplier's face. You agreed to 30 days and took 60. Next time there may be a late fee, or no discount offered, or a demand for cash before anything ships. None of that is in the formula.\n\nAsking for 60 days and getting a yes is a different thing. Then it is a deal, not a broken promise.",
+          "text": "The same lost discount spread over more days works out to a lower yearly rate. The formula cannot see the damage: you agreed to 30 days and took 60, so you may face late fees, lost discounts, or cash-in-advance terms. Asking for 60 days and getting a yes is different, since that is a deal.",
           "followups": [
             "How much does the rate fall at 60 days?",
             "How can a company negotiate longer terms?",
@@ -1124,7 +1124,7 @@
         }
       ],
       "versions": {
-        "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-plain": 2,
         "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-example": 1,
         "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-matters": 1
       }
@@ -1181,9 +1181,9 @@
       "hash": "f5d2a287f8bc",
       "answers": [
         {
-          "id": "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-plain.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-plain.v2",
           "preset": "card-plain",
-          "text": "A friend who says, \"Sure, call me if you ever need a couch to sleep on\" probably means it. A hotel that has your booking and your deposit **has** to have a room for you.\n\nA line of credit is the friend. The bank says how much it expects to lend, and in normal times it does. If you hit trouble, or the bank does, it may say no, and you have no right to complain.\n\nA revolving credit agreement is the booking. The bank must lend up to the limit for as long as the contract runs. It charges you for the part you do not use, because it has to keep it ready.",
+          "text": "A line of credit is like a friend saying you can probably sleep on their couch: the bank expects to lend but can refuse. A revolving credit agreement is like a paid hotel booking: the bank must lend up to the limit for the term. It charges a fee on the unused part for keeping it ready.",
           "followups": [
             "How is the commitment fee calculated?",
             "Can I borrow, repay, and borrow again?",
@@ -1218,7 +1218,7 @@
         }
       ],
       "versions": {
-        "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-plain": 2,
         "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-example": 1,
         "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-matters": 1
       }
@@ -1287,9 +1287,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-steps.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Cost of skipping, per period.** Give up $1 to keep $99: 1 ÷ 99 = 1.0101%.\n2. **Turn it into a year.** The extra credit runs 45 - 15 = 30 days: 1.0101% × 365 ÷ 30 = **12.29%**.\n3. **Real cost of the loan.** Only 85% is usable: 7% ÷ 85% = **8.24%**.\n4. **Compare.** 8.24% is less than 12.29%, so **borrow and take the discount**.\n\nOn a $100,000 invoice: the discount saves $1,000, and $99,000 of usable money for 30 days costs $99,000 × 8.24% × 30 ÷ 365 = about $670.\n\nThe usual slips are using 7% as the loan's cost, and using 45 days for the credit period, which gives 8.2% and makes it look like a tie.",
+          "text": "1. **Cost of skipping per period:** 1 ÷ 99 = 1.0101%.\n2. **Annualize** over the extra 45 - 15 = 30 days: 1.0101% × 365 ÷ 30 = **12.29%**.\n3. **Loan cost:** only 85% is usable, so 7% ÷ 85% = **8.24%**.\n4. **Compare:** 8.24% is less than 12.29%, so **borrow and take the discount**.\n\nThe slips are using 7% as the loan cost, or 45 days as the extra period.",
           "followups": [
             "How much must be borrowed to pay $99,000?",
             "What if the bank deducted interest up front?",
@@ -1313,7 +1313,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-steps": 2,
         "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-matters": 1
       }
     }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00519.mcq-concept.v1",
+      "id": "MCQ-BAR-00519.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a seller presents a contract on the balance sheet when revenue and billings run at different paces.\n\nThe idea: revenue tracks what Kodiak has done; billings track what it has asked to be paid. If it has billed more than it has earned, it owes the customer performance for the difference. If it has earned more than it has billed, it has a right to payment that still depends on finishing the work.\n\nThe rule:\n\n| Position | Meaning | Reported as |\n|---|---|---|\n| Revenue recognized exceeds billings | Earned but not yet billed | Contract asset |\n| Billings exceed revenue recognized | Billed but not yet earned | Contract liability |\n| Billings not yet collected | Unconditional right to payment | Accounts receivable |\n\nCollections never enter the contract asset or liability. They only reduce receivables.\n\nFor Kodiak:\n\n- Percent complete: $1,280,000 ÷ $3,200,000 = 40%\n- Revenue: 40% × $4,000,000 = $1,600,000\n- Billings less revenue: $1,800,000 - $1,600,000 = $200,000 contract liability\n- Billings less collections: $1,800,000 - $1,500,000 = $300,000 accounts receivable\n\nSo Kodiak reports a $200,000 contract liability. Polar's warehouse in the chapter's example shows the opposite case: there, revenue ran ahead of billings, and the difference was a contract asset. See [Example: Polar Inc. Builds a Warehouse](/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-polar-inc-builds-a-warehouse).",
+      "text": "Revenue tracks what Kodiak has done. Billings track what it has asked to be paid.\n\n| Position | Meaning | Reported as |\n|---|---|---|\n| Revenue recognized exceeds billings | Earned but not yet billed | Contract asset |\n| Billings exceed revenue recognized | Billed but not yet earned | Contract liability |\n| Billings not yet collected | Unconditional right to payment | Accounts receivable |\n\nCollections only reduce receivables. Kodiak earned $1,600,000 and billed $1,800,000, so it has a $200,000 contract liability.\n\nSee [Example: Polar Inc. Builds a Warehouse](/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-polar-inc-builds-a-warehouse).",
       "followups": [
         "How does a receivable differ from a contract asset?",
         "What entry records Kodiak's billing of $1,800,000?",
         "Do costs incurred ever affect the contract position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00519.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00519.mcq-explain-choices": 1,
-    "MCQ-BAR-00519.mcq-concept": 1,
+    "MCQ-BAR-00519.mcq-concept": 2,
     "MCQ-BAR-00519.mcq-steps": 1
   }
 }

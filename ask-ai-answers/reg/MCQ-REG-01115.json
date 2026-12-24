@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01115.mcq-concept.v1",
+      "id": "MCQ-REG-01115.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how filing status sets the child tax credit's phase-out threshold.\n\nThe idea: filing status shapes much more than the rate brackets. Many credits and deductions shrink as income rises, and the point where they start to shrink depends on filing status. For the child tax credit, the law draws only one line: a joint return gets a $400,000 threshold, and everyone else, including a head of household and a qualifying surviving spouse, gets $200,000.\n\nThe rule, as the question gives it: the credit is $2,200 per qualifying child, reduced by $50 for each $1,000, or fraction of $1,000, by which modified AGI exceeds the threshold. The reduction applies to the total credit, not to each child separately, and any fraction of $1,000 counts as a full $1,000.\n\nApplied to Opal: as a head of household, her threshold is $200,000. Her modified AGI of $214,400 is $14,400 over, which counts as 15 thousands. The reduction is 15 × $50 = $750. Her credit before the phase-out is 2 × $2,200 = $4,400, so her credit is $4,400 - $750 = $3,650. Had she been able to file jointly, the $400,000 threshold would have left the full $4,400.\n\nSee [How Filing Status Affects the Rest of the Return](/reg/taxation-of-individuals/filing-status#how-filing-status-affects-the-rest-of-the-return) for the other provisions that turn on filing status.",
+      "text": "Filing status sets where many credits start to phase out. For the child tax credit, a joint return's threshold is $400,000. Everyone else, including head of household, gets $200,000.\n\nThe credit drops $50 for each $1,000, or part of $1,000, of modified AGI over the threshold. The cut applies to the total credit.\n\nOpal is $214,400 - $200,000 = $14,400 over, which counts as 15 thousands. So 15 × $50 = $750 comes off 2 × $2,200 = $4,400, leaving $3,650. See [How Filing Status Affects the Rest of the Return](/reg/taxation-of-individuals/filing-status#how-filing-status-affects-the-rest-of-the-return).",
       "followups": [
         "Which filing statuses share the largest standard deduction?",
         "How does filing separately change the SALT cap?",
         "What is the capital loss limit for each status?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01115.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01115.mcq-explain-choices": 1,
-    "MCQ-REG-01115.mcq-concept": 1,
+    "MCQ-REG-01115.mcq-concept": 2,
     "MCQ-REG-01115.mcq-steps": 1
   }
 }

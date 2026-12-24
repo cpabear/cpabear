@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00035",
+  "hash": "fa2fd75691c2",
+  "answers": [
+    {
+      "id": "TBS-AUD-00035.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The accounting for a claim depends on how likely a loss is, and the lawyer's response is the auditor's key corroboration of management's view.\n\n- **Probable and estimable.** Accrue and disclose. In a range with no better estimate, accrue the minimum.\n- **Reasonably possible.** Disclose, with no accrual.\n- **Remote.** Neither accrue nor disclose.\n- **Unasserted claim.** If assertion is probable, the same likelihood tests apply.\n- **Timing.** What matters is whether the underlying event happened by year-end, not when suit was filed.\n\nFor Coldbrook, weigh counsel's wording matter by matter and watch for matters the schedule omits. See [Reading the Lawyer's Evaluation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#reading-the-lawyers-evaluation).",
+      "followups": [
+        "What does a letter of audit inquiry contain?",
+        "What wording from counsel supports a remote loss?",
+        "How are unasserted claims handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00035.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Harlan (B2, C2).** The Response From Outside Counsel says a loss is probable, with a range in which no amount is a better estimate than another. Accrue and disclose the $400,000 minimum.\n2. **Tri-County (B3, C3).** Counsel says the action will not result in liability, so the loss is remote. No accrual or disclosure is required, and the accrual is 0.\n3. **Department of Labor (B4, C4).** A loss is only reasonably possible. Disclose the matter, with no accrual, and enter 0.\n4. **Marston (B5, C5).** The collision happened on December 18, Year 2, and counsel finds the $150,000 loss probable. Accrue $150,000 and disclose, even though suit came in January.\n5. **Fertilizer spill (B6, C6).** The insurer's records request makes a claim probable to be asserted, and the outcome is reasonably possible. Disclose with no accrual, and enter 0.\n6. **Rhodes (B2 of the second table).** \"Meritorious defenses\" does not say how likely a loss is. Ask counsel to clarify its evaluation, and document the result.\n7. **Pruitt invoices (B3).** The Legal Expense Detail shows advice on a state notice of violation that the schedule omits. Ask management, and have management prepare a letter of inquiry to Pruitt, which replies to the auditor.",
+      "followups": [
+        "How much of the Harlan range is disclosed?",
+        "Why can't a representation replace a lawyer's letter?",
+        "What if counsel cannot evaluate the Rhodes outcome?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00035.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Management's Schedule of Legal Matters.** This lists management's view of each matter, its damages sought, and what it accrued. Test those views rather than adopting them, and note event dates, especially for matters 4 and 6. The list also lets you spot what is missing.\n\n**Response From Outside Counsel.** This drives Part 1 and the Rhodes response. For each matter, read counsel's exact likelihood wording and any estimate. Note the materiality limit and date it covers.\n\n**Legal Expense Detail.** Compare each vendor and description with the schedule. This is for the question about Pruitt Environmental Law Group, so decide what those invoices suggest. Other vendors' entries matter only as a completeness check.",
+      "followups": [
+        "How do auditors search for unlisted claims?",
+        "What limits can a lawyer place on a response?",
+        "When must management's accrual be challenged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00035.tbs-concept": 1,
+    "TBS-AUD-00035.tbs-steps": 1,
+    "TBS-AUD-00035.tbs-exhibits": 1
+  }
+}

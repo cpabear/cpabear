@@ -3,16 +3,16 @@
   "hash": "db6be7178e0d",
   "answers": [
     {
-      "id": "MCQ-REG-01215.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01215.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is elective deferrals to a 401(k) plan. Amounts left out of box 1 already get their tax benefit through the exclusion, so deducting them again counts the same dollars twice.\n\n**State income tax withheld.** Withholding is paid out of wages, and box 1 includes it. The tax is deductible only as an itemized deduction for state and local taxes on Schedule A, within the cap, so deducting it there is not a double count.\n\n**Elective deferrals to a 401(k) plan.** This is the answer. Pretax deferrals, shown in box 12 with code D, are left out of box 1 wages. Form 1040 has no deduction for them, so any deduction a preparer enters for them counts them twice. The same is true of employer contributions to an HSA, shown with code W.\n\n**Deposits to an HSA from the employee's own account.** These come from wages already taxed in box 1, so they are not excluded. The employee deducts them on Form 8889 and Schedule 1, as Owen deducted the $3,000 he deposited himself in Exercise 1, as long as total contributions stay within the annual limit.\n\n**Contributions to a traditional IRA.** These also come from taxed wages. They are deductible on Schedule 1 when the rules for active participants and MAGI allow, and any nondeductible part goes on Form 8606 as basis.\n\nThe check is simple: compare each adjustment on Schedule 1 with the box 12 codes on every Form W-2, and remove any deduction for an amount that is already out of box 1.",
+      "text": "The answer is elective deferrals to a 401(k) plan. They are already left out of box 1 wages, so deducting them again would count the same dollars twice.\n\n**State income tax withheld.** Box 1 includes this money. Deducting the tax on Schedule A, within the cap, is not a double count.\n\n**Elective deferrals to a 401(k) plan.** This is the answer. Pretax deferrals (box 12, code D) are excluded from box 1, and Form 1040 has no deduction for them. Employer HSA contributions (code W) work the same way.\n\n**Deposits to an HSA from the employee's own account.** These come from wages already taxed in box 1. The employee may deduct them on Form 8889 and Schedule 1, up to the annual limit.\n\n**Contributions to a traditional IRA.** These also come from taxed wages. They are deductible when the active participant and MAGI rules allow. Any nondeductible part is basis on Form 8606.",
       "followups": [
         "Where does Form W-2 report 401(k) deferrals?",
         "Why can't Owen deduct Polar's HSA contributions?",
         "How does active participant status affect the IRA deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01215.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01215.mcq-explain-choices": 1,
+    "MCQ-REG-01215.mcq-explain-choices": 2,
     "MCQ-REG-01215.mcq-concept": 1
   }
 }

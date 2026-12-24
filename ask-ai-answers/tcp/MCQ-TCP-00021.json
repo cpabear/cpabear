@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00021.mcq-concept.v1",
+      "id": "MCQ-TCP-00021.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests imputed interest on a gift loan that charges some interest, but less than the AFR.\n\nThe idea: when a parent lends money at a low rate, the child gets the use of money at a discount. Section 7872 treats the parent as charging interest at the applicable federal rate (AFR) anyway. The shortfall, the forgone interest, is treated as a gift from parent to child, which the child then pays back as interest.\n\nThe rules for a gift loan:\n\n- Forgone interest is interest at the AFR minus the interest actually charged.\n- The lender reports interest income on both the interest actually paid and the forgone interest, so her total equals interest at the AFR.\n- The borrower is treated as paying that interest, deductible only if it qualifies as investment or home mortgage interest.\n- Gift loans of $100,000 or less get relief tied to the borrower's investment income. Larger loans get none.\n\n| Dana's loan | Amount |\n|---|---:|\n| Interest at the AFR, 4% × $250,000 | $10,000 |\n| Interest actually paid, 1% × $250,000 | 2,500 |\n| Forgone interest, deemed given and paid back | $7,500 |\n| Dana's interest income, $2,500 + $7,500 | $10,000 |\n\nThe loan is $250,000, well over $100,000, so the son's low investment income does not help. That is why the answer is $10,000. See [Imputed Interest on Below-Market Loans](/tcp/individual-compliance-and-tax-planning/#imputed-interest-on-below-market-loans).",
+      "text": "On a low-interest gift loan, Section 7872 treats the parent as charging the applicable federal rate (AFR). The forgone interest, the AFR amount minus the interest charged, is treated as a gift to the child, who pays it back as interest.\n\nSo the lender's total interest income equals interest at the AFR. Gift loans of $100,000 or less get relief based on the borrower's investment income. Larger loans get none.\n\nDana's $250,000 loan gets no relief, so the son's $800 of investment income does not matter.\n\nSee [Imputed Interest on Below-Market Loans](/tcp/individual-compliance-and-tax-planning/#imputed-interest-on-below-market-loans).",
       "followups": [
         "How would an employer loan of this size be treated?",
         "What if Dana had charged the full 4%?",
         "How is the $7,500 treated for gift tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00021.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00021.mcq-explain-choices": 1,
-    "MCQ-TCP-00021.mcq-concept": 1,
+    "MCQ-TCP-00021.mcq-concept": 2,
     "MCQ-TCP-00021.mcq-steps": 1
   }
 }

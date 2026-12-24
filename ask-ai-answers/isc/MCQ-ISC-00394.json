@@ -3,33 +3,33 @@
   "hash": "9fb3bf459b5a",
   "answers": [
     {
-      "id": "MCQ-ISC-00394.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00394.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the likelihood and impact of problems employees could experience. The NIST Privacy Framework defines privacy risk as the likelihood that individuals will experience problems resulting from data processing, and the impact should they occur.\n\n**The likelihood and impact of problems employees could experience.** This is the answer. Privacy risk is measured from the side of the people the data describes. A daily step count could lead a manager to draw conclusions about an employee's health, for example, and the privacy officer estimates how likely and how serious problems like that would be.\n\n**The likelihood and impact of a threat exploiting a weakness in the app.** This is the definition of cybersecurity risk: threats to the confidentiality, integrity, or availability of the app and its data. The stem says the app's security is strong and has never been breached, which is the clue. Privacy risk can exist even then, because processing that works as designed can still cause problems for individuals.\n\n**The volume and sensitivity of the data the app collects.** How much data the app collects and how sensitive it is can make problems more likely or more serious, so they are inputs to the assessment. But they are not the two factors that define privacy risk.\n\n**The likelihood and cost of a fine or lawsuit against Kodiak.** Costs to Kodiak, such as noncompliance costs, lost customers, or harm to its reputation, follow from the problems individuals experience. Connecting them helps Kodiak manage privacy risk alongside its other enterprise risks, but privacy risk itself is measured by the problems for individuals, not the cost to the company.",
+      "text": "The answer is the likelihood and impact of problems employees could experience. The Privacy Framework measures privacy risk from the individual's side.\n\n**The likelihood and impact of problems employees could experience.** This is the answer. For example, a manager might draw conclusions about someone's health from step counts.\n\n**The likelihood and impact of a threat exploiting a weakness in the app.** This is cybersecurity risk. Privacy risk can exist even when security is strong.\n\n**The volume and sensitivity of the data the app collects.** These can affect the risk, but they are inputs, not the two factors that define it.\n\n**The likelihood and cost of a fine or lawsuit against Kodiak.** Costs to Kodiak follow from individuals' problems. They do not define privacy risk.",
       "followups": [
         "What is a problematic data action?",
         "How do costs to Kodiak connect to privacy risk?",
         "What responses could Kodiak choose after the assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00394.mcq-concept.v1",
+      "id": "MCQ-ISC-00394.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the NIST Privacy Framework defines privacy risk, and why it is measured from the individual's side.\n\nThe idea: privacy problems fall on the people the data describes, not first on the organization. So the framework asks how likely it is that individuals will be harmed by the processing, and how badly. A company can have perfect security and still create privacy risk, because the processing itself can embarrass, discriminate against, or cost people.\n\nThe rule: **privacy risk** is the likelihood that individuals will experience problems resulting from data processing, and the impact should they occur. The framework breaks processing into **data actions**, such as collection, retention, logging, use, disclosure, sharing, transmission, and disposal. A data action that could cause an adverse effect for individuals is a **problematic data action**. The individuals' problems can in turn cost the organization through noncompliance costs, lost customers, or reputational harm, which lets it weigh privacy risk with its other enterprise risks.\n\n| Risk | Defined by |\n|---|---|\n| Cybersecurity risk | Threats to confidentiality, integrity, or availability |\n| Privacy risk | Likelihood and impact of problems for individuals from data processing |\n| Cost to the organization | A consequence of privacy risk, not its measure |\n\nKodiak's step-counting app is secure, so the cybersecurity definition does not capture the concern. The privacy officer looks for problematic data actions, such as a manager using step counts to judge employees' health, and estimates their likelihood and impact for the employees. See [Privacy Risk Assessment](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#privacy-risk-assessment).",
+      "text": "**Privacy risk** is the likelihood that individuals will experience problems resulting from data processing, and the impact if they do. It falls on the people first, not the company.\n\nBecause it comes from the processing itself, even a perfectly secure system can create it. The framework examines **data actions**, such as collection, use, sharing, and disposal. One that could harm individuals is a **problematic data action**. The resulting costs to the company are consequences, not the measure.\n\nFor Kodiak, the officer should ask how likely and how serious harm to employees from their step data would be. See [Privacy Risk Assessment](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#privacy-risk-assessment).",
       "followups": [
         "What adverse effects count as problems for individuals?",
         "How does a privacy risk assessment end?",
         "Which Privacy Framework Function includes risk assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00394.mcq-explain-choices": 1,
-    "MCQ-ISC-00394.mcq-concept": 1,
+    "MCQ-ISC-00394.mcq-explain-choices": 2,
+    "MCQ-ISC-00394.mcq-concept": 2,
     "MCQ-ISC-00394.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "0929f0d037a6",
   "answers": [
     {
-      "id": "MCQ-FAR-01314.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01314.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that its Year 2 statements were restated, and the nature of the error. Each type of accounting change carries its own disclosures, and an error correction tells readers that statements they already relied on were wrong.\n\n**That Year 2 was restated, and the nature of the error.** These are the first two items an error correction requires. Grizzly also discloses the effect of the correction on each line item and per-share amount for each prior period presented, and the cumulative effect on retained earnings at the beginning of the earliest period presented.\n\n**Why the corrected accounting is preferable.** Preferability is the test for a voluntary change in accounting principle, including a change in depreciation method. An error correction replaces accounting that was wrong with accounting that is right, so there is no choice between acceptable methods to justify.\n\n**Cumulative effect at January 1, Year 3.** The cumulative effect is disclosed at the beginning of the earliest period presented. Grizzly presents Year 2 and Year 3, so that date is January 1, Year 2. Year 2 itself is restated line by line.\n\n**Effect on Year 3 net income and per-share amounts.** Effects on the current period are the disclosure for a change in estimate. An error correction discloses its effects on each prior period presented, here Year 2, because the correction goes back into those periods rather than through current income.\n\n| Type | Preferability? | Effects disclosed for |\n|---|---|---|\n| Change in principle | Yes | Each period presented |\n| Change in estimate | No | Current period |\n| Error correction | No | Each prior period presented |",
+      "text": "The answer is that Year 2 was restated, and the nature of the error. An error correction must say what was wrong.\n\n**That Year 2 was restated, and the nature of the error.** This is the answer. The effects on each line item and per-share amount for Year 2 are also disclosed.\n\n**Why the corrected accounting is preferable.** Preferability applies to changes in principle. Wrong accounting was never a valid choice.\n\n**Cumulative effect at January 1, Year 3.** It is disclosed as of the start of the earliest period presented, which is January 1, Year 2.\n\n**Effect on Year 3 net income and per-share amounts.** Current-period effects are the disclosure for a change in estimate.",
       "followups": [
         "What does a change in reporting entity disclose?",
         "What disclosures apply to a change in depreciation method?",
         "How is the prior period adjustment shown in retained earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01314.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01314.mcq-explain-choices": 1,
+    "MCQ-FAR-01314.mcq-explain-choices": 2,
     "MCQ-FAR-01314.mcq-concept": 1,
     "MCQ-FAR-01314.mcq-remember": 1
   }

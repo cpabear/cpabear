@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00041",
+  "hash": "5ab08e09c7dc",
+  "answers": [
+    {
+      "id": "TBS-REG-00041.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Forming a partnership is usually tax free, and each side carries over old basis. Partnership debt is what can change the result.\n\n- **Partner's basis.** Start with cash plus the adjusted basis of property contributed. Subtract the partner's debt that the partnership assumes. Add the partner's share of all partnership liabilities.\n- **Gain.** A net drop in a partner's debt counts as a cash distribution. It causes gain only to the extent it exceeds basis, and basis never goes below zero.\n- **Partnership's basis.** It takes the contributor's adjusted basis, not the appraised value.\n- **Holding period.** It carries over when basis carries over from a capital or business asset.\n\nHere, test each partner's debt relief against that partner's one-third share of the debts. See [Contributions to the partnership](/reg/taxation-of-entities/general-partnership#contributions-to-the-partnership).",
+      "followups": [
+        "What is the difference between inside and outside basis?",
+        "Why does assuming a debt count as a cash distribution?",
+        "What happens if a partner contributes services instead of property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00041.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Tessa (first table, B2 and C2).** Tessa contributes cash and is relieved of no debt, so the gain is 0. The partnership's debts total $90,000 + $12,000 = $102,000, and each partner's one-third share is $34,000. Tessa's basis is the $60,000 of cash plus that share: $60,000 + $34,000 = $94,000.\n2. **Marcus's gain (first table, B3).** Schedule A shows a $90,000 mortgage that the partnership assumes. Net of the $34,000 share Marcus takes back, the deemed cash distribution is $90,000 - $34,000 = $56,000. The land's basis is only $30,000, so the gain is $56,000 - $30,000 = $26,000.\n3. **Marcus's basis (first table, C3).** The distribution uses up all $30,000 of basis. Basis cannot go below zero, so enter 0.\n4. **Lena's gain (first table, B4).** Lena is relieved of a $12,000 loan but takes on a $34,000 share of liabilities. Lena's debt goes up overall, so there is no deemed distribution and the gain is 0.\n5. **Lena's basis (first table, C4).** Start with the equipment's $20,000 basis, take out the assumed loan, and add the share: $20,000 - $12,000 + $34,000 = $42,000.\n6. **Land (second table, B2).** Harbor Ridge takes Marcus's $30,000 adjusted basis. The $26,000 gain is not added, because it came from a deemed distribution and there is no §754 election.\n7. **Equipment (second table, B3).** Harbor Ridge takes Lena's $20,000 basis. The loan changes only Lena's own basis.\n8. **Tessa's holding period (third table, B2).** Cash brings no earlier period with it, so it runs from April 1, 2026, the date of the contribution.\n9. **Marcus and the equipment (third table, B3 and B4).** Both include the period the contributor held the property. Marcus gave investment land, a capital asset. The partnership takes Lena's basis in the equipment, so it takes that holding period too.",
+      "followups": [
+        "Why isn't Marcus's gain added to the land's basis?",
+        "What if Marcus's basis in the land were $70,000?",
+        "What happens to basis when the partnership repays debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00041.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Partnership Agreement Excerpt.** Paragraphs 1 and 3 give each partner's share of profits and liabilities, which you need for every partner's basis. Paragraph 4 says whether a §754 election is made, which matters for the partnership's asset bases. You can skip the duties and the tax year.\n\n**Schedule A: Contributed Property.** This drives the first and second tables. Take each partner's adjusted basis and the debt assumed. The acquisition dates and the note on how Marcus and Lena used their property are for the third table. Decide whether appraised values belong in any answer.\n\n**Email from Marcus Hale.** It confirms that both lenders released the old borrowers on April 1, and when Tessa paid. Decide whether the July 15 brewing date affects any holding period. The possible construction loan changes nothing, since nothing is signed before 2027.",
+      "followups": [
+        "How does a partnership liability affect a partner's basis?",
+        "When does a partner's holding period include earlier ownership?",
+        "What basis does a partnership take in contributed property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00041.tbs-concept": 1,
+    "TBS-REG-00041.tbs-steps": 1,
+    "TBS-REG-00041.tbs-exhibits": 1
+  }
+}

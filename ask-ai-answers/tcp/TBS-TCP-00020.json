@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00020",
+  "hash": "8cb07e61929b",
+  "answers": [
+    {
+      "id": "TBS-TCP-00020.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A complete liquidation is generally taxed twice: the corporation is treated as selling its assets, and shareholders as selling their stock.\n\n- **Corporation.** It recognizes gain or loss as if it sold each asset at fair market value.\n- **Loss limit.** A loss on a distribution to a more-than-50% shareholder is disallowed if the distribution is not pro rata, or the property is disqualified, such as a recent §351 contribution.\n- **Shareholders.** What they receive, less liabilities they assume, is compared with stock basis.\n- **New basis.** Property takes a basis equal to fair market value.\n\nHere, work each asset first, then the tax, then each owner. See [Liquidating Distributions](/tcp/entity-tax-compliance/c-corporations#liquidating-distributions).",
+      "followups": [
+        "How does a liquidation differ from a nonliquidating distribution?",
+        "Who is a related person for the loss rule?",
+        "How does an assumed mortgage affect the shareholder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00020.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Land (Table 1, B2).** Value less basis is $500,000 - $150,000 = $350,000. The smaller mortgage does not change it.\n2. **Truck (B3).** Enter 0. Nadia owns over 50%, the truck goes only to Nadia, and it was a recent §351 contribution.\n3. **Equipment and securities (B4, B5).** The equipment gains $120,000 - $40,000 = $80,000. The securities lose $90,000 - $130,000, so enter -40,000, allowed because Owen holds only 30%.\n4. **Character (second table, B2).** It is ordinary income under §1245, since past depreciation of $160,000 exceeds the gain.\n5. **Tax (third table, B2).** Combine the two gains and the securities loss: $350,000 + $80,000 - $40,000 = $390,000 of taxable income. The tax is 21% × $390,000 = $81,900.\n6. **Nadia's gain (B3).** Add cash, land, and truck, less the mortgage: $130,000 + $500,000 + $30,000 - $100,000 = $560,000. Subtract basis: $560,000 - $180,000 = $380,000.\n7. **Owen's loss (B4).** Owen receives equipment, securities, and cash worth $120,000 + $90,000 + $30,000 = $240,000. The stock basis is $260,000, so enter -20,000.\n8. **New bases (B5, B6).** Both take fair market value: $500,000 for the land and $120,000 for the equipment.",
+      "followups": [
+        "What if the truck had gone to Owen?",
+        "Why can Owen deduct a liquidation loss?",
+        "Why doesn't the mortgage change Nadia's land basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00020.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Plan of Liquidation.** Use the ownership percentages, stock bases, and relationship for the loss rule and shareholder results. The assumed mortgage matters for Nadia. The tax rate and lack of carryovers or earlier §1231 losses matter for the tax. Book equity and the leasing plan change nothing.\n\n**Schedule of Distributions.** For each asset, compare value with basis and note who receives it. Read the notes: they give the facts for the truck's loss, the equipment's character, and the mortgage. The cash rows enter the shareholder amounts.",
+      "followups": [
+        "When is a corporation's liquidation loss disallowed?",
+        "How is a shareholder's liquidation gain measured?",
+        "What basis do shareholders take in distributed assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00020.tbs-concept": 1,
+    "TBS-TCP-00020.tbs-steps": 1,
+    "TBS-TCP-00020.tbs-exhibits": 1
+  }
+}

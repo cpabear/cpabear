@@ -3,28 +3,28 @@
   "hash": "3803ac86ca51",
   "answers": [
     {
-      "id": "MCQ-TCP-00155.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00155.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $36,000. The custodial gift and the §2503(c) trust are present interests; the accumulation trust is a future interest.\n\n**$27,000.** This lets the accumulation trust share the 9-year-old's exclusion: $10,000 + $30,000 - $19,000 = $21,000, plus $6,000. The exclusion is available only for present interests. A trust that accumulates income until age 25 with no withdrawal right is a future interest, so the exclusion covers only the $10,000 custodial gift, and all $30,000 in the trust is taxable.\n\n**$36,000.** This is the answer. The custodial gift is fully excluded. The §2503(c) trust for the 6-year-old is a present interest, so $25,000 - $19,000 = $6,000 is taxable. The accumulation trust gets no exclusion, so all $30,000 is taxable. Total $6,000 + $30,000 = $36,000.\n\n**$55,000.** This treats the §2503(c) trust as a future interest: $25,000 + $30,000. A trust that may spend income and principal for the child before 21, pays the rest to the child at 21, and goes to the child's estate on an earlier death qualifies as a present interest, even though the child cannot reach the property yet.\n\n**$65,000.** This treats every gift to a minor as a future interest: $10,000 + $25,000 + $30,000. A custodial gift under the Uniform Transfers to Minors Act and a §2503(c) trust are both present interests, even though a child cannot control the property.\n\nThe 9-year-old receives two gifts but has only one $19,000 exclusion, and only the custodial gift can use it.",
+      "text": "The answer is $36,000. The custodial gift and the trust that pays out at 21 are present interests. The accumulation trust is a future interest.\n\n**$27,000.** This lets the accumulation trust use the 9-year-old's exclusion: $10,000 + $30,000 - $19,000 = $21,000, plus $6,000. A future interest gets none, so all $30,000 is taxable.\n\n**$36,000.** This is the answer. The $10,000 custodial gift is excluded. The trust that pays out at 21 leaves $25,000 - $19,000 = $6,000. Adding the $30,000 gives $36,000.\n\n**$55,000.** This treats the trust that pays out at 21 as a future interest: $25,000 + $30,000. It meets the special rule for minors' trusts (§2503(c)), so it is a present interest.\n\n**$65,000.** This treats every gift to a minor as a future interest. Custodial gifts and these minors' trusts qualify for the exclusion.",
       "followups": [
         "Why does the §2503(c) trust count as a present interest?",
         "At what age does a custodial gift pass to the child?",
         "How could the accumulation trust qualify for the exclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00155.mcq-concept.v1",
+      "id": "MCQ-TCP-00155.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a gift to a child can qualify for the annual exclusion. The exclusion requires a present interest, but a donor rarely wants a young child to control property. The chapter describes three arrangements that solve the problem, and one that does not:\n\n| Arrangement | Present interest? | Why |\n|---|---|---|\n| Custodian under the Uniform Transfers to Minors Act | Yes | The custodian manages the property for the child, who takes it at the age state law sets |\n| §2503(c) trust | Yes | Property and income may be spent for the child before 21, the rest passes at 21, and it goes to the child's estate on an earlier death |\n| Trust with a Crummey withdrawal power | Yes | The child, through a guardian, can withdraw each contribution |\n| Trust that accumulates income to a later age, with no withdrawal right | No | The child waits years: a future interest |\n\nThe exclusion is also per donee. The 9-year-old has one $19,000 exclusion, and only a present-interest gift can use it: the $10,000 custodial gift. The accumulation trust's $30,000 is taxable in full. The 6-year-old's §2503(c) trust uses that child's own exclusion: $25,000 - $19,000 = $6,000.\n\nMorgan's taxable gifts are $6,000 + $30,000 = $36,000. See [Gifts to Minors](/tcp/gift-taxation/#gifts-to-minors).",
+      "text": "The annual exclusion needs a present interest, but donors rarely want young children to control property. Some arrangements solve this:\n\n| Arrangement | Present interest? |\n|---|---|\n| Custodian under the Uniform Transfers to Minors Act | Yes |\n| §2503(c) trust: may spend for the child before 21, pays the rest at 21, or to the child's estate on earlier death | Yes |\n| Trust with a Crummey right to withdraw contributions | Yes |\n| Trust that accumulates to a later age, with no withdrawal right | No |\n\nEach child has one exclusion a year, and only a present-interest gift can use it.\n\nSee [Gifts to Minors](/tcp/gift-taxation/#gifts-to-minors).",
       "followups": [
         "Which arrangement suits a trust meant to last past 21?",
         "Can a guardian exercise a Crummey power for a child?",
         "What if the second trust paid the 9-year-old at 21?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00155.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00155.mcq-explain-choices": 1,
-    "MCQ-TCP-00155.mcq-concept": 1,
+    "MCQ-TCP-00155.mcq-explain-choices": 2,
+    "MCQ-TCP-00155.mcq-concept": 2,
     "MCQ-TCP-00155.mcq-steps": 1
   }
 }

@@ -3,32 +3,32 @@
   "hash": "bc9d581c9d8a",
   "answers": [
     {
-      "id": "MCQ-ISC-00912.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00912.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the controller, as the owner named in the dictionary. A data dictionary records each field's owner, the person accountable for the data who approves changes to it, and adding a status is a change to what Invoices.Status may hold.\n\n**The controller.** This is the answer. Bear's dictionary names the controller as the owner of the field. Written Off would widen the field's allowed values and change what every report filtering on Status shows, such as the receivables aging, so the owner decides whether it is a legitimate status.\n\n**The database administrator.** The administrator carries out the change, by altering the `CHECK` or adding a row to a lookup table. A person who both approves and makes a change gives the approval no independent value, and the administrator is not accountable for what the data means.\n\n**The cash application manager.** The dictionary names cash application as the field's source, the process that supplies its values. Supplying the data is a different role from owning it. The manager can propose the new status, but approval rests with the owner.\n\n**The external auditor.** The auditor examines the data and the controls over it. Approving changes to the client's systems and data is a management responsibility.\n\nOnce approved, the change should go through change management, and updating the dictionary's allowed values should be part of it. Otherwise the dictionary would still list three statuses while the database accepts four, and the next examiner would report the mismatch.",
+      "text": "The answer is the controller, as the owner named in the dictionary. The owner is accountable for a field and approves changes to it.\n\n**The controller.** This is the answer. A new status widens the allowed values and changes what reports include.\n\n**The database administrator.** The administrator makes the change. Approving and making it should be separate.\n\n**The cash application manager.** Supplying values makes it the source, not the owner.\n\n**The external auditor.** The auditor examines the data and controls. Approving changes to the client's systems is management's job.",
       "followups": [
         "What is the difference between a field's source and its owner?",
         "What does a passive data dictionary risk over time?",
         "Should Written Off be a CHECK value or a lookup row?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00912.mcq-concept.v1",
+      "id": "MCQ-ISC-00912.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests what a data dictionary records, and in particular the owner element. A data dictionary is a catalog of metadata, data about the data: for every table and field, what it means, how it is stored, what values it may hold, and who is responsible for it.\n\nAn entry records the field's name, description, type and size, allowed values, key status, source, and owner. Two of these are easy to confuse:\n\n- **Source** is the system, screen, or calculation that supplies the field's values. For Bear's Status, that is cash application.\n- **Owner** is who is accountable for the data and approves changes. For Bear's Invoices fields, that is the controller.\n\nAdding Written Off to Status is a change to the field's allowed values. It widens what the database accepts and changes what every report filtering on Status includes, so it needs the owner's approval, not just a request from the department that supplies the values or the work of the administrator who makes the change.\n\nThe dictionary then has to change with the schema. The technical half (names, types, keys, and constraints) is kept in the database's system catalog, which updates itself. The business half (meaning, source, and owner) usually sits in a separately maintained document, a passive dictionary, which drifts whenever someone changes the structure without updating it. That is why updating the dictionary should be a required step in change management. See [What a Data Dictionary Records](/isc/data-management/relational-databases#what-a-data-dictionary-records).",
+      "text": "A data dictionary records each field's name, description, type, allowed values, key status, source, and owner. The **source** supplies the values. The **owner** is accountable and approves changes.\n\nAdding Written Off widens the allowed values, so the controller, as owner, must approve it. The dictionary should then be updated as part of change management, or it will drift from the database. Who makes the change and who approves it should not be the same person. See [What a Data Dictionary Records](/isc/data-management/relational-databases#what-a-data-dictionary-records).",
       "followups": [
         "What is the difference between active and passive dictionaries?",
         "What else do many dictionaries record besides the owner?",
         "How does an examiner use the dictionary's allowed values?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00912.mcq-explain-choices": 1,
-    "MCQ-ISC-00912.mcq-concept": 1
+    "MCQ-ISC-00912.mcq-explain-choices": 2,
+    "MCQ-ISC-00912.mcq-concept": 2
   }
 }

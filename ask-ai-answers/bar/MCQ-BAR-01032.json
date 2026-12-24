@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01032.mcq-concept.v1",
+      "id": "MCQ-BAR-01032.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how flows between a primary government and its **discretely presented** component units are reported.\n\nThe idea: a discretely presented component unit is shown beside the primary government, not inside it. So from the primary government's point of view, the authority is treated like an outside party: money the city gives it is an expense, and money the city earns from it is revenue. Only flows with a blended unit are treated as internal.\n\nThe rule: resource flows between a primary government and its discretely presented component units are reported as if they were external transactions, as revenues and expenses. The exception is a flow that affects only the balance sheet, such as a loan or a loan repayment, which creates a receivable and a payable but no revenue or expense. Amounts receivable from and payable to component units are reported on separate lines and are not eliminated.\n\n| Flow | Primary government reports | Housing Authority reports |\n|---|---|---|\n| $1,200,000 operating subsidy | Expense | Revenue |\n| $300,000 loan | Receivable from component units | Payable |\n| $100,000 for police patrols | Program revenue (charges for services) of public safety | Expense |\n\nApplied here: of the subsidy and the loan, only the subsidy is an expense, so the answer is $1,200,000. See [Transactions Between the Primary Government and Its Component Units](/bar/governmental-financial-statements/financial-reporting-entity#transactions-between-the-primary-government-and-its-component-units).",
+      "text": "A discretely presented component unit is shown beside the primary government, not inside it. So the city treats it like an outside party: money given to it is an expense, and money earned from it is revenue.\n\nThe exception is a flow that affects only the balance sheet, such as a loan or repayment. It creates a receivable and payable, shown on separate lines and not eliminated, with no revenue or expense.\n\nHere only the subsidy is an expense. The police payment is program revenue (charges for services).\n\nSee [Transactions Between the Primary Government and Its Component Units](/bar/governmental-financial-statements/financial-reporting-entity#transactions-between-the-primary-government-and-its-component-units).",
       "followups": [
         "Why aren't receivables from component units eliminated?",
         "What if the authority repaid $100,000 of the loan?",
         "How do the patrol fees show in the statement of activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01032.mcq-steps.v1",
+      "id": "MCQ-BAR-01032.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the presentation.** The Housing Authority is discretely presented, so flows with it are reported as if they were external transactions, not eliminated.\n2. **Classify each flow.** Operating subsidy: an expense of the primary government. Loan to be repaid over three years: affects only the balance sheet, as a receivable from component units. Payment for police patrols: program revenue of the city's public safety function.\n3. **Keep the revenue separate.** The $100,000 is reported as charges for services. It is not netted against the subsidy.\n4. **Add the expenses from the subsidy and the loan.** $1,200,000 + $0 = $1,200,000.\n\nThe answer is $1,200,000.\n\nOn the exam, ask two questions of each flow: is the component unit blended or discretely presented, and does the flow touch only the balance sheet? A discretely presented unit and a flow that is not a loan mean revenue or expense.",
+      "text": "1. **Check the presentation.** The Housing Authority is discretely presented, so flows with it are treated as external and are not eliminated.\n2. **Classify the subsidy.** It is money given to the authority, so it is an expense of $1,200,000.\n3. **Classify the loan.** It will be repaid, so it only creates a receivable and adds $0 of expense.\n4. **Keep the police payment separate.** The $100,000 is program revenue of public safety, not a reduction of the subsidy.\n5. **Total the expense:** $1,200,000 + $0 = **$1,200,000**.",
       "followups": [
         "What would the authority report for the loan?",
         "How does the statement of net position show the loan?",
         "Would a blended authority change the answer to $0?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01032.mcq-explain-choices": 1,
-    "MCQ-BAR-01032.mcq-concept": 1,
-    "MCQ-BAR-01032.mcq-steps": 1
+    "MCQ-BAR-01032.mcq-concept": 2,
+    "MCQ-BAR-01032.mcq-steps": 2
   }
 }

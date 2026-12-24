@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01766.mcq-concept.v1",
+      "id": "MCQ-BAR-01766.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the reconciliation of total governmental fund balances to net position of governmental activities, which GASB 34 requires on the face of the governmental funds balance sheet or in a schedule right after it.\n\nThe idea: fund balance counts only current financial resources and the liabilities they will pay, while net position counts everything. So the reconciliation adds what makes fund balance smaller than net position (capital assets and deferred outflows the funds leave out) and subtracts what makes it larger (long-term liabilities and deferred inflows the funds leave out). A liability the funds already report is not subtracted, because fund balance already reflects it.\n\nApplied to Bear City:\n\n| Item | Amount |\n|---|--:|\n| Total governmental fund balances | $3,200,000 |\n| Capital assets, net | 28,000,000 |\n| Deferred outflows related to OPEB | 500,000 |\n| Notes payable | (4,000,000) |\n| Net OPEB liability | (2,500,000) |\n| Deferred inflows related to OPEB | (200,000) |\n| Compensated absences not yet matured | (550,000) |\n| Net position of governmental activities | $24,450,000 |\n\nOf the $600,000 of compensated absences, $50,000 has matured and is already a general fund liability, so only $550,000 is a reconciling item. See [Example: Balance Sheet Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation).",
+      "text": "The reconciliation adds what the funds leave out that raises net position (capital assets, deferred outflows) and subtracts what lowers it (long-term liabilities, deferred inflows). A liability the funds already report is not subtracted again.\n\nSo of the $600,000 of compensated absences, only $550,000 is subtracted. The $1,900,000 of depreciation is already in net capital assets, so it belongs only in the change reconciliation.\n\nSee [Example: Balance Sheet Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation).",
       "followups": [
         "How would an internal service fund change this reconciliation?",
         "Why is unavailable revenue added in this reconciliation?",
         "How would accrued interest on the notes be handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01766.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01766.mcq-explain-choices": 1,
-    "MCQ-BAR-01766.mcq-concept": 1,
+    "MCQ-BAR-01766.mcq-concept": 2,
     "MCQ-BAR-01766.mcq-steps": 1
   }
 }

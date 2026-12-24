@@ -3,33 +3,33 @@
   "hash": "e0cc26543831",
   "answers": [
     {
-      "id": "MCQ-BAR-00875.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00875.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"In the nonmajor column, because no single element passes both size tests.\" A governmental fund other than the general fund is major only if the same element is at least 10% of the total for all governmental funds and at least 5% of the total for all governmental and enterprise funds. The Library Fund's percentages:\n\n| Element | % of governmental funds | % of governmental and enterprise funds |\n|---|--:|--:|\n| Revenues | 11.0% | 4.4% |\n| Expenditures or expenses | 9.2% | 3.7% |\n| Assets and deferred outflows | 8.6% | 5.5% |\n| Liabilities and deferred inflows | 4.4% | 1.3% |\n\n**In its own column, because its revenues exceed 10% of governmental fund revenues.** Revenues are $4,400,000 / $40,000,000 = 11%, so they pass the first test. But the same element must also pass the second, and $4,400,000 / $100,000,000 = 4.4% falls short of 5%.\n\n**In its own column, because its revenues pass the 10% test and its assets the 5% test.** This mixes elements. Assets are $3,000,000 / $55,000,000 = 5.5% of the combined total but only $3,000,000 / $35,000,000 = 8.6% of governmental fund assets. Both tests must be met by the same element.\n\n**In the nonmajor column, because no single element passes both size tests.** This is the answer. Revenues pass only the 10% test, assets pass only the 5% test, and expenditures and liabilities pass neither. Management has not chosen to report the fund as major, so it goes in the nonmajor column, with its own detail in the combining statements.\n\n**In the nonmajor column, because only the general fund can be a major fund.** The column is right but the reason is wrong. The general fund is always major, but any other governmental fund is major when one element passes both tests or when management chooses to report it as major.",
+      "text": "The answer is \"In the nonmajor column, because no single element passes both size tests.\" The same element must be at least 10% of governmental funds and 5% of governmental plus enterprise funds.\n\n| Element | % of governmental funds | % of governmental and enterprise funds |\n|---|--:|--:|\n| Revenues | 11.0% | 4.4% |\n| Expenditures or expenses | 9.2% | 3.7% |\n| Assets and deferred outflows | 8.6% | 5.5% |\n| Liabilities and deferred inflows | 4.4% | 1.3% |\n\n**In its own column, because its revenues exceed 10% of governmental fund revenues.** Revenues are 11% but only 4.4% of the combined total.\n\n**In its own column, because its revenues pass the 10% test and its assets the 5% test.** This mixes elements. Both tests must be passed by the same one.\n\n**In the nonmajor column, because no single element passes both size tests.** This is the answer. Management has not chosen major status either.\n\n**In the nonmajor column, because only the general fund can be a major fund.** The column is right, but other funds can be major.",
       "followups": [
         "What if Library Fund revenues were $5,000,000?",
         "Where is the Library Fund's own detail presented?",
         "Can management report a small fund as major?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00875.mcq-concept.v1",
+      "id": "MCQ-BAR-00875.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the major fund criteria for the governmental fund statements.\n\nThe idea: the fund statements give their own column only to funds big enough, or important enough, that readers should see them separately. Everything else is pooled in one nonmajor column. Size is judged twice, once against the governmental funds alone and once against the governmental and enterprise funds together, so a fund must be large within its own group and within the government as a whole.\n\nThe rule: a governmental fund is major if\n\n1. it is the general fund, which is always major; or\n2. the **same element** (assets and deferred outflows, liabilities and deferred inflows, revenues, or expenditures) is at least **10%** of the total for all governmental funds **and** at least **5%** of the total for all governmental and enterprise funds; or\n3. management believes it is particularly important to users and chooses to report it as major.\n\n| Library Fund element | 10% test | 5% test | Both? |\n|---|---|---|---|\n| Revenues | 11.0%, pass | 4.4%, fail | No |\n| Expenditures | 9.2%, fail | 3.7%, fail | No |\n| Assets and deferred outflows | 8.6%, fail | 5.5%, pass | No |\n| Liabilities and deferred inflows | 4.4%, fail | 1.3%, fail | No |\n\nEach test is passed by some element, but never both by one element, and management has not chosen major status. So the Library Fund goes in the nonmajor column. See [Major Fund Reporting](/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting).",
+      "text": "Funds get their own column only if big or important enough. Others are pooled in one nonmajor column.\n\nA governmental fund is major if:\n\n- it is the general fund; or\n- the **same element** (assets and deferred outflows, liabilities and deferred inflows, revenues, or expenditures) is at least **10%** of all governmental funds **and** at least **5%** of all governmental and enterprise funds; or\n- management chooses to report it as major because it is important to users.\n\nNo Library Fund element passes both tests, and management has not chosen it. See [Major Fund Reporting](/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting).",
       "followups": [
         "Why compare with enterprise funds at all?",
         "How many columns do the nonmajor funds share?",
         "Are combining statements part of the basic statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00875.mcq-explain-choices": 1,
-    "MCQ-BAR-00875.mcq-concept": 1,
+    "MCQ-BAR-00875.mcq-explain-choices": 2,
+    "MCQ-BAR-00875.mcq-concept": 2,
     "MCQ-BAR-00875.mcq-remember": 1
   }
 }

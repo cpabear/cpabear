@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00403.mcq-concept.v1",
+      "id": "MCQ-AUD-00403.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what it takes to conclude that a control has been implemented, or placed in operation.\n\nA control is implemented if it exists and the entity is using it. AU-C 315 requires the auditor to determine this with procedures in addition to inquiry, applied to a current transaction:\n\n- **Inspecting** evidence that the control was performed, such as an approval record.\n- **Observing** the control being performed.\n- **Reperforming** the control.\n\nWatch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Inquiry, of one person or several, and written representations, which are a form of inquiry, show only what people say.\n\n| Evidence | What it establishes |\n|---|---|\n| Policy manual | How the control was designed |\n| Inquiry of the controller or anyone else | What people say happens |\n| Written representation | The same, in writing |\n| Inspection of a current entry's approval | The control is in use: implementation |\n\nAt Polar, the policy manual and the controller's description are design and inquiry. The ERP records the controller's approval before an entry posts, so inspecting one recent entry over $25,000 for that approval shows the control is in place. It does not show that the control worked all year; that takes a test of operating effectiveness across the period. See [Has It Been Placed in Operation?](/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation).",
+      "text": "A control is **implemented**, or placed in operation, if it exists and the entity is using it. AU-C 315 requires going beyond inquiry, with a procedure applied to a current transaction:\n\n- inspect evidence of performance, such as an approval record\n- observe the control being performed\n- reperform it\n\nA policy manual shows only how a control was designed. Inquiry and written representations show only what people say.\n\nAt Polar, checking one recent entry over $25,000 for the controller's approval shows the control is in place. Whether it worked all year requires tests of operating effectiveness.\n\nSee [Has It Been Placed in Operation?](/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation).",
       "followups": [
         "Why isn't a written representation enough evidence?",
         "When is observation better than inspection?",
         "What would a test of operating effectiveness add?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00403.mcq-explain-choices": 1,
-    "MCQ-AUD-00403.mcq-concept": 1,
+    "MCQ-AUD-00403.mcq-concept": 2,
     "MCQ-AUD-00403.mcq-remember": 1
   }
 }

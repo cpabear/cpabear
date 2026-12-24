@@ -548,7 +548,7 @@ const costOfCapital: TbsQuestion = {
         pick(
           LOWEST_WACC,
           LOWEST_WACC[0],
-          "WACC falls from 9.81% to 9.61% under Plan A and rises to 10.74% under Plan B. Moving from 20% to 40% debt replaces equity costing 11.50% with debt costing 5.40% after tax, which saves more than the higher costs of debt and equity add. At 60% debt the costs of debt, preferred stock and equity climb so steeply that WACC rises, as the trade-off theory predicts. Plan A raises the cost of common equity; it does not lower it.",
+          "WACC falls from 9.81% to 9.61% under Plan A and rises to 10.74% under Plan B. Moving from 20% to 40% debt replaces equity costing 11.50% with debt costing 5.40% after tax. That saves more than the higher costs of debt and equity add. At 60% debt, the costs of debt, preferred stock, and equity climb so steeply that WACC rises, as the trade-off theory predicts.",
         ),
       ],
     ]),

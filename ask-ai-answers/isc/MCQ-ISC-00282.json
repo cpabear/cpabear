@@ -3,33 +3,33 @@
   "hash": "92715bfd9f8b",
   "answers": [
     {
-      "id": "MCQ-ISC-00282.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00282.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to hold the invoice as an exception and send it back to the buyer. The invoice agrees with the purchase order, but it bills 500 cartons against the 450 that Receiving recorded, and that 10% difference is far over Polar's 2% tolerance.\n\n**Pay it in full, because it agrees with the purchase order.** This stops at a two-way match. Agreement with the purchase order proves Polar ordered 500 cartons at $4.00, not that 500 arrived. The three-way match adds the receiving record, and that is where this invoice fails.\n\n**Pay it in full, because the difference is within the 2% tolerance.** This misjudges the size of the difference. The invoice bills 500 - 450 = 50 cartons more than were received, and 50 × $4.00 = $200 of a 500 × $4.00 = $2,000 invoice is 10%. That is five times the tolerance, not within it.\n\n**Pay for 450 cartons and close the rest of the purchase order.** This settles the difference before anyone knows its cause. The missing 50 cartons could be a short shipment, a receipt Receiving has not yet recorded, or a billing error, and closing the purchase order would be wrong if the cartons are still on their way. Deciding how to settle is the buyer's job once the exception is raised; the match itself only stops the invoice.\n\n**Hold it as an exception and send it back to the buyer.** This is the answer. The price and the ordered quantity agree, but the quantity billed does not agree with the quantity received, so the invoice fails the match. As in the chapter's flowchart of Polar's process, a mismatch goes on the exception report, the buyer resolves it, and the invoice is matched again before it can be paid.",
+      "text": "The answer is to hold the invoice as an exception and send it back to the buyer. It bills 500 cartons, but only 450 were received, a 10% gap against a 2% tolerance.\n\n**Pay it in full, because it agrees with the purchase order.** This is only a two-way match. The order shows what was ordered, not what arrived.\n\n**Pay it in full, because the difference is within the 2% tolerance.** The invoice bills 500 - 450 = 50 extra cartons. At $4.00 each that is $200 of a $2,000 invoice, or 10%.\n\n**Pay for 450 cartons and close the rest of the purchase order.** Nobody yet knows why cartons are missing. They may still be coming, so closing the order is premature.\n\n**Hold it as an exception and send it back to the buyer.** This is the answer. The quantity billed does not match the quantity received, so the buyer must resolve it before payment.",
       "followups": [
         "What if Receiving later records the missing 50 cartons?",
         "What would a price difference over 2% mean here?",
         "Why does the chapter treat the exception loop as rework?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00282.mcq-concept.v1",
+      "id": "MCQ-ISC-00282.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three-way match, the control at the center of Polar's purchase-to-pay process.\n\nThe idea: before Polar pays a vendor, three documents should tell the same story. The purchase order says what Polar ordered and at what price. The receiving record says what actually arrived. The invoice says what the vendor is billing. If all three agree, Polar pays only for goods it ordered and received, at the agreed price. If they disagree by more than the tolerance Polar's policy allows, the invoice stops and goes to the buyer to resolve before payment.\n\n| Document | What it shows | Polar's invoice |\n|---|---|---|\n| Purchase order | What was ordered, at what price | 500 cartons at $4.00: agrees |\n| Receiving record | What arrived | 450 cartons: 50 short |\n| Vendor invoice | What is billed | 500 cartons, $2,000 |\n\nApplied here, the invoice passes the comparison with the purchase order and fails the comparison with the receiving record. The difference is 50 cartons, 50 × $4.00 = $200, which is 10% of the $2,000 invoice against a 2% tolerance. So the invoice is held as an exception and sent back to the buyer, who then finds the cause, such as a short shipment, a receipt not yet recorded, or a billing error. See [The Running Case](/isc/data-management/business-process-models#the-running-case).",
+      "text": "The **three-way match** compares three documents before Polar pays:\n\n- The purchase order: what was ordered, and at what price.\n- The receiving record: what arrived.\n- The vendor invoice: what is billed.\n\nPolar pays only when they agree within its tolerance. Otherwise the invoice goes to the buyer to resolve. Here the price and order agree, but 50 of the 500 billed cartons were not received, far over the 2% limit. See [The Running Case](/isc/data-management/business-process-models#the-running-case).",
       "followups": [
         "Which errors does the three-way match not catch?",
         "How does the chapter's flowchart show the exception loop?",
         "Where would the match appear on a data flow diagram?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00282.mcq-explain-choices": 1,
-    "MCQ-ISC-00282.mcq-concept": 1,
+    "MCQ-ISC-00282.mcq-explain-choices": 2,
+    "MCQ-ISC-00282.mcq-concept": 2,
     "MCQ-ISC-00282.mcq-remember": 1
   }
 }

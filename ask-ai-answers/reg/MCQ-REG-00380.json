@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00380.mcq-concept.v1",
+      "id": "MCQ-REG-00380.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the election out of bonus depreciation works: by class, not asset by asset.\n\nBonus depreciation applies automatically to eligible property unless the taxpayer elects out, and the election is made for an entire class of property, such as 5-year or 7-year property, covering every asset in that class placed in service during the year. It reaches nothing outside the class it names. That is why, in a review, every asset in an elected-out class should show no allowance and every other eligible asset should show one.\n\n| Polar's asset | Class | Elected out? | 2026 deduction |\n|---|---|---|---:|\n| Computers, $30,000 | 5-year | Yes | $30,000 × 20% = $6,000 |\n| Copiers, $40,000 | 5-year | Yes | $40,000 × 20% = $8,000 |\n| Office furniture, $50,000 | 7-year | No | 100% bonus = $50,000 |\n| Total | | | $64,000 |\n\nAll three went into service in February, so nothing falls in the fourth quarter, and the half-year convention gives the 20% first-year MACRS rate for 5-year property. Kodiak's forklift in the exercise shows the same rule from the other side: with no election out on file for 7-year property, the allowance was required. See [Review Checklist](/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist).",
+      "text": "Bonus depreciation is automatic unless the taxpayer elects out. The election covers a whole class, such as 5-year property, placed in service in the year, and nothing outside it.\n\n| Polar's asset | Class | Elected out? | 2026 deduction |\n|---|---|---|---:|\n| Computers, $30,000 | 5-year | Yes | $30,000 × 20% = $6,000 |\n| Copiers, $40,000 | 5-year | Yes | $40,000 × 20% = $8,000 |\n| Office furniture, $50,000 | 7-year | No | 100% bonus = $50,000 |\n| Total | | | $64,000 |\n\nAll were placed in service in February, so half-year applies.\n\nSee [Review Checklist](/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist).",
       "followups": [
         "What if Polar had made no election out at all?",
         "How should a reviewer check an elected-out class?",
         "Does the election out change the 40% test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00380.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00380.mcq-explain-choices": 1,
-    "MCQ-REG-00380.mcq-concept": 1,
+    "MCQ-REG-00380.mcq-concept": 2,
     "MCQ-REG-00380.mcq-steps": 1
   }
 }

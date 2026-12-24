@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00080.mcq-concept.v1",
+      "id": "MCQ-FAR-00080.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what comprehensive income includes and what it leaves out. Comprehensive income is net income plus OCI, which together make up the current period's changes in equity from nonowner sources. Three kinds of equity change stay out: investments by owners, distributions to owners, and corrections that belong to earlier periods.\n\n| Panda's item | Treatment |\n|---|---|\n| Net income, $300,000, including the $15,000 equity securities gain | In comprehensive income, once |\n| AFS gain, $40,000 before tax | OCI, net of tax |\n| Translation loss, $12,000 before tax | OCI, net of tax |\n| Error correction, $30,000 | Beginning retained earnings, not comprehensive income |\n| Cash dividends, $50,000 | Distribution to owners, not comprehensive income |\n\nOCI is reported net of tax: ($40,000 - $12,000) × (1 - 25%) = $21,000. Comprehensive income is $300,000 + $21,000 = $321,000.\n\nThe equity securities gain is the subtle item. It is unrealized, but equity securities with readily determinable fair values are measured at fair value through net income, so the gain is already counted and never enters OCI.\n\nThe rule that owner transactions and prior period corrections stay out of comprehensive income is in [Comprehensive Income and the Change in Equity](/far/financial-statement-presentation/comprehensive-income#comprehensive-income-and-the-change-in-equity).",
+      "text": "Comprehensive income is net income plus OCI, net of tax. It leaves out owner investments, distributions to owners, and corrections of earlier periods.\n\nSo the dividends and the Year 1 error correction are excluded. The $15,000 equity securities gain is already in net income, so do not add it again or put it in OCI. See [Comprehensive Income and the Change in Equity](/far/financial-statement-presentation/comprehensive-income#comprehensive-income-and-the-change-in-equity).",
       "followups": [
         "How would OCI look in the before-tax format?",
         "Where does the $30,000 correction appear in the statements?",
         "Why are equity securities gains never in OCI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00080.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00080.mcq-explain-choices": 1,
-    "MCQ-FAR-00080.mcq-concept": 1,
+    "MCQ-FAR-00080.mcq-concept": 2,
     "MCQ-FAR-00080.mcq-steps": 1
   }
 }

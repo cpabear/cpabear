@@ -3,33 +3,33 @@
   "hash": "fe65cb633c49",
   "answers": [
     {
-      "id": "MCQ-ISC-00413.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00413.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a focus area. A focus area is a governance topic, domain, or issue that a collection of governance and management objectives and their components can address, with variants of the components suited to the topic. Cloud computing is one of COBIT's own examples.\n\n**A design factor.** Design factors, such as the sourcing model for IT, describe the enterprise's situation and shape the design of its governance system. Bear's growing reliance on the cloud does bear on its sourcing model, which is what makes this tempting. But the board is asking for guidance on a topic, a set of objectives with component variants, and that is a focus area.\n\n**A focus area.** This is the answer. The board wants the objectives most relevant to cloud computing together with versions of their components suited to it, which is exactly what focus area guidance provides. COBIT's examples include small and medium enterprises, cybersecurity, digital transformation, cloud computing, privacy, and DevOps.\n\n**A governance framework principle.** The three framework principles describe COBIT itself: based on a conceptual model, open and flexible, and aligned to major standards. Being open and flexible is what allows new focus areas to be added, but a topic is not a principle.\n\n**A management domain.** The four management domains (APO, BAI, DSS, and MEA) group management objectives by the kind of work: plan, build, run, and monitor. Cloud computing is a topic that draws on objectives across those domains, not a domain of its own.",
+      "text": "The answer is a focus area. It is a governance topic addressed by a collection of objectives and components, with variants suited to that topic, such as cloud computing.\n\n**A design factor.** Design factors describe the enterprise's situation, such as its sourcing model for IT. The board asks for guidance on a topic.\n\n**A focus area.** This is the answer. Examples include cybersecurity, digital transformation, cloud computing, privacy, and DevOps.\n\n**A governance framework principle.** The three framework principles describe COBIT itself. A topic is not a principle.\n\n**A management domain.** The four domains (APO, BAI, DSS, and MEA) group objectives by kind of work. Cloud draws on several.",
       "followups": [
         "How many focus areas can COBIT have?",
         "Which design factor does Bear's cloud use affect?",
         "What other focus areas does COBIT give as examples?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00413.mcq-concept.v1",
+      "id": "MCQ-ISC-00413.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between COBIT 2019's two ways of adapting its core model: design factors and focus areas.\n\nThe idea: COBIT offers a core model of 40 governance and management objectives, but not every enterprise needs to weigh them equally, and some topics need special treatment. Design factors adapt the model to the **enterprise**. Focus areas adapt it to a **topic**.\n\n| Concept | What it is | Examples |\n|---|---|---|\n| **Design factor** | A factor that influences the design of the enterprise's governance system | Enterprise strategy, risk profile, sourcing model for IT, enterprise size |\n| **Focus area** | A governance topic, domain, or issue addressed by a collection of objectives and their components, with component variants suited to it | Small and medium enterprises, cybersecurity, digital transformation, cloud computing, privacy, DevOps |\n\nBecause new topics keep arising, the number of focus areas is virtually unlimited, which is part of what makes COBIT open and flexible.\n\nBear's board asks for COBIT guidance on cloud computing: the objectives most relevant to it, with versions of their components suited to it. That describes focus area guidance word for word. Bear's increasing use of the cloud also affects one of its design factors, the sourcing model for IT, but that describes Bear's situation, not the guidance the board asked for. So cloud computing, in this sense, is a focus area. See [Design Factors and Focus Areas](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#design-factors-and-focus-areas).",
+      "text": "COBIT's core model has 40 governance and management objectives. **Design factors** adapt it to the enterprise, and **focus areas** adapt it to a topic.\n\n| Concept | What it is |\n|---|---|\n| **Design factor** | Shapes the enterprise's governance system, such as risk profile or sourcing model |\n| **Focus area** | A topic with relevant objectives and component variants, such as cloud computing |\n\nNew topics keep arising, so focus areas are virtually unlimited. Bear's request is focus area guidance. See [Design Factors and Focus Areas](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#design-factors-and-focus-areas).",
       "followups": [
         "How do design factors relate to the dynamic principle?",
         "What are the four management domains?",
         "Could cybersecurity also be a focus area?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00413.mcq-explain-choices": 1,
-    "MCQ-ISC-00413.mcq-concept": 1,
+    "MCQ-ISC-00413.mcq-explain-choices": 2,
+    "MCQ-ISC-00413.mcq-concept": 2,
     "MCQ-ISC-00413.mcq-remember": 1
   }
 }

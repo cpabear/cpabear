@@ -3,33 +3,33 @@
   "hash": "97669195421e",
   "answers": [
     {
-      "id": "MCQ-REG-00057.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00057.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a position that has a reasonable basis but lacks substantial authority. For the substantial understatement penalty, an item is left out of the understatement if it has substantial authority, or if it is adequately disclosed and has a reasonable basis. Disclosure helps exactly the position that sits between those two standards.\n\n**A tax shelter item with substantial authority but not more likely than not.** A tax shelter item gets no reduction for substantial authority or for disclosure, so filing Form 8275 does not take it out of the understatement. Grizzly's only way out would be the reasonable cause and good faith defense, and for a corporation's tax shelter item that defense requires at least substantial authority and a reasonable belief that the position is more likely than not to be sustained. This item is not more likely than not to be sustained, so it does not qualify.\n\n**Travel costs Grizzly cannot substantiate with records.** Disclosure does not protect an item the taxpayer failed to substantiate or keep adequate records for. Telling the IRS about a deduction does not replace the proof the deduction requires.\n\n**A position that is not frivolous but has no reasonable basis.** Not frivolous is the floor of the ladder, a rung below reasonable basis. Disclosure lowers the standard to reasonable basis, not below it, so this position stays exposed to the penalty, disclosed or not.\n\n**A position that has a reasonable basis but lacks substantial authority.** This is the answer. Undisclosed, the position would need substantial authority and would count in the understatement. Adequately disclosed on Form 8275, it needs only a reasonable basis, which it has, so it is left out of the understatement.",
+      "text": "The answer is a position that has a reasonable basis but lacks substantial authority. That is the gap disclosure can fill.\n\n**A tax shelter item with substantial authority but not more likely than not.** A tax shelter item gets no reduction for substantial authority or disclosure. A corporation's only way out, the reasonable cause defense, requires a reasonable belief that the position is more likely than not to be sustained.\n\n**Travel costs Grizzly cannot substantiate with records.** Disclosure does not replace proof. It cannot protect an item the taxpayer failed to substantiate.\n\n**A position that is not frivolous but has no reasonable basis.** \"Not frivolous\" is a lower standard than reasonable basis. Disclosure still requires a reasonable basis.\n\n**A position that has a reasonable basis but lacks substantial authority.** This is the answer. Undisclosed, it would count in the understatement. Disclosed on Form 8275, its reasonable basis is enough to take it out.",
       "followups": [
         "When should Grizzly use Form 8275-R instead?",
         "How is a substantial understatement measured for a corporation?",
         "What makes a position frivolous?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00057.mcq-concept.v2",
+      "id": "MCQ-REG-00057.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests what disclosure on Form 8275 can and cannot do against the substantial understatement penalty.\n\nEach return position can be measured on a ladder of confidence, and disclosure lowers the bar by one rung. The percentages are rules of thumb, not figures from the regulations:\n\n| Standard | Rough likelihood of being sustained | Role for the taxpayer |\n|---|---|---|\n| Not frivolous | Above 5%-10% | The floor; disclosure cannot save a position that reaches only this |\n| Reasonable basis | About 20% | Enough for a disclosed position |\n| Substantial authority | About 40% | Needed for an undisclosed position |\n| More likely than not | More than 50% | Part of the reasonable cause defense for a corporation's tax shelter item or any reportable transaction |\n\nThe rule: an item is left out of the understatement if it has substantial authority, or if it is adequately disclosed and has a reasonable basis. Disclosure does not help:\n\n- a position with no reasonable basis,\n- a tax shelter item, which gets no reduction for substantial authority or disclosure at all, or\n- an item the taxpayer failed to substantiate or keep records for.\n\nOf Grizzly's four positions, only the one with a reasonable basis but no substantial authority is helped. Undisclosed, it would count in the understatement; disclosed, it does not. See [Disclosing a Position](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#disclosing-a-position).",
+      "text": "An item is left out of a substantial understatement if it has **substantial authority** (about a 40% chance of being sustained), or if it has a **reasonable basis** (about 20%) and is adequately disclosed, as on Form 8275. These percentages are only rules of thumb.\n\nSo disclosure lowers the bar from substantial authority to reasonable basis. It does not help:\n\n- a position with no reasonable basis,\n- a tax shelter item, or\n- an item the taxpayer failed to substantiate or keep records for.\n\nOnly Grizzly's position with a reasonable basis but no substantial authority gains from disclosure. See [Disclosing a Position](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#disclosing-a-position).",
       "followups": [
         "Which sources count when weighing substantial authority?",
         "What is the rate of the substantial understatement penalty?",
         "Is Form 8886 the same as Form 8275?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00057.mcq-explain-choices": 2,
-    "MCQ-REG-00057.mcq-concept": 2,
+    "MCQ-REG-00057.mcq-explain-choices": 3,
+    "MCQ-REG-00057.mcq-concept": 3,
     "MCQ-REG-00057.mcq-remember": 2
   }
 }

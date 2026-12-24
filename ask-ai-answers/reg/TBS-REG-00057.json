@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00057",
+  "hash": "d003cbcc3b6b",
+  "answers": [
+    {
+      "id": "TBS-REG-00057.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each itemized deduction has its own limit, and the total is used only if it beats the standard deduction.\n\n- **Taxes.** The state and local cap phases down for high incomes, and federal income tax never counts.\n- **Home interest.** The debt ceiling depends on when the loan was taken out. Mortgage insurance premiums count again in 2026, subject to a phase-out.\n- **Medical.** Only the amount above 7.5% of AGI counts.\n- **Charity.** Itemizers deduct only gifts above 0.5% of AGI. Non-itemizers may deduct a limited amount of cash gifts.\n\nBoth drafts need each line retested against these rules. See [Itemized Deductions](/reg/taxation-of-individuals/adjustments-and-deductions#itemized-deductions).",
+      "followups": [
+        "Why are some home improvements only partly deductible?",
+        "How does the SALT phase-down work?",
+        "Which home loans get the higher debt limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00057.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Okafor taxes (first table, C2).** Taxes paid in 2026 are $31,000 + $14,600 + $5,400 = $51,000. The cap falls by 30% of income above $505,000: $40,400 - 30% × ($585,000 - $505,000) = $16,400.\n2. **Okafor interest (C3).** The 2016 loan keeps the $1,000,000 limit, so all $35,200 counts.\n3. **Okafor total (C4).** The total adds the corrected taxes and interest to the draft's correct $7,075 of gifts: $16,400 + $35,200 + $7,075 = $58,675.\n4. **Silva medical (second table, C2).** The elevator counts only above the value it adds: $24,000 - $19,500 = $4,500. Lodging is $50 a night for Marta and the sister who had to go: 3 × $50 × 2 = $300. Meals do not count. So $4,500 + $300 + $2,000 + $400 = $7,200, less the $4,800 floor, leaves $2,400.\n5. **Silva interest (C3).** Premiums count again, with no phase-out at this income: $5,200 + $900 = $6,100.\n6. **Silva gifts (C4).** Only gifts above 0.5% of AGI count, so subtract that $320 floor from the gift: $1,500 - $320 = $1,180.\n7. **Silva total (C5).** Add medical, the draft's correct taxes, interest, and gifts: $2,400 + $6,000 + $6,100 + $1,180 = $15,680.\n8. **Deduction claimed (C6).** The total is below the $16,100 standard deduction, so claim $16,100.\n9. **Non-itemizer charity (C7).** A single filer may deduct up to $1,000 of cash gifts.\n10. **Taxable income (C8).** Start with AGI, then subtract the standard deduction and the non-itemizer gift amount: $64,000 - $16,100 - $1,000 = $46,900.",
+      "followups": [
+        "Why is the January estimated tax payment excluded?",
+        "Does the 37% bracket limit apply to the Okafors?",
+        "Why does the standard deduction help Marta here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00057.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Draft Return Summaries.** These give the draft amounts to test and each client's reviewed AGI. The staff notes show how the drafter reached each figure, so check each assumption against the other exhibits.\n\n**Okafor Source Documents.** Use the payment dates and tax types for the taxes line. For interest, the loan date and the average balance matter. The cash gift supports the draft's charity figure.\n\n**Silva Source Documents.** Use each medical receipt with the note below the table for the elevator and lodging. Then decide whether meals and the sister's room share count. The taxes, interest, premiums, and church gift each feed a line. The note about the loan date bears on the interest.\n\n**Reviewer's Reference: 2026 Amounts.** Take each limit, floor, and phase-out from here, matched to the filing status. The last bullet helps you test whether the overall limit on the Okafors' deductions applies.",
+      "followups": [
+        "What medical costs can be itemized?",
+        "When are property taxes deductible?",
+        "Who can deduct gifts without itemizing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00057.tbs-concept": 1,
+    "TBS-REG-00057.tbs-steps": 1,
+    "TBS-REG-00057.tbs-exhibits": 1
+  }
+}

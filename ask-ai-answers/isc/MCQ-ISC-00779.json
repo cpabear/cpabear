@@ -3,33 +3,33 @@
   "hash": "d52a99285a2a",
   "answers": [
     {
-      "id": "MCQ-ISC-00779.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00779.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inspect the hold notices, who approved them, and when. The manager's explanation may be true, but it is evidence to corroborate, not a conclusion.\n\n**Inspect the hold notices, who approved them, and when.** This is the answer. Bear's control provides for legal holds: data is deleted within 90 days unless the general counsel has placed it on hold. So the 2 items are handled as the control provides only if valid holds were in place. The service auditor inspects the hold notices, confirms that the general counsel approved them and that they are dated before the deletion due dates, and checks that they are recorded in the legal hold register. With that evidence, the items are neither design deficiencies nor operating deviations.\n\n**Obtain the data operations manager's written representation.** A written representation is still management's word, just on paper. It can support other evidence, but it cannot replace inspection of the holds themselves.\n\n**Report both items as exceptions, with the manager's explanation.** This decides too early, in the other direction. If the holds are valid, the control worked as designed and there is nothing to report. The service auditor must find out before deciding. And management's explanations do not belong in the results in any case.\n\n**Test 15 more contracts and evaluate all 40 together.** Extending the sample is how the service auditor checks whether a deviation's cause is isolated. It does not tell it whether these 2 items are valid holds, and until that is settled, there may be no deviation to evaluate.\n\nCase 4 follows this order: the service auditor did not rely on the explanation alone, inspected the hold notices and the register, and only then treated the 2 legal holds as the control working.",
+      "text": "The answer is to inspect the hold notices, who approved them, and when. The manager's explanation needs corroboration.\n\n**Inspect the hold notices, who approved them, and when.** This is the answer. The service auditor checks that the general counsel approved each hold, dated before deletion was due and recorded in the register.\n\n**Obtain the data operations manager's written representation.** It is still only management's word, not evidence of a valid hold.\n\n**Report both items as exceptions, with the manager's explanation.** This decides too early. Valid holds mean the control worked, and explanations do not belong in the results.\n\n**Test 15 more contracts and evaluate all 40 together.** Extension checks whether a deviation is isolated. It cannot show whether these 2 holds are valid.",
       "followups": [
         "What if a hold notice were dated after the deletion due date?",
         "Who must approve a legal hold under the control?",
         "Does the test description mention the hold notices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00779.mcq-concept.v1",
+      "id": "MCQ-ISC-00779.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the service auditor clears an apparent exception that management says the control itself allowed.\n\nThe idea: some controls have a built-in exception. Bear deletes a client's data within 90 days unless the general counsel has placed it on legal hold. An item kept under a valid hold is the control working, not failing, so it is neither a design deficiency nor an operating deviation. But \"it was on hold\" is exactly what someone would say whether or not a hold existed. So the explanation itself has to be tested.\n\nThe rule: management's explanation is evidence to corroborate. Inquiry alone cannot clear an exception; the service auditor inspects the document that authorized the treatment.\n\n| What to check | Why |\n|---|---|\n| The hold notice exists for each client | The hold is real, not a story |\n| The general counsel approved it | Only the general counsel may place a hold under the control |\n| It is dated before the deletion due date | A hold must be in place when deletion was due to excuse keeping the data |\n| It is recorded in the legal hold register | The hold went through the control's own process |\n\nIn Case 4, Honeycomb & Hollow found data remaining for 3 of 25 customers. It inspected the hold notices for 2 of them and confirmed the approvals, the dates, and the register, so those 2 were the control working. The third had no hold and was an operating deviation.\n\nSo before treating Bear's 2 items as handled by the control, the service auditor inspects the hold notices, who approved them, and when. Without that evidence, the items are deviations. See [Case 4: Confidentiality and Privacy](/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy).",
+      "text": "Some controls have a built-in exception. Bear's deletion control excuses data under a general counsel's legal hold. Data kept under a valid hold means the control worked. But anyone could claim a hold, so inquiry alone cannot clear the exception.\n\nThe service auditor inspects the document that authorized the treatment.\n\n| What to check | Why |\n|---|---|\n| The hold notice exists for each client | The hold is real |\n| The general counsel approved it | Only the general counsel may place a hold |\n| It is dated before the deletion due date | It must have been in place when deletion was due |\n| It is in the legal hold register | It went through the control's process |\n\nWithout that evidence, the items are deviations.\n\nSee [Case 4: Confidentiality and Privacy](/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy).",
       "followups": [
         "How are valid legal holds shown in the report?",
         "What did the third item in Case 4 turn out to be?",
         "Why isn't a written representation enough evidence here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00779.mcq-explain-choices": 1,
-    "MCQ-ISC-00779.mcq-concept": 1,
+    "MCQ-ISC-00779.mcq-explain-choices": 2,
+    "MCQ-ISC-00779.mcq-concept": 2,
     "MCQ-ISC-00779.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00051",
+  "hash": "17bda36d8efc",
+  "answers": [
+    {
+      "id": "TBS-FAR-00051.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A year-end balance sheet includes what the company owned and owed on December 31, whatever date the paperwork was recorded.\n\n- **Shipping terms.** Under FOB shipping point, ownership passes when the goods ship. Under FOB destination, it passes when they arrive. This decides both purchases and sales.\n- **Accruals.** Services received by year-end are liabilities, even if the invoice comes later. A mere order for goods is not.\n- **Prepayments.** A premium paid in advance becomes expense as its coverage period passes.\n- **Retained earnings.** Each adjustment to Year 2 income also changes retained earnings.\n\nHere, compare each January document and each year-end record with what had actually happened by December 31. See [Review Checklist](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
+      "followups": [
+        "Who owns goods in transit at year-end?",
+        "How is an accrual different from a prepayment?",
+        "Why does a perpetual record still need a cutoff check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00051.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Cash, note, and stock (C2, C10, C11).** No adjustment involves cash at December 31. The note's principal and the common stock are also unaffected. Enter 0 in each.\n2. **Receivables (C3).** From the Receiving and Shipping Log, Fairhaven's goods arrived January 3 under FOB destination, so remove that $31,000 sale. Halvard's goods shipped December 31 under FOB shipping point, so add $24,000. The two changes together lower receivables: $24,000 - $31,000 = -$7,000.\n3. **Inventory (C4).** Add Pelletier's goods, which shipped in December under FOB shipping point. Remove Brannock's, still the vendor's under FOB destination. Restore Fairhaven's cost and remove Halvard's: $22,600 - $15,800 + $19,500 - $15,000 = $11,300.\n4. **Prepaid expenses (C5).** The Insurance Policy Declarations show a September start, so four of twelve months have expired: $36,000 × 4/12 = $12,000. Enter -12,000. The software subscription covers Year 3 and stays prepaid.\n5. **Property and equipment (C6).** The forklift arrived January 12, so it belongs to Year 3. Enter 0.\n6. **Accounts payable (C8).** Add the Pelletier, Henley & Marsh, and Tri-County invoices, which cover goods owned or services received. Remove Brannock: $22,600 + $9,400 + $3,850 - $15,800 = $20,050. The forklift and February rent are Year 3 costs.\n7. **Accrued liabilities (C9).** Seven of ten payroll days fell in Year 2: $42,000 × 7/10 = $29,400, or $8,400 more than recorded. Remove the $3,500 electricity estimate, because the invoice replaces it: $8,400 - $3,500 = $4,900.\n8. **Retained earnings (C12).** Combine the income effects. Fairhaven removes $11,500 of profit and Halvard adds $9,000. Legal fees cost $9,400, the extra electricity $350, the extra wages $8,400, and insurance $12,000. The net change is -$32,650.",
+      "followups": [
+        "Why does the repair accrual stay in accrued liabilities?",
+        "How can I check the retained earnings adjustment?",
+        "Why is the forklift order not a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00051.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Receiving and Shipping Log.** Use this for receivables, inventory, and accounts payable. For each line, compare the shipping terms with the ship and delivery dates, then with the recording date.\n\n**January Vendor Invoices.** This is for accounts payable, and for the accrual or asset behind each invoice. Decide for each whether Ashgrove owned the goods or received the service by December 31. Check what is already posted.\n\n**Accrued Liabilities Detail.** Test each basis against the facts. The payroll days and gross wages matter, as does whether an invoice has since arrived. The interest line bears on the note and accrued liabilities.\n\n**Insurance Policy Declarations.** Use the policy period, premium, and payment date for prepaid expenses. Read the bookkeeper's note, including the software subscription. You can skip the policy limit and deductible.",
+      "followups": [
+        "What does FOB destination mean?",
+        "When should a company accrue an expense?",
+        "How does a prepaid premium become expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00051.tbs-concept": 1,
+    "TBS-FAR-00051.tbs-steps": 1,
+    "TBS-FAR-00051.tbs-exhibits": 1
+  }
+}

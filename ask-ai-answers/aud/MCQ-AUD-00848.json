@@ -3,33 +3,33 @@
   "hash": "b6db07acec48",
   "answers": [
     {
-      "id": "MCQ-AUD-00848.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00848.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in an explanatory paragraph immediately following the opinion paragraph. Grizzly is an issuer, and AS 2415 calls for an explanatory paragraph, with an appropriate title, right after the opinion paragraph, using the terms \"substantial doubt\" and \"going concern.\"\n\n**In an explanatory paragraph immediately following the opinion paragraph.** This is the answer. Substantial doubt remains and Grizzly's note is adequate, so the opinion is unmodified and the report adds the explanatory paragraph. It avoids conditional language and, unlike the AICPA version, has no closing sentence saying the opinion is not modified.\n\n**In a section after the basis for opinion, stating the opinion is not modified.** That is the AICPA form under AU-C 570, for a nonissuer: a separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern,\" which in the AICPA illustrations follows the Basis for Opinion section and ends by stating the opinion is not modified. Grizzly's auditor follows PCAOB standards.\n\n**In a qualified opinion paragraph that describes the default.** Substantial doubt that is adequately disclosed is neither a misstatement nor a scope limitation, so it does not modify the opinion. The default on the senior notes is one of the conditions behind the doubt, and Grizzly's note covers it.\n\n**In a critical audit matter section, in place of any explanatory paragraph.** Communicating a critical audit matter never substitutes for required explanatory language. The going concern paragraph is required whatever else the report contains.\n\nGrizzly's 2,000 shareholders of record are there to distract; they do not affect the form of the report.",
+      "text": "The answer is an explanatory paragraph immediately following the opinion paragraph. Grizzly is an issuer, so AS 2415 applies.\n\n**In an explanatory paragraph immediately following the opinion paragraph.** This is the answer. It uses \"substantial doubt\" and \"going concern,\" with no conditional language.\n\n**In a section after the basis for opinion, stating the opinion is not modified.** That is the AU-C 570 form for a nonissuer. Grizzly is an issuer and follows PCAOB standards.\n\n**In a qualified opinion paragraph that describes the default.** The default is a condition behind the doubt, but adequately disclosed doubt is not a misstatement, so nothing is qualified.\n\n**In a critical audit matter section, in place of any explanatory paragraph.** A critical audit matter never replaces required explanatory language.",
       "followups": [
         "What wording does the PCAOB example use?",
         "What if Grizzly's note were inadequate?",
         "Can the auditor disclaim instead for several uncertainties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00848.mcq-concept.v1",
+      "id": "MCQ-AUD-00848.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an issuer's auditor reports substantial doubt that remains and is adequately disclosed.\n\nWhen substantial doubt remains after the auditor evaluates management's plans, and the entity's disclosure is adequate, the opinion is not modified. The auditor adds language to draw attention to the uncertainty, and the rules for that language are shared: it must use the terms \"substantial doubt\" and \"going concern,\" and it must not use conditional language, such as saying the entity \"may\" be unable to continue. The form differs:\n\n| | Issuer (AS 2415) | Nonissuer (AU-C 570) |\n|---|---|---|\n| Form | Explanatory paragraph with an appropriate title | Separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" |\n| Placement | Immediately following the opinion paragraph | After the Basis for Opinion section, in the AICPA illustrations |\n| Closing sentence that the opinion is not modified | None | Yes |\n\nThe PCAOB's example says the conditions \"raise substantial doubt about its ability to continue as a going concern.\"\n\nTwo other points close off the wrong choices. Adequately disclosed doubt does not modify the opinion, so there is no qualification. And a critical audit matter never takes the place of required explanatory language.\n\nGrizzly is an issuer in default on its senior notes, substantial doubt remains, and its note is adequate. So the report addresses the doubt in an explanatory paragraph immediately following the opinion paragraph. See [When Substantial Doubt Remains and Disclosure Is Adequate](/aud/completing-the-audit-and-reporting/going-concern#when-substantial-doubt-remains-and-disclosure-is-adequate).",
+      "text": "When substantial doubt remains and disclosure is adequate, the opinion is not modified. The added language must use \"substantial doubt\" and \"going concern,\" with no conditional wording such as \"may.\"\n\n| | Issuer (AS 2415) | Nonissuer (AU-C 570) |\n|---|---|---|\n| Form | Explanatory paragraph with an appropriate title | Separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" |\n| Placement | Immediately following the opinion paragraph | After the Basis for Opinion section, in the AICPA illustrations |\n| Closing sentence that the opinion is not modified | None | Yes |\n\nA critical audit matter never replaces required explanatory language.\n\nGrizzly is an issuer, so it gets an explanatory paragraph immediately after the opinion paragraph.\n\nSee [When Substantial Doubt Remains and Disclosure Is Adequate](/aud/completing-the-audit-and-reporting/going-concern#when-substantial-doubt-remains-and-disclosure-is-adequate).",
       "followups": [
         "What look-ahead period does Grizzly's auditor use?",
         "Does a going concern paragraph ever modify the opinion?",
         "Could the going concern matter also be a CAM?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00848.mcq-explain-choices": 1,
-    "MCQ-AUD-00848.mcq-concept": 1,
+    "MCQ-AUD-00848.mcq-explain-choices": 2,
+    "MCQ-AUD-00848.mcq-concept": 2,
     "MCQ-AUD-00848.mcq-remember": 1
   }
 }

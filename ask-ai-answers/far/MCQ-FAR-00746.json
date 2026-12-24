@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-00746.mcq-concept.v2",
+      "id": "MCQ-FAR-00746.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a donor-restricted endowment moves through net assets with donor restrictions in one year.\n\nThree rules apply:\n\n1. **The gifts are perpetually restricted.** New gifts to a permanent endowment go into net assets with donor restrictions and stay there.\n2. **Investment return follows the donor's restriction.** An NFP has no other comprehensive income, so realized and unrealized gains go in the statement of activities, and return is reported net of external and direct internal investment expenses. Return is without donor restrictions unless a donor or the law restricts it; here the donors restricted it to scholarships, so it is with donor restrictions.\n3. **Spending for the purpose releases the restriction.** When Polar spends $70,000 of the return on scholarships, that much is released to net assets without donor restrictions, where the scholarships themselves are reported.\n\n| Item | With donor restrictions |\n|---|---:|\n| New gifts | $400,000 |\n| Interest and dividends | 60,000 |\n| Realized gains | 30,000 |\n| Unrealized gains | 60,000 |\n| Outside manager's fees | (10,000) |\n| Released for scholarships | (70,000) |\n| Increase | $470,000 |\n\nThe endowment is not underwater, so no deficiency enters the picture. See [Investments](/far/specialized-reporting/not-for-profit-accounting#investments).",
+      "text": "New cash gifts to a permanent endowment go into net assets with donor restrictions.\n\nThe endowment's return includes interest, dividends, and realized and unrealized gains, net of investment fees. A not-for-profit has no other comprehensive income. Here donors limited the return to scholarships, so it is restricted too.\n\nSpending money for its donor's purpose **releases** it to net assets without donor restrictions. So the restricted class grows by gifts plus net return, less the amount released. See [Investments](/far/specialized-reporting/not-for-profit-accounting#investments).",
       "followups": [
         "How would a market loss this year be reported?",
         "What if the donors placed no restriction on the return?",
         "Where does the $70,000 appear in the other column?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00746.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00746.mcq-explain-choices": 2,
-    "MCQ-FAR-00746.mcq-concept": 2,
+    "MCQ-FAR-00746.mcq-concept": 3,
     "MCQ-FAR-00746.mcq-steps": 2
   }
 }

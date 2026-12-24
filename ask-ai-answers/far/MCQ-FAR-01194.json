@@ -3,28 +3,28 @@
   "hash": "6a89195f81c9",
   "answers": [
     {
-      "id": "MCQ-FAR-01194.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01194.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $300,000; $20,000. A settlement after the statements are issued is normally a change in estimate, but part of this difference comes from information Bear had and overlooked, and that part is an error, corrected by restating Year 1.\n\n**$100,000; $220,000.** This treats the whole $220,000 difference as a change in estimate. That would be right if $100,000 had been the best estimate the information then allowed. But counsel's February 10 letter, received before the March 1 issue date, named $300,000. Ignoring it was an error, and errors are corrected by restating the earlier year.\n\n**$100,000; $320,000.** This expenses the entire settlement in Year 2 while leaving the $100,000 Year 1 loss in place. The two years would total $420,000 for a $320,000 settlement. The payment first settles the liability already on the books.\n\n**$300,000; $20,000.** Year 1 is restated to the $300,000 accrual the available information supported. The settlement exceeds that corrected accrual by $320,000 - $300,000 = $20,000, which arose from later events and is a change in estimate recognized in Year 2.\n\n**$320,000; $0.** This restates Year 1 all the way to the settlement. Only information available before March 1, Year 2, belongs in Year 1. The last $20,000 reflects what happened afterward, so it belongs to Year 2.\n\n| Part of the difference | Cause | Treatment |\n|---|---|---|\n| $200,000 | Overlooked letter | Error: restate Year 1 |\n| $20,000 | Later events | Change in estimate: Year 2 |",
+      "text": "The answer is $300,000; $20,000. Bear had the counsel letter before issuing and overlooked it. That part of the difference is an error. The rest is a change in estimate.\n\n**$100,000; $220,000.** This treats all $220,000 as a change in estimate. But the letter arrived before March 1, so ignoring its $300,000 was an error.\n\n**$100,000; $320,000.** This expenses the whole settlement again in Year 2. That totals $420,000 of loss for a $320,000 settlement.\n\n**$300,000; $20,000.** This is the answer. Restate Year 1 to $300,000. Year 2 gets the rest, $320,000 - $300,000 = $20,000.\n\n**$320,000; $0.** This restates Year 1 to the settlement amount. The last $20,000 comes from later events, so it belongs in Year 2.",
       "followups": [
         "What if the letter had arrived after March 1?",
         "How is a settlement below the accrual recorded?",
         "Why is hindsight not used to restate Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01194.mcq-concept.v1",
+      "id": "MCQ-FAR-01194.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between a change in estimate and an error when a contingency settles after the statements are issued.\n\nThe idea: an accrual is judged by what the company knew, or should have known, when it issued the statements. If the accrual was the best estimate the information allowed, later surprises are simply new information. If the accrual ignored information the company had, it was wrong from the start.\n\nThe rule:\n\n- The window for using new evidence closes when the statements are issued (or available to be issued).\n- A later settlement at a different amount is a **change in accounting estimate**, recognized in income in the period of the settlement, with no restatement.\n- Restatement is reserved for an **error**, such as an accrual that ignored information available when the statements were prepared.\n\nApplied to Bear: counsel's letter naming $300,000 arrived on February 10, Year 2, before the March 1 issue date, so the Year 1 accrual should have been $300,000, not $100,000. Overlooking it was an error, so Bear restates Year 1 to show a $300,000 loss. The October settlement at $320,000 is $20,000 above that corrected accrual, and the $20,000 came from later events: a change in estimate in Year 2. The comparative statements show $300,000 for Year 1 and $20,000 for Year 2.\n\nThe chapter draws this line in [Settlements After the Statements Are Issued](/far/liabilities/contingencies-and-commitments#settlements-after-the-statements-are-issued).",
+      "text": "An accrual is judged by what the company knew, or should have known, when it issued the statements.\n\n- A later settlement at a different amount is normally a **change in accounting estimate**. It goes to income when settled, with no restatement.\n- Ignoring information that was available when the statements were prepared is an **error**, and errors are restated.\n\nThe $300,000 letter arrived before the March 1 issue date, so Year 1 should have shown $300,000. Bear restates it. The extra $20,000 at settlement is a change in estimate in Year 2.\n\nSee [Settlements After the Statements Are Issued](/far/liabilities/contingencies-and-commitments#settlements-after-the-statements-are-issued).",
       "followups": [
         "What if Bear had never received counsel's letter?",
         "How does a settlement before issuance differ?",
         "What entry records the Year 2 settlement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01194.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01194.mcq-explain-choices": 1,
-    "MCQ-FAR-01194.mcq-concept": 1,
+    "MCQ-FAR-01194.mcq-explain-choices": 2,
+    "MCQ-FAR-01194.mcq-concept": 2,
     "MCQ-FAR-01194.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00481.mcq-concept.v1",
+      "id": "MCQ-ISC-00481.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a technology acceptable use policy (AUP) contains and what each section does.\n\nAn AUP sets the rules for how employees and other users may use the organization's technology: computers, networks, email, internet access, and mobile devices. It sets clear expectations, reduces security and legal risk, supports compliance, and gives the organization a basis for discipline when the rules are broken. The chapter lists its sections:\n\n| Section | What it covers |\n|---|---|\n| Scope | Who the policy applies to and which systems |\n| Permitted use | Business use and any allowed personal use |\n| Prohibited activities | Such as installing unauthorized software, illegal downloads, harassment |\n| Security responsibilities | Password rules, locking screens, reporting suspected incidents |\n| Monitoring | Notice that the organization may monitor use of its systems |\n| Consequences | Discipline for violations |\n\nKodiak's security team reviewed an employee's company email on suspicion that she was sending confidential price lists to a competitor. Her objection is that she never agreed to have her email read. The section whose job is to give that notice in advance is monitoring. Scope only confirms the policy covers her, permitted use only says what she may do, and consequences come into play after a violation is found. So the monitoring section should have told her that Kodiak may review her use of its systems. See [Technology Acceptable Use Policies](/isc/security/mitigation#technology-acceptable-use-policies).",
+      "text": "A technology acceptable use policy (AUP) sets the rules for using the organization's technology, such as computers, networks, and email. Each section has its own job:\n\n| Section | What it covers |\n|---|---|\n| Scope | Who the policy applies to and which systems |\n| Permitted use | Business use and any allowed personal use |\n| Prohibited activities | Such as installing unauthorized software, illegal downloads, harassment |\n| Security responsibilities | Password rules, locking screens, reporting suspected incidents |\n| Monitoring | Notice that the organization may monitor use of its systems |\n| Consequences | Discipline for violations |\n\nThe employee says she never agreed to have her email read. The monitoring section is what gives that notice in advance. Scope only says the policy covers her, permitted use says what she may do, and consequences apply after a violation. See [Technology Acceptable Use Policies](/isc/security/mitigation#technology-acceptable-use-policies).",
       "followups": [
         "Which section would ban installing unauthorized software?",
         "How does a BYOD policy extend the AUP?",
         "Why does an AUP give a basis for discipline?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00481.mcq-explain-choices": 1,
-    "MCQ-ISC-00481.mcq-concept": 1,
+    "MCQ-ISC-00481.mcq-concept": 2,
     "MCQ-ISC-00481.mcq-remember": 1
   }
 }

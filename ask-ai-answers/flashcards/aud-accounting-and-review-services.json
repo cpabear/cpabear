@@ -6,9 +6,9 @@
       "hash": "1057dce1ba3f",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.ssars-service-levels.card-plain.v1",
+          "id": "aud-accounting-and-review-services.ssars-service-levels.card-plain.v2",
           "preset": "card-plain",
-          "text": "Imagine getting help with a long letter. One friend types it up for you. A second lays it out, reads it through, and adds a note saying, \"I helped with this, but I did not check the facts.\" A third asks you about anything that seems odd before writing, \"Nothing struck me as wrong.\"\n\nThose are the three services. The first two make no promise about whether the numbers are right, and only the second comes with a report. The third makes a modest promise, because some real checking was done.\n\nAll of this is for private companies. A public company's statements fall under other rules altogether.",
+          "text": "In a preparation, the CPA puts the statements together. In a compilation, the CPA also issues a report but promises nothing about accuracy. In a review, the CPA does some checking and gives a modest promise: limited assurance.\n\nAll three are for private companies. Public companies' statements fall under other rules.",
           "followups": [
             "What replaces the report in a preparation?",
             "Which service requires independence?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-accounting-and-review-services.ssars-service-levels.card-plain": 1,
+        "aud-accounting-and-review-services.ssars-service-levels.card-plain": 2,
         "aud-accounting-and-review-services.ssars-service-levels.card-example": 1,
         "aud-accounting-and-review-services.ssars-service-levels.card-matters": 1
       }
@@ -53,9 +53,9 @@
       "hash": "b5ed9325c07c",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.independence-by-service.card-plain.v1",
+          "id": "aud-accounting-and-review-services.independence-by-service.card-plain.v2",
           "preset": "card-plain",
-          "text": "Independence matters to the extent that someone is relying on the CPA's word.\n\nIn a review, the CPA says, \"I looked, and I am not aware of a problem.\" That is worth nothing if the CPA's own family owns the company, so the review cannot be done at all.\n\nIn a compilation, the CPA gives no assurance, so it may go ahead. But there is a report with the firm's name on it, and readers might wonder, so it has to tell them.\n\nIn a preparation, there is no report. The CPA is not telling outsiders anything, so there is nowhere to disclose it and no need to.",
+          "text": "The more someone relies on the CPA's word, the more independence matters.\n\nA review offers some assurance, so a CPA who is not independent cannot do it. A compilation offers none but has a report, so the report must disclose the problem. A preparation has no report, so there is nothing to disclose.",
           "followups": [
             "What usually breaks a CPA's independence?",
             "Must the reasons be given in a compilation report?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "aud-accounting-and-review-services.independence-by-service.card-plain": 1,
+        "aud-accounting-and-review-services.independence-by-service.card-plain": 2,
         "aud-accounting-and-review-services.independence-by-service.card-example": 1,
         "aud-accounting-and-review-services.independence-by-service.card-matters": 1
       }
@@ -100,9 +100,9 @@
       "hash": "58d4af912186",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.ssars-engagement-letter.card-plain.v1",
+          "id": "aud-accounting-and-review-services.ssars-engagement-letter.card-plain.v2",
           "preset": "card-plain",
-          "text": "The smaller the job, the easier it is to misunderstand. An audit client knows that something serious is going on. Someone who asks for \"a quick set of statements\" may think that the CPA is also looking for errors or theft.\n\nSo the agreement has to be in writing for every one of these services, and both sides sign it. It says what will be done, what will not, and who is responsible for the numbers.\n\nYou might expect the simplest service to be exempt, since it has no report. It is the other way around: with no report to state the limits, the letter is where the client learns them.",
+          "text": "Small jobs are easy to misunderstand. Someone asking for \"a quick set of statements\" may think the CPA will also catch errors or theft.\n\nSo each service needs a written agreement signed by both sides, saying what will and will not be done. Even preparation needs one: with no report, the letter is where the client learns the limits.",
           "followups": [
             "What should the letter say?",
             "Does a consulting engagement follow the same rules?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "aud-accounting-and-review-services.ssars-engagement-letter.card-plain": 1,
+        "aud-accounting-and-review-services.ssars-engagement-letter.card-plain": 2,
         "aud-accounting-and-review-services.ssars-engagement-letter.card-example": 1,
         "aud-accounting-and-review-services.ssars-engagement-letter.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "ead902875ffe",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.preparation-legend-missing.card-plain.v1",
+          "id": "aud-accounting-and-review-services.preparation-legend-missing.card-plain.v2",
           "preset": "card-plain",
-          "text": "The aim never changes: nobody should see these statements and think that a CPA vouched for them. The legend is the simplest way to do that. If it cannot be used, perhaps because the client's software will not print it, the CPA needs another way.\n\nIt can write a separate page that says so, a disclaimer. It can step up to a compilation, whose report says the same thing in more words. Or it can walk away.\n\nWhat it cannot do is shrug and hand over clean pages. Every one of the three choices either gets the message out or keeps the CPA's work from going out.",
+          "text": "Nobody should see these statements and think a CPA vouched for them. If the legend cannot be used, the CPA needs another way.\n\nIt can attach a disclaimer, do a compilation, whose report makes the point, or withdraw. It cannot just hand over unmarked pages.",
           "followups": [
             "What would the disclaimer say?",
             "Does a compilation need a new agreement?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "aud-accounting-and-review-services.preparation-legend-missing.card-plain": 1,
+        "aud-accounting-and-review-services.preparation-legend-missing.card-plain": 2,
         "aud-accounting-and-review-services.preparation-legend-missing.card-example": 1,
         "aud-accounting-and-review-services.preparation-legend-missing.card-matters": 1
       }
@@ -288,9 +288,9 @@
       "hash": "7d51633b6d4d",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.compilation-procedures.card-plain.v1",
+          "id": "aud-accounting-and-review-services.compilation-procedures.card-plain.v2",
           "preset": "card-plain",
-          "text": "The accountant reads the statements the way an experienced mechanic walks around a car. No tools, no taking anything apart. But a flat tire will not get past.\n\nTo notice something obvious, you have to know what normal looks like. That is why the accountant needs to understand the accounting rules in use and how this company applies them. Then reading is enough to catch a balance sheet that does not balance, or a store with no inventory.\n\nIt does not ask questions, compare trends, or look for proof. If something it happens to learn shows that the information is wrong, though, it has to ask for a correction.",
+          "text": "The accountant reads the statements looking for obvious, serious errors. Spotting one takes knowing the accounting rules in use and how this company applies them.\n\nThere are no questions, comparisons, or searches for proof. But if the accountant learns that information is wrong, it must ask for a correction.",
           "followups": [
             "What happens if an obvious error is found?",
             "How is this different from a preparation?",
@@ -325,7 +325,7 @@
         }
       ],
       "versions": {
-        "aud-accounting-and-review-services.compilation-procedures.card-plain": 1,
+        "aud-accounting-and-review-services.compilation-procedures.card-plain": 2,
         "aud-accounting-and-review-services.compilation-procedures.card-example": 1,
         "aud-accounting-and-review-services.compilation-procedures.card-matters": 1
       }
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-accounting-and-review-services.review-going-concern-doubt.card-example.v1",
+          "id": "aud-accounting-and-review-services.review-going-concern-doubt.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. is private and under review. Its largest customer has left, and a $900,000 loan is due in August that it cannot repay. Management's plan is to find a new lender, but none has agreed. The note explains all of this and says that **substantial doubt exists**.\n\nThe CPA agrees with the note. The conclusion is **unmodified**, and the report has a section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" that refers to the note.\n\nIn July, before the report is issued, suppose that a bank signs an extension until Year 4. If the doubt is gone and the note explains the matter, the section is no longer required.",
+          "text": "Koala Co., a private company under review, cannot repay a $900,000 loan due in August, and no new lender has agreed to help. Its note says **substantial doubt exists**.\n\nThe CPA agrees, so the conclusion is **unmodified** and a separate section on substantial doubt refers to the note. If a bank extends the loan before the report is issued, removing the doubt, and the note explains it, the section is no longer required.",
           "followups": [
             "Would an emphasis paragraph make sense after the extension?",
             "What if Koala had deleted the note?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "aud-accounting-and-review-services.review-going-concern-doubt.card-plain": 1,
-        "aud-accounting-and-review-services.review-going-concern-doubt.card-example": 1,
+        "aud-accounting-and-review-services.review-going-concern-doubt.card-example": 2,
         "aud-accounting-and-review-services.review-going-concern-doubt.card-matters": 1
       }
     },
@@ -664,9 +664,9 @@
       "hash": "056d09c98b2c",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.uncorrected-departure.card-plain.v1",
+          "id": "aud-accounting-and-review-services.uncorrected-departure.card-plain.v2",
           "preset": "card-plain",
-          "text": "In both services the accountant knows that something is wrong, and management will not fix it. Staying silent is not an option in either. What differs is what the accountant has to say.\n\nA compilation report draws no conclusion, so there is nothing to modify. It just adds a paragraph: by the way, this is not according to GAAP.\n\nA review report does draw a conclusion, and the departure changes it. If the problem is contained, it becomes \"except for this\". If it runs through the whole set of statements, it becomes \"these statements are not in accordance with GAAP\".\n\nAnd if no wording would be enough, the accountant leaves.",
+          "text": "Management will not fix a known error, so the accountant must say so.\n\nA compilation report has no conclusion, so it just adds a paragraph. A review report has one, so it changes: qualified if the problem is contained, adverse if it spreads through the statements. If no wording would be enough, the accountant leaves.",
           "followups": [
             "What makes the effects pervasive?",
             "Must the paragraph give dollar amounts?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "aud-accounting-and-review-services.uncorrected-departure.card-plain": 1,
+        "aud-accounting-and-review-services.uncorrected-departure.card-plain": 2,
         "aud-accounting-and-review-services.uncorrected-departure.card-example": 1,
         "aud-accounting-and-review-services.uncorrected-departure.card-matters": 1
       }
@@ -758,9 +758,9 @@
       "hash": "d9502d0974d7",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.subsequent-discovery-first-step.card-plain.v1",
+          "id": "aud-accounting-and-review-services.subsequent-discovery-first-step.card-plain.v2",
           "preset": "card-plain",
-          "text": "The report has gone out, and now the accountant learns that something was wrong at the time. It is tempting to call the bank right away. But the accountant may have it wrong, and the statements belong to management.\n\nSo it begins with a conversation: here is what I heard; is it true, and would it have changed anything? Only then can anyone say whether the statements need to be redone and who has to be told.\n\nThe bill being paid does not close the matter. As long as people are using a report with the firm's name on it, the firm has a duty about what it says.",
+          "text": "After the report is out, the accountant learns something may have been wrong. The accountant may be mistaken, and the statements belong to management. So the first step is to ask management whether it is true and whether it matters. The finished engagement does not end this duty.",
           "followups": [
             "What if management will not act?",
             "Does this cover events after the report date?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "aud-accounting-and-review-services.subsequent-discovery-first-step.card-plain": 1,
+        "aud-accounting-and-review-services.subsequent-discovery-first-step.card-plain": 2,
         "aud-accounting-and-review-services.subsequent-discovery-first-step.card-example": 1,
         "aud-accounting-and-review-services.subsequent-discovery-first-step.card-matters": 1
       }

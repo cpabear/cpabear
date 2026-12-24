@@ -3,33 +3,33 @@
   "hash": "0c84c2e77f1d",
   "answers": [
     {
-      "id": "MCQ-AUD-00767.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00767.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a change in a key assumption, with no change in circumstances, that raises income. Management bias is a lack of neutrality in preparing information, and changing an assumption when nothing has changed, in a direction that helps reported results, is a classic sign of it.\n\n**A change in a key assumption, with no change in circumstances, that raises income.** This is the answer. A neutral estimate changes when the facts change. When the facts stay the same but the assumption moves, and it moves the way management would like, the estimate looks shaded rather than measured. The chapter lists \"changing a method or assumption when circumstances have not changed\" first among the indicators.\n\n**An estimate close to the midpoint of the auditor's range of reasonable amounts.** An amount near the middle of a range the auditor has evaluated as reasonable is consistent with a neutral estimate. It does not lean toward either end, which is the opposite of the pattern bias leaves.\n\n**A Year 1 estimate that differed from the outcome because of an unforeseeable flood.** The retrospective review looks for patterns of bias, not for the effects of events management could not have known about. A difference that results from information that was not available at the time is not bias.\n\n**Management's use of an actuary to measure its pension benefit obligation.** Using a management's specialist for a complex estimate is common and appropriate. The auditor evaluates the specialist's work, but using one is not a sign of bias.",
+      "text": "The answer is a change in a key assumption, with no change in circumstances, that raises income. Management bias is a lack of neutrality, and this is a classic sign.\n\n**A change in a key assumption, with no change in circumstances, that raises income.** This is the answer. A neutral estimate changes when the facts do.\n\n**An estimate close to the midpoint of the auditor's range of reasonable amounts.** A figure near the middle does not lean toward either end, so it suggests neutrality.\n\n**A Year 1 estimate that differed from the outcome because of an unforeseeable flood.** A difference from information not available at the time is not bias.\n\n**Management's use of an actuary to measure its pension benefit obligation.** Using a specialist for a complex estimate is normal.",
       "followups": [
         "Does an indicator of bias make the estimate misstated?",
         "What other indicators of bias should the auditor look for?",
         "What if the bias appears intentional?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00767.mcq-concept.v1",
+      "id": "MCQ-AUD-00767.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what management bias is and how the auditor recognizes it.\n\nManagement bias is a lack of neutrality in preparing information. Because estimates rest on judgment, management can lean them in the direction it wants while each one still looks defensible. So the auditor looks for patterns across estimates and across years, not just for numbers outside a range. The chapter's common indicators:\n\n- Changing a method or assumption when circumstances have not changed\n- Choosing assumptions that consistently sit at the end of the range that favors management's goals\n- Assumptions that are inconsistent with each other, with market data, or with management's own plans\n- Estimates that move in a way that smooths earnings or helps meet a target\n\nThe common thread is direction without a reason: the estimate moves, and the only explanation is that the movement helps management.\n\nMeasured against that, the four choices sort out quickly. The assumption change that raises income, with no change in circumstances, fits the first indicator exactly. An estimate near the midpoint of the auditor's range leans nowhere. A miss caused by an unforeseeable flood has a reason, and the reason was not available when the estimate was made. Using an actuary is ordinary practice for a pension obligation.\n\nIndicators of bias do not, by themselves, make an estimate misstated, but they affect the auditor's risk assessment and the evaluation of the statements as a whole. See [Indicators of Management Bias](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#indicators-of-management-bias).",
+      "text": "Management bias is a lack of neutrality. Estimates rest on judgment, so each can look defensible while leaning one way. The auditor looks for patterns across estimates and years:\n\n- Changing a method or assumption when circumstances have not changed\n- Choosing assumptions that consistently sit at the favorable end of the range\n- Assumptions inconsistent with each other, market data, or management's plans\n- Estimates that smooth earnings or help meet a target\n\nThe thread is movement with no reason but that it helps management. These indicators do not alone make an estimate misstated, but they affect risk assessment. See [Indicators of Management Bias](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#indicators-of-management-bias).",
       "followups": [
         "How does the retrospective review help spot bias?",
         "Can bias exist in estimates within the auditor's range?",
         "What does smoothing earnings look like in reserves?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00767.mcq-explain-choices": 1,
-    "MCQ-AUD-00767.mcq-concept": 1,
+    "MCQ-AUD-00767.mcq-explain-choices": 2,
+    "MCQ-AUD-00767.mcq-concept": 2,
     "MCQ-AUD-00767.mcq-remember": 1
   }
 }

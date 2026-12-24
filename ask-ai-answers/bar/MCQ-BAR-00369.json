@@ -3,33 +3,33 @@
   "hash": "d6ba89c56181",
   "answers": [
     {
-      "id": "MCQ-BAR-00369.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00369.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Release $190,000 of cash.\" Kodiak's payables are larger than its receivables and inventory combined, so as everything grows by 10%, suppliers add more credit than Kodiak adds investment.\n\nSales per day rise by $36,500,000 ÷ 365 × 10% = $10,000, and cost of goods sold per day by $21,900,000 ÷ 365 × 10% = $6,000.\n\n**Use $190,000 of cash.** The amount is right, but the direction is reversed. Growth adds $20,000 of receivables and $150,000 of inventory, which use cash, and $360,000 of payables, which provide it. The payables win.\n\n**Use $170,000 of cash.** This counts the added receivables (2 × $10,000 = $20,000) and inventory (25 × $6,000 = $150,000) but leaves out the added payables, 60 × $6,000 = $360,000.\n\n**Release $190,000 of cash.** This is the answer: $360,000 of new supplier credit - $20,000 - $150,000 = $190,000. Before growth, receivables are 2 × $100,000 = $200,000, inventory 25 × $60,000 = $1,500,000, and payables 60 × $60,000 = $3,600,000, so suppliers fund all of Kodiak's investment and $1,900,000 more. Growth raises that surplus by 10%, to $2,090,000.\n\n**Release $330,000 of cash.** This converts the cash conversion cycle of 25 + 2 - 60 = -33 days at the increase in sales per day: 33 × $10,000 = $330,000. The direction is right, but days of inventory and payables are worth the increase in cost of goods sold per day, $6,000, not $10,000.",
+      "text": "The answer is \"Release $190,000 of cash.\" Kodiak's payables exceed its receivables and inventory, so growth adds more supplier credit than investment. Sales per day rise $10,000 and cost of goods sold per day $6,000.\n\n**Use $190,000 of cash.** Right amount, wrong direction. The added payables outweigh the added assets.\n\n**Use $170,000 of cash.** This adds receivables ($20,000) and inventory ($150,000) but omits the $360,000 of added payables.\n\n**Release $190,000 of cash.** This is the answer: 60 × $6,000 of payables, less 2 × $10,000 and 25 × $6,000. $360,000 - $20,000 - $150,000 = $190,000.\n\n**Release $330,000 of cash.** This prices the cycle of 25 + 2 - 60 = -33 days at $10,000 a day. Inventory and payables days are worth $6,000.",
       "followups": [
         "Why do card sales keep Kodiak's receivables so small?",
         "What if Kodiak's suppliers cut their terms to 30 days?",
         "What would falling sales do to Kodiak's cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00369.mcq-concept.v1",
+      "id": "MCQ-BAR-00369.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the negative cash conversion cycle, where growth releases cash instead of using it.\n\nThe idea: most companies pay suppliers before they collect from customers, so their own money funds the gap, and more sales mean a bigger gap to fund. A few businesses work the other way. Kodiak is paid by card 2 days after a sale, holds inventory for 25 days, and does not pay its suppliers for 60. It collects from customers long before it pays for the goods, so suppliers finance its operations and then some.\n\nThe rule: with unchanged days, receivables grow with sales per day, and inventory and payables grow with cost of goods sold per day. The cash released or used is the change in payables less the change in receivables and inventory.\n\n| Item | Days | Balance now | Added by 10% growth |\n|---|---:|---:|---:|\n| Receivables | 2 | $200,000 | $20,000 |\n| Inventory | 25 | 1,500,000 | 150,000 |\n| Less: payables | 60 | (3,600,000) | (360,000) |\n| Net investment | | ($1,900,000) | ($190,000) |\n\nA negative net investment means suppliers fund more than Kodiak's receivables and inventory, so the negative increase is cash released: the surplus grows 10%, from $1,900,000 to $2,090,000. The cycle in days, 25 + 2 - 60 = -33, shows the direction, but the dollars come from converting each line at its own daily amount. That is why the answer is \"Release $190,000 of cash.\" See [Sales Growth and the Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#sales-growth-and-the-cash-conversion-cycle).",
+      "text": "Most companies pay suppliers before they collect, so growth needs more financing. Kodiak collects 2 days after a sale, holds inventory 25 days, and pays in 60. Its cash conversion cycle is negative, so suppliers finance more than its whole investment.\n\nWith unchanged days, receivables grow with sales per day, and inventory and payables with cost of goods sold per day. Cash released = change in payables - change in receivables and inventory.\n\nThe days show the direction, but convert each line at its own daily amount for the dollars. See [Sales Growth and the Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#sales-growth-and-the-cash-conversion-cycle).",
       "followups": [
         "Why does the -33-day cycle give the wrong dollar amount?",
         "What kinds of businesses tend to have negative cycles?",
         "How would a 20% growth rate change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00369.mcq-explain-choices": 1,
-    "MCQ-BAR-00369.mcq-concept": 1,
+    "MCQ-BAR-00369.mcq-explain-choices": 2,
+    "MCQ-BAR-00369.mcq-concept": 2,
     "MCQ-BAR-00369.mcq-remember": 1
   }
 }

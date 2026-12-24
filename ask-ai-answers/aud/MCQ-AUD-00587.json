@@ -3,33 +3,33 @@
   "hash": "3875fe10dc5b",
   "answers": [
     {
-      "id": "MCQ-AUD-00587.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00587.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate the actuary's competence, capabilities, and objectivity. Polar engaged the actuary, and management records its amount, so the actuary is a management's specialist. AU-C 500 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether the work is appropriate evidence for the relevant assertion.\n\n**Agree with the actuary on the nature, scope, and objectives of the work.** That agreement is required for an auditor's specialist, whom the auditor engages. Polar's actuary works for management, so the auditor does not set the scope of its work.\n\n**Evaluate the actuary's competence, capabilities, and objectivity.** This is the answer. Before relying on a management's specialist's work as evidence, the auditor needs to know whether the specialist is qualified to do it and whether anything could bias it.\n\n**Refer to the actuary's work in the auditor's report.** The auditor does not refer to a specialist in a report with an unmodified opinion, because readers might take the reference as a qualification or as a division of responsibility.\n\n**Direct, supervise, and review the actuary as a member of the team.** Direction, supervision, and review apply to members of the engagement team, such as the firm's IT auditors. A management's specialist works for the entity, not the auditor.\n\nThe stem's note that the team has no actuarial expertise does not change the answer. If the auditor needs that expertise to evaluate the obligation, it may also engage its own actuary as an auditor's specialist, and agree on that specialist's scope.",
+      "text": "The answer is to evaluate the actuary's competence, capabilities, and objectivity. Polar hired the actuary and records its figure, so this is a management's specialist, and AU-C 500 applies.\n\n**Agree with the actuary on the nature, scope, and objectives of the work.** That is required for an auditor's specialist, whom the auditor hires. Polar's actuary works for management.\n\n**Evaluate the actuary's competence, capabilities, and objectivity.** This is the answer. The auditor needs to know the specialist is qualified and unbiased. It also gains an understanding of the work and judges whether it is appropriate evidence.\n\n**Refer to the actuary's work in the auditor's report.** A report with an unmodified opinion does not mention a specialist, since readers might see a qualification or shared responsibility.\n\n**Direct, supervise, and review the actuary as a member of the team.** That applies to engagement team members, not to the company's specialist.",
       "followups": [
         "When would the auditor engage its own actuary as well?",
         "What could impair a management's specialist's objectivity?",
         "How does an auditor's specialist differ from management's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00587.mcq-concept.v1",
+      "id": "MCQ-AUD-00587.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between a management's specialist and an auditor's specialist, because the type decides what the auditor must do.\n\nA specialist is an individual or organization with expertise in a field other than accounting or auditing, such as actuarial science, valuation, engineering, or geology. Who engaged the specialist determines how the auditor treats the work:\n\n| | Management's specialist | Auditor's specialist |\n|---|---|---|\n| Works for | The entity | The auditor |\n| Typical use | Produces information management uses to prepare the statements | Helps the auditor obtain evidence |\n| Standard | AU-C 500 | AU-C 620 |\n| Auditor's work | Evaluates competence, capabilities, and objectivity; understands the work; evaluates whether it is appropriate evidence for the assertion | Evaluates competence, capabilities, and objectivity; agrees on the scope of work; evaluates findings, assumptions, methods, and source data |\n\nTwo rules hold for both: the auditor keeps sole responsibility for the opinion, and it does not refer to a specialist in an unmodified report.\n\nApplied to Polar: Polar engaged the actuary to measure its pension obligation, and management records the actuary's amount, so the actuary is a management's specialist. The auditor must evaluate the actuary's competence, capabilities, and objectivity, understand the work, and evaluate whether it is appropriate evidence. Agreeing on scope belongs to an auditor's specialist, and direction and supervision belong to engagement team members. See [Using the Work of Specialists](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists).",
+      "text": "A specialist has expertise outside accounting and auditing, such as actuarial science or valuation. Who hired the specialist decides how the auditor treats the work:\n\n| | Management's specialist | Auditor's specialist |\n|---|---|---|\n| Works for | The entity | The auditor |\n| Typical use | Produces information management uses to prepare the statements | Helps the auditor obtain evidence |\n| Standard | AU-C 500 | AU-C 620 |\n| Auditor's work | Evaluates competence, capabilities, and objectivity; understands the work; evaluates whether it is appropriate evidence for the assertion | Evaluates competence, capabilities, and objectivity; agrees on the scope of work; evaluates findings, assumptions, methods, and source data |\n\nIn both cases the auditor keeps sole responsibility for the opinion and does not mention the specialist in an unmodified report. Polar's actuary is management's specialist. See [Using the Work of Specialists](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists).",
       "followups": [
         "Is a valuation expert on the firm's staff an auditor's specialist?",
         "What fields of expertise do specialists commonly have?",
         "When may an auditor's report mention a specialist?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00587.mcq-explain-choices": 1,
-    "MCQ-AUD-00587.mcq-concept": 1,
+    "MCQ-AUD-00587.mcq-explain-choices": 2,
+    "MCQ-AUD-00587.mcq-concept": 2,
     "MCQ-AUD-00587.mcq-remember": 1
   }
 }

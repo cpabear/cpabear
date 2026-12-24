@@ -3,33 +3,33 @@
   "hash": "3f711875ce45",
   "answers": [
     {
-      "id": "MCQ-AUD-00905.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00905.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Basis for Qualified Opinion. The unrecorded impairment loss is a material misstatement that is not pervasive, so the auditor expresses a qualified opinion, and the section that explains the reason is headed Basis for Qualified Opinion.\n\n**Emphasis of Matter.** An emphasis-of-matter paragraph points readers to a matter that is properly presented. A $900,000 impairment loss that management refuses to record is a misstatement, which requires a modified opinion, not an emphasis paragraph.\n\n**Basis for Adverse Opinion.** An adverse opinion is for a misstatement that is material and pervasive. This one is confined to one asset group and its income statement line, which are not a substantial portion of the statements.\n\n**Basis for Disclaimer of Opinion.** A disclaimer is for an inability to obtain evidence. The auditor has the evidence; the problem is that the statements are misstated.\n\n**Basis for Qualified Opinion.** This is the answer. A material misstatement that is not pervasive leads to a qualified opinion. The Opinion section is headed Qualified Opinion, with \"except for\" language, and the Basis for Qualified Opinion section describes the misstatement, the $900,000 loss that was not recorded, and quantifies its effects.\n\nThe headings always come in matching pairs: Qualified Opinion with Basis for Qualified Opinion, Adverse Opinion with Basis for Adverse Opinion, and Disclaimer of Opinion with Basis for Disclaimer of Opinion.",
+      "text": "The answer is Basis for Qualified Opinion. A material misstatement that is not pervasive leads to a qualified opinion, and this section explains why.\n\n**Emphasis of Matter.** That paragraph is for properly presented matters, not a refused impairment loss.\n\n**Basis for Adverse Opinion.** Adverse opinions are for pervasive misstatements, and this one is confined and not a substantial portion of the statements.\n\n**Basis for Disclaimer of Opinion.** That is for a lack of evidence. The auditor has it.\n\n**Basis for Qualified Opinion.** This is the answer. It describes and quantifies the unrecorded $900,000 loss, paired with a Qualified Opinion section using \"except for\".",
       "followups": [
         "What would the Qualified Opinion section say here?",
         "When would an impairment loss call for an adverse opinion?",
         "Must the auditor tell those charged with governance first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00905.mcq-concept.v1",
+      "id": "MCQ-AUD-00905.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines the two-question grid with the report's headings. First place the problem, then name the section.\n\nStep one is the grid. Is the problem a misstatement or an inability to obtain evidence? Is its effect material but not pervasive, or material and pervasive?\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Misstatement | Qualified | Adverse |\n| Unable to obtain evidence | Qualified | Disclaimer |\n\nStep two is the heading. Each modified opinion has a matching pair of headings: Qualified Opinion and Basis for Qualified Opinion, Adverse Opinion and Basis for Adverse Opinion, Disclaimer of Opinion and Basis for Disclaimer of Opinion. The basis section explains the reason for the modification; for a misstatement of specific amounts, it describes the misstatement and quantifies its effects.\n\nPanda's auditor has the evidence, and management refuses to record a $900,000 impairment loss, so the problem is a misstatement. It is confined to the asset group and its income statement line, which are not a substantial portion of the statements, so it is material but not pervasive. That is a qualified opinion, and the section explaining it is Basis for Qualified Opinion. An emphasis-of-matter paragraph is not an option, because it can point only to a matter that is properly presented. See [How the Report Changes](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes).",
+      "text": "First, is the problem a misstatement or a lack of evidence, and is it pervasive? Then name the section.\n\nEach modified opinion has matching headings: Qualified Opinion with Basis for Qualified Opinion, Adverse with Basis for Adverse Opinion, Disclaimer with Basis for Disclaimer of Opinion.\n\nPanda's refused $900,000 loss is a misstatement, confined and not a substantial portion, so the opinion is qualified. The basis section describes and quantifies it. An emphasis-of-matter paragraph cannot fix a misstatement. See [How the Report Changes](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes).",
       "followups": [
         "Does a qualified report still include key audit matters?",
         "What if Panda recorded the loss before the report?",
         "Which effects must the basis section quantify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00905.mcq-explain-choices": 1,
-    "MCQ-AUD-00905.mcq-concept": 1,
+    "MCQ-AUD-00905.mcq-explain-choices": 2,
+    "MCQ-AUD-00905.mcq-concept": 2,
     "MCQ-AUD-00905.mcq-remember": 1
   }
 }

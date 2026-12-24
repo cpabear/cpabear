@@ -3,33 +3,33 @@
   "hash": "3ab243681766",
   "answers": [
     {
-      "id": "MCQ-BAR-00650.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00650.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A VIE, since its equity holders' returns are capped.\" An entity is a VIE if any one of the conditions applies, and passing some of them does not help if it fails another. Den's equity holders can receive no more than 6% a year, so they lack the right to its expected residual returns.\n\n**A VIE, since its equity holders' returns are capped.** This is the answer. Ordinary owners keep whatever is left after everyone else is paid: the residual returns. Den's owners get at most 6% a year, and everything above that goes to Polar. So the equity holders as a group lack the right to receive Den's expected residual returns, one of the conditions that make an entity a VIE.\n\n**Not a VIE, since its equity at risk is sufficient.** Sufficient equity at risk avoids only the first condition. The conditions are separate tests, and Den fails the economics test.\n\n**Not a VIE, since its equity holders direct it by vote.** Power through votes avoids only the power condition. Den's equity holders have the say but not the upside, so Den is a VIE anyway.\n\n**A VIE, since Polar holds a variable interest in Den.** This reaches the right label for the wrong reason. Holding a variable interest in an entity does not make it a VIE; equity investors, lenders, and guarantors of ordinary companies hold variable interests too. Den is a VIE because of the cap on its equity holders' returns, not because Polar has an interest in it.",
+      "text": "The answer is \"A VIE, since its equity holders' returns are capped.\" Any one VIE condition is enough. Den's equity holders lack the right to its expected residual returns.\n\n**A VIE, since its equity holders' returns are capped.** This is the answer. Owners normally keep whatever is left over. Here they get at most 6% a year, and Polar gets the rest.\n\n**Not a VIE, since its equity at risk is sufficient.** This stops after one test. Enough equity avoids only the first condition, and Den fails the returns condition.\n\n**Not a VIE, since its equity holders direct it by vote.** This checks only the power condition. The owners have the vote but not the upside, so Den is still a VIE.\n\n**A VIE, since Polar holds a variable interest in Den.** The label is right but the reason is wrong. Lenders and guarantors of ordinary companies hold variable interests too. The cap is what matters.",
       "followups": [
         "Who would be Den's primary beneficiary?",
         "Is Polar's right to the excess returns a variable interest?",
         "What makes voting rights nonsubstantive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00650.mcq-concept.v1",
+      "id": "MCQ-BAR-00650.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the economics condition of the VIE test: the equity holders as a group must both absorb the entity's expected losses and receive its expected residual returns.\n\nThe idea: the voting interest model works because owners normally have three things together: money at risk, power through their votes, and the full downside and upside of the business. When any one of these is missing, votes no longer reliably show who should consolidate, so the entity is a VIE and the VIE model takes over.\n\nThe rule: an entity is a VIE if **any** of these is true:\n\n| Condition | Den |\n|---|---|\n| Insufficient equity at risk | No: its equity at risk is sufficient |\n| Equity holders as a group lack power to direct the most significant activities | No: they direct its activities through their votes |\n| Equity holders as a group lack the obligation to absorb expected losses or the right to receive expected residual returns | Yes: their return is capped at 6% a year, and returns above that go to Polar |\n| Nonsubstantive voting rights | Not indicated |\n\nOne \"yes\" is enough. Den's owners have money at risk and the vote, but the cap hands the upside to Polar, so they lack the right to receive Den's expected residual returns. Den is a VIE, and the VIE model, not the voting interest model, decides who consolidates it. That is a separate question: the primary beneficiary must have both power and significant economic exposure. See [Variable Interests and VIEs](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#variable-interests-and-vies).",
+      "text": "Voting control works only when owners have money at risk, power through votes, and both the downside and upside. Lose one, and the VIE model takes over.\n\nAn entity is a VIE if **any** of these is true:\n\n- Equity at risk is insufficient.\n- The equity holders as a group lack power over the most significant activities.\n- They lack the obligation to absorb expected losses or the right to receive expected residual returns.\n- Voting rights are nonsubstantive.\n\nDen's cap fails the third test. Deciding who consolidates is a separate step. See [Variable Interests and VIEs](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#variable-interests-and-vies).",
       "followups": [
         "What if the equity holders were protected from losses?",
         "Does Polar automatically consolidate Den?",
         "How is equity at risk measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00650.mcq-explain-choices": 1,
-    "MCQ-BAR-00650.mcq-concept": 1,
+    "MCQ-BAR-00650.mcq-explain-choices": 2,
+    "MCQ-BAR-00650.mcq-concept": 2,
     "MCQ-BAR-00650.mcq-remember": 1
   }
 }

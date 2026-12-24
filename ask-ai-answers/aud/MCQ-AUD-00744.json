@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00744.mcq-concept.v1",
+      "id": "MCQ-AUD-00744.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an auditor looks for debt that is not in the records.\n\nThe idea is the same one that drives the search for unrecorded liabilities: a test that starts from the client's records can only test what is in them. Agreeing a schedule to the ledger, vouching recorded proceeds, and recalculating amortization all begin with recorded debt, so they test existence or measurement. To test completeness, the auditor needs a source that would know about a loan even if Bear did not record it. The lender is that source.\n\nThe chapter's rule follows. The auditor confirms debt directly with lenders, bond trustees, and other creditors, asking for the principal outstanding, interest rate, maturity dates, collateral, and any unused lines of credit, and sends requests to every lender the client did business with during the year, including those with no recorded balance. The bank confirmation used for cash also reports direct loans.\n\n| Procedure | Starts from | Tests |\n|---|---|---|\n| Agree the schedule to the ledger | Recorded debt | Consistency of the records |\n| Vouch recorded proceeds | Recorded debt | Existence |\n| Recalculate amortization | Recorded debt | Measurement |\n| Confirm with every bank used | The lenders | Completeness |\n\nBear had accounts at four banks but recorded loans from only two, so the two banks with no recorded loan are exactly where an unrecorded borrowing could show up. Confirming loans with every bank Bear used is the procedure that provides the evidence. See [Confirmation and Documents](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#confirmation-and-documents).",
+      "text": "A test that starts from the client's records can only test what is in them. Agreeing a schedule to the ledger tests consistency, vouching proceeds tests existence, and recalculating amortization tests measurement.\n\nTo find an unrecorded loan, the auditor needs a source that would know about it anyway: the lender. So the auditor confirms debt directly with every lender used during the year, including those with no recorded balance. Requests ask for principal, rate, maturity, collateral, and unused credit lines.\n\nBear used four banks but recorded loans from only two. The other two are where an unrecorded loan could appear. See [Confirmation and Documents](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#confirmation-and-documents).",
       "followups": [
         "Why include banks where Bear has no recorded loan?",
         "Does the cash confirmation cover loans as well?",
         "What key loan terms does the auditor trace to the statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00744.mcq-explain-choices": 1,
-    "MCQ-AUD-00744.mcq-concept": 1,
+    "MCQ-AUD-00744.mcq-concept": 2,
     "MCQ-AUD-00744.mcq-remember": 1
   }
 }

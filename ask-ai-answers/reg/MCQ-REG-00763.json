@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00763.mcq-concept.v1",
+      "id": "MCQ-REG-00763.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the safe harbors that let a corporation avoid an underpayment penalty on estimated tax.\n\nA corporation that expects to owe $500 or more pays estimated tax in four installments, on the 15th day of the 4th, 6th, 9th, and 12th months of its tax year. Each installment must be at least 25% of the lesser of:\n\n- 100% of the current year's tax, or\n- 100% of the prior year's tax, if the prior year was a full 12-month year with a positive tax.\n\nA large corporation, one with taxable income of $1 million or more in any of the three preceding years, may use the prior-year amount only for its first installment. Other corporations may use it for all four.\n\nCorporations do not get the individual safe harbors, which is where most wrong choices come from:\n\n| Taxpayer | Current-year safe harbor | Prior-year safe harbor |\n|---|---|---|\n| Corporation | 100% | 100% |\n| Individual | 90% | 100%, or 110% for higher incomes |\n\nBear has never had taxable income of $1 million or more, and 2025 was a full year with $60,000 of tax. The lesser base is $60,000, so each installment is 25% × $60,000 = $15,000. See [Estimated tax payments](/reg/taxation-of-entities/c-corporation#estimated-tax-payments).",
+      "text": "A corporation expecting to owe $500 or more pays four installments. Each must be at least 25% of the lesser of:\n\n- 100% of the current year's tax, or\n- 100% of the prior year's tax, if that year was a full 12 months with a positive tax.\n\nA large corporation, with $1 million or more of taxable income in any of the three preceding years, may use the prior year only for the first installment. Corporations do not get individuals' 90% or 110% rules.\n\nBear is not large, so it uses the lower 2025 tax for all four. See [Estimated tax payments](/reg/taxation-of-entities/c-corporation#estimated-tax-payments).",
       "followups": [
         "When are Bear's four installments due?",
         "How does a large corporation's second installment work?",
         "What happens if Bear owes less than $500?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00763.mcq-steps.v1",
+      "id": "MCQ-REG-00763.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check large corporation status.** Bear has never had taxable income of $1 million or more, so it is not a large corporation.\n2. **Check the prior year.** 2025 was a full 12-month year with a positive tax of $60,000, so the prior-year safe harbor is available.\n3. **Pick the lesser base.** 100% of the current year's tax, $100,000, or 100% of the prior year's, $60,000: $60,000.\n4. **Compute each installment.** 25% × $60,000 = $15,000.\n5. **Settle the rest at filing.** Bear pays the other $100,000 - $60,000 = $40,000 by April 15, 2027, without penalty.\n\nOn the exam, run two checks before using the prior year: is the corporation large, and was the prior year a full 12-month year with a positive tax? Either one can take the prior-year option away.",
+      "text": "1. **Check size.** Bear never had $1 million of taxable income, so it is not large.\n2. **Check the prior year.** 2025 was a full year with $60,000 of tax, so it can be used.\n3. **Pick the lesser base.** $60,000 is less than 2026's $100,000.\n4. **Compute each installment.** 25% × $60,000 = **$15,000**.\n\nThe remaining $100,000 - $60,000 = $40,000 is paid by April 15, 2027, without penalty.",
       "followups": [
         "What if Bear's 2025 tax were $120,000?",
         "What would Bear's first installment be if it were large?",
         "What if Bear's 2025 tax had been zero?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00763.mcq-explain-choices": 1,
-    "MCQ-REG-00763.mcq-concept": 1,
-    "MCQ-REG-00763.mcq-steps": 1
+    "MCQ-REG-00763.mcq-concept": 2,
+    "MCQ-REG-00763.mcq-steps": 2
   }
 }

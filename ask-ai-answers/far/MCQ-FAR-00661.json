@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00661.mcq-concept.v1",
+      "id": "MCQ-FAR-00661.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a foreign currency purchase is recorded and what happens to each side afterward.\n\n**The transaction date** is the date the transaction is recorded under GAAP, which is not always the date the deal is struck. Placing an order creates only an unrecognized firm commitment, so nothing is recorded on November 10. A purchase of goods is recorded when title and control pass to the buyer: for goods shipped FOB shipping point, usually at shipment, and for FOB destination, at arrival. Both the inventory and the payable are measured at the spot rate on that date.\n\n**After that, the two sides part ways.** The payable is a monetary item, remeasured at each balance sheet date. The inventory is nonmonetary and stays at its historical dollar cost.\n\n| Date | Event | Inventory | Payable |\n|---|---|---:|---:|\n| November 10 | Order placed | Nothing | Nothing |\n| December 5 | Shipped FOB shipping point | $140,000 | $140,000 |\n| December 31 | Balance sheet date | $140,000 | $146,000 |\n\nThe payable's $6,000 increase is a transaction loss in Year 1. The inventory stays at $140,000, and since its net realizable value is well above cost, no write-down applies. See [When the Transaction Is Recorded](/far/special-topics-and-transactions/foreign-currency-issues#when-the-transaction-is-recorded).",
+      "text": "An order alone records nothing. A purchase is recorded when title and control pass: usually at shipment for FOB shipping point, and at arrival for FOB destination. Inventory and payable are both measured at that day's spot rate.\n\nThen they differ. The payable is monetary and is remeasured at each balance sheet date, here to $146,000 with a $6,000 loss. Inventory is nonmonetary and stays at historical cost, subject to any write-down.\n\nSee [When the Transaction Is Recorded](/far/special-topics-and-transactions/foreign-currency-issues#when-the-transaction-is-recorded).",
       "followups": [
         "How could Panda lock in the rate when ordering?",
         "What entry does Panda record on December 5?",
         "What changes when Panda pays on January 14?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00661.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00661.mcq-explain-choices": 1,
-    "MCQ-FAR-00661.mcq-concept": 1,
+    "MCQ-FAR-00661.mcq-concept": 2,
     "MCQ-FAR-00661.mcq-steps": 1
   }
 }

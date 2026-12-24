@@ -3,16 +3,16 @@
   "hash": "7bbb87fb68dc",
   "answers": [
     {
-      "id": "MCQ-TCP-01112.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01112.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $25,000 of gain for Dana and an $80,000 basis for Alex. A distribution of appreciated property is taxed as if the S corporation sold it, and the gain passes through to every shareholder by ownership, whoever received the property.\n\n**$0; $80,000.** This gets Alex's basis right but gives the whole gain to Alex because he received the land. An S corporation cannot allocate an item to one shareholder: Polar's $50,000 gain passes through $25,000 to each.\n\n**$25,000; $30,000.** This gets Dana's gain right but gives Alex Polar's $30,000 basis. Because Polar recognized gain as if it sold the land, the shareholder takes the land at its FMV.\n\n**$25,000; $55,000.** This adds Alex's $25,000 share of the gain to Polar's $30,000 basis in the land. The gain increases Alex's stock basis, not his basis in the land, which is its $80,000 FMV.\n\n**$25,000; $80,000.** This is the answer. Polar recognizes $80,000 - $30,000 = $50,000 of gain, which passes through half to each shareholder, so Dana reports $25,000. Alex takes the land at its $80,000 FMV.\n\n| Shareholder | Receives | Share of gain | Stock basis change |\n|---|---|---:|---|\n| Alex | Land worth $80,000 | $25,000 | Up $25,000, down $80,000 |\n| Dana | $80,000 of cash | $25,000 | Up $25,000, down $80,000 |\n\nDana pays tax on appreciation in land she never received. If the owners want the gain taxed differently, they have to change what is distributed, not how the gain is allocated.",
+      "text": "The answer is $25,000; $80,000. Distributing appreciated property is taxed like a sale, and the gain passes through to every shareholder by ownership.\n\n**$0; $80,000.** This gives Alex the whole gain for receiving the land. An S corporation cannot allocate an item to one shareholder.\n\n**$25,000; $30,000.** The gain is right, but Alex does not take Polar's $30,000 basis. Polar recognized the gain, so the land comes at FMV.\n\n**$25,000; $55,000.** This adds Alex's share of the gain to Polar's basis. The gain raises Alex's stock basis, not the basis in the land.\n\n**$25,000; $80,000.** This is the answer. The $80,000 - $30,000 = $50,000 gain splits $25,000 each, and Alex takes the land at $80,000. Dana pays tax on land Dana never received.",
       "followups": [
         "What if the land were worth less than its basis?",
         "Would the built-in gains tax apply here?",
         "How does Alex's stock basis change overall?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01112.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01112.mcq-explain-choices": 1,
+    "MCQ-TCP-01112.mcq-explain-choices": 2,
     "MCQ-TCP-01112.mcq-concept": 1,
     "MCQ-TCP-01112.mcq-steps": 1
   }

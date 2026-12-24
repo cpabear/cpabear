@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01234.mcq-concept.v1",
+      "id": "MCQ-BAR-01234.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between the budgetary basis and the GAAP basis for outstanding encumbrances.\n\nThe idea: a budgetary comparison is only meaningful if the actual figures are measured the same way as the budget. Some governments budget on a basis that counts an open purchase order as used authority, an expenditure, because the money is promised. GAAP takes a different view: nothing has been received, so nothing is owed, and there is no expenditure yet.\n\nThe rule: an outstanding encumbrance is **never** an expenditure or a liability in the GAAP-basis statement of revenues, expenditures, and changes in fund balances. It **can** appear as an expenditure in the budgetary comparison schedule if the government's budgetary basis treats it that way. The difference is one reason the schedule needs a reconciliation to GAAP.\n\n| Report | Basis | Expenditures |\n|---|---|--:|\n| Budgetary comparison schedule | Budgetary: open orders count | $6,300,000 + $200,000 = $6,500,000 |\n| Statement of revenues, expenditures, and changes in fund balances | GAAP: open orders never count | $6,300,000 |\n\nIn the GAAP balance sheet, the $200,000 of open orders is not a liability; it is reported within fund balance, in the classification of the resources that will pay for it. See [Outstanding Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
+      "text": "A budgetary comparison measures actual amounts the same way as the budget. If the budget counts open orders as expenditures, the schedule does too.\n\nUnder GAAP, an outstanding encumbrance is **never** an expenditure or a liability. The schedule needs a reconciliation that explains the difference.\n\nSo Bear's schedule adds the $200,000 of open orders, and its GAAP statement does not. See [Outstanding Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
       "followups": [
         "Is the budgetary comparison schedule part of the basic statements?",
         "When are the open orders recorded as GAAP expenditures?",
         "Does the budgetary basis change reported fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01234.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01234.mcq-explain-choices": 1,
-    "MCQ-BAR-01234.mcq-concept": 1,
+    "MCQ-BAR-01234.mcq-concept": 2,
     "MCQ-BAR-01234.mcq-steps": 1
   }
 }

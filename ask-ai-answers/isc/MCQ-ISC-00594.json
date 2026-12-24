@@ -3,33 +3,33 @@
   "hash": "38a7ed16f66c",
   "answers": [
     {
-      "id": "MCQ-ISC-00594.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00594.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to compare each declaration time with the dated notice to the insurer. That tests the actual response against the plan's 24-hour timeline, incident by incident, using records rather than recollection.\n\n**Inquire of the incident commander.** Inquiry is a useful start, but on its own it is the least persuasive evidence. The commander's memory of when the insurer was told is not a record that shows when notice was actually given.\n\n**Inspect the plan to confirm it assigns insurer notice to a named role.** This shows the plan gives the task a clear owner, which is a design question. It says nothing about whether notice was actually given within 24 hours for any of the four incidents.\n\n**Compare each declaration time with the dated notice to the insurer.** This is the answer. Testing whether an entity followed its plan means selecting actual incidents and comparing what happened with what the plan required. For a timeline, the evidence is timestamps: the declaration time in each incident ticket against the date and time of the correspondence to the insurer. Doing it for all four critical incidents shows whether each notice met the 24-hour requirement.\n\n**Read the policy to confirm its notice deadline matches the plan's.** This checks that the plan's timeline reflects the policy, another design question. A well-designed timeline can still be missed in practice, and this procedure would not reveal it.\n\nA late notice would be an operating deviation, and a serious one, since late notice can jeopardize coverage.",
+      "text": "The answer is Compare each declaration time with the dated notice to the insurer. This tests actual performance against the 24-hour requirement using records.\n\n**Inquire of the incident commander.** The commander's memory is not a record of when notice went out, so inquiry alone is weak.\n\n**Inspect the plan to confirm it assigns insurer notice to a named role.** This tests design, not whether notice went out on time.\n\n**Compare each declaration time with the dated notice to the insurer.** This is the answer. Match the ticket's declaration time with the correspondence to the insurer for all four incidents.\n\n**Read the policy to confirm its notice deadline matches the plan's.** This also tests design. A good deadline can still be missed.",
       "followups": [
         "What should the CPA report if one notice was late?",
         "How would the CPA test containment timing?",
         "Why is inquiry alone weak evidence here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00594.mcq-concept.v1",
+      "id": "MCQ-ISC-00594.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a CPA performs procedures to test whether an entity responded to incidents in accordance with its incident response plan, which the blueprint tests at the Application level.\n\nThe approach is to select actual incidents from the period and compare the response with what the plan required. Two distinctions decide which procedure is best:\n\n- **Design versus operation.** Reading the plan or the insurance policy shows how the response is supposed to work. Only evidence from actual incidents shows whether it did.\n- **Records versus inquiry.** Asking people is a useful start, but on its own it is weak. Timestamps, tickets, and correspondence show what actually happened.\n\nThe chapter's procedures include comparing timing with the plan, using timestamps for detection, escalation, containment, and resolution, and inspecting notifications, using notification letters, regulatory filings, and insurer correspondence.\n\nBear's plan requires insurer notice within 24 hours after a critical incident is declared. The best evidence combines the two procedures above: for each of the four critical incidents, take the declaration time from the incident ticket and the date and time of the notice to the insurer from the correspondence, and compare them. Any gap of more than 24 hours is an operating deviation. Inspecting the plan or the policy tests design, and inquiry of the commander is the weakest evidence, so those come second at best. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "text": "To test whether an entity followed its plan, select actual incidents and compare the response with what the plan required.\n\nDesign procedures, such as reading the plan or policy, show how it should work. Evidence from real incidents shows whether it did. Records such as timestamps and correspondence beat inquiry.\n\nFor each of Bear's four incidents, compare the ticket's declaration time with the insurer correspondence. A gap over 24 hours is an operating deviation.\n\nSee [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
       "followups": [
         "What common findings come from testing incident response?",
         "How does an operating deviation differ from a design deficiency?",
         "What procedure confirms the team knows its roles?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00594.mcq-explain-choices": 1,
-    "MCQ-ISC-00594.mcq-concept": 1,
+    "MCQ-ISC-00594.mcq-explain-choices": 2,
+    "MCQ-ISC-00594.mcq-concept": 2,
     "MCQ-ISC-00594.mcq-remember": 1
   }
 }

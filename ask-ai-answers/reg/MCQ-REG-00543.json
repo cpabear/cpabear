@@ -3,16 +3,16 @@
   "hash": "558d85e4404c",
   "answers": [
     {
-      "id": "MCQ-REG-00543.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00543.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $65,000. An individual's NOL is not simply negative taxable income. Nonbusiness deductions, including the standard deduction, are allowed only up to nonbusiness income, and wages count as business income. Tai's taxable income is $25,000 + $4,000 + $2,000 - $90,000 - $16,100 = a negative $75,100. His standard deduction exceeds his $6,000 of interest and dividends by $16,100 - $6,000 = $10,100, which is added back: a negative $75,100 plus $10,100 is a negative $65,000.\n\n**$59,000.** This allows no standard deduction at all: $90,000 - $25,000 - $6,000 = $59,000. Nonbusiness deductions are allowed up to nonbusiness income, so $6,000 of the standard deduction still offsets the interest and dividends.\n\n**$65,000.** This is the answer. With the nonbusiness items canceling out ($6,000 of income and $6,000 of deduction allowed), the NOL is the $90,000 business loss less the $25,000 of wages.\n\n**$75,100.** This is the negative taxable income with no adjustment. The $10,100 by which the standard deduction exceeds nonbusiness income is added back, because a personal deduction is not a business loss.\n\n**$90,000.** This is the business loss alone, as if wages were not business income. Working as an employee is a trade or business, so wages are business income in computing an NOL and reduce the loss.\n\nThe $65,000 carries forward indefinitely and is subject to the 80% limit in the years it is used.",
+      "text": "The answer is $65,000. In an NOL, nonbusiness deductions count only up to nonbusiness income, and wages are business income. Tai's taxable income is $25,000 + $4,000 + $2,000 - $90,000 - $16,100 = -$75,100. His interest and dividends are $6,000, so the standard deduction above that, $16,100 - $6,000 = $10,100, is added back.\n\n**$59,000.** This allows no standard deduction: $90,000 - $25,000 - $6,000. Up to $6,000 of it, matching interest and dividends, is allowed.\n\n**$65,000.** This is the answer: $90,000 business loss - $25,000 of wages.\n\n**$75,100.** This is negative taxable income without the $10,100 add-back.\n\n**$90,000.** This ignores the wages. Working as an employee is a business, so wages reduce the NOL.",
       "followups": [
         "How would a net capital loss affect the NOL computation?",
         "How much of the NOL could Tai deduct next year?",
         "Would itemized deductions be limited the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00543.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00543.mcq-steps.v1",
+      "id": "MCQ-REG-00543.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute taxable income.** $25,000 wages + $4,000 interest + $2,000 dividends - $90,000 business loss - $16,100 standard deduction = a negative $75,100.\n2. **Total the nonbusiness income.** $4,000 + $2,000 = $6,000.\n3. **Limit the nonbusiness deductions.** The $16,100 standard deduction is allowed only up to $6,000. The excess, $16,100 - $6,000 = $10,100, is added back.\n4. **Adjust.** A negative $75,100 plus the $10,100 add-back is a negative $65,000.\n5. **Check with the shortcut.** With the nonbusiness items canceling, the NOL is the business loss less business income: $90,000 - $25,000 of wages = $65,000.\n\nThe answer is $65,000.\n\nOn the exam, use the shortcut as a check. When nonbusiness deductions exceed nonbusiness income and there are no capital items, the NOL is the business loss less wages and other business income.",
+      "text": "1. **Compute taxable income.** $25,000 + $4,000 + $2,000 - $90,000 - $16,100 = -$75,100.\n2. **Find nonbusiness income.** $4,000 interest + $2,000 dividends = $6,000.\n3. **Add back the excess deduction.** The standard deduction counts only up to $6,000, so add $16,100 - $6,000 = $10,100.\n4. **Adjust.** Adding $10,100 back to -$75,100 leaves -$65,000.\n\nThe NOL is **$65,000**, the business loss less the wages.",
       "followups": [
         "What if Tai had $20,000 of interest income?",
         "Do wages count as business income for the excess business loss?",
         "Can Tai's NOL offset all of next year's taxable income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00543.mcq-explain-choices": 1,
+    "MCQ-REG-00543.mcq-explain-choices": 2,
     "MCQ-REG-00543.mcq-concept": 1,
-    "MCQ-REG-00543.mcq-steps": 1
+    "MCQ-REG-00543.mcq-steps": 2
   }
 }

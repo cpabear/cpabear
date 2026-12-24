@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00449.mcq-steps.v1",
+      "id": "MCQ-TCP-00449.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the deductible fees.** $6,000 - $1,000 allocable to tax-exempt interest = $5,000.\n2. **Compute taxable income before the distribution deduction.** $30,000 + $20,000 + $15,000 - $5,000 - $100 exemption = $59,900. Tax-exempt interest is not gross income, so it is not here yet.\n3. **Add back the exemption.** $59,900 + $100 = $60,000.\n4. **Add the net tax-exempt interest.** $10,000 - $1,000 = $9,000, and $60,000 + $9,000 = $69,000.\n5. **Subtract the capital gain allocated to corpus.** $69,000 - $15,000 = $54,000.\n6. **Ignore the distribution.** The $25,000 paid to Sam does not enter DNI.\n\nThe answer is $54,000.\n\nA quick check: here DNI equals the ordinary items net of deductible fees plus the net tax-exempt interest, $30,000 + $20,000 - $5,000 + $9,000 = $54,000. A total that still holds the corpus gain or the gross tax-exempt interest is a distractor.",
+      "text": "1. **Find the deductible fees.** $6,000 - $1,000 allocable to tax-exempt interest = $5,000.\n2. **Compute taxable income before the distribution deduction.** Leave out tax-exempt interest and subtract the $100 exemption: $30,000 + $20,000 + $15,000 - $5,000 - $100 = $59,900.\n3. **Add back the exemption.** $59,900 + $100 = $60,000.\n4. **Add the net tax-exempt interest.** $10,000 - $1,000 = $9,000, and $60,000 + $9,000 = $69,000.\n5. **Subtract the capital gain allocated to corpus.** $69,000 - $15,000 = **$54,000**.\n\nThe $25,000 paid to Sam does not enter DNI.",
       "followups": [
         "What is the trust's taxable income after the distribution?",
         "What if none of the fees were allocable to tax-exempt interest?",
         "Does a net capital loss change the DNI computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00449.mcq-explain-choices": 1,
     "MCQ-TCP-00449.mcq-concept": 1,
-    "MCQ-TCP-00449.mcq-steps": 1
+    "MCQ-TCP-00449.mcq-steps": 2
   }
 }

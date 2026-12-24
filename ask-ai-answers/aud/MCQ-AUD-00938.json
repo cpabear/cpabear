@@ -3,33 +3,33 @@
   "hash": "789b86905977",
   "answers": [
     {
-      "id": "MCQ-AUD-00938.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00938.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Our audit will detect any material misstatement caused by fraud.\" That sentence promises something no audit can deliver, while the other three describe terms the letter may properly include.\n\n**\"Our fee will be billed monthly as work progresses, plus expenses.\"** This is an appropriate addition. Fees and billing arrangements are optional terms that commonly appear under Other Matters, and the sample letter already states Bear's fee and that it is billed monthly as work progresses.\n\n**\"Our audit will detect any material misstatement caused by fraud.\"** This is the inappropriate sentence. The audit's objective is reasonable assurance, a high level of assurance but not absolute assurance, and the letter must say that, because of the inherent limitations of an audit and of internal control, an unavoidable risk exists that some material misstatements will not be detected even in a properly planned and performed audit. Fraud makes that risk larger, not smaller: the sample letter itself says the risk of not detecting a misstatement from fraud is higher than for one from error, because fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control. A promise of detection would contradict the required statement of limitations.\n\n**\"We will use a valuation specialist to help us audit the goodwill impairment test.\"** This is an appropriate addition. The planned use of specialists is one of the optional terms the letter may describe.\n\n**\"We will communicate significant deficiencies to you in writing.\"** This is accurate and appropriate. The sample already says the auditor will communicate significant deficiencies and material weaknesses in writing, as AU-C 265 requires. It is a promise about something the auditor does, not about what the audit will find.",
+      "text": "The answer is \"Our audit will detect any material misstatement caused by fraud.\" No audit can promise that.\n\n**\"Our fee will be billed monthly as work progresses, plus expenses.\"** Fees and billing are optional terms that the letter may properly include.\n\n**\"Our audit will detect any material misstatement caused by fraud.\"** This is the answer. An audit gives reasonable, not absolute, assurance. The letter must state that some material misstatements may go undetected, especially from fraud, which can involve collusion, forgery, or override of controls.\n\n**\"We will use a valuation specialist to help us audit the goodwill impairment test.\"** The planned use of specialists is an optional term.\n\n**\"We will communicate significant deficiencies to you in writing.\"** This is accurate, because AU-C 265 requires it. It describes what the auditor does, not what it will find.",
       "followups": [
         "Why is fraud harder to detect than error?",
         "What does \"reasonable assurance\" mean in the letter?",
         "What other terms commonly appear under Other Matters?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00938.mcq-concept.v1",
+      "id": "MCQ-AUD-00938.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an engagement letter may promise. The letter sets out what the audit is and is not, so it must describe the audit honestly, including its limits.\n\nAU-C 210 requires the letter to state the objective and scope of the audit, the auditor's and management's responsibilities, the inherent limitations of an audit and of internal control, the applicable financial reporting framework, and the expected form and content of the report. Two of those required parts shape the answer here:\n\n- **The objective is reasonable assurance.** The sample says reasonable assurance is a high level of assurance but is not absolute assurance, and therefore is not a guarantee that an audit will always detect a material misstatement when it exists.\n- **The limitations must be stated.** Because of the inherent limitations of an audit, together with those of internal control, an unavoidable risk exists that some material misstatements may not be detected, even when the audit is properly planned and performed.\n\nFraud sharpens the point. The risk of missing a misstatement from fraud is higher than for error, because fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control.\n\nOptional terms can be added freely as long as they are true: fees and billing, timing, the use of specialists or internal auditors, and similar arrangements. A sentence about communicating significant deficiencies in writing restates a real responsibility of the auditor.\n\nSo the sentence that does not belong is the promise that the audit will detect any material misstatement caused by fraud. It turns reasonable assurance into a guarantee and contradicts the limitations the letter must describe. See [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
+      "text": "An engagement letter must describe the audit honestly, including its limits. AU-C 210 requires it to state the objective and scope, responsibilities, the framework, the expected report, and the inherent limitations of an audit and internal control.\n\nThe objective is reasonable assurance, which is high but not absolute. So some material misstatements may go undetected, and fraud is harder to detect than error. True optional terms, such as fees or specialists, can be added.\n\nA promise to detect fraud turns reasonable assurance into a guarantee. See [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
       "followups": [
         "Which parts of the engagement letter are required by AU-C 210?",
         "Does the letter say anything about internal control opinions?",
         "Who signs the engagement letter for Bear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00938.mcq-explain-choices": 1,
-    "MCQ-AUD-00938.mcq-concept": 1,
+    "MCQ-AUD-00938.mcq-explain-choices": 2,
+    "MCQ-AUD-00938.mcq-concept": 2,
     "MCQ-AUD-00938.mcq-remember": 1
   }
 }

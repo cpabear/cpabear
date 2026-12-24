@@ -3,33 +3,33 @@
   "hash": "56c735ab527f",
   "answers": [
     {
-      "id": "MCQ-ISC-00153.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00153.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that InvoiceID is part of the primary key and a foreign key to Invoices. One field can do two jobs: together with ProductID it identifies each line, and on its own it links each line to its invoice.\n\n**It cannot be a foreign key, because it is part of the primary key.** Nothing stops a field from being part of a key and a foreign key at once. In a one-to-one design, a foreign key can even be a table's whole primary key, as CustomerID is in Bear Co.'s CustomerTax table.\n\n**It is part of the primary key and a foreign key to Invoices.** This is the answer. The pair (InvoiceID, ProductID) identifies each line, so InvoiceID is part of the composite primary key. And InvoiceID holds the primary key of a record in Invoices, which makes it a foreign key linking each line to its invoice. ProductID does the same two jobs, with Products as its parent.\n\n**It is the whole primary key, so it is unique in InvoiceLines.** Invoice 5001 has two lines, one for tents and one for stoves, so InvoiceID repeats in InvoiceLines. Only the pair with ProductID is unique.\n\n**It is a foreign key, so InvoiceLines is the parent of Invoices.** This reverses the roles. The parent is the table that holds the primary key being referred to. Invoices holds InvoiceID as its key, so Invoices is the parent and InvoiceLines, which holds the foreign key, is the child.\n\nBecause a foreign key need not be unique, InvoiceID repeats on every line of the same invoice, which is exactly what lets one invoice have many lines.",
+      "text": "The answer is that InvoiceID is part of the primary key and a foreign key to Invoices. It does two jobs: with ProductID it identifies each line, and alone it links the line to its invoice.\n\n**It cannot be a foreign key, because it is part of the primary key.** A field can be both. A foreign key can even be a whole primary key.\n\n**It is part of the primary key and a foreign key to Invoices.** This is the answer. It is half of (InvoiceID, ProductID), and it refers to Invoices.\n\n**It is the whole primary key, so it is unique in InvoiceLines.** Invoice 5001 has two lines, so InvoiceID repeats. Only the pair with ProductID is unique.\n\n**It is a foreign key, so InvoiceLines is the parent of Invoices.** This is backwards. The parent holds the primary key being referred to, so Invoices is the parent and InvoiceLines is the child.",
       "followups": [
         "What does ProductID do in InvoiceLines?",
         "Why is InvoiceLines called a junction table?",
         "What happens to lines when a draft invoice is deleted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00153.mcq-concept.v1",
+      "id": "MCQ-ISC-00153.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how one field can be part of a composite key and a foreign key at the same time.\n\nStart with the two ideas separately. A **composite key** is a primary key made of two or more fields that identify a record only together. A **foreign key** is a field that holds the primary key of a record in another table, linking the two; the table that holds the referenced key is the parent, and the table that holds the foreign key is the child.\n\nIn InvoiceLines, no single field is unique: invoice 5001 has two lines, and product 201 appears on three invoices. The pair (InvoiceID, ProductID) is unique, so it is the table's primary key. Each half of the pair also points somewhere:\n\n| Field | Part of the primary key? | Foreign key to | Parent |\n|---|---|---|---|\n| InvoiceID | Yes | Invoices.InvoiceID | Invoices |\n| ProductID | Yes | Products.ProductID | Products |\n\nThe roles do not conflict. Being part of the key is about identifying the line; being a foreign key is about linking it to a record elsewhere. And a foreign key need not be unique, so InvoiceID can repeat on every line of the same invoice while the pair stays unique.\n\nSo the correct statement is that InvoiceID is part of the primary key and a foreign key to Invoices, with Invoices as the parent and InvoiceLines as the child. See [Foreign Keys](/isc/data-management/relational-databases#foreign-keys).",
+      "text": "A **composite key** is a primary key of two or more fields that identify a record only together. A **foreign key** holds the primary key of a record in another table. One field can be part of the first and also be the second.\n\nIn InvoiceLines, the pair (InvoiceID, ProductID) identifies each line. Separately, InvoiceID links the line to Invoices, and ProductID links it to Products. A foreign key need not be unique, so InvoiceID can repeat on every line of one invoice. See [Foreign Keys](/isc/data-management/relational-databases#foreign-keys).",
       "followups": [
         "How can a foreign key be a table's whole primary key?",
         "Why is product 201 allowed on three invoices?",
         "What referential action suits InvoiceLines.InvoiceID?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00153.mcq-explain-choices": 1,
-    "MCQ-ISC-00153.mcq-concept": 1,
+    "MCQ-ISC-00153.mcq-explain-choices": 2,
+    "MCQ-ISC-00153.mcq-concept": 2,
     "MCQ-ISC-00153.mcq-remember": 1
   }
 }

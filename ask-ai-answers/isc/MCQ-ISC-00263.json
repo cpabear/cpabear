@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00263.mcq-concept.v1",
+      "id": "MCQ-ISC-00263.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the four categories of SQL commands and the control concern that goes with each.\n\n`SELECT` only reads. The other commands change data, change the database's structure, or change who may do either, so they are a controls topic as much as a syntax topic.\n\n| Category | Commands | What they do | Control concern |\n|---|---|---|---|\n| Data query | `SELECT` | Reads data | Confidentiality: who can read what |\n| Data manipulation (DML) | `INSERT`, `UPDATE`, `DELETE` | Add, change, or remove rows | Restricting, approving, and logging direct changes |\n| Data definition (DDL) | `CREATE`, `ALTER`, `DROP` | Create, change, or remove tables, columns, and constraints | Change management |\n| Data control (DCL) | `GRANT`, `REVOKE` | Give or remove access rights | Logical access and segregation of duties |\n\n`REVOKE UPDATE ON Customers FROM sales_clerk` takes away the sales clerk's right to update Customers. It is a data control command, so it supports logical access. It also supports segregation of duties: a clerk who records sales should not be able to change the customer records, such as credit limits, that govern those sales. That is why the answer is data control; logical access and segregation of duties. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
+      "text": "SQL commands fall into four categories, each with its own control concern:\n\n| Category | Commands | What they do | Control concern |\n|---|---|---|---|\n| Data query | `SELECT` | Reads data | Confidentiality: who can read what |\n| Data manipulation (DML) | `INSERT`, `UPDATE`, `DELETE` | Add, change, or remove rows | Restricting, approving, and logging direct changes |\n| Data definition (DDL) | `CREATE`, `ALTER`, `DROP` | Create, change, or remove tables, columns, and constraints | Change management |\n| Data control (DCL) | `GRANT`, `REVOKE` | Give or remove access rights | Logical access and segregation of duties |\n\n`REVOKE UPDATE` is data control. It limits access to what the job needs. It also separates duties: a sales clerk should not be able to change credit limits that govern sales. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
       "followups": [
         "Why do direct UPDATE statements bypass application controls?",
         "Which category does CREATE TABLE fall into?",
         "How does change management apply to ALTER TABLE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00263.mcq-explain-choices": 1,
-    "MCQ-ISC-00263.mcq-concept": 1,
+    "MCQ-ISC-00263.mcq-concept": 2,
     "MCQ-ISC-00263.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "e8099ba1681e",
   "answers": [
     {
-      "id": "MCQ-TCP-00685.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00685.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,000. The lookback rule looks at Dana's own §1231 history, not Cub's, and her $25,000 loss from 2024 makes that much of the gain ordinary.\n\n**$0.** This makes the whole $40,000 ordinary because Dana has a prior §1231 loss. The lookback makes a net §1231 gain ordinary only to the extent of the nonrecaptured losses, here $25,000, so the rest of the gain stays capital.\n\n**$15,000.** This is the answer. Dana treats her $40,000 share as her own net §1231 gain for 2027. Her 2024 loss of $25,000 has not been recaptured, since she has had no §1231 gains since, so $25,000 of the gain is ordinary income and $40,000 - $25,000 = $15,000 is long-term capital gain.\n\n**$25,000.** This is the ordinary part, not the capital part. The question asks for the long-term capital gain, which is what remains after the lookback recapture.\n\n**$40,000.** This applies the lookback at the corporation's level, where there are no prior losses. An S corporation passes its §1231 gain through as a separate item, and each shareholder applies the lookback to his or her own losses from any source.\n\nCub's clean history is there to distract. The entity's own history does not matter; Dana's does. Dana's 40% ownership matters only because it sets her share, which the K-1 already gives as $40,000.",
+      "text": "The answer is $15,000. The lookback uses Dana's own §1231 history, not Cub's, so Dana's $25,000 loss from 2024 makes that much of the gain ordinary.\n\n**$0.** This makes all $40,000 ordinary. The lookback reaches only the $25,000 of losses not yet recaptured.\n\n**$15,000.** This is the answer. Dana treats the $40,000 share as Dana's own net §1231 gain. $25,000 is ordinary, and $40,000 - $25,000 = $15,000 is long-term capital gain.\n\n**$25,000.** This is the ordinary part. The question asks for the capital part.\n\n**$40,000.** This applies the lookback at Cub's level, where there are no prior losses. An S corporation passes the gain through, and each shareholder applies the lookback.",
       "followups": [
         "What if Dana's 2024 loss had been in 2021?",
         "What if Dana also had a $10,000 §1231 loss in 2027?",
         "Does any of Dana's 2024 loss remain after 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00685.mcq-concept.v2",
+      "id": "MCQ-TCP-00685.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests whose history the §1231 lookback rule uses when the gain comes from an S corporation or partnership.\n\nIn plain English, the lookback rule makes a taxpayer give back the benefit of past ordinary §1231 losses before enjoying capital gain treatment on a new §1231 gain. Because a pass-through entity sends its §1231 gain to the owners to net on their own returns, the give-back is measured by each owner's own past losses.\n\nThe rules:\n\n1. An S corporation or partnership reports each owner's share of its §1231 gains and losses on Schedule K-1 as a separate item.\n2. The owner nets that share with his or her own §1231 items for the year.\n3. A net §1231 gain is **ordinary** to the extent of the owner's **nonrecaptured net §1231 losses** from the prior 5 years, from any source.\n4. The entity's own history does not matter.\n\n| Whose history? | Prior losses | Effect on Dana's $40,000 |\n|---|---:|---|\n| Cub's | None | Not used |\n| Dana's | $25,000 (2024) | $25,000 ordinary, $15,000 long-term capital gain |\n\nSo a shareholder can recapture her own old losses against a gain from an entity that has never had a loss. That is why the answer is $15,000. See [Section 1231 Items from Partnerships and S Corporations](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1231-items-from-partnerships-and-s-corporations).",
+      "text": "The lookback makes you give back the benefit of past ordinary §1231 losses before a new §1231 gain gets capital gain treatment. A pass-through entity sends its §1231 gain to the owners, so each owner's own past losses are what count.\n\n- Each owner's share appears separately on Schedule K-1.\n- The owner nets it with their own §1231 items.\n- A net gain is ordinary to the extent of the owner's nonrecaptured §1231 losses of the prior 5 years, from any source.\n\nCub's clean history does not matter. Dana's 2024 loss does. See [Section 1231 Items from Partnerships and S Corporations](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1231-items-from-partnerships-and-s-corporations).",
       "followups": [
         "Does a C corporation shareholder ever apply the lookback?",
         "Would a partnership K-1 gain be treated the same way?",
         "How is recapture from Cub's sales reported to Dana?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00685.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00685.mcq-explain-choices": 2,
-    "MCQ-TCP-00685.mcq-concept": 2,
+    "MCQ-TCP-00685.mcq-explain-choices": 3,
+    "MCQ-TCP-00685.mcq-concept": 3,
     "MCQ-TCP-00685.mcq-steps": 2
   }
 }

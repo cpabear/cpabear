@@ -1,6 +1,7 @@
 import React, { useState, type KeyboardEvent, type PointerEvent } from "react";
 import { type AdminUsage } from "./protocol";
 import { plural, styles } from "./shared";
+import { Bone, rowsOf } from "./Skeletons";
 
 /** "Dec 24", for a UTC date such as 2026-12-24. */
 export const formatDay = (day: string): string =>
@@ -130,5 +131,36 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
         </div>
       </details>
     </figure>
+  );
+}
+
+/** The chart while its numbers load: its frame, with gray bars. */
+export function ChartBones(): React.JSX.Element {
+  return (
+    <div className={styles.chart}>
+      <div className={styles.sectionTitle}>Questions each day</div>
+      <div className={styles.chartFrame}>
+        <span className={styles.chartTop}>
+          <Bone width="1.5rem" />
+        </span>
+        <div className={styles.chartBars}>
+          {rowsOf(30).map((i) => (
+            <span key={i} className={styles.chartDay}>
+              <span
+                className={styles.chartBar}
+                style={{ height: `${25 + ((i * 37) % 50)}%`, background: "var(--dash-bone)" }}
+              />
+            </span>
+          ))}
+        </div>
+        <span className={styles.chartEnds}>
+          <Bone width="3.5rem" />
+          <Bone width="3.5rem" />
+        </span>
+      </div>
+      <div className={styles.chartTable}>
+        <Bone width="6.5rem" />
+      </div>
+    </div>
   );
 }

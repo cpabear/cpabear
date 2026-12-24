@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00063.mcq-concept.v2",
+      "id": "MCQ-REG-00063.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the substantial understatement ground of the accuracy-related penalty.\n\nIn plain English, this ground does not reach every shortfall on a return. An understatement draws the 20% penalty under it only if it is large, measured against both a percentage of the correct tax and a dollar floor. Once it crosses that line, the penalty applies to all of it.\n\nThe rule for individuals: an understatement is substantial if it exceeds the greater of **10% of the correct tax** or **$5,000**. A taxpayer who claims the QBI deduction uses **5%** instead of 10%. Items with substantial authority, or adequately disclosed items with a reasonable basis, come out of the understatement first.\n\n| Step | Without the QBI deduction | With the QBI deduction (her case) |\n|---|---|---|\n| Percentage test | 10% × $60,000 = $6,000 | 5% × $60,000 = $3,000 |\n| Threshold (greater of the test or $5,000) | $6,000 | $5,000 |\n| Does $6,000 exceed it? | No | Yes |\n| Penalty | $0 | 20% × $6,000 = $1,200 |\n\nNothing in Taylor's understatement was disclosed or had substantial authority, so the whole $6,000 counts. The QBI deduction is what tips the result: it lowers the percentage test enough that the $5,000 floor becomes the threshold, and $6,000 clears it. See [Accuracy-Related Penalties (§6662)](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662).",
+      "text": "An understatement draws the 20% penalty only if it is **substantial**. For individuals, it must exceed the greater of **10% of the correct tax** or **$5,000**. A taxpayer who claims the QBI deduction uses **5%** instead of 10%. Items with substantial authority, or adequately disclosed items with a reasonable basis, come out first.\n\nOnce it is substantial, the penalty applies to the whole amount. Taylor's $6,000 exceeds her $5,000 threshold only because the 5% test applies. See [Accuracy-Related Penalties (§6662)](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662).",
       "followups": [
         "What other grounds trigger the 20% penalty?",
         "Can reasonable cause avoid this penalty?",
         "How does a valuation misstatement penalty work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00063.mcq-steps.v2",
+      "id": "MCQ-REG-00063.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the understatement.** Correct tax less tax shown: $60,000 - $54,000 = $6,000.\n2. **Remove protected items.** None of it was disclosed, had substantial authority, or came from a tax shelter, so the whole $6,000 counts.\n3. **Pick the percentage.** Taylor claims the QBI deduction, so use 5%, not 10%: 5% × $60,000 = $3,000.\n4. **Find the threshold.** The greater of $3,000 or $5,000 is $5,000.\n5. **Test it.** $6,000 exceeds $5,000, so the understatement is substantial.\n6. **Compute the penalty on the whole understatement.** 20% × $6,000 = $1,200.\n\nThe answer is $1,200.\n\nOn the exam, check for the QBI deduction before you pick 10% or 5%, and use the correct tax, not the tax reported, as the base for the percentage. Ignore AGI; it is not part of the test.",
+      "text": "1. **Compute the understatement.** $60,000 correct - $54,000 shown = $6,000. None of it is protected.\n2. **Use 5%, because of the QBI deduction.** 5% × $60,000 = $3,000.\n3. **Set the threshold.** The greater of $3,000 or $5,000 is $5,000.\n4. **Test it.** $6,000 exceeds $5,000, so it is substantial.\n5. **Penalize all of it.** 20% × $6,000 = **$1,200**.\n\nAdjusted gross income plays no part in this test.",
       "followups": [
         "What if Taylor's correct tax were $120,000?",
         "What if $2,000 had substantial authority?",
         "Does the penalty apply if Taylor was not negligent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00063.mcq-explain-choices": 2,
-    "MCQ-REG-00063.mcq-concept": 2,
-    "MCQ-REG-00063.mcq-steps": 2
+    "MCQ-REG-00063.mcq-concept": 3,
+    "MCQ-REG-00063.mcq-steps": 3
   }
 }

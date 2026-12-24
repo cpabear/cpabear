@@ -3,28 +3,28 @@
   "hash": "63eca49b2c89",
   "answers": [
     {
-      "id": "MCQ-TCP-00608.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00608.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,000. A contribution of mortgaged property is tax-free only until the partner's net relief from the debt exceeds his basis.\n\n**$0.** This treats every contribution as tax-free under §721. When the partnership assumes a partner's debt, the relief is treated as a distribution of money to the partner, and money distributed in excess of basis is gain. Section 721 does not override that.\n\n**$15,000.** This is the answer. Grizzly's assumption of the $100,000 mortgage is a deemed distribution of $100,000 to Jordan. As a 25% partner, he picks up 25% × $100,000 = $25,000 of the partnership's new liability, a deemed contribution of money. His net relief is $100,000 - $25,000 = $75,000, which exceeds his $60,000 basis in the building by $75,000 - $60,000 = $15,000. That excess is gain, and his outside basis is zero.\n\n**$40,000.** This compares the whole mortgage with Jordan's basis: $100,000 - $60,000 = $40,000. Jordan does not shed all of the debt; as a partner he keeps a $25,000 share of it, so his net relief is only $75,000.\n\n**$75,000.** This is the net debt relief itself. Relief up to Jordan's $60,000 basis just reduces his basis to zero. Only the $15,000 beyond it is gain.\n\nThe building's $400,000 FMV is there to distract. It explains why Jordan gets a 25% interest, but the gain depends only on his basis and the debt.",
+      "text": "The answer is $15,000. A contribution of mortgaged property is taxed only when net debt relief exceeds the partner's basis.\n\n**$0.** This treats every contribution as tax-free. Debt relief is treated as a cash distribution, and cash above basis is gain.\n\n**$15,000.** This is the answer. Grizzly takes over $100,000, and Jordan picks up 25% × $100,000 = $25,000 as a partner. Net relief is $100,000 - $25,000 = $75,000, which exceeds the $60,000 basis by $15,000.\n\n**$40,000.** This is $100,000 - $60,000. Jordan keeps a $25,000 share of the debt, so net relief is only $75,000.\n\n**$75,000.** This is the net relief. Relief up to the $60,000 basis just reduces basis to zero.",
       "followups": [
         "How much should Jordan pay down the mortgage first?",
         "Is the $15,000 gain capital or ordinary?",
         "What would change if Jordan's liability share were 60%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00608.mcq-concept.v1",
+      "id": "MCQ-TCP-00608.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how liabilities enter a contribution of property, and when they make an otherwise tax-free contribution taxable.\n\nIn plain English, the Code treats partnership debt like cash. When the partnership takes over a partner's debt, the partner is treated as receiving cash equal to the debt he no longer owes. When the partner takes on a share of the partnership's debt, he is treated as contributing cash. The two offset, and only the net relief matters. Like any cash distribution, net relief is tax-free up to the partner's basis, and any excess is gain.\n\n| Jordan's outside basis | Amount |\n|---|---:|\n| Basis in the building contributed | $60,000 |\n| Plus share of Grizzly's new liability (25% × $100,000) | 25,000 |\n| Less mortgage assumed by Grizzly | (100,000) |\n| Result before the gain | ($15,000) |\n\nBasis cannot go below zero, so the $15,000 shortfall is gain and Jordan's outside basis is zero.\n\nThe planning point is the chapter's \"watch liabilities\" strategy. Each dollar Jordan pays down before contributing cuts the mortgage by a dollar and his share of it by 25 cents, so his net relief falls by 75 cents. A paydown of $15,000 ÷ 75% = $20,000 leaves net relief of 75% × $80,000 = $60,000, exactly his basis, and no gain. See [Planning Points for Contributions](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-points-for-contributions).",
+      "text": "Partnership debt is treated like cash. Taking over a partner's debt is a deemed cash distribution. The partner's new share of partnership debt is a deemed cash contribution. Only the net relief matters.\n\nNet relief is tax-free up to the partner's basis, and any excess is gain. Outside basis then drops to zero.\n\nJordan could avoid the gain by paying down the mortgage before contributing. A $20,000 paydown would cut net relief to $60,000, exactly the basis. See [Planning Points for Contributions](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-points-for-contributions).",
       "followups": [
         "Why is debt relief treated as a cash distribution?",
         "Would a bigger share of the debt help Jordan?",
         "What is Jordan's outside basis after paying down $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00608.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00608.mcq-explain-choices": 1,
-    "MCQ-TCP-00608.mcq-concept": 1,
+    "MCQ-TCP-00608.mcq-explain-choices": 2,
+    "MCQ-TCP-00608.mcq-concept": 2,
     "MCQ-TCP-00608.mcq-steps": 1
   }
 }

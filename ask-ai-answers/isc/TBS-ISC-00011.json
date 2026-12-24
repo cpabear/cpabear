@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00011",
+  "hash": "8a1ea56f1551",
+  "answers": [
+    {
+      "id": "TBS-ISC-00011.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A query returns exactly what its wording asks for, so trace which rows each clause keeps before you add or count.\n\n- **NULL.** A comparison with a missing value is unknown, so WHERE drops the row. SUM and AVG skip NULLs.\n- **AND and OR.** Without parentheses, AND is applied before OR.\n- **Joins.** An inner join keeps only matching rows. A left join keeps every row of the first table. A test in its ON clause limits the matches, not those rows.\n- **Grouping.** HAVING tests each group's total. WHERE tests single rows.\n\nThese queries run on a small extract with a missing status, a missing credit limit, and an invoice for an unlisted customer. See [Missing Values: NULL](/isc/data-management/sql-queries#missing-values-null).",
+      "followups": [
+        "Why is NULL different from zero?",
+        "When should I use parentheses with AND and OR?",
+        "What does a left join keep that an inner join drops?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00011.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Not-paid count (C2).** In the Invoices table, take the Year 2 rows. WHERE drops the Paid rows 7102 and 7104. It also drops 7109, because comparing its NULL status with 'Paid' is unknown. Invoices 7103, 7105, 7106, 7107, 7108, 7110, and 7111 remain: 7.\n2. **Open or disputed sum (C3).** AND is applied first, so every Open invoice of any year counts, plus Disputed invoices over $10,000. The Open ones total $22,000 + $4,500 + $18,000 + $6,200 + $27,000 + $5,000 = $82,700. Only 7110 qualifies as Disputed, so $82,700 + $11,000 = $93,700.\n3. **West sales (C4).** The West customers are 320 and 350. Their Year 2 invoices, of any status, total $12,500 + $15,000 + $4,500 = $32,000.\n4. **Customers without invoices (C5).** The left join keeps every customer and matches only Year 2 invoices. Only Fenwick Hospitality has no match, so the count is 1.\n5. **Large customers (C6).** HAVING tests each customer's Year 2 total. Only customer 310, at $60,000, and customer 340, at $49,000, exceed $30,000: 2 rows.\n6. **Average limit (C7).** AVG ignores Corliss Contracting's NULL limit, so divide the other five limits by 5: $170,000 ÷ 5 = $34,000.\n7. **Late-year customers (C8).** BETWEEN includes periods 10 and 12. DISTINCT counts customers 390, 320, and 310 once each: 3.\n8. **Joined total (C9).** The inner join drops invoice 7108, billed to unlisted customer 390. The Year 2 total becomes $156,200 - $6,200 = $150,000.",
+      "followups": [
+        "What would parentheses change in the status query?",
+        "Why does the inner join drop invoice 7108?",
+        "How would WHERE differ from HAVING in the grouping query?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00011.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Database Tables.** Every result comes from these rows. Filter on FiscalYear wherever a query asks for it, since the extract also holds Year 1 and Year 3 invoices. Watch for the NULL in Status and in CreditLimit. Check whether every invoice's CustomerID appears in Customers, which matters for the joins. Note which customers are in the West region, and Period values near the ends of the BETWEEN range.\n\n**Data Dictionary Excerpt.** Use it for what the fields mean. NULL means no limit set or no status assigned. The billing system does not enforce CustomerID as a foreign key, so an invoice may point to no customer. Period is the month, and FiscalYear is a number such as 2. You can skip the backup note and the sales tax remark.",
+      "followups": [
+        "How does SQL compare a NULL with a value?",
+        "What is a foreign key that is not enforced?",
+        "Does BETWEEN include both of its endpoints?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00011.tbs-concept": 1,
+    "TBS-ISC-00011.tbs-steps": 1,
+    "TBS-ISC-00011.tbs-exhibits": 1
+  }
+}

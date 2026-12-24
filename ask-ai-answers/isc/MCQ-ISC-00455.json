@@ -3,33 +3,33 @@
   "hash": "5eb3ed856ee1",
   "answers": [
     {
-      "id": "MCQ-ISC-00455.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00455.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is multi-factor authentication for customer sign-ins. This is credential stuffing, trying email and password pairs leaked elsewhere, and with a second factor a stolen password alone no longer opens an account.\n\n**A longer minimum password length for customer accounts.** The attackers are using passwords that already work, because customers reused them. A longer minimum applies only to new passwords and does nothing about a reused password that already meets the rule. The site already requires 12 characters, and the attack succeeded anyway.\n\n**A vendor risk assessment of the ticketing software provider.** Vendor assessments address threats that come through a vendor. The attack came through stolen customer credentials and Illini's own sign-in page, not through its software provider.\n\n**Multi-factor authentication for customer sign-ins.** This is the answer. Credential stuffing works because people reuse passwords, so once a password has leaked, its strength does not matter. A second factor means the leaked password is not enough on its own, and the account stays closed.\n\n**Segmentation of the network that hosts the website.** Segmentation limits how far an attacker can move inside a network once in. These attackers signed in to customer accounts through the front door, the same way real customers do.\n\nThe stem's facts narrow the choices. The web application firewall is already in place, and attempts from thousands of different addresses make limits per address less effective. That leaves multi-factor authentication, one of the chapter's three controls for customer portals, as the control that best stops a stolen password from opening an account.",
+      "text": "The answer is multi-factor authentication for customer sign-ins. This is credential stuffing, and with a second factor a stolen password no longer opens an account.\n\n**A longer minimum password length for customer accounts.** The stolen passwords already work, since customers reused them, and the 12-character rule did not stop the attack.\n\n**A vendor risk assessment of the ticketing software provider.** This addresses threats that come through a vendor. The attack used customers' stolen passwords.\n\n**Multi-factor authentication for customer sign-ins.** This is the answer. A leaked password is no longer enough on its own, however strong it is.\n\n**Segmentation of the network that hosts the website.** This limits movement inside a network. These attackers signed in like real customers.",
       "followups": [
         "How does credential stuffing differ from password spraying?",
         "What does rate limiting do for a customer portal?",
         "Why spread attempts across thousands of internet addresses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00455.mcq-concept.v1",
+      "id": "MCQ-ISC-00455.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests credential stuffing, a threat to customer portals, and why the fix is a second factor rather than a stronger password.\n\nIn credential stuffing, the attacker takes username and password pairs stolen in a breach at one company and tries them in bulk at another company's sign-in page, betting that people reuse their passwords. Every guess is a password a real person actually chose and actually used, so complexity and length rules do not help. Once a password has leaked, its strength no longer matters.\n\nThe chapter lists customer portals among an organization's outside connections:\n\n| Connection | Threats | Controls |\n|---|---|---|\n| Customer portals | Web application attacks, credential stuffing, DDoS | Web application firewalls, rate limiting, multi-factor authentication |\n\nMulti-factor authentication is the control that goes to the root of credential stuffing: even the right password is not enough without a second factor.\n\nIllini Entertainment's site received 400,000 sign-in attempts over a weekend, from thousands of addresses, using pairs leaked at other companies, and hundreds of accounts were taken over. That is credential stuffing. Illini already has a web application firewall, and attempts spread across thousands of addresses make limits per address less effective. A longer minimum length does not touch passwords that already meet the rule, and the threat did not come through a vendor or from inside the network. Multi-factor authentication best addresses it. See [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
+      "text": "In **credential stuffing**, attackers try username and password pairs leaked from one company at another company's sign-in page, betting on reuse. Each password is one a person really chose, so length and complexity rules do not help.\n\nThe controls for customer portals are web application firewalls, rate limiting, and multi-factor authentication. Only the last makes the right password insufficient.\n\nIllini already has a firewall, and attempts from thousands of addresses make limits per address weak. That leaves multi-factor authentication.\n\nSee [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
       "followups": [
         "How does rate limiting help a customer portal?",
         "Why does password reuse make credential stuffing work?",
         "What threats come through partner integrations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00455.mcq-explain-choices": 1,
-    "MCQ-ISC-00455.mcq-concept": 1,
+    "MCQ-ISC-00455.mcq-explain-choices": 2,
+    "MCQ-ISC-00455.mcq-concept": 2,
     "MCQ-ISC-00455.mcq-remember": 1
   }
 }

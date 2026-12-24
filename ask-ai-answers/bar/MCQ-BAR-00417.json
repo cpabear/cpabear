@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00417.mcq-concept.v1",
+      "id": "MCQ-BAR-00417.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a discounted loan and a compensating balance combine, and how a balance the borrower already keeps lowers the cost.\n\nThe effective annual rate is the interest paid divided by the money the borrower can actually use. A discounted loan deducts the interest when the loan is made, so the borrower never receives it. A compensating balance must stay on deposit, so the borrower cannot spend it. But a balance the borrower would keep at the bank anyway for its own operating needs costs nothing extra; only the shortfall comes out of the loan.\n\n| Item | Amount |\n|---|---:|\n| Face amount of the loan | $1,000,000 |\n| Less interest deducted up front (8%) | (80,000) |\n| Less compensating balance not already held ($100,000 - $40,000) | (60,000) |\n| Usable funds | $860,000 |\n\nEffective rate = $80,000 ÷ $860,000 = 9.30%.\n\nThe shortcut 8% ÷ (1 - 0.08 - 0.10) = 9.76% works only when the borrower keeps nothing else at the bank. The chapter lists this among its common traps: applying the compensating balance formula when the balance is already held. The bank loan terms are set out in [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
+      "text": "The effective annual rate is interest paid ÷ money the borrower can actually use. Two things shrink the usable money:\n\n- **A discounted loan** deducts the interest up front, so the borrower never receives it.\n- **A compensating balance** must stay on deposit.\n\nA balance the borrower already keeps for its own needs counts toward the requirement. Only the shortfall comes out of the loan, here $60,000. The shortcut 8% ÷ (1 - 0.08 - 0.10) works only when the borrower keeps nothing else at the bank. See [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
       "followups": [
         "What if interest were paid at maturity instead?",
         "Why doesn't the existing balance cost anything extra?",
         "Is the 9.76% formula ever the right one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00417.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00417.mcq-explain-choices": 1,
-    "MCQ-BAR-00417.mcq-concept": 1,
+    "MCQ-BAR-00417.mcq-concept": 2,
     "MCQ-BAR-00417.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "c9e44159f87f",
   "answers": [
     {
-      "id": "MCQ-ISC-00343.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00343.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the claim data sent to the billing company. It is a disclosure for payment to a business associate, and no exception to the minimum necessary standard covers it.\n\n**Records sent to a cardiologist who has taken over the patient's treatment.** Disclosures to a health care provider for treatment are an exception to the standard. The treating cardiologist can receive whatever the treatment calls for, and Panda does not have to trim the records first.\n\n**Claim data sent to the billing company that bills its insurers.** This is the answer. Payment is one of the routine purposes (treatment, payment, and health care operations) that need no authorization, but \"no authorization needed\" is not the same as \"no limit.\" The minimum necessary standard applies to disclosures for payment and health care operations, including those to business associates. Panda should send only the data the billing company needs to bill the claim.\n\n**A copy of the patient's records given to the patient at her request.** Disclosures to the individual who is the subject of the information are an exception. She is entitled to her own records, and disclosure to her on request is one of the two disclosures the Privacy Rule requires.\n\n**Records sent to a life insurer under an authorization the patient signed.** Uses and disclosures the individual has authorized are an exception too. The authorization itself defines what may be disclosed, so the standard has no work to do.\n\nOf the four, only the billing company's disclosure is one the standard limits.",
+      "text": "The answer is the claim data sent to the billing company. It is a disclosure for payment to a business associate, and no exception covers it.\n\n**Records sent to a cardiologist who has taken over the patient's treatment.** Disclosures to a provider for treatment are excepted from the minimum necessary standard.\n\n**Claim data sent to the billing company that bills its insurers.** This is the answer. Payment needs no authorization, but the standard still limits it, so Panda sends only what billing needs.\n\n**A copy of the patient's records given to the patient at her request.** Disclosures to the individual are excepted, so the standard does not limit her copy.\n\n**Records sent to a life insurer under an authorization the patient signed.** Authorized disclosures are excepted, since the authorization defines what may be sent.",
       "followups": [
         "Could Panda send the billing company the whole chart?",
         "Does minimum necessary apply to internal training uses?",
         "Why is the treatment disclosure exempt from the standard?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00343.mcq-concept.v1",
+      "id": "MCQ-ISC-00343.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the minimum necessary standard and its exceptions.\n\nThe idea is simple: even when HIPAA lets a covered entity use or disclose PHI, it should share only as much as the purpose needs. A billing company needs what goes on the claim; it does not need the patient's whole chart.\n\nThe rule: when PHI is used or disclosed, the **minimum necessary** standard generally limits it to the least information needed for the purpose. It does **not** apply to:\n\n- disclosures to a health care provider for treatment;\n- disclosures to the individual;\n- uses or disclosures the individual has authorized;\n- disclosures to HHS; and\n- uses or disclosures required by law.\n\nIt **does** apply to the routine uses and disclosures for payment and health care operations, including disclosures to business associates.\n\n| Panda's disclosure | Purpose | Standard applies? |\n|---|---|---|\n| Records to the treating cardiologist | Treatment by a provider | No |\n| Claim data to the billing company | Payment, to a business associate | Yes |\n| Records to the patient | Disclosure to the individual | No |\n| Records to the life insurer | Under her authorization | No |\n\nThe claim data sent to the billing company is the one disclosure the standard limits. See [Permitted Uses and Disclosures](/isc/regulations-standards-and-frameworks/#permitted-uses-and-disclosures).",
+      "text": "When HIPAA lets a covered entity use or disclose PHI, the **minimum necessary** standard generally limits it to the least information the purpose needs.\n\nIt does **not** apply to:\n\n- disclosures to a health care provider for treatment;\n- disclosures to the individual;\n- uses or disclosures the individual has authorized;\n- disclosures to HHS; and\n- uses or disclosures required by law.\n\nIt **does** apply to payment and health care operations, including disclosures to business associates. So it limits only the claim data sent to the billing company, which needs what goes on the claim, not the whole chart.\n\nSee [Permitted Uses and Disclosures](/isc/regulations-standards-and-frameworks/#permitted-uses-and-disclosures).",
       "followups": [
         "Which disclosures does the Privacy Rule require rather than permit?",
         "Does marketing ever happen without authorization?",
         "Is the billing company a business associate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00343.mcq-explain-choices": 1,
-    "MCQ-ISC-00343.mcq-concept": 1,
+    "MCQ-ISC-00343.mcq-explain-choices": 2,
+    "MCQ-ISC-00343.mcq-concept": 2,
     "MCQ-ISC-00343.mcq-remember": 1
   }
 }

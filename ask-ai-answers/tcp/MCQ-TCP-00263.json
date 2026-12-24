@@ -3,33 +3,33 @@
   "hash": "a8fc839a64ab",
   "answers": [
     {
-      "id": "MCQ-TCP-00263.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00263.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Den Builders Inc., owned 45% by Grizzly and 40% by Cub Supply. Every member other than the common parent must be owned at 80% of both vote and value by other members, and stock held by different members is added together.\n\n**Den Builders, 45% by Grizzly and 40% by Cub Supply.** This is the answer. Grizzly and Cub Supply are both members of the group, so their stakes combine: 45% + 40% = 85% of Den Builders' vote and value, above 80%. Den Builders is a domestic corporation, so nothing else keeps it out.\n\n**Salmon Logistics, 85% of the vote and 75% of the value.** This passes one test and fails the other. Affiliation requires at least 80% of the total voting power and at least 80% of the total value. Grizzly's 85% of the vote is enough, but 75% of the value is short of 80%, so Salmon Logistics is not a member.\n\n**Grizzly GmbH, a wholly owned German corporation.** Ownership is not the problem: Grizzly owns 100%. A foreign corporation is not an includible corporation, so it stays outside the group however much of its stock the group holds. Its earnings may still reach Grizzly through the CFC rules, but not through the consolidated return.\n\n**Honey Supply, 50% by Grizzly and 50% by Grizzly's sole shareholder.** Only stock owned by members counts. The other 50% is held by an individual, and ownership by individuals is never combined with a corporation's for the 80% test. Members own just 50%.\n\nThe fact that none of the four has preferred stock removes one complication: every share counts in both tests.",
+      "text": "The answer is Den Builders Inc., owned 45% by Grizzly and 40% by Cub Supply. Members must own at least 80% of both vote and value, and members' stakes add together.\n\n**Den Builders, 45% by Grizzly and 40% by Cub Supply.** This is the answer. The group owns 45% + 40% = 85%, and Den Builders is domestic.\n\n**Salmon Logistics, 85% of the vote and 75% of the value.** It passes the vote test but fails the value test, which also needs 80%.\n\n**Grizzly GmbH, a wholly owned German corporation.** A foreign corporation is never an includible corporation, however much of it the group owns.\n\n**Honey Supply, 50% by Grizzly and 50% by Grizzly's sole shareholder.** Only members' stock counts. The individual's 50% does not.",
       "followups": [
         "Would Salmon Logistics qualify at exactly 80% of value?",
         "Why can't an individual's stock count toward the 80% test?",
         "Which other corporations are never includible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00263.mcq-concept.v1",
+      "id": "MCQ-TCP-00263.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who can be a member of an affiliated group, the only kind of group that may file a consolidated return.\n\nThe idea: a consolidated return taxes a parent and its subsidiaries as one, so the law insists on a tight chain of ownership made of corporations that can be taxed together. Two things must be true of each subsidiary: it must be an includible corporation, and members must own enough of it.\n\nThe rule:\n\n1. The common parent, itself an includible corporation, directly owns at least 80% of the total voting power and at least 80% of the total value of at least one other includible corporation.\n2. Every other member is owned at the same 80% vote and value level by one or more members, directly. Members' stakes are added together; an individual's stake never counts.\n3. Some corporations are never includible, including foreign corporations, S corporations, tax-exempt organizations, RICs, and REITs.\n\n| Corporation | Members' share of vote / value | Includible? | Member? |\n|---|---|---|---|\n| Den Builders | 85% / 85% (45% + 40%) | Yes | Yes |\n| Salmon Logistics | 85% / 75% | Yes | No: value test fails |\n| Grizzly GmbH | 100% / 100% | No: foreign | No |\n| Honey Supply | 50% / 50% | Yes | No: the individual's 50% does not count |\n\nOnly Den Builders passes both parts, so it is the one that can be included in the group's return. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
+      "text": "Only an affiliated group may file a consolidated return. To be in it:\n\n1. The common parent must directly own at least 80% of the vote and value of at least one other includible corporation.\n2. Every other member must be owned at 80% of vote and value by members directly. Members' stakes add; individuals' stakes never count.\n3. Some corporations are never includible: foreign corporations, S corporations, tax-exempt organizations, RICs, and REITs.\n\nOnly Den Builders is both includible and 80% owned by members. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
       "followups": [
         "Must the common parent own a subsidiary directly?",
         "Can two corporations owned by one person file together?",
         "How do the CFC rules reach Grizzly GmbH's earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00263.mcq-explain-choices": 1,
-    "MCQ-TCP-00263.mcq-concept": 1,
+    "MCQ-TCP-00263.mcq-explain-choices": 2,
+    "MCQ-TCP-00263.mcq-concept": 2,
     "MCQ-TCP-00263.mcq-remember": 1
   }
 }

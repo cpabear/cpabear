@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00830.mcq-concept.v1",
+      "id": "MCQ-REG-00830.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a reviewer corrects misclassified items on an S corporation's page 1, and which way each correction moves ordinary business income.\n\nIn plain English, page 1 should hold only items that every shareholder treats the same way. Anything else comes off: separately stated items go to Schedule K, nondeductible expenses go to Schedule K, line 16c, and distributions, which are not income items at all, go to line 16d.\n\n| Item in the draft | Where it belongs | Effect on ordinary business income |\n|---|---|---:|\n| Charitable contributions deducted, $20,000 | Schedule K, line 12a | +$20,000 |\n| Capital gain in other income, $15,000 | Schedule K, line 8a | -15,000 |\n| Customer meals deducted in full, $8,000 | Half deductible; $4,000 to line 16c | +4,000 |\n| Distributions deducted as wages, $50,000 | Schedule K, line 16d | +50,000 |\n| Net change | | +$59,000 |\n\nSo the corrected figure is $300,000 + $59,000 = $359,000.\n\nThe corrections do not all affect Schedule K, line 18, the same way. Moving the contributions and the capital gain changes ordinary business income but not line 18, because line 18 includes both. Disallowing the meals and removing the distributions change line 18 too. That is why a clean Schedule M-1 reconciliation does not prove the classification is right. See [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution).",
+      "text": "Page 1 holds only items every shareholder treats the same way. Separately stated items go to Schedule K, nondeductible expenses to line 16c, and distributions to line 16d.\n\n| Error | Effect on income |\n|---|---:|\n| Contributions deducted | +$20,000 |\n| Capital gain included | -15,000 |\n| Half of meals disallowed | +4,000 |\n| Distributions deducted | +50,000 |\n| Net change | +$59,000 |\n\nSo income is $300,000 + $59,000 = $359,000. Moving the contributions and gain does not change Schedule K, line 18, so a clean Schedule M-1 does not prove classification is right. See [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution).",
       "followups": [
         "What would Schedule K, line 18, be after these corrections?",
         "Should the distributions have been paid as officer wages?",
         "How would Schedule M-1 reveal the deducted distributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00830.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00830.mcq-explain-choices": 1,
-    "MCQ-REG-00830.mcq-concept": 1,
+    "MCQ-REG-00830.mcq-concept": 2,
     "MCQ-REG-00830.mcq-steps": 1
   }
 }

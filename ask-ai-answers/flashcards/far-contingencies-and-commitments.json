@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.contingency-definition.card-matters.v1",
+          "id": "far-contingencies-and-commitments.contingency-definition.card-matters.v2",
           "preset": "card-matters",
-          "text": "The line between \"exists\" and \"might exist\" keeps companies from inventing liabilities. If a fear about next year were enough, a company with a very good year could set aside a large loss now, then quietly release it into income in a bad year. Its earnings would look smooth, and investors would be judging a story instead of results.\n\nIt works in the other direction as well. A company cannot say, \"The trial is next year, so it is next year's problem.\" If the event behind the claim happened by year-end, the matter has to be considered now, and a probable loss left out overstates this year's income.",
+          "text": "Allowing fears about next year would let companies book losses in good years and release them in bad ones. But a company also cannot push off a claim from a past event: a probable loss left out overstates income.",
           "followups": [
             "What happens to general business risks?",
             "How do events after year-end affect the test?",
@@ -45,7 +45,7 @@
       "versions": {
         "far-contingencies-and-commitments.contingency-definition.card-plain": 1,
         "far-contingencies-and-commitments.contingency-definition.card-example": 1,
-        "far-contingencies-and-commitments.contingency-definition.card-matters": 1
+        "far-contingencies-and-commitments.contingency-definition.card-matters": 2
       }
     },
     {
@@ -53,9 +53,9 @@
       "hash": "4a87e725dc9f",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.not-a-contingency.card-plain.v1",
+          "id": "far-contingencies-and-commitments.not-a-contingency.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each of these fails for its own reason.\n\nA truck will wear out. You may not know in which year, but there is no \"maybe\" about it, so spreading its cost is just sharing out money already spent. With December's electricity, the lights were on and the power was used. You owe for it, even if the bill has not come and you have to guess the amount. A recession is the opposite: it might come, but nothing has happened yet that ties it to you.\n\nA real contingency needs both parts: something that has already happened, and real doubt about whether it will cost you.",
+          "text": "A contingency needs a past event and real doubt about a loss.\n\nA truck wearing out is certain. Power already used is a debt, even without a bill. A recession has not happened to you yet. So none of the three qualifies.",
           "followups": [
             "How is an estimated utility bill recorded?",
             "Is a product warranty a contingency?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.not-a-contingency.card-plain": 1,
+        "far-contingencies-and-commitments.not-a-contingency.card-plain": 2,
         "far-contingencies-and-commitments.not-a-contingency.card-example": 1,
         "far-contingencies-and-commitments.not-a-contingency.card-matters": 1
       }
@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.likelihood-categories.card-example.v1",
+          "id": "far-contingencies-and-commitments.likelihood-categories.card-example.v2",
           "preset": "card-example",
-          "text": "A former supplier sues Polar Inc. for $200,000 in Year 1. The same suit moves through all three categories.\n\n- **Year 1:** Counsel sees only a slight chance of losing. The loss is **remote**, so Polar reports nothing.\n- **Year 2:** An old email turns up that helps the supplier. Counsel says a loss is more than remote but not likely: **reasonably possible**. Polar describes the suit and the possible $200,000 in a note, and accrues nothing.\n- **Year 3:** The judge rules against Polar on the main point, and counsel now expects to lose about $200,000: **probable** and estimable. Polar accrues the loss.\n\nEarlier years are not restated. The evidence changed, not the past.",
+          "text": "A supplier sues Polar Inc. for $200,000.\n\n- **Year 1:** slight chance, **remote**. Polar reports nothing.\n- **Year 2:** new evidence makes it **reasonably possible**. Polar discloses but accrues nothing.\n- **Year 3:** a judge's ruling makes a $200,000 loss **probable**. Polar accrues it.\n\nEarlier years are not restated.",
           "followups": [
             "What if counsel could give only a range?",
             "What if Polar settles in Year 4 for more?",
@@ -138,7 +138,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.likelihood-categories.card-plain": 1,
-        "far-contingencies-and-commitments.likelihood-categories.card-example": 1,
+        "far-contingencies-and-commitments.likelihood-categories.card-example": 2,
         "far-contingencies-and-commitments.likelihood-categories.card-matters": 1
       }
     },
@@ -147,9 +147,9 @@
       "hash": "5389dc25595e",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-plain.v1",
+          "id": "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-plain.v2",
           "preset": "card-plain",
-          "text": "\"More likely than not\" is a coin with a slight tilt: anything over half. \"Probable\" is what you would call likely in ordinary talk, the kind of thing you would plan around. So the first phrase is easier to satisfy.\n\nIt feels odd that accounting uses two bars, but each one was chosen for its own job. Some tax questions only ask which side of the middle you are on. Recording a loss from a lawsuit asks for more confidence. The same honest opinion, \"a bit more likely than not,\" can therefore lead to an entry in one place and only a note in the other.",
+          "text": "\"More likely than not\" means anything over 50%. \"Probable\" means likely, a higher bar.\n\nSo the same view, \"slightly better than even,\" can produce an entry in a tax matter but only a note for a lawsuit.",
           "followups": [
             "What does \"reasonably certain\" mean by comparison?",
             "Where else does \"probable\" appear in GAAP?",
@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-example.v1",
+          "id": "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. makes the same judgment about two matters: the outcome is a little better than even, but no one would call it likely.\n\n- **A tax deduction.** Grizzly thinks its position would hold up if the tax authority examined it. More than 50% is enough to **recognize** the benefit of the position.\n- **A lawsuit.** Counsel thinks Grizzly will lose $90,000, but only by the same narrow margin. That is not probable, so Grizzly **accrues nothing** and discloses a reasonably possible loss of $90,000.\n\nIf new evidence led counsel to call the loss probable, Grizzly would accrue the $90,000. The tax answer would not change, because it was already over its bar.",
+          "text": "Grizzly Inc. judges two outcomes slightly better than even, but not likely.\n\n- **Tax deduction** it thinks would hold up: more than 50%, so **recognize** the benefit.\n- **Lawsuit** with a $90,000 loss: not probable, so **accrue nothing** and disclose a reasonably possible loss.",
           "followups": [
             "What about a valuation allowance at the same odds?",
             "What if the lawsuit loss could not be estimated?",
@@ -184,8 +184,8 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-plain": 1,
-        "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-example": 1,
+        "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-plain": 2,
+        "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-example": 2,
         "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-matters": 1
       }
     },
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.loss-accrual-conditions.card-matters.v1",
+          "id": "far-contingencies-and-commitments.loss-accrual-conditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Missing either condition misstates income. Accrue a loss that is only possible, and this year looks worse than it was, with a liability for something that may never be owed. Wait for certainty, such as a final verdict, and this year looks better than it was while a loss that everyone expected sits outside the numbers.\n\nThe second error is the more tempting one, because waiting feels careful and is pleasant for earnings. But a lender deciding on a loan in March needs to know about a payment the company already expects to make, not to learn of it a year later when the court signs the order.",
+          "text": "Accruing a merely possible loss makes income look worse than it was. Waiting for certainty makes it look better, and lenders do not learn of a payment the company already expects.",
           "followups": [
             "What amount is accrued when there is a range?",
             "What does the note say about an accrued loss?",
@@ -233,7 +233,7 @@
       "versions": {
         "far-contingencies-and-commitments.loss-accrual-conditions.card-plain": 1,
         "far-contingencies-and-commitments.loss-accrual-conditions.card-example": 1,
-        "far-contingencies-and-commitments.loss-accrual-conditions.card-matters": 1
+        "far-contingencies-and-commitments.loss-accrual-conditions.card-matters": 2
       }
     },
     {
@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-example.v1",
+          "id": "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. has two open matters at year-end.\n\n- A state agency has found that Polar underpaid a fee, and Polar will almost certainly owe something. The agency has not finished its review, so no amount or range can be estimated. The loss is **probable but not estimable**. The note describes the matter and says that an estimate cannot be made.\n- A former landlord claims $50,000 to $90,000 for damage. Counsel thinks Polar might lose but probably will not. The loss is **reasonably possible**, so the note describes the claim and gives the range.\n\nNeither one touches income or liabilities this year. If the agency names a figure before the statements are issued, the first will.",
+          "text": "Polar Inc. has two matters.\n\n- An agency found an underpaid fee. Polar will almost surely owe, but no amount can be estimated. **Probable, not estimable**: disclose and say so.\n- A landlord claims $50,000 to $90,000, and a loss is possible but unlikely. **Reasonably possible**: disclose the range.",
           "followups": [
             "What if the agency's figure came after issuance?",
             "What if the landlord's claim became probable?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-plain": 1,
-        "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-example": 1,
+        "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-example": 2,
         "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-matters": 1
       }
     },
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.three-lawsuits.card-example.v1",
+          "id": "far-contingencies-and-commitments.three-lawsuits.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. faces three claims at December 31:\n\n| Claim | Amount | Likelihood | What Cub does |\n|---|---:|---|---|\n| Unpaid sales commission | $40,000 | Probable | Accrues $40,000 |\n| Customer injury | $120,000 | Reasonably possible | Discloses $120,000 |\n| Patent claim | $900,000 | Remote | Nothing |\n\nIts income falls by $40,000, the smallest of the three amounts.\n\nNow suppose counsel says that the commission will probably be owed but cannot yet estimate it. Cub accrues nothing for it and discloses the matter instead, saying that no estimate can be made. Likelihood opens the door to an accrual, but there still has to be an amount to record.",
+          "text": "Cub Co. faces:\n\n| Claim | Amount | Likelihood | What Cub does |\n|---|---:|---|---|\n| Unpaid sales commission | $40,000 | Probable | Accrues $40,000 |\n| Customer injury | $120,000 | Reasonably possible | Discloses $120,000 |\n| Patent claim | $900,000 | Remote | Nothing |\n\nIncome falls only $40,000, the smallest amount.\n\nIf the commission were probable but not estimable, Cub would disclose it and say no estimate can be made.",
           "followups": [
             "What if the commission were $30,000 to $60,000?",
             "What if the injury claim settles in January?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.three-lawsuits.card-plain": 1,
-        "far-contingencies-and-commitments.three-lawsuits.card-example": 1,
+        "far-contingencies-and-commitments.three-lawsuits.card-example": 2,
         "far-contingencies-and-commitments.three-lawsuits.card-matters": 1
       }
     },
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.environmental-probable-presumption.card-matters.v1",
+          "id": "far-contingencies-and-commitments.environmental-probable-presumption.card-matters.v2",
           "preset": "card-matters",
-          "text": "Cleanups take years and cost a great deal, and companies are tempted to say that the outcome is too uncertain to record. The presumption takes that argument away once a company is tied to a site and a claim has been or will probably be made. The only question left is whether the amount can be estimated.\n\nWithout it, a bank might lend to a company that looks sound while millions in cleanup costs are building up unmentioned. Buyers of its shares would be surprised in the same way. Accruing at least the low end of the range puts the problem in the numbers while there is still time to plan for it.",
+          "text": "The presumption stops companies from calling a cleanup loss too uncertain to be probable. Without it, lenders and investors could be surprised by millions of dollars in costs that never appeared in the statements.",
           "followups": [
             "What does joint and several liability mean?",
             "Is a remediation cost added to the land?",
@@ -797,7 +797,7 @@
       "versions": {
         "far-contingencies-and-commitments.environmental-probable-presumption.card-plain": 1,
         "far-contingencies-and-commitments.environmental-probable-presumption.card-example": 1,
-        "far-contingencies-and-commitments.environmental-probable-presumption.card-matters": 1
+        "far-contingencies-and-commitments.environmental-probable-presumption.card-matters": 2
       }
     },
     {
@@ -817,9 +817,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.discounting-the-accrual.card-example.v1",
+          "id": "far-contingencies-and-commitments.discounting-the-accrual.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. has two cleanup sites.\n\n**Site 1.** Bear has signed a contract that fixes its payments at $100,000 at the end of each of the next three years. Both amount and timing are fixed, so it **may discount**. At 5%, the liability is $100,000 × 2.7232 = $272,320 instead of $300,000.\n\n**Site 2.** Engineers' best estimate is also $300,000, but the work could take three years or eight, and the yearly cost depends on test results. Neither amount nor timing is reliable, so Bear records the full **$300,000**.\n\nBoth sites are expected to cost the same dollars. Only the first gives Bear the facts it needs to work out a present value.",
+          "text": "Bear Co. has two cleanup sites.\n\n**Site 1:** a contract fixes $100,000 at each year-end for three years. Bear **may discount** at 5%: $100,000 × 2.7232 = $272,320.\n\n**Site 2:** the best estimate is $300,000, but timing and yearly costs are uncertain. Bear records the full **$300,000**.",
           "followups": [
             "What if only the timing were certain?",
             "What happens to the $27,680 over the three years?",
@@ -843,7 +843,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.discounting-the-accrual.card-plain": 1,
-        "far-contingencies-and-commitments.discounting-the-accrual.card-example": 1,
+        "far-contingencies-and-commitments.discounting-the-accrual.card-example": 2,
         "far-contingencies-and-commitments.discounting-the-accrual.card-matters": 1
       }
     },
@@ -852,9 +852,9 @@
       "hash": "3728644995b8",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.remediation-vs-aro.card-plain.v1",
+          "id": "far-contingencies-and-commitments.remediation-vs-aro.card-plain.v2",
           "preset": "card-plain",
-          "text": "Both involve cleaning up, but the reasons are different. One is a cost you accepted the day you started. If you open a landfill, the law says you must cover it when it is full. That is part of the price of having a landfill at all, so it is added to what the landfill cost and spread over the years it is used.\n\nThe other is the cost of something going wrong. A leak was never part of the plan and gives the company nothing useful, so it is simply an expense. Repainting when you move out of a rental is expected. Fixing the hole you punched in the wall is not.",
+          "text": "One cleanup is a known cost of using an asset, such as capping a landfill at closing. It is added to the asset's cost and depreciated.\n\nThe other fixes something that went wrong, such as a leak. It gives no benefit, so it is expensed.",
           "followups": [
             "How is the ARO amount spread over time?",
             "Is a remediation liability recorded at fair value?",
@@ -889,7 +889,7 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.remediation-vs-aro.card-plain": 1,
+        "far-contingencies-and-commitments.remediation-vs-aro.card-plain": 2,
         "far-contingencies-and-commitments.remediation-vs-aro.card-example": 1,
         "far-contingencies-and-commitments.remediation-vs-aro.card-matters": 1
       }
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-disclosure.card-matters.v1",
+          "id": "far-contingencies-and-commitments.guarantee-disclosure.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose a company guarantees a $600,000 loan, takes off $250,000 of collateral, and says $350,000 in its note. A bank deciding how much to lend it would plan for a loss that could turn out $250,000 larger, and it would find out only when the collateral sold for less than hoped. Troubled borrowers rarely leave behind collateral in good condition.\n\nThe recorded liability does not fill the gap. It may be only a few thousand dollars, the fair value of standing ready. The maximum in the note is the one figure that shows how far the promise reaches, so shrinking it leaves the reader with no true measure of the risk.",
+          "text": "Say a company guarantees a $600,000 loan but nets $250,000 of collateral and shows $350,000. A lender would plan for a loss up to $250,000 too small. The recorded liability is often tiny, so the maximum is what shows the real reach.",
           "followups": [
             "How is the stand-ready obligation measured?",
             "What other promises need this disclosure?",
@@ -1032,7 +1032,7 @@
       "versions": {
         "far-contingencies-and-commitments.guarantee-disclosure.card-plain": 1,
         "far-contingencies-and-commitments.guarantee-disclosure.card-example": 1,
-        "far-contingencies-and-commitments.guarantee-disclosure.card-matters": 1
+        "far-contingencies-and-commitments.guarantee-disclosure.card-matters": 2
       }
     },
     {
@@ -1240,9 +1240,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps.v1",
+          "id": "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Write off the building.** Its $300,000 carrying amount is a loss.\n2. **Measure the receivable.** Recovery is probable, but it stops at the loss recognized. The expected $520,000 is more than $300,000, so record **$300,000**.\n3. **Net the two.** $300,000 - $300,000 = $0 in income this year.\n4. **Hold back the rest.** $520,000 - $300,000 = $220,000 is a gain contingency.\n\nIf the claim settles next year for $520,000:\n\n```journal\nDr. Cash[a] 520,000\nCr. Insurance receivable[a] 300,000\nCr. Gain on involuntary conversion[g] 220,000\n```\n\nThe usual slip is to record a $520,000 receivable in December because the insurer has accepted the claim. Acceptance makes the recovery probable, but it does not realize the gain.",
+          "text": "1. **Write off the building:** $300,000 loss.\n2. **Record a receivable** up to the loss: **$300,000**.\n3. **Net income effect:** $300,000 - $300,000 = $0.\n4. **Hold back** $520,000 - $300,000 = $220,000 as a gain contingency.\n\nIf settled next year for $520,000:\n\n```journal\nDr. Cash[a] 520,000\nCr. Insurance receivable[a] 300,000\nCr. Gain on involuntary conversion[g] 220,000\n```\n\nAcceptance makes recovery probable but does not realize the gain.",
           "followups": [
             "What if the expected payment were only $250,000?",
             "What if the claim settles before issuance?",
@@ -1266,7 +1266,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.insurance-above-carrying-amount.card-plain": 1,
-        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps": 1,
+        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps": 2,
         "far-contingencies-and-commitments.insurance-above-carrying-amount.card-matters": 1
       }
     },

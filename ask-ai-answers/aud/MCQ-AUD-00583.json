@@ -3,33 +3,33 @@
   "hash": "df6ebaea07a4",
   "answers": [
     {
-      "id": "MCQ-AUD-00583.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00583.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in no area of the audit. Under AU-C 610, the external auditor may use the internal audit function's work only if three conditions are all met: the function's organizational status and policies adequately support objectivity, its staff are competent, and it applies a systematic and disciplined approach, including quality control. Each condition is a threshold, so failing one rules out using the work.\n\n**In low-risk areas only, with more of its own testing.** This is how the auditor responds to support for objectivity that is weaker but still adequate: it uses less of the work and does more itself. Here the auditor has concluded that objectivity is not adequately supported, which is a threshold failure, not a matter of degree.\n\n**In all areas, because the staff are highly competent.** Competence does not make up for a lack of objectivity. AU-C 610 requires both, plus a systematic and disciplined approach.\n\n**In all areas, once the audit committee approves.** The decision to use internal audit's work belongs to the external auditor, and no approval can cure a function whose objectivity is not adequately supported.\n\n**In no area of the audit.** This is the answer. Reporting to the CFO, who also sets the internal auditors' pay, and helping prepare the monthly account reconciliations, an operating duty, undermine the function's objectivity. Because that condition fails, the external auditor cannot use the function's work at all, however competent its staff and however well documented its programs.\n\nThe CIA credentials and documented audit programs satisfy the other two conditions. They are in the stem to make the function look usable.",
+      "text": "The answer is in no area of the audit. Under AU-C 610, the function's work may be used only if its objectivity is adequately supported, its staff are competent, and it works in a systematic and disciplined way, with quality control. Failing any one rules it out.\n\n**In low-risk areas only, with more of its own testing.** That fits objectivity that is weaker but still adequate. Here it is not adequate at all.\n\n**In all areas, because the staff are highly competent.** This treats strength in one condition as enough. Competence cannot make up for missing objectivity.\n\n**In all areas, once the audit committee approves.** The external auditor makes this decision, and no approval can fix inadequate objectivity.\n\n**In no area of the audit.** This is the answer. The function reports to the CFO, who also sets its pay, and it helps do operating work (the monthly reconciliations).",
       "followups": [
         "Who should an internal audit function report to?",
         "What if objectivity were adequate but only weakly supported?",
         "What makes an internal audit approach systematic and disciplined?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00583.mcq-concept.v1",
+      "id": "MCQ-AUD-00583.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three conditions for using the internal audit function's work, and the fact that each one is a threshold.\n\nInternal auditors know the business, so their work can save the external auditor time. But their work is useful evidence only if it is unbiased, done by capable people, and done carefully. AU-C 610 turns that into three conditions the external auditor evaluates before using the function's work:\n\n1. **Objectivity:** whether the function's organizational status and policies support it, for example by reporting to the audit committee and having no operating responsibilities\n2. **Competence:** the internal auditors' education, certifications such as the CIA, experience, and training\n3. **A systematic and disciplined approach**, including quality control: documented audit programs, supervision, and review\n\nIf objectivity is not adequately supported, competence is lacking, or the function does not work in a systematic and disciplined way, the external auditor cannot use its work at all. Strength in one condition does not offset failure in another. Degree matters only once all three are met: then weaker support for objectivity or lower competence means using less of the work.\n\nApplied to Grizzly: the staff are experienced Certified Internal Auditors who follow documented programs, so competence and approach are fine. But the function reports to the CFO, who sets the internal auditors' pay, and the internal auditors perform an operating duty, helping prepare the monthly reconciliations. The external auditor concluded that objectivity is not adequately supported, so the function's work can be used in no area of the audit. See [Evaluating the Function](/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-the-function).",
+      "text": "Internal auditors' work can save time, but only if it is unbiased, competent, and careful. AU-C 610 turns that into three conditions:\n\n1. **Objectivity:** whether the function's organizational status and policies support it, for example by reporting to the audit committee and having no operating responsibilities\n2. **Competence:** the internal auditors' education, certifications such as the CIA, experience, and training\n3. **A systematic and disciplined approach**, including quality control: documented audit programs, supervision, and review\n\nAll three must be met, and strength in one cannot offset failure in another. Only then does degree matter: weaker objectivity or competence means using less.\n\nGrizzly's staff and methods are fine, but its objectivity is not adequately supported. See [Evaluating the Function](/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-the-function).",
       "followups": [
         "How does the auditor decide how much of the work to use?",
         "Why does the CFO setting pay weaken objectivity?",
         "What must the documentation record about internal audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00583.mcq-explain-choices": 1,
-    "MCQ-AUD-00583.mcq-concept": 1,
+    "MCQ-AUD-00583.mcq-explain-choices": 2,
+    "MCQ-AUD-00583.mcq-concept": 2,
     "MCQ-AUD-00583.mcq-remember": 1
   }
 }

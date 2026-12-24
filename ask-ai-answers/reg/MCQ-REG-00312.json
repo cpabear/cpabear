@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00312.mcq-concept.v1",
+      "id": "MCQ-REG-00312.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who must meet which test for the $500,000 joint exclusion on the sale of a principal residence. A single taxpayer excludes up to $250,000 by owning the home and using it as a principal residence for at least 2 of the 5 years before the sale. On a joint return the maximum is $500,000, and the two tests split between the spouses:\n\n| Test | Who must meet it | Chris and Kim |\n|---|---|---|\n| Ownership, 2 of the 5 years | Either spouse | Chris, owner since 2019 |\n| Use, 2 of the 5 years | Both spouses | Chris since 2019; Kim since early 2023 |\n\nSo keeping the title in one spouse's name does not cut the exclusion in half. What matters for the second spouse is having lived there, and Kim has, for more than 3 years by the late 2026 sale. Neither has excluded gain on another home, so the once-every-2-years limit is no obstacle either.\n\nThe gain itself: the amount realized is $1,000,000 - $40,000 = $960,000, and the basis is $340,000 + $60,000 = $400,000, for a gain of $560,000. The $500,000 exclusion leaves $60,000, a long-term capital gain. See [Sale of a Principal Residence (§121)](/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121).",
+      "text": "A single seller excludes up to $250,000 after owning and using the home as a principal residence for 2 of the 5 years before the sale. On a joint return, up to $500,000 is available, and the tests divide:\n\n| Test | Who must meet it | Chris and Kim |\n|---|---|---|\n| Ownership, 2 of the 5 years | Either spouse | Chris, owner since 2019 |\n| Use, 2 of the 5 years | Both spouses | Chris since 2019; Kim since early 2023 |\n\nSo title in one spouse's name does not halve the exclusion. Kim only needs to have lived there, and Kim has. Neither has recently excluded gain on another home.\n\nSee [Sale of a Principal Residence (§121)](/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121).",
       "followups": [
         "Do the 2 years of use need to be consecutive?",
         "How does the partial exclusion work on a joint return?",
         "Is the $60,000 taxed at the 0/15/20% rates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00312.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00312.mcq-explain-choices": 1,
-    "MCQ-REG-00312.mcq-concept": 1,
+    "MCQ-REG-00312.mcq-concept": 2,
     "MCQ-REG-00312.mcq-steps": 1
   }
 }

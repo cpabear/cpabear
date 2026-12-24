@@ -3,32 +3,32 @@
   "hash": "bd250a72b9a0",
   "answers": [
     {
-      "id": "MCQ-ISC-00893.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00893.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is ProductName. A candidate key is any field, or minimal set of fields, that could identify each record: it must be unique and never NULL as a matter of rule, not by chance.\n\n**ListPrice.** The current prices happen to differ, but nothing stops Bear from pricing two products the same tomorrow. A key comes from a business rule, not from what today's rows happen to show, so ListPrice cannot be a key.\n\n**ProductName.** This is the answer. Every product has a name, and Bear's policy requires every name to differ, so ProductName alone could identify each product. Because ProductID was chosen as the primary key, ProductName is an alternate key, and it should be declared `UNIQUE` and `NOT NULL` so the database keeps it that way.\n\n**ProductID and ProductName together.** The pair is unique, but only because ProductID already is. A candidate key must be minimal, holding no field it does not need, and dropping ProductName leaves a key that still works.\n\n**ProductName and ListPrice together.** The same problem: the pair is unique only because ProductName is, so ListPrice adds nothing and the pair is not minimal.\n\n| Choice | Unique by rule? | Minimal? |\n|---|---|---|\n| ListPrice | No | Yes |\n| ProductName | Yes | Yes |\n| ProductID and ProductName | Yes | No |\n| ProductName and ListPrice | Yes | No |",
+      "text": "The answer is ProductName. A candidate key must be unique and never NULL by rule, not by chance, and have no field it does not need.\n\n**ListPrice.** Today's prices differ only by chance. Nothing stops two products from having the same price tomorrow.\n\n**ProductName.** This is the answer. Every product has a name, and policy requires each name to differ. It is an alternate key, so declare it `UNIQUE` and `NOT NULL`.\n\n**ProductID and ProductName together.** The pair is unique only because ProductID is, so it is not minimal.\n\n**ProductName and ListPrice together.** ProductName already identifies the product, so ListPrice adds nothing.",
       "followups": [
         "How does an alternate key differ from a candidate key?",
         "Why must an alternate key be declared UNIQUE?",
         "Could ProductName have been the primary key instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00893.mcq-concept.v1",
+      "id": "MCQ-ISC-00893.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests candidate keys, and how they differ from fields that merely look unique.\n\nA primary key is the field, or set of fields, whose value identifies exactly one record. When more than one field could do that job, each is a candidate key. To qualify, a field must be unique and never NULL as a matter of rule, and a set of fields must be minimal, with no field it does not need. The designer picks one candidate as the primary key. The others are alternate keys, declared `UNIQUE` so the database keeps them unique too.\n\nTwo traps follow from the definition. A field that happens to be unique in today's rows is not a key unless a rule keeps it unique. And adding a field to a key that already works produces a set that is unique but not minimal, so it is not a candidate key.\n\nApplied to Bear's Products table: ProductID is the primary key. ProductName is required and must differ by policy, so it is a second candidate key and, not being chosen, an alternate key. ListPrice is unique only by coincidence, and the two pairs are unique only because one of their fields already is.\n\nSee [Primary and Candidate Keys](/isc/data-management/relational-databases#primary-and-candidate-keys).",
+      "text": "A **candidate key** is a field, or minimal set of fields, that could identify each record: unique and never NULL by rule. One is chosen as the primary key, and the rest are alternate keys.\n\nTwo traps follow. A field that happens to be unique today is not a key without a rule. And adding a field to a working key makes a set that is unique but not minimal. ProductName has a rule behind it, so it qualifies. See [Primary and Candidate Keys](/isc/data-management/relational-databases#primary-and-candidate-keys).",
       "followups": [
         "Why can a primary key never be NULL?",
         "Should a vendor's TIN be an alternate key?",
         "When is a composite key the right choice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00893.mcq-explain-choices": 1,
-    "MCQ-ISC-00893.mcq-concept": 1
+    "MCQ-ISC-00893.mcq-explain-choices": 2,
+    "MCQ-ISC-00893.mcq-concept": 2
   }
 }

@@ -3,16 +3,16 @@
   "hash": "bf19eb0c0357",
   "answers": [
     {
-      "id": "MCQ-BAR-01812.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01812.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $100,000; $3,000,000. Each kind of fund reports the pension liability its measurement focus allows: matured amounts in a governmental fund, the full share of the net pension liability in a proprietary fund.\n\n**$0; $0.** This reports the pension liability only in the government-wide statements. Two things are missing. The general fund's $100,000 of contributions due and unpaid has matured, so it is a fund liability. And a proprietary fund that participates in the plan reports its share of the net pension liability in its own statement of net position.\n\n**$0; $3,000,000.** This gets the water utility right but leaves out the general fund's $100,000. Contributions that were due on December 15 and are still unpaid at December 31 have matured and will be paid with current financial resources, so the fund reports them.\n\n**$100,000; $3,000,000.** This is the answer. The general fund reports the matured contributions. The water utility reports 15% of the $20,000,000 net pension liability ($90,000,000 - $70,000,000).\n\n**$17,000,000; $3,000,000.** This puts governmental activities' 85% share of the net pension liability in the general fund. A governmental fund reports only the portion that has matured. The $17,000,000 appears only in the government-wide statement of net position, under governmental activities.\n\nThe water utility's $3,000,000 appears twice: in its own statement of net position and in business-type activities government-wide.",
+      "text": "The answer is $100,000; $3,000,000. A governmental fund reports only matured amounts. A proprietary fund reports its share of the net pension liability.\n\n**$0; $0.** This misses both: the general fund's matured $100,000 and the utility's share.\n\n**$0; $3,000,000.** This leaves out the general fund's $100,000. Contributions due December 15 and unpaid have matured.\n\n**$100,000; $3,000,000.** This is the answer. The utility's share is 15% of $90,000,000 - $70,000,000 = $20,000,000.\n\n**$17,000,000; $3,000,000.** This puts the governmental 85% share in the general fund. It appears only government-wide.",
       "followups": [
         "How are pension expenditures measured in the general fund?",
         "What would a cost-sharing employer report instead?",
         "What if plan assets exceeded the total pension liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01812.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01812.mcq-explain-choices": 1,
+    "MCQ-BAR-01812.mcq-explain-choices": 2,
     "MCQ-BAR-01812.mcq-concept": 1,
     "MCQ-BAR-01812.mcq-steps": 1
   }

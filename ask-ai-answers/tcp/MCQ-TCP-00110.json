@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00110.mcq-concept.v1",
+      "id": "MCQ-TCP-00110.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the order in which a harvested capital loss is used, and the $3,000 limit on what reaches ordinary income.\n\nThe idea: a capital loss is not a deduction against just any income. It goes through a fixed sequence, and each stage is worth a different rate.\n\n1. **Capital gains first.** Losses net against gains, here long-term against long-term, and save the rate those gains would have paid.\n2. **Then up to $3,000 of ordinary income.** A net capital loss left after the gains are gone offsets up to $3,000 of ordinary income a year, at the ordinary rate.\n3. **Then forward.** Anything left carries forward to later years, keeping its character.\n\n| Use of Rene's $12,000 loss | Amount | Rate | Saving |\n|---|---:|---:|---:|\n| Against the long-term gain | $4,000 | 15% | $600 |\n| Against ordinary income | 3,000 | 24% | 720 |\n| Carried forward to 2027 | 5,000 | | |\n| Total | $12,000 | | $1,320 |\n\nRene replaced the fund with one that is not substantially identical, so the wash sale rule does not disallow the loss. The 2026 saving is $1,320, and $5,000 of long-term loss carries forward: $1,320; $5,000. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "text": "A capital loss is used in a fixed order:\n\n1. **Capital gains first.** The loss saves the rate those gains would have paid.\n2. **Then ordinary income.** Up to $3,000 a year of net capital loss, saving the ordinary rate.\n3. **Then forward.** The rest carries to later years and keeps its long-term or short-term character.\n\nSo Rene's loss saves 15% on the gain and 24% on $3,000 of other income. The new fund is not substantially identical, so the wash sale rule does not block the loss. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
       "followups": [
         "Does a carryforward keep its long-term character?",
         "What if Rene's ordinary rate were 32%?",
         "Would a short-term loss here save more?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00110.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00110.mcq-explain-choices": 1,
-    "MCQ-TCP-00110.mcq-concept": 1,
+    "MCQ-TCP-00110.mcq-concept": 2,
     "MCQ-TCP-00110.mcq-steps": 1
   }
 }

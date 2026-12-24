@@ -3,33 +3,33 @@
   "hash": "29e2436aaecb",
   "answers": [
     {
-      "id": "MCQ-ISC-00318.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00318.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a SOC 1® Type 2 report on the provider's controls over a period. Payroll feeds Bear's financial statements, which calls for a SOC 1® report, and relying on controls throughout the year calls for Type 2.\n\n**A SOC 1® Type 1 report on the design of the provider's controls as of a date.** The report type is right for payroll, but Type 1 covers only the design and implementation of controls as of a single date. It gives no evidence that the controls worked during the rest of the year, which is what Bear's management and its auditor need to rely on them.\n\n**A SOC 1® Type 2 report on the provider's controls over a period.** This is the answer. A SOC 1® report covers controls relevant to user entities' financial reporting, and payroll expense and payroll liabilities are in Bear's financial statements. A Type 2 report adds the service auditor's tests of operating effectiveness over a period, which is the evidence reliance throughout the year requires.\n\n**A SOC 2® Type 2 report on the provider's security and availability controls.** Type 2 is the right depth, but SOC 2® reports address the Trust Services categories, such as security and availability, not controls relevant to financial reporting. They would say whether the provider's systems are secure and available, not whether pay is calculated and recorded correctly.\n\n**A SOC 3® report on the provider's controls, for general distribution.** A SOC 3® report is a general-use summary of a SOC 2® examination. It covers the Trust Services categories, not financial reporting, and it gives no detailed tests of controls for a user auditor to rely on.\n\nOutsourcing moves the work, not the responsibility. Bear must also perform the complementary user entity controls the report assumes, such as approving the pay changes it sends to the provider and reviewing each payroll register.",
+      "text": "The answer is a SOC 1® Type 2 report on the provider's controls over a period. Payroll feeds Bear's financial statements (SOC 1®), and relying on controls all year takes Type 2.\n\n**A SOC 1® Type 1 report on the design of the provider's controls as of a date.** Right subject, but Type 1 covers design and implementation on one date, not operation through the year.\n\n**A SOC 1® Type 2 report on the provider's controls over a period.** This is the answer. It covers controls relevant to financial reporting and adds tests of operating effectiveness over a period.\n\n**A SOC 2® Type 2 report on the provider's security and availability controls.** This addresses Trust Services categories, not whether pay is calculated and recorded correctly.\n\n**A SOC 3® report on the provider's controls, for general distribution.** This is a general-use summary of a SOC 2® examination, with no detailed tests for an auditor to use.",
       "followups": [
         "What complementary user entity controls would Bear perform?",
         "Which responsibilities stay with Bear after outsourcing payroll?",
         "Would Bear also want a SOC 2® report from the provider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00318.mcq-concept.v1",
+      "id": "MCQ-ISC-00318.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which assurance report a company needs when it outsources a process that feeds its financial statements.\n\nThe idea: outsourcing hands the work to a service organization, but the company keeps responsibility for the process. Bear cannot test the provider's controls itself, so it relies on a report from the provider's service auditor. Two choices decide which report: what the controls are about, and whether they were tested at a point in time or over a period.\n\n| Report | Subject | Depth |\n|---|---|---|\n| SOC 1® Type 1 | Controls relevant to user entities' financial reporting | Design and implementation as of a date |\n| SOC 1® Type 2 | Controls relevant to user entities' financial reporting | Adds tests of operating effectiveness over a period |\n| SOC 2® | Trust Services categories, such as security and availability | Type 1 or Type 2 |\n| SOC 3® | General-use summary of a SOC 2® examination | No detailed tests |\n\nThe rule from the chapter's table of changes and their controls: an outsourced process needs due diligence and service levels, a SOC 1® Type 2 report, and the complementary user entity controls that report assumes.\n\nApplied to Bear Co., payroll creates payroll expense and payroll tax liabilities, so the controls are relevant to financial reporting: SOC 1®. Management and the external auditor want to rely on them throughout the year, so they need evidence the controls operated over a period: Type 2. Bear must also perform the user entity controls the report assumes, such as approving the pay changes it sends and reviewing each payroll register, and monitor the provider's service levels. See [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
+      "text": "Outsourcing hands over the work but not the responsibility. Bear cannot test the provider's controls itself, so it relies on the provider's service auditor. Pick the report by subject and time span:\n\n| Report | Subject | Depth |\n|---|---|---|\n| SOC 1® Type 1 | Controls relevant to user entities' financial reporting | Design and implementation as of a date |\n| SOC 1® Type 2 | Controls relevant to user entities' financial reporting | Adds tests of operating effectiveness over a period |\n| SOC 2® | Trust Services categories, such as security and availability | Type 1 or Type 2 |\n| SOC 3® | General-use summary of a SOC 2® examination | No detailed tests |\n\nPayroll creates expense and tax liabilities, and Bear needs reliance all year, so it needs SOC 1® Type 2. Bear must also perform the complementary user entity controls the report assumes, such as approving pay changes and reviewing each register.\n\nSee [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
       "followups": [
         "Who issues the opinion in a SOC 1® report?",
         "What due diligence should Bear do before outsourcing?",
         "Why does a Type 1 report not support reliance all year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00318.mcq-explain-choices": 1,
-    "MCQ-ISC-00318.mcq-concept": 1,
+    "MCQ-ISC-00318.mcq-explain-choices": 2,
+    "MCQ-ISC-00318.mcq-concept": 2,
     "MCQ-ISC-00318.mcq-remember": 1
   }
 }

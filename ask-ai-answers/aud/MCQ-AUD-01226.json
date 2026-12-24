@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01226.mcq-concept.v1",
+      "id": "MCQ-AUD-01226.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which single audit reports express an opinion. A single audit produces four auditor's reports, and only two of them carry opinions.\n\n| Report | Opinion? |\n|---|---|\n| Opinion on the financial statements, with an in-relation-to opinion on the SEFA | Yes |\n| GAGAS report on internal control over financial reporting and on compliance | No: scope of testing and findings |\n| Report on compliance for each major program | Yes: one for each major program |\n| Report on internal control over compliance (usually combined with the major program report) | No: scope of testing and any significant deficiencies or material weaknesses |\n\nThe schedule of findings and questioned costs is not an opinion either. It summarizes the auditor's results and presents the findings.\n\nThe pattern to learn: opinions go on the financial statements, the SEFA, and compliance with each major program. The reports on internal control, whether over financial reporting or over compliance, describe the scope of testing and the findings without an opinion. That holds even though the Uniform Guidance requires the auditor to test internal control over compliance for each major program.\n\nBear County's significant deficiency in internal control over compliance therefore appears in the report on internal control over compliance and in the schedule of findings, with no opinion on control. The report that expresses an opinion is the report on compliance for each major program. See [The Auditor's Reports](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditors-reports).",
+      "text": "A single audit produces four auditor's reports, and only two carry opinions.\n\n| Report | Opinion? |\n|---|---|\n| Financial statements, with an in-relation-to opinion on the SEFA | Yes |\n| GAGAS report on internal control over financial reporting and compliance | No: scope of testing and findings |\n| Compliance for each major program | Yes, one for each major program |\n| Internal control over compliance (usually combined with the major program report) | No: scope of testing and any significant deficiencies or material weaknesses |\n\nThe schedule of findings and questioned costs gives no opinion either. Opinions go on the financial statements, the SEFA, and program compliance, never on internal control, even though the auditor must test controls over compliance. So Bear County's significant deficiency appears without an opinion on control. See [The Auditor's Reports](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditors-reports).",
       "followups": [
         "What opinions can a major program receive?",
         "Is the GAGAS report issued even without a single audit?",
         "What goes in the summary of the auditor's results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01226.mcq-explain-choices": 1,
-    "MCQ-AUD-01226.mcq-concept": 1,
+    "MCQ-AUD-01226.mcq-concept": 2,
     "MCQ-AUD-01226.mcq-remember": 1
   }
 }

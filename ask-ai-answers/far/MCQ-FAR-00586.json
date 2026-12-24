@@ -3,33 +3,33 @@
   "hash": "ff010a29c176",
   "answers": [
     {
-      "id": "MCQ-FAR-00586.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00586.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Record a $50,000 liability and income tax expense in Year 2.\" The court ruling is new information, and a change in judgment about a tax position is recorded in the period the information arrives.\n\n**Restate Year 1 to record a $50,000 liability for unrecognized tax benefits.** Restatement corrects errors, and the Year 1 statements had none. A tax position is measured on the information available at the balance sheet date, and at December 31, Year 1, the deduction was highly likely to be sustained. Recognizing the full benefit was right on that information. The ruling came later, in September, Year 2.\n\n**Charge $50,000 to retained earnings at January 1, Year 2.** A cumulative-effect adjustment to retained earnings goes with a change in accounting principle. A change in judgment about a tax position is not a change in principle, so it goes through Year 2 income tax expense.\n\n**Disclose the ruling and record a liability only when a tax is assessed.** A liability for unrecognized tax benefits does not wait for an assessment. Once the position no longer meets the more-likely-than-not threshold, Kodiak derecognizes the benefit, whether or not the tax authority has acted.\n\n**Record a $50,000 liability and income tax expense in Year 2.** This is the answer. A benefit recognized earlier is derecognized in the first period in which the position no longer meets the threshold. The ruling arrived in Year 2, so Kodiak records the liability and the expense in Year 2, along with any interest and penalties that now apply:\n\n```journal\nSeptember, Year 2\nDr. Income tax expense[x] 50,000\nCr. Liability for unrecognized tax benefits[l] 50,000\n```\n\nThe March, Year 2, issue date is there to distract. New information after the balance sheet date is recorded in the period it arrives, so a ruling in February, Year 2, before the Year 1 statements were issued, would also have been recorded in Year 2.",
+      "text": "The answer is \"Record a $50,000 liability and income tax expense in Year 2.\" New information changes the judgment, and the change is recorded when the information arrives.\n\n**Restate Year 1 to record a $50,000 liability for unrecognized tax benefits.** Restatement corrects errors. Year 1 was right on what was known at December 31, Year 1.\n\n**Charge $50,000 to retained earnings at January 1, Year 2.** That is for a change in accounting principle. This is a change in judgment, so it goes through Year 2 tax expense.\n\n**Disclose the ruling and record a liability only when a tax is assessed.** The liability does not wait for an assessment. Once the position fails the more-likely-than-not test, the benefit is removed.\n\n**Record a $50,000 liability and income tax expense in Year 2.** This is the answer. The benefit is derecognized in the first period the position no longer meets the threshold, with any interest and penalties that apply.",
       "followups": [
         "How would interest and penalties on the liability be recorded?",
         "What if a later ruling favored Kodiak again?",
         "What if Kodiak now judged the position 55% likely to succeed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00586.mcq-concept.v2",
+      "id": "MCQ-FAR-00586.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests derecognition of an uncertain tax position and the timing of the change.\n\nA tax position is not judged once and left alone. At every reporting date, the company asks again whether the position is more likely than not to be sustained on examination. The rules run both ways:\n\n- A position that did not meet the threshold is **recognized** in the first period in which it meets the threshold because of new information, is effectively settled, or reaches the end of its statute of limitations.\n- A benefit recognized earlier is **derecognized** in the first period the position no longer meets the threshold, and a recognized benefit is remeasured when new information changes the possible outcomes or their probabilities.\n\nEach change is recorded in the period it occurs, through income tax expense, with any related interest and penalties. Earlier statements are not restated, because a tax position is measured on the information available at the balance sheet date, and they used it. New information that arrives after year-end is recorded in the period it arrives, even if it comes before the prior year's statements are issued.\n\nKodiak's Year 1 judgment was sound at December 31, Year 1. The September, Year 2, ruling against another taxpayer with the same deduction is new information that drops the position below the threshold. So in Year 2, Kodiak records a $50,000 liability for unrecognized tax benefits and $50,000 of income tax expense. Nothing goes to Year 1 or to opening retained earnings. See [Later Changes in Uncertain Tax Positions](/far/special-topics-and-transactions/accounting-for-income-taxes#later-changes-in-uncertain-tax-positions).",
+      "text": "A company rechecks each tax position at every reporting date.\n\n- If a position newly meets the threshold, is effectively settled, or outlives the statute of limitations, the benefit is **recognized**.\n- If a recognized position no longer meets the threshold, the benefit is **derecognized**. New information can also change its measurement.\n\nThe change goes through income tax expense in the period it happens. Earlier statements are not restated. This holds even if the news arrives after year-end but before last year's statements are issued.\n\nHere the September ruling makes it a Year 2 liability and expense. See [Later Changes in Uncertain Tax Positions](/far/special-topics-and-transactions/accounting-for-income-taxes#later-changes-in-uncertain-tax-positions).",
       "followups": [
         "How does this differ from correcting an error?",
         "What triggers recognition of a benefit not recognized before?",
         "Does the measurement step apply when a position is derecognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00586.mcq-explain-choices": 2,
-    "MCQ-FAR-00586.mcq-concept": 2,
+    "MCQ-FAR-00586.mcq-explain-choices": 3,
+    "MCQ-FAR-00586.mcq-concept": 3,
     "MCQ-FAR-00586.mcq-remember": 2
   }
 }

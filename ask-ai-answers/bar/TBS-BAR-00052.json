@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00052",
+  "hash": "a8949eaa330a",
+  "answers": [
+    {
+      "id": "TBS-BAR-00052.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Operating budgets chain together from the sales forecast, and performance is judged against a budget for the volume actually achieved.\n\n- **Production.** Budgeted sales, plus desired ending finished goods, minus beginning finished goods.\n- **Purchases.** Materials needed for production, plus desired ending materials, minus beginning materials. When the cash is paid does not change the cost.\n- **Flexible budget.** Variable cost per unit times actual units, plus fixed costs. A mixed cost has only its variable part change.\n- **Variances.** Actual cost minus flexible budget cost shows spending and efficiency. The static budget variance also includes the effect of volume.\n\nHere, you budget the second quarter and then restate February for the planters actually made. See [The Master Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget).",
+      "followups": [
+        "Why is a static budget misleading for cost control?",
+        "How is a mixed cost split in a flexible budget?",
+        "Which budget comes first in the master budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00052.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Sales revenue (B2).** The Sales Forecast raises the price on June 1. April and May are (10,000 + 12,000) × $45 = $990,000, and June is 15,000 × $48 = $720,000. The quarter totals $1,710,000.\n2. **Production (B3, B4).** Ending finished goods are 20% of next month's sales. April is 10,000 + 2,400 - 2,000 = 10,400 planters. May is 12,000 + 3,000 - 2,400 = 12,600 planters, because April's ending stock opens May.\n3. **April clay (B5).** April needs 10,400 × 6 = 62,400 pounds. Ending clay is 25% of May's 75,600 pounds, or 18,900. Beginning clay is the 14,000 expected, not the policy level: 62,400 + 18,900 - 14,000 = 67,300 pounds.\n4. **May clay cost (B6).** June production is 15,000 + 2,800 - 3,000 = 14,800 planters, needing 88,800 pounds. May buys 75,600 + 22,200 - 18,900 = 78,900 pounds, costing 78,900 × $1.50 = $118,350.\n5. **Flexible utilities (second table, B2).** Only the per-planter part of this cost moves with output, so use the actual 9,200 planters: $4,000 + ($0.50 × 9,200) = $8,600.\n6. **Flexible total (B3).** Clay, labor, and variable overhead are $9 + $12 + $3 = $24 a planter. That gives 9,200 × $24 = $220,800. Add utilities of $8,600, supervision of $18,000, and depreciation of $15,000: $262,400.\n7. **Flexible budget variance (B4).** Actual cost of $266,940 exceeds the flexible budget of $262,400 by $4,540. It is unfavorable, so enter -4540.\n8. **Conclusion (third table, B2).** Choose that the 1,200 extra planters explain $29,400 of the overrun. The higher volume should have cost $262,400 - $233,000 = $29,400 more, so only $4,540 is overspending.",
+      "followups": [
+        "Why do payment terms not change May's clay cost?",
+        "Why doesn't depreciation change in the flexible budget?",
+        "How would the clay variance split into price and quantity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00052.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Sales Forecast.** Use April through June unit sales for revenue, watching the date of the price change. The unit figures also drive production, and July is needed for the June inventory behind May's clay purchases. You can skip August.\n\n**Memo on Budget Assumptions.** Take the finished goods and clay inventory policies, the March 31 quantities, and the standard costs. Check whether each March 31 figure matches its policy. The variable and fixed overhead items build the flexible budget. Decide whether the payment terms affect any amount asked for.\n\n**February Cost Report.** Use actual production of 9,200 planters and the actual total for the second table. The static budget column helps you separate the effect of volume when you judge cost control. Weigh the plant manager's comment against what that column was built on.",
+      "followups": [
+        "How do you budget production from a sales forecast?",
+        "What belongs in a flexible budget?",
+        "How do inventory policies affect material purchases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00052.tbs-concept": 1,
+    "TBS-BAR-00052.tbs-steps": 1,
+    "TBS-BAR-00052.tbs-exhibits": 1
+  }
+}

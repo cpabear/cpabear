@@ -3,33 +3,33 @@
   "hash": "27cfdfbf9791",
   "answers": [
     {
-      "id": "MCQ-AUD-00478.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00478.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is authenticity. Comparing management's copy of the schedule with the output taken straight from the tool's run log shows whether anyone changed the schedule after the tool produced it, that is, whether the data are what they claim to be.\n\n**Accuracy.** Accuracy asks whether the extracted terms match the contracts. The auditor tests it by agreeing a sample of extracted terms to the signed contracts, focusing on the fields that drive the accounting. Comparing two versions of the schedule does not look at the contracts at all, so if the tool misread a term, both versions would carry the same error.\n\n**Completeness.** Completeness asks whether every contract was processed. The auditor tests it by agreeing the number of contracts processed to the contract repository and the tool's error log. Two copies of the same output would both miss a contract the tool skipped.\n\n**Authenticity.** This is the answer. Authenticity asks whether data are genuine and unaltered. Someone could edit the schedule after the tool produces it, so the auditor obtains the output directly from the tool and compares it with what management provided. Checking that the tool was fed executed contracts rather than drafts is the other half of authenticity here.\n\n**Susceptibility to management bias.** Bias concerns how management shaped the output through the prompts it wrote, the settings it chose, and the outputs it overrode. The auditor addresses it by reading the prompts and settings and reviewing the overrides.",
+      "text": "The answer is authenticity. Comparing management's schedule with the output taken straight from the run log shows whether anyone changed it after the tool produced it.\n\n**Accuracy.** Accuracy asks whether the extracted terms match the contracts. This procedure never looks at the contracts, so a term the tool misread would be wrong in both copies. The auditor would agree sample terms to signed contracts.\n\n**Completeness.** Completeness asks whether every contract was processed. Both copies would miss a contract the tool skipped. The auditor would compare the number processed with the contract repository and check the tool's error log.\n\n**Authenticity.** This is the answer. Authenticity asks whether data are genuine and unaltered. Getting the output directly from the tool reveals any later edit. The auditor also checks that the tool read executed contracts, not drafts.\n\n**Susceptibility to management bias.** Bias is about how management shaped the output through prompts, settings, and overrides. The auditor addresses it by reviewing those.",
       "followups": [
         "How would the auditor test accuracy of the contract terms?",
         "What if the two schedules differ for one contract?",
         "Why check that the tool read signed contracts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00478.mcq-concept.v1",
+      "id": "MCQ-AUD-00478.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the four attributes of reliable data apply to an **AI-generated schedule**, and which procedure addresses which attribute.\n\nThe chapter works through a generative AI tool that reads contracts and produces a schedule of terms. Each attribute has its own risk and its own procedure:\n\n| Attribute | What could go wrong | What the auditor does |\n|---|---|---|\n| Completeness | The tool skips contracts or was never given some | Agrees the number processed to the contract repository and the tool's error log |\n| Accuracy | The tool misreads or invents a term | Agrees a sample of extracted terms to the signed contracts |\n| Authenticity | Someone edits the schedule after the tool produces it, or the tool read drafts | Obtains the output directly from the tool or its run log and compares it with management's schedule; checks the sources are executed contracts |\n| Susceptibility to management bias | Management writes the prompts, chooses settings, and decides overrides | Reads the prompts and settings; reviews overrides and their direction |\n\nCub Entertainment's auditor obtains the schedule directly from the tool's run log and compares it with the schedule management gave the audit team. That procedure sits squarely in the authenticity row: it shows whether the schedule management provided is the genuine, unaltered output of the tool. It says nothing about whether the tool read the contracts correctly (accuracy), whether it read them all (completeness), or how management steered it (bias).\n\nSo the procedure mainly addresses authenticity. See [Applying the Four Attributes to an AI-Generated Schedule](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule).",
+      "text": "Each attribute of reliable data has its own risk and test in an AI-generated schedule:\n\n- **Completeness:** were any contracts skipped?\n- **Accuracy:** do the extracted terms match the contracts?\n- **Authenticity:** is the schedule the tool's unaltered output?\n- **Management bias:** did prompts, settings, or overrides shape it?\n\nComparing the run log output with management's schedule tests authenticity. It does not show the tool read the contracts correctly or read all of them.\n\nSee [Applying the Four Attributes to an AI-Generated Schedule](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule).",
       "followups": [
         "What is a \"hallucination\" in an AI-generated schedule?",
         "How do controls over the tool reduce direct testing?",
         "Which procedure addresses completeness for AI output?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00478.mcq-explain-choices": 1,
-    "MCQ-AUD-00478.mcq-concept": 1,
+    "MCQ-AUD-00478.mcq-explain-choices": 2,
+    "MCQ-AUD-00478.mcq-concept": 2,
     "MCQ-AUD-00478.mcq-remember": 1
   }
 }

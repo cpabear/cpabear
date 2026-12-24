@@ -3,33 +3,33 @@
   "hash": "20f2a43d0001",
   "answers": [
     {
-      "id": "MCQ-AUD-01056.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01056.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a written statement that their effects are immaterial, with a summary attached. The auditor requests a written representation from management, and from those charged with governance when appropriate, about whether they believe the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, to the financial statements as a whole, with a summary of the items included in or attached to it.\n\n**A written commitment to correct the four misstatements in the next year.** No commitment to future corrections is required. The representation is about management's belief that the effects of the uncorrected misstatements are immaterial now.\n\n**A written representation that its controls prevented any material misstatement.** The representation about uncorrected misstatements concerns their effects on the financial statements, not whether controls worked. And the four misstatements the auditor found show that some controls did not prevent errors.\n\n**An oral confirmation that management considers the four misstatements immaterial.** Management's view must be in its written representations, with the summary of uncorrected misstatements included or attached. An oral confirmation does not meet the requirement.\n\n**A written statement that their effects are immaterial, with a summary attached.** This is the answer. It puts management's own view on record, in writing, next to the list of the items it chose not to correct. The representation does not replace the auditor's own evaluation: the auditor has already concluded the four are immaterial, and it reaches that conclusion independently.",
+      "text": "The answer is a written statement that their effects are immaterial, with a summary attached. The auditor asks management, and those charged with governance when appropriate, whether they believe the uncorrected misstatements are immaterial, individually and in aggregate.\n\n**A written commitment to correct the four misstatements in the next year.** No commitment about later years is asked for; the representation concerns whether the effects are immaterial now.\n\n**A written representation that its controls prevented any material misstatement.** The representation is about effects on the statements, not controls. The misstatements found show some controls failed.\n\n**An oral confirmation that management considers the four misstatements immaterial.** Management's view must be written, in its representations, with the summary attached; an oral statement does not count.\n\n**A written statement that their effects are immaterial, with a summary attached.** This is the answer. It records management's view next to the items it chose not to correct. The auditor still evaluates them independently.",
       "followups": [
         "Who else may need to sign this representation?",
         "Must management be asked to correct immaterial misstatements too?",
         "Does the representation replace the auditor's own evaluation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01056.mcq-concept.v1",
+      "id": "MCQ-AUD-01056.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the written representation that goes with uncorrected misstatements.\n\nWhen management declines to correct misstatements, the auditor wants management's view on record. So it requests a written representation from management, and from those charged with governance when appropriate, about whether they believe the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, to the financial statements as a whole. A summary of the items is included in or attached to the representation.\n\nThree features of the requirement match the choices:\n\n| Feature | What the rule says |\n|---|---|\n| Form | Written, as part of management's written representations |\n| Content | Management's belief that the effects of the uncorrected misstatements are immaterial, individually and in the aggregate |\n| Attachment | A summary of the uncorrected misstatements, included or attached |\n\nWhat the representation is not: it is not a promise to correct the items later, not a statement about whether controls worked, and not a substitute for the auditor's evaluation. The auditor still evaluates the uncorrected misstatements itself.\n\nAt Grizzly, the auditor has judged the four declined misstatements immaterial. It asks management for a written statement that management also believes their effects are immaterial, with the summary attached, the same way the chapter's Honey Entertainment summary is attached to management's representations. See [Example: Summary of Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#example-summary-of-uncorrected-misstatements).",
+      "text": "When management declines corrections, the auditor wants its view on record. So it requests a written representation from management, and from those charged with governance when appropriate:\n\n| Feature | What the rule says |\n|---|---|\n| Form | Written, as part of management's written representations |\n| Content | Management's belief that the effects of the uncorrected misstatements are immaterial, individually and in the aggregate |\n| Attachment | A summary of the uncorrected misstatements, included or attached |\n\nIt is not a promise to correct later or a statement about controls, and it does not replace the auditor's evaluation. See [Example: Summary of Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#example-summary-of-uncorrected-misstatements).",
       "followups": [
         "What does the summary of uncorrected misstatements show?",
         "When are those charged with governance asked to sign too?",
         "Is the summary also shared with those charged with governance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01056.mcq-explain-choices": 1,
-    "MCQ-AUD-01056.mcq-concept": 1,
+    "MCQ-AUD-01056.mcq-explain-choices": 2,
+    "MCQ-AUD-01056.mcq-concept": 2,
     "MCQ-AUD-01056.mcq-remember": 1
   }
 }

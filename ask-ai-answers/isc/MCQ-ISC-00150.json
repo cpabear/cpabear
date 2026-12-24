@@ -3,33 +3,33 @@
   "hash": "6907158a4f21",
   "answers": [
     {
-      "id": "MCQ-ISC-00150.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00150.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as an alternate key, with `UNIQUE` and `NOT NULL`. SKU could identify each product on its own, which makes it a candidate key. Because ProductID was chosen as the primary key, SKU is an alternate key, and an alternate key has to be declared for the database to keep it unique too.\n\n**As an alternate key, with `UNIQUE` and `NOT NULL`.** This is the answer. `UNIQUE` keeps two products from sharing a SKU, which is one of Bear's rules. `NOT NULL` makes every product have one, which is the other. The primary key is kept unique and non-null automatically, but an alternate key gets those protections only if the schema declares them.\n\n**As a foreign key that refers to Products.ProductID.** A foreign key holds the primary key of a record in another table, to link the two. SKU does not point to another record; it identifies the product itself.\n\n**As part of a composite primary key with ProductID.** ProductID is already unique by itself, so the pair (ProductID, SKU) is unique even when two products share a SKU. Adding a field to a key that already works makes the database enforce nothing new.\n\n**As an ordinary field with no key constraint at all.** Without a constraint, the database would accept two products with the same SKU, or a product with none. Only the primary key is kept unique automatically.\n\nThe risk the constraints prevent is practical: without them, a clerk could set up one item twice under the same SKU and split its sales and inventory history between two records.",
+      "text": "The answer is as an alternate key, with `UNIQUE` and `NOT NULL`. SKU could identify each product by itself, but ProductID was chosen as the primary key. An alternate key stays unique only if the schema says so.\n\n**As an alternate key, with `UNIQUE` and `NOT NULL`.** This is the answer. `UNIQUE` stops two products from sharing a SKU. `NOT NULL` makes every product have one.\n\n**As a foreign key that refers to Products.ProductID.** A foreign key holds another record's primary key to link two tables. SKU points to no other record; it identifies the product itself.\n\n**As part of a composite primary key with ProductID.** ProductID is already unique, so the pair is unique even when two products share a SKU. The duplicate SKU would be accepted.\n\n**As an ordinary field with no key constraint at all.** The database would then accept two products with the same SKU, or a product with none.",
       "followups": [
         "Can a table have more than one UNIQUE constraint?",
         "Why not make SKU the primary key instead?",
         "Would UNIQUE alone allow a product with no SKU?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00150.mcq-concept.v1",
+      "id": "MCQ-ISC-00150.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the family of keys: primary, candidate, and alternate.\n\nThe idea: a table may have more than one field that could pick out each record on its own. Each of these is a candidate key, any field or minimal set of fields that could be the primary key. The designer picks one candidate as the primary key, and the others become alternate keys.\n\nThe rule that matters for control: the database enforces the primary key automatically, but it knows nothing about an alternate key unless the schema says so. The chapter's rule is that alternate keys should be declared `UNIQUE` so the database keeps them unique too, and a business rule that every record must have one adds `NOT NULL`.\n\n| Key | In Bear Co.'s Products table | How it is enforced |\n|---|---|---|\n| Primary key | ProductID, assigned by the system | `PRIMARY KEY`: unique and never NULL |\n| Alternate key | SKU, assigned by purchasing | `UNIQUE` and `NOT NULL`, declared |\n\nApplied here, SKU passes the candidate key test: every product must have one, and no two may share one. ProductID was chosen as the primary key, so SKU is an alternate key, and each of Bear's rules becomes a constraint: `UNIQUE` for \"no two products may share one\" and `NOT NULL` for \"every product must have one.\" That is why SKU should be declared as an alternate key, with `UNIQUE` and `NOT NULL`. See [Primary and Candidate Keys](/isc/data-management/relational-databases#primary-and-candidate-keys).",
+      "text": "A table may have several fields that could each identify a record. Each is a **candidate key**. The one chosen is the primary key, and the others are **alternate keys**.\n\nThe database enforces the primary key automatically: unique and never NULL. It knows nothing about an alternate key unless you declare it. Declare it `UNIQUE`, and add `NOT NULL` if every record must have a value.\n\nBear's SKU must exist for every product and never repeat, so it is a candidate key. ProductID is primary, so SKU is an alternate key with both constraints. See [Primary and Candidate Keys](/isc/data-management/relational-databases#primary-and-candidate-keys).",
       "followups": [
         "Is ProductName also a candidate key in Products?",
         "Is SKU a natural key or a surrogate key?",
         "What does \"minimal\" mean in the candidate key definition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00150.mcq-explain-choices": 1,
-    "MCQ-ISC-00150.mcq-concept": 1,
+    "MCQ-ISC-00150.mcq-explain-choices": 2,
+    "MCQ-ISC-00150.mcq-concept": 2,
     "MCQ-ISC-00150.mcq-remember": 1
   }
 }

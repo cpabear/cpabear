@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00644.mcq-concept.v1",
+      "id": "MCQ-AUD-00644.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an auditor turns PPS sample results into an upper misstatement limit. The projected misstatement is the best estimate of misstatement in the population, but a sample can miss, so the auditor adds an allowance for sampling risk. The result is the upper limit on misstatement at the chosen confidence level, which the auditor compares with tolerable misstatement.\n\nUpper misstatement limit = Projected misstatement + Basic precision + Incremental allowance\n\n- **Projected misstatement.** For an item smaller than the interval, its tainting times the interval; for an item at least as large, the misstatement as found.\n- **Basic precision.** The allowance needed even with no misstatements: the zero-misstatement reliability factor times the interval.\n- **Incremental allowance.** For each projected misstatement in an item smaller than the interval, ranked from largest to smallest, the projection times the increase in the reliability factor for one more misstatement, minus 1.\n\nFor Kodiak Corp., the $15,000 balance is smaller than the $60,000 interval, so its 20% tainting projects to $12,000. Basic precision is 3.00 × $60,000 = $180,000, and the incremental allowance is $12,000 × (4.75 - 3.00 - 1) = $9,000. The limit is $201,000, above the $180,000 tolerable misstatement, so the auditor cannot conclude at 95% confidence that receivables are fairly stated.\n\nNotice that basic precision alone used up all of tolerable misstatement, so any misstatement at all would have pushed the limit over. Had the auditor expected some misstatement during planning, the sample would have been larger and left room for it.",
+      "text": "A sample can miss misstatement, so the auditor adds an allowance for sampling risk to the best estimate:\n\nUpper misstatement limit = Projected misstatement + Basic precision + Incremental allowance\n\n- **Projected misstatement:** tainting × interval for items smaller than the interval; the amount found for larger items.\n- **Basic precision:** the zero-misstatement reliability factor × interval.\n- **Incremental allowance:** for each projected misstatement in an item smaller than the interval, ranked largest first, projection × (the increase in the reliability factor - 1).\n\nAt Kodiak, basic precision alone uses up tolerable misstatement, so any error pushes the limit over it. The auditor then cannot conclude the receivables are fairly stated.",
       "followups": [
         "What multiplier applies to a second misstatement at 95%?",
         "Can the balance be accepted if the limit equals tolerable misstatement?",
         "How would a larger planned sample have changed this result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00644.mcq-steps.v1",
+      "id": "MCQ-AUD-00644.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compare the item with the interval.** $15,000 is less than $60,000, so the misstatement is projected.\n2. **Compute the tainting.** $15,000 - $12,000 = $3,000; $3,000 ÷ $15,000 = 20%.\n3. **Project it.** 20% × $60,000 = $12,000.\n4. **Compute basic precision.** 3.00 × $60,000 = $180,000.\n5. **Find the incremental multiplier.** 4.75 - 3.00 - 1 = 0.75.\n6. **Compute the incremental allowance.** $12,000 × 0.75 = $9,000.\n7. **Add the three parts.** $12,000 + $180,000 + $9,000 = $201,000.\n\nThe upper misstatement limit is $201,000, which exceeds the $180,000 tolerable misstatement.\n\nOn the exam, a quick check: when the interval equals tolerable misstatement divided by the reliability factor, as $180,000 ÷ 3.00 = $60,000 does here, basic precision equals tolerable misstatement, and any misstatement found pushes the limit over.",
+      "text": "1. **Compare the item with the interval.** $15,000 is below $60,000, so its error is projected.\n2. **Compute the tainting.** $15,000 - $12,000 = $3,000, and $3,000 ÷ $15,000 = 20%.\n3. **Project it.** 20% × $60,000 = $12,000.\n4. **Compute basic precision.** 3.00 × $60,000 = $180,000.\n5. **Compute the incremental allowance.** $12,000 × (4.75 - 3.00 - 1) = $9,000.\n6. **Add the parts.** $12,000 + $180,000 + $9,000 = **$201,000**.\n\nThis exceeds the $180,000 tolerable misstatement.",
       "followups": [
         "How are several misstatements ranked for the incremental allowance?",
         "What if the balance were recorded at $75,000?",
         "Would 90% confidence change basic precision here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00644.mcq-explain-choices": 1,
-    "MCQ-AUD-00644.mcq-concept": 1,
-    "MCQ-AUD-00644.mcq-steps": 1
+    "MCQ-AUD-00644.mcq-concept": 2,
+    "MCQ-AUD-00644.mcq-steps": 2
   }
 }

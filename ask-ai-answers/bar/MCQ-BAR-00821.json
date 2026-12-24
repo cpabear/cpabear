@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00821.mcq-concept.v1",
+      "id": "MCQ-BAR-00821.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which note disclosures belong to a defined benefit plan.\n\nThe idea: the notes explain the plan to participants and regulators. Most disclosures apply to both kinds of plan, and each kind adds disclosures that fit what it promises. A defined benefit plan promises a benefit, so it adds disclosures about the obligation and how it is funded. A defined contribution plan promises an account, so it adds disclosures about how the accounts work.\n\n| Disclosure | Defined benefit | Defined contribution |\n|---|---|---|\n| Plan description, accounting policies, investments, tax status, related parties, risks and uncertainties | Yes | Yes |\n| Accumulated plan benefits and the factors that changed them, if not presented as statements | Yes | No |\n| Significant actuarial assumptions and changes in them | Yes | No |\n| Funding policy and changes in it | Yes | No |\n| Priority order of claims on termination, and PBGC-guaranteed benefits | Yes | No |\n| Allocation of employer contributions, investment direction, forfeitures | No | Yes |\n\nTwo disclosures that older materials list are no longer required of either kind: individual investments of 5% or more of net assets, and net appreciation by type of investment. ASU 2015-12 removed both. The sponsor's pension cost and funded status belong in the sponsor's own statements.\n\nSo for the Grizzly Inc. Pension Plan, the required disclosure among the choices is the priority order of participants' claims if the plan terminates. See [Note Disclosures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#note-disclosures).",
+      "text": "Each plan type adds notes that fit what it promises.\n\n- **Both:** plan description, accounting policies, investments, tax status, related parties, and risks.\n- **Defined benefit:** accumulated plan benefits (if not in statements), actuarial assumptions, funding policy, priority of claims on termination, and PBGC guarantees.\n- **Defined contribution:** how contributions are allocated, investment direction, and forfeitures.\n\nASU 2015-12 removed the 5% investment list and appreciation by investment type. The sponsor's cost and funded status are not plan disclosures.\n\nSee [Note Disclosures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#note-disclosures).",
       "followups": [
         "Why does only a defined benefit plan disclose actuarial assumptions?",
         "When must a plan disclose its federal income tax status?",
         "What risks and uncertainties must a plan disclose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00821.mcq-explain-choices": 1,
-    "MCQ-BAR-00821.mcq-concept": 1,
+    "MCQ-BAR-00821.mcq-concept": 2,
     "MCQ-BAR-00821.mcq-remember": 1
   }
 }

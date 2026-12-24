@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00007.mcq-steps.v1",
+      "id": "MCQ-FAR-00007.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick out the liabilities.** Bonds payable, $1,000,000, and the mortgage note payable, $400,000. The sinking fund and the factory are assets.\n2. **Check each liability for a right of setoff.** Setoff needs two parties that owe each other. The bondholders do not owe Grizzly anything, and neither does the mortgage lender. So nothing is netted: not the sinking fund against the bonds, and not the factory against the mortgage.\n3. **Classify them.** The bonds are due in Year 9 and the mortgage in Year 7, both more than a year after December 31, Year 2, so both are noncurrent.\n4. **Add them.** $1,000,000 + $400,000 = $1,400,000.\n\nOn the exam, words like \"to repay\" or \"secured by\" signal a related asset. Related is not enough: without debts the two parties owe each other, both sides are reported gross.",
+      "text": "1. **Pick out the liabilities.** Bonds, $1,000,000, and the mortgage note, $400,000.\n2. **Check for setoff.** Neither lender owes Grizzly anything, so net nothing.\n3. **Classify them.** Due in Year 9 and Year 7, so both are noncurrent.\n4. **Add them.** $1,000,000 + $400,000 = **$1,400,000**.",
       "followups": [
         "What if part of the mortgage were due next year?",
         "Where would the sinking fund be reported?",
         "How would netting mislead a reader of the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00007.mcq-explain-choices": 1,
     "MCQ-FAR-00007.mcq-concept": 1,
-    "MCQ-FAR-00007.mcq-steps": 1
+    "MCQ-FAR-00007.mcq-steps": 2
   }
 }

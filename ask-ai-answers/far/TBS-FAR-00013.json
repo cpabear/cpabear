@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00013",
+  "hash": "d1dfb3cc49ed",
+  "answers": [
+    {
+      "id": "TBS-FAR-00013.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A not-for-profit reports all costs of an activity that includes an appeal as fundraising, unless the activity passes three tests. If it passes, the joint costs are split among functions.\n\n- **Purpose.** It must include a program or management goal. A program part calls for specific action that furthers the mission. The test fails if a majority of any performing party's pay or fees depends on contributions raised.\n- **Audience.** People are chosen because they need or can take that action. Choosing prior donors, or people able to give, presumes failure.\n- **Content.** The activity itself supports the program or management function.\n\nHere each of the three activities is tested separately. Other expenses go to the function they serve. See [Joint Cost Allocation](/far/specialized-reporting/not-for-profit-accounting#joint-cost-allocation).",
+      "followups": [
+        "What counts as a call to action?",
+        "What is the physical units method?",
+        "What is the difference between program and supporting services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00013.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Read Together (first table, B2).** The development memo and policy show all three tests are met. Parents are asked to read daily, households were chosen for need, and the same tips go out without an appeal. Choose Allocate between program services and fundraising.\n2. **Spring Appeal (B3).** It went to past donors and asks only for a gift, so it fails. Choose Report entirely as fundraising.\n3. **Telephone campaign (B4).** Dialpoint is paid only from contributions raised, which fails the purpose test. Choose Report entirely as fundraising.\n4. **Printing, program (second table, B2).** Add tutor materials to the 65% program share of the packets: $35,000 + 65% × $90,000 = $93,500.\n5. **Printing, management (C2).** Board packets and audited statement copies serve the organization as a whole, so enter $10,000.\n6. **Printing, fundraising (D2).** Add the 35% appeal share of the packets to the whole Spring Appeal: 35% × $90,000 + $40,000 = $71,500.\n7. **Professional fees (B3, C3, D3).** The curriculum design is program work, $15,000 in B3. The audit and payroll support the whole organization: $18,000 + $7,000 = $25,000 in C3. Dialpoint's fee is fundraising, so D3 is $24,000.",
+      "followups": [
+        "Why does Dialpoint's pay arrangement matter so much?",
+        "Would the Spring Appeal pass with a call to action?",
+        "Why is the audit fee management and general?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00013.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Director of Development.** This supplies the facts for the three activities in the first table. For each, note who was chosen and how, what the audience is asked to do, and how anyone performing it is paid. Also check whether the same material goes out without an appeal.\n\n**Joint Cost Policy.** Test each activity against purpose, audience, and content, including the compensation and prior-donor conditions. The last paragraph gives the content split used for amounts in the second table.\n\n**Expense Detail.** These lines fill the second table. For each vendor or item, decide whether it serves a program, the organization as a whole, or fundraising. Use your first-table choices for the packets, the appeal letter, and the Dialpoint fee. The two totals are a check on your rows.",
+      "followups": [
+        "What are the three joint cost criteria?",
+        "Which expenses belong to management and general?",
+        "How are joint costs allocated between functions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00013.tbs-concept": 1,
+    "TBS-FAR-00013.tbs-steps": 1,
+    "TBS-FAR-00013.tbs-exhibits": 1
+  }
+}

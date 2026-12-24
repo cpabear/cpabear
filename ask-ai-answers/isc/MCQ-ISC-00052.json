@@ -3,33 +3,33 @@
   "hash": "150332a43065",
   "answers": [
     {
-      "id": "MCQ-ISC-00052.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00052.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a limit check on the quantity ordered. The order came from the real customer, arrived intact, and was received; the problem is its content, and only an edit check on the content would stop a quantity 100 times larger than any before.\n\n**A limit check on the quantity ordered.** This is the answer. A limit, or range, check holds any value outside set bounds. With bounds set near the customer's normal orders, an order for 50,000 units, 50,000 ÷ 500 = 100 times the customer's largest past order, would be held for someone to confirm before it is processed.\n\n**Authentication of the trading partner sending the order.** Authentication confirms that the order came from the real customer, and it did. The error was in what the customer's own system sent, so authentication passes it.\n\n**An acknowledgment confirming that the order was received.** Acknowledgments confirm receipt, which supports completeness. Kodiak would acknowledge an order that contains an error just as readily as a correct one.\n\n**Encryption of each transmission between the partners.** Encryption keeps the order confidential and protects it from tampering in transit. The order arrived exactly as the customer's system sent it, keying error included.\n\nKodiak already has authentication, encryption, and acknowledgments in place, which is why the stem lists them. They protect the exchange: who sent the order, whether it changed on the way, and whether it arrived. None of them questions what the order says.",
+      "text": "The answer is a limit check on the quantity ordered. The order is real and arrived intact; its content is wrong, and only an edit check on content catches that.\n\n**A limit check on the quantity ordered.** This is the answer. An order for 50,000 units is 50,000 ÷ 500 = 100 times the customer's largest past order, so a limit would hold it for confirmation.\n\n**Authentication of the trading partner sending the order.** The sender really is the customer. The error was in what its system sent.\n\n**An acknowledgment confirming that the order was received.** It shows the order arrived. It does not check whether the quantity makes sense.\n\n**Encryption of each transmission between the partners.** The order arrived as sent, error included. Encryption protects it in transit only.",
       "followups": [
         "Why does EDI make edit checks more important?",
         "What happens to an order the limit check holds?",
         "Which EDI control catches an order sent twice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00052.mcq-concept.v1",
+      "id": "MCQ-ISC-00052.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between controls that protect an EDI exchange and controls that check what the exchange carries.\n\nEDI lets orders flow from a customer's system into Kodiak's ERP system with little human review. A clerk reading a paper order for 50,000 units from a customer whose orders have never exceeded 500 would stop and ask. In EDI, nobody reads it, so that judgment has to be built into the system as an edit check.\n\nThe chapter's EDI controls fall into two groups:\n\n| Group | Controls | What they protect |\n|---|---|---|\n| The exchange | Trading partner agreement, authentication, encryption, acknowledgments, logs | Who sent the document, whether it changed in transit, whether it arrived |\n| The content | Edit checks on incoming documents, such as validity and limit checks | Whether what the document says is acceptable |\n\nA limit (range) check confirms that a value falls within set bounds. Applied to quantities, it holds an order far outside a customer's normal range until someone confirms it.\n\nKodiak's exchange controls are all in place and all worked: the order really came from the customer, arrived unaltered, and was acknowledged. The error was inside the order, made by the customer's own system before transmission. Only a content check can catch that, and a limit check on the quantity ordered is the one built for a value far outside the normal range. That is why it is the answer. See [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
+      "text": "EDI sends orders into the ERP system with little human review. A clerk would question a paper order for 50,000 units from a customer who never orders more than 500, so the system needs an edit check to do the same.\n\nControls over the exchange (authentication, encryption, acknowledgments) show who sent a document, that it was not altered, and that it arrived. Content checks, such as validity and limit checks, ask whether what it says is acceptable. A limit check holds a quantity far outside bounds. See [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
       "followups": [
         "What other edit checks suit incoming EDI orders?",
         "How is a limit check different from a validity check?",
         "What risks does EDI create in the first place?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00052.mcq-explain-choices": 1,
-    "MCQ-ISC-00052.mcq-concept": 1,
+    "MCQ-ISC-00052.mcq-explain-choices": 2,
+    "MCQ-ISC-00052.mcq-concept": 2,
     "MCQ-ISC-00052.mcq-remember": 1
   }
 }

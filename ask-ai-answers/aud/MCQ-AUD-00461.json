@@ -3,33 +3,33 @@
   "hash": "61ea2224e05c",
   "answers": [
     {
-      "id": "MCQ-AUD-00461.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00461.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"It is too summarized for a store-by-month comparison.\" Information produced by the entity must pass two tests: it must be accurate and complete, and it must be precise and detailed enough for the auditor's purpose. Kodiak's report passes the first and fails the second.\n\n**It is too summarized for a store-by-month comparison.** This is the answer. The planned procedure compares each store's monthly sales with an expectation based on that store's floor space. A report of annual revenue for four regions has no store figures and no monthly figures, so it cannot support that expectation, however accurate it is.\n\n**Its accuracy and completeness have not yet been tested.** They have. The auditor tested the report's logic and agreed its $96,000,000 total to the general ledger, which is evidence about accuracy and completeness.\n\n**It was produced by Kodiak, so it cannot serve as audit evidence.** Information produced by the entity is one of the most common sources of audit evidence. It can be used once the auditor has tested it and found it suitable for the purpose.\n\n**It needs to be confirmed with Kodiak's customers before it is used.** Confirmation gives evidence about balances with third parties; it is not how the auditor evaluates an entity-prepared report. The question is whether the report fits the procedure.\n\nThe $96,000,000 total and the testing already done are there to make the report look ready. They answer the first test and say nothing about the second.",
+      "text": "The answer is \"It is too summarized for a store-by-month comparison.\" A report must be both accurate and detailed enough for its purpose. This one is not detailed enough.\n\n**It is too summarized for a store-by-month comparison.** This is the answer. The procedure needs sales by store and month. The report has only annual revenue for four regions.\n\n**Its accuracy and completeness have not yet been tested.** They have. The auditor tested the logic and agreed the $96,000,000 total to the general ledger.\n\n**It was produced by Kodiak, so it cannot serve as audit evidence.** Entity-produced information is a common source of evidence once tested and suitable.\n\n**It needs to be confirmed with Kodiak's customers before it is used.** Confirmation gives evidence about balances. It is not how a report is evaluated.",
       "followups": [
         "What report would the auditor need instead?",
         "How would the auditor test a store-by-month report?",
         "Why does a substantive analytical procedure need detailed data?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00461.mcq-concept.v1",
+      "id": "MCQ-AUD-00461.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two requirements for using **information produced by the entity**, and it shows that passing one does not mean passing both.\n\nBefore using an entity-prepared report, the auditor:\n\n1. Obtains evidence about its **accuracy and completeness**, for example by testing the report's logic or agreeing its totals to the general ledger.\n2. Evaluates whether it is **precise and detailed enough** for the auditor's purpose.\n\nThe second test depends on what the auditor plans to do with the report. Here the plan is a substantive analytical procedure comparing each store's monthly sales with an expectation based on floor space. That needs sales by store and by month. Kodiak's report gives annual revenue for each of four regions.\n\n| Requirement | Kodiak's regional report |\n|---|---|\n| Accurate and complete | Met: logic tested, $96,000,000 total agreed to the general ledger |\n| Precise and detailed enough for a store-by-month comparison | Not met: annual figures for four regions only |\n\nSo the main problem is that the report is too summarized. The auditor needs a report by store and month, which it would also test for accuracy and completeness, for example by agreeing its total to the general ledger. See [Sources of Audit Evidence](/aud/audit-evidence-and-procedures/audit-evidence#sources-of-audit-evidence).",
+      "text": "Before using a report the entity prepared, the auditor must:\n\n1. get evidence that it is **accurate and complete**, and\n2. check that it is **precise and detailed enough** for the purpose.\n\nPassing the first does not pass the second. Kodiak's report is tested and agreed to the ledger, but annual regional totals cannot support a comparison of each store's monthly sales with a floor-space expectation. The auditor needs a store-by-month report, also tested. See [Sources of Audit Evidence](/aud/audit-evidence-and-procedures/audit-evidence#sources-of-audit-evidence).",
       "followups": [
         "Would a regional report suit any other procedure?",
         "What does testing a report's logic involve?",
         "Do PCAOB standards impose the same two requirements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00461.mcq-explain-choices": 1,
-    "MCQ-AUD-00461.mcq-concept": 1,
+    "MCQ-AUD-00461.mcq-explain-choices": 2,
+    "MCQ-AUD-00461.mcq-concept": 2,
     "MCQ-AUD-00461.mcq-remember": 1
   }
 }

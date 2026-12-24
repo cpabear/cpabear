@@ -3,33 +3,33 @@
   "hash": "5298c81c50c6",
   "answers": [
     {
-      "id": "MCQ-FAR-00281.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00281.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Treasury notes that Bear intends and is able to hold until they mature.\" Only held-to-maturity debt securities are reported at amortized cost, and only debt securities the investor has the positive intent and ability to hold until maturity qualify.\n\n**Treasury notes that Bear intends and is able to hold until they mature.** This is the answer. Treasury notes are debt securities, and Bear has both the positive intent and the ability to hold them to maturity, so they are held-to-maturity and reported at amortized cost, less any allowance for expected credit losses, which may be zero for Treasuries.\n\n**Listed common stock that Bear intends to hold for at least ten years.** Equity securities have no held-to-maturity category, however long the investor plans to keep them; stock never matures. Without significant influence, listed stock is measured at fair value through net income.\n\n**Corporate bonds that Bear would sell if it needed cash for an expansion.** Bonds that may be sold are available-for-sale, reported at fair value with unrealized gains and losses in OCI. Being willing to sell when cash is needed is the opposite of a positive intent to hold.\n\n**Municipal bonds that Bear bought to profit from short-term price changes.** Bonds bought for short-term trading profits are trading securities, reported at fair value with every change in net income.\n\nThe issuer does not decide the category. Treasury, corporate, and municipal bonds can each be trading, available-for-sale, or held-to-maturity; intent and ability decide.",
+      "text": "The answer is \"Treasury notes that Bear intends and is able to hold until they mature.\" Only held-to-maturity debt securities are carried at amortized cost.\n\n**Treasury notes that Bear intends and is able to hold until they mature.** This is the answer. They are debt securities, and Bear has both the intent and the ability to hold them.\n\n**Listed common stock that Bear intends to hold for at least ten years.** Stock never matures. Without significant influence, it is carried at fair value through net income.\n\n**Corporate bonds that Bear would sell if it needed cash for an expansion.** Bonds that may be sold are available-for-sale, carried at fair value.\n\n**Municipal bonds that Bear bought to profit from short-term price changes.** Bonds bought for quick gains are trading securities, carried at fair value through net income.",
       "followups": [
         "Can a held-to-maturity bond ever be sold before maturity?",
         "Do held-to-maturity Treasuries need a credit loss allowance?",
         "How are the available-for-sale bonds' changes reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00281.mcq-concept.v1",
+      "id": "MCQ-FAR-00281.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one investment category reported at amortized cost: held-to-maturity debt securities.\n\nClassification drives measurement. Under ASC 320, debt securities are sorted when they are acquired, by management's intent and ability:\n\n| Category | Intent | Balance sheet |\n|---|---|---|\n| Trading | Buy and sell for short-term profit | Fair value |\n| Available-for-sale | Hold, but may sell | Fair value |\n| Held-to-maturity | Positive intent and ability to hold to maturity | Amortized cost |\n\nHeld-to-maturity securities are at amortized cost because the investor does not plan to sell, so interim changes in fair value are not relevant to it. Two conditions must both hold: the security must be debt, since stock has no maturity, and the investor must have the positive intent and ability to hold it until it matures. \"Might sell if we need cash\" fails the test.\n\nEquity securities without significant influence follow ASC 321 instead: fair value through net income, with no held-to-maturity or available-for-sale category.\n\nAmong the four investments, only the Treasury notes are debt that Bear intends and is able to hold to maturity. The stock is equity, the corporate bonds might be sold, and the municipal bonds are held for trading. See [Debt Securities](/far/assets/investments#debt-securities).",
+      "text": "Debt securities are classified when acquired:\n\n| Category | Intent | Balance sheet |\n|---|---|---|\n| Trading | Buy and sell for short-term profit | Fair value |\n| Available-for-sale | Hold, but may sell | Fair value |\n| Held-to-maturity | Positive intent and ability to hold to maturity | Amortized cost |\n\nHeld-to-maturity needs both a **debt** security and the **positive intent and ability** to hold it to maturity. \"Might sell if we need cash\" fails. Stock without significant influence is at fair value through net income. See [Debt Securities](/far/assets/investments#debt-securities).",
       "followups": [
         "What happens if Bear sells a held-to-maturity bond early?",
         "Is any stock ever carried close to cost?",
         "Why is fair value irrelevant to a held-to-maturity investor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00281.mcq-explain-choices": 1,
-    "MCQ-FAR-00281.mcq-concept": 1,
+    "MCQ-FAR-00281.mcq-explain-choices": 2,
+    "MCQ-FAR-00281.mcq-concept": 2,
     "MCQ-FAR-00281.mcq-remember": 1
   }
 }

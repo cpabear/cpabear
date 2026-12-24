@@ -3,33 +3,33 @@
   "hash": "717eb1e5bdcc",
   "answers": [
     {
-      "id": "MCQ-FAR-00705.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00705.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Bear may elect the option on July 1, Year 3, when the equity method first applies.\" The fair value option is not limited to the date an item is first recognized. One of the election events is the date an investment first becomes subject to the equity method, and Bear's investment reached that point on July 1, Year 3.\n\n**Bear may not elect the option, because Polar's shares were first recognized in Year 1.** Initial recognition is one election date, not the only one. A change in the accounting for an investment, such as its first becoming subject to the equity method, opens another.\n\n**Bear may not elect the option, because equity method investments are not eligible.** Investments that would otherwise be accounted for by the equity method are eligible. The exclusion is for subsidiaries that must be consolidated.\n\n**Bear may elect the option on July 1, Year 3, when the equity method first applies.** This is the answer. Gaining significant influence is the event, and July 1, Year 3, is the date. If Bear elects the option, the 30% interest is measured at fair value with changes reported in earnings, and the election is irrevocable.\n\n**Bear may elect the option at any date, as long as it never reverses the election.** The irrevocability is right, but the timing is not. The option is elected only at specified events, not on any date Bear chooses. If Bear lets July 1, Year 3, pass without electing, it cannot switch to fair value later because Polar's shares have risen.",
+      "text": "The answer is \"Bear may elect the option on July 1, Year 3, when the equity method first applies.\" That event opens a new election date.\n\n**Bear may not elect the option, because Polar's shares were first recognized in Year 1.** Initial recognition is not the only election date. A change in an investment's accounting opens another.\n\n**Bear may not elect the option, because equity method investments are not eligible.** They are eligible. The exclusion is for subsidiaries that must be consolidated.\n\n**Bear may elect the option on July 1, Year 3, when the equity method first applies.** This is the answer. The election is irrevocable.\n\n**Bear may elect the option at any date, as long as it never reverses the election.** It is irrevocable, but it can be elected only at specified events.",
       "followups": [
         "What if Bear had bought all 30% on July 1?",
         "Does Bear record equity method income if it elects?",
         "How is the 10% stake measured before July 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00705.mcq-concept.v1",
+      "id": "MCQ-FAR-00705.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when the fair value option may be elected.\n\nThe option is elected item by item, it is irrevocable, and it cannot be chosen whenever the entity likes. Without a timing rule, an entity could wait to see which way prices moved and switch to fair value only when that reported a gain. So the election is made only at specified events:\n\n1. When the entity first recognizes the item\n2. When it enters into an eligible firm commitment\n3. When the accounting for an investment changes, such as when an investment first becomes subject to the equity method, or when the entity stops consolidating a subsidiary but keeps an interest in it\n\nBetween those events, an item measured at cost or by the equity method stays that way, and an item measured under the option stays at fair value.\n\nBear's 10% stake was already measured at fair value through net income, as equity securities without significant influence usually are. On July 1, Year 3, the additional 20% gave Bear significant influence, so the investment would otherwise move to the equity method. That change in accounting is an election event, and equity method investments are eligible, so Bear may elect the fair value option on that date. See [Eligible Items and Election Dates](/far/special-topics-and-transactions/fair-value-measurement#eligible-items-and-election-dates).",
+      "text": "The fair value option is irrevocable and can be elected only at certain events, so an entity cannot wait until prices move its way. The events include:\n\n1. When the entity first recognizes the item\n2. When it enters into an eligible firm commitment\n3. When the accounting for an investment changes, such as when an investment first becomes subject to the equity method, or when the entity stops consolidating a subsidiary but keeps an interest in it\n\nOn July 1, Year 3, Bear gained significant influence, so the investment first becomes subject to the equity method, and Bear may elect the option then. See [Eligible Items and Election Dates](/far/special-topics-and-transactions/fair-value-measurement#eligible-items-and-election-dates).",
       "followups": [
         "What other events open a new election date?",
         "Why can't Bear elect the option a year later?",
         "What is an eligible firm commitment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00705.mcq-explain-choices": 1,
-    "MCQ-FAR-00705.mcq-concept": 1,
+    "MCQ-FAR-00705.mcq-explain-choices": 2,
+    "MCQ-FAR-00705.mcq-concept": 2,
     "MCQ-FAR-00705.mcq-remember": 1
   }
 }

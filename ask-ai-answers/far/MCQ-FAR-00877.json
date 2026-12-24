@@ -3,33 +3,33 @@
   "hash": "a3e2e006a171",
   "answers": [
     {
-      "id": "MCQ-FAR-00877.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00877.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"No effect; increase.\" Follow each transaction through the balance sheet and the income statement:\n\n- Borrowing adds $200,000 to cash and to liabilities.\n- The buyback takes $200,000 out of cash and out of equity.\n- Net income is unchanged: the note was signed on the last day of Year 2, so no interest has accrued.\n\nTotal assets end Year 2 where they would have been without the transactions, so average total assets do not change. Equity ends $200,000 lower, but both returns use average balances, and a drop on the last day of the year lowers the average of the beginning and ending balances by only $200,000 ÷ 2 = $100,000.\n\n**Decrease; increase.** This counts the borrowed cash as an increase in assets, which would spread the same income over more assets. Polar spent the cash at once on the buyback, so total assets are unchanged.\n\n**No effect; increase.** This is the answer. With net income and average total assets unchanged, return on assets is unchanged. Average equity is $100,000 lower, so the same net income is spread over less equity, and return on equity rises.\n\n**No effect; no effect.** The return on assets half is right, but replacing equity with debt lowers equity: by $200,000 at year-end and by $100,000 on average. With the same net income, return on equity rises, as the higher equity multiplier shows.\n\n**Increase; increase.** This counts the cash paid for the shares as a decrease in assets but ignores the cash borrowed. The borrowing brought in the same $200,000, so total assets are unchanged.\n\nIn DuPont terms, the net profit margin and total asset turnover are unchanged, while the equity multiplier, average total assets ÷ average total equity, rises, and ROE rises with it.",
+      "text": "The answer is \"No effect; increase.\" Borrowed cash goes straight out to buy stock, so assets do not change, but equity falls. With the note signed December 31, Year 2 has no interest to lower income.\n\n**Decrease; increase.** Assets do not rise, because Polar spent the borrowed cash on the buyback.\n\n**No effect; increase.** This is the answer. Income and average assets are unchanged. Average equity is $200,000 ÷ 2 = $100,000 lower, so ROE rises.\n\n**No effect; no effect.** ROE does change: the same income is divided by less average equity.\n\n**Increase; increase.** Assets do not fall. The $200,000 borrowed replaces the $200,000 paid for the shares.",
       "followups": [
         "How would next year's interest on the note affect ROE?",
         "What do the transactions do to Polar's debt-to-equity ratio?",
         "Is the higher ROE a sign of better performance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00877.mcq-concept.v2",
+      "id": "MCQ-FAR-00877.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests what separates return on assets from return on equity: how the assets are financed.\n\n- **ROA** = net income ÷ average total assets. It measures the return on everything the company uses, however it is financed.\n- **ROE** = net income ÷ average total equity. It measures the return on the owners' investment alone.\n\nThe DuPont model shows the link: ROE = ROA × equity multiplier, where the multiplier is average total assets ÷ average total equity. Anything that replaces equity with debt while leaving assets and income alone raises the multiplier, and therefore ROE, but leaves ROA where it was.\n\nPolar's two transactions do exactly that:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 200,000\nCr. Notes payable[l] 200,000\n```\n\n```journal\nDec 31, Year 2\nDr. Treasury stock[ce] 200,000\nCr. Cash[a] 200,000\n```\n\nCash comes in and goes straight out, so total assets do not change, at year-end or on average. Liabilities rise by $200,000 and equity falls by $200,000 at year-end. Because the drop comes on the last day, average equity for Year 2, the mean of the beginning and ending balances, is $200,000 ÷ 2 = $100,000 lower. The note is signed on the last day of the year, so no interest accrues in Year 2 and net income is unchanged. ROA therefore has no change, and ROE increases because the same income is divided by $100,000 less average equity.\n\nThis is the chapter's DuPont example in action: borrowing to buy back shares raises ROE through leverage, not through better operations, and it adds financial risk. See [DuPont Analysis](/far/specialized-reporting/financial-ratio-analysis#dupont-analysis).",
+      "text": "ROA and ROE differ in how financing affects them. ROA is net income ÷ average total assets. ROE is net income ÷ average total equity.\n\nIn DuPont terms, ROE = ROA × equity multiplier (average assets ÷ average equity). Replacing equity with debt raises the multiplier and ROE, but leaves ROA alone.\n\nPolar borrowed and bought back stock on the last day of the year. Assets and net income do not change, so neither does ROA. Average equity is $100,000 lower, so ROE rises. That gain comes from leverage, which adds risk, not from better operations.\n\nSee [DuPont Analysis](/far/specialized-reporting/financial-ratio-analysis#dupont-analysis).",
       "followups": [
         "How do the transactions change Polar's equity multiplier?",
         "Why does more leverage add financial risk?",
         "Would issuing stock to repay debt lower ROE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00877.mcq-explain-choices": 2,
-    "MCQ-FAR-00877.mcq-concept": 2,
+    "MCQ-FAR-00877.mcq-explain-choices": 3,
+    "MCQ-FAR-00877.mcq-concept": 3,
     "MCQ-FAR-00877.mcq-remember": 2
   }
 }

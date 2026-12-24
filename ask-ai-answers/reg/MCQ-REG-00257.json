@@ -3,33 +3,33 @@
   "hash": "e418eea037f8",
   "answers": [
     {
-      "id": "MCQ-REG-00257.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00257.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no, because the confirmation rule applies only between merchants. The sale is for $500 or more, so it needs a writing signed by the party against whom enforcement is sought. Ava signed nothing, and the exception the facts point to, a signed confirmation that goes unanswered, works only between merchants.\n\n**Yes, because Ava did not object to the confirmation within 10 days.** The 10-day objection rule binds only a merchant who receives a confirmation from another merchant. Ava is a teacher buying a dining set; she does not deal in furniture, so she is not a merchant, and her silence does not bind her.\n\n**No, because the confirmation rule applies only between merchants.** This is the answer. Polar's confirmation would have bound a merchant buyer who failed to object in writing within 10 days, but not Ava. No other exception helps Polar: the dining set is a standard item from stock, not specially manufactured; Ava has not admitted the contract in court; and she has neither received the goods nor paid.\n\n**No, because a contract for goods must be signed by both parties.** This reaches the right result for the wrong reason. A writing need be signed only by the party against whom enforcement is sought.\n\n**Yes, because Polar signed a written confirmation of the sale.** Polar's own signature makes the writing sufficient against Polar, so Ava could enforce the contract against Polar. It does nothing for Polar's attempt to enforce against Ava.",
+      "text": "The answer is No, because the confirmation rule applies only between merchants. A sale of goods for $500 or more needs a writing signed by the person it is enforced against. Ava signed nothing.\n\n**Yes, because Ava did not object to the confirmation within 10 days.** The 10-day rule binds a merchant who gets a merchant's confirmation. Ava, a teacher, does not deal in furniture, so silence does not bind her.\n\n**No, because the confirmation rule applies only between merchants.** This is the answer. No other exception helps: the set is stock, not specially made; Ava admitted nothing in court; and she neither received goods nor paid.\n\n**No, because a contract for goods must be signed by both parties.** The result is right but the reason is wrong. Only the party being sued on the contract must have signed.\n\n**Yes, because Polar signed a written confirmation of the sale.** Polar's signature makes the writing usable against Polar, not against Ava.",
       "followups": [
         "What if Ava were a furniture retailer buying for resale?",
         "What if Ava had taken the dining set home?",
         "Could Ava enforce the contract against Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00257.mcq-concept.v1",
+      "id": "MCQ-REG-00257.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines the Statute of Frauds for goods with the rule that makes one of its exceptions available only to merchants.\n\nA contract for the sale of goods for $500 or more is enforceable only if there is a writing, signed by the party against whom enforcement is sought, that shows a contract was made and states a quantity. Without one, the contract can still be enforced under one of four exceptions, remembered as SWAP:\n\n| Exception | Does it apply to Ava? |\n|---|---|\n| **S**pecially manufactured goods | No: the dining set is a standard item from stock |\n| **W**ritten confirmation between merchants | No: Ava is not a merchant |\n| **A**dmission in court | No: Ava has not admitted the contract in pleadings or testimony |\n| **P**erformance: goods received and accepted, or payment made and accepted | No: she has neither received the set nor paid |\n\nThe written confirmation exception is the one the facts invite. A confirmation sent within a reasonable time that is sufficient against the sender binds a merchant recipient who has reason to know its contents, unless the recipient objects in writing within 10 days. The rule assumes that merchants read their business mail and answer it. A consumer is not held to that standard.\n\nThe dining set costs $4,000, Ava signed nothing, and none of the exceptions applies. So Polar cannot enforce the contract against her. See [Statute of Frauds](/reg/business-law/sales-article-of-the-ucc#statute-of-frauds).",
+      "text": "A sale of goods for $500 or more needs a writing, signed by the party against whom it is enforced, that shows a contract and states a quantity. There are four exceptions, remembered as SWAP:\n\n| Exception | Does it apply to Ava? |\n|---|---|\n| **S**pecially manufactured goods | No: the dining set is a standard item from stock |\n| **W**ritten confirmation between merchants | No: Ava is not a merchant |\n| **A**dmission in court | No: Ava has not admitted the contract in pleadings or testimony |\n| **P**erformance: goods received and accepted, or payment made and accepted | No: she has neither received the set nor paid |\n\nBetween merchants, a confirmation binds a recipient who does not object in writing within 10 days.\n\nNo exception fits, so Polar cannot enforce. See [Statute of Frauds](/reg/business-law/sales-article-of-the-ucc#statute-of-frauds).",
       "followups": [
         "Does the confirmation have to state the price?",
         "What counts as an admission under the Statute of Frauds?",
         "Would a $400 dining set need a writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00257.mcq-explain-choices": 1,
-    "MCQ-REG-00257.mcq-concept": 1,
+    "MCQ-REG-00257.mcq-explain-choices": 2,
+    "MCQ-REG-00257.mcq-concept": 2,
     "MCQ-REG-00257.mcq-remember": 1
   }
 }

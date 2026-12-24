@@ -3,33 +3,33 @@
   "hash": "d41bd7b79d52",
   "answers": [
     {
-      "id": "MCQ-AUD-00821.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00821.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to promptly perform the omitted or alternative procedures. The firm has already assessed the omission and concluded that it can no longer support its opinion, and Panda's lenders rely on the report, so AU-C 585 calls for prompt work to get the missing evidence.\n\n**Withdraw the report and tell Panda's lenders not to rely on it.** Preventing reliance is the response to a subsequently discovered fact that management will not address. Here no misstatement has been found; nothing suggests inventory is wrong. The firm lacks evidence, so it gets the evidence first.\n\n**Test the inventory quantities in the Year 2 audit instead.** Waiting months for the next audit leaves the lenders relying, in the meantime, on an opinion the firm cannot support. When people rely on the report, the standard says \"promptly.\"\n\n**Consult legal counsel before taking any other step.** Consulting counsel is the step for when the firm cannot perform the omitted procedure or alternative procedures. Nothing suggests that Panda's inventory cannot be tested now, so counsel is not the first move.\n\n**Promptly perform the omitted or alternative procedures.** This is the answer. The year-end count cannot be observed in September, so the firm uses alternative procedures, such as counting the current inventory and testing the transactions between year-end and the count date to work back to the year-end quantities. If that work shows inventory was misstated at the report date, the firm follows the requirements for subsequently discovered facts. If it finds nothing wrong, the opinion is supported again.",
+      "text": "The answer is to promptly perform the omitted or alternative procedures. The firm has concluded it can no longer support its opinion, and Panda's lenders rely on the report, so AU-C 585 calls for prompt work.\n\n**Withdraw the report and tell Panda's lenders not to rely on it.** That responds to a fact management will not address. No misstatement has been found, so get the evidence first.\n\n**Test the inventory quantities in the Year 2 audit instead.** Meanwhile the lenders would rely on an unsupported opinion. The standard says \"promptly.\"\n\n**Consult legal counsel before taking any other step.** Counsel is for when the procedures cannot be performed. Nothing suggests that here.\n\n**Promptly perform the omitted or alternative procedures.** This is the answer. The year-end count cannot be observed now, so the firm counts current inventory and tests transactions back to year-end.",
       "followups": [
         "How does the firm roll a September count back to year-end?",
         "What if the new procedures show inventory was overstated?",
         "What if the firm cannot test the inventory at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00821.mcq-concept.v1",
+      "id": "MCQ-AUD-00821.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the second step of the omitted procedures rule: what the auditor does once it decides an omission matters.\n\nAU-C 585 (AS 2901 for issuers) applies when the auditor learns after the report release date that a procedure it considered necessary at the time was omitted. It is about the auditor's evidence, not about a known error. The decision runs like this:\n\n| Finding | Response |\n|---|---|\n| Other procedures compensate, and the opinion is still supported | Nothing more is required |\n| The opinion is no longer supported, and people rely or are likely to rely on the report | Promptly perform the omitted procedure or alternative procedures |\n| That work reveals a fact that existed at the report date and would have affected the report | Follow the requirements for subsequently discovered facts |\n| The procedures cannot be performed | Consult legal counsel about responsibilities to the client, regulators, and users |\n\nPanda's facts sit in the second row. The team neither observed the count nor performed any other procedure on inventory quantities, inventory is material, the firm has concluded that it can no longer support its opinion, and the lenders rely on the report. Nothing suggests a misstatement, so there is nothing yet for management to revise or for users to be warned about. What is missing is evidence, and the cure is to get it promptly: count the current inventory and test the transactions between year-end and the count date.\n\nSo the firm promptly performs the omitted or alternative procedures.",
+      "text": "AU-C 585 (AS 2901 for issuers) covers a necessary procedure found omitted after release:\n\n| Finding | Response |\n|---|---|\n| Other procedures compensate, and the opinion is still supported | Nothing more is required |\n| The opinion is no longer supported, and people rely or are likely to rely on the report | Promptly perform the omitted procedure or alternative procedures |\n| That work reveals a fact that existed at the report date and would have affected the report | Follow the requirements for subsequently discovered facts |\n| The procedures cannot be performed | Consult legal counsel about responsibilities to the client, regulators, and users |\n\nPanda is in the second row. With no misstatement suggested, the need is evidence, such as a current inventory count tested back to year-end.",
       "followups": [
         "Why doesn't the firm warn the lenders right away?",
         "Does the auditor have to look for omissions like this?",
         "Which standard covers this for an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00821.mcq-explain-choices": 1,
-    "MCQ-AUD-00821.mcq-concept": 1,
+    "MCQ-AUD-00821.mcq-explain-choices": 2,
+    "MCQ-AUD-00821.mcq-concept": 2,
     "MCQ-AUD-00821.mcq-remember": 1
   }
 }

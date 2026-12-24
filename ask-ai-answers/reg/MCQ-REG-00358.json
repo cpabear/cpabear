@@ -3,16 +3,16 @@
   "hash": "d5598d3582fc",
   "answers": [
     {
-      "id": "MCQ-REG-00358.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00358.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $9,000. Software acquired with a business is a Section 197 intangible unless it is off-the-shelf software. The custom order-management system is amortized over 180 months from July, $90,000 ÷ 180 × 6 = $3,000, and the off-the-shelf software is depreciated over 36 months from July, $36,000 ÷ 36 × 6 = $6,000. In all, $3,000 + $6,000 = $9,000.\n\n**$4,200.** This amortizes both over 180 months: $126,000 ÷ 180 × 6 = $4,200. Off-the-shelf software is excluded from Section 197 even when it comes with the purchase of a business, so it keeps its 36-month period.\n\n**$9,000.** This is the answer. Each kind of software gets its own treatment, and both start in July, when Polar bought the business, so 2026 has 6 months.\n\n**$16,200.** This reverses the two treatments: the custom system over 36 months ($90,000 ÷ 36 × 6 = $15,000) and the off-the-shelf software over 180 months ($36,000 ÷ 180 × 6 = $1,200). Custom software acquired with a business is the Section 197 intangible; the off-the-shelf software is the one depreciated over 36 months.\n\n**$21,000.** This depreciates both over 36 months: $126,000 ÷ 36 × 6 = $21,000. Software acquired as part of buying a business, other than off-the-shelf software, is a Section 197 intangible.\n\nPolar's elections simply take bonus depreciation and Section 179 off the table, so each kind of software is recovered over its own period.",
+      "text": "The answer is $9,000. Custom software acquired with a business is a Section 197 intangible, amortized over 180 months: $90,000 ÷ 180 × 6 = $3,000. Off-the-shelf software takes 36 months: $36,000 ÷ 36 × 6 = $6,000.\n\n**$4,200.** This puts the total cost of $90,000 + $36,000 = $126,000 over 180 months: $126,000 ÷ 180 × 6 = $4,200. Off-the-shelf software is never a Section 197 intangible.\n\n**$9,000.** This is the answer: $3,000 + $6,000. Both start in July, so each gets 6 months.\n\n**$16,200.** This swaps the treatments: $90,000 ÷ 36 × 6 = $15,000 plus $36,000 ÷ 180 × 6 = $1,200. The custom system is the 180-month one.\n\n**$21,000.** This puts both over 36 months: $126,000 ÷ 36 × 6. Custom software acquired with a business takes 180 months.",
       "followups": [
         "What if Polar had bought the custom system on its own?",
         "Could the off-the-shelf licenses have taken bonus depreciation?",
         "Where does each amount go on the forms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00358.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00358.mcq-explain-choices": 1,
+    "MCQ-REG-00358.mcq-explain-choices": 2,
     "MCQ-REG-00358.mcq-concept": 1,
     "MCQ-REG-00358.mcq-steps": 1
   }

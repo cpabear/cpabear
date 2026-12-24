@@ -3,33 +3,33 @@
   "hash": "e09af4b7f6e1",
   "answers": [
     {
-      "id": "MCQ-REG-00212.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00212.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Polar's shareholders pay their personal bills from Polar's bank account. Shareholders are generally liable only to the extent of their investment, and a court pierces the corporate veil only in narrow cases: the corporation is a mere alter ego of its owners, formalities are ignored and funds commingled, it was inadequately capitalized from the start, or the corporate form is used to commit fraud.\n\n**Polar has one shareholder, who also serves as its only director and officer.** A corporation may have a single shareholder who fills every corporate role. Owning and running a corporation alone is not, by itself, a reason to disregard it. What matters is whether the owner keeps the corporation's affairs separate from his or her own.\n\n**Polar's shareholders pay their personal bills from Polar's bank account.** This is the answer. Paying personal bills with corporate money is commingling: the owners treat the corporation's funds as their own, which shows the corporation is their alter ego. That is a classic ground for piercing the veil.\n\n**Polar has lost money for three straight years and cannot pay its suppliers.** Limited liability exists precisely so that shareholders do not bear the business's losses beyond their investment. A failing business, without more, is not a ground for piercing. Undercapitalization counts only when the corporation was inadequately capitalized from the start.\n\n**Polar's shareholders have elected S corporation status.** The S election is a federal tax choice. Under state law, an S corporation is an ordinary corporation, and its shareholders keep limited liability.",
+      "text": "The answer is that Polar's shareholders pay their personal bills from Polar's bank account. Courts pierce the corporate veil (hold owners personally liable) only in narrow cases, such as commingled funds.\n\n**Polar has one shareholder, who also serves as its only director and officer.** One person may fill every role. That alone is no reason to disregard the corporation.\n\n**Polar's shareholders pay their personal bills from Polar's bank account.** This is the answer. Using corporate money as their own shows the corporation is the owners' alter ego.\n\n**Polar has lost money for three straight years and cannot pay its suppliers.** Limited liability exists to shield owners from business losses. Undercapitalization counts only if it existed from the start.\n\n**Polar's shareholders have elected S corporation status.** This is a federal tax choice. State-law limited liability stays.",
       "followups": [
         "What does inadequately capitalized from the start mean?",
         "Can one shareholder also be the only director?",
         "Does holding no board meetings help a creditor pierce?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00212.mcq-concept.v1",
+      "id": "MCQ-REG-00212.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a court will pierce the corporate veil.\n\nThe default is limited liability. Shareholders are generally liable only to the extent of their investment, so the corporation's creditors look to the corporation's assets, not the owners'. Piercing the veil is the exception, used when the owners have not respected the corporation as a separate entity or have used it for fraud.\n\nThe chapter lists four grounds:\n\n- The corporation is a mere **alter ego** of its owners.\n- Corporate formalities are ignored and funds are **commingled**.\n- The corporation was **inadequately capitalized** from the start.\n- The corporate form is used to commit **fraud**.\n\nWhat is not a ground matters just as much. A corporation may have one owner who is also its only director and officer. It may lose money and fail to pay its creditors; that is the risk creditors take when they deal with a corporation. And an S election changes only federal taxation, not the corporation's status under state law.\n\nFor Polar, paying personal bills from the corporate account is commingling, the kind of conduct that shows the owners treat Polar as their alter ego. That fact is the one most likely to lead the court to pierce the veil and hold the shareholders personally liable. See [Limited Liability and Piercing the Veil](/reg/business-law/business-structures#limited-liability-and-piercing-the-veil).",
+      "text": "Shareholders normally risk only their investment, so creditors look to corporate assets. Piercing the veil is the exception, for owners who have not respected the corporation as separate or have used it for fraud. The grounds are:\n\n- The corporation is a mere **alter ego** of its owners.\n- Formalities are ignored and funds are **commingled**.\n- It was **inadequately capitalized** from the start.\n- The corporate form is used to commit **fraud**.\n\nHaving one owner, losing money, or electing S status is not a ground. Paying personal bills from Polar's account is commingling. See [Limited Liability and Piercing the Veil](/reg/business-law/business-structures#limited-liability-and-piercing-the-veil).",
       "followups": [
         "Which shareholders become liable once the veil is pierced?",
         "What does treating a corporation as an alter ego look like?",
         "How does the chapter's Cub Records example fit these grounds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00212.mcq-explain-choices": 1,
-    "MCQ-REG-00212.mcq-concept": 1,
+    "MCQ-REG-00212.mcq-explain-choices": 2,
+    "MCQ-REG-00212.mcq-concept": 2,
     "MCQ-REG-00212.mcq-remember": 1
   }
 }

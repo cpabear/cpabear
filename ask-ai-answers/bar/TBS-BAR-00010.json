@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00010",
+  "hash": "14e75da48085",
+  "answers": [
+    {
+      "id": "TBS-BAR-00010.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A balanced scorecard tracks strategy through four linked perspectives, so management sees more than past financial results.\n\n- **Financial.** How shareholders see the business.\n- **Customer.** How customers see it.\n- **Internal business process.** The processes it must do well.\n- **Learning and growth.** The people and skills that support improvement.\n\nNonfinancial measures often lead financial ones, so meeting profit targets can hide trouble ahead. Benchmarking adds comparison: with your own units, competitors, or the best performer of one process in any industry. See [The Balanced Scorecard](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#the-balanced-scorecard).",
+      "followups": [
+        "What is the difference between leading and lagging measures?",
+        "How do the four perspectives link together?",
+        "What is competitive benchmarking?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00010.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Economic value added (first table, B2).** Choose Financial, because it shows whether profit beats the cost of capital.\n2. **Retention and scrap (B3, B4).** Retention is Customer, since it shows whether chains stay. Scrap is Internal business process, since it measures baking quality.\n3. **Training and turnover (B5, B6).** Both are Learning and growth, because they concern workers' skills and experience.\n4. **Retention rate (second table, B2).** Remove the 12 new accounts from the 86 at year-end, leaving 74. Divide by the 80 starting accounts: 92.5%.\n5. **Turnover rate (second table, B3).** Ambrose uses average headcount, which is 420 production employees. The 63 separations divided by that average give 15.0%.\n6. **Project A (third table, B2).** Choose Internal benchmarking, because it compares Ambrose's own bakeries.\n7. **Project B (third table, B3).** Choose Functional benchmarking, because it studies one process at a company that is not a rival.\n8. **Conclusion (fourth table, B2).** Choose \"Ambrose met its financial targets but missed\". Value added, growth, and scrap met targets. Retention of 92.5% missed 95.0%, training of 16 hours missed 24, and turnover of 15.0% missed 12.0%. These misses may foreshadow weaker results.",
+      "followups": [
+        "Why don't new accounts count toward retention?",
+        "Why use average headcount for turnover?",
+        "Why can't financial results alone judge performance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00010.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Year 2 Scorecard Draft.** Use each measure's objective to choose its perspective. Then compare targets with actual results for the conclusion, after computing the two missing actuals. Note that the scrap and turnover targets are ceilings, so lower is better for those two measures. The other targets have no such wording.\n\n**Operating Data.** The account counts serve retention, and the employee counts and separations serve turnover. The note below says which base each rate uses. You can skip the number of bakeries.\n\n**Benchmarking Plan.** For each project, note who Ambrose is comparing itself with and what is being studied. Those two facts set the type of benchmarking. Neither project changes a Year 2 result.",
+      "followups": [
+        "How is customer retention computed?",
+        "What are the main types of benchmarking?",
+        "Which measures belong in learning and growth?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00010.tbs-concept": 1,
+    "TBS-BAR-00010.tbs-steps": 1,
+    "TBS-BAR-00010.tbs-exhibits": 1
+  }
+}

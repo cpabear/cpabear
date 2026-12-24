@@ -3,33 +3,33 @@
   "hash": "7f6b0f8782dc",
   "answers": [
     {
-      "id": "MCQ-AUD-01247.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01247.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to accept a lower detection risk and expand tests of allowable costs. With high inherent risk and poorly designed controls, the risk of material noncompliance is high, so to hold audit risk of noncompliance at a low level, the auditor must accept a lower detection risk, which means more extensive tests of compliance.\n\n**Accept a higher detection risk and reduce tests of allowable costs.** This reverses the relationship. A higher risk of material noncompliance calls for a lower detection risk, not a higher one. Testing less when risk is high would push audit risk up.\n\n**Rely on Bruin's controls to reduce the compliance testing.** Poorly designed controls cannot be relied on to reduce the risk of material noncompliance, so they cannot justify less testing. Control risk of noncompliance is high.\n\n**Accept a lower detection risk and expand tests of allowable costs.** This is the answer. The auditor holds audit risk down by doing more: more extensive or more persuasive tests of compliance, such as a larger sample of the housing program's claims.\n\n**Lower materiality for the financial statements as a whole.** Financial statement materiality does not govern the compliance opinion. Materiality in a compliance audit is set for each major program, and the response to a high assessed risk is more testing of the requirement at risk.\n\nThe program's $4,000,000 of expenditures does not change this reasoning.",
+      "text": "The answer is to accept a lower detection risk and expand tests of allowable costs. High inherent risk and poorly designed controls make material noncompliance likely, so holding audit risk low means doing more testing.\n\n**Accept a higher detection risk and reduce tests of allowable costs.** This reverses the relationship. Higher risk calls for lower detection risk.\n\n**Rely on Bruin's controls to reduce the compliance testing.** Poorly designed controls cannot be relied on to justify less testing.\n\n**Accept a lower detection risk and expand tests of allowable costs.** This is the answer. That could mean a larger or more persuasive sample of the program's claims.\n\n**Lower materiality for the financial statements as a whole.** Compliance materiality is set for each major program, and the response to high risk is more testing of that requirement.",
       "followups": [
         "What are the parts of audit risk of noncompliance?",
         "How could one risk be pervasive across many requirements?",
         "Is the risk assessed for each compliance requirement separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01247.mcq-concept.v1",
+      "id": "MCQ-AUD-01247.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the audit risk model as AU-C 935 translates it to compliance. The idea is the same as in a financial statement audit: the riskier the area, the less risk the auditor can accept that its own procedures miss something, so the more it tests.\n\nThe pieces:\n\n- **Audit risk of noncompliance:** the risk that the auditor expresses an inappropriate opinion on compliance when material noncompliance exists.\n- **Risk of material noncompliance**, which combines:\n  - **Inherent risk of noncompliance:** how susceptible a compliance requirement is to material noncompliance before considering controls\n  - **Control risk of noncompliance:** the risk that internal control over compliance will not prevent, or detect and correct, that noncompliance on a timely basis\n- **Detection risk of noncompliance:** the risk that the auditor's procedures will not detect material noncompliance that exists\n\nThe auditor assesses the risk of material noncompliance, whether due to fraud or error, for each applicable compliance requirement of each major program. The higher the assessed risk, the lower the detection risk the auditor can accept.\n\nFor Bruin's allowable-costs requirement, inherent risk is high because the program pays thousands of small claims, and the controls are poorly designed, so control risk is high too. The risk of material noncompliance is therefore high. To keep audit risk low, the auditor accepts a lower detection risk and performs more extensive or more persuasive tests of compliance, such as a larger sample of claims. The chapter's Grizzly Foundation example does the same for its complex, unreviewed matching requirement. See [Assessing the Risk of Material Noncompliance](/aud/attestation-and-review-engagements/reporting-on-compliance#assessing-the-risk-of-material-noncompliance).",
+      "text": "The riskier the area, the less risk the auditor can accept of missing something, so the more the auditor tests.\n\n- **Audit risk of noncompliance:** expressing an inappropriate opinion when material noncompliance exists.\n- **Risk of material noncompliance:** inherent risk (how susceptible the requirement is before controls) combined with control risk (that internal control will not prevent or detect it).\n- **Detection risk:** that the auditor's procedures miss material noncompliance.\n\nThe higher the assessed risk, the lower the detection risk the auditor can accept. Bruin's thousands of small claims make inherent risk high, and poor controls make control risk high, so the auditor expands compliance testing. See [Assessing the Risk of Material Noncompliance](/aud/attestation-and-review-engagements/reporting-on-compliance#assessing-the-risk-of-material-noncompliance).",
       "followups": [
         "What makes a risk of material noncompliance pervasive?",
         "Why is materiality set for each major program?",
         "How would a low assessed risk change the testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01247.mcq-explain-choices": 1,
-    "MCQ-AUD-01247.mcq-concept": 1,
+    "MCQ-AUD-01247.mcq-explain-choices": 2,
+    "MCQ-AUD-01247.mcq-concept": 2,
     "MCQ-AUD-01247.mcq-remember": 1
   }
 }

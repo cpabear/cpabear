@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00210.mcq-concept.v1",
+      "id": "MCQ-TCP-00210.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the exclusion ratio for annuity payments, including what happens once the investment has been fully recovered.\n\nIn plain English, each annuity payment returns part of what the owner paid in, tax-free, and the rest is income. But the owner can recover the investment only once. When the tax-free parts add up to the full investment, the exclusion stops, and every later payment is fully taxable.\n\nThe rules from the chapter:\n\n1. Exclusion ratio = investment in the contract ÷ expected return.\n2. Each payment's tax-free part = payment × exclusion ratio.\n3. Once the full investment is recovered, every later payment is fully taxable.\n\n| Jordan | Amount |\n|---|---:|\n| Exclusion ratio: $90,000 ÷ $135,000 | 2/3 |\n| Tax-free part of each $750 payment | $500 |\n| Taxable part of each payment | $250 |\n| Recovered after 174 payments: 174 × $500 | $87,000 |\n| Investment left to recover | $3,000 |\n| Payments needed to recover it: $3,000 ÷ $500 | 6 |\n\nSo this year has two parts:\n\n| Payments | Taxable each | Taxable total |\n|---|---:|---:|\n| First 6 | $250 | $1,500 |\n| Last 6 | $750 | 4,500 |\n| Total | | $6,000 |\n\nThe answer is $6,000. See [Annuities](/tcp/personal-financial-planning/#annuities).",
+      "text": "Each annuity payment returns some of the owner's investment tax-free, and the rest is income. The investment can be recovered only once.\n\n- The **exclusion ratio** is the investment divided by the expected return.\n- Each payment times that ratio is tax-free.\n- Once the whole investment has come back, every later payment is fully taxable.\n\nJordan is close to the end of recovery. So the first payments this year are still split, and the later ones are fully taxable. See [Annuities](/tcp/personal-financial-planning/#annuities).",
       "followups": [
         "How much of next year's payments will be taxable?",
         "Do annuity costs usually exceed mutual fund fees?",
         "How long did it take Jordan to recover the $90,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00210.mcq-steps.v1",
+      "id": "MCQ-TCP-00210.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the exclusion ratio.** $90,000 ÷ $135,000 = 2/3.\n2. **Split one payment.** Tax-free: $750 × 2/3 = $500. Taxable: $750 - $500 = $250.\n3. **Find what Jordan has recovered so far.** 174 × $500 = $87,000.\n4. **Find what is left to recover.** $90,000 - $87,000 = $3,000.\n5. **Count the payments that finish recovery.** $3,000 ÷ $500 = 6 payments.\n6. **Tax the first 6 payments at the ratio.** 6 × $250 = $1,500.\n7. **Tax the last 6 payments in full.** 6 × $750 = $4,500.\n8. **Add them.** $1,500 + $4,500 = $6,000.\n\nAnswer: $6,000.\n\nExam tip: when an annuity question gives the number of payments already received, it is testing the end of recovery. Multiply the tax-free part by the payments so far and compare the result with the investment.",
+      "text": "1. **Exclusion ratio:** $90,000 ÷ $135,000 = 2/3.\n2. **Split a payment:** $750 × 2/3 = $500 tax-free and $250 taxable.\n3. **Find what remains:** 174 payments × $500 = $87,000 recovered, so $90,000 - $87,000 = $3,000.\n4. **Count the payments to finish:** $3,000 ÷ $500 = 6.\n5. **Tax those 6:** 6 × $250 = $1,500.\n6. **Tax the other 6 in full:** 6 × $750 = $4,500.\n7. **Total:** $1,500 + $4,500 = **$6,000**.",
       "followups": [
         "What if Jordan had paid $99,000 for the annuity?",
         "How much does Jordan receive tax-free this year?",
         "Is the taxable part ordinary income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00210.mcq-explain-choices": 1,
-    "MCQ-TCP-00210.mcq-concept": 1,
-    "MCQ-TCP-00210.mcq-steps": 1
+    "MCQ-TCP-00210.mcq-concept": 2,
+    "MCQ-TCP-00210.mcq-steps": 2
   }
 }

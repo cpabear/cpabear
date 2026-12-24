@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00783.mcq-concept.v2",
+      "id": "MCQ-TCP-00783.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests family attribution under §267(c), and the limit that stops it after one step.\n\nIn plain English, a taxpayer is treated as owning every share held by close family, added in full. But \"family\" is a short list, and shares that reach someone through family cannot be passed along to that person's family.\n\nThe rules:\n\n- **Family** under §267 means brothers and sisters, a spouse, ancestors, and lineal descendants. In-laws, aunts, uncles, nieces, nephews, and cousins are not family.\n- **No double family attribution:** stock attributed to someone under the family rule cannot be attributed again under it.\n\n| Owner | Relationship to Rowan | Counted? | Shares |\n|---|---|---|---:|\n| Rowan | Herself | Yes | 100 |\n| Taylor | Spouse | Yes | 300 |\n| Blair | Sister | Yes | 150 |\n| Drew | Husband's brother | No | 0 |\n| Total | | | 550 |\n\nDrew's shares are attributed to Taylor, his brother, but they stop there. Rowan has no family tie to Drew herself, and the shares cannot take a second step through Taylor. 550 ÷ 1,000 = 55%, more than 50%, so Rowan and Honey Entertainment are related parties. See [Family Attribution](/tcp/property-transactions/related-party-transactions#family-attribution).",
+      "text": "§267(c) adds the stock of close family in full, but stops after one step.\n\n- **Family** means siblings, spouse, ancestors, and lineal descendants. In-laws, aunts, uncles, and cousins are not family.\n- Stock attributed under the family rule cannot be attributed again under it.\n\nSo Rowan counts 100 shares owned directly, Taylor's 300, and Blair's 150. Drew's 250 are attributed to Taylor, Drew's brother, but cannot pass on to Rowan. Rowan ends with 550 ÷ 1,000 = 55%, over 50%, so Rowan and Honey are related. See [Family Attribution](/tcp/property-transactions/related-party-transactions#family-attribution).",
       "followups": [
         "Which rules use §318 instead of §267?",
         "What if Drew were Rowan's own brother?",
         "Can stock attributed from a corporation pass on to family?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00783.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00783.mcq-explain-choices": 2,
-    "MCQ-TCP-00783.mcq-concept": 2,
+    "MCQ-TCP-00783.mcq-concept": 3,
     "MCQ-TCP-00783.mcq-steps": 2
   }
 }

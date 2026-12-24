@@ -3,33 +3,33 @@
   "hash": "894dad78f067",
   "answers": [
     {
-      "id": "MCQ-BAR-00891.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00891.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the sewer system. It is the only activity that meets both conditions for a segment and whose results the fund statements do not already show on their own.\n\n**The airport.** The airport meets both conditions: revenue bonds payable from airport fees, and an indenture, an outside party, requiring separate accounts. But it is its own enterprise fund, reported as a major fund. Its column in the proprietary fund statements already shows its net position, operating results, and cash flows, so no segment disclosure is required.\n\n**The sewer system.** This is the answer. Its revenue bonds are payable from sewer fees, so it has revenue-backed debt, and the bond indenture requires its revenues, expenses, gains and losses, assets, and liabilities to be accounted for separately. Because it shares the utility fund with the water system, the fund's column blends the two, and sewer bondholders cannot see their system's results there. The notes present a condensed statement of net position, a condensed statement of revenues, expenses, and changes in net position, and a condensed statement of cash flows for the sewer system.\n\n**The golf course.** The golf course has the right kind of debt, revenue bonds payable from golf fees, but fails the second condition. The requirement to account for it separately must come from an external party. Management's own choice to track it does not create a segment.\n\n**The parking garages.** State law does require separate accounts, but the debt condition fails. General obligation bonds are backed by the city's full faith and credit, not by a revenue stream pledged from the garages.",
+      "text": "The answer is the sewer system. It meets both segment conditions, and the fund statements do not already show its results alone.\n\n**The airport.** It meets both conditions, but it is its own major enterprise fund. Its column already shows its results, so no segment note is needed.\n\n**The sewer system.** This is the answer. It has revenue bonds payable from sewer fees, and the indenture requires separate accounts. It is blended with water in the utility fund, so the notes present its condensed statements.\n\n**The golf course.** It has pledged revenue debt, but the separate accounting is management's own choice. An outside party must require it.\n\n**The parking garages.** State law requires separate accounts, but general obligation bonds are not backed by a pledged revenue stream.",
       "followups": [
         "What would the sewer system's segment note include?",
         "What if the airport were reported as a nonmajor fund?",
         "Who counts as an external party for this test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00891.mcq-concept.v1",
+      "id": "MCQ-BAR-00891.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when an enterprise fund activity is a **segment** that needs its own condensed statements in the notes.\n\nThe idea: one enterprise fund often holds several activities, each with its own revenue bonds. Each set of bondholders cares about the activity that pays them, but the fund's column blends that activity with the others. Segment information pulls the activity back out.\n\nThe rule: a segment is an identifiable activity, reported as or within an enterprise fund, that meets two conditions:\n\n1. It has revenue bonds or other debt outstanding, with a revenue stream pledged in support of that debt.\n2. An external party, such as the bond indenture, requires its revenues, expenses, gains and losses, assets, and liabilities to be accounted for separately.\n\nFor each segment, the notes give condensed versions of its three statements. No disclosure is needed when the fund is itself the segment and is reported as a major fund, because its own column already shows the same information.\n\n| Activity | Pledged revenue debt? | External requirement? | Disclosure? |\n|---|---|---|---|\n| Airport | Yes | Yes (indenture) | No: a major fund that is itself the segment |\n| Sewer system | Yes | Yes (indenture) | Yes: blended with water in the utility fund |\n| Golf course | Yes | No: management's choice | No |\n| Parking garages | No: general obligation bonds | Yes (state law) | No |\n\nOnly the sewer system needs segment information. See [Segment Information](/bar/governmental-financial-statements/proprietary-funds-financial-statements#segment-information).",
+      "text": "One enterprise fund can hold several activities, each with its own bondholders. Segment information shows each such activity separately in the notes.\n\nA **segment** is an identifiable activity, reported as or within an enterprise fund, that has:\n\n1. revenue bonds or other debt with a pledged revenue stream, and\n2. an external requirement, such as a bond indenture, to account separately for its revenues, expenses, gains and losses, assets, and liabilities.\n\nNo disclosure is needed when the segment is itself a whole fund reported as major, like the airport. See [Segment Information](/bar/governmental-financial-statements/proprietary-funds-financial-statements#segment-information).",
       "followups": [
         "Why don't general obligation bonds meet the debt condition?",
         "Which three condensed statements does a segment note present?",
         "Could the water system also be a segment here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00891.mcq-explain-choices": 1,
-    "MCQ-BAR-00891.mcq-concept": 1,
+    "MCQ-BAR-00891.mcq-explain-choices": 2,
+    "MCQ-BAR-00891.mcq-concept": 2,
     "MCQ-BAR-00891.mcq-remember": 1
   }
 }

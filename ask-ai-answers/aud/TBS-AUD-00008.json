@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00008",
+  "hash": "e9e6b7e8d5ba",
+  "answers": [
+    {
+      "id": "TBS-AUD-00008.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "For each identified control, the auditor asks whether it is designed effectively and whether it has been implemented.\n\n- **COSO.** Internal control has five components and 17 principles. Each entity-level control serves one principle.\n- **Design.** A control that cannot prevent or detect what it aims at is not designed effectively.\n- **Implementation.** It means the control is in use. Inquiry alone does not show that.\n- **Scope.** General IT controls matter only for applications subject to risks from IT that bear on identified controls.\n\nOperating effectiveness is a separate question, which Brannock's team does not plan to test for entity-level controls. See [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
+      "followups": [
+        "What are the five COSO components?",
+        "How does design differ from implementation?",
+        "Why isn't inquiry enough to show implementation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00008.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Ethics (B2).** The signed code and the CEO's ethics cases show commitment to integrity, which is control environment, Principle 1.\n2. **Fraud workshop (B3).** The workshop looks at how fraud could happen, which is risk assessment, Principle 8: considers the potential for fraud.\n3. **Deficiency log (B4).** Logging and reviewing deficiencies until they are fixed is monitoring activities, Principle 17: evaluates and communicates deficiencies.\n4. **E1 design (second table, B2).** The only procedure was asking the HR director. That does not show the control is in use, so it is not yet determined.\n5. **Audit committee (B3).** The minutes and questionnaires show independent directors doing real oversight. It is designed effectively and implemented.\n6. **Workshop design (B4).** It leaves out fraudulent financial reporting and management override. That is a control deficiency: the control is not designed effectively.\n7. **Log review (B5).** No review is recorded after March. The design is sound, but the control is not implemented, which is a control deficiency.\n8. **G1 users (third table, B2).** The user report and the refused test show the restriction is designed effectively and implemented.\n9. **G2 passwords (B3).** The system is set to 6 characters with no lockout. The policy is sound but not implemented, which is a control deficiency.\n10. **G3 changes (B4).** The IT manager writes, approves and moves changes with no other review. The control is not designed effectively.\n11. **G4 backups (B5).** A written policy and an inquiry do not show that backups happen. Implementation is not yet determined.\n12. **G5 website (B6).** The website has no link to the ERP or the network, so no evaluation is needed; it is not relevant to the financial statements.",
+      "followups": [
+        "What evidence would show E1 is implemented?",
+        "Why would testing the fraud workshop add nothing?",
+        "Which IT applications need general IT controls evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00008.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Planning Memo.** For the second and third tables, note which systems the team relies on and why the ERP is subject to IT risks. Note that operating effectiveness of entity-level controls will not be tested. Check what the website can and cannot do, and whether it connects to anything, for G5. You can skip Brannock's size and revenue.\n\n**Risk Assessment Procedures and Results.** Each row's description feeds the first table: match it to a principle by its purpose. For the other tables, read the description for design, then the results for use. Ask whether the procedures went beyond inquiry, and whether the control as described would prevent or detect what it aims at. Compare settings, dates and scope with what the control requires.",
+      "followups": [
+        "What makes a control designed effectively?",
+        "What procedures show a control has been implemented?",
+        "What are the principles of the control environment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00008.tbs-concept": 1,
+    "TBS-AUD-00008.tbs-steps": 1,
+    "TBS-AUD-00008.tbs-exhibits": 1
+  }
+}

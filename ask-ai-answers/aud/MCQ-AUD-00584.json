@@ -3,33 +3,33 @@
   "hash": "23d2cf2e192e",
   "answers": [
     {
-      "id": "MCQ-AUD-00584.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00584.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is evaluating the estimate of the allowance for credit losses. Even when internal audit meets every condition, the external auditor makes all significant judgments and does more of the work directly as the judgment involved and the assessed risk of material misstatement rise.\n\n**Testing the approval of routine purchase orders under $5,000.** This is routine, low-risk work that involves little judgment: either the approval is there or it is not. It is where the external auditor can use the most of internal audit's work.\n\n**Recounting petty cash at the branch offices.** Counting cash is objective and usually low risk, so the external auditor can use more of internal audit's work here.\n\n**Testing the monthly reconciliation of the payroll bank account.** A reconciliation involves little judgment and can be reperformed, so internal audit's work can be used once the external auditor has tested some of it.\n\n**Evaluating the estimate of the allowance for credit losses.** This is the answer. An accounting estimate rests on significant judgment and usually carries a higher assessed risk of material misstatement. Those are the factors that push the external auditor to do the work itself, and the significant judgments in it are the external auditor's alone.\n\nIn every area, the external auditor still performs procedures on internal audit's work, including reperforming some of it, before using it.",
+      "text": "The answer is evaluating the estimate of the allowance for credit losses. The more judgment and risk involved, the more work the external auditor does directly.\n\n**Testing the approval of routine purchase orders under $5,000.** This is routine, low-risk work with little judgment, so much of internal audit's work can be used.\n\n**Recounting petty cash at the branch offices.** Counting cash is objective and usually low risk, so relying more on internal audit is fine.\n\n**Testing the monthly reconciliation of the payroll bank account.** This takes little judgment and can be reperformed, so internal audit's work can be used after some testing.\n\n**Evaluating the estimate of the allowance for credit losses.** This is the answer. An estimate rests on significant judgment and usually carries higher risk. Significant judgments are the external auditor's alone.",
       "followups": [
         "Can the external auditor use any internal audit work on estimates?",
         "What procedures does the auditor perform on internal audit's work?",
         "How does weaker objectivity change the amount of work used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00584.mcq-concept.v1",
+      "id": "MCQ-AUD-00584.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how much of the internal audit function's work the external auditor may use, once the function qualifies.\n\nMeeting the three conditions (objectivity, competence, and a systematic and disciplined approach) lets the external auditor use the function's work. It does not decide how much. The external auditor makes all significant judgments and does more of the work directly when:\n\n- The work involves more judgment\n- The assessed risk of material misstatement is higher\n- The function's objectivity is less strongly supported\n- Its competence is lower\n\nBefore using any of the work, the external auditor performs procedures on it, including reperforming some of it, and the documentation records the evaluation of the function, the work used, and those procedures.\n\n| Area at Bear | What the work involves | Use of internal audit's work |\n|---|---|---|\n| Approval of routine purchase orders | Little judgment, low risk | Much |\n| Petty cash recount | Objective counting, usually low risk | Much |\n| Payroll bank reconciliation | Little judgment; can be reperformed | Much, after testing some |\n| Allowance for credit losses | Significant judgment, usually higher risk | Least |\n\nApplied to Bear: the function meets every condition, so objectivity and competence do not separate the areas. Judgment and risk do. The allowance for credit losses is an accounting estimate that combines significant judgment with a usually higher assessed risk, so the external auditor does the most of that work directly. See [How Much to Use](/aud/audit-evidence-and-procedures/using-the-work-of-others#how-much-to-use).",
+      "text": "Meeting the three conditions lets the external auditor use internal audit's work. It does not decide how much. The external auditor makes all significant judgments, and does more work directly when:\n\n- The work involves more judgment\n- The assessed risk of material misstatement is higher\n- The function's objectivity is less strongly supported\n- Its competence is lower\n\nBefore using any of the work, the external auditor tests it, including reperforming some. At Bear, the areas differ mainly in judgment and risk, and the credit loss allowance is highest in both. See [How Much to Use](/aud/audit-evidence-and-procedures/using-the-work-of-others#how-much-to-use).",
       "followups": [
         "What does reperforming internal audit's work involve?",
         "Who makes the significant judgments in the audit?",
         "What must the documentation record about using internal audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00584.mcq-explain-choices": 1,
-    "MCQ-AUD-00584.mcq-concept": 1,
+    "MCQ-AUD-00584.mcq-explain-choices": 2,
+    "MCQ-AUD-00584.mcq-concept": 2,
     "MCQ-AUD-00584.mcq-remember": 1
   }
 }

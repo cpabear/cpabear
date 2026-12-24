@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00699.mcq-concept.v1",
+      "id": "MCQ-ISC-00699.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what each kind of description is built around.\n\nThe idea: every description presents controls, and controls need a target, something they are trying to achieve. The two frameworks set that target differently because they serve different readers.\n\n- A **SOC 2®** description is built around the service organization's principal service commitments and system requirements, the promises it makes about security, availability, and the other categories. The Trust Services Criteria are then the measure of whether the controls meet them.\n- A **SOC 1®** description is built around **control objectives that management specifies**, aimed at the services that affect user entities' financial reporting, such as an objective that payroll is calculated accurately.\n\n| | SOC 1® | SOC 2® |\n|---|---|---|\n| The goals the controls aim at | Control objectives management specifies | Principal commitments and system requirements |\n| The yardstick for the description | Management's criteria, with at least the AT-C 320.15 elements | DC section 200 (DC1 to DC9) |\n| Extra judgment for the service auditor | Whether the objectives are reasonable in the circumstances | None: the criteria are fixed |\n\nCUECs and classes of transactions appear in a SOC 1® description too, but neither sets the goals: CUECs are controls the design assumes user entities perform, and classes of transactions describe the services. So in Bear Co.'s SOC 1® description, the control objectives play the role the commitments and requirements play in the SOC 2® description. See [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
+      "text": "Controls need a target, and the two frameworks set it differently.\n\n| | SOC 1® | SOC 2® |\n|---|---|---|\n| What controls aim at | Control objectives management specifies | Principal commitments and system requirements |\n| Yardstick for the description | Management's criteria, with at least the AT-C 320.15 elements | DC section 200 (DC1 to DC9) |\n\nSOC 1® objectives concern services that affect users' financial reporting, such as calculating payroll accurately. CUECs and classes of transactions also appear, but they do not set goals. So the control objectives play the role that commitments and requirements play in SOC 2®.\n\nSee [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
       "followups": [
         "Why does only SOC 1® judge objectives for reasonableness?",
         "Which SOC 2® disclosures have no SOC 1® counterpart?",
         "What happens if a needed control objective is missing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00699.mcq-explain-choices": 1,
-    "MCQ-ISC-00699.mcq-concept": 1,
+    "MCQ-ISC-00699.mcq-concept": 2,
     "MCQ-ISC-00699.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "66110faa9bd5",
   "answers": [
     {
-      "id": "MCQ-ISC-00100.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00100.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is comparing the live settings with the approved baseline every week. The controller wants a control that would **detect** an unapproved change to the 2% tolerance, and a periodic comparison with the baseline is the only detective control among the choices.\n\n**Requiring an approved change request before any parameter is changed.** This is a preventive control, and Polar already has it. It makes an unauthorized change less likely, but an administrator who changes the tolerance without a request simply bypasses it, and it leaves nothing behind to catch the change.\n\n**Comparing the live settings with the approved baseline every week.** This is the answer. Any change to the tolerance, approved or not, shows up as a difference between the live setting and the baseline. Tracing each difference to an approved change request then separates authorized changes from unauthorized ones. The comparison is often done with an automated tool that flags differences.\n\n**Limiting the ability to change parameters to two system administrators.** Restricting access is also preventive and also already in place. It narrows who could make the change, but it would not reveal one of the two administrators making it.\n\n**Documenting the approved tolerance in a baseline configuration.** The baseline is the reference point a detective comparison needs, and Polar already has one. Writing it down does not by itself reveal a change to the live setting; someone has to compare the two.\n\nThree of the choices describe controls Polar already has. The stem is asking what is missing: something that looks at the live system after the fact.",
+      "text": "The answer is comparing the live settings with the approved baseline every week. It detects a change that was not approved.\n\n**Requiring an approved change request before any parameter is changed.** This is preventive and already in place. Someone who skips the request leaves nothing to catch the change.\n\n**Comparing the live settings with the approved baseline every week.** This is the answer. Any difference shows up and can be traced to an approved request, or found unauthorized.\n\n**Limiting the ability to change parameters to two system administrators.** This is preventive too. It would not reveal a change made by one of those two.\n\n**Documenting the approved tolerance in a baseline configuration.** The baseline is only the reference. Someone has to compare the live setting with it.",
       "followups": [
         "What should happen when the comparison finds a difference?",
         "What other parameters belong in a baseline configuration?",
         "How would an auditor test these parameter controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00100.mcq-concept.v1",
+      "id": "MCQ-ISC-00100.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests controls over configuration parameters, and the difference between preventive and detective controls.\n\nThe idea in plain English: much of a system's behavior is set by parameters, not code. Polar's 2% match tolerance is one setting, but it decides whether every invoice is checked against its purchase order. Changing it can weaken a control for every transaction without touching a line of code.\n\nThe rule: a sound design does four things.\n\n| Control | Type |\n|---|---|\n| Documents the approved settings in a baseline configuration | Foundation for detection |\n| Restricts who can change parameters | Preventive |\n| Routes every change through change management | Preventive |\n| Periodically compares the live settings with the baseline | Detective |\n\nPreventive controls make an unauthorized change less likely, but they cannot reveal one that happens anyway: an administrator with access who skips the change request leaves the preventive controls nothing to catch. Detection needs something that looks at the live system afterward. Comparing the live settings with the baseline catches any difference, and tracing each difference to an approved request separates authorized changes from unauthorized ones.\n\nApplied to Polar, the baseline, the two-administrator restriction, and the change request requirement are all in place. The controller wants to detect an unapproved change, so the missing piece is the weekly comparison of live settings with the baseline. See [Configuration Parameters](/isc/information-systems/change-management#configuration-parameters).",
+      "text": "Much of a system's behavior is set by parameters. Changing one, such as the match tolerance, can weaken a control without any code change.\n\n| Control | Type |\n|---|---|\n| Restrict who can change parameters | Preventive |\n| Route changes through change management | Preventive |\n| Compare live settings with the baseline | Detective |\n\nThe baseline, the documented approved settings, is what the comparison checks against. Preventive controls cannot reveal a change that slips past them. Only checking the live system afterward can.\n\nSee [Configuration Parameters](/isc/information-systems/change-management#configuration-parameters).",
       "followups": [
         "What happened at Bear Co. when the tolerance drifted?",
         "Why is a baseline needed before any comparison?",
         "Should the baseline change after an approved parameter change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00100.mcq-explain-choices": 1,
-    "MCQ-ISC-00100.mcq-concept": 1,
+    "MCQ-ISC-00100.mcq-explain-choices": 2,
+    "MCQ-ISC-00100.mcq-concept": 2,
     "MCQ-ISC-00100.mcq-remember": 1
   }
 }

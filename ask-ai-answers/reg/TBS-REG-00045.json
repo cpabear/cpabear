@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00045",
+  "hash": "d1579260a3e9",
+  "answers": [
+    {
+      "id": "TBS-REG-00045.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An S corporation shareholder may deduct losses only up to stock basis plus debt basis. Anything above that is suspended and carried forward.\n\n- **Order.** Stock basis goes up for income, then down for distributions, then nondeductible expenses, then losses and deductions.\n- **Debt basis.** It comes only from money the corporation owes the shareholder. A guarantee gives none until the shareholder actually pays.\n- **Proration.** When losses exceed basis, the limit is spread across the loss items in proportion. Each keeps its character.\n\nHere, test every loan by asking whether Halberd owes it to Nadia or Owen. See [Losses limited to stock and debt basis](/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis).",
+      "followups": [
+        "Why doesn't a loan guarantee create debt basis?",
+        "How is debt basis restored after losses?",
+        "What other limits apply after the basis limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00045.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Nadia's stock basis (B2).** The Shareholder Basis Records give $33,500. From the Schedule K Summary, add $3,000 of tax-exempt interest, then subtract the $6,000 distribution and $1,500 of nondeductible expenses. The result is $29,000.\n2. **Owen's stock basis (C2).** Start with $17,000, add the tax-exempt interest, then subtract the distribution and nondeductible expenses: $17,000 + $2,000 - $4,000 - $1,000 = $14,000.\n3. **Nadia's debt basis (B3).** Halberd owes Nadia $25,000 under a note that no loss has reduced, so enter $25,000.\n4. **Owen's debt basis (C3).** The Loan File Notes show that only the $10,000 Owen paid the bank, which Halberd now owes back, counts. The guarantee itself and Ken's loan add nothing.\n5. **Nadia's deductible ordinary loss (B4).** Losses are $54,000 + $18,000 = $72,000. Basis is $29,000 + $25,000 = $54,000, or 75% of the losses. The ordinary part allowed is $54,000 × 75% = $40,500.\n6. **Owen's deductible ordinary loss (C4).** Losses are $36,000 + $12,000 = $48,000. Basis is $14,000 + $10,000 = $24,000, or 50%. The ordinary part allowed is $36,000 × 50% = $18,000.\n7. **Suspended losses (B5 and C5).** Subtract all basis used, for both loss types, from total losses. Nadia carries forward $72,000 - $54,000 = $18,000. Owen carries forward $48,000 - $24,000 = $24,000.",
+      "followups": [
+        "How long can suspended S corporation losses be carried?",
+        "What if Owen lent Halberd more money next year?",
+        "What does the election to reorder basis reductions do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00045.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule K Summary.** Use each shareholder's column. The loss, tax-exempt, nondeductible, and distribution lines all affect basis, and the section 1231 loss competes with the ordinary loss for it.\n\n**Shareholder Basis Records.** Start each stock basis from here. The note and the paragraph on Nadia's loan are for debt basis. The statement that no election was made sets the order of the reductions.\n\n**Loan File Notes.** This is for debt basis. For each loan, decide whether Halberd owes the money to a shareholder, and how much of it. The $1,500 of interest is already inside the ordinary loss, so do not adjust for it again.",
+      "followups": [
+        "Which loans can create debt basis?",
+        "In what order is stock basis adjusted?",
+        "How are losses split when basis runs short?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00045.tbs-concept": 1,
+    "TBS-REG-00045.tbs-steps": 1,
+    "TBS-REG-00045.tbs-exhibits": 1
+  }
+}

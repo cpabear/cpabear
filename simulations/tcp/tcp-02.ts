@@ -719,7 +719,7 @@ const ashworth: TbsQuestion = {
             "A single-premium deferred annuity",
           ],
           "20-year level term life insurance",
-          "The need is large and temporary: it shrinks as the children grow up and the mortgage is paid down. Term coverage buys the most death benefit for each premium dollar and has no cash value the family needs. Whole and universal life build cash value at a much higher premium, and an annuity pays during life rather than at death. The death benefit of any of the policies would be free of income tax under §101(a).",
+          "The need is large but temporary, because it shrinks as the children grow up and the mortgage is paid down. Term coverage buys the most death benefit for each premium dollar. Whole and universal life build cash value the family does not need, at a much higher premium. An annuity pays during life rather than at death.",
         ),
       ],
       [

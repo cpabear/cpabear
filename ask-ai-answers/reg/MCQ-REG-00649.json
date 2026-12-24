@@ -3,33 +3,33 @@
   "hash": "a164f588b99e",
   "answers": [
     {
-      "id": "MCQ-REG-00649.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00649.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Schedule M-1, because its year-end total assets are under $10 million. For a corporation filing Form 1120, the Schedule M-3 requirement turns on one number: total assets on the last day of the tax year, as shown on Schedule L. Kodiak's were $9.4 million.\n\n**Schedule M-3, because it filed Schedule M-3 for 2025.** This treats one year's filing as a commitment. The test is applied fresh each year to that year's year-end total assets, and filing Schedule M-3 one year does not require it the next.\n\n**Schedule M-3, because its total assets topped $10 million on January 1.** This uses the wrong date. The $10.6 million is where Kodiak started 2026. The test for 2026 looks at December 31, 2026, when Kodiak had $9.4 million.\n\n**Schedule M-3, because its total receipts are over $10 million.** This applies the threshold to the wrong figure. For Form 1120, the $10 million threshold measures total assets, not receipts. Receipts come into play only at the small end: a corporation with total receipts and total assets both under $250,000 need not complete Schedule M-1 at all.\n\n**Schedule M-1, because its year-end total assets are under $10 million.** This is the answer. $9.4 million is below $10 million, so Schedule M-1 is enough. Kodiak may still file Schedule M-3 voluntarily if it wants to.\n\nEach wrong choice rests on a true fact from the question: the 2025 filing, the January 1 assets, and the $14 million of receipts. None of them is part of the test.",
+      "text": "The answer is Schedule M-1, because its year-end total assets are under $10 million. For Form 1120, the Schedule M-3 test uses total assets on the last day of the tax year, as shown on Schedule L. Kodiak's were $9.4 million.\n\n**Schedule M-3, because it filed Schedule M-3 for 2025.** The test is applied fresh each year, so one filing commits no one.\n\n**Schedule M-3, because its total assets topped $10 million on January 1.** This uses the wrong date. The test for 2026 looks at December 31, 2026, not at the $10.6 million on January 1.\n\n**Schedule M-3, because its total receipts are over $10 million.** The threshold measures total assets, not receipts. Receipts matter only at the low end: with receipts and assets both under $250,000, even Schedule M-1 is not required.\n\n**Schedule M-1, because its year-end total assets are under $10 million.** This is the answer. Kodiak may still file Schedule M-3 voluntarily.",
       "followups": [
         "Can Kodiak still choose to file Schedule M-3 for 2026?",
         "When can a corporation skip Schedule M-1 entirely?",
         "Which schedule shows the year-end total assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00649.mcq-concept.v1",
+      "id": "MCQ-REG-00649.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which reconciliation a corporation attaches to Form 1120. Both schedules explain the gap between book income and taxable income. Schedule M-3 does it in far more detail, line by line, splitting each difference into its temporary and permanent parts, which helps the IRS spot issues for examination. The IRS asks for that detail only from larger corporations, and it measures size by total assets.\n\n| Total assets on the last day of the tax year | Reconciliation |\n|---|---|\n| $10 million or more | Schedule M-3 |\n| Less than $10 million | Schedule M-1, or Schedule M-3 voluntarily |\n\nTwo details settle most questions on this rule. First, the test uses total assets at the end of the year, as shown on Schedule L, not at the start of the year and not receipts. Second, it is applied fresh each year, so a corporation that filed Schedule M-3 one year, whether required to or not, starts over the next.\n\nKodiak's total assets on December 31, 2026, were $9.4 million, so it files Schedule M-1. The $10.6 million on January 1, the $14 million of receipts, and the 2025 Schedule M-3 play no part. See [Schedule M-1 or Schedule M-3?](/reg/taxation-of-entities/book-tax-differences#schedule-m-1-or-schedule-m-3).",
+      "text": "Schedules M-1 and M-3 both explain the gap between book income and taxable income. Schedule M-3 does it in much more detail, so the IRS requires it only of larger corporations.\n\n| Total assets on the last day of the tax year | Reconciliation |\n|---|---|\n| $10 million or more | Schedule M-3 |\n| Less than $10 million | Schedule M-1, or Schedule M-3 voluntarily |\n\nThe test uses total assets at the end of the year, as shown on Schedule L, not at the start and not receipts. It is applied fresh each year.\n\nKodiak ended 2026 with $9.4 million, so it files Schedule M-1. See [Schedule M-1 or Schedule M-3?](/reg/taxation-of-entities/book-tax-differences#schedule-m-1-or-schedule-m-3).",
       "followups": [
         "What extra detail does Schedule M-3 report?",
         "Where does Schedule M-1 start and end?",
         "Why does the IRS want temporary and permanent split out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00649.mcq-explain-choices": 1,
-    "MCQ-REG-00649.mcq-concept": 1,
+    "MCQ-REG-00649.mcq-explain-choices": 2,
+    "MCQ-REG-00649.mcq-concept": 2,
     "MCQ-REG-00649.mcq-remember": 1
   }
 }

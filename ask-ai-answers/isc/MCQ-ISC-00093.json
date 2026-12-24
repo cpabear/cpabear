@@ -3,33 +3,33 @@
   "hash": "00e452fa7c27",
   "answers": [
     {
-      "id": "MCQ-ISC-00093.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00093.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that some invoice amounts were altered. The record counts agree and the hash totals of vendor numbers agree, so the same invoices arrived for the same vendors. Only the dollar total differs: $3,480,000 - $3,435,000 = $45,000.\n\n**Some invoices were dropped.** A dropped invoice would lower the record count in the new system below 1,250. Both systems show 1,250 open invoices.\n\n**Some invoices were duplicated.** A duplicated invoice would raise the record count above 1,250. The counts agree, so no invoice was copied twice.\n\n**Some invoice amounts were altered.** This is the answer. Each control total answers a different question, and only one of them disagrees. With the count and the vendor hash total in agreement, the dollar total is the only signal left, and it says the amounts on some invoices changed on the way in, by a net $45,000. Panda's team must find and correct those invoices before the business owners sign off and the system goes live.\n\n**Some invoices went to the wrong vendors.** Moving invoices to the wrong vendors would almost always change the hash total of vendor numbers, the sum of a field that means nothing as a total but changes when any value in it changes. The hash totals agree, so the vendor numbers arrived intact.\n\nThe 40 invoices more than 90 days past due are there to distract. How old an invoice is has nothing to do with whether it converted accurately.",
+      "text": "The answer is that some invoice amounts were altered. Record counts and vendor hash totals agree, but the dollar totals differ by $3,480,000 - $3,435,000 = $45,000.\n\n**Some invoices were dropped.** Dropped invoices would lower the count below 1,250, but both counts are 1,250.\n\n**Some invoices were duplicated.** Duplicates would raise the count, but the counts agree.\n\n**Some invoice amounts were altered.** This is the answer. The same invoices and vendors arrived, so only amounts could make the totals differ. They must be corrected before go-live.\n\n**Some invoices went to the wrong vendors.** That would almost always change the hash total of vendor numbers, which agrees.",
       "followups": [
         "What should Panda do before signing off on the conversion?",
         "Why is a hash total of vendor numbers meaningless as an amount?",
         "What if the count matched but the hash total differed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00093.mcq-concept.v1",
+      "id": "MCQ-ISC-00093.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests control totals in a data conversion: how comparing a few totals from the old and new systems reveals what went wrong on the way in.\n\nThe idea in plain English: you cannot eyeball 1,250 invoices, but you can add them up a few different ways in both systems. Each way of adding is sensitive to a different kind of error, so the pattern of which totals agree and which differ points to the problem.\n\n| Total that differs | What it means |\n|---|---|\n| Record count | Records were dropped or duplicated |\n| Dollar total (with the count agreeing) | Amounts were altered |\n| Hash total (with the count and dollar total agreeing) | Identifying fields, such as vendor or customer numbers, were changed |\n\nA hash total is the sum of a field with no meaning as a total, such as vendor numbers. No one cares what the vendor numbers add up to, but if any invoice's vendor number changes, the sum almost always changes too.\n\nApplied to Panda, the record counts agree at 1,250, which rules out dropped or duplicated invoices. The hash totals of vendor numbers agree at 9,876,540, so the identifying fields arrived intact. The dollar totals differ by $3,480,000 - $3,435,000 = $45,000. The only explanation consistent with all three is that the amounts on some invoices were altered. The 40 past-due invoices have no bearing on conversion accuracy. See [Data Conversion Controls](/isc/information-systems/change-management#data-conversion-controls).",
+      "text": "In a data conversion, control totals are compared between old and new systems. Each total catches a different kind of error.\n\n| Total that differs | What it suggests |\n|---|---|\n| Record count | Records dropped or duplicated |\n| Dollar total, count agreeing | Amounts altered |\n| Hash total of vendor numbers | Vendor numbers changed |\n\nA **hash total** is the sum of a field with no meaning as a total. It is useful only because a changed value usually changes the sum.\n\nSee [Data Conversion Controls](/isc/information-systems/change-management#data-conversion-controls).",
       "followups": [
         "Why is old data cleaned before the move?",
         "What balances do business owners reconcile before go-live?",
         "Why keep the old data read-only after conversion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00093.mcq-explain-choices": 1,
-    "MCQ-ISC-00093.mcq-concept": 1,
+    "MCQ-ISC-00093.mcq-explain-choices": 2,
+    "MCQ-ISC-00093.mcq-concept": 2,
     "MCQ-ISC-00093.mcq-remember": 1
   }
 }

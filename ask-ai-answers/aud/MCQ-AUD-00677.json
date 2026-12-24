@@ -3,33 +3,33 @@
   "hash": "b08a6f1830b9",
   "answers": [
     {
-      "id": "MCQ-AUD-00677.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00677.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the auditor must confirm them or directly access the holders' records. Kodiak is an issuer, so PCAOB AS 2310 applies: the auditor confirms cash and cash equivalents held by third parties, or obtains relevant and reliable evidence by directly accessing information maintained by a knowledgeable external source, such as the bank's or the broker's records.\n\n**The auditor decides whether to confirm, as a matter of judgment.** This describes the current AICPA standard for nonissuers, AU-C 505, which leaves confirming cash to the auditor's judgment, although confirming bank balances is standard practice. Kodiak is an issuer, so that standard does not govern.\n\n**Confirm the bank accounts but not the money market fund.** The PCAOB requirement covers cash equivalents held by third parties, not just bank balances. Kodiak reports the money market fund as a cash equivalent, and a broker holds it, so it is included.\n\n**Rely on the account statements Kodiak provided.** Statements that pass through the client's hands are less reliable than evidence the auditor obtains directly from the holder, and they do not meet the requirement.\n\n**Confirm them or directly access the holders' records.** This is the answer. It applies to all four balances: the three bank accounts and the money market fund.\n\nFor nonissuers, SAS 150 adds an explicit cash confirmation requirement, but it is effective for periods ending on or after December 15, 2028, and is not testable until 2029.",
+      "text": "The answer is that the auditor must confirm them or directly access the holders' records. Kodiak is an issuer, so PCAOB AS 2310 applies to cash and cash equivalents held by third parties.\n\n**The auditor decides whether to confirm, as a matter of judgment.** That is AU-C 505 for nonissuers. Kodiak is an issuer.\n\n**Confirm the bank accounts but not the money market fund.** The fund is a cash equivalent held by a broker, so it is included.\n\n**Rely on the account statements Kodiak provided.** Evidence passing through the client is less reliable and does not meet the requirement.\n\n**Confirm them or directly access the holders' records.** This is the answer, for all four accounts.",
       "followups": [
         "What counts as directly accessing a holder's records?",
         "Which banks would the auditor send requests to?",
         "What does the standard bank confirmation form ask?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00677.mcq-concept.v1",
+      "id": "MCQ-AUD-00677.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the PCAOB's requirement to confirm cash, and how it differs from the AICPA's current rule.\n\nCash held by a bank or broker is best supported by evidence from the holder itself, sent straight to the auditor, because it never passes through the client's hands. For issuers, the PCAOB has made that a requirement:\n\n| Audit | Standard | Cash and cash equivalents held by third parties |\n|---|---|---|\n| Issuer | PCAOB AS 2310, effective for fiscal years ending on or after June 15, 2025 | Must confirm, or directly access information held by a knowledgeable external source |\n| Nonissuer, today | AICPA AU-C 505 | Confirming is the auditor's judgment, though confirming bank balances is standard practice |\n| Nonissuer, later | SAS 150, effective for periods ending on or after December 15, 2028 | An explicit requirement, not testable until 2029 |\n\nThe requirement reaches cash equivalents too, so it is not limited to bank accounts. And the alternative to a confirmation is direct access to the holder's information, not a copy of a statement the client hands over.\n\nKodiak is an issuer with three bank accounts and a money market fund held by a broker and reported as a cash equivalent. All four are held by third parties, so the auditor must confirm them or directly access the bank's and broker's records. The statements Kodiak supplied do not satisfy the requirement. See [Confirming Cash](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#confirming-cash).",
+      "text": "Evidence straight from the holder is most reliable, since it never passes through the client.\n\n| Audit | Standard | Cash held by third parties |\n|---|---|---|\n| Issuer | AS 2310, for fiscal years ending on or after June 15, 2025 | Confirm or directly access a knowledgeable external source's information |\n| Nonissuer now | AU-C 505 | Auditor's judgment; confirming banks is standard practice |\n| Nonissuer later | SAS 150, for periods ending on or after December 15, 2028 | Explicit requirement, not testable until 2029 |\n\nKodiak is an issuer, so its broker-held money market fund counts too, and client-supplied statements do not suffice. See [Confirming Cash](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#confirming-cash).",
       "followups": [
         "Why are client-provided statements weaker evidence?",
         "Can confirmations go through an electronic intermediary?",
         "Must the auditor also confirm a closed bank account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00677.mcq-explain-choices": 1,
-    "MCQ-AUD-00677.mcq-concept": 1,
+    "MCQ-AUD-00677.mcq-explain-choices": 2,
+    "MCQ-AUD-00677.mcq-concept": 2,
     "MCQ-AUD-00677.mcq-remember": 1
   }
 }

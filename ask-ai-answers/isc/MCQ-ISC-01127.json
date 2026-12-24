@@ -3,32 +3,32 @@
   "hash": "6f85905ccefd",
   "answers": [
     {
-      "id": "MCQ-ISC-01127.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-01127.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the engagement partner's 11 years of close work with Polar's CFO. Long, close relationships between the engagement team and the service organization's management create a familiarity threat.\n\n**Firm staff designed the access review process the team now tests.** This is a self-review threat: the firm would be examining its own work. Designing an attest client's controls is also a management responsibility. It is a real threat, but not familiarity.\n\n**The partner has worked closely with Polar's CFO for 11 years.** This is the answer. After years of close work, a partner can become too sympathetic to management or too ready to accept its explanations, which is the familiarity threat.\n\n**Firm staff review Polar's security alerts each week as a control.** Operating or monitoring a control for the service organization is a management participation threat, and the firm would then be testing a control it performs itself. Again a threat, but of another kind.\n\n**The firm promotes Polar Ledger to prospective customers at trade shows.** Promoting the service organization's services is an advocacy threat, since the firm takes Polar's side with the very people who may come to rely on its report.\n\n| Threat | Example in a SOC engagement |\n|---|---|\n| Self-review | The firm helped design or implement the controls it examines |\n| Management participation | The firm operates or monitors controls |\n| Advocacy | The firm promotes the service organization's services |\n| Familiarity | Long, close relationships with management |\n\nThe $240,000 fee and Polar's 1,850 customers do not point to any of these threats.",
+      "text": "The answer is the partner's 11 years of close work with Polar's CFO. Long, close relationships with management create a familiarity threat to independence.\n\n**Firm staff designed the access review process the team now tests.** This is a self-review threat, because the firm would be examining its own work. It is a real threat, but not familiarity.\n\n**The partner has worked closely with Polar's CFO for 11 years.** This is the answer. After years of close work, a partner may become too sympathetic to management or too ready to accept its explanations.\n\n**Firm staff review Polar's security alerts each week as a control.** Operating or monitoring a control for the service organization is a management participation threat. The firm would also be testing a control it performs itself.\n\n**The firm promotes Polar Ledger to prospective customers at trade shows.** This is an advocacy threat. The firm takes Polar's side with the very people who may later rely on its report.",
       "followups": [
         "Must the firm be independent of Polar's customers?",
         "Does the inclusive method change the independence rules?",
         "Can the firm do a readiness assessment and the examination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-01127.mcq-concept.v1",
+      "id": "MCQ-ISC-01127.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the threats to independence in a SOC engagement and how to tell them apart.\n\nUsers rely on a SOC report because an independent CPA examined the controls. Anything that could bias the service auditor toward the service organization weakens that reliance, and the AICPA Code of Professional Conduct names the usual sources of bias as threats.\n\nThe rule: the service auditor must be independent of the service organization, and under the inclusive method of a subservice organization as well, though not of each user entity. The threats that usually arise are:\n\n- **Self-review:** the firm helped design or implement the controls it is examining.\n- **Management participation:** the firm operates or monitors controls for the service organization.\n- **Advocacy:** the firm promotes the service organization's services to prospective customers.\n- **Familiarity:** long, close relationships between the engagement team and the service organization's management.\n\nApplied to Polar: designing the access review process is self-review, reviewing security alerts as a control is management participation, and promoting Polar Ledger at trade shows is advocacy. The engagement partner's 11 years of close work with Polar's CFO is the familiarity threat: the partner may come to trust management's explanations too readily.\n\nSee [Independence](/isc/soc-engagements/planning-and-performing-soc-engagements#independence).",
+      "text": "Users rely on a SOC report because an independent CPA examined the controls. So the service auditor must be independent of the service organization, though not of each user entity.\n\nThe AICPA Code names the sources of bias as threats. The common ones here are:\n\n- **Self-review:** the firm examines controls it helped design or implement.\n- **Management participation:** the firm operates or monitors controls.\n- **Advocacy:** the firm promotes the service organization's services.\n- **Familiarity:** the engagement team has long, close relationships with management.\n\nThe partner's long, close work with Polar's CFO is familiarity.\n\nSee [Independence](/isc/soc-engagements/planning-and-performing-soc-engagements#independence).",
       "followups": [
         "Why is designing controls for a client a problem?",
         "When must the firm be independent of a subservice organization?",
         "Does monitoring controls for a client always impair independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-01127.mcq-explain-choices": 1,
-    "MCQ-ISC-01127.mcq-concept": 1
+    "MCQ-ISC-01127.mcq-explain-choices": 2,
+    "MCQ-ISC-01127.mcq-concept": 2
   }
 }

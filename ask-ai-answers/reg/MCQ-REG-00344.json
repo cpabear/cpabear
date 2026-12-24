@@ -3,33 +3,33 @@
   "hash": "5055cf0c6c26",
   "answers": [
     {
-      "id": "MCQ-REG-00344.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00344.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to file Form 3115 and deduct the missed depreciation in 2026 under §481(a). Not depreciating an asset is an impermissible method of accounting, and Grizzly used it on two consecutive returns, 2024 and 2025, so it has adopted that method. A method of accounting is changed, not amended.\n\n**Amend the 2024 and 2025 returns to claim it.** Amending fixes an error that ran on only one return. Once the same impermissible method appears on two or more consecutive returns, amending is not allowed, even though the statute of limitations is still open for both years.\n\n**Spread it over the machine's remaining recovery years.** Depreciation for later years still comes from the MACRS tables, which are not increased to make up for past omissions. The missed amount is recovered in one place: the §481(a) adjustment in the year of change.\n\n**Forgo it, since basis is not reduced for depreciation never claimed.** This gets the basis rule backward. Basis is reduced by depreciation allowed or allowable, so the machine has lost basis for 2024 and 2025 whether or not Grizzly claimed anything. Forgoing the deduction leaves Grizzly with the lower basis and no deduction.\n\n**File Form 3115 and deduct it in 2026 under §481(a).** This is the answer. Grizzly files Form 3115 with its 2026 return under the automatic consent procedures, claims the correct 2026 depreciation, and deducts the depreciation allowable for 2024 and 2025 as a negative §481(a) adjustment. An adjustment that reduces income is taken in full in the year of change.\n\nThe open statute of limitations is the bait: it makes amending look possible, but the number of returns the error ran on, not whether those years are open, decides the fix.",
+      "text": "The answer is to file Form 3115 and deduct the missed depreciation in 2026 under §481(a). Not depreciating an asset is an impermissible method. Grizzly used it on two consecutive returns, so it has adopted that method, which is changed, not amended.\n\n**Amend the 2024 and 2025 returns to claim it.** Amending fixes an error made on only one return. After two consecutive returns it is not allowed, even while those years are open.\n\n**Spread it over the machine's remaining recovery years.** Later years still use the MACRS tables. The missed amount comes back through the §481(a) adjustment.\n\n**Forgo it, since basis is not reduced for depreciation never claimed.** Basis falls by depreciation allowed or allowable, so Grizzly would lose basis and get no deduction.\n\n**File Form 3115 and deduct the catch-up amount in 2026.** This is the answer. A §481(a) adjustment that reduces income is taken in full in the year of change.",
       "followups": [
         "What if the machine was missing only from the 2025 return?",
         "How is a positive §481(a) adjustment taken into income?",
         "What if Grizzly sold the machine before fixing this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00344.mcq-concept.v2",
+      "id": "MCQ-REG-00344.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how to fix a depreciation error that started in an earlier year. Fixing the current year is not enough, and the right fix depends on how many returns the error has touched.\n\n| How long the error ran | What it is | How to fix it |\n|---|---|---|\n| One return | An error | Amend that return |\n| Two or more consecutive returns | An adopted method of accounting | File Form 3115 with the current return and take the cumulative difference as a §481(a) adjustment |\n\nNot depreciating an asset at all counts as an impermissible method. The §481(a) adjustment is the cumulative difference between the depreciation allowable and the depreciation claimed. One that reduces income, like depreciation never claimed, is deducted in full in the year of change; one that increases income is generally spread over four years.\n\nThe error does not protect basis either. Basis falls by depreciation allowed or allowable, so skipping depreciation only loses the deduction.\n\nGrizzly left the machine off two consecutive returns, 2024 and 2025. It has adopted an impermissible method, so it cannot amend. It files Form 3115 with its 2026 return under the automatic consent procedures and deducts the missed 2024 and 2025 depreciation as a negative §481(a) adjustment in 2026. See [Errors From Earlier Years](/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years).",
+      "text": "The fix for an earlier-year depreciation error depends on how many returns it touched.\n\n| How long the error ran | What it is | How to fix it |\n|---|---|---|\n| One return | An error | Amend that return |\n| Two or more consecutive returns | An adopted method of accounting | File Form 3115 with the current return and take the cumulative difference as a §481(a) adjustment |\n\nThe adjustment is depreciation allowable minus claimed. If it reduces income, it is deducted in full that year. If it increases income, it is generally spread over four years.\n\nBasis falls by depreciation allowed or allowable, so skipping depreciation only loses the deduction. Grizzly left the machine off 2024 and 2025, so it files Form 3115 with its 2026 return.\n\nSee [Errors From Earlier Years](/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years).",
       "followups": [
         "Does an open statute of limitations allow amending here?",
         "How does allowed or allowable affect a later sale?",
         "Is using the wrong recovery period also a method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00344.mcq-explain-choices": 2,
-    "MCQ-REG-00344.mcq-concept": 2,
+    "MCQ-REG-00344.mcq-explain-choices": 3,
+    "MCQ-REG-00344.mcq-concept": 3,
     "MCQ-REG-00344.mcq-remember": 1
   }
 }

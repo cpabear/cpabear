@@ -3,16 +3,16 @@
   "hash": "7aa26f2a2ca0",
   "answers": [
     {
-      "id": "MCQ-REG-00955.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00955.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Bilateral; executory. How a contract was formed (a promise for a promise, or a promise for an act) is fixed when it is made, while executed or executory depends on whether any performance is still owed.\n\n**Bilateral; executed.** The first half is right: Bear promised to pay in exchange for Polar's promise to install the shelving. The second half is wrong. Polar has finished, but Bear's $8,000 payment is not due until May 15. A contract is executed only when both parties have fully performed.\n\n**Bilateral; executory.** This is the answer. A promise was exchanged for a promise on March 1, so the contract is bilateral. On May 1, Bear still owes its payment, so performance is still owed by at least one party, which makes the contract executory.\n\n**Unilateral; executed.** This makes two mistakes. A unilateral contract is a promise exchanged for an act, formed only when the act is done, but Bear bargained for Polar's promise, not just the finished shelving. And with Bear's payment still owed, the contract is not executed.\n\n**Unilateral; executory.** The second half is right, but the first is not. It is tempting to call the contract unilateral because Polar has now done the work, but performance does not change how the contract was formed. Polar was bound by its promise from March 1.\n\n| Label | Question it answers | Here |\n|---|---|---|\n| Bilateral or unilateral | What was exchanged for the promise? | Polar's promise, so bilateral |\n| Executed or executory | Is any performance still owed? | Bear's payment, so executory |",
+      "text": "The answer is Bilateral; executory. A promise was exchanged for a promise, and Bear still owes its payment.\n\n**Bilateral; executed.** The first half is right, but a contract is executed only when both parties have fully performed. Bear has not paid.\n\n**Bilateral; executory.** This is the answer. The exchange of promises on March 1 makes the contract bilateral. Bear's $8,000 is not due until May 15, so it is still executory.\n\n**Unilateral; executed.** Both halves are wrong. Bear bargained for Polar's promise, not only the finished work, and Bear still owes its payment.\n\n**Unilateral; executory.** Polar has done the work, but that does not change how the contract was formed: a promise for a promise.",
       "followups": [
         "When would this contract become executed?",
         "How is an implied-in-fact contract different from an express one?",
         "Can a unilateral contract offer be revoked after performance starts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00955.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00955.mcq-explain-choices": 1,
+    "MCQ-REG-00955.mcq-explain-choices": 2,
     "MCQ-REG-00955.mcq-concept": 1
   }
 }

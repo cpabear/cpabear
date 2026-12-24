@@ -53,9 +53,9 @@
       "hash": "0ba4ccf41d98",
       "answers": [
         {
-          "id": "isc-evaluating-soc-2-controls.missing-evidence.card-plain.v1",
+          "id": "isc-evaluating-soc-2-controls.missing-evidence.card-plain.v2",
           "preset": "card-plain",
-          "text": "\"I did it, I just didn't write it down\" may be perfectly true. The trouble is that it sounds the same when it is not true. A manager who forgot the review, or who never does it, would say exactly those words.\n\nSo an auditor treats a review with no trace as a review not shown to have happened. This is not an accusation. It only means that a person's word, alone, cannot carry an opinion that strangers will rely on. If some other trace turns up, such as an email sent during the review or a system log showing it, the auditor can look again.",
+          "text": "\"I did it, I just didn't write it down\" may be true, but someone who skipped the review would say the same. So an auditor cannot accept a person's word alone and counts it as a deviation. Other evidence, such as a system log or email from the review, could change that.",
           "followups": [
             "What evidence could support the manager's word?",
             "Does one missing record mean the control failed?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "isc-evaluating-soc-2-controls.missing-evidence.card-plain": 1,
+        "isc-evaluating-soc-2-controls.missing-evidence.card-plain": 2,
         "isc-evaluating-soc-2-controls.missing-evidence.card-example": 1,
         "isc-evaluating-soc-2-controls.missing-evidence.card-matters": 1
       }
@@ -758,9 +758,9 @@
       "hash": "eb21bde7c148",
       "answers": [
         {
-          "id": "isc-evaluating-soc-2-controls.sample-size-factors.card-plain.v1",
+          "id": "isc-evaluating-soc-2-controls.sample-size-factors.card-plain.v2",
           "preset": "card-plain",
-          "text": "The auditor wants to look at enough items to be confident about the ones it never sees. Three things raise that number.\n\nIf it can accept very few failures, it needs more items to show that the real rate is that low. If it already expects a few failures, it needs more items to tell \"a few\" from \"too many.\" And a control that runs all day long leaves far more unseen items than one that runs four times a year, so a glance or two will not represent it.\n\nThe limits are chosen before looking, because a limit picked afterward tends to be whatever makes the result acceptable.",
+          "text": "A lower tolerable rate needs more items to show failures really are rare. A higher expected rate needs more to tell \"a few\" from \"too many\". A control running all day leaves far more unseen items than a quarterly one. Limits are set beforehand, so results cannot shape them.",
           "followups": [
             "What is the difference between tolerable and expected rate?",
             "How many items suit a daily control?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "isc-evaluating-soc-2-controls.sample-size-factors.card-plain": 1,
+        "isc-evaluating-soc-2-controls.sample-size-factors.card-plain": 2,
         "isc-evaluating-soc-2-controls.sample-size-factors.card-example": 1,
         "isc-evaluating-soc-2-controls.sample-size-factors.card-matters": 1
       }
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps.v1",
+          "id": "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Count everything tested.** The second batch is added to the first, not used instead of it: 30 + 20 = 50 items.\n2. **Count every deviation.** 1 in the first batch and 0 in the second: 1 + 0 = 1.\n3. **Divide.** 1 ÷ 50 = **2%**.\n4. **Compare and report.** The service auditor weighs the 2% against the tolerable rate. Even if the control passes, the results say that 1 deviation was found in 50 items tested.\n\nTwo slips are common. One is to report 0 ÷ 20 = 0%, as if the clean batch replaced the first. The other is to stop at 1 ÷ 30 = 3.3%, which ignores the evidence that the extension added.",
+          "text": "1. **Total items:** 30 + 20 = 50.\n2. **Total deviations:** 1 + 0 = 1.\n3. **Rate:** 1 ÷ 50 = **2%**.\n4. **Evaluate and report:** compare 2% with the tolerable rate, and report 1 deviation in 50 even if the control passes.\n\nDo not report 0 ÷ 20 = 0%, or stop at 1 ÷ 30.",
           "followups": [
             "What would two deviations in 50 mean?",
             "Would a systematic cause change this approach?",
@@ -890,7 +890,7 @@
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.extended-sample-rate.card-plain": 1,
-        "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps": 1,
+        "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps": 2,
         "isc-evaluating-soc-2-controls.extended-sample-rate.card-matters": 1
       }
     },
@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps.v1",
+          "id": "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Compute the rate in the sample.** 2 ÷ 40 = **5%**.\n2. **Compare the count with the plan.** The sample of 40 supports the control with at most 1 deviation. There were 2, so it is not supported.\n3. **See why the plan is that strict.** The sample is only an estimate. At 90% confidence, 2 deviations in 40 mean that the true rate could be as high as 12.8%. With 1 in 40, the figure is 9.4%.\n4. **Compare with the tolerable rate.** 12.8% is more than 10%, so the control **did not operate effectively**.\n\nThe slip is to compare 5% with 10% and pass the control. The sample rate has to leave room for what the other days might hold.",
+          "text": "1. **Sample rate:** 2 ÷ 40 = **5%**.\n2. **Compare with the plan:** 40 items allow 1 deviation, and there were 2.\n3. **Allow for sampling:** at 90% confidence, the true rate could be as high as 12.8%.\n4. **Conclude:** 12.8% exceeds the 10% tolerable rate, so the control **did not operate effectively**.\n\nDo not compare just 5% with 10%.",
           "followups": [
             "What would one deviation in 40 have meant?",
             "Can the criterion still be met by another control?",
@@ -1172,7 +1172,7 @@
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-plain": 1,
-        "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps": 1,
+        "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps": 2,
         "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-matters": 1
       }
     },
@@ -1381,9 +1381,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-example.v1",
+          "id": "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. has an analyst review the failed sign-in report every day. In a sample of 40 days, 5 had no review, so the control failed. The same criterion is also addressed by a rule that messages the on-call engineer after ten failed sign-ins in a minute. The rule is in the description and was tested, and the general IT controls around it worked all year. The opinion can be **unmodified**.\n\nNow suppose the rule was written into the description but switched off from May to July. Then nothing covered those months reliably, and the opinion on operating effectiveness is **qualified** for CC7.2.\n\nThe 5 missed days appear in the results in both versions.",
+          "text": "Grizzly Inc. reviews failed sign-ins daily, but 5 of 40 sampled days had no review. A tested rule also pages an engineer after ten failures in a minute, and it worked all year. The opinion can be **unmodified**.\n\nIf the rule had been switched off from May to July, the CC7.2 opinion would be **qualified**. Either way, the deviations are reported.",
           "followups": [
             "How would the switched-off rule be reported?",
             "What if the rule covered only some systems?",
@@ -1407,7 +1407,7 @@
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-plain": 1,
-        "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-example": 1,
+        "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-example": 2,
         "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-matters": 1
       }
     },
@@ -1440,9 +1440,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-matters.v1",
+          "id": "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-matters.v2",
           "preset": "card-matters",
-          "text": "The same event can appear as an exception in one report and be absent from another, and a customer who does not check the method will misread the silence. A carve-out report with no exceptions does not say that the data center was sound. It says that the data center was not examined, so the customer needs that company's own report.\n\nFor the service auditor, a wrong turn here either blames a company for controls it never claimed to perform or lets a vendor's failure inside the examination go unreported. In the second case, customers are told that the building was secure when a stranger had walked in.",
+          "text": "The same failure can show up in one report and not another. A clean carve-out report does not say the vendor was sound, only that it was not examined, so get its own report. Mixing the methods blames the company for controls it never claimed, or hides a vendor's failure.",
           "followups": [
             "What are CSOCs?",
             "Can a vendor's deviation modify the opinion?",
@@ -1455,7 +1455,7 @@
       "versions": {
         "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-plain": 1,
         "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-example": 1,
-        "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-matters": 1
+        "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-matters": 2
       }
     }
   ]

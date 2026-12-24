@@ -3,33 +3,33 @@
   "hash": "a37965d9c832",
   "answers": [
     {
-      "id": "MCQ-ISC-00306.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00306.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a context diagram of payroll. It shows the whole process as one process, numbered 0, with every external entity around it, so it shows what crosses the boundary and nothing else.\n\n**A context diagram of payroll.** This is the answer. Employees, Bear's bank, and the tax authorities sit around a single process, with time data coming in from employees and pay, payments, and returns going out to employees, the bank, and the tax authorities. All the internal steps stay inside the one process, which is what the auditor wants: one page, every boundary flow, no internal detail.\n\n**A level 0 data flow diagram of payroll.** A level 0 DFD keeps the same boundary flows, because it must balance with the context diagram, but it opens payroll into its internal processes and data stores. Those are the internal steps the auditor wants to leave out.\n\n**A document flowchart of payroll.** A document flowchart follows documents among departments step by step. It shows the internal flow, not a one-page summary of the boundary.\n\n**A BPMN diagram with a lane for each payroll role.** Message flows to the other pools would show what crosses the boundary, so this is a partial fit. But the lanes would show every internal activity as well, which the auditor does not want.\n\nBoth the context diagram and BPMN message flows show what crosses the boundary, but only the context diagram shows it with nothing else on the page.",
+      "text": "The answer is a context diagram of payroll. It shows the whole process as one process, numbered 0, with every external entity around it, so it shows what crosses the boundary and nothing else.\n\n**A context diagram of payroll.** This is the answer. Time data, pay, payments, and returns cross the boundary, and internal steps stay hidden.\n\n**A level 0 data flow diagram of payroll.** It keeps the same boundary flows but adds the internal processes and data stores.\n\n**A document flowchart of payroll.** It follows documents among departments step by step, which is the internal flow, not a summary of the boundary.\n\n**A BPMN diagram with a lane for each payroll role.** This fits only partly. Message flows to other pools show what crosses the boundary, but the lanes also show every internal activity.",
       "followups": [
         "What must the level 0 diagram keep from this one?",
         "How would BPMN draw the employees and the bank?",
         "Which model would show payroll's data stores?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00306.mcq-concept.v1",
+      "id": "MCQ-ISC-00306.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the job of a context diagram.\n\nThe idea: sometimes a reviewer wants the outside view of a process, every flow of data between the process and the parties around it, with the inside left closed. That view marks the system's boundary: what comes in and what goes out.\n\nThe rule: a context diagram shows the whole process as one process, numbered 0, with the external entities around it. Lower levels open process 0 into its parts and must keep the same boundary flows, but they add internal detail.\n\n| Model | Shows the boundary flows? | Shows internal steps? |\n|---|---|---|\n| Context diagram | Yes | No |\n| Level 0 DFD | Yes, the same ones | Yes: processes and data stores |\n| BPMN with lanes | Yes, through message flows | Yes: every activity in each lane |\n\nApplied to Bear Co., the auditor wants every flow between payroll and the employees, the bank, and the tax authorities on one page, without the internal steps. A context diagram is exactly that: time data in from employees, and pay, payments, and returns out to employees, the bank, and the tax authorities, around a single process. The chapter lists the context diagram and BPMN message flows as the two ways to show what crosses the boundary, and only the context diagram leaves everything else out. A document flowchart, for its part, follows documents step by step through departments, which is the internal flow. See [Which Notation Answers Which Question](/isc/data-management/business-process-models#which-notation-answers-which-question).",
+      "text": "A context diagram gives the outside view of a process: what data comes in and what goes out, with the inside left closed.\n\nIt shows the whole process as one process, numbered 0, with the external entities around it. Lower levels open process 0 into its parts. They must keep the same boundary flows, but they add internal detail.\n\n| Model | Shows the boundary flows? | Shows internal steps? |\n|---|---|---|\n| Context diagram | Yes | No |\n| Level 0 DFD | Yes, the same ones | Yes: processes and data stores |\n| BPMN with lanes | Yes, through message flows | Yes: every activity in each lane |\n\nBear's auditor wants every flow between payroll and the employees, the bank, and the tax authorities, without internal steps, which only the context diagram gives.\n\nSee [Which Notation Answers Which Question](/isc/data-management/business-process-models#which-notation-answers-which-question).",
       "followups": [
         "What is balancing between the context and level 0 diagrams?",
         "Does a context diagram show any data stores?",
         "What flows cross the boundary of Polar's payables process?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00306.mcq-explain-choices": 1,
-    "MCQ-ISC-00306.mcq-concept": 1,
+    "MCQ-ISC-00306.mcq-explain-choices": 2,
+    "MCQ-ISC-00306.mcq-concept": 2,
     "MCQ-ISC-00306.mcq-remember": 1
   }
 }

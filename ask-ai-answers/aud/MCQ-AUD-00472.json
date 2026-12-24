@@ -3,33 +3,33 @@
   "hash": "3ee6de024be8",
   "answers": [
     {
-      "id": "MCQ-AUD-00472.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00472.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the sum of the invoices' customer numbers. That sum is a **hash total**: it means nothing as a number, but it changes whenever any customer number changes, so comparing it between Grizzly's billing system and the extract reveals an altered field that other totals miss.\n\n**The sum of the invoices' customer numbers.** This is the answer. Compute it on the 12,500 invoices in the billing system and on the extract. If any invoice carries a different customer number in the extract, the two sums no longer agree, and the auditor compares the files record by record to find it.\n\n**The number of invoice records in the extract.** A record count changes only when records are dropped or added. Changing an invoice's customer number leaves all 12,500 records in place, so the count still agrees.\n\n**The sum of the invoice amounts in the extract.** A dollar total changes only when amounts change. Moving an invoice to a different customer leaves its amount, and the total, the same.\n\n**The number of distinct customers in the extract.** A count of customers would catch a change to a customer number that does not otherwise appear. But a change from one existing customer number to another leaves the same customers in the extract, so the count stays the same.\n\nThe question is really asking which total \"watches\" the customer number field. Only a total built from that field does.",
+      "text": "The answer is the sum of the invoices' customer numbers. That sum is a **hash total**: it means nothing as a number, but it changes when a customer number changes.\n\n**The sum of the invoices' customer numbers.** This is the answer. If the billing system's sum and the extract's differ, the auditor compares records to find the change.\n\n**The number of invoice records in the extract.** A count changes only when records are dropped or added.\n\n**The sum of the invoice amounts in the extract.** Moving an invoice to another customer leaves its amount unchanged.\n\n**The number of distinct customers in the extract.** A switch from one existing customer number to another leaves the same customers in the count.",
       "followups": [
         "Why does a hash total have no meaning as a number?",
         "What does the auditor do when hash totals disagree?",
         "Can a hash total catch a dropped record too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00472.mcq-concept.v1",
+      "id": "MCQ-AUD-00472.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests **hash totals**, a control total for non-amount fields.\n\nThe idea in plain English: dollar totals and record counts can both agree while individual records have been changed. If someone alters the customer number on an invoice, the extract still has the same number of records and the same dollar total. To catch that, the auditor needs a total that is built from the field it wants to protect.\n\nA hash total is the sum of a field that has no meaning as a total, such as vendor, customer, or invoice numbers, computed both on the source data and on the extract. The sum itself means nothing, but if any value in the field changes, is dropped, or is added, the two hash totals no longer agree.\n\n| Control total | Detects |\n|---|---|\n| Record count | Records dropped or added |\n| Dollar total | Changes in amounts |\n| Hash total of customer numbers | Any change in a customer number, plus records dropped or added |\n\nGrizzly's auditor wants to know whether any invoice in the extract carries a different customer number than it does in the billing system. Only the sum of customer numbers changes when one does. A count of distinct customers would miss a switch between two existing customers.\n\nSo the sum of the invoices' customer numbers is the control total that serves the purpose. Auditors use hash totals the same way the entity's own batch controls do: as a quick check that a file arrived intact. See [Hash Totals](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#hash-totals).",
+      "text": "Record counts and dollar totals can agree even when individual records have been changed. To protect a specific field, the auditor needs a total built from that field.\n\nA **hash total** is the sum of a field that has no meaning as a total, such as customer or invoice numbers. It is computed on both the source and the extract. If any value changes, is dropped, or is added, the totals no longer agree. Grizzly wants to detect altered customer numbers, and of these totals only the sum of those numbers does that. See [Hash Totals](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#hash-totals).",
       "followups": [
         "Are hash totals useful for vendor payment tests too?",
         "How are batch controls related to hash totals?",
         "What fields besides customer numbers work as hash totals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00472.mcq-explain-choices": 1,
-    "MCQ-AUD-00472.mcq-concept": 1,
+    "MCQ-AUD-00472.mcq-explain-choices": 2,
+    "MCQ-AUD-00472.mcq-concept": 2,
     "MCQ-AUD-00472.mcq-remember": 1
   }
 }

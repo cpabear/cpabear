@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-normalization-and-database-review.second-normal-form.card-matters.v1",
+          "id": "isc-normalization-and-database-review.second-normal-form.card-matters.v2",
           "preset": "card-matters",
-          "text": "A partial dependency multiplies one fact by the number of rows that share it. A product sold on 5,000 invoices has its name written 5,000 times. Rename it, miss a few, and a sales report shows two products, each with part of the sales. The buyer sees weak demand for both and **orders too little**.\n\nIt also blocks work. The product cannot be entered at all until it appears on an invoice, so nobody can set up next season's range in advance.\n\nNeither problem looks like an error on any one screen, which is why a reviewer checks each field against the key and does not wait for complaints.",
+          "text": "A partial dependency repeats one fact on every row that shares it. A product sold on 5,000 invoices has its name stored 5,000 times. Rename it and miss a few, and reports show two products, each with part of the sales. A new product also cannot be entered until it is sold.",
           "followups": [
             "How would I find a product with two names?",
             "Which anomaly blocks next season's products?",
@@ -233,7 +233,7 @@
       "versions": {
         "isc-normalization-and-database-review.second-normal-form.card-plain": 1,
         "isc-normalization-and-database-review.second-normal-form.card-example": 1,
-        "isc-normalization-and-database-review.second-normal-form.card-matters": 1
+        "isc-normalization-and-database-review.second-normal-form.card-matters": 2
       }
     },
     {
@@ -523,9 +523,9 @@
       "hash": "762ded06f803",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.lossless-split.card-plain.v1",
+          "id": "isc-normalization-and-database-review.lossless-split.card-plain.v2",
           "preset": "card-plain",
-          "text": "Take a clock apart in the right way, and you can put it back together and it still tells the time. A split is lossless when the same is true of a table: put the pieces back together, and you get every original row, no more and no fewer.\n\n\"No more\" is the surprising part. A bad split can lose information by **adding** rows. If the pieces do not fit in only one way, joining them invents combinations that never happened, and you can no longer tell the real ones from the false ones.\n\nSplitting along a proper key avoids that, because each row finds exactly one partner.",
+          "text": "A split is lossless if joining the pieces gives back every original row, no more and no fewer. The surprise is \"no more\": a bad split can invent combinations that never happened, and you cannot tell them from real ones. Splitting on a proper key gives each row exactly one partner.",
           "followups": [
             "How do I test whether a split was lossless?",
             "Why does a bad split create extra rows?",
@@ -535,9 +535,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-normalization-and-database-review.lossless-split.card-example.v1",
+          "id": "isc-normalization-and-database-review.lossless-split.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries has two assignments: Ana is **Lead** on project A and **Tester** on project B.\n\n- **Bad split:** one table of Ana's projects (A, B) and one of Ana's roles (Lead, Tester). Joining them on Ana's ID gives four rows, including \"Lead on B\" and \"Tester on A\". Neither is true, and nothing marks them as false.\n- **Good split:** the assignments keep employee ID, project, and role together. Only Ana's name moves out, to an Employees table keyed by employee ID. Joining on the ID gives back exactly the two original rows.\n\nThe good split moved a field that the employee ID determines. The bad one separated facts that belong together.",
+          "text": "At Panda Industries, Ana is **Lead** on project A and **Tester** on project B.\n\n- **Bad split:** one table lists Ana's projects and another Ana's roles. Joining gives four rows, including a false \"Lead on B\".\n- **Good split:** project and role stay together, and only Ana's name moves to an Employees table. Joining on employee ID gives back the two real rows.",
           "followups": [
             "What is the key of the assignments table?",
             "How many rows would three projects and roles give?",
@@ -560,8 +560,8 @@
         }
       ],
       "versions": {
-        "isc-normalization-and-database-review.lossless-split.card-plain": 1,
-        "isc-normalization-and-database-review.lossless-split.card-example": 1,
+        "isc-normalization-and-database-review.lossless-split.card-plain": 2,
+        "isc-normalization-and-database-review.lossless-split.card-example": 2,
         "isc-normalization-and-database-review.lossless-split.card-matters": 1
       }
     },
@@ -664,9 +664,9 @@
       "hash": "308e9f859917",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.warehouse-denormalization.card-plain.v1",
+          "id": "isc-normalization-and-database-review.warehouse-denormalization.card-plain.v2",
           "preset": "card-plain",
-          "text": "Repeated facts cause trouble when people change them: someone edits one copy and misses the others. In a warehouse, nobody edits anything. The data is delivered by an automatic process, and users only read it.\n\nThink of a printed newspaper. The same name may appear in five articles, and that is harmless, because nobody goes around with a pen changing one of them. If the name was wrong, the paper prints a new edition.\n\nWith that danger gone, the benefit is all that is left. The answer to a question is **already on the page**, with no need to look things up in several other tables.",
+          "text": "Repeated data causes trouble when someone edits one copy and misses others. In a warehouse, users only read. An automatic load process delivers the data, and errors are fixed at the source and reloaded. So the repetition is safe, and reports run faster with fewer joins.",
           "followups": [
             "What if users could edit the warehouse tables?",
             "Where are corrections made instead?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "isc-normalization-and-database-review.warehouse-denormalization.card-plain": 1,
+        "isc-normalization-and-database-review.warehouse-denormalization.card-plain": 2,
         "isc-normalization-and-database-review.warehouse-denormalization.card-example": 1,
         "isc-normalization-and-database-review.warehouse-denormalization.card-matters": 1
       }
@@ -735,9 +735,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-normalization-and-database-review.sample-rows-and-dependencies.card-matters.v1",
+          "id": "isc-normalization-and-database-review.sample-rows-and-dependencies.card-matters.v2",
           "preset": "card-matters",
-          "text": "A design built on a coincidence breaks later. An analyst sees that every item in a sample has one warehouse, moves Warehouse to the items table, and the sample supports it. Then the company stocks an item in two places, and the new table has **room for only one**. Half the stock has nowhere to be recorded.\n\nThe same leap spoils a review. A finding that says \"this table breaks third normal form\" is only as good as the dependency behind it. If the client replies that descriptions really do differ by warehouse, the finding falls apart.\n\nOne phone call to the data's owner before writing it up costs less than withdrawing it afterward.",
+          "text": "A design built on a coincidence breaks later. If every sampled item sits in one warehouse and you move Warehouse to the items table, an item later stocked in two places has room for only one. A review finding built on an unconfirmed dependency can also collapse. Ask the data's owner first.",
           "followups": [
             "Who counts as the data's owner?",
             "What should the dictionary say to confirm it?",
@@ -750,7 +750,7 @@
       "versions": {
         "isc-normalization-and-database-review.sample-rows-and-dependencies.card-plain": 1,
         "isc-normalization-and-database-review.sample-rows-and-dependencies.card-example": 1,
-        "isc-normalization-and-database-review.sample-rows-and-dependencies.card-matters": 1
+        "isc-normalization-and-database-review.sample-rows-and-dependencies.card-matters": 2
       }
     },
     {
@@ -758,9 +758,9 @@
       "hash": "c2519ffa5aa7",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.dependency-from-rows.card-plain.v1",
+          "id": "isc-normalization-and-database-review.dependency-from-rows.card-plain.v2",
           "preset": "card-plain",
-          "text": "Cover the last column with your hand, and ask, \"If I tell you the item code, can you tell me the warehouse?\" For A10, you cannot: one row says East, and the other says West. That kills the idea at once.\n\nNow try the description. For A10, both rows say Lantern. For B20, there is only one row, so there is nothing to compare it with. No conflict anywhere, so the idea **survives**.\n\nSurviving is not the same as being proved. Another row could still say that A10 is a Tent. Whether it is allowed to is written in the rules, not in these three lines.",
+          "text": "For A10, the rows show both East and West, so the item code does not determine the warehouse. For A10 both rows say Lantern, and B20 has only one row, so the idea that the code determines the description survives. Surviving is not proof. Another row could break it, so check the data dictionary.",
           "followups": [
             "What would a conflicting row look like?",
             "If the dependency holds, where should Description live?",
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-normalization-and-database-review.dependency-from-rows.card-matters.v1",
+          "id": "isc-normalization-and-database-review.dependency-from-rows.card-matters.v2",
           "preset": "card-matters",
-          "text": "The answer decides where each field lives, and a wrong answer loses data. If someone decided that the item code fixes the warehouse and built a table with one row per item, lanterns could be recorded in East or in West but not in both. The stock in the other building would **disappear from the books**, and inventory would be understated.\n\nIf the description does follow the code, leaving it in this table means it is typed again for every warehouse, and it will drift.\n\nReading rows this way takes a minute. It is worth doing for each pair of fields that looks related, before anyone draws a new design.",
+          "text": "If someone assumed the item code determines the warehouse, a table with one row per item could not record lanterns in both East and West. Some stock would go unrecorded. Testing pairs of fields against sample rows catches this before anyone redesigns the tables.",
           "followups": [
             "Which normal form would the repeated description break?",
             "What is the key of this three-row table?",
@@ -795,9 +795,9 @@
         }
       ],
       "versions": {
-        "isc-normalization-and-database-review.dependency-from-rows.card-plain": 1,
+        "isc-normalization-and-database-review.dependency-from-rows.card-plain": 2,
         "isc-normalization-and-database-review.dependency-from-rows.card-example": 1,
-        "isc-normalization-and-database-review.dependency-from-rows.card-matters": 1
+        "isc-normalization-and-database-review.dependency-from-rows.card-matters": 2
       }
     },
     {
@@ -829,9 +829,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-normalization-and-database-review.orders-after-the-split.card-matters.v1",
+          "id": "isc-normalization-and-database-review.orders-after-the-split.card-matters.v2",
           "preset": "card-matters",
-          "text": "The split removes one risk and creates another, and the foreign key is what covers the new one. Before, each order carried its own copy of the customer's name, however untidy. Afterward, an order whose number leads nowhere has **no customer at all**. The company has made a sale and does not know whom to bill.\n\nSuch an order also drops out of any report that joins orders to customers, so sales by customer add up to less than total sales.\n\nDeclaring the key is not enough if enforcement was switched off to load the old data. A quick search for orders with no match should follow every conversion.",
+          "text": "Once customer details leave Orders, an order with a CustomerID that matches nobody has no customer to bill. It also drops out of reports that join the tables, so sales by customer fall short of total sales. Enforce the foreign key, and after a data conversion, search for orders with no match.",
           "followups": [
             "What query finds orders with no customer?",
             "Why might enforcement be off after a migration?",
@@ -844,7 +844,7 @@
       "versions": {
         "isc-normalization-and-database-review.orders-after-the-split.card-plain": 1,
         "isc-normalization-and-database-review.orders-after-the-split.card-example": 1,
-        "isc-normalization-and-database-review.orders-after-the-split.card-matters": 1
+        "isc-normalization-and-database-review.orders-after-the-split.card-matters": 2
       }
     },
     {
@@ -993,9 +993,9 @@
       "hash": "3f34bbf1b7b3",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.limits-of-check.card-plain.v1",
+          "id": "isc-normalization-and-database-review.limits-of-check.card-plain.v2",
           "preset": "card-plain",
-          "text": "A `CHECK` is like a cashier looking at the one item in their hand. They can read its label, weigh it, and compare the two. They cannot see what is in the rest of your cart, or what you bought last week.\n\nQuantity times unit cost needs only the row in hand, so it works. The sum of an invoice's lines needs many rows. A payment date against an invoice date needs a row from another table. Both are **out of sight**.\n\nSomeone with a wider view has to do those: the application itself, or a small program in the database called a trigger. Both can be bypassed or turned off.",
+          "text": "A `CHECK` sees only the row being saved, like a cashier holding one item. Quantity times unit cost uses that row alone, so it works. An invoice total needs many line rows, and a payment date needs a row from another table. The application or a trigger must enforce those.",
           "followups": [
             "What is a trigger?",
             "How do I test rules a CHECK cannot apply?",
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-normalization-and-database-review.limits-of-check.card-matters.v1",
+          "id": "isc-normalization-and-database-review.limits-of-check.card-matters.v2",
           "preset": "card-matters",
-          "text": "The rules that protect the most money are usually the ones a `CHECK` cannot hold: a customer stays within the credit limit, an invoice equals its lines, a large order gets a second approval. People see a schema full of constraints and assume that those are covered as well.\n\nThey live somewhere weaker. An import can go around the entry screen, and an administrator can switch off a trigger for a big load and forget it. The company then ships on credit **beyond the limit**, or pays an invoice whose total was never supported by its lines.\n\nSo for each such rule, ask where it is applied, and run a query to see whether it held.",
+          "text": "Rules that protect money, such as credit limits and invoice totals, often cannot go in a `CHECK`. They depend on the application or triggers, which an import can bypass or an administrator can switch off. If nobody queries whether the rules held, a company may ship beyond a credit limit or pay an unsupported invoice.",
           "followups": [
             "Who can disable a trigger?",
             "How do I compare invoice totals with their lines?",
@@ -1030,9 +1030,9 @@
         }
       ],
       "versions": {
-        "isc-normalization-and-database-review.limits-of-check.card-plain": 1,
+        "isc-normalization-and-database-review.limits-of-check.card-plain": 2,
         "isc-normalization-and-database-review.limits-of-check.card-example": 1,
-        "isc-normalization-and-database-review.limits-of-check.card-matters": 1
+        "isc-normalization-and-database-review.limits-of-check.card-matters": 2
       }
     },
     {
@@ -1099,9 +1099,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps.v1",
+          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start with the true total.** The PO lines add up to $50,000. Each line is there once.\n2. **Take off what the join drops.** An inner join keeps only rows with a match. The vendor on one PO does not exist, so its lines disappear: $50,000 - $8,000 = $42,000.\n3. **Add what the join repeats.** A PO listed twice matches its lines twice. They are already in the total once, so add them one more time: $42,000 + $1,500 = **$43,500**.\n4. **Check the gap.** $50,000 - $43,500 = $6,500, which is $8,000 - $1,500.\n\nThe usual slip is in step 3: adding $3,000 because the PO appears twice. Only the extra copy is new.",
+          "text": "1. **Start with the true total:** the PO lines add to $50,000.\n2. **Remove the orphan:** an inner join drops the PO with no vendor, $50,000 - $8,000 = $42,000.\n3. **Count the duplicate again:** the twice-listed PO matches its lines twice, so $42,000 + $1,500 = **$43,500**.\n\nAdd only $1,500, not $3,000. The first copy is already in the total.",
           "followups": [
             "What if that PO were listed three times?",
             "Which integrity rule does each problem break?",
@@ -1125,7 +1125,7 @@
       ],
       "versions": {
         "isc-normalization-and-database-review.orders-by-vendor-gap.card-plain": 1,
-        "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps": 1,
+        "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps": 2,
         "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters": 1
       }
     }

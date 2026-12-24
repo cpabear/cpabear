@@ -3,16 +3,16 @@
   "hash": "78810fdb0c53",
   "answers": [
     {
-      "id": "MCQ-REG-00304.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00304.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,000. Both losses are wash sales, and the wash sale rule never applies to a gain, so only the Grizzly gain is recognized.\n\n**($1,000).** This allows the $3,000 Polar loss because Morgan bought the replacement shares before he sold: $2,000 - $3,000 = ($1,000). The window runs 30 days before and 30 days after the sale, 61 days in all. The October 25 purchase came 16 days before the November 10 sale, so the Polar loss is disallowed.\n\n**$0.** This defers the Grizzly gain along with the losses, as if buying shares back on November 30 made the gain sale a wash sale. The rule applies only to losses. A gain is recognized even when identical shares are bought back within 30 days.\n\n**$500.** This allows the $1,500 Panda loss because Morgan bought call options rather than shares: $2,000 - $1,500 = $500. Options to buy substantially identical stock count as replacement securities, and he bought them on December 12, 11 days after the sale.\n\n**$2,000.** This is the answer. The Polar and Panda losses are disallowed, and the $2,000 Grizzly gain is recognized.\n\nThe disallowed losses are deferred, not lost. The $3,000 Polar loss is added to the basis of the shares bought on October 25, and the $1,500 Panda loss to the basis of the options, so Morgan recovers them when he sells those.",
+      "text": "The answer is $2,000. Both losses are wash sales. The rule never applies to a gain.\n\n**($1,000).** This allows the $3,000 Polar loss. The replacement shares were bought on October 25, 16 days before the sale. The window covers 30 days before and after.\n\n**$0.** This also defers the Grizzly gain because shares were bought back. Only losses are deferred.\n\n**$500.** This allows the $1,500 Panda loss because Morgan bought call options, not shares. Options to buy the same stock count, and they were bought 11 days after the sale.\n\n**$2,000.** This is the answer. Both losses are disallowed, and the $2,000 Grizzly gain is recognized.",
       "followups": [
         "What is Morgan's basis in the replacement Polar shares?",
         "Does the holding period of the old shares carry over?",
         "What if Morgan bought Polar shares 35 days before selling?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00304.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00304.mcq-steps.v1",
+      "id": "MCQ-REG-00304.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick out the loss sales.** Polar on November 10 ($3,000 loss) and Panda on December 1 ($1,500 loss). The Grizzly sale is at a gain, so the wash sale rule cannot touch it.\n2. **Polar: draw the window.** 30 days before November 10 reaches back to October 11. The October 25 purchase of identical shares is inside it, 16 days before the sale, so the loss is disallowed.\n3. **Panda: draw the window.** 30 days after December 1 runs to December 31. The December 12 call options are inside it, 11 days after the sale, and options to buy the same stock count, so the loss is disallowed.\n4. **Grizzly: recognize the gain.** $2,000, even though Morgan bought shares back on November 30.\n5. **Net the recognized results.** $2,000 + $0 + $0 = $2,000.\n\nDraw the 30-day window on both sides of every loss sale. Candidates who look only forward miss a purchase like Polar's.",
+      "text": "1. **Find the loss sales.** Polar, $3,000, and Panda, $1,500.\n2. **Check Polar.** Identical shares were bought October 25, 16 days before the sale. Disallowed.\n3. **Check Panda.** Call options were bought December 12, 11 days after. Disallowed.\n4. **Keep the gain.** Grizzly's $2,000 is recognized despite the buyback.\n5. **Net result.** **$2,000**.",
       "followups": [
         "What if the Panda options were bought on January 5?",
         "Where do the two disallowed losses go?",
         "Why doesn't buying Grizzly back defer the gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00304.mcq-explain-choices": 1,
+    "MCQ-REG-00304.mcq-explain-choices": 2,
     "MCQ-REG-00304.mcq-concept": 1,
-    "MCQ-REG-00304.mcq-steps": 1
+    "MCQ-REG-00304.mcq-steps": 2
   }
 }

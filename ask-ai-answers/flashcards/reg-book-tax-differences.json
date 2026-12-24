@@ -53,9 +53,9 @@
       "hash": "34babb62399c",
       "answers": [
         {
-          "id": "reg-book-tax-differences.permanent-vs-temporary.card-plain.v1",
+          "id": "reg-book-tax-differences.permanent-vs-temporary.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask one question about any gap between the books and the return: will the other side ever catch up?\n\nIf a cost is on the books this year and on the return next year, the two sides disagree only about *when*. Over the years they show the same total. That gap is **temporary**, and the company records its future tax effect as a deferred tax asset or liability.\n\nIf the cost is on the books and the tax law never allows it, the two sides disagree about *whether*. There is no later year in which it evens out, so there is nothing to defer. The gap is **permanent**, and the company's tax is simply higher or lower than its book income suggests.",
+          "text": "Ask whether the other side will ever catch up. If books and tax disagree only about **when**, the gap evens out later, so it is **temporary** and creates a deferred tax asset or liability. If they disagree about **whether**, it never evens out, so it is **permanent**.",
           "followups": [
             "Can one item have both kinds of difference?",
             "Why does only a temporary difference create deferred tax?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "reg-book-tax-differences.permanent-vs-temporary.card-plain": 1,
+        "reg-book-tax-differences.permanent-vs-temporary.card-plain": 2,
         "reg-book-tax-differences.permanent-vs-temporary.card-example": 1,
         "reg-book-tax-differences.permanent-vs-temporary.card-matters": 1
       }
@@ -958,9 +958,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.goodwill-difference.card-steps.v1",
+          "id": "reg-book-tax-differences.goodwill-difference.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Tax amortization.** Goodwill is spread over 15 years, and a January purchase gives a full first year: $450,000 ÷ 15 = $30,000.\n2. **Compare with the books.** A public company amortizes nothing, so the return has a deduction the books lack: **subtract $30,000**.\n3. **Impairment.** The books deducted $50,000. The return ignores a drop in value: **add back $50,000**.\n4. **Net effect.** $50,000 - $30,000 = $20,000, so taxable income is $20,000 above book income this year.\n\nA common slip is to treat the impairment as the tax deduction and forget the addback. The return deducts only the $30,000. Another is to take a full year when the purchase comes later in the year, since amortization starts in the month of purchase.",
+          "text": "1. **Tax amortization:** $450,000 ÷ 15 years = $30,000, a full year because of the January purchase.\n2. **Books:** a public company amortizes nothing, so **subtract $30,000**.\n3. **Impairment:** the books deducted $50,000 but the return does not, so **add back $50,000**.\n\nNet, taxable income is $50,000 - $30,000 = $20,000 above book income.",
           "followups": [
             "What if the purchase had been in July?",
             "What does Schedule M-1 show in Year 2?",
@@ -984,7 +984,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.goodwill-difference.card-plain": 1,
-        "reg-book-tax-differences.goodwill-difference.card-steps": 1,
+        "reg-book-tax-differences.goodwill-difference.card-steps": 2,
         "reg-book-tax-differences.goodwill-difference.card-matters": 1
       }
     },
@@ -1181,9 +1181,9 @@
       "hash": "1c45b4f5fc17",
       "answers": [
         {
-          "id": "reg-book-tax-differences.m-3-columns.card-plain.v1",
+          "id": "reg-book-tax-differences.m-3-columns.card-plain.v2",
           "preset": "card-plain",
-          "text": "Schedule M-3 tells the story of each expense from left to right: what the books recorded, how much of it is a matter of timing, how much is a matter of never, and what the return ends up with.\n\nFor the fine, the books recorded $10,000. None of it will come back in a later year, so the timing column is zero. All of it is refused for good, so the permanent column takes the whole amount away. The return shows nothing.\n\nThe minus sign means only that the deduction shrank. It does not mean that income went down. A smaller deduction makes taxable income **higher**.",
+          "text": "For the fine, the books record $10,000. Nothing reverses later, so temporary is $0. The tax law never allows it, so the permanent column removes the whole amount, and the return shows $0. The minus sign means the deduction shrank, which makes taxable income higher.",
           "followups": [
             "Would a fine be negative on Schedule M-1 too?",
             "How would warranty expense fill these columns?",
@@ -1218,7 +1218,7 @@
         }
       ],
       "versions": {
-        "reg-book-tax-differences.m-3-columns.card-plain": 1,
+        "reg-book-tax-differences.m-3-columns.card-plain": 2,
         "reg-book-tax-differences.m-3-columns.card-example": 1,
         "reg-book-tax-differences.m-3-columns.card-matters": 1
       }

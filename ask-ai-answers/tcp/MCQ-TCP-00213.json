@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00213.mcq-concept.v2",
+      "id": "MCQ-TCP-00213.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the basis rules for a Trump account, the children's account that OBBBA created.\n\nIn plain English, a Trump account is a traditional IRA for a child. As with any traditional IRA, money that went in without being taxed comes out taxed, and only money that was already taxed, the basis, comes back tax-free. The account can receive money from several sources, and they differ in whether anyone paid tax on them.\n\nThe rules from the chapter:\n\n| Contribution | Counts toward the $5,000 limit? | Basis? |\n|---|---|---|\n| Parents (after-tax) | Yes | Yes |\n| Employer under §128 (excluded from the employee's income) | Yes | No |\n| Treasury's $1,000 pilot deposit | No | No |\n\nEarnings are never basis. No distributions are allowed before the year the child turns 18; after that, the account generally follows the traditional IRA rules.\n\n| Kai's daughter, 2044 | Amount |\n|---|---:|\n| Withdrawal (entire balance) | $40,000 |\n| Basis: parents' after-tax contributions | (6,000) |\n| Included in gross income | $34,000 |\n\nThe pilot money, the employer money, and the earnings, $34,000 in all, were never taxed, so they are taxed now. That is why the chapter calls a 529 plan the better tool for college: qualified 529 withdrawals are entirely tax-free, while Trump account withdrawals are taxable except for basis. See [Trump Accounts](/tcp/personal-financial-planning/#trump-accounts).",
+      "text": "A Trump account is a traditional IRA for a child. Money that was never taxed comes out taxed. Only already taxed money, the basis, comes back tax-free.\n\n| Contribution | Counts toward the $5,000 limit? | Basis? |\n|---|---|---|\n| Parents (after-tax) | Yes | Yes |\n| Employer under §128 (excluded from the employee's income) | Yes | No |\n| Treasury's $1,000 pilot deposit | No | No |\n\nEarnings are never basis. No distributions are allowed before the year the child turns 18, and afterward the traditional IRA rules generally apply.\n\nSo most of this balance is taxable. A 529 plan is better for college, since qualified withdrawals from it are entirely tax-free. See [Trump Accounts](/tcp/personal-financial-planning/#trump-accounts).",
       "followups": [
         "What is the annual limit on Trump account contributions?",
         "Which children receive the Treasury's pilot deposit?",
         "Are the employer contributions taxable to the parents?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00213.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00213.mcq-explain-choices": 2,
-    "MCQ-TCP-00213.mcq-concept": 2,
+    "MCQ-TCP-00213.mcq-concept": 3,
     "MCQ-TCP-00213.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "b1557112b885",
   "answers": [
     {
-      "id": "MCQ-REG-00072.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00072.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Appeals may settle the case based on its view of the hazards of litigation. The Independent Office of Appeals may weigh how likely the IRS is to win in court and settle on that basis.\n\n**Appeals is part of the examination function that proposed the adjustments.** This gets the structure backward. The Independent Office of Appeals is separate from the examination function. That separation is the point of going to Appeals: a fresh look by someone who did not propose the $120,000.\n\n**Appeals may settle the case based on its view of the hazards of litigation.** This is the answer. The hazards of litigation are Appeals' estimate of how likely the IRS is to win in court. If the IRS's position looks shaky, Appeals can settle for less than the full $120,000.\n\n**Polar must go through Appeals before it may petition the Tax Court.** Appeals is optional. A taxpayer who does not settle, or never asks for a conference, receives a statutory notice of deficiency and may petition the Tax Court within 90 days. Polar can skip Appeals entirely and still reach the Tax Court.\n\n**The 30-day letter is the statutory notice that lets Polar petition the Tax Court.** This confuses the two letters. The 30-day letter is an administrative step that describes the proposed changes and the right to appeal. The statutory notice of deficiency, the 90-day letter, is what opens the Tax Court.",
+      "text": "The answer is that Appeals may settle the case based on its view of the hazards of litigation. That means how likely the IRS is to win in court.\n\n**Appeals is part of the examination function that proposed the adjustments.** The Independent Office of Appeals is separate from examination, so it gives a fresh look.\n\n**Appeals may settle the case based on its view of the hazards of litigation.** This is the answer. If the IRS's position is weak, Appeals can settle for less than the $120,000.\n\n**Polar must go through Appeals before it may petition the Tax Court.** Appeals is optional. Without a settlement or conference, a notice of deficiency follows, and the taxpayer may petition the Tax Court.\n\n**The 30-day letter is the statutory notice that lets Polar petition the Tax Court.** The 30-day letter only proposes changes and offers an appeal. The 90-day letter, the statutory notice of deficiency, opens the Tax Court.",
       "followups": [
         "What happens if Appeals and Polar do not settle?",
         "Is an Appeals conference formal, like a trial?",
         "Can the IRS assess before the 90-day letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00072.mcq-concept.v1",
+      "id": "MCQ-REG-00072.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the IRS's administrative appeal process, the step between the audit and the courts.\n\nIn plain English, a taxpayer who disagrees with an examiner can ask a different part of the IRS to take a second look before anyone goes to court. That office is independent of the examiners, and it can make a deal based on how a court fight would likely go.\n\nThe steps after an examination:\n\n1. **30-day letter.** Describes the proposed changes and the right to appeal. It is an administrative step, not a statutory notice.\n2. **Appeals conference (optional).** An informal meeting with an Appeals Officer in the **Independent Office of Appeals**, which is separate from the examination function and may settle based on the **hazards of litigation**, its estimate of how likely the IRS is to win in court.\n3. **Statutory notice of deficiency (90-day letter).** Issued if the taxpayer does not respond or Appeals does not settle. It is legally required before assessment and gives the taxpayer 90 days to petition the Tax Court.\n\nPolar asked for an Appeals conference after its 30-day letter. Appeals is independent, not part of examination; it is optional, not a required step before the Tax Court; and the 30-day letter does not open the Tax Court. What Appeals can do is settle Polar's case by weighing the hazards of litigation. See [Appeals](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appeals).",
+      "text": "A taxpayer who disagrees with an examiner can ask for a second look before court.\n\n1. **30-day letter.** It describes the proposed changes and the right to appeal.\n2. **Appeals conference (optional).** The **Independent Office of Appeals** is separate from examination. It may settle based on the **hazards of litigation**, its estimate of the IRS's chances in court.\n3. **Statutory notice of deficiency.** This 90-day letter follows if there is no response or no settlement. It comes before assessment and lets the taxpayer petition the Tax Court.\n\nSee [Appeals](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appeals).",
       "followups": [
         "What if Polar ignores the 30-day letter?",
         "How long does Polar have to petition the Tax Court?",
         "Can the IRS extend the 90-day period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00072.mcq-explain-choices": 1,
-    "MCQ-REG-00072.mcq-concept": 1,
+    "MCQ-REG-00072.mcq-explain-choices": 2,
+    "MCQ-REG-00072.mcq-concept": 2,
     "MCQ-REG-00072.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00582.mcq-concept.v1",
+      "id": "MCQ-FAR-00582.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a net operating loss carryforward works under current federal law, and how it splits income tax expense into current and deferred parts.\n\nAn NOL arises when deductions exceed gross income. Under current federal law, a loss from a tax year beginning after 2020 generally cannot be carried back. It is carried forward indefinitely, but the NOL deduction in any year cannot exceed **80% of taxable income** computed before the deduction. So even a large carryforward leaves 20% of each year's income taxable.\n\nBecause the carryforward will reduce future taxes, it is recorded as a deferred tax asset in the loss year, here $500,000 × 21% = $105,000. In Year 2, Panda may deduct $400,000 × 80% = $320,000 of the loss, and two things happen:\n\n| Piece | Computation | Amount |\n|---|---|--:|\n| Current tax on the income the NOL cannot shelter | ($400,000 - $320,000) × 21% | $16,800 |\n| Deferred tax asset used up (deferred tax expense) | $320,000 × 21% | 67,200 |\n| Total income tax expense | | $84,000 |\n\nTotal expense is 21% of the $400,000 earned, as it should be: the NOL's benefit was recognized in Year 1, when the deferred tax asset was recorded. Year 2's current tax, the amount actually owed on the return, is $16,800. See [Net Operating Losses](/far/special-topics-and-transactions/accounting-for-income-taxes#net-operating-losses).",
+      "text": "Under current federal law, an NOL from a tax year after 2020 generally cannot be carried back. It carries forward indefinitely. Each year's deduction is limited to **80% of taxable income** before the deduction.\n\nThe loss is recorded as a deferred tax asset when it arises. Using it later reduces that asset, which is deferred tax expense. Tax on the income it cannot shelter is current expense.\n\nSo Panda owes tax on $80,000 even though it has loss left over. See [Net Operating Losses](/far/special-topics-and-transactions/accounting-for-income-taxes#net-operating-losses).",
       "followups": [
         "When does an NOL deferred tax asset need a valuation allowance?",
         "How were losses before 2018 treated differently?",
         "Why is total expense still 21% of Year 2 income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00582.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00582.mcq-explain-choices": 1,
-    "MCQ-FAR-00582.mcq-concept": 1,
+    "MCQ-FAR-00582.mcq-concept": 2,
     "MCQ-FAR-00582.mcq-steps": 1
   }
 }

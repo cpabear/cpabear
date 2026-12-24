@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00517.mcq-concept.v1",
+      "id": "MCQ-TCP-00517.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one case in which a partner recognizes a loss on a liquidating distribution.\n\nThe general idea in a partnership liquidation is deferral: the partnership recognizes nothing, and the partner's remaining outside basis simply moves into the property received, so gain or loss waits until the partner sells it. That works because ordinary property, such as land, can take whatever basis is left, high or low.\n\nUnrealized receivables and inventory are different. They never take a higher basis than the partnership had in them, so they cannot soak up extra basis. If a partner receives nothing but cash, unrealized receivables, and inventory, and their total basis is below outside basis, the leftover basis would vanish. The law lets the partner deduct it instead, as a capital loss.\n\n| Taylor's liquidation | Amount |\n|---|---:|\n| Outside basis | $90,000 |\n| Less: cash | (20,000) |\n| Basis left for property | 70,000 |\n| Less: inventory, at Cub's basis | (15,000) |\n| Capital loss | $55,000 |\n\nBecause Taylor received only cash and inventory, the loss rule applies, and she recognizes $55,000. Had any other property been in the distribution, it would have absorbed the $55,000 and she would have recognized nothing. See [Partnership](/tcp/entity-tax-planning/formation-and-liquidation#partnership).",
+      "text": "In a partnership liquidation, leftover outside basis normally moves into the property received, deferring gain or loss. But unrealized receivables and inventory never take a higher basis than the partnership's. So if a partner gets only cash, receivables, and inventory with total basis below outside basis, the excess is a capital loss.\n\nTaylor's $90,000 basis, less $20,000 of cash and $15,000 of inventory, leaves a $55,000 loss. Any other property would have absorbed it. See [Partnership](/tcp/entity-tax-planning/formation-and-liquidation#partnership).",
       "followups": [
         "What if Cub Partners had liabilities?",
         "When does a partner recognize gain in a liquidation?",
         "How would a C corporation liquidation treat Taylor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00517.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00517.mcq-explain-choices": 1,
-    "MCQ-TCP-00517.mcq-concept": 1,
+    "MCQ-TCP-00517.mcq-concept": 2,
     "MCQ-TCP-00517.mcq-steps": 1
   }
 }

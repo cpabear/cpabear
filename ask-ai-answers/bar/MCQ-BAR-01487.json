@@ -3,16 +3,16 @@
   "hash": "e125ba6595a9",
   "answers": [
     {
-      "id": "MCQ-BAR-01487.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01487.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $340,000 of capitalized software costs and $15,000 in inventory. Between technological feasibility and general release, ASC 985-20 capitalizes the cost of the product masters, while copying and packaging from those masters is an inventory cost.\n\n**$300,000; $15,000.** This gets inventory right but expenses the $40,000 of documentation and training materials. A product master is the completed version of the software, documentation, and training materials, ready for copying, so all three are capitalized when produced between feasibility and release.\n\n**$340,000; $0.** This capitalizes the product masters correctly but expenses all $60,000 of duplication and packaging as incurred. Those are inventory costs: they become cost of sales only when the copies are sold, so the 2,500 unsold copies stay in inventory.\n\n**$340,000; $15,000.** This is the answer. The product masters cost $300,000 + $40,000 = $340,000. Of the 10,000 copies, 7,500 were sold, so 2,500 × $6 = $15,000 remains in inventory.\n\n**$340,000; $60,000.** This leaves every copy in inventory. The $45,000 for the 7,500 copies sold (7,500 × $6) has moved to cost of sales.\n\n| Cost | Treatment |\n|---|---|\n| Coding and testing, $300,000 | Capitalized software |\n| Documentation and training materials, $40,000 | Capitalized software |\n| Duplication of copies sold, $45,000 | Cost of sales |\n| Duplication of unsold copies, $15,000 | Inventory |\n| Customer support, $25,000 | Expensed |",
+      "text": "The answer is $340,000 capitalized and $15,000 in inventory. From technological feasibility to general release, the product masters are capitalized. Copying and packaging from them is an inventory cost.\n\n**$300,000; $15,000.** This expenses the $40,000 of documentation and training materials. A product master includes the software, documentation, and training materials ready for copying, so all are capitalized.\n\n**$340,000; $0.** This expenses all $60,000 of duplication and packaging. Those are inventory costs, so the 2,500 unsold copies stay in inventory.\n\n**$340,000; $15,000.** This is the answer. $300,000 + $40,000 = $340,000 capitalized. The 10,000 - 7,500 = 2,500 unsold copies, at $6 each, leave $15,000 in inventory.\n\n**$340,000; $60,000.** This leaves every copy in inventory. The 7,500 copies sold (× $6 = $45,000) belong in cost of sales.",
       "followups": [
         "Where is amortization of the $340,000 reported?",
         "Are training materials for Panda's own staff capitalized?",
         "What if the documentation were finished after general release?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01487.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01487.mcq-explain-choices": 1,
+    "MCQ-BAR-01487.mcq-explain-choices": 2,
     "MCQ-BAR-01487.mcq-concept": 1,
     "MCQ-BAR-01487.mcq-steps": 1
   }

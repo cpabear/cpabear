@@ -3,33 +3,33 @@
   "hash": "ea1e9834583b",
   "answers": [
     {
-      "id": "MCQ-TCP-00461.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00461.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that income may be accumulated and later paid to Alex's wife. Income that is or may be paid to, or accumulated for, the grantor's spouse makes the trust a grantor trust under §677, so its income is taxed to Alex.\n\n**Income may be accumulated and later paid to Alex's wife.** This is the answer. The power sits with First Polar Bank, which has no interest in the trust, so no adverse party has to consent before Alex's wife can benefit. For this rule, income that can reach the grantor's spouse is treated like income that can reach the grantor.\n\n**Alex keeps a reversion worth 3% of the trust's value.** A reversionary interest creates grantor trust status under §673 only if it is worth more than 5% of the trust. A 3% reversion is below the line.\n\n**All income must be paid currently to Alex's adult son.** The income goes to someone other than Alex or his spouse, and Alex keeps no power over who receives it. This term alone does not make the trust a grantor trust; the son is taxed on the income under the usual rules.\n\n**The bank may sell trust assets and reinvest the proceeds.** A trustee's ordinary investment powers do not create grantor trust status. The administrative powers in §675 involve dealing with trust assets for less than adequate consideration or borrowing without adequate interest or security.\n\nIn the three arrangements that do not create grantor trust status, the trust and its beneficiaries are taxed under the usual rules for simple and complex trusts.",
+      "text": "The answer is that income may be accumulated and later paid to Alex's wife. Under §677, income that is or may be paid to, or accumulated for, the grantor's spouse is taxed to the grantor.\n\n**Income may be accumulated and later paid to Alex's wife.** This is the answer. The bank has no interest in the trust, so no adverse party must consent before income can reach Alex's wife.\n\n**Alex keeps a reversion worth 3% of the trust's value.** Under §673, a reversion counts only if worth more than 5% of the trust.\n\n**All income must be paid currently to Alex's adult son.** The son is neither Alex nor his spouse, and Alex keeps no power over who gets the income.\n\n**The bank may sell trust assets and reinvest the proceeds.** Ordinary investing does not create a grantor trust. The §675 powers involve dealing for less than adequate consideration or borrowing without adequate interest or security.",
       "followups": [
         "What if the reversion were worth 6% of the trust?",
         "What if Alex could decide which child gets income?",
         "How is the son taxed on income he receives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00461.mcq-concept.v1",
+      "id": "MCQ-TCP-00461.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which retained powers and benefits make a trust a grantor trust.\n\nA grantor trust is one in which the grantor keeps enough control or benefit that the Code ignores the trust for income tax purposes and taxes the grantor on all of its income. The powers and interests that do this are a reversion worth more than 5% of the trust (§673), the power to control beneficial enjoyment (§674), certain administrative powers (§675), the power to revoke (§676), and income that is or may be paid to, or accumulated for, the grantor or the grantor's spouse (§677).\n\nMeasured against that list, only one of Alex's arrangements qualifies:\n\n| Arrangement | Rule | Grantor trust? |\n|---|---|---|\n| Income may be accumulated for Alex's wife | §677 covers income that may go to the grantor's spouse | Yes |\n| 3% reversion | §673 requires a reversion worth more than 5% | No |\n| All income paid to an adult son | The son is neither the grantor nor the grantor's spouse | No |\n| Bank may sell and reinvest | §675 reaches powers such as dealing for less than adequate consideration, not ordinary investing | No |\n\nSection 677 treats the grantor's spouse like the grantor, so a trust whose income can flow to Alex's wife is taxed to Alex. Here the bank, which has no interest in the trust, decides, and no adverse party's consent is needed.\n\nThe income is taxed to Alex in the arrangement where it may be accumulated for his wife. See [Grantor Trusts](/tcp/entity-tax-compliance/trusts#grantor-trusts).",
+      "text": "In a grantor trust, the grantor keeps enough control or benefit that the trust is ignored for income tax, and the grantor is taxed on its income. Any of these does it:\n\n- a reversion worth more than 5% of the trust (§673)\n- power to control who benefits (§674)\n- certain administrative powers (§675)\n- power to revoke (§676)\n- income that is or may be paid to, or accumulated for, the grantor or the grantor's spouse (§677)\n\nOnly the wife's arrangement fits, under §677. The bank decides, and no adverse party's consent is needed. See [Grantor Trusts](/tcp/entity-tax-compliance/trusts#grantor-trusts).",
       "followups": [
         "What if Alex kept the power to revoke the trust?",
         "Does the bank file a Form 1041 for a grantor trust?",
         "What makes a trust revocable rather than irrevocable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00461.mcq-explain-choices": 1,
-    "MCQ-TCP-00461.mcq-concept": 1,
+    "MCQ-TCP-00461.mcq-explain-choices": 2,
+    "MCQ-TCP-00461.mcq-concept": 2,
     "MCQ-TCP-00461.mcq-remember": 1
   }
 }

@@ -641,9 +641,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.fraud-inquiries.card-matters.v1",
+          "id": "aud-fraud-risk.fraud-inquiries.card-matters.v2",
           "preset": "card-matters",
-          "text": "People rarely volunteer bad news to an auditor, but many will answer a direct question honestly. When a fraud finally comes out, it often turns out that someone in the office knew and was never asked.\n\nAsking only the CFO puts the whole inquiry in the hands of the person with the most power to commit the fraud. The file will show that the question was asked and answered, and the payroll clerk's story will come out a year later, in court. The board matters for another reason: if its members cannot describe how they oversee fraud risk, that is itself an opening the auditor needs to know about.",
+          "text": "People rarely volunteer bad news, but many answer a direct question honestly. Asking only the CFO leaves the inquiry with the person best placed to commit fraud. A board that cannot explain how it oversees fraud risk is itself a warning the auditor needs to see.",
           "followups": [
             "What does weak board oversight suggest?",
             "How do analytical procedures add to inquiries?",
@@ -656,7 +656,7 @@
       "versions": {
         "aud-fraud-risk.fraud-inquiries.card-plain": 1,
         "aud-fraud-risk.fraud-inquiries.card-example": 1,
-        "aud-fraud-risk.fraud-inquiries.card-matters": 1
+        "aud-fraud-risk.fraud-inquiries.card-matters": 2
       }
     },
     {
@@ -711,9 +711,9 @@
       "hash": "6944a067cb82",
       "answers": [
         {
-          "id": "aud-fraud-risk.overall-responses-to-fraud.card-plain.v1",
+          "id": "aud-fraud-risk.overall-responses-to-fraud.card-plain.v2",
           "preset": "card-plain",
-          "text": "Some worries are about one account, and some are about the people behind all the accounts. When the auditor has the second kind, changing one test is not enough. The whole job has to be run differently.\n\nSo the partner puts people on it who have seen this before and checks their work more often. The team looks hard at the accounting choices managers made, because someone tilting the numbers usually prefers the methods that flatter them. And it stops being easy to predict, by going to places and choosing items the client would not expect. All three would make sense whichever account turned out to be wrong.",
+          "text": "When the worry reaches beyond one account, changing one test is not enough.\n\nSo the firm uses more experienced staff and supervises them closely. The team looks for accounting policies that flatter management's results. And it becomes harder to predict, for example by visiting unexpected locations. These help whichever account turns out to be wrong.",
           "followups": [
             "What would be a response at the assertion level?",
             "Which accounting policies deserve the closest look?",
@@ -748,7 +748,7 @@
         }
       ],
       "versions": {
-        "aud-fraud-risk.overall-responses-to-fraud.card-plain": 1,
+        "aud-fraud-risk.overall-responses-to-fraud.card-plain": 2,
         "aud-fraud-risk.overall-responses-to-fraud.card-example": 1,
         "aud-fraud-risk.overall-responses-to-fraud.card-matters": 1
       }
@@ -758,9 +758,9 @@
       "hash": "9a3b64e7ff74",
       "answers": [
         {
-          "id": "aud-fraud-risk.unpredictability.card-plain.v1",
+          "id": "aud-fraud-risk.unpredictability.card-plain.v2",
           "preset": "card-plain",
-          "text": "If a teacher always checks the odd-numbered homework problems, students soon learn that the even ones do not matter. The only cure is to stop being so regular.\n\nA client that has been audited for years knows the routine: the big warehouse, the last week of December, every invoice over $10,000. Anyone hiding something will put it in the small warehouse, in October, at $9,900. So the auditor changes the pattern by going somewhere new, coming at a different time, or picking items another way. The surprise does part of the work, since a person who cannot tell what will be checked takes a bigger risk by cheating.",
+          "text": "A client audited for years learns the routine: the big warehouse, late December, invoices over $10,000. Someone hiding a fraud puts it where nobody looks, such as a $9,900 invoice.\n\nSo the auditor changes where, when, or how items are picked. A cheater who cannot guess the checks takes a bigger risk.",
           "followups": [
             "Does the auditor have to warn the client first?",
             "Is unpredictability an overall or an assertion-level response?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "aud-fraud-risk.unpredictability.card-plain": 1,
+        "aud-fraud-risk.unpredictability.card-plain": 2,
         "aud-fraud-risk.unpredictability.card-example": 1,
         "aud-fraud-risk.unpredictability.card-matters": 1
       }
@@ -899,9 +899,9 @@
       "hash": "0a908f3f29ea",
       "answers": [
         {
-          "id": "aud-fraud-risk.fictitious-payees-response.card-plain.v1",
+          "id": "aud-fraud-risk.fictitious-payees-response.card-plain.v2",
           "preset": "card-plain",
-          "text": "A made-up vendor has one weak spot: the money has to end up somewhere real. The person behind it needs a mailbox or a bank account they can get into, and it is often their own.\n\nSo the auditor has a computer compare two lists that should have nothing in common. If a supplier and an employee share an address or a phone number, that needs explaining. Payroll works the same way. Two paychecks going into one bank account may mean that a person who does not exist is being paid. A match can be innocent, such as a married couple, so it starts a question and does not settle it.",
+          "text": "Money paid to a fake vendor or employee has to land somewhere real, often the fraudster's own address or bank account.\n\nSo the auditor has a computer look for overlaps: a vendor sharing an employee's address, or two paychecks going to one account. A match may be innocent, such as a married couple, so it needs follow-up.",
           "followups": [
             "What would explain an innocent match?",
             "What does the auditor do after finding a match?",
@@ -936,7 +936,7 @@
         }
       ],
       "versions": {
-        "aud-fraud-risk.fictitious-payees-response.card-plain": 1,
+        "aud-fraud-risk.fictitious-payees-response.card-plain": 2,
         "aud-fraud-risk.fictitious-payees-response.card-example": 1,
         "aud-fraud-risk.fictitious-payees-response.card-matters": 1
       }
@@ -946,9 +946,9 @@
       "hash": "140ac7326577",
       "answers": [
         {
-          "id": "aud-fraud-risk.match-misappropriation-response.card-plain.v1",
+          "id": "aud-fraud-risk.match-misappropriation-response.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each kind of property goes missing in its own way, so each is checked in its own way.\n\nCash is easy to pocket and easy to put back for a day, so the auditor counts it close to the date on the balance sheet. Goods vanish a few at a time, so one missing box means little. A pattern does: why does one store lose three times what the others lose? Executives' expenses are not stolen from a shelf at all. Someone claims them, and few employees dare to question the boss, so the auditor reads the reports and asks whether a business would really pay for this.",
+          "text": "Each kind of asset goes missing differently, so each gets its own check.\n\nCash is easy to take and briefly put back, so it is counted near year-end. Inventory disappears a little at a time, so look for patterns, such as one store losing far more than others. Executives' expense claims are rarely questioned, so the auditor reads them for real business purpose.",
           "followups": [
             "Why is timing so important for cash?",
             "Who normally approves executives' expenses?",
@@ -983,7 +983,7 @@
         }
       ],
       "versions": {
-        "aud-fraud-risk.match-misappropriation-response.card-plain": 1,
+        "aud-fraud-risk.match-misappropriation-response.card-plain": 2,
         "aud-fraud-risk.match-misappropriation-response.card-example": 1,
         "aud-fraud-risk.match-misappropriation-response.card-matters": 1
       }
@@ -993,9 +993,9 @@
       "hash": "d443e86f65e7",
       "answers": [
         {
-          "id": "aud-fraud-risk.intentional-misstatement.card-plain.v1",
+          "id": "aud-fraud-risk.intentional-misstatement.card-plain.v2",
           "preset": "card-plain",
-          "text": "If a friend tells you one lie, and you catch it, you do not only correct that fact. You start going back over everything else they told you.\n\nAn auditor is in the same spot after finding a misstatement that looks deliberate. Much of an audit rests on answers and signed statements from managers. If one of them was meant to deceive, the others cannot be taken on trust, even the ones that have nothing to do with this account. People who bend the numbers once have usually done it elsewhere or before. In a bad enough case, the auditor has to ask whether it can stay on the job at all.",
+          "text": "If you catch a friend in one lie, you start doubting the rest.\n\nMuch of an audit rests on managers' answers and signed statements. If one misstatement looks deliberate, those cannot be taken on trust, even on unrelated accounts. In a serious case, the auditor considers whether to stay on the job at all.",
           "followups": [
             "What if the misstatement is small?",
             "Which evidence would the auditor recheck first?",
@@ -1030,7 +1030,7 @@
         }
       ],
       "versions": {
-        "aud-fraud-risk.intentional-misstatement.card-plain": 1,
+        "aud-fraud-risk.intentional-misstatement.card-plain": 2,
         "aud-fraud-risk.intentional-misstatement.card-example": 1,
         "aud-fraud-risk.intentional-misstatement.card-matters": 1
       }
@@ -1040,9 +1040,9 @@
       "hash": "70fdfe9e1b1e",
       "answers": [
         {
-          "id": "aud-fraud-risk.minor-employee-theft.card-plain.v1",
+          "id": "aud-fraud-risk.minor-employee-theft.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two questions decide who hears about it: how high up is the person, and how much harm could it do?\n\nThis worker has no say over the controls, and the amount is small. So a manager who can deal with the person and close the gap is the right one to tell, and soon. Small does not mean \"say nothing,\" because the auditor cannot know whether management is already aware. The board would need to hear if the thief were a manager or ran a key control, since that puts far more than the stolen amount in doubt, or if the sum were large enough to distort the statements.",
+          "text": "This worker has no control role and the amount is small. So tell a manager at a suitable level, and promptly. \"Small\" does not mean saying nothing, since management may not know.\n\nThe board would need to hear if the thief were a manager or had a key control role, or if the loss caused a material misstatement.",
           "followups": [
             "What counts as the appropriate level of management?",
             "What if the thief were a manager?",
@@ -1077,7 +1077,7 @@
         }
       ],
       "versions": {
-        "aud-fraud-risk.minor-employee-theft.card-plain": 1,
+        "aud-fraud-risk.minor-employee-theft.card-plain": 2,
         "aud-fraud-risk.minor-employee-theft.card-example": 1,
         "aud-fraud-risk.minor-employee-theft.card-matters": 1
       }
@@ -1099,9 +1099,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-fraud-risk.fraud-risk-factor-meaning.card-example.v1",
+          "id": "aud-fraud-risk.fraud-risk-factor-meaning.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s auditor notes two facts. Bear must keep its current ratio above 2.0 under a bank loan, and the ratio is 2.05. And the warehouse manager has not taken a holiday in three years.\n\nNeither is a fraud. The first is a pressure, so the auditor plans to look hard at whether any current liabilities are missing. The second could mean devotion, or something the manager does not want a substitute to see, so the auditor asks who else can check the stock records.\n\nThe liabilities turn out to be complete, and the manager's records agree with a surprise count. Two factors were considered, and no fraud was found. That is a normal result.",
+          "text": "Bear Co. must keep its current ratio above 2.0 for a bank loan, and it is at 2.05. That is a pressure, so the auditor looks hard for missing liabilities. A warehouse manager who never takes holidays may be hiding something, so the auditor asks who else can check stock records.\n\nBoth checks come out clean. A risk factor is a reason to look, not proof.",
           "followups": [
             "How would a missing liability affect the current ratio?",
             "Why is skipping vacation a warning sign?",
@@ -1125,7 +1125,7 @@
       ],
       "versions": {
         "aud-fraud-risk.fraud-risk-factor-meaning.card-plain": 1,
-        "aud-fraud-risk.fraud-risk-factor-meaning.card-example": 1,
+        "aud-fraud-risk.fraud-risk-factor-meaning.card-example": 2,
         "aud-fraud-risk.fraud-risk-factor-meaning.card-matters": 1
       }
     },
@@ -1181,9 +1181,9 @@
       "hash": "3062603a001c",
       "answers": [
         {
-          "id": "aud-fraud-risk.assets-susceptible-to-theft.card-plain.v1",
+          "id": "aud-fraud-risk.assets-susceptible-to-theft.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask yourself what a thief could carry out in a coat pocket and sell by dinner time. A handful of computer chips passes both tests. A steel beam needs a crane, and a building is not going anywhere.\n\nSo the risk is about the thing itself: how small it is, how much it is worth, how many people want it, and how fast it turns into money. Cash is the extreme case. Then add where it sits. A valuable item in a guarded cage is one matter, and the same item in an unlocked room at a site the boss visits twice a year is another.",
+          "text": "Ask what a thief could carry out in a pocket and quickly sell. Computer chips pass that test. A steel beam needs a crane, and a building cannot move.\n\nSmall, valuable, popular, and easy to sell means more risk, with cash the extreme case. Poor protection, such as an unlocked, rarely supervised site, raises it further.",
           "followups": [
             "What other assets are highly susceptible?",
             "What makes a fixed asset easy to steal?",
@@ -1218,7 +1218,7 @@
         }
       ],
       "versions": {
-        "aud-fraud-risk.assets-susceptible-to-theft.card-plain": 1,
+        "aud-fraud-risk.assets-susceptible-to-theft.card-plain": 2,
         "aud-fraud-risk.assets-susceptible-to-theft.card-example": 1,
         "aud-fraud-risk.assets-susceptible-to-theft.card-matters": 1
       }

@@ -3,33 +3,33 @@
   "hash": "c0f70a261ef5",
   "answers": [
     {
-      "id": "MCQ-ISC-00555.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00555.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is crypto-shredding. Polar cannot reach the drives, the drives hold other customers' data, and copies sit in backups, but the data was always encrypted under keys Polar alone controls. Destroying those keys reaches every copy at once.\n\n**Clearing by overwriting the data.** Overwriting through the database reaches only the copy the database shows. It cannot reach the provider's backups, and on solid-state drives it is unreliable even for the live copy, because the drives spread data across spare memory blocks that ordinary overwriting cannot reach. Clearing also protects only against ordinary recovery tools.\n\n**Crypto-shredding.** This is the answer. Crypto-shredding destroys the encryption keys for data that was always stored encrypted, so every encrypted copy, on the drives and in the backups alike, becomes unreadable without anyone touching the media. It works here because the data was encrypted from the start and Polar alone holds the keys. Polar should document the destruction of the keys.\n\n**Degaussing.** Degaussing erases magnetic media with a strong magnetic field. It does nothing to solid-state drives, which store data electronically, and Polar cannot reach the provider's drives in any case.\n\n**Physical destruction of the drives.** Destruction works on media an organization owns and can reach. Polar cannot reach the provider's drives, and destroying them would also destroy other customers' data.\n\nThis is why crypto-shredding is often the only practical method in the cloud: it needs only the keys, and the keys are the one thing the customer controls.",
+      "text": "The answer is Crypto-shredding. Polar cannot reach the drives, and copies sit in backups, but all the data is encrypted under keys only Polar controls.\n\n**Clearing by overwriting the data.** It cannot reach the backups. It is unreliable on solid-state drives, which spread data across spare memory blocks.\n\n**Crypto-shredding.** This is the answer. Destroying the keys makes every encrypted copy unreadable, without touching the media. Polar should document it.\n\n**Degaussing.** A magnetic field erases only magnetic media, not solid-state drives, and Polar cannot reach these drives.\n\n**Physical destruction of the drives.** Polar neither owns nor can reach them, and destruction would destroy other customers' data.",
       "followups": [
         "What must be true before crypto-shredding can work?",
         "What are the three NIST sanitization levels?",
         "Why is overwriting unreliable on solid-state drives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00555.mcq-concept.v1",
+      "id": "MCQ-ISC-00555.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to delete data securely, and why the cloud changes which method works.\n\nOrdinary deletion usually leaves data recoverable, so NIST's guidance on media sanitization describes three levels:\n\n| Level | What it does | Examples |\n|---|---|---|\n| Clear | Overwrites data so ordinary tools cannot recover it | Overwriting |\n| Purge | Defeats even laboratory recovery | Cryptographic erase, degaussing |\n| Destroy | Ruins the media itself | Shredding, disintegrating, incinerating |\n\nEach method has limits. Degaussing works only on magnetic media, not solid-state drives. Overwriting is unreliable on solid-state drives, which spread data across spare blocks. Destruction requires owning and reaching the media.\n\n**Crypto-shredding**, destroying the keys for data that was always stored encrypted, sidesteps the media entirely. Without the key, every encrypted copy is unreadable, wherever it sits. It works only if the data was encrypted from the start and the keys were kept apart from it.\n\nPolar's situation closes off every method that needs the media: the drives belong to the provider, are out of Polar's reach, hold other customers' data, and are solid-state, and the backups hold more copies. But the database encrypted everything under keys Polar alone controls. Destroying those keys makes every copy unrecoverable, so crypto-shredding is the answer, and Polar should document it. See [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
+      "text": "NIST describes three levels of media sanitization:\n\n| Level | What it does | Examples |\n|---|---|---|\n| Clear | Overwrites data so ordinary tools cannot recover it | Overwriting |\n| Purge | Defeats even laboratory recovery | Cryptographic erase, degaussing |\n| Destroy | Ruins the media itself | Shredding, disintegrating, incinerating |\n\nDegaussing works only on magnetic media, and overwriting is unreliable on solid-state drives. Destruction requires reaching the media.\n\n**Crypto-shredding** destroys the keys to data that was always stored encrypted, so every copy becomes unreadable wherever it sits. It works only if the data was encrypted from the start and the keys kept apart.\n\nPolar's data meets that test, and Polar cannot reach the provider's drives, so it should crypto-shred and document it.\n\nSee [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
       "followups": [
         "When would physical destruction be the right method?",
         "Does crypto-shredding count as purging?",
         "What happens if a backup copy of a key survives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00555.mcq-explain-choices": 1,
-    "MCQ-ISC-00555.mcq-concept": 1,
+    "MCQ-ISC-00555.mcq-explain-choices": 2,
+    "MCQ-ISC-00555.mcq-concept": 2,
     "MCQ-ISC-00555.mcq-remember": 1
   }
 }

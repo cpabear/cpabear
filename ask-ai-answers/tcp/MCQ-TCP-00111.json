@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00111.mcq-concept.v1",
+      "id": "MCQ-TCP-00111.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the wash sale rule's window and what happens to a disallowed loss.\n\nThe idea: the rule stops a client from claiming a loss while still holding the same investment. It looks both ways from the sale date, so a purchase of substantially identical securities within 30 days before or after the sale triggers it. Buying the new lot first and selling the old one a few weeks later is caught just as surely as selling and buying back.\n\nWhen the replacement shares are in a taxable account:\n\n- The loss is disallowed for now.\n- The disallowed loss is added to the basis of the replacement shares.\n- The replacement shares' holding period includes the old shares' holding period.\n\n| Harlow | Amount |\n|---|---:|\n| Sale proceeds, 2023 shares | $5,000 |\n| Basis, 2023 shares | (8,000) |\n| Loss, disallowed | ($3,000) |\n| Cost of the November 20 shares | $4,000 |\n| Plus the disallowed loss | 3,000 |\n| Basis of the November 20 shares | $7,000 |\n\nNovember 20 is 20 days before the December 10 sale, inside the window. The loss is deferred, not lost: when Harlow sells the November shares, the higher basis reduces the gain or increases the loss. When the replacement is bought in an IRA instead, there is no basis to add the loss to, and it is gone for good. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "text": "The wash sale rule stops a client from claiming a loss while still holding the same investment. It applies when substantially identical securities are bought within 30 days before or after the sale.\n\nWhen the new shares are in a taxable account:\n\n- The loss is disallowed for now.\n- It is added to the new shares' basis.\n- The new shares' holding period includes the old shares' holding period.\n\nSo Harlow's loss is deferred until the November shares are sold. If an IRA had bought them, the loss would be gone for good. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
       "followups": [
         "How could Harlow have harvested this loss without a wash sale?",
         "What if Harlow sells the November shares for $6,000?",
         "What if the December sale had produced a gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00111.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00111.mcq-explain-choices": 1,
-    "MCQ-TCP-00111.mcq-concept": 1,
+    "MCQ-TCP-00111.mcq-concept": 2,
     "MCQ-TCP-00111.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00031.mcq-concept.v1",
+      "id": "MCQ-FAR-00031.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the economic entity assumption where the accounting entity is narrower than the legal person.\n\nA sole proprietorship has no legal existence apart from its owner, who is personally liable for its debts. For accounting, though, it is a separate entity. That boundary sorts every transaction into one of two kinds:\n\n- **Business activity:** revenue earned and the expenses incurred to earn it. These make up net income.\n- **Transactions with the owner:** withdrawals, often recorded in a drawing account, are distributions that reduce the owner's capital, and assets the owner moves into the business are investments that increase it. Neither is income or expense.\n\nPaying a personal bill from the business account is a withdrawal, even though the cash leaves the business, because the cost belongs to the owner.\n\nFor Brown Bear Landscaping:\n\n| Item | Treatment | Effect |\n|---|---|---|\n| Revenue, $300,000 | Business activity | Increases net income |\n| Business expenses, $135,000 | Business activity | Decreases net income |\n| Apartment rent, $9,000 | Withdrawal | Decreases capital |\n| Cash withdrawn, $40,000 | Withdrawal | Decreases capital |\n| Truck, $20,000 | Investment by owner | Increases capital |\n\nNet income is $300,000 - $135,000 = $165,000. Logan's capital rolls forward to $80,000 + $165,000 + $20,000 - $49,000 = $216,000. See [Economic Entity Versus Legal Entity](/far/introduction-and-conceptual-framework/conceptual-framework#economic-entity-versus-legal-entity).",
+      "text": "Under the economic entity assumption, a business is accounted for apart from its owner, even a sole proprietorship, which is not a separate legal entity.\n\nSo each transaction is one of two kinds:\n\n- **Business activity:** revenue and the expenses to earn it. These make net income.\n- **Owner transactions:** withdrawals reduce capital, and assets put in increase it. Neither is income or expense.\n\nPaying Logan's rent from the business account is a withdrawal. The truck is an investment.\n\nSee [Economic Entity Versus Legal Entity](/far/introduction-and-conceptual-framework/conceptual-framework#economic-entity-versus-legal-entity).",
       "followups": [
         "What entry records Logan's cash withdrawal?",
         "How do withdrawals compare with a corporation's dividends?",
         "When is the economic entity wider than one company?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00031.mcq-steps.v1",
+      "id": "MCQ-FAR-00031.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the items.** Revenue and business expenses go into net income. Anything personal to Logan, or moved between Logan and the business, is a transaction with the owner.\n2. **Revenue.** Landscaping services: $300,000.\n3. **Expenses.** Wages, fuel, and other business expenses: $135,000. The apartment rent is Logan's personal cost, so it is not a business expense.\n4. **Set aside the owner transactions.** The rent paid for Logan ($9,000) and the cash withdrawn ($40,000) are withdrawals, $49,000 in total. The $20,000 truck is an investment by the owner. The $80,000 opening capital is a balance, not an income item.\n5. **Compute net income.** $300,000 - $135,000 = $165,000.\n\nFor each item on the exam, ask whether it is the business earning revenue or spending to earn it, or the owner putting something in or taking something out. Only the first kind reaches net income.",
+      "text": "1. **Take revenue.** $300,000.\n2. **Take business expenses.** $135,000.\n3. **Set aside owner transactions.** The $9,000 of personal rent and the $40,000 of cash are withdrawals. The $20,000 truck is an investment.\n4. **Compute net income.** $300,000 - $135,000 = **$165,000**.\n\nThe $80,000 opening capital is a balance, not income.",
       "followups": [
         "What if Logan paid a business bill from personal funds?",
         "Where do the $49,000 of withdrawals appear?",
         "Does the truck increase the business's total assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00031.mcq-explain-choices": 1,
-    "MCQ-FAR-00031.mcq-concept": 1,
-    "MCQ-FAR-00031.mcq-steps": 1
+    "MCQ-FAR-00031.mcq-concept": 2,
+    "MCQ-FAR-00031.mcq-steps": 2
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00051",
+  "hash": "8e87f6cbef08",
+  "answers": [
+    {
+      "id": "TBS-BAR-00051.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An investment center is judged on how much it earns on the assets it uses, not only on how much it earns.\n\n- **ROI.** Operating income divided by average operating assets. It also equals operating margin times asset turnover.\n- **Residual income.** Operating income minus the required return on average operating assets. A project earning more than that return raises it, even if the project lowers ROI.\n- **Transfer price floor.** The seller needs its variable cost on the transfer, plus any contribution margin given up on lost outside sales.\n- **Transfer price ceiling.** The buyer should pay no more than an outside supplier charges.\n\nHere, you measure each division this way, then judge a new test line and an internal sale. See [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
+      "followups": [
+        "Why can ROI and residual income disagree?",
+        "What makes up the DuPont breakdown of ROI?",
+        "Why are allocated costs left out of division performance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00051.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Components margin and turnover (B2, B3).** The Division Performance Report measures on operating income, so the allocated interest and taxes stay out. Margin is $1,800,000 ÷ $12,000,000 = 15.0%. Average operating assets are ($7,400,000 + $8,600,000) ÷ 2 = $8,000,000, so turnover is $12,000,000 ÷ $8,000,000 = 1.50.\n2. **Components ROI and residual income (second table, B2, C2).** ROI is $1,800,000 ÷ $8,000,000 = 22.5%. Residual income subtracts the 12% required return: $1,800,000 - (12% × $8,000,000) = $840,000.\n3. **Systems ROI and residual income (second table, B3, C3).** Average operating assets are $20,000,000. ROI is $2,800,000 ÷ $20,000,000 = 14.0%. Residual income is $2,800,000 - (12% × $20,000,000) = $400,000.\n4. **Test line (third table, B2).** The Email from Systems Division Manager gives $300,000 of income on $2,000,000 of assets. New ROI is ($1,800,000 + $300,000) ÷ ($8,000,000 + $2,000,000) = 21.0%. Residual income rises by $300,000 - (12% × $2,000,000) = $60,000. So the line lowers ROI but adds value, and the ROI bonus discouraged it.\n5. **Minimum price with idle capacity (fourth table, B2).** No outside sale is lost, and internal sales carry no commission. The floor is the variable cost, $38.00.\n6. **Minimum price replacing an outside sale (B3).** Components gives up a contribution margin of $80.00 - $38.00 - $4.00 = $38.00. The floor is $38.00 + $38.00 = $76.00.\n7. **Maximum price (B4).** Systems can buy from Pommery for $74.00, so it should pay no more.\n8. **Company income (B5).** Idle capacity is 100,000 - 85,000 = 15,000 modules, so 5,000 of the 20,000 replace outside sales. Kelderwick saves 20,000 × $74.00 = $1,480,000. It incurs 20,000 × $38.00 = $760,000 of variable cost and loses 5,000 × $38.00 = $190,000 of margin. Income rises by $1,480,000 - $760,000 - $190,000 = $530,000.",
+      "followups": [
+        "Why doesn't fixed overhead affect the transfer price?",
+        "Should the two divisions trade all 20,000 modules?",
+        "How would residual income change the manager's decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00051.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Division Performance Report.** Use sales, operating income, and operating assets at both dates for the first two tables. Read the note under the table, with the 12% required return, to decide which income figure and which assets the measures use. It also matters for the test line.\n\n**Memo on the SM-40 Module.** This drives the transfer prices and the income change. Take the outside price, the variable costs, the commission and when it is paid, capacity, and expected outside demand. Decide whether fixed overhead changes with a transfer.\n\n**Email from Systems Division Manager.** Use Pommery's price and the quantity needed for the last table. Decide whether Components' full-cost price plays any part. For the test line, take its cost, its added income, and how the manager's bonus is measured.",
+      "followups": [
+        "How is return on investment calculated?",
+        "What is an opportunity cost in transfer pricing?",
+        "Why compare a project's return with the required return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00051.tbs-concept": 1,
+    "TBS-BAR-00051.tbs-steps": 1,
+    "TBS-BAR-00051.tbs-exhibits": 1
+  }
+}

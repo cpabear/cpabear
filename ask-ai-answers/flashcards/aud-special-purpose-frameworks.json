@@ -6,9 +6,9 @@
       "hash": "073b5ffdad6d",
       "answers": [
         {
-          "id": "aud-special-purpose-frameworks.five-frameworks.card-plain.v1",
+          "id": "aud-special-purpose-frameworks.five-frameworks.card-plain.v2",
           "preset": "card-plain",
-          "text": "GAAP is built to suit everyone: lenders, investors, suppliers, people the company has never met. Some businesses have only one or two readers, and those readers want something simpler or more specific.\n\nSo there are other sets of rules. Count money as it moves (cash). Follow the tax return (tax). Follow what the insurance department demands (regulatory). Follow the wording of a loan agreement (contractual). Or follow some other sensible set of rules applied to everything that matters (other).\n\nEach is a legitimate way to keep score, as long as the reader is told which one is in use. The auditor then judges the statements by those rules, not by GAAP.",
+          "text": "GAAP serves many kinds of readers. Some businesses have only a few readers, who want something simpler or more specific.\n\nThe options: track cash (**cash**), follow the tax return (**tax**), follow a regulator (**regulatory**), follow a loan agreement (**contractual**), or another sensible basis applied to material items (**other**). The auditor judges by that basis.",
           "followups": [
             "Which framework do small partnerships usually choose?",
             "What is an example of the \"other\" basis?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-special-purpose-frameworks.five-frameworks.card-plain": 1,
+        "aud-special-purpose-frameworks.five-frameworks.card-plain": 2,
         "aud-special-purpose-frameworks.five-frameworks.card-example": 1,
         "aud-special-purpose-frameworks.five-frameworks.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "db6a10ec8955",
       "answers": [
         {
-          "id": "aud-special-purpose-frameworks.statement-titles.card-plain.v1",
+          "id": "aud-special-purpose-frameworks.statement-titles.card-plain.v2",
           "preset": "card-plain",
-          "text": "People recognize \"Balance Sheet\" at a glance and know what to expect from it: everything the company owns and owes. A cash-basis statement does not deliver that. It leaves out what customers owe and what vendors are waiting for.\n\nUsing the familiar name is like calling a map of the bus routes a street map. It may be a perfectly good map, but someone looking for a side street will think that it does not exist.\n\nSo the statement gets a name that says what it holds: assets and liabilities that came from cash transactions. It is clumsy on purpose. A reader who stumbles over the title will look for the note that explains it.",
+          "text": "\"Balance Sheet\" makes readers expect GAAP, with everything owned and owed. Cash-basis statements may leave out receivables and payables.\n\nSo they use titles that say what they contain, such as \"statement of assets and liabilities arising from cash transactions.\"",
           "followups": [
             "What titles suit tax-basis statements?",
             "What if management refuses to change the title?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "aud-special-purpose-frameworks.statement-titles.card-plain": 1,
+        "aud-special-purpose-frameworks.statement-titles.card-plain": 2,
         "aud-special-purpose-frameworks.statement-titles.card-example": 1,
         "aud-special-purpose-frameworks.statement-titles.card-matters": 1
       }
@@ -288,9 +288,9 @@
       "hash": "79f93c14666a",
       "answers": [
         {
-          "id": "aud-special-purpose-frameworks.describing-the-purpose.card-plain.v1",
+          "id": "aud-special-purpose-frameworks.describing-the-purpose.card-plain.v2",
           "preset": "card-plain",
-          "text": "Cash and tax statements are simple enough that anyone can make some use of them. Statements built for a regulator or a contract are different: somebody asked for these exact numbers, for a particular reason. Without the reason, they can look strange.\n\nAn insurer's statements might leave out assets that it plainly owns, because the state wants to know what is there to pay claims today. Once you are told that, the odd figures make sense.\n\nSo for these two bases the report says why the statements exist, or points to the note that does. It is like writing \"for the tax office only\" at the top of a form.",
+          "text": "Statements prepared for a regulator or a contract follow rules chosen for a specific reason, so figures can look odd to a reader who does not know that reason. For example, an insurer may leave out assets that cannot pay claims.\n\nSo the report explains the purpose, or points to a note that does.",
           "followups": [
             "Do these reports also restrict their use?",
             "What does such a purpose statement look like?",
@@ -325,7 +325,7 @@
         }
       ],
       "versions": {
-        "aud-special-purpose-frameworks.describing-the-purpose.card-plain": 1,
+        "aud-special-purpose-frameworks.describing-the-purpose.card-plain": 2,
         "aud-special-purpose-frameworks.describing-the-purpose.card-example": 1,
         "aud-special-purpose-frameworks.describing-the-purpose.card-matters": 1
       }
@@ -382,9 +382,9 @@
       "hash": "701466cd372c",
       "answers": [
         {
-          "id": "aud-special-purpose-frameworks.restricted-use-alert.card-plain.v1",
+          "id": "aud-special-purpose-frameworks.restricted-use-alert.card-plain.v2",
           "preset": "card-plain",
-          "text": "Some statements make sense only to the people who wrote the rules. A loan agreement may define \"earnings\" in a way that no outsider would guess. The bank knows the definition, because it negotiated it. A stranger does not.\n\nSo the report carries a notice: this was written for these people, and nobody else should rely on it. The auditor cannot stop the report from being passed around, but the notice tells a stranger that it was not meant for them.\n\nCash and tax rules can be looked up by anybody, so no notice is needed. A regulator's rules sit in between: the notice stays unless the statements are meant for the public.",
+          "text": "A loan contract may define terms in ways only the parties know. So contractual statements always warn that only those parties should rely on them.\n\nRegulatory statements get the same alert unless meant for general use. Cash and tax rules are widely understood, so they need none. The alert goes in an other-matter paragraph.",
           "followups": [
             "What happens when regulatory statements go to the public?",
             "Who is named in the alert?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "aud-special-purpose-frameworks.restricted-use-alert.card-plain": 1,
+        "aud-special-purpose-frameworks.restricted-use-alert.card-plain": 2,
         "aud-special-purpose-frameworks.restricted-use-alert.card-example": 1,
         "aud-special-purpose-frameworks.restricted-use-alert.card-matters": 1
       }

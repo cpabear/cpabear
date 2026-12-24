@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00861.mcq-concept.v1",
+      "id": "MCQ-FAR-00861.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "DuPont analysis explains return on equity by splitting it into three levers:\n\nROE = net profit margin × total asset turnover × equity multiplier\n\n- **Net profit margin** (net income ÷ net sales): how much profit each sales dollar earns.\n- **Total asset turnover** (net sales ÷ average total assets): how many sales dollars each dollar of assets produces.\n- **Equity multiplier** (average total assets ÷ average total equity): how many dollars of assets each dollar of equity supports, a measure of leverage.\n\nEach fraction's denominator cancels the next one's numerator, so the product is simply net income ÷ average equity. Margin times turnover alone is return on assets.\n\nThe one extra step here is finding the equity multiplier from the debt-to-equity ratio. Because assets equal liabilities plus equity, dividing both sides by equity gives assets ÷ equity = (liabilities ÷ equity) + 1. Kodiak's liabilities are 1.5 times its equity, so its equity multiplier is 1.5 + 1 = 2.5.\n\n| Lever | Kodiak |\n|---|---:|\n| Net profit margin | 8% |\n| Total asset turnover | 1.5 |\n| Equity multiplier | 2.5 |\n| ROE: 8% × 1.5 × 2.5 | 30.0% |\n\nKodiak earns 12% on its assets (8% × 1.5), and holding $2.50 of assets for each $1.00 of equity lifts the return to its shareholders to 30.0%. See [DuPont Analysis](/far/specialized-reporting/financial-ratio-analysis#dupont-analysis).",
+      "text": "DuPont analysis splits return on equity into three levers:\n\nROE = net profit margin × total asset turnover × equity multiplier\n\n- **Net profit margin** (net income ÷ net sales): profit on each sales dollar.\n- **Total asset turnover** (net sales ÷ average total assets): sales from each dollar of assets.\n- **Equity multiplier** (average total assets ÷ average total equity): assets per dollar of equity, a measure of leverage.\n\nMargin × turnover alone is return on assets. Here the question gives debt-to-equity, not the multiplier. Since assets = liabilities + equity, the multiplier is 1 + debt-to-equity: 1 + 1.5 = 2.5.\n\nSee [DuPont Analysis](/far/specialized-reporting/financial-ratio-analysis#dupont-analysis).",
       "followups": [
         "Can two companies with equal ROE differ in DuPont terms?",
         "Which lever does a debt-funded stock buyback change?",
         "Why does more leverage add risk even as ROE rises?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00861.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00861.mcq-explain-choices": 1,
-    "MCQ-FAR-00861.mcq-concept": 1,
+    "MCQ-FAR-00861.mcq-concept": 2,
     "MCQ-FAR-00861.mcq-steps": 1
   }
 }

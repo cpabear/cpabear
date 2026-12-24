@@ -3,33 +3,33 @@
   "hash": "6514b51f51dc",
   "answers": [
     {
-      "id": "MCQ-ISC-00682.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00682.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Bear Co.'s own monitoring of Kingfisher. Under either the inclusive or the carve-out method, DC7 asks the description to cover how the service organization monitors its subservice organization, and Bear Co.'s draft leaves it out.\n\n**The CSOCs Bear Co. assumes Kingfisher performs.** CSOCs belong to the carve-out method, where they stand in for the subservice organization's controls. Under the inclusive method, Kingfisher's controls themselves are described, and the draft already presents them.\n\n**Bear Co.'s own monitoring of Kingfisher.** This is the answer. Monitoring is a set of controls Bear Co. performs, such as reviewing Kingfisher's reports and following up on problems, and DC7 asks for it under both methods. Including Kingfisher's controls in the description does not replace it: Bear Co. still has to show how it learns whether Kingfisher's controls are working.\n\n**The service auditor's tests of Kingfisher's controls.** Under the inclusive method the service auditor does test Kingfisher's controls, but the tests and results are the service auditor's, presented in their own section of the report. The description is management's account of the system.\n\n**Kingfisher management's written assertion.** Under the inclusive method, Kingfisher's management does provide its own written assertion, but an assertion is a separate statement in the report, not part of the description.\n\nThe draft already covers everything else the inclusive method asks for: the nature of Kingfisher's services, its relevant controls and components, and the portions of the system attributable to it, separately identified.",
+      "text": "The answer is Bear Co.'s own monitoring of Kingfisher. DC7 asks for it under both the inclusive and carve-out methods, and the draft omits it.\n\n**The CSOCs Bear Co. assumes Kingfisher performs.** CSOCs belong to the carve-out method. Here Kingfisher's actual controls are described.\n\n**Bear Co.'s own monitoring of Kingfisher.** This is the answer. It includes controls such as reviewing Kingfisher's reports and following up on problems.\n\n**The service auditor's tests of Kingfisher's controls.** These are the service auditor's work, presented in their own section, not part of management's description.\n\n**Kingfisher management's written assertion.** It is required under the inclusive method, but is a separate statement in the report, not part of the description.",
       "followups": [
         "What makes a review of a vendor's SOC report count?",
         "How does a carve-out description of Kingfisher differ?",
         "Who tests Kingfisher's controls under the inclusive method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00682.mcq-concept.v1",
+      "id": "MCQ-ISC-00682.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one DC7 disclosure that does not depend on the method: the service organization's monitoring of its subservice organization.\n\nThe idea: when Bear Co. relies on Kingfisher to meet its commitments, Bear Co. stays responsible for knowing whether Kingfisher is doing its part. That is true whether the service auditor tests Kingfisher's controls (inclusive) or not (carve-out). So the description has to show what Bear Co. itself does to keep watch.\n\nThe rule: DC7 applies when a subservice organization's controls are necessary, with the service organization's, to meet the commitments and requirements.\n\n| DC7 disclosure | Inclusive | Carve-out |\n|---|---|---|\n| Nature of the services | Yes | Yes |\n| Relevant controls, components, and portions of the system, separately identified | Yes | No |\n| Criteria to be met at the subservice organization and the CSOCs | No | Yes |\n| The service organization's own monitoring | Yes | Yes |\n\nMonitoring is described like any control under DC5: who performs it, what it covers, how it works, and when. The most common form is a review of the vendor's own SOC report that checks its coverage and period, reads the opinion and deviations, evaluates their effect, and confirms the service organization performs the CUECs the vendor's report lists.\n\nBear Co.'s draft has every inclusive-method item but the last row. So what DC7 still requires is Bear Co.'s own monitoring of Kingfisher. See [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
+      "text": "Bear Co. stays responsible for knowing whether Kingfisher does its part, whether or not Kingfisher's controls are tested. So DC7 asks for monitoring under both methods.\n\n| DC7 disclosure | Inclusive | Carve-out |\n|---|---|---|\n| Nature of the services | Yes | Yes |\n| Relevant controls, components, and portions of the system, separately identified | Yes | No |\n| Criteria to be met at the subservice organization and the CSOCs | No | Yes |\n| The service organization's own monitoring | Yes | Yes |\n\nMonitoring is described like any control: who performs it, what it covers, how, and when. The most common form is reviewing the vendor's SOC report for coverage, period, opinion, and deviations, and confirming that the CUECs it lists are performed.\n\nSee [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
       "followups": [
         "What monitoring works when a vendor has no SOC report?",
         "Is a contract clause a form of monitoring?",
         "Why is monitoring especially important under carve-out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00682.mcq-explain-choices": 1,
-    "MCQ-ISC-00682.mcq-concept": 1,
+    "MCQ-ISC-00682.mcq-explain-choices": 2,
+    "MCQ-ISC-00682.mcq-concept": 2,
     "MCQ-ISC-00682.mcq-remember": 1
   }
 }

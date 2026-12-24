@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01063.mcq-concept.v1",
+      "id": "MCQ-BAR-01063.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the trickiest part of net investment in capital assets: debt whose proceeds have not yet been spent.\n\nThe idea: the component nets capital assets against the debt that paid for them. If some of the borrowed money is still in the bank, that part of the debt has not paid for any capital asset yet. Subtracting it from capital assets would understate the investment. So the debt attributable to unspent proceeds is left out of net investment in capital assets and placed in the same component as the unspent cash, usually restricted, because bond covenants restrict the proceeds to construction.\n\nThe rule:\n\n$$\\text{NICA} = \\text{Capital Assets, net} - (\\text{Capital-Related Debt} - \\text{Debt Attributable to Unspent Proceeds}) \\pm \\text{Related Deferrals}$$\n\nCapital-related debt includes its unamortized premium or discount, and related deferrals include a deferred loss or gain on refunding.\n\nHow Grizzly's items land:\n\n| Item | Net investment in capital assets | Restricted |\n|---|--:|--:|\n| Capital assets, net | $60,000,000 | |\n| Bonds and premium attributable to capital assets | (27,000,000) | |\n| Deferred loss on refunding | 500,000 | |\n| Unspent proceeds (cash) | | $4,000,000 |\n| Debt attributable to unspent proceeds | | (4,000,000) |\n| Total | $33,500,000 | $0 |\n\nThe pension obligation bonds stay out of both columns: they financed pension contributions, so they reduce unrestricted net position. See [Example: Calculating NICA](/bar/governmental-transactions-and-items/net-position-and-components#example-calculating-nica).",
+      "text": "Net investment in capital assets nets capital assets against the debt that paid for them. Borrowed money still unspent has not paid for anything, so its debt is left out here and goes with the cash, usually in restricted net position.\n\n$$\\text{NICA} = \\text{Capital Assets, net} - (\\text{Capital-Related Debt} - \\text{Debt Attributable to Unspent Proceeds}) \\pm \\text{Related Deferrals}$$\n\nDebt includes its premium or discount, and deferrals include a loss or gain on refunding. Pension obligation bonds financed pensions, so they reduce unrestricted net position.\n\nSee [Example: Calculating NICA](/bar/governmental-transactions-and-items/net-position-and-components#example-calculating-nica).",
       "followups": [
         "What happens to this when the $4,000,000 is spent?",
         "Why do the unspent proceeds add nothing to restricted net position?",
         "What if the covenant did not restrict the unspent proceeds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01063.mcq-steps.v1",
+      "id": "MCQ-BAR-01063.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with capital assets, net.** $60,000,000.\n2. **Total the capital-related debt.** Bonds plus unamortized premium: $30,000,000 + $1,000,000 = $31,000,000.\n3. **Remove the part attributable to unspent proceeds.** $31,000,000 - $4,000,000 = $27,000,000. The $4,000,000 of debt goes with the unspent cash into restricted net position.\n4. **Add the related deferral.** The $500,000 deferred loss on refunding capital-related bonds is a deferred outflow, so it adds.\n5. **Compute.** $60,000,000 - $27,000,000 + $500,000 = $33,500,000.\n6. **Check what you left out.** The $5,000,000 of pension obligation bonds paid for pensions, not capital assets, so they are not part of this calculation.\n\nThe answer is $33,500,000.\n\nOn the exam, never count unspent proceeds twice. The debt you remove from this component travels with the cash into restricted net position, where the two cancel.",
+      "text": "1. **Total the capital-related debt,** bonds plus premium: $30,000,000 + $1,000,000 = $31,000,000.\n2. **Remove the debt behind unspent proceeds:** $31,000,000 - $4,000,000 = $27,000,000.\n3. **Add the $500,000 deferred loss** on refunding, a deferred outflow.\n4. **Compute:** $60,000,000 - $27,000,000 + $500,000 = **$33,500,000**.\n\nLeave out the $5,000,000 of pension obligation bonds, which did not pay for capital assets.",
       "followups": [
         "What if all the bond proceeds had been spent?",
         "How does a deferred gain on refunding change step 4?",
         "Which component do the pension obligation bonds reduce?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01063.mcq-explain-choices": 1,
-    "MCQ-BAR-01063.mcq-concept": 1,
-    "MCQ-BAR-01063.mcq-steps": 1
+    "MCQ-BAR-01063.mcq-concept": 2,
+    "MCQ-BAR-01063.mcq-steps": 2
   }
 }

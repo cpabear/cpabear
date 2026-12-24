@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01080.mcq-concept.v1",
+      "id": "MCQ-BAR-01080.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a year's transactions roll net investment in capital assets forward.\n\nThe idea: the component is capital assets less the debt that paid for them. So anything that changes either side, the carrying amount of capital assets or the capital-related debt, changes the component, and anything that changes both by the same amount leaves it alone.\n\nThe rule, applied to each transaction:\n\n| Transaction | Capital assets | Capital-related debt | Effect on the component |\n|---|--:|--:|--:|\n| Depreciation | ($1,500,000) | | ($1,500,000) |\n| Jail bond principal paid | | ($1,000,000) | 1,000,000 |\n| Land sold (carrying amount) | (400,000) | | (400,000) |\n| Equipment bought with a note | 500,000 | 500,000 | 0 |\n| Net change | | | ($900,000) |\n\nThe equipment purchase is the one to watch:\n\n```journal\nDr. Equipment[a] 500,000\nCr. Notes Payable[l] 500,000\n```\n\nThe note was issued to buy a capital asset, so it is capital-related debt, and it cancels the asset in this component. The land sale moves two components: its $400,000 carrying amount leaves net investment in capital assets, and the $600,000 of cash joins unrestricted net position. Net investment in capital assets is $20,000,000 - $900,000 = $19,100,000. See [Journal Entries and Their Effect on the Components](/bar/governmental-transactions-and-items/net-position-and-components#journal-entries-and-their-effect-on-the-components).",
+      "text": "The component is capital assets less the debt that paid for them. Anything that changes either side changes it. Anything that changes both by the same amount leaves it alone.\n\n- Depreciation lowers assets, so the component falls.\n- Repaying capital-related debt raises it.\n- Selling land removes its carrying amount. The cash goes to unrestricted.\n- Buying equipment with a seller's note adds equal assets and debt, so nothing changes.\n\nSee [Journal Entries and Their Effect on the Components](/bar/governmental-transactions-and-items/net-position-and-components#journal-entries-and-their-effect-on-the-components).",
       "followups": [
         "How did total net position change from these transactions?",
         "What if the land had sold for $300,000?",
         "Which component would the note reduce if it paid salaries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01080.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01080.mcq-explain-choices": 1,
-    "MCQ-BAR-01080.mcq-concept": 1,
+    "MCQ-BAR-01080.mcq-concept": 2,
     "MCQ-BAR-01080.mcq-steps": 1
   }
 }

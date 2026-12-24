@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00076.mcq-concept.v1",
+      "id": "MCQ-BAR-00076.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two groupings of product costs that the exam uses often: prime cost and conversion cost.\n\nA manufacturer's product costs are direct materials, direct labor, and manufacturing overhead. Overhead is every factory cost that is not direct materials or direct labor: indirect materials, indirect labor, factory rent, utilities, and depreciation. The two groupings overlap in direct labor:\n\n| Grouping | Made up of | Kodiak's March amount |\n|---|---|---|\n| Prime cost | Direct materials + direct labor | $84,000 + $56,000 = $140,000 |\n| Conversion cost | Direct labor + manufacturing overhead | $56,000 + $60,000 = $116,000 |\n\nThe name explains the content. Conversion cost is the cost of converting materials into a product, so it is every product cost except the direct materials themselves: the hands that do the work (direct labor) and the factory that supports them (overhead, which includes indirect materials such as glue and screws).\n\nKodiak's overhead is $9,000 + $21,000 + $30,000 = $60,000. Sales commissions are a period cost: they are paid to sell trailers, not to make them, so they stay out of every product cost grouping. Conversion cost is therefore $116,000. See [Product Costs and the Flow of Costs](/bar/business-analysis-historical/costing-methods#product-costs-and-the-flow-of-costs).",
+      "text": "Product costs are direct materials, direct labor, and manufacturing overhead. Overhead is every other factory cost, such as indirect materials, indirect labor, and rent. Two groupings share direct labor:\n\n| Grouping | Made up of |\n|---|---|\n| Prime cost | Direct materials + direct labor |\n| Conversion cost | Direct labor + manufacturing overhead |\n\nConversion cost is the cost of turning materials into a product. Sales commissions are a period cost, so they are in neither.\n\nSee [Product Costs and the Flow of Costs](/bar/business-analysis-historical/costing-methods#product-costs-and-the-flow-of-costs).",
       "followups": [
         "Why is indirect labor overhead rather than direct labor?",
         "Where do sales commissions appear on the income statement?",
         "How does process costing use conversion cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00076.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00076.mcq-explain-choices": 1,
-    "MCQ-BAR-00076.mcq-concept": 1,
+    "MCQ-BAR-00076.mcq-concept": 2,
     "MCQ-BAR-00076.mcq-steps": 1
   }
 }

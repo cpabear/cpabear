@@ -3,16 +3,16 @@
   "hash": "204e06406f9e",
   "answers": [
     {
-      "id": "MCQ-FAR-00666.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00666.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $80,400. Both the principal and the accrued interest are payables in francs, so both are remeasured at the year-end spot rate: $80,000 on the principal and $400 on the interest.\n\n**$40,000.** This remeasures the loan at the average rate, 2,000,000 × ($1.12 - $1.10) = $40,000, which leaves no change on the interest recorded at that rate. The average rate measures interest expense; the loan and the interest payable are remeasured at the year-end spot rate.\n\n**$80,000.** This remeasures the principal but not the accrued interest. The interest payable is also denominated in francs, so it is remeasured at the year-end rate too.\n\n**$80,400.** This is the answer. The principal rises by 2,000,000 × ($1.14 - $1.10) = $80,000. Three months of interest, 2,000,000 × 4% × 3/12 = 20,000 francs, is recorded at the average rate, 20,000 × $1.12 = $22,400, and remeasured at $1.14 to $22,800, a further $400.\n\n**$80,800.** This records interest expense at the October 1 rate, 20,000 × $1.10 = $22,000, so remeasuring to $22,800 adds $800. Interest expense is measured at the rates in effect as it accrues, approximated by the average rate, so only the change from $1.12 to $1.14 is a loss on the interest.\n\nGrizzly's 6% borrowing rate on dollar loans is there to distract: interest is computed at the loan's own 4% rate, in francs.",
+      "text": "The answer is $80,400. The principal and the accrued interest are both payables in francs, so both are remeasured at the year-end rate.\n\n**$40,000.** This remeasures the loan at the average rate, $1.12. Balances are remeasured at the year-end spot rate.\n\n**$80,000.** This remeasures the principal but misses the accrued interest payable.\n\n**$80,400.** This is the answer. The loss on the principal is 2,000,000 × ($1.14 - $1.10) = $80,000. Interest of 20,000 francs, recorded at $1.12, adds a loss of 20,000 × ($1.14 - $1.12) = $400.\n\n**$80,800.** This records the interest at the October 1 rate. Interest is recorded at the average rate as it accrues.",
       "followups": [
         "What interest expense does Grizzly report for Year 1?",
         "What if the franc had weakened by year-end?",
         "How would a lender account for this loan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00666.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00666.mcq-explain-choices": 1,
+    "MCQ-FAR-00666.mcq-explain-choices": 2,
     "MCQ-FAR-00666.mcq-concept": 1,
     "MCQ-FAR-00666.mcq-steps": 1
   }

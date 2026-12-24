@@ -3,32 +3,32 @@
   "hash": "8676cd369bd8",
   "answers": [
     {
-      "id": "MCQ-ISC-00899.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00899.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an invoice whose InvoiceID is NULL. Entity integrity requires every table to have a primary key whose values are never NULL and never duplicated, so every record can be identified without ambiguity.\n\n**An invoice whose CustomerID matches no customer record.** This is an orphan, and it breaks referential integrity, the rule that every foreign key value match a record in the parent table. The invoice itself can still be identified by its number.\n\n**An invoice whose Amount is a negative number.** This breaks a rule about which values a field may hold, which a `CHECK` on Amount would enforce. It says nothing about whether the invoice can be identified.\n\n**An invoice whose InvoiceID is NULL.** This is the answer. A record with no key value cannot be referred to: a payment cannot be applied to it, an auditor cannot select it for testing by number, and no invoice line can point to it. Because the key was never declared, nothing stopped it from being saved.\n\n**Two invoices for the same customer on the same day.** A customer may have many invoices, on one day or many, so CustomerID repeats by design. Only two rows sharing one InvoiceID would break entity integrity.\n\n| Finding | Rule broken |\n|---|---|\n| CustomerID matches no customer | Referential integrity |\n| Negative Amount | A rule on the field's values |\n| NULL InvoiceID | Entity integrity |\n| Same customer, same day | None |\n\nThe auditor would also look for duplicated InvoiceIDs, correct the data, and then declare InvoiceID the primary key so neither problem can recur.",
+      "text": "The answer is an invoice whose InvoiceID is NULL. Entity integrity requires key values that are never NULL or duplicated.\n\n**An invoice whose CustomerID matches no customer record.** This is an orphan, which breaks referential integrity. The invoice can still be identified by its number.\n\n**An invoice whose Amount is a negative number.** This breaks a rule on a field's values, which a `CHECK` would enforce.\n\n**An invoice whose InvoiceID is NULL.** This is the answer. A record with no key cannot be referred to reliably.\n\n**Two invoices for the same customer on the same day.** A customer may have many invoices. Nothing is broken.",
       "followups": [
         "How do I query for duplicated invoice numbers?",
         "Why may a foreign key be NULL when a primary key cannot?",
         "What does an enforced primary key do with a duplicate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00899.mcq-concept.v1",
+      "id": "MCQ-ISC-00899.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests entity integrity and how it differs from the other integrity rules.\n\nEntity integrity is the rule that every table has a primary key and that no primary key value is NULL or duplicated. The point is that every record can be identified without ambiguity. A record with no key, or with a key it shares, cannot be referred to reliably: a payment applied to it can clear the wrong invoice, a total can count it twice, and an auditor selecting it by number cannot tell which document to ask for.\n\nOther findings break other rules. An invoice that points to a customer who does not exist breaks referential integrity. A value outside what the field should hold, such as a negative amount, breaks a rule on the field's values, enforced with a `CHECK`. A customer with many invoices breaks nothing.\n\nApplied to Kodiak: InvoiceID was meant to be the primary key but was never declared, so the database enforced nothing. The NULL InvoiceID is the entity integrity violation. The auditor would also test the other half of the rule, duplicated numbers, by grouping the rows on InvoiceID and keeping the groups with more than one row. Once the data is corrected, declaring the primary key makes the database refuse both problems from then on.\n\nSee [Entity Integrity](/isc/data-management/relational-databases#entity-integrity).",
+      "text": "**Entity integrity** means every table has a primary key, and no key value is NULL or duplicated. Without it, a payment can clear the wrong invoice, or a total can count one twice.\n\nOther findings break other rules. A missing parent breaks referential integrity, and a bad value breaks a field rule. Kodiak never declared its key, so the database enforced nothing. The auditor should also test for duplicate InvoiceIDs. A customer with many invoices breaks no rule, since CustomerID repeats by design. See [Entity Integrity](/isc/data-management/relational-databases#entity-integrity).",
       "followups": [
         "What error does a database give for a duplicate key?",
         "Which rule does an orphan invoice break?",
         "Why does COUNT(DISTINCT) miss NULL invoice numbers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00899.mcq-explain-choices": 1,
-    "MCQ-ISC-00899.mcq-concept": 1
+    "MCQ-ISC-00899.mcq-explain-choices": 2,
+    "MCQ-ISC-00899.mcq-concept": 2
   }
 }

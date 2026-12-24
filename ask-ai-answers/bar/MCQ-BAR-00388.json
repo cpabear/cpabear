@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00388.mcq-concept.v1",
+      "id": "MCQ-BAR-00388.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how bank terms change the cost of a loan, and when a compensating balance costs nothing.\n\nThe effective annual rate is the annual cost of the borrowing divided by the money the borrower can actually use. Bank terms work on both parts. A commitment fee adds to the cost. A compensating balance, a deposit the bank requires in a non-interest-bearing account, shrinks the money available, but only if the borrower would not otherwise keep that much at the bank. A balance it keeps anyway for its own operating needs costs nothing extra.\n\n| Term | Effect on Kodiak |\n|---|---|\n| 8% interest on $3,000,000 | Cost: $240,000 |\n| 0.5% fee on the unused $2,000,000 | Cost: $10,000 |\n| 10% compensating balance, $300,000 | None: its $400,000 operating balance already meets it |\n\nEffective rate = $250,000 ÷ $3,000,000 = 8.33%.\n\nHad Kodiak kept no money at the bank, it would have had to leave $300,000 of the loan on deposit, and the rate would rise to $250,000 ÷ $2,700,000 = 9.26%. The chapter's Panda line makes the same point: its 6% line costs 6.67% when the compensating balance comes out of the loan, and 6% if Panda already keeps that balance at the bank. The chapter lists this among its common traps: applying the compensating balance formula when the balance is already held. See [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
+      "text": "The effective annual rate is the yearly cost divided by the money you can actually use. A commitment fee is charged on the part of a credit line that is not borrowed.\n\nA commitment fee adds to the cost. A compensating balance, a deposit the bank requires, shrinks usable money, but only if you would not keep it there anyway. Here Kodiak's $400,000 operating balance already meets the $300,000 requirement, so it costs nothing extra. See [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
       "followups": [
         "How does a discounted loan change the usable funds?",
         "What if Kodiak borrowed the full $5,000,000?",
         "How does a line differ from a revolving credit agreement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00388.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00388.mcq-explain-choices": 1,
-    "MCQ-BAR-00388.mcq-concept": 1,
+    "MCQ-BAR-00388.mcq-concept": 2,
     "MCQ-BAR-00388.mcq-steps": 1
   }
 }

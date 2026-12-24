@@ -3,33 +3,33 @@
   "hash": "d5806f850d34",
   "answers": [
     {
-      "id": "MCQ-AUD-00166.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00166.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the report is not dated until the difference is resolved under firm policy. AU-C 220 requires the team to follow the firm's policies for resolving differences of opinion, and the engagement partner may not date the auditor's report until the difference is resolved.\n\n**The engagement partner's view prevails, because the partner has overall responsibility.** The engagement partner does have overall responsibility for the engagement, which is what makes this tempting. But AU-C 220 requires differences of opinion to be resolved under the firm's policies, not by the partner's say-so. The partner's role is to take responsibility for resolving the difference under those policies.\n\n**The manager documents a dissent in the file, and the audit proceeds.** A recorded dissent leaves the difference unresolved. The firm's policies must resolve it, and the conclusions reached must be documented and implemented, before the report is dated.\n\n**The difference is reported to Polar's audit committee for a decision.** A difference of opinion within the engagement team is resolved under the firm's policies. The client's audit committee does not decide audit judgments such as planning materiality.\n\n**The report is not dated until the difference is resolved under firm policy.** This is the answer. The engagement partner takes responsibility for resolving the difference under the firm's policies, determines that the conclusions reached are documented and implemented, and holds the report date until then.",
+      "text": "The answer is the report is not dated until the difference is resolved under firm policy. AU-C 220 requires this.\n\n**The engagement partner's view prevails, because the partner has overall responsibility.** Responsibility is not a veto. The partner resolves the difference under the firm's policies.\n\n**The manager documents a dissent in the file, and the audit proceeds.** A note of dissent leaves the disagreement open. Firm policy must resolve it before the report is dated.\n\n**The difference is reported to Polar's audit committee for a decision.** The client does not decide audit judgments like materiality.\n\n**The report is not dated until the difference is resolved under firm policy.** This is the answer. The partner also ensures the conclusions are documented and implemented.",
       "followups": [
         "What can the partner do if unhappy with the resolution?",
         "Does a disagreement with the reviewer follow the same policies?",
         "How is this different from the engagement quality review's timing rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00166.mcq-concept.v1",
+      "id": "MCQ-AUD-00166.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how AU-C 220 handles differences of opinion on an engagement.\n\nThe idea: disagreement on a team is healthy, but it has to end in a decision the firm stands behind, not in one person overruling another or a dissent left in the file. So the standards route it through the firm's policies and tie it to the report date.\n\nThe rule covers differences between members of the team, between the team and the engagement quality reviewer, and between the team and the people it consulted. In each case:\n\n- the team follows the firm's policies for resolving differences of opinion;\n- the engagement partner takes responsibility for resolving the difference under those policies;\n- the partner determines that the conclusions reached are documented and implemented; and\n- the partner may not date the auditor's report until the difference is resolved.\n\nA partner who is not satisfied with the resolution may seek legal advice or, when law and regulation allow, withdraw.\n\nApplied to Polar: the audit manager thinks the planning materiality the engagement partner set is too high, and they cannot agree. That is a difference within the team. The partner's overall responsibility does not let the partner simply decide it, a dissent memo does not resolve it, and Polar's audit committee has no role in the firm's audit judgments. The firm's policies resolve it, and the report is not dated until they do. See [Consultation and Differences of Opinion](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#consultation-and-differences-of-opinion).",
+      "text": "Disagreement on a team is healthy, but it must end in a decision the firm stands behind. This covers differences within the team, with the engagement quality reviewer, or with those consulted:\n\n- follow the firm's policies for resolving differences;\n- the engagement partner takes responsibility for resolving them;\n- conclusions are documented and implemented; and\n- the report **is not dated** until then.\n\nA partner not satisfied with the result may seek legal advice or, where allowed, withdraw. See [Consultation and Differences of Opinion](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#consultation-and-differences-of-opinion).",
       "followups": [
         "What does an incomplete engagement quality review hold up instead?",
         "Which SQMS 1 component covers differences of opinion?",
         "Does the resolution have to be documented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00166.mcq-explain-choices": 1,
-    "MCQ-AUD-00166.mcq-concept": 1,
+    "MCQ-AUD-00166.mcq-explain-choices": 2,
+    "MCQ-AUD-00166.mcq-concept": 2,
     "MCQ-AUD-00166.mcq-remember": 1
   }
 }

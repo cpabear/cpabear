@@ -3,33 +3,33 @@
   "hash": "6e2a8098ab19",
   "answers": [
     {
-      "id": "MCQ-BAR-01240.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01240.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Credit; $200,000.\" The final budget planned inflows of $5,600,000 + $200,000 = $5,800,000 and outflows of $5,700,000 + $300,000 = $6,000,000, a planned deficit of $200,000. That left Budgetary Fund Balance with a $200,000 debit balance, and the closing entry reverses it with a credit.\n\n**Debit; $100,000.** This leaves out the estimated transfer out: $5,800,000 - $5,700,000 = $100,000, which turns the planned deficit into a planned surplus, and a surplus is closed with a debit. Estimated other financing uses are planned outflows, just like appropriations, and they are reversed in the closing entry too.\n\n**Debit; $200,000.** This gets the amount right but repeats the direction of the budget entry. A planned deficit is debited when the budget is recorded, so the closing entry, which reverses the budget, credits it.\n\n**Credit; $100,000.** This compares only estimated revenues with appropriations: $5,600,000 - $5,700,000 = -$100,000. The estimated transfers in and out are budgetary accounts too, and they are reversed in the closing entry.\n\n**Credit; $200,000.** This is the answer. The closing entry reverses every final budget amount:\n\n```journal\nDec 31, Year 2\nDr. Appropriations[bud] 5,700,000\nDr. Estimated Other Financing Uses[bud] 300,000\nCr. Estimated Revenues[bud] 5,600,000\nCr. Estimated Other Financing Sources[bud] 200,000\nCr. Budgetary Fund Balance[bud] 200,000\n```\n\nThe $5,750,000 of actual revenues is there to distract. Actual revenues are closed in a separate entry and play no part in closing the budget.",
+      "text": "The answer is \"Credit; $200,000.\" The budget planned a $200,000 deficit, debited to Budgetary Fund Balance, and the closing entry reverses it.\n\n**Debit; $100,000.** This leaves out the $300,000 transfer out, which turns the deficit into a surplus.\n\n**Debit; $200,000.** The amount is right, but this repeats the budget entry's direction. Closing reverses it.\n\n**Credit; $100,000.** This compares only revenues and appropriations: $5,600,000 - $5,700,000 = -$100,000. Both transfers are reversed too.\n\n**Credit; $200,000.** This is the answer: ($5,600,000 + $200,000) - ($5,700,000 + $300,000) = -$200,000, reversed with a credit.",
       "followups": [
         "What entry closes the actual revenues?",
         "How did the budget entry record this deficit?",
         "Does closing the budget change reported fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01240.mcq-concept.v1",
+      "id": "MCQ-BAR-01240.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question tests the budgetary closing entry for a budget with transfers and a planned deficit.\n\nThe idea: the closing entry undoes the budget. Every budgetary account goes back to zero by posting its balance to the opposite side. So the direction of each line in the closing entry is the mirror of how the final budget left it.\n\nThe rule: at year-end, close the budgetary accounts by reversing the original budget and all amendments, using the final amounts. Budgetary Fund Balance holds the planned surplus (credit) or deficit (debit), so the closing entry debits a surplus and credits a deficit. Actual revenues and expenditures are closed separately.\n\n| Account | Final balance | Closing entry |\n|---|---|---|\n| Estimated Revenues | $5,600,000 debit | Credit $5,600,000 |\n| Estimated Other Financing Sources | $200,000 debit | Credit $200,000 |\n| Appropriations | $5,700,000 credit | Debit $5,700,000 |\n| Estimated Other Financing Uses | $300,000 credit | Debit $300,000 |\n| Budgetary Fund Balance | $200,000 debit (planned deficit) | Credit $200,000 |\n\nThe planned deficit is ($5,600,000 + $200,000) - ($5,700,000 + $300,000) = -$200,000, so Budgetary Fund Balance carries a $200,000 debit, and Polar Township credits it $200,000 to close. See [Closing the Budgetary Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-budgetary-accounts).",
+      "text": "The closing entry undoes the final budget: each budgetary account is posted on the opposite side of its balance.\n\n**Budgetary Fund Balance** holds the planned surplus (a credit) or deficit (a debit). So closing debits a surplus and **credits a deficit**. Actual revenues are closed in a separate entry.\n\nPolar planned a $200,000 deficit, so it credits the account. See [Closing the Budgetary Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-budgetary-accounts).",
       "followups": [
         "What if the final budget had a planned surplus?",
         "Why are budgetary accounts closed by reversal?",
         "Where are budget and actual revenues compared?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01240.mcq-explain-choices": 1,
-    "MCQ-BAR-01240.mcq-concept": 1,
+    "MCQ-BAR-01240.mcq-explain-choices": 2,
+    "MCQ-BAR-01240.mcq-concept": 2,
     "MCQ-BAR-01240.mcq-remember": 1
   }
 }

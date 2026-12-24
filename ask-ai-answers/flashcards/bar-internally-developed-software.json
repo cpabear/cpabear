@@ -723,9 +723,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-internally-developed-software.technological-feasibility.card-example.v1",
+          "id": "bar-internally-developed-software.technological-feasibility.card-example.v2",
           "preset": "card-example",
-          "text": "Two companies each plan to release a product on October 1.\n\n- **Bear Co.** writes a detailed program design and completes it on March 1. Feasibility is established then, so seven months of coding and testing are capitalized.\n- **Koala Co.** has no detailed design. It writes code and adjusts as it goes. A demo wows customers in June, but parts of it are faked, so it proves nothing. A tested working model that matches the product design exists on September 15. Only the last **two weeks** of cost are capitalized.\n\nThey have the same release date but very different assets, because of when each one could prove that its product would work.",
+          "text": "Two companies plan an October 1 release.\n\n- **Bear Co.** completes a detailed program design on March 1. Costs from then through release are capitalized: seven months of coding and testing.\n- **Koala Co.** has no detailed program design. A June demo with faked parts proves nothing. A tested working model that matches the product design exists on September 15, so only about **two weeks** of costs are capitalized.",
           "followups": [
             "What happens to Koala's costs before September 15?",
             "Could Koala use a design finished later?",
@@ -749,7 +749,7 @@
       ],
       "versions": {
         "bar-internally-developed-software.technological-feasibility.card-plain": 1,
-        "bar-internally-developed-software.technological-feasibility.card-example": 1,
+        "bar-internally-developed-software.technological-feasibility.card-example": 2,
         "bar-internally-developed-software.technological-feasibility.card-matters": 1
       }
     },

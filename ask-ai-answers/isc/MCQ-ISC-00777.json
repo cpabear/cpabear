@@ -3,33 +3,33 @@
   "hash": "83878f38229e",
   "answers": [
     {
-      "id": "MCQ-ISC-00777.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00777.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is CC8.1, change management. The SIEM's silence is a monitoring failure under CC7.2, but its cause was a change that reached production without the testing and approval Bear's procedures require, and that points straight at the change management controls.\n\n**CC6.2, user access.** CC6.2 covers registering, authorizing, and removing users. The engineer was an authorized user. Nothing went wrong with who had access; what went wrong was how the change was made.\n\n**CC8.1, change management.** This is the answer. CC8.1 covers authorizing, testing, and approving changes before they reach production. The edit skipped both testing and approval, and it disabled every alert for 16 days. So the service auditor considers whether the change management controls operated effectively, and whether other unapproved changes also reached production during the period.\n\n**CC9.1, business disruption.** CC9.1 covers mitigating the risk of business disruption, such as through insurance and continuity planning. Losing alerts for 16 days is a disruption of sorts, but the cause was an uncontrolled change, not a gap in that planning.\n\n**CC9.2, vendor management.** CC9.2 covers risks from vendors and business partners. Bear's own engineer made the change, so no vendor was involved.\n\nThe general lesson is from Case 3: investigating a deviation's cause can raise questions under other criteria. There, a February HR system upgrade broke the termination connector, and the root cause raised questions for change management (CC8.1) and monitoring (CC7.2).",
+      "text": "The answer is CC8.1, change management. The silence is a monitoring failure under CC7.2, but its cause was a change made in production without the required testing and approval.\n\n**CC6.2, user access.** CC6.2 covers registering, authorizing, and removing users. The engineer was an authorized user. The problem was how the change was made.\n\n**CC8.1, change management.** This is the answer. CC8.1 covers authorizing, testing, and approving changes before they reach production. This edit skipped testing and approval. The service auditor considers whether the change controls operated effectively and whether other unapproved changes reached production.\n\n**CC9.1, business disruption.** CC9.1 covers mitigating the risk of business disruption, such as through insurance and continuity planning. The cause here was an uncontrolled change.\n\n**CC9.2, vendor management.** CC9.2 covers vendors and business partners. Bear's own engineer made the change.",
       "followups": [
         "How would the service auditor look for other unapproved changes?",
         "Would the 16 days without alerts be a system incident?",
         "Is the SIEM finding a design deficiency or a deviation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00777.mcq-concept.v1",
+      "id": "MCQ-ISC-00777.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how investigating the cause of a deviation can lead the service auditor beyond the criterion where the deviation showed up.\n\nThe idea: a deviation has a symptom and a cause, and they can sit under different criteria. The symptom tells the service auditor which control failed. The cause tells it which other controls might have failed too, and those may have let other problems through that no sample has found yet.\n\nThe rule: the service auditor investigates the nature and cause of every deviation. When the cause lies in another area, it considers whether the controls in that area operated effectively.\n\n| | What happened | Criterion |\n|---|---|---|\n| Symptom | The SIEM sent no alerts for 16 days | CC7.2, monitoring |\n| Cause | An engineer changed the alert rules in production without testing or approval | CC8.1, change management |\n\nCase 3 shows the same pattern from the other side. Departing users kept access for up to 18 days (CC6.2) because an HR system upgrade changed a date format and broke the connector, and the failure alerts went to a deleted distribution list, so the root cause raised questions for CC8.1 and CC7.2.\n\nHere, a change that skipped the required testing and approval is a change management failure, so CC8.1 is the criterion most directly called into question, and the service auditor considers whether other unapproved changes reached production. See [Case 3: Security](/isc/soc-engagements/soc-2-control-cases#case-3-security).",
+      "text": "A deviation has a symptom and a cause, and they can fall under different criteria. The symptom shows which control failed. The cause shows which others may have failed too.\n\nSo the service auditor investigates the nature and cause of every deviation. When the cause lies in another area, it considers whether that area's controls operated effectively.\n\n| | What happened | Criterion |\n|---|---|---|\n| Symptom | The SIEM sent no alerts for 16 days | CC7.2, monitoring |\n| Cause | An engineer changed alert rules in production without testing or approval | CC8.1, change management |\n\nOther unapproved changes may also have reached production.\n\nSee [Case 3: Security](/isc/soc-engagements/soc-2-control-cases#case-3-security).",
       "followups": [
         "Why did Case 3 raise questions about CC7.2 too?",
         "What if a vendor had made the edit?",
         "How does CC8.1 affect testing of automated controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00777.mcq-explain-choices": 1,
-    "MCQ-ISC-00777.mcq-concept": 1,
+    "MCQ-ISC-00777.mcq-explain-choices": 2,
+    "MCQ-ISC-00777.mcq-concept": 2,
     "MCQ-ISC-00777.mcq-remember": 1
   }
 }

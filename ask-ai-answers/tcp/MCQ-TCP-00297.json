@@ -3,16 +3,16 @@
   "hash": "296382528045",
   "answers": [
     {
-      "id": "MCQ-TCP-00297.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00297.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $664,000. Only the profit on goods still in Sun Bear Sporting's inventory is deferred: 30% × $120,000 = $36,000, so CTI is $600,000 + $100,000 - $36,000 = $664,000.\n\n**$580,000.** This eliminates the whole $120,000 profit: $700,000 - $120,000. But Sun Bear Sporting resold 70% of the goods to customers in 2026, so the group has earned the profit on those goods, $84,000, from outsiders. Only the rest is deferred.\n\n**$610,000.** This defers 30% of the $300,000 sale price, $90,000, instead of 30% of the profit. The sale price is not income to the group; the deferred amount is Grizzly's profit on the goods still held, 30% × ($300,000 - $180,000) = $36,000.\n\n**$616,000.** This reverses the percentages, deferring the profit on the 70% that was resold: 70% × $120,000 = $84,000. Profit is deferred only on goods still inside the group, in Sun Bear Sporting's ending inventory.\n\n**$664,000.** This is the answer. Grizzly's intercompany profit is $300,000 - $180,000 = $120,000. The $84,000 on goods resold stays in 2026 income, and the $36,000 on goods still held is deferred until Sun Bear Sporting sells them.\n\nSun Bear Sporting's $100,000 needs no adjustment. Its cost of goods sold already reflects the $300,000 price it paid Grizzly, so once both members' items are counted, the group is taxed on the right total.",
+      "text": "The answer is $664,000. Only the profit on goods Sun Bear Sporting still holds is deferred. Grizzly's profit is $300,000 - $180,000 = $120,000, and 30% of it is $36,000.\n\n**$580,000.** This removes the whole $120,000 profit. The profit on the 70% resold has been earned from outsiders.\n\n**$610,000.** This defers 30% of the $300,000 sale price. Only 30% of the profit is deferred, not of the price.\n\n**$616,000.** This reverses the percentages and defers the profit on the 70% that was resold.\n\n**$664,000.** This is the answer: $600,000 + $100,000 - $36,000 = $664,000.",
       "followups": [
         "When does Grizzly take the $36,000 into account?",
         "What if Sun Bear Sporting resold all the goods in 2026?",
         "Would a loss on the goods be deferred the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00297.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00297.mcq-explain-choices": 1,
+    "MCQ-TCP-00297.mcq-explain-choices": 2,
     "MCQ-TCP-00297.mcq-concept": 1,
     "MCQ-TCP-00297.mcq-steps": 1
   }

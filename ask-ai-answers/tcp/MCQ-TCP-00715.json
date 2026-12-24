@@ -3,33 +3,33 @@
   "hash": "4ae504d54a07",
   "answers": [
     {
-      "id": "MCQ-TCP-00715.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00715.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is cattle held for breeding by a rancher. Livestock held for draft, breeding, dairy, or sporting purposes is §1231 property once it meets its required holding period, and three years is enough.\n\n**Cattle held for breeding by a rancher.** This is the answer. Breeding livestock is one of the special categories the chapter lists as §1231 property, alongside timber, coal, iron ore, and unharvested crops sold with the land. The rancher uses the cattle in the business, and three years meets the required holding period for cattle, which is 24 months.\n\n**A copyright held by the author.** Copyrights and artistic works held by their creator are excluded from §1231 property, and from capital assets too, so a sale by the author produces ordinary income.\n\n**Lumber held for sale by a building supply store.** Lumber held for sale to customers is inventory. Inventory and property held for sale to customers are ordinary assets, excluded from §1231 however long they are held.\n\n**Shares of a supplier held as an investment.** Stock held as an investment is a capital asset, even when the owner is a business. Section 1231 covers depreciable property and real property used in a trade or business, plus the special categories, not securities.\n\nThree of the four are business-related, so \"used in a business\" alone does not decide the question. What decides it is whether the asset falls in one of the excluded groups: creator's copyrights, inventory, or investment assets.",
+      "text": "The answer is cattle held for breeding by a rancher. Draft, breeding, dairy, and sporting livestock is §1231 property after its required holding period.\n\n**Cattle held for breeding by a rancher.** This is the answer. Cattle need 24 months, and three years is enough.\n\n**A copyright held by the author.** A creator's copyright is excluded from §1231 and from capital assets, so a sale gives ordinary income.\n\n**Lumber held for sale by a building supply store.** This is inventory, an ordinary asset however long it is held.\n\n**Shares of a supplier held as an investment.** Investment stock is a capital asset, even for a business. §1231 does not cover securities.",
       "followups": [
         "Is timber ever §1231 property?",
         "Is personal-use property ever §1231 property?",
         "Would the store's delivery truck be §1231 property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00715.mcq-concept.v2",
+      "id": "MCQ-TCP-00715.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the boundaries of §1231 property.\n\nIn plain English, §1231 is the home for long-held property a business uses to produce income, not property it sells to customers or holds as an investment. Its gains and losses are netted at year-end: a net gain is long-term capital gain and a net loss is ordinary.\n\nThe rule: §1231 property is depreciable property and real property **used in a trade or business** and held **more than one year**, plus a few special categories:\n\n| Qualifies as §1231 property | Does not qualify |\n|---|---|\n| Machinery, equipment, buildings, and land used in business, held more than 1 year | Inventory or property held for sale to customers |\n| Timber, coal, and iron ore | Personal-use property |\n| Unharvested crops sold with the land | Securities and other investment assets |\n| Livestock held for draft, breeding, dairy, or sporting purposes, with required holding periods | Copyrights and artistic works held by their creator |\n| | Business property held 1 year or less |\n\nApplied to the four assets:\n\n- Breeding cattle: in the special livestock category, held three years. **§1231.**\n- Author's copyright: excluded as a creator's work. Ordinary.\n- Store's lumber: inventory. Ordinary.\n- Retailer's supplier stock: investment. Capital.\n\nThat is why the answer is cattle held for breeding by a rancher. See [What Qualifies](/tcp/property-transactions/gains-and-losses-on-asset-disposition#what-qualifies).",
+      "text": "Section 1231 covers long-held property a business uses to earn income, not property it sells to customers or holds as an investment.\n\nIt includes depreciable property and real property used in a trade or business and held more than one year, plus timber, coal, iron ore, unharvested crops sold with the land, and livestock held for draft, breeding, dairy, or sporting purposes with the required holding period.\n\nIt excludes inventory, personal-use property, investment assets such as securities, creators' copyrights and artistic works, and property held one year or less.\n\nSo breeding cattle qualify. See [What Qualifies](/tcp/property-transactions/gains-and-losses-on-asset-disposition#what-qualifies).",
       "followups": [
         "Are involuntary conversions of business property §1231 property?",
         "How is a gain on the author's copyright taxed?",
         "Is a dairy cow held 10 months §1231 property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00715.mcq-explain-choices": 2,
-    "MCQ-TCP-00715.mcq-concept": 2,
+    "MCQ-TCP-00715.mcq-explain-choices": 3,
+    "MCQ-TCP-00715.mcq-concept": 3,
     "MCQ-TCP-00715.mcq-remember": 1
   }
 }

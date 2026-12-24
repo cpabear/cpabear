@@ -3,33 +3,33 @@
   "hash": "06b39a525b88",
   "answers": [
     {
-      "id": "MCQ-AUD-00281.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00281.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to understand the matter and gather information to evaluate its possible effect. When the auditor becomes aware of possible noncompliance, its first steps are to obtain an understanding of the nature of the act and the circumstances, and to obtain further information to evaluate the possible effect on the financial statements.\n\n**Understand the matter and gather information.** This is the answer. For Kodiak, that means learning what the state agency is investigating and gathering the information needed to evaluate the possible back pay, penalties, contingent liability, and required disclosures. The auditor also discusses the matter with management and, where appropriate, those charged with governance, and may suggest that Kodiak consult legal counsel.\n\n**Decide, as a legal matter, whether Kodiak violated the wage laws.** Whether an act is noncompliance is ultimately a legal determination, outside the auditor's expertise. The auditor evaluates the effect on the statements; it does not settle the legal question.\n\n**Accept management's view and document the conversation.** Management's belief that Kodiak complied is not enough. An investigation is underway and the possible amounts could be material, so the auditor needs further information before it can evaluate the effect.\n\n**Withdraw from the engagement.** Withdrawal is considered in more serious circumstances, for example when management is involved in the noncompliance or will not act. An investigation that has just begun is not, by itself, a reason to withdraw.\n\nDocumenting the matter is part of the process, but it records the work and conclusions; it does not replace them.",
+      "text": "The answer is to understand the matter and gather information to evaluate its possible effect. These are the first steps when possible noncompliance appears.\n\n**Understand the matter and gather information.** This is the answer. It lets the auditor evaluate possible back pay, penalties, liabilities, and disclosures.\n\n**Decide, as a legal matter, whether Kodiak violated the wage laws.** That is ultimately a legal determination, outside the auditor's expertise.\n\n**Accept management's view and document the conversation.** Management's belief is not enough when the possible amounts are material.\n\n**Withdraw from the engagement.** Withdrawal is for more serious cases, such as management involvement or inaction.",
       "followups": [
         "How would probable back pay be accounted for?",
         "When should the auditor tell those charged with governance?",
         "What if management were involved in withholding the overtime?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00281.mcq-concept.v1",
+      "id": "MCQ-AUD-00281.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor does when it becomes aware of possible noncompliance.\n\nThe idea: once a sign of noncompliance appears, the auditor neither ignores it nor turns into a judge. It finds out enough to know how the matter could affect the financial statements. AU-C 250 sets out the steps:\n\n1. **Obtain an understanding** of the nature of the act and the circumstances in which it occurred.\n2. **Obtain further information** to evaluate the possible effect on the statements: fines, penalties, damages, contingent liabilities, and required disclosures.\n3. **Discuss the matter with management** and, where appropriate, those charged with governance, and possibly suggest that the entity consult legal counsel.\n4. **Consider the implications** for the rest of the audit, including the risk assessment and the reliability of management's written representations.\n5. **Document** the matter, the discussions, and the conclusions.\n\nIf management or those charged with governance appear to be involved, the auditor questions the integrity of management and every representation it has made, and considers whether to withdraw.\n\nAt Kodiak, the board minutes reveal a state investigation into unpaid overtime, and the possible back pay and penalties could be material. Management's belief that it complied does not end the matter, and the auditor cannot settle the legal question itself. An investigation that has just begun is not a reason to withdraw. The auditor starts at the top of the list: understand the matter and gather information to evaluate its possible effect. See [When Noncompliance Is Identified or Suspected](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#when-noncompliance-is-identified-or-suspected).",
+      "text": "When the auditor becomes aware of possible noncompliance, AU-C 250 calls for these steps:\n\n1. Understand the act and its circumstances.\n2. Get information to evaluate the possible effect on the statements, such as fines, contingencies, and disclosures.\n3. Discuss it with management and, where appropriate, those charged with governance, possibly suggesting legal counsel.\n4. Consider the effect on the rest of the audit, including written representations.\n5. Document the matter and conclusions.\n\nIf management appears involved, the auditor questions its integrity and considers withdrawal.\n\nSee [When Noncompliance Is Identified or Suspected](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#when-noncompliance-is-identified-or-suspected).",
       "followups": [
         "Why can't the auditor decide the legal question?",
         "How could this affect management's written representations?",
         "When might the auditor consider withdrawing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00281.mcq-explain-choices": 1,
-    "MCQ-AUD-00281.mcq-concept": 1,
+    "MCQ-AUD-00281.mcq-explain-choices": 2,
+    "MCQ-AUD-00281.mcq-concept": 2,
     "MCQ-AUD-00281.mcq-remember": 1
   }
 }

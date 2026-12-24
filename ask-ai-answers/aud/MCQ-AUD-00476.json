@@ -3,33 +3,33 @@
   "hash": "b6953123dd1d",
   "answers": [
     {
-      "id": "MCQ-AUD-00476.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00476.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is IT operations. IT operations controls make sure batch jobs, interfaces, and backups run completely and correctly. An interface that sometimes stops partway through a batch, with no one reviewing the logs or comparing records sent with records received, is a failure of exactly that kind.\n\n**Access controls.** Access controls limit who can create, change, or delete data. The stem says access to both systems is limited to authorized staff, so who can reach the data is not the problem.\n\n**IT operations.** This is the answer. The nightly interface is a scheduled job, and nobody checks that it ran to the end. Reviewing batch logs and comparing records sent with records received are the controls that would catch an interrupted run. Without them, some days' sales may never reach the general ledger.\n\n**Program change management.** Change management keeps program changes from corrupting data or altering processing logic. Nothing in the stem suggests the interface program was changed; the problem is in how its runs are monitored.\n\n**Program development.** Program development controls make sure new applications are tested before they go live. The interface is in routine use, not newly built.\n\nThe sentence about access is there to rule out the most familiar ITGC area. The deficiency threatens the **completeness** of sales in the ledger, so the auditor tests the sales data more extensively or obtains it from another source.",
+      "text": "The answer is IT operations. Those controls make sure batch jobs, interfaces, and backups run completely and correctly. Here an interface stops partway, and no one checks.\n\n**Access controls.** These limit who can create, change, or delete data. Access here is limited to authorized staff.\n\n**IT operations.** This is the answer. Reviewing batch logs and comparing records sent with records received would catch an interrupted run.\n\n**Program change management.** This keeps program changes from corrupting data. Nothing suggests a change.\n\n**Program development.** This covers testing new applications. The interface is in routine use.",
       "followups": [
         "How could the auditor test sales completeness here?",
         "What would an effective interface control look like?",
         "Which ITGC area covers changes to the interface program?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00476.mcq-concept.v1",
+      "id": "MCQ-AUD-00476.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the four areas of **IT general controls** and which one a given failure falls under.\n\nThe reliability of electronic data depends on the ITGCs over the systems that produce it. Each area protects data in a different way:\n\n| ITGC area | What it protects | Question it answers |\n|---|---|---|\n| Access controls | Who can create, change, or delete data | Could the wrong person touch the data? |\n| Program change management | Processing logic, from changes that corrupt data | Could someone change how the system works? |\n| IT operations | Batch jobs, interfaces, and backups, which must run completely and correctly | Did the scheduled job actually run to completion? |\n| Program development | New applications, which must be tested before going live | Was the new system tested first? |\n\nBear Co.'s point-of-sale system sends each day's sales to the general ledger in a nightly batch interface. The interface sometimes stops partway through a batch, and no one reviews the batch logs or compares the records sent with the records received. That is a question of whether a scheduled job ran completely, which is IT operations. Access is limited to authorized staff, nothing suggests a program change, and the interface is not new.\n\nThe consequence is a completeness risk: some sales may never reach the ledger. The chapter's Sloth Security example shows the control that is missing here: an IT manager who reviews nightly batch logs each morning. See [IT General Controls Over Data-Generating Systems](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#it-general-controls-over-data-generating-systems).",
+      "text": "Each area of **IT general controls** protects data differently:\n\n| ITGC area | What it protects | Question it answers |\n|---|---|---|\n| Access controls | Who can create, change, or delete data | Could the wrong person touch the data? |\n| Program change management | Processing logic, from changes that corrupt data | Could someone change how the system works? |\n| IT operations | Batch jobs, interfaces, and backups, which must run completely and correctly | Did the scheduled job actually run to completion? |\n| Program development | New applications, which must be tested before going live | Was the new system tested first? |\n\nBear's nightly interface sometimes stops partway, and no one checks the logs or record counts. Whether a job ran completely is IT operations. The risk is that some sales never reach the ledger. See [IT General Controls Over Data-Generating Systems](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#it-general-controls-over-data-generating-systems).",
       "followups": [
         "How does an ITGC deficiency affect the auditor's testing?",
         "Which reliability attribute does an interrupted interface threaten?",
         "What do backups have to do with IT operations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00476.mcq-explain-choices": 1,
-    "MCQ-AUD-00476.mcq-concept": 1,
+    "MCQ-AUD-00476.mcq-explain-choices": 2,
+    "MCQ-AUD-00476.mcq-concept": 2,
     "MCQ-AUD-00476.mcq-remember": 1
   }
 }

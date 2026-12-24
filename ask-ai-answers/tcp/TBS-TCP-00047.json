@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00047",
+  "hash": "09b22c882095",
+  "answers": [
+    {
+      "id": "TBS-TCP-00047.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An owner who loses property to a fire, theft or condemnation may elect under §1033 to defer gain by buying replacement property.\n\n- **Recognized gain.** It is the lesser of the realized gain or the proceeds not reinvested. Borrowed money counts toward the cost.\n- **Basis.** The replacement's basis is its cost less the deferred gain.\n- **Similar use.** Replacements for fire and theft must be similar or related in service or use.\n- **Condemned real property.** Business or investment real property may be replaced with like-kind real property.\n- **Deadline.** It generally ends 2 years after the close of the year of gain, or 3 years for such condemned real property.\n\nHere each of the three losses is tested separately. See [Gain Recognition and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-and-basis).",
+      "followups": [
+        "What does similar or related in service or use mean?",
+        "Why does borrowed money count as reinvestment?",
+        "When is a gain realized in a conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00047.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Warehouse gain (first table, B2, B3).** From the Insurance Settlement Letter, proceeds are $610,000, including the bank's share. Realized gain is $610,000 - $260,000 = $350,000. The new building cost $650,000, more than the proceeds, so nothing is recognized.\n2. **Warehouse basis (B4).** Subtract the deferred gain from the new building's cost: $650,000 - $350,000 = $300,000.\n3. **Parcel gain and basis (B5, B6).** The realized gain is $240,000 - $90,000 = $150,000. Only $240,000 - $200,000 = $40,000 of the award is not reinvested, so $40,000 is recognized. The deferred $110,000 lowers the new basis to $200,000 - $110,000 = $90,000.\n4. **Van (B7).** A forklift is not similar in use to a delivery van. So the whole $30,000 - $18,000 = $12,000 gain is recognized.\n5. **Deadline (second table, B2).** Condemned business real property gets 3 years after 2026 ends, so choose December 31, 2029.\n6. **Office condominium (B3).** Choose yes, because like-kind real property may replace condemned business real property.\n7. **Reporting year (B4).** Gain belongs to 2026, the year it was realized. Fenwick amends that return if it had claimed full deferral.",
+      "followups": [
+        "Would the van gain be ordinary income?",
+        "What if the warehouse had cost less than the proceeds?",
+        "Why does the fire have a shorter deadline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00047.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Insurance Settlement Letter.** Use the total building settlement for the warehouse gain, including what went directly to the bank. The note that the land was not damaged confirms only the building was lost.\n\n**Condemnation Award Notice.** The award and the August 10 taking date set the parcel's gain, year and deadline. Note that the county took business property.\n\n**Fixed Asset and Replacement Log.** This gives each asset's basis, proceeds and replacement. For the warehouse, compare the full cost of the new building with the proceeds. For the van, decide whether the forklift qualifies.\n\n**Email from Chief Financial Officer.** Note that Fenwick wants every deferral, and check the filing dates against the parcel's reporting year.",
+      "followups": [
+        "How is replacement basis figured?",
+        "What counts as amount realized in a conversion?",
+        "Which replacement standard applies to condemned land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00047.tbs-concept": 1,
+    "TBS-TCP-00047.tbs-steps": 1,
+    "TBS-TCP-00047.tbs-exhibits": 1
+  }
+}

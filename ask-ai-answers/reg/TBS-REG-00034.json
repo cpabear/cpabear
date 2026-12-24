@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00034",
+  "hash": "cee657798842",
+  "answers": [
+    {
+      "id": "TBS-REG-00034.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "How an activity or a casualty is taxed depends first on its character: business, hobby, or personal.\n\n- **Profit motive.** A profit in 3 of the 5 years ending with the current year presumes a business. Without it, all the facts decide.\n- **Not for profit.** Income is taxed as other income, but expenses beyond cost of goods sold are not deductible.\n- **Personal casualty gain.** Insurance above basis is a gain.\n- **Personal casualty loss.** Outside a declared disaster, it is allowed only against personal casualty gains. Each event has a $100 floor.\n- **Netting.** If gains exceed losses, all are capital gains and losses, with no 10%-of-AGI floor.\n\nCheck each sentence of Corinne's memo against these rules. See [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
+      "followups": [
+        "What factors show a profit motive?",
+        "How is a personal casualty loss measured?",
+        "Can a gain from insurance be deferred?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00034.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Because the activity showed a profit in two.\"** Woodworking Activity Results shows profits only in 2022 and 2024, short of 3 of 5 years. Choose the revision saying it is not presumed for profit, and is treated as not for profit on the other facts.\n2. **\"You will report $10,300 of other income.\"** Sales minus cost of goods sold is $14,500 - $4,200 = $10,300. Keep the original text.\n3. **\"Your other expenses of $13,800.\"** Hobby expenses beyond cost of goods sold are not deductible at all. Choose \"are not deductible.\"\n4. **\"The $10,300 is also subject to self-employment tax.\"** A hobby is not a trade or business, so its income bears no self-employment tax. Delete the text.\n5. **\"The theft of your painting.\"** The gain is insurance minus basis: $9,500 - $3,000 = $6,500. The $100 floor reduces only losses. Keep the original text.\n6. **\"Because the collision did not occur.\"** The car loss can still offset the theft gain. Take the smaller of basis or the value decline, $17,500 - $9,000 = $8,500. Subtract insurance and the floor: $8,500 - $5,000 - $100 = $3,400. Choose the $3,400 revision.\n7. **\"Because your casualty gain exceeds.\"** The gain exceeds the loss by $6,500 - $3,400 = $3,100. Both assets were held over a year, so it is long-term capital gain, with no 10% floor. Keep the original text.",
+      "followups": [
+        "What if Corinne had profits in three of five years?",
+        "What rate applies to gain on a collectible?",
+        "What if the loss had exceeded the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00034.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Woodworking Activity Results.** Count the profit years to test the first passage about the activity. Use 2026 sales and the expense detail for the passages on other income, expenses, and self-employment tax. Separate the cost of the pieces sold from the other costs. The paragraph below the tables gives the partner's conclusion on profit motive, which you should rely on.\n\n**Insurance Claim Summaries.** Check the theft and collision passages here. Use each claim's basis, values, and insurance, and note how the property was used, when it was bought, and whether a disaster was declared. Corinne's plan not to replace the painting bears on the theft gain. Wages matter only if an AGI limit applies.",
+      "followups": [
+        "When is an activity presumed to be for profit?",
+        "How is a casualty gain computed?",
+        "When is a personal casualty loss deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00034.tbs-concept": 1,
+    "TBS-REG-00034.tbs-steps": 1,
+    "TBS-REG-00034.tbs-exhibits": 1
+  }
+}

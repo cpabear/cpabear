@@ -3,33 +3,33 @@
   "hash": "e81052368cb0",
   "answers": [
     {
-      "id": "MCQ-FAR-00678.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00678.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As if the bonds had been issued on December 31, Year 1.\" Pro forma data for a nonrecognized subsequent event give effect to the event as if it had occurred on the balance sheet date.\n\n**As if the bonds had been issued on December 31, Year 1.** This is the answer. The pro forma data show what Kodiak's December 31, Year 1, balance sheet would have looked like with the bonds: $40,000,000 more cash and $40,000,000 more bonds payable, beside the unadjusted historical statements.\n\n**As if the bonds had been issued on January 1, Year 1.** This gives effect to the bonds as of the start of the year. ASC 855 has pro forma data present the event as of the balance sheet date, the date the statements describe.\n\n**As if the bonds had been issued on March 20, Year 2.** March 20 is the date the statements were issued, the end of the evaluation period. The statements describe Kodiak at December 31, Year 1, so the pro forma data are prepared as of that date.\n\n**As an adjustment to the December 31, Year 1, balance sheet.** The bond issue is a nonrecognized subsequent event: the bonds did not exist at year-end, so the historical statements are not adjusted. Pro forma data are presented alongside them, not in place of them.",
+      "text": "The answer is \"As if the bonds had been issued on December 31, Year 1.\" Pro forma data show a nonrecognized event as if it had occurred on the balance sheet date.\n\n**As if the bonds had been issued on December 31, Year 1.** This is the answer. The pro forma balance sheet shows $40,000,000 more cash and bonds payable.\n\n**As if the bonds had been issued on January 1, Year 1.** The event is shown as of the balance sheet date, not the start of the year.\n\n**As if the bonds had been issued on March 20, Year 2.** That is when the statements were issued. The pro forma data describe December 31, Year 1.\n\n**As an adjustment to the December 31, Year 1, balance sheet.** The bonds did not exist at year-end, so the historical statements are not adjusted.",
       "followups": [
         "When is a note in words not enough for an event?",
         "Could Kodiak present a full pro forma balance sheet?",
         "Why aren't the bonds recorded in the Year 1 statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00678.mcq-concept.v1",
+      "id": "MCQ-FAR-00678.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a significant nonrecognized subsequent event is disclosed with pro forma financial data.\n\nKodiak issued the bonds on February 15, Year 2. They did not exist at December 31, Year 1, so the bond issue is a nonrecognized (Type II) event, and the historical balance sheet does not include them. Usually a note that describes such an event in words is enough. But when an event is so significant that readers cannot judge it without numbers, such as a bond issue that more than doubles the company's debt, ASC 855 says the disclosure may best be made with pro forma financial data.\n\nPro forma data answer one question: what would the balance sheet have looked like if the event had happened on the balance sheet date? They are presented alongside the historical statements, not in place of them, so the historical balance sheet still reports the company as it was at year-end. The entity may also consider presenting full pro forma statements, often as an extra column beside the historical balance sheet.\n\nFor Kodiak, the pro forma data show the December 31, Year 1, balance sheet with $40,000,000 more cash and $40,000,000 more bonds payable. So Kodiak prepares them as if the bonds had been issued on December 31, Year 1. See [Pro Forma Financial Data](/far/special-topics-and-transactions/subsequent-events#pro-forma-financial-data).",
+      "text": "The bonds did not exist at year-end, so this is a nonrecognized event: the historical balance sheet excludes them. A note in words is usually enough.\n\nWhen an event is so significant that readers need numbers, the disclosure may best be made with **pro forma data**. These show the balance sheet as if the event had happened on the balance sheet date. They are presented alongside the historical statements, not in place of them.\n\nHere that means $40,000,000 more cash and bonds payable at December 31, Year 1. See [Pro Forma Financial Data](/far/special-topics-and-transactions/subsequent-events#pro-forma-financial-data).",
       "followups": [
         "What other events might call for pro forma data?",
         "How would an acquisition after year-end be shown pro forma?",
         "What must a note about a nonrecognized event describe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00678.mcq-explain-choices": 1,
-    "MCQ-FAR-00678.mcq-concept": 1,
+    "MCQ-FAR-00678.mcq-explain-choices": 2,
+    "MCQ-FAR-00678.mcq-concept": 2,
     "MCQ-FAR-00678.mcq-remember": 1
   }
 }

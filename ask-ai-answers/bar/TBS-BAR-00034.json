@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00034",
+  "hash": "849fd349a541",
+  "answers": [
+    {
+      "id": "TBS-BAR-00034.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Revenue is the amount the company expects to be entitled to for what it controls and transfers. Variable prices are estimated, and agents report only their cut.\n\n- **Estimate.** Use the expected value when there are many similar contracts or outcomes. Use the most likely amount when there are two outcomes.\n- **Constraint.** Include variable amounts only if a significant reversal is probably not going to happen.\n- **Principal or agent.** A principal controls the good before the customer gets it and reports gross. An agent only arranges the sale and reports net.\n- **Credit risk.** A customer's inability to pay is a credit loss, not a lower price.\n\nHalberd's contracts each raise one of these points, or none. See [Estimating Variable Consideration](/bar/technical-accounting-assets-and-revenue/revenue-recognition#estimating-variable-consideration).",
+      "followups": [
+        "What makes the constraint apply?",
+        "What signs show that a company is a principal?",
+        "How does a price concession differ from a credit loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00034.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **HP-101 (B2, C2).** Returns make the price variable. With 40 similar contracts and a steady return history, use the expected value method. Revenue covers the 94% expected to be kept: $2,400,000 × 94% = $2,256,000, leaving a $144,000 refund liability.\n2. **HP-102 (B3, C3).** Wexford either earns the rebate or does not, so use the most likely amount. Its 30,000 units plus 26,000 firm orders pass 50,000, so the price is $36. Revenue is 30,000 × $36 = $1,080,000.\n3. **HP-103 (B4, C4).** The success fee depends on a regulator, stays uncertain until Year 4, and Halberd has no experience with such fees. Constrain it. Only the $300,000 fixed fee is Year 2 revenue.\n4. **HP-104 (B5, C5).** Vendors set prices, ship, and answer for quality, and Halberd never holds the goods. Report net as an agent: $1,500,000 × 12% = $180,000.\n5. **HP-105 (B6, C6).** Halberd is primarily responsible, pays for every box printed, and sets the price, so it is the principal. No change: report $900,000. The expected 2% shortfall is a credit loss, not a price cut.",
+      "followups": [
+        "Why not use a probability-weighted price for HP-102?",
+        "When would Halberd recognize the HP-103 success fee?",
+        "What is the entry for expected returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00034.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Contract Data Extract.** Read each contract's pricing terms for anything that could change the price: returns, rebates, or contingent fees. Read the fulfillment terms for who holds inventory risk, sets prices, and is responsible to the customer. These decide the principal or agent question for HP-104 and HP-105.\n\n**Revenue Analytics Output.** Compare each basis with the contract's terms, one at a time, including the contract with no exception flag. The billings and payments are your starting figures.\n\n**Email from Controller.** Use the return history for HP-101, the firm orders and probability for HP-102, and the facts about approval for HP-103. For HP-105, decide whether the expected shortfall is a price concession or a credit problem. Days sales outstanding changes no answer.",
+      "followups": [
+        "What does a right of return do to revenue?",
+        "When is each estimation method more predictive?",
+        "What makes a company primarily responsible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00034.tbs-concept": 1,
+    "TBS-BAR-00034.tbs-steps": 1,
+    "TBS-BAR-00034.tbs-exhibits": 1
+  }
+}

@@ -3,33 +3,33 @@
   "hash": "f264711cab4e",
   "answers": [
     {
-      "id": "MCQ-ISC-00479.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00479.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is need to know. Panda is not changing what the generalists can do; it is limiting which employees' files each one can see, to the departments that generalist supports.\n\n**Least privilege.** Least privilege limits the level of access: read, change, or approve. Panda has already applied it, since the generalists can view and update files but cannot approve pay changes. That level stays the same for all six. What changes is which files each can see, and that is a different principle.\n\n**Zero trust.** Zero trust means no user, device, or network location is trusted by default, so every request is verified. It concerns how each request is checked, not which employees' files a generalist's job requires.\n\n**Need to know.** This is the answer. Need to know limits access to specific information to the people who need that information for their job. Each generalist needs the files of the departments he or she supports, and only those.\n\n**Allowlisting.** Allowlisting permits only explicitly approved items, such as applications, IP addresses, or email senders, and denies everything else. It is a way of controlling what may run or connect, not a way of dividing information among users.\n\nThe stem's sentence about identical rights, view and update but no pay approval, is there to show that least privilege is already in place, so the remaining limit must be about which information, not how much access.",
+      "text": "The answer is need to know. Panda is not changing what the generalists can do. It is limiting which employees' files each one can see.\n\n**Least privilege.** This limits the level of access: read, change, or approve. Panda has already applied it, since all six can view and update files but cannot approve pay changes. That level stays the same.\n\n**Zero trust.** No user, device, or network location is trusted by default, so every request is verified. It concerns how requests are checked, not which files a job requires.\n\n**Need to know.** This is the answer. It limits specific information to the people who need it for their job. Each generalist needs only the files for the departments that generalist supports.\n\n**Allowlisting.** This permits only approved items, such as applications or email senders, and denies everything else. It controls what may run or connect, not how information is divided among users.",
       "followups": [
         "How would Panda's HR system enforce this split?",
         "Could role-based access control apply need to know?",
         "What if one generalist covered for another on leave?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00479.mcq-concept.v1",
+      "id": "MCQ-ISC-00479.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between least privilege and need to know, two principles the chapter calls close cousins.\n\nBoth limit access, but they limit different things:\n\n| Principle | What it limits | Panda's generalists |\n|---|---|---|\n| Least privilege | The level of access: read, change, approve | View and update personnel files, but not approve pay changes |\n| Need to know | Which information a person can see | Only the files of employees in the departments each supports |\n\nLeast privilege answers \"what can this user do?\" Need to know answers \"which data can this user do it to?\" A user can be held to the minimum level of access and still see far more records than the job requires, and the reverse is also possible.\n\nPanda has already set the level: all six generalists have the same rights, view and update with no approval of pay changes. That is least privilege at work. Its new goal is to divide the files so each generalist sees only the departments he or she supports. The level of access does not change at all; only the set of records does. That is need to know. Zero trust concerns how each request is verified, and allowlisting concerns which items, such as programs or senders, are approved, so neither fits. See [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).",
+      "text": "Least privilege and need to know both limit access, but they limit different things:\n\n| Principle | What it limits | Question it answers |\n|---|---|---|\n| Least privilege | The level of access: read, change, approve | What can this user do? |\n| Need to know | Which information a person can see | Which data can the user do it to? |\n\nA user can have only the minimum level of access and still see far more records than the job requires.\n\nPanda has already set the level: view and update, with no pay approval. Now it wants to divide the files by department. The level does not change, only the set of records, so this is need to know. See [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).",
       "followups": [
         "What is the chapter's tax accountant example of need to know?",
         "Does zero trust use least privilege?",
         "How do these principles support segregation of duties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00479.mcq-explain-choices": 1,
-    "MCQ-ISC-00479.mcq-concept": 1,
+    "MCQ-ISC-00479.mcq-explain-choices": 2,
+    "MCQ-ISC-00479.mcq-concept": 2,
     "MCQ-ISC-00479.mcq-remember": 1
   }
 }

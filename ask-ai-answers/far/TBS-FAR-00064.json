@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00064",
+  "hash": "dc504a42292a",
+  "answers": [
+    {
+      "id": "TBS-FAR-00064.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Bonds are carried at their present value at the market yield, and the effective interest method moves that amount toward face.\n\n- **Interest.** Expense equals the opening carrying amount times the periodic yield. The difference from the coupon amortizes premium or discount.\n- **Early retirement.** Compare the cash paid with the carrying amount removed, including its share of premium.\n- **Amended loan.** If the new cash flows, at the original rate, differ by under 10% from the old, it is a modification. The old loan continues.\n- **Fees in a modification.** Lender fees reduce the carrying amount. Third-party fees are expensed.\n\nCresswell's debentures were issued above face, and its amendment needs the 10% test. See [Modification or Extinguishment](/far/liabilities/long-term-liabilities-and-bonds#modification-or-extinguishment).",
+      "followups": [
+        "Why do bonds sell at a premium?",
+        "What happens if the terms are substantially different?",
+        "How are debt issue costs presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00064.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Proceeds (B2).** Discount at 3% for 20 half-years: $4,000,000 × 0.553676 = $2,214,704, and the $160,000 coupon × 14.877475 = $2,380,396. The total is $4,595,100.\n2. **First interest (B3).** Expense uses the market yield, not the coupon rate, so it is $4,595,100 × 3% = $137,853.\n3. **Year 1 carrying amount (B4).** Premium amortization is $160,000 - $137,853 = $22,147, leaving $4,572,953. The next half expenses $137,189 and amortizes $22,811, leaving $4,550,142.\n4. **June 30, Year 3 (B5).** Repeat for three periods. Carrying amounts are $4,526,646, $4,502,445 and then $4,477,518.\n5. **Call (B6 and entry 1).** Half the carrying amount is $2,238,759. Cash paid at the 102% call price is $2,040,000, so the gain is $198,759.\n\n```journal\nDr. Bonds payable[l] 2,000,000\nDr. Premium on bonds payable[l] 238,759\nCr. Cash[a] 2,040,000\nCr. Gain on extinguishment of debt[g] 198,759\n```\n\n6. **10% test (second table, B2).** Discount the new $250,000 interest and principal at 7% for six years, then add the $50,000 lender fee: $1,191,635 + $3,331,710 + $50,000 = $4,573,345.\n7. **Accounting (third table, B2).** The change from $5,000,000 is 8.5%, under 10%, so choose Modification: continue the old loan and apply a new effective rate.\n8. **New carrying amount (second table, B3).** In a modification the old loan stays, and the lender fee reduces it: $5,000,000 - $50,000 = $4,950,000.\n9. **Fees (entry 2).** Debit Discount on note payable $50,000 and Professional fees expense $20,000, and credit Cash $70,000.",
+      "followups": [
+        "Why is the market price of 104 ignored?",
+        "Why does the lender fee enter the 10% test?",
+        "How is the fee amortized after a modification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00064.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Bond Indenture Summary.** Face, stated rate, market yield and payment dates drive the first four debenture rows. The call price, call date and amount called drive the gain or loss and entry 1. The traded price is not what Cresswell paid.\n\n**Term Loan Amendment.** Use the before and after terms for the 10% test and the accounting choice. Note who received each fee, because that decides entry 2. The last paragraph bears on whether this is a troubled restructuring.\n\n**Present Value Factors.** Pick the factors at the market yield for the debenture price. For the loan, use the loan's original rate and the periods left to the new maturity.",
+      "followups": [
+        "Which discount rate applies to the 10% test?",
+        "How is interest computed under the effective interest method?",
+        "What is a troubled debt restructuring?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00064.tbs-concept": 1,
+    "TBS-FAR-00064.tbs-steps": 1,
+    "TBS-FAR-00064.tbs-exhibits": 1
+  }
+}

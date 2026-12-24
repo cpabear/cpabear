@@ -3,33 +3,33 @@
   "hash": "87193354bed9",
   "answers": [
     {
-      "id": "MCQ-BAR-00684.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00684.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Loss; no effect.\" Cub's functional currency is the U.S. dollar, so its Australian-dollar books are remeasured, and the exchange effect goes to net income. With net monetary liabilities and a strengthening Australian dollar, that effect is a loss.\n\n**Loss; no effect.** This is the answer. Under the temporal method, only monetary items take the current rate, so only the net monetary position is exposed. Cub owes more Australian dollars than it holds. When the Australian dollar strengthens, each one it owes costs more U.S. dollars to pay, so Cub reports a remeasurement loss in net income, and OCI is untouched.\n\n**Gain; no effect.** The home is right, but the direction is reversed. A net monetary liability gains when the local currency weakens and loses when it strengthens. A gain here would take a net monetary asset position or a weaker Australian dollar.\n\n**No effect; loss.** This puts the remeasurement loss in OCI. Remeasurement gains and losses go to net income; only translation adjustments go to OCI.\n\n**No effect; gain.** This translates Cub with the current rate method, as if its functional currency were the Australian dollar. Then every asset and liability would take the current rate, and Cub's positive net assets would produce a translation gain in OCI as the Australian dollar strengthened. That is the result for a subsidiary whose functional currency is its local currency, not for Cub.\n\nThe facts that most of Cub's assets are equipment and inventory and that its total assets exceed its total liabilities matter only for that last distractor. Under remeasurement, the equipment and inventory keep historical rates and carry no exchange exposure.",
+      "text": "The answer is \"Loss; no effect.\" Cub is remeasured, so the exchange effect goes to net income. It owes more Australian dollars than it holds, and that currency strengthened.\n\n**Loss; no effect.** This is the answer. Each Australian dollar Cub owes now costs more U.S. dollars to pay. OCI is untouched.\n\n**Gain; no effect.** The direction is reversed. A net monetary liability loses when the local currency strengthens.\n\n**No effect; loss.** Remeasurement gains and losses go to net income. Only translation adjustments go to OCI.\n\n**No effect; gain.** This uses the current rate method, as if the Australian dollar were functional. Cub's positive net assets would then produce a gain in OCI.",
       "followups": [
         "What if Cub's monetary assets exceeded its monetary liabilities?",
         "Why does translation look at net assets instead?",
         "Would a highly inflationary economy change where the loss goes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00684.mcq-concept.v1",
+      "id": "MCQ-BAR-00684.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two things about remeasurement: where its exchange effect goes, and which way it points.\n\n**Where.** A subsidiary whose functional currency is the parent's currency is in substance part of the parent's dollar business. Its local currency balances behave like the parent's own foreign currency receivables and payables, so their exchange effects go to net income, just as transaction gains and losses do. Only translation, used when the functional currency is the local currency, sends its adjustment to OCI.\n\n**Which way.** Under the temporal method, nonmonetary items keep historical rates, so they cannot gain or lose. Only the net monetary position, monetary assets less monetary liabilities, is exposed:\n\n| Net monetary position | Local currency strengthens | Local currency weakens |\n|---|---|---|\n| Net monetary asset | Gain | Loss |\n| Net monetary liability | Loss | Gain |\n\nCub's Australian-dollar bank loans exceed its monetary assets, so it has a net monetary liability. As the Australian dollar strengthens, paying those loans takes more U.S. dollars: a loss. It goes to net income, and OCI has no effect, so the answer is \"Loss; no effect.\"\n\nThe chapter's Panda example shows the mirror case: a net monetary liability while the peso weakened, which produced a $10,000 remeasurement gain. See [Example: Bear Co. Remeasures Panda Industries](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-bear-co-remeasures-panda-industries).",
+      "text": "**Where it goes.** Remeasurement gains and losses go to net income. Only translation, used when the local currency is functional, goes to OCI.\n\n**Which way.** Only the net monetary position (monetary assets minus monetary liabilities) is exposed. Nonmonetary items keep historical rates.\n\n| Net monetary position | Local currency strengthens | Local currency weakens |\n|---|---|---|\n| Net monetary asset | Gain | Loss |\n| Net monetary liability | Loss | Gain |\n\nCub has a net monetary liability and the Australian dollar strengthened, so it has a loss. Its equipment and inventory do not matter here. See [Example: Bear Co. Remeasures Panda Industries](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-bear-co-remeasures-panda-industries).",
       "followups": [
         "How does the Panda example's $10,000 gain arise?",
         "Could translation give the opposite sign from remeasurement?",
         "Why are equipment and inventory not exposed here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00684.mcq-explain-choices": 1,
-    "MCQ-BAR-00684.mcq-concept": 1,
+    "MCQ-BAR-00684.mcq-explain-choices": 2,
+    "MCQ-BAR-00684.mcq-concept": 2,
     "MCQ-BAR-00684.mcq-remember": 1
   }
 }

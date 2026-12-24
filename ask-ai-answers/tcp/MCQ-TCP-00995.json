@@ -3,28 +3,28 @@
   "hash": "356121ca5222",
   "answers": [
     {
-      "id": "MCQ-TCP-00995.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00995.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $77,000. Outside basis goes up for every item of income, taxable or tax-exempt, and for an increase in the partner's share of liabilities. It goes down for distributions and for every deduction and nondeductible expense.\n\n**$77,000.** This is the answer. The increases are the $25,000 share of ordinary income, $3,000 of tax-exempt interest, and the $15,000 increase in Jamie's share of liabilities, which is treated as a cash contribution: $60,000 + $43,000 = $103,000. The $20,000 distribution brings it to $83,000, and his $4,000 share of charitable contributions and $2,000 share of nondeductible penalties bring it to $77,000.\n\n**$79,000.** This leaves out the nondeductible penalties. They never reduce anyone's taxable income, but they are still Jamie's share of money the partnership spent, so they reduce his outside basis. The rule is the mirror image of tax-exempt interest, which increases basis though it is never taxed.\n\n**$81,000.** This leaves out the charitable contributions. A partnership does not deduct them in figuring ordinary income; it states them separately so each partner can claim a share. That share still reduces outside basis like any other deduction.\n\n**$101,000.** This adds the $24,000 guaranteed payment. A guaranteed payment is income to Jamie as if he were an outsider, and Grizzly deducted it before figuring the $25,000 share of ordinary income. Jamie received it in cash, so it neither increases nor decreases his basis.\n\n| Item | Effect on basis |\n|---|---|\n| Ordinary income | +$25,000 |\n| Tax-exempt interest | +$3,000 |\n| Increase in share of liabilities | +$15,000 |\n| Cash distribution | -$20,000 |\n| Charitable contributions | -$4,000 |\n| Nondeductible penalties | -$2,000 |\n| **Ending basis** | **$77,000** |",
+      "text": "The answer is $77,000. Outside basis rises with all income, taxable or tax-exempt, and a larger share of liabilities. It falls with distributions, deductions, and nondeductible expenses.\n\n**$77,000.** This is the answer: $60,000 + $25,000 + $3,000 + $15,000 = $103,000, less the $20,000 distribution, $4,000 of contributions, and $2,000 of penalties.\n\n**$79,000.** This leaves out the penalties. Nondeductible expenses still reduce basis.\n\n**$81,000.** This leaves out the charitable contributions, which are stated separately and still reduce basis.\n\n**$101,000.** This adds the $24,000 guaranteed payment. It is income to Jamie already received in cash, so it does not change basis.",
       "followups": [
         "What if Jamie's share of liabilities had decreased instead?",
         "How do I find my liability share on the K-1?",
         "What happens when a loss is larger than my basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00995.mcq-concept.v1",
+      "id": "MCQ-TCP-00995.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a partner keeps track of outside basis, the basis in the partnership interest itself. The idea is that outside basis measures the partner's after-tax investment. Anything that adds to that investment raises it, whether or not it was taxed, and anything that takes it back out lowers it.\n\nThe rule, from the chapter's table:\n\n- **Increases:** cash and property contributed, the distributive share of taxable income and gains, the share of tax-exempt income, and an increase in the share of partnership liabilities, treated as a cash contribution.\n- **Decreases:** cash and property distributed, the share of losses and deductions, the share of nondeductible expenses, and a decrease in the share of liabilities, treated as a cash distribution.\n\nApply the increases first, then distributions, then losses and deductions, and never go below zero.\n\nFor Jamie, the increases are $25,000 + $3,000 + $15,000 = $43,000, bringing basis to $103,000. The $20,000 distribution leaves $83,000, and the $4,000 of charitable contributions and $2,000 of nondeductible penalties leave $77,000. His basis is large enough that the ordering does not limit anything here. The guaranteed payment is the one item that does not count: Jamie reports it as income, Grizzly deducted it before figuring his share, and the cash simply passed to him.\n\nThe chapter's table is in [What Changes Outside Basis](/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
+      "text": "Outside basis measures the partner's after-tax investment. Whatever adds to it raises basis, taxed or not, and whatever takes it back lowers it.\n\n- **Increases:** contributions, taxable and tax-exempt income, and a larger share of liabilities (treated as cash contributed).\n- **Decreases:** distributions, losses and deductions, nondeductible expenses, and a smaller share of liabilities (treated as cash distributed).\n\nApply increases first, then distributions, then losses, never below zero. Jamie's guaranteed payment is left out: Grizzly deducted it before figuring the income share, and the cash simply passed to Jamie. See [What Changes Outside Basis](/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
       "followups": [
         "Why does tax-exempt income increase outside basis?",
         "Can outside basis ever go below zero?",
         "How does a property contribution change outside basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00995.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00995.mcq-explain-choices": 1,
-    "MCQ-TCP-00995.mcq-concept": 1,
+    "MCQ-TCP-00995.mcq-explain-choices": 2,
+    "MCQ-TCP-00995.mcq-concept": 2,
     "MCQ-TCP-00995.mcq-steps": 1
   }
 }

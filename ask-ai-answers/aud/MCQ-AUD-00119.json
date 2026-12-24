@@ -3,33 +3,33 @@
   "hash": "e6c457ba7a9a",
   "answers": [
     {
-      "id": "MCQ-AUD-00119.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00119.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the invoice number, date, and amount of each of the 25 sales tested. AU-C 230 requires the auditor to record the identifying characteristics of the specific items tested, so that another auditor could find the same items and see what was examined.\n\n**A statement that 25 sales near year-end were tested with no exceptions.** This gives a count and a conclusion. The conclusion is a required element, but it is a separate one. Nothing in the statement tells another auditor which 25 sales were tested, so no one could locate them or check the work.\n\n**The invoice number, date, and amount of each of the 25 sales tested.** This is the answer. Invoice numbers and dates identify each sale, so another auditor could pull the same invoices and shipping documents. Because the staff accountant picked the sales haphazardly, there is no selection rule that would point back to them; the list in the workpaper is the only way to find them again.\n\n**The total of the 25 sales and its percentage of sales for the period.** An aggregate describes how big the sample was, not which sales were in it. Many different groups of 25 sales could add up to the same total.\n\n**The initials of the staff accountant who tested them and the date.** The file must show who performed the work and when, but that is a different requirement. Initials and a date say who did the test, not what was tested.\n\nTwo of the wrong choices are real documentation requirements answering a different question. The question asks only about identifying the items.",
+      "text": "The answer is the invoice number, date, and amount of each of the 25 sales tested. AU-C 230 requires the identifying characteristics of items tested, so another auditor can find them.\n\n**A statement that 25 sales near year-end were tested with no exceptions.** This gives a count and a conclusion, not which sales were tested.\n\n**The invoice number, date, and amount of each of the 25 sales tested.** This is the answer. Another auditor could pull the same documents. With haphazard selection, no selection rule would lead back to them.\n\n**The total of the 25 sales and its percentage of sales for the period.** A total describes the sample's size, not its items.\n\n**The initials of the staff accountant who tested them and the date.** This records who did the work and when, a separate requirement.",
       "followups": [
         "What else must the cutoff workpaper show besides the items?",
         "Would a sample total ever be enough to identify items?",
         "How is the review of this workpaper documented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00119.mcq-concept.v1",
+      "id": "MCQ-AUD-00119.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a workpaper must record about the audit procedures performed. In plain English, someone picking up the file later should be able to see exactly what was looked at, who looked at it, who checked that work, and what the auditor concluded.\n\nAU-C 230 requires the auditor to record:\n\n- the **identifying characteristics** of the specific items tested (for example, invoice numbers or transaction dates), so another auditor could find the same items;\n- **who performed** the work and the date it was completed;\n- **who reviewed** the work, and the date and extent of the review; and\n- the **conclusions** reached.\n\nThe identifying characteristics serve the experienced auditor standard. A reviewer, inspector, or peer reviewer can only evaluate a test if they can find the items it covered. A statement that the work was done, without the items, cannot be checked.\n\nFor Bear Co.'s cutoff test, the items are 25 sales picked haphazardly from the last five days of Year 1 and the first five days of Year 2. Invoice numbers and dates single out each sale, and the amounts help confirm that the right document was found. A count, a total, or the tester's initials would each meet some other purpose, or none, but would not let anyone find the sales.\n\nSo the entry that best records the identifying characteristics is the invoice number, date, and amount of each sale tested. See [What Documentation Must Show](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show).",
+      "text": "AU-C 230 requires the auditor to record:\n\n- the **identifying characteristics** of the specific items tested (for example, invoice numbers or transaction dates), so another auditor could find the same items;\n- **who performed** the work and the date it was completed;\n- **who reviewed** the work, and the date and extent of the review; and\n- the **conclusions** reached.\n\nThe identifying characteristics let a reviewer find the items and check the test. Here, invoice numbers and dates single out each sale, and amounts help confirm the right document. A count, total, or initials would not.\n\nSee [What Documentation Must Show](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show).",
       "followups": [
         "How is a journal entry test documented under PCAOB standards?",
         "Must the file show discussions with management too?",
         "What if information contradicts the final conclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00119.mcq-explain-choices": 1,
-    "MCQ-AUD-00119.mcq-concept": 1,
+    "MCQ-AUD-00119.mcq-explain-choices": 2,
+    "MCQ-AUD-00119.mcq-concept": 2,
     "MCQ-AUD-00119.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f85ad658fa7a",
   "answers": [
     {
-      "id": "MCQ-ISC-00506.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00506.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is regular refresher training after onboarding. Panda has every other element the stem describes, but its training stops after the first week.\n\n**Participation tracking of who completed which training.** Panda records who completed each course and each person's quiz scores. That is participation tracking, so this element is in place.\n\n**Regular refresher training after onboarding.** This is the answer. An effective program trains people at onboarding and then regularly, at least annually and more often for high-risk roles, because threats change and people forget. Employees who joined three years ago have had no training since their first week, so nothing has brought them back to see current tactics.\n\n**Role-specific content for higher-risk roles.** Accounts payable staff can change vendor bank details, which makes theirs a higher-risk role, and they take an extra module on payment fraud. That is role-specific content, so this element is present.\n\n**Phishing simulations with metrics reported to management.** Panda sends all staff a simulated phishing email every quarter and reports the click rate to management. It has both the simulations and a metric.\n\nNote that the quarterly simulations are frequent, but they test people rather than train them. They do not make up for the missing refreshers. The fix is an annual refresher for everyone, with accounts payable staff, as a high-risk role, trained more often.",
+      "text": "The answer is regular refresher training after onboarding. Panda has the other elements in the question, but its training stops after the first week.\n\n**Participation tracking of who completed which training.** Panda records who completed each course and their quiz scores, so this is in place.\n\n**Regular refresher training after onboarding.** This is the answer. Training should repeat at least annually, more often for high-risk roles, because threats change and people forget.\n\n**Role-specific content for higher-risk roles.** Accounts payable staff, who can change vendor bank details, take a payment fraud module. This is in place.\n\n**Phishing simulations with metrics reported to management.** Panda sends a quarterly simulation and reports the click rate. Simulations test people but do not replace refresher training.",
       "followups": [
         "How often should high-risk roles get refresher training?",
         "What metrics besides click rate should Panda report?",
         "Should contractors be covered by the training too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00506.mcq-concept.v1",
+      "id": "MCQ-ISC-00506.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an effective security awareness program includes, and in particular the frequency of training.\n\nThe idea: people are the target of most social engineering attacks, and one course in the first week does not keep them ready. Threats change, and people forget what they learned. So a program has to bring people back.\n\nThe chapter lists seven elements of an effective program: content, delivery, frequency, role-specific content, participation tracking, phishing simulations, and metrics. Frequency means training at onboarding plus regular refreshers, at least annually and more often for high-risk roles.\n\nLining up Panda's facts against the elements the stem describes:\n\n| Element | What Panda does | In place? |\n|---|---|---|\n| Role-specific content | A payment fraud module for accounts payable | Yes |\n| Participation tracking | Completions and quiz scores recorded | Yes |\n| Phishing simulations | A simulated phishing email to all staff each quarter | Yes |\n| Metrics | The click rate reported to management | Yes |\n| Frequency | A course in the first week, then nothing | No |\n\nSo the missing element is regular refresher training after onboarding. Employees who joined three years ago have gone that long without seeing current tactics, which is exactly the gap refreshers close. See [What an Effective Program Includes](/isc/security/security-testing#what-an-effective-program-includes).",
+      "text": "People are the target of most social engineering attacks. Threats change and people forget, so one course in the first week does not keep them ready.\n\nAn effective program covers content, delivery, frequency, role-specific content, participation tracking, phishing simulations, and metrics. **Frequency** means training at onboarding plus regular refreshers, at least annually and more often for high-risk roles.\n\nPanda tracks completion, adds role-specific content, and runs and measures simulations. It lacks refreshers, so employees hired three years ago have seen no current tactics in training since. See [What an Effective Program Includes](/isc/security/security-testing#what-an-effective-program-includes).",
       "followups": [
         "What content should a security awareness course cover?",
         "How would a CPA spot this gap in an engagement?",
         "Which SOC 2 criteria series covers awareness training?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00506.mcq-explain-choices": 1,
-    "MCQ-ISC-00506.mcq-concept": 1,
+    "MCQ-ISC-00506.mcq-explain-choices": 2,
+    "MCQ-ISC-00506.mcq-concept": 2,
     "MCQ-ISC-00506.mcq-remember": 1
   }
 }

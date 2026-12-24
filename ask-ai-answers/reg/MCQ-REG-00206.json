@@ -3,33 +3,33 @@
   "hash": "c769aaee28ba",
   "answers": [
     {
-      "id": "MCQ-REG-00206.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00206.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Jack receives Ivy's share of distributions but cannot vote or manage. An LLC interest splits into economic rights, which a member may transfer freely, and governance rights, which pass to a transferee only if the other members consent, unless the operating agreement says otherwise.\n\n**Jack receives Ivy's share of distributions but cannot vote or manage.** This is the answer. The operating agreement is silent, so the default rules apply. Ivy's economic rights passed to Jack with the sale. But Jo and Kai refused to admit him as a member, so he has no vote and no role in managing or binding the LLC.\n\n**Jack becomes a member and takes over Ivy's vote and management rights.** This treats an LLC interest like corporate stock, which a buyer takes with its voting rights. In an LLC, a transferee becomes a member only with the other members' consent, and Jo and Kai refused.\n\n**Jack receives nothing, because the transfer needed the other members' consent.** Consent is needed only to make Jack a member. The right to receive Ivy's share of distributions passes without anyone's consent.\n\n**The LLC dissolves, because one of its members transferred her entire interest.** An LLC dissolves as its operating agreement or the statute provides. A member's transfer of her economic rights does not end it, just as a partner's departure need not end a partnership.\n\nThe $60,000 price and the $50,000 contributions are there to distract. Neither affects which rights Jack received.",
+      "text": "The answer is that Jack receives Ivy's share of distributions but cannot vote or manage. A member may transfer economic rights freely. Voting and management rights pass only if the other members consent, unless the operating agreement says otherwise.\n\n**Jack receives Ivy's share of distributions but cannot vote or manage.** This is the answer. The agreement is silent, and Jo and Kai refused to admit Jack.\n\n**Jack becomes a member and takes over Ivy's vote and management rights.** This treats the interest like corporate stock. Becoming an LLC member needs the others' consent.\n\n**Jack receives nothing, because the transfer needed the other members' consent.** Consent is needed only to make Jack a member, not to pass the right to distributions.\n\n**The LLC dissolves, because one of its members transferred her entire interest.** A transfer of economic rights does not dissolve an LLC.",
       "followups": [
         "What if the operating agreement allowed free transfers?",
         "Does Jack share in the LLC's losses too?",
         "Could Jo and Kai admit Jack as a member later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00206.mcq-concept.v1",
+      "id": "MCQ-REG-00206.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what passes when a member of an LLC sells her interest without the other members' consent.\n\nAn LLC interest is really two bundles of rights:\n\n| Bundle | What it includes | Transferable without consent? |\n|---|---|---|\n| Economic rights | A share of profits, losses, and distributions | Yes |\n| Governance rights | Voting and, in a member-managed LLC, managing and binding the LLC | No: the transferee becomes a member only if the other members consent |\n\nThese are the default rules, and the operating agreement can change them. The idea matches a partner's transferable interest in a general partnership. The owners chose to run the business with one another, so an outsider can buy a share of the money but cannot step into management without their agreement.\n\nCub Cycles' operating agreement says nothing about transfers, so the defaults apply. Ivy's sale gives Jack her share of distributions. Jo and Kai refused to admit him, so he gets no vote and, in this member-managed LLC, no power to manage or bind it. The LLC does not dissolve, because a transfer of economic rights is not an event that ends it. So Jack receives Ivy's share of distributions but cannot vote or manage. See [LLC](/reg/business-law/business-structures#llc).",
+      "text": "An LLC interest is two bundles of rights:\n\n| Bundle | What it includes | Transferable without consent? |\n|---|---|---|\n| Economic rights | A share of profits, losses, and distributions | Yes |\n| Governance rights | Voting and, in a member-managed LLC, managing and binding the LLC | No: the transferee needs the other members' consent to become a member |\n\nThese are defaults that the operating agreement can change. The members chose to run the business with each other, so an outsider can buy the money but not a seat in management. Jo and Kai's refusal leaves Jack with the first bundle only. See [LLC](/reg/business-law/business-structures#llc).",
       "followups": [
         "How does a manager-managed LLC differ from a member-managed one?",
         "How is a multi-member LLC taxed by default?",
         "What document governs an LLC's internal affairs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00206.mcq-explain-choices": 1,
-    "MCQ-REG-00206.mcq-concept": 1,
+    "MCQ-REG-00206.mcq-explain-choices": 2,
+    "MCQ-REG-00206.mcq-concept": 2,
     "MCQ-REG-00206.mcq-remember": 1
   }
 }

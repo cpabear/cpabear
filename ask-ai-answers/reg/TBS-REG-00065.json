@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00065",
+  "hash": "da042d18bdef",
+  "answers": [
+    {
+      "id": "TBS-REG-00065.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each itemized deduction has its own limit, and some excess carries forward.\n\n- **Medical.** Only unreimbursed qualifying costs above 7.5% of AGI count.\n- **Investment interest.** It is limited to net investment income. Qualified dividends and net capital gain count only if elected. The excess carries forward.\n- **Casualty.** A personal loss counts only for a federally or state declared disaster, or up to casualty gains.\n- **Charity.** Capital gain stock to a public charity is limited to 30% of AGI, cash to 60%, and there is a 0.5% of AGI floor.\n\nHere, the Ketterings' exhibits feed each limit, then taxable income is AGI minus the total. See [Itemized Deductions](/reg/taxation-of-individuals/adjustments-and-deductions#itemized-deductions).",
+      "followups": [
+        "How does the 0.5% charitable floor work?",
+        "Why are qualified dividends excluded from investment income?",
+        "Which medical costs never qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00065.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Medical (B2).** From the Medical Expense Log, add $12,700 - $1,500 + $1,300 + $2,600 + $5,400 = $20,500. Premiums paid pretax, whitening, the gym, and nonprescription items do not qualify. Subtract the 7.5% floor of $13,500: $7,000.\n2. **Investment interest (B3).** Net investment income is $2,400 + $1,100 = $3,500, which limits the $9,000 paid.\n3. **Carryforward (B4).** The interest that could not be deducted this year carries forward: $9,000 - $3,500 = $5,500.\n4. **Casualty (B5).** No disaster was declared and there are no casualty gains, so enter 0.\n5. **Charity (B6).** Stock is limited to 30% × $180,000 = $54,000. Add $6,000 cash for $60,000, then subtract the 0.5% floor of $900: $59,100.\n6. **Charity carryforward (B7).** The stock excess is $60,000 - $54,000 = $6,000. Because the 30% limit was exceeded, the $900 floor amount carries too: $6,900.\n7. **Total (B8).** Add $7,000, the confirmed $15,200 taxes and $14,800 mortgage interest, $3,500, $0, and $59,100: $99,600. This beats the $32,200 standard deduction.\n8. **Taxable income (B9).** Subtract the total itemized deductions from adjusted gross income: $180,000 - $99,600 = $80,400.",
+      "followups": [
+        "Why doesn't Maeve's volunteer time count?",
+        "How long can the charitable carryforward last?",
+        "What would a disaster declaration change for the tornado?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00065.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Income and Investment Summary.** Use AGI for the medical floor and charity limits, and for taxable income. For investment interest, decide which income items count, given that the couple makes no election, and use the margin interest.\n\n**Medical Expense Log.** This feeds the medical row. Decide for each item whether it qualifies, net of any reimbursement, and how premiums paid through the cafeteria plan are treated.\n\n**Other Deduction Records.** The first note has the confirmed taxes and mortgage interest. For the tornado, check whether any disaster was declared. For the gifts, note cash versus stock, the stock's value and basis, and how long it was held. Decide how the volunteer hours are treated.",
+      "followups": [
+        "What limit applies to gifts of appreciated stock?",
+        "When is investment interest deductible?",
+        "How is a personal casualty loss measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00065.tbs-concept": 1,
+    "TBS-REG-00065.tbs-steps": 1,
+    "TBS-REG-00065.tbs-exhibits": 1
+  }
+}

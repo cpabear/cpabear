@@ -3,33 +3,33 @@
   "hash": "4a95a57fab88",
   "answers": [
     {
-      "id": "MCQ-REG-00111.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00111.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because the bank's authority is coupled with an interest. Polar Bank holds a security interest in the very equipment it is authorized to sell, and a principal cannot revoke an agency coupled with an interest.\n\n**Yes, because the bank's authority is coupled with an interest.** This is the answer. An agency coupled with an interest exists when the agent holds a property interest in the subject matter of the agency, such as a lender authorized to sell its collateral. The bank's power to sell rests on its security interest in Morgan's equipment, so Morgan's revocation had no effect, and the bank may sell after her default.\n\n**No, because a principal always has the power to revoke an agent's authority.** That is the general rule for an ordinary agency. An agency coupled with an interest is the exception: it exists to protect the agent's own interest, not to serve the principal, so the principal cannot end it.\n\n**No, because the bank received actual notice that its authority was revoked.** Notice matters when the principal can end an agency, to cut off the agent's apparent authority as to third parties. Here the revocation itself was ineffective, so notice to the bank changes nothing.\n\n**No, because an agent may not act for its own benefit when it sells the principal's property.** This applies the duty of loyalty, which forbids an ordinary agent from serving itself at the principal's expense. The whole point of an agency coupled with an interest is that the agent acts to protect its own interest, here repayment of its loan.\n\nThe $80,000 loan and the equipment's $95,000 value are there to distract; neither changes whether the bank may sell.",
+      "text": "The answer is yes, because the bank's authority is coupled with an interest. The bank holds a security interest in the very equipment it may sell, and such an agency cannot be revoked.\n\n**Yes, because the bank's authority is coupled with an interest.** This is the answer. The power to sell protects the bank's own loan, so Morgan's revocation had no effect.\n\n**No, because a principal always has the power to revoke an agent's authority.** That is true of an ordinary agency. An agency coupled with an interest is the exception.\n\n**No, because the bank received actual notice that its authority was revoked.** Notice cannot help when the revocation itself is ineffective.\n\n**No, because an agent may not act for its own benefit when it sells the principal's property.** The duty of loyalty binds ordinary agents. Here the agent is meant to protect its own interest, repayment of the loan.",
       "followups": [
         "Would Morgan's death end the bank's authority to sell?",
         "How does an ordinary agency end by operation of law?",
         "What separates the power to revoke from the right?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00111.mcq-concept.v1",
+      "id": "MCQ-REG-00111.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the agency coupled with an interest, the one kind of agency the principal cannot end.\n\nAn ordinary agency exists for the principal's benefit, so the principal can always revoke the agent's authority, even if doing so breaches a contract. An agency also ends automatically on the death or incapacity of either party, among other events. Those rules make sense when the agent is simply serving the principal.\n\nThey make no sense when the agent's authority is the agent's protection. A lender that takes a security interest in a borrower's equipment and the authority to sell it on default is protecting its own loan. If the borrower could cancel that authority by letter, the protection the lender bargained for would disappear. So the law treats it differently:\n\n| | Ordinary agency | Agency coupled with an interest |\n|---|---|---|\n| Can the principal revoke it? | Yes, always (though possibly in breach of contract) | No |\n| Does it survive the principal's death or incapacity? | No | Yes |\n| Whose interest does it protect? | The principal's | The agent's own property interest |\n\nPolar Bank holds a security interest in Morgan's equipment and written authority to sell it on default. That is an agency coupled with an interest, so Morgan's notice of revocation did nothing. When she defaulted, the bank could sell. See [By Operation of Law](/reg/business-law/agency#by-operation-of-law).",
+      "text": "An ordinary agency serves the principal, so the principal can always revoke it, and death or incapacity ends it. An agency **coupled with an interest** is different. The agent holds a property interest in the subject matter, such as a lender authorized to sell its collateral.\n\nThat authority protects the agent. If the borrower could cancel it by letter, the lender's protection would vanish. So the principal cannot revoke it, and it survives the principal's death or incapacity.\n\nPolar Bank has a security interest in the equipment and written authority to sell it, so it may sell after default.\n\nSee [By Operation of Law](/reg/business-law/agency#by-operation-of-law).",
       "followups": [
         "What events end an ordinary agency automatically?",
         "Does notice to third parties matter after the principal's death?",
         "What if the bank had no security interest at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00111.mcq-explain-choices": 1,
-    "MCQ-REG-00111.mcq-concept": 1,
+    "MCQ-REG-00111.mcq-explain-choices": 2,
+    "MCQ-REG-00111.mcq-concept": 2,
     "MCQ-REG-00111.mcq-remember": 1
   }
 }

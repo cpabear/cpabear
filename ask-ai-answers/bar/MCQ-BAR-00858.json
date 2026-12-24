@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00858.mcq-concept.v1",
+      "id": "MCQ-BAR-00858.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two revenue tests: when a reimbursement grant is earned, and whether the money is available.\n\n**Earned.** An expenditure-driven (reimbursement) grant pays the county back for costs it incurs. Incurring the qualifying costs is the eligibility requirement, so the grant is earned dollar for dollar as the costs are incurred, up to the grant's maximum. Grizzly County incurred $600,000, so it earned $600,000, not $900,000.\n\n**Available.** Modified accrual adds a second test: the cash must come in during the year or soon enough after it to pay the year's liabilities. Grizzly County uses 60 days.\n\n| Piece of the grant | Amount | Road fund, Year 2 |\n|---|--:|---|\n| Paid during Year 2 | $450,000 | Revenue |\n| Paid within 60 days after year-end | 100,000 | Revenue |\n| Expected five months after year-end | 50,000 | Deferred inflow (unavailable revenue) |\n| Not yet earned | 300,000 | Nothing recorded |\n\nSo the road fund reports $450,000 + $100,000 = $550,000 of grant revenue, while the government-wide statements, which skip the availability test, report $600,000. The road fund still reports the full $600,000 of repair costs as expenditures, because those liabilities were incurred in Year 2. See [Revenue Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#revenue-recognition).",
+      "text": "Two tests apply. **Earned:** a reimbursement grant is earned as qualifying costs are incurred, up to its maximum. **Available:** modified accrual counts it only if collected during the year or within the county's 60 days.\n\nEarned money not yet available is a deferred inflow of resources. Money not yet earned is not recorded at all. The fund still reports the full $600,000 of costs as expenditures. See [Revenue Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#revenue-recognition).",
       "followups": [
         "Why isn't the $50,000 a liability?",
         "What if the county had incurred $1,000,000 of costs?",
         "How do other grants differ from reimbursement grants?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00858.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00858.mcq-explain-choices": 1,
-    "MCQ-BAR-00858.mcq-concept": 1,
+    "MCQ-BAR-00858.mcq-concept": 2,
     "MCQ-BAR-00858.mcq-steps": 1
   }
 }

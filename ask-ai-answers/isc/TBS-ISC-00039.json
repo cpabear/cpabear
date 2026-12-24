@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00039",
+  "hash": "8fa9054da098",
+  "answers": [
+    {
+      "id": "TBS-ISC-00039.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Testing whether an entity followed its incident response plan means comparing each recorded action with the plan's own requirement, using the evidence and not the draft's opinion.\n\n- **Severity.** The plan's definitions set the level, and the level sets the containment deadline.\n- **Clocks.** Each deadline runs from a named event, such as classification, declaration, or closure.\n- **Out-of-band communication.** Any sign that an attacker can access email or chat moves the team elsewhere.\n- **Evidence.** Capture memory and disk images before disconnecting, with hashes and chain of custody.\n- **Scope.** A compliance section reports compliance, not unrelated decisions.\n\nCheck every passage against the timeline, the plan and the evidence log. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "followups": [
+        "What is an out-of-band communication channel?",
+        "Why does chain of custody matter?",
+        "When does a plan's notification clock start?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00039.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The analyst correctly classified\".** Choose the Severity 1 revision. The analyst confirmed at 08:55 that Restricted design drawings left the company.\n2. **\"The response team lead notified\".** Keep the original text. The 30 minutes run from classification at 08:55, so 09:15 is on time.\n3. **\"Because the corporate email system\".** Choose the revision about the 09:40 finding. The attacker reached the email console, so the team should have gone out-of-band.\n4. **\"ENG-FS2 was disconnected\".** Choose the 4-hour Severity 1 revision. Disconnection came 4 hours 35 minutes after declaration, which missed that target.\n5. **\"Before ENG-FS2 was disconnected\".** Keep the original text. The Evidence Log shows capture and imaging finished first, with hashes and signed custody forms.\n6. **\"The cyber insurer was notified\".** Choose the 74-hour revision. The plan allows only 24 hours from declaration.\n7. **\"Because the response team handled\".** Delete the text. Dropping an exercise is not a compliance finding, and the response had several departures.\n8. **\"A lessons-learned review\".** Choose the April 28 revision. The plan allows 14 days after the April 14 closure and requires reporting to the audit committee.",
+      "followups": [
+        "Which requirements did the response miss?",
+        "Why measure containment from the declaration?",
+        "Why capture memory first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00039.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Incident Response Plan (Excerpt).** This is the standard for every passage. Note each severity definition, what starts each deadline, the communication and evidence rules, and the review requirement.\n\n**Incident Ticket Timeline.** Check the passages on severity, notices, communication, containment and the review against these dates and times. Note when the data loss was confirmed, when the incident was declared, what the attacker reached, how the team communicated and when it closed.\n\n**Evidence Log.** This is for the passage about evidence. Compare each collection time with the disconnection time in the timeline. Then check the hash and custody columns against what the plan's evidence rule requires.",
+      "followups": [
+        "How do the severity levels differ?",
+        "What should a post-incident review cover?",
+        "How do responders preserve evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00039.tbs-concept": 1,
+    "TBS-ISC-00039.tbs-steps": 1,
+    "TBS-ISC-00039.tbs-exhibits": 1
+  }
+}

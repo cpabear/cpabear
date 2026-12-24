@@ -3,16 +3,16 @@
   "hash": "0f2668d46fe1",
   "answers": [
     {
-      "id": "MCQ-FAR-01009.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01009.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to apply FIFO to both years presented, restating Year 1. A change to a preferable accounting principle is generally applied retrospectively, so that every period in the comparative statements uses the same method.\n\n**Apply FIFO to both years presented, restating Year 1.** This is the answer. Polar has the records it needs, so it recasts Year 1 under FIFO. A reader then compares Year 1 and Year 2 on the same basis, which is the point of comparability.\n\n**Apply FIFO to Year 2 only, leaving Year 1 as reported.** This would put weighted average in the Year 1 column and FIFO in the Year 2 column. Any change in cost of goods sold or inventory between the years would mix real changes with the effect of the new method, so the comparison would mislead.\n\n**Apply FIFO only to inventory bought after the change.** This forward-only approach also leaves the two years on different methods. GAAP generally requires retrospective application when an entity changes to a preferable principle.\n\n**Keep weighted average, because consistency bars any change.** This treats consistency as an end in itself. Consistency serves comparability, and GAAP lets an entity change a principle when a new standard requires it or the new principle is preferable. Polar's reason, that FIFO better reflects the flow of its goods, is that kind of reason.\n\nThe relationship to remember: comparability is the goal, and consistency is a means to it. Restating Year 1 keeps both, because the statements are consistent across the periods presented even though Polar changed its method.",
+      "text": "The answer is to apply FIFO to both years presented, restating Year 1. A change to a preferable principle is generally applied retrospectively, so the years can be compared.\n\n**Apply FIFO to both years presented, restating Year 1.** This is the answer. Polar has the records it needs, and both columns then use one method.\n\n**Apply FIFO to Year 2 only, leaving Year 1 as reported.** Year 1 would show weighted average and Year 2 FIFO. A reader could not tell a real change from a change of method.\n\n**Apply FIFO only to inventory bought after the change.** This looks only forward. It also leaves the two years on different bases.\n\n**Keep weighted average, because consistency bars any change.** Consistency does not freeze methods. A company may change when the new principle is preferable or a new standard requires it.",
       "followups": [
         "Does comparability require every company to use FIFO?",
         "Why does uniformity not guarantee comparability?",
         "What does Polar disclose about its inventory method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01009.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01009.mcq-explain-choices": 1,
+    "MCQ-FAR-01009.mcq-explain-choices": 2,
     "MCQ-FAR-01009.mcq-concept": 1,
     "MCQ-FAR-01009.mcq-remember": 1
   }

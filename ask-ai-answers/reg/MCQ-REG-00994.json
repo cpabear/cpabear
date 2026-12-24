@@ -3,32 +3,32 @@
   "hash": "3a6fd9f95f98",
   "answers": [
     {
-      "id": "MCQ-REG-00994.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00994.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Ivy reports the $70,000 on Schedule C and is personally liable for the debt. A sole proprietorship is not a separate legal entity: the business is Ivy, for tax purposes and for liability.\n\n**A separate entity that alone is liable.** This mistakes the assumed-name registration for the formation of an entity. Registering \"Honeycomb Catering\" as a \"doing business as\" name only lets Ivy operate under that name. Nothing she filed created a corporation or an LLC, so there is no separate entity to take the debt.\n\n**Schedule C and personally liable.** This is the answer. A sole proprietor reports the business's profit on Schedule C of her own Form 1040 for the year it is earned, and the profit is subject to self-employment tax. She also has unlimited personal liability for every business debt, so the supplier can reach her personal assets, not just the cash and equipment she uses in the business.\n\n**No tax until she withdraws it.** This borrows the corporate pattern, in which a C corporation's shareholders are taxed when they receive dividends. A sole proprietor's profit is taxed to her as it is earned. Leaving the $70,000 in the business bank account does not defer the tax, because that account is Ivy's money.\n\n**Liable only up to her investment.** This describes limited liability, which belongs to shareholders of a corporation, members of an LLC, and limited partners. A sole proprietor has no such shield. Her savings and other personal assets are exposed to business creditors.",
+      "text": "The answer is that Ivy reports the $70,000 on Schedule C and is personally liable for the debt. A sole proprietorship is not a separate legal entity: the business is Ivy.\n\n**A separate entity that alone is liable.** Registering an assumed name (\"doing business as\") only lets Ivy use that name. It creates no corporation or LLC.\n\n**Schedule C and personally liable.** This is the answer. Profit goes on Schedule C for the year earned, with self-employment tax. Ivy's personal assets can be reached for business debts.\n\n**No tax until she withdraws it.** A sole proprietor is taxed as profit is earned. The business bank account is Ivy's own money.\n\n**Liable only up to her investment.** That is limited liability, which a sole proprietor does not have.",
       "followups": [
         "What if Ivy had formed a single-member LLC instead?",
         "Does Ivy pay self-employment tax on the $70,000?",
         "What happens to Honeycomb Catering if Ivy dies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00994.mcq-concept.v1",
+      "id": "MCQ-REG-00994.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests what a sole proprietorship is: one person doing business without creating a separate legal entity. Because there is no entity between the owner and the business, everything about the business, its profit, its debts, and its decisions, belongs to the owner.\n\nThe rules follow from that idea:\n\n- **Formation.** Nothing needs to be filed. A business that uses a name other than the owner's may need to register an assumed name (\"doing business as\"), but that registration does not create an entity.\n- **Taxation.** Profits are reported on the owner's Form 1040, on Schedule C, and are subject to self-employment tax.\n- **Liability.** The owner has unlimited personal liability for every business debt.\n- **Ending.** The business ends when the owner stops it or dies.\n\nApplied to Ivy: her assumed-name registration lets her trade as Honeycomb Catering, but Honeycomb Catering is still Ivy. The $70,000 profit is hers for the year it is earned, whether it sits in the business account or her personal one, so she reports it on Schedule C. The $25,000 supplier debt is also hers, so the supplier can collect it from her personal assets, not just from the business's cash and equipment. Limited liability would have required a state filing for a different form, such as an LLC or a corporation.\n\nThe chapter's [Sole Proprietorship](/reg/business-law/business-structures#sole-proprietorship) section covers these rules, and the [Comparison of Business Structures](/reg/business-law/business-structures#comparison-of-business-structures) table sets them beside the other forms.",
+      "text": "A sole proprietorship is one person doing business without creating a separate legal entity. So the business's profit and debts belong to the owner.\n\n- **Formation:** nothing need be filed. An assumed name may need registering, but that creates no entity.\n- **Taxation:** profit goes on Schedule C of the owner's Form 1040 and is subject to self-employment tax.\n- **Liability:** unlimited personal liability for business debts.\n- **Ending:** when the owner stops the business or dies.\n\nSo Ivy is taxed on the profit even while it sits in the business account, and the supplier can reach her personal assets. See [Sole Proprietorship](/reg/business-law/business-structures#sole-proprietorship) and [Comparison of Business Structures](/reg/business-law/business-structures#comparison-of-business-structures).",
       "followups": [
         "Why doesn't the assumed-name registration create a separate entity?",
         "How does a general partnership differ from a sole proprietorship?",
         "Which business forms protect the owners' personal assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00994.mcq-explain-choices": 1,
-    "MCQ-REG-00994.mcq-concept": 1
+    "MCQ-REG-00994.mcq-explain-choices": 2,
+    "MCQ-REG-00994.mcq-concept": 2
   }
 }

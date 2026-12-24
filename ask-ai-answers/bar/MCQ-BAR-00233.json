@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00233.mcq-concept.v1",
+      "id": "MCQ-BAR-00233.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the link the chapter draws between the margin of safety and operating leverage.\n\nThe idea: both describe the same risk. The margin of safety says how far sales can fall before income hits zero. Operating leverage says how sharply income responds when sales move. A thin cushion means income comes from a small slice of sales above breakeven, so any change in sales is a big change in that slice.\n\nThe rule:\n\nDOL = Contribution margin ÷ Operating income = % change in operating income ÷ % change in sales = 1 ÷ Margin of safety %\n\nThe last form is the one this question uses. Operating income comes only from sales above breakeven, each dollar earning the CM ratio, so operating income = margin of safety × CM ratio, while contribution margin = sales × CM ratio. Dividing the second by the first leaves sales ÷ margin of safety.\n\n| Item | Computation | Result |\n|---|---|---:|\n| Margin of safety | $2,000,000 - $1,600,000 | $400,000 |\n| Margin of safety % | $400,000 ÷ $2,000,000 | 20% |\n| DOL | 1 ÷ 20% | 5.0 |\n| Change in operating income | 5.0 × 8% | 40% decrease |\n\nThe CM ratio confirms it: budgeted income is $400,000 × 35% = $140,000, and after an 8% shortfall it is $240,000 × 35% = $84,000, 40% lower. See [Margin of Safety and Operating Leverage](/bar/business-analysis-prospective/planning-techniques#margin-of-safety-and-operating-leverage).",
+      "text": "The margin of safety and operating leverage describe the same risk. A thin cushion above breakeven means a small change in sales is a big change in income.\n\nDOL = contribution margin ÷ operating income = % change in operating income ÷ % change in sales = 1 ÷ margin of safety %\n\nPolar's margin of safety is 20%, so its DOL is 5.0, and an 8% sales shortfall cuts income 40%.\n\nSee [Margin of Safety and Operating Leverage](/bar/business-analysis-prospective/planning-techniques#margin-of-safety-and-operating-leverage).",
       "followups": [
         "How large a sales drop would wipe out operating income?",
         "Does DOL stay at 5.0 after sales fall?",
         "What would raise Polar's margin of safety?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00233.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00233.mcq-explain-choices": 1,
-    "MCQ-BAR-00233.mcq-concept": 1,
+    "MCQ-BAR-00233.mcq-concept": 2,
     "MCQ-BAR-00233.mcq-steps": 1
   }
 }

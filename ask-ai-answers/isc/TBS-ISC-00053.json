@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00053",
+  "hash": "c499abb2837b",
+  "answers": [
+    {
+      "id": "TBS-ISC-00053.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Availability is the share of agreed service time that a system is up, and the contract defines what counts as down.\n\n- **Availability.** (Agreed service time - downtime) ÷ agreed service time.\n- **Exclusions.** Maintenance is excluded only as far as it meets every condition in the agreement.\n- **MTBF and MTTR.** Mean time between failures measures how rarely things break. Mean time to repair measures how fast they are fixed.\n- **Single point of failure.** A component with no backup that can stop the whole system.\n\nHere, test each outage against the agreement yourself before accepting the provider's figures. See [Measures of System Availability](/isc/information-systems/availability#measures-of-system-availability).",
+      "followups": [
+        "How is availability computed from MTBF and MTTR?",
+        "What is a single point of failure?",
+        "How does recovery point differ from recovery time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00053.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Downtime allowed (first table, B2).** March has 31 × 24 × 60 = 44,640 minutes. A credit above 10% starts below 99.5%, so 44,640 × 0.5% = 223.20 minutes.\n2. **SLA downtime (B3).** The three failures total 105 minutes. Add all 100 minutes of emergency patching and the 80 minutes of the March 24 upgrade after 5:00 a.m. The total is 285.\n3. **Availability (B4).** Subtract the downtime from the month's minutes, then divide by those minutes: (44,640 - 285) ÷ 44,640 = 99.36%.\n4. **Service credit (B5).** That falls in the 99.0% to below 99.5% band, so the credit is $36,000 × 25% = $9,000.\n5. **MTTR (B6).** Average the length of the three failures only, leaving maintenance out: (45 + 36 + 24) ÷ 3 = 35 minutes.\n6. **MTBF (B7).** All six outages total 675 minutes, or 11.25 hours. Running time is 744 - 11.25 = 732.75 hours, and dividing by 3 failures gives 244.25.\n7. **March 3 upgrade (second table, B2).** It had 8 business days' notice and ran inside the Sunday window, so excluding it is consistent.\n8. **March 14 patch (B3).** It was emergency work, so none of it may be excluded.\n9. **March 24 upgrade (B4).** Notice was adequate, but only the part from 1:00 to 5:00 a.m. qualifies, so only part may be excluded.\n10. **Single point of failure (third table, B2).** Both outages arose in the one database server.\n11. **Proposals (B3, B4, B5).** A spare controller shortens repairs, so it lowers MTTR. Sturdier switches fail less often, so they raise MTBF. Hourly backups limit data loss, not downtime.",
+      "followups": [
+        "Why does emergency maintenance count as downtime?",
+        "What would reduce the database server's single point of failure?",
+        "Why do hourly backups not improve availability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00053.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Service Level Agreement Excerpt.** Use 4.1 for the service time, 4.2 for the formula, 4.3 for what may be excluded, and 4.4 for the credit bands and fee. You can skip the response time target in 4.5.\n\n**Monthly Service Report.** Use each outage's day, times, cause, and notice. Test them yourself against 4.3 instead of relying on Brightmoor's classification or summary figures. Separate faults from maintenance for MTTR and MTBF. You can skip the transaction response percentage.\n\n**Hosting Architecture and Proposals.** For the third table, find which component behind outages 2 and 6 has no partner. For each proposal, ask whether it changes how often things fail, how long repairs take, or neither.",
+      "followups": [
+        "What is agreed service time?",
+        "How does MTTR differ from MTBF?",
+        "How does redundancy affect availability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00053.tbs-concept": 1,
+    "TBS-ISC-00053.tbs-steps": 1,
+    "TBS-ISC-00053.tbs-exhibits": 1
+  }
+}

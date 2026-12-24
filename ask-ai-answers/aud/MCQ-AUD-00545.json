@@ -3,33 +3,33 @@
   "hash": "686a4663f1d5",
   "answers": [
     {
-      "id": "MCQ-AUD-00545.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00545.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to check its terms and completeness against the source contracts. The scanned contracts are unstructured data, and processing them with an AI tool raises questions about completeness and extraction accuracy. The tool's output still has to be checked against the source documents.\n\n**Use it as is, since the tool turned it into structured data.** Converting unstructured data into rows and fields is what raises the questions; it does not answer them. A schedule in neat columns can still be missing leases or carry a wrong term or payment.\n\n**Rely on it, since the auditor's own tool produced it.** Who ran the tool does not make its output accurate. The tool read the contracts; nothing yet shows it read them correctly.\n\n**Set it aside, since unstructured data cannot be audit evidence.** Unstructured data can be used once it is processed, as long as the auditor addresses the completeness and accuracy of the extraction. AI tools that read contracts are one way auditors now work with this kind of data.\n\n**Check its terms and completeness against the source contracts.** This is the answer. Before recalculating the lease liabilities, the auditor checks that the schedule includes all 300 leases and agrees the extracted start dates, terms, and monthly payments to the contracts. Only then is the schedule a sound basis for the recalculation.",
+      "text": "The answer is to check its terms and completeness against the source contracts. Scanned contracts are unstructured data, and an AI tool's extraction may miss or misread things.\n\n**Use it as is, since the tool turned it into structured data.** Neat columns can still be missing leases or show wrong terms.\n\n**Rely on it, since the auditor's own tool produced it.** Who ran the tool does not show it read the contracts correctly.\n\n**Set it aside, since unstructured data cannot be audit evidence.** It can be used once processed, if completeness and accuracy are addressed.\n\n**Check its terms and completeness against the source contracts.** This is the answer. The auditor confirms all 300 leases are included and agrees dates, terms, and payments before recalculating.",
       "followups": [
         "Which step of the ADA process covers this check?",
         "What errors could an AI tool make reading scanned contracts?",
         "What else counts as unstructured data in an audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00545.mcq-concept.v1",
+      "id": "MCQ-AUD-00545.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between structured and unstructured data, and what processing unstructured data requires.\n\n**Structured data** fit predefined rows and fields: general ledger detail, payroll registers, inventory files. Most ADAs use them. **Unstructured data**, such as emails, contracts, and scanned documents, have no predefined format and must be processed before they can be analyzed.\n\nProcessing is a step where things can go wrong, so it raises two questions:\n\n- **Completeness:** did the extraction capture every document, here every one of Kodiak's 300 leases?\n- **Extraction accuracy:** are the extracted terms, here each lease's start date, term, and monthly payment, what the contracts actually say?\n\nAI tools that read contracts or summarize documents are one way auditors now handle unstructured data, and the chapter is clear that their output still has to be checked against the source documents.\n\nThe stakes here are direct. The auditor plans to recalculate Kodiak's lease liabilities from the schedule, so a missed lease or a misread payment would flow straight into that recalculation. Checking the schedule against the source contracts, for completeness and for the accuracy of the terms, is what turns the AI's output into something the auditor can rely on. See [Structured and Unstructured Data](/aud/audit-evidence-and-procedures/audit-data-analytics#structured-and-unstructured-data).",
+      "text": "**Structured data** fit set rows and fields, such as ledger detail or payroll registers. **Unstructured data**, such as emails, contracts, and scans, must be processed before analysis.\n\nProcessing can go wrong, which raises two questions:\n\n- **Completeness:** did it capture every document?\n- **Extraction accuracy:** do the extracted terms match what the documents say?\n\nAI tools can read contracts, but their output must be checked against the sources. A missed lease or misread payment would flow into Kodiak's lease liability recalculation.\n\nSee [Structured and Unstructured Data](/aud/audit-evidence-and-procedures/audit-data-analytics#structured-and-unstructured-data).",
       "followups": [
         "Why do most ADAs use structured data?",
         "Would the same checks apply to a client-prepared lease schedule?",
         "How does the auditor confirm all 300 leases were captured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00545.mcq-explain-choices": 1,
-    "MCQ-AUD-00545.mcq-concept": 1,
+    "MCQ-AUD-00545.mcq-explain-choices": 2,
+    "MCQ-AUD-00545.mcq-concept": 2,
     "MCQ-AUD-00545.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00022",
+  "hash": "8240ea9ba4e7",
+  "answers": [
+    {
+      "id": "TBS-BAR-00022.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Choosing how to finance a purchase means weighing higher earnings per share (EPS) against the limits that lenders set. Borrowing avoids new shares, but it adds interest and required repayments.\n\n- **Debt-to-equity.** Total funded debt divided by stockholders' equity, here right after the financing.\n- **Times interest earned.** EBIT divided by interest expense. It ignores principal.\n- **Debt service coverage.** EBITDA divided by interest plus scheduled principal.\n- **EPS indifference point.** The EBIT at which two plans give equal EPS. Above it, the plan with more debt gives the higher EPS.\n\nBrightwater's board wants the highest EPS among alternatives that pass every covenant. See [Comparing Debt and Equity: EPS Analysis](/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis).",
+      "followups": [
+        "Why can times interest earned pass while coverage fails?",
+        "What happens when a borrower breaches a covenant?",
+        "How does financial leverage affect earnings per share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00022.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Debt-to-equity (B2, C2).** Alternative A adds only debt: $12,000,000 + $9,000,000 = $21,000,000, and $21,000,000 ÷ $16,000,000 = 1.31. C makes debt $16,500,000 and adds 150,000 × $30 of stock, so $16,500,000 ÷ $20,500,000 = 0.80.\n2. **Times interest earned (B3, C3).** Add new 8% interest on the full year's balance to the existing $720,000. A's interest is $1,440,000, so $6,000,000 ÷ $1,440,000 = 4.17. C's is $1,080,000, giving 5.56.\n3. **Debt service coverage (B4, C4).** EBITDA is $6,000,000 + $1,500,000 = $7,500,000. A's debt service adds interest, old principal, and new principal: $1,440,000 + $1,600,000 + $3,000,000 = $6,040,000, giving 1.24. C's is $4,180,000, giving 1.79.\n4. **Earnings per share (B5, C5).** Deduct interest, then 25% tax, then divide by shares. A: $4,560,000 × 75% = $3,420,000, over 1,200,000 shares, is $2.85. C: $4,920,000 × 75% = $3,690,000, over 1,350,000 shares, is $2.73.\n5. **Indifference EBIT (second table, B2).** Set the EPS of A and B equal: (EBIT - $1,440,000) × 75% ÷ 1,200,000 = (EBIT - $720,000) × 75% ÷ 1,500,000. Solving gives $4,320,000.\n6. **Covenant breached (B3).** A breaches minimum debt service coverage, because 1.24 is below 1.25.\n7. **Choice (B4).** Choose Alternative C, half term loan and half common stock. A has the highest EPS but breaches a covenant. C's $2.73 beats B's $2.64 from the Treasurer's memo.",
+      "followups": [
+        "How do you solve for the EPS indifference point?",
+        "Why does principal matter if it isn't an expense?",
+        "Which alternative wins if EBIT falls below the indifference level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00022.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Loan Agreement Excerpt.** Take each ratio's definition and limit from section 7.1. Note when debt-to-equity is tested and which ratios include principal. Section 8.1 shows why a breach matters. The reporting deadline changes no answer.\n\n**Treasury Projections for Year 3.** These are the starting figures before any new financing: debt, equity, shares, EBIT, depreciation and amortization, existing interest and principal, tax rate, and share price. Add each alternative's effects to them. You can skip the credit rating.\n\n**Financing Alternatives Memo.** Use each alternative's loan amount, interest rate, yearly principal, and new shares. The staff's figures for Alternative B are needed for the board's choice. The last paragraph states the two-part test for that choice.",
+      "followups": [
+        "What counts as debt service?",
+        "Why is EBITDA used to measure debt service coverage?",
+        "How do new shares affect earnings per share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00022.tbs-concept": 1,
+    "TBS-BAR-00022.tbs-steps": 1,
+    "TBS-BAR-00022.tbs-exhibits": 1
+  }
+}

@@ -3,16 +3,16 @@
   "hash": "ea5efc37bcb3",
   "answers": [
     {
-      "id": "MCQ-REG-00416.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00416.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Dru, single, whose $17,000 of wages includes $8,000 of qualified tips. The filing threshold is tested with gross income, so excluded items do not count toward it and deductions taken later do not reduce it. Dru's tips are wages, so his gross income is $17,000, above the $16,100 threshold.\n\n**Abe, with $15,000 of wages and $4,000 of municipal bond interest.** This counts the municipal interest toward the threshold, which would make $19,000. Municipal bond interest is excluded from gross income under §103, so Abe's gross income is $15,000, below $16,100.\n\n**Bo, with $11,000 of wages and a $9,000 tuition scholarship.** This counts the scholarship, which would make $20,000. A scholarship that pays a degree candidate's tuition is excluded under §117, so Bo's gross income is $11,000.\n\n**Cleo, with $12,000 of wages and $10,000 of damages for a broken leg.** This counts the damages, which would make $22,000. Compensatory damages for a personal physical injury are excluded under §104, so Cleo's gross income is $12,000.\n\n**Dru, whose $17,000 of wages includes $8,000 of qualified tips.** This is the answer. Tips are included in gross income. The deduction for qualified tips is subtracted later, in computing taxable income, so it does not lower gross income or change the filing test.\n\nEach of the other three received more in total than Dru, and that is the trap: the test is gross income, not everything received.",
+      "text": "The answer is Dru. The filing test uses gross income, so excluded items do not count and later deductions do not reduce it. Dru's $17,000 of wages is above $16,100.\n\n**Abe, with $15,000 of wages and $4,000 of municipal bond interest.** This counts the interest, but municipal bond interest is excluded (§103). The $15,000 left is below $16,100.\n\n**Bo, with $11,000 of wages and a $9,000 tuition scholarship.** A degree candidate's tuition scholarship is excluded (§117), so only $11,000 counts.\n\n**Cleo, with $12,000 of wages and $10,000 of damages for a broken leg.** Damages for a physical injury are excluded (§104), so only $12,000 counts.\n\n**Dru, whose $17,000 of wages includes $8,000 of qualified tips.** This is the answer. Tips are gross income. The tips deduction comes later, at taxable income.",
       "followups": [
         "Would a room and board scholarship count toward the threshold?",
         "What if Cleo's damages had been punitive?",
         "Are Dru's tips subject to Social Security tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00416.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00416.mcq-explain-choices": 1,
+    "MCQ-REG-00416.mcq-explain-choices": 2,
     "MCQ-REG-00416.mcq-concept": 1,
     "MCQ-REG-00416.mcq-remember": 1
   }

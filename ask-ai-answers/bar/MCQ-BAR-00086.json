@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00086.mcq-concept.v1",
+      "id": "MCQ-BAR-00086.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the direct method of allocating service department costs.\n\nService departments, such as Maintenance and IT, support production but never touch a job. Their costs are still product costs, so before computing departmental overhead rates, a plant allocates them to the production departments on a base that reflects the service used: maintenance hours for Maintenance, help desk tickets for IT.\n\nService departments also serve each other, and the methods differ in how they handle that:\n\n| Method | Service between service departments |\n|---|---|\n| Direct | Ignored: each service department allocates only to production |\n| Step-down | Recognized one way: allocated in sequence, and nothing comes back |\n| Reciprocal | Fully recognized, with simultaneous equations |\n\nUnder the direct method, the base is the production departments' usage alone. Maintenance's 500 hours for IT and the 40 tickets Maintenance sent to IT drop out:\n\n| Service department | Fabrication's share | Allocated to Fabrication |\n|---|---|---:|\n| Maintenance, $120,000 | 2,700 of 4,500 hours, 60% | $72,000 |\n| IT, $80,000 | 60 of 160 tickets, 37.5% | 30,000 |\n| **Total** | | **$102,000** |\n\nFinishing receives the rest, $48,000 + $50,000 = $98,000, so all $200,000 reaches production. Fabrication's total is $102,000. See [Allocating Service Department Costs](/bar/business-analysis-historical/costing-methods#allocating-service-department-costs).",
+      "text": "Service departments' costs are allocated to production departments before overhead rates are set. The methods differ in how they treat service departments serving each other:\n\n| Method | Service between service departments |\n|---|---|\n| Direct | Ignored |\n| Step-down | Recognized one way, in sequence |\n| Reciprocal | Fully recognized, with simultaneous equations |\n\nSo under the direct method, the 500 maintenance hours for IT and the 40 tickets from Maintenance drop out of the bases.\n\nSee [Allocating Service Department Costs](/bar/business-analysis-historical/costing-methods#allocating-service-department-costs).",
       "followups": [
         "How would Sun Bear choose which department goes first in step-down?",
         "How do these allocations reach individual jobs?",
         "Does the method change the total cost reaching production?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00086.mcq-steps.v1",
+      "id": "MCQ-BAR-00086.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Drop service between service departments.** The direct method ignores Maintenance's 500 hours for IT and the 40 tickets Maintenance sent to IT.\n2. **Find Fabrication's share of Maintenance.** Production hours are 2,700 + 1,800 = 4,500. Fabrication's share is 2,700 ÷ 4,500 = 60%, and 60% × $120,000 = $72,000.\n3. **Find Fabrication's share of IT.** Production tickets are 60 + 100 = 160. Fabrication's share is 60 ÷ 160 = 37.5%, and 37.5% × $80,000 = $30,000.\n4. **Add the two.** $72,000 + $30,000 = $102,000.\n5. **Check.** Finishing gets 40% × $120,000 = $48,000 and 62.5% × $80,000 = $50,000, or $98,000, and $102,000 + $98,000 = $200,000, every dollar of service cost.\n\nThe answer is $102,000.\n\nOn the exam, a quick check for the direct method is that the production departments' allocations add up to the service departments' total costs. If they come up short, a service department's usage crept into a denominator.",
+      "text": "1. **Ignore service between service departments.** Drop the 500 maintenance hours for IT and Maintenance's 40 tickets.\n2. **Allocate Maintenance.** Fabrication has 2,700 ÷ (2,700 + 1,800) = 60% of production hours, and 60% × $120,000 = $72,000.\n3. **Allocate IT.** Fabrication has 60 ÷ (60 + 100) = 37.5% of production tickets, and 37.5% × $80,000 = $30,000.\n4. **Add.** $72,000 + $30,000 = **$102,000**.",
       "followups": [
         "What would Fabrication get under step-down, Maintenance first?",
         "How does this allocation affect Fabrication's overhead rate?",
         "Why are tickets a sensible base for IT costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00086.mcq-explain-choices": 1,
-    "MCQ-BAR-00086.mcq-concept": 1,
-    "MCQ-BAR-00086.mcq-steps": 1
+    "MCQ-BAR-00086.mcq-concept": 2,
+    "MCQ-BAR-00086.mcq-steps": 2
   }
 }

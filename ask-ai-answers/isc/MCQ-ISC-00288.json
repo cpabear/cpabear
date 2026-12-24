@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00288.mcq-concept.v1",
+      "id": "MCQ-ISC-00288.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between logical and physical DFDs.\n\nThe idea: a DFD can describe a process at two levels. A physical DFD shows how the process is carried out today: by whom, and with what. A logical DFD shows only what the process does.\n\n| | Logical DFD | Physical DFD |\n|---|---|---|\n| Processes named for | The business activity: \"Record invoice,\" \"Match invoice\" | The people, departments, or programs: \"AP clerk,\" \"ERP match program\" |\n| Flows and stores named for | The data: \"Open payables\" | The actual documents, media, and files: \"Invoice PDF by email,\" \"Invoice spreadsheet\" |\n| Best used for | Redesigning the process | Comparing with what a walkthrough observes |\n\nTurning a physical DFD into a logical one strips out the people, departments, programs, documents, and media, and keeps the business activity.\n\nApplied to Polar, \"AP clerk keys invoice into ERP\" names a person (the AP clerk), a method (keying), and a system (the ERP). Remove all three and what is left is the activity: recording the invoice. So the logical label is \"Record invoice,\" the same name the chapter's level 0 diagram uses. \"AP clerk\" and \"ERP invoice entry screen\" are physical, and \"Keyed invoice data\" names data, which labels a flow or a store, not a process. See [Logical and Physical DFDs](/isc/data-management/business-process-models#logical-and-physical-dfds).",
+      "text": "A DFD can show a process at two levels:\n\n| | Logical DFD | Physical DFD |\n|---|---|---|\n| Processes named for | The business activity: \"Record invoice,\" \"Match invoice\" | The people, departments, or programs: \"AP clerk,\" \"ERP match program\" |\n| Flows and stores named for | The data: \"Open payables\" | The actual documents, media, and files: \"Invoice PDF by email,\" \"Invoice spreadsheet\" |\n| Best used for | Redesigning the process | Comparing with what a walkthrough observes |\n\nTo go from physical to logical, remove the people, departments, systems, and documents, and keep the business activity. \"AP clerk keys invoice into ERP\" names a person, a method, and a system. What remains is \"Record invoice.\" \"Keyed invoice data\" names data, which labels a flow or store, not a process. See [Logical and Physical DFDs](/isc/data-management/business-process-models#logical-and-physical-dfds).",
       "followups": [
         "Why does the spreadsheet drop out of the logical DFD?",
         "In what order do analysts redesign a process?",
         "Is the chapter's level 0 diagram logical or physical?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00288.mcq-explain-choices": 1,
-    "MCQ-ISC-00288.mcq-concept": 1,
+    "MCQ-ISC-00288.mcq-concept": 2,
     "MCQ-ISC-00288.mcq-remember": 1
   }
 }

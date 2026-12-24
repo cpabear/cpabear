@@ -3,33 +3,33 @@
   "hash": "bd6e073bc9b6",
   "answers": [
     {
-      "id": "MCQ-ISC-00076.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00076.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is nightly backups failed on 3 of 40 days sampled and were not rerun. That control is suitably designed for a 24-hour commitment; on 3 days it simply did not operate as designed.\n\nThe test for each finding: would the control meet the commitment and the criteria if it operated exactly as described? If not, or if there is no control, it is a design deficiency. If it would, but it did not operate that way during the period, it is an operating deviation.\n\n**Backups are scheduled weekly, so up to seven days of data could be lost.** A weekly schedule cannot meet a 24-hour commitment even when every backup runs on time. The control is not suitably designed.\n\n**Backups are written to storage in the same data center as production.** Criterion A1.2 calls for backup processes and recovery infrastructure, including offsite backups. Backups kept in the same data center would be lost with it in a site-level disaster, even if the control operated exactly as designed. That is a design deficiency.\n\n**No control monitors processing capacity against expected demand.** A missing control is a design deficiency. Criterion A1.1 calls for processing capacity to be monitored and managed.\n\n**Nightly backups failed on 3 of 40 days sampled and were not rerun.** This is the answer. Nightly backups fit a commitment of no more than 24 hours of data loss, so the design is sound. On 3 sampled days the backups did not run and nobody followed up. That is a deviation in operation.\n\nOnly a Type 2 examination tests how controls operated over a period, which is why this engagement can find the deviation at all.",
+      "text": "The answer is that nightly backups failed on 3 of 40 days sampled and were not rerun. The control is well designed for a 24-hour limit, but it did not operate on those days.\n\n**Backups are scheduled weekly, so up to seven days of data could be lost.** A weekly schedule cannot meet a 24-hour commitment even if every backup runs. That is a design deficiency.\n\n**Backups are written to storage in the same data center as production.** A site disaster would destroy both, even if the control ran as designed. Criterion A1.2 calls for offsite backups.\n\n**No control monitors processing capacity against expected demand.** A missing control is a design deficiency. Criterion A1.1 calls for capacity monitoring.\n\n**Nightly backups failed on 3 of 40 days sampled and were not rerun.** This is the answer. Nightly backups fit the commitment, so the failure is in carrying the control out.",
       "followups": [
         "Would monthly backups be a design deficiency too?",
         "Is a missing control always a design deficiency?",
         "Which criterion covers testing whether backups restore?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00076.mcq-concept.v1",
+      "id": "MCQ-ISC-00076.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between a design deficiency and an operating deviation in a SOC 2® examination that includes availability.\n\nWhen a SOC 2® engagement includes the availability category, the service auditor evaluates the controls over the service organization's availability commitments and system requirements. Three criteria apply in addition to the common criteria:\n\n| Criterion | In plain English |\n|---|---|\n| A1.1 | Monitor and manage processing capacity to meet demand |\n| A1.2 | Put in place environmental protections, software, data backup processes, and recovery infrastructure, including offsite backups and alternate processing sites |\n| A1.3 | Test recovery plan procedures, including whether backup data is complete and can be restored |\n\nEvery finding is one of two kinds:\n\n- **Design deficiency:** a control is missing, or would not meet the commitment or criteria even if it operated exactly as described.\n- **Operating deviation:** a suitably designed control did not operate as designed during the period.\n\nKodiak commits to no more than 24 hours of data loss. Weekly backups could not meet that even if they ran perfectly, backups in the same data center would not survive the loss of the site, and capacity monitoring is simply missing: three design deficiencies. Nightly backups do fit a 24-hour commitment, so when they failed on 3 of 40 sampled days and were not rerun, the design was fine and the operation was not. That is the operating deviation, and only a Type 2 report, which tests operation over a period, can find it. See [Availability Controls in a SOC 2® Engagement](/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement).",
+      "text": "A **design deficiency** means a control is missing, or would not meet the commitment or criteria even if it operated exactly as described. An **operating deviation** means a well-designed control did not operate as designed during the period.\n\nAvailability adds three criteria to the common criteria:\n\n| Criterion | In plain English |\n|---|---|\n| A1.1 | Monitor and manage processing capacity to meet demand |\n| A1.2 | Put in place environmental protections, software, data backup processes, and recovery infrastructure, including offsite backups and alternate processing sites |\n| A1.3 | Test recovery plan procedures, including whether backup data is complete and can be restored |\n\nTo classify a finding, ask whether the control would have worked if followed. A Type 2 examination tests operation over a period.\n\nSee [Availability Controls in a SOC 2® Engagement](/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement).",
       "followups": [
         "Which criterion covers keeping backups off site?",
         "Is a recovery plan that is never tested a design deficiency?",
         "What would a Type 1 report test here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00076.mcq-explain-choices": 1,
-    "MCQ-ISC-00076.mcq-concept": 1,
+    "MCQ-ISC-00076.mcq-explain-choices": 2,
+    "MCQ-ISC-00076.mcq-concept": 2,
     "MCQ-ISC-00076.mcq-remember": 1
   }
 }

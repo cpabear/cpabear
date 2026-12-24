@@ -3,33 +3,33 @@
   "hash": "b260ca0731bb",
   "answers": [
     {
-      "id": "MCQ-TCP-00287.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00287.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the group may switch to separate returns by October 15, 2027. A consolidated return cannot be withdrawn after the parent's due date, including extensions; until then, the group may change the basis of its return. Bear Co. extended its 2026 return with Form 7004, so that date is October 15, 2027, and August 1 comes before it.\n\n**May switch to separate returns by October 15, 2027.** This is the answer. The group may file separate returns in place of the consolidated return it filed on June 1, as long as it does so by the extended due date.\n\n**Bound to the consolidated return once it is filed.** The election becomes binding at the due date, including extensions, not on the day the return is filed. Filing early, on June 1, does not shorten the window.\n\n**May switch only with IRS permission.** IRS permission, granted for good cause, is what a group needs to stop filing consolidated returns for a later year. Before the extended due date of this return, the group needs no permission.\n\n**May switch by amending within three years.** Once the due date, including extensions, has passed, the consolidated return cannot be withdrawn, so an amended return cannot replace it with separate returns.\n\nIf the group lets October 15, 2027, pass, it is committed: it must keep filing consolidated returns unless the IRS permits it to stop.",
+      "text": "The answer is that the group may switch to separate returns by October 15, 2027. A consolidated return can be withdrawn until the due date, including extensions.\n\n**May switch to separate returns by October 15, 2027.** This is the answer. Bear Co. extended with Form 7004, so August 1 is still in time.\n\n**Bound to the consolidated return once it is filed.** It binds at the extended due date, not when filed. Filing early changes nothing.\n\n**May switch only with IRS permission.** Permission is needed to stop consolidating in later years, not before this due date.\n\n**May switch by amending within three years.** After the due date, the return cannot be withdrawn.",
       "followups": [
         "What if Bear Co. had not extended its 2026 return?",
         "What counts as good cause to stop consolidating?",
         "Who acts for the group in making the switch?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00287.mcq-concept.v1",
+      "id": "MCQ-TCP-00287.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when the consolidated return election becomes binding.\n\nThe idea: the group makes the election by filing a consolidated return, and the regulations give it until the return's due date, with extensions, to settle on that choice. Up to that date it may still change its mind; after it, the choice is locked.\n\nThe rules:\n\n- The first consolidated return must be filed by the common parent's due date, including extensions. It cannot be withdrawn after that date.\n- A calendar-year corporation's 2026 return is due April 15, 2027, and Form 7004 extends it 6 months, to October 15, 2027.\n- Once the election is binding, the group must keep filing consolidated returns unless the IRS permits it to stop, for good cause.\n\n| Date | Event | Can the group switch to separate returns? |\n|---|---|---|\n| June 1, 2027 | Consolidated return filed | Yes |\n| August 1, 2027 | The group reconsiders | Yes |\n| October 15, 2027 | Extended due date | Yes, through this date |\n| After October 15, 2027 | | No |\n\nBear Co. extended the return, so the group has until October 15, 2027, to change the basis of its 2026 return. See [The Election and What It Commits the Group To](/tcp/entity-tax-compliance/consolidated-returns#the-election-and-what-it-commits-the-group-to).",
+      "text": "A group elects by filing a consolidated return. It may still change its mind until the common parent's due date, including extensions. After that date, the choice is locked, and the group must keep consolidating unless the IRS permits it to stop for good cause.\n\nA calendar-year 2026 return is due April 15, 2027. Form 7004 adds 6 months, to October 15, 2027. Bear Co. extended, so the group has until then. See [The Election and What It Commits the Group To](/tcp/entity-tax-compliance/consolidated-returns#the-election-and-what-it-commits-the-group-to).",
       "followups": [
         "How does the group extend its return to October 15?",
         "Must the group file consolidated returns for 2027 if it stays?",
         "What forms go with the first consolidated return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00287.mcq-explain-choices": 1,
-    "MCQ-TCP-00287.mcq-concept": 1,
+    "MCQ-TCP-00287.mcq-explain-choices": 2,
+    "MCQ-TCP-00287.mcq-concept": 2,
     "MCQ-TCP-00287.mcq-remember": 1
   }
 }

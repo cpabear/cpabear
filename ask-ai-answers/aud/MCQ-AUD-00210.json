@@ -3,33 +3,33 @@
   "hash": "b6187702ed94",
   "answers": [
     {
-      "id": "MCQ-AUD-00210.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00210.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is audit committee oversight of the financial reporting process. Audit committee oversight operates across the whole organization rather than within one process, which makes it an entity-level control.\n\n**A three-way match performed before vendor invoices are paid.** Matching the purchase order, receiving report, and vendor invoice is a process-level control within purchasing and cash disbursements. It checks individual transactions in one process.\n\n**A credit check on each new customer before its first order.** A credit check is a process-level control within the sales process, aimed at specific transactions with specific customers.\n\n**Audit committee oversight of the financial reporting process.** This is the answer. The committee's oversight does not check any one transaction. It shapes how the whole financial reporting process is run and reviewed, and so it makes the process-level controls beneath it more reliable. Like most entity-level controls, it works indirectly, which is why a weakness in it tends to affect many assertions at once.\n\n**A system edit that rejects sales over a customer's credit limit.** An automated edit in the sales application is a process-level control, even though its reliability depends on IT general controls, which do reach across systems. The edit itself acts on individual sales orders in one process.\n\nThree of the choices name a specific process (purchasing, sales, sales again) and act on transactions. Only the audit committee's oversight sits above the processes.",
+      "text": "The answer is audit committee oversight of the financial reporting process. It works across the whole organization, so it is an entity-level control.\n\n**A three-way match performed before vendor invoices are paid.** Matching the order, receiving report, and invoice checks single transactions within purchasing, so it is process-level.\n\n**A credit check on each new customer before its first order.** This checks specific customers within the sales process, so it is process-level.\n\n**Audit committee oversight of the financial reporting process.** This is the answer. It checks no single transaction but shapes how the whole process runs.\n\n**A system edit that rejects sales over a customer's credit limit.** This acts on individual sales orders. IT general controls support it, but the edit itself is process-level.",
       "followups": [
         "Why do entity-level control weaknesses affect many assertions?",
         "Can an entity-level control ever catch a specific misstatement?",
         "How do IT general controls support the credit limit edit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00210.mcq-concept.v1",
+      "id": "MCQ-AUD-00210.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between entity-level controls and process-level controls. Process-level controls sit inside a single business process and act on transactions: approving, matching, checking, or rejecting them. Entity-level controls operate across the whole organization rather than within one process.\n\nThe chapter's examples of entity-level controls:\n\n- The tone at the top and code of conduct\n- Audit committee oversight\n- The risk assessment process\n- Controls over management override\n- The period-end financial reporting process\n- Monitoring by internal audit\n\nMost entity-level controls work indirectly, by making the process-level controls more reliable. A strong audit committee and tone at the top make it more likely that clerks perform their matches and checks and that managers do not override them. That is why a weakness in an entity-level control tends to affect many assertions at once. A few entity-level controls, such as a detailed monthly review of results by location, can be precise enough to catch a misstatement in a specific account.\n\nAt Panda, the three-way match works within purchasing, the credit check within sales, and the credit limit edit within the sales application. Each addresses transactions in a single process. Audit committee oversight of financial reporting spans the organization, so it is the entity-level control. See [Internal Control and the IT Environment](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-control-and-the-it-environment).",
+      "text": "**Process-level controls** sit inside one business process and act on transactions. **Entity-level controls** operate across the whole organization, for example:\n\n- Tone at the top and code of conduct\n- Audit committee oversight\n- The risk assessment process\n- Controls over management override\n- The period-end financial reporting process\n- Monitoring by internal audit\n\nMost work indirectly, making process-level controls more reliable, so a weakness can affect many assertions. A few, like a detailed monthly review by location, can be precise enough to catch a misstatement. Audit committee oversight is the entity-level one here. See [Internal Control and the IT Environment](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-control-and-the-it-environment).",
       "followups": [
         "Is the period-end financial reporting process entity-level?",
         "What risks arise from the entity's use of IT?",
         "Why are controls over management override entity-level?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00210.mcq-explain-choices": 1,
-    "MCQ-AUD-00210.mcq-concept": 1,
+    "MCQ-AUD-00210.mcq-explain-choices": 2,
+    "MCQ-AUD-00210.mcq-concept": 2,
     "MCQ-AUD-00210.mcq-remember": 1
   }
 }

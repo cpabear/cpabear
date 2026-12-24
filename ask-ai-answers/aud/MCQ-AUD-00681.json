@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00681.mcq-concept.v1",
+      "id": "MCQ-AUD-00681.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the fair value disclosures the auditor checks, and how they differ for an entity that is not a public business entity. In the chapter's words, disclosure is part of the measurement, not an afterthought: a reader of the statements needs to know how much of the fair value rests on judgment.\n\nThe auditor checks that the notes present:\n\n- the level of the hierarchy for each class of securities,\n- the valuation techniques and significant inputs for Level 2 and Level 3 measurements, and\n- the changes in Level 3 measurements during the year.\n\nThe last item is where the two kinds of entity part ways:\n\n| Entity | Changes in Level 3 during the year |\n|---|---|\n| Public business entity | A reconciliation of the opening and closing balances |\n| Other entities | Purchases, issues, and transfers into and out of Level 3 |\n\nLevel 3 gets this extra attention because its values come from models and unobservable inputs, so they carry the most judgment and the most risk.\n\nKodiak Partners is not a public business entity and holds Level 3 investments in private companies. So the auditor expects its notes to disclose its purchases, issues, and transfers into and out of Level 3, not a full reconciliation, and not nothing. See [Fair Value: Audit Considerations](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations).",
+      "text": "Notes about fair value show readers how much of a figure rests on judgment. Level 3 values get extra attention because they come from models and unobservable inputs.\n\nThe auditor checks that the notes give each class of securities its level in the hierarchy. For Level 2 and Level 3, they also give the valuation techniques and significant inputs. What they say about Level 3 changes during the year depends on the entity:\n\n| Entity | Changes in Level 3 during the year |\n|---|---|\n| Public business entity | A reconciliation of the opening and closing balances |\n| Other entities | Purchases, issues, and transfers into and out of Level 3 |\n\nKodiak is not a public business entity, so it discloses its purchases, issues, and transfers, not a full reconciliation. See [Fair Value: Audit Considerations](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations).",
       "followups": [
         "Why do Level 3 measurements carry the most risk?",
         "What would Kodiak disclose about valuation techniques?",
         "How did Grizzly's auditor review its Level 3 disclosures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00681.mcq-explain-choices": 1,
-    "MCQ-AUD-00681.mcq-concept": 1,
+    "MCQ-AUD-00681.mcq-concept": 2,
     "MCQ-AUD-00681.mcq-remember": 1
   }
 }

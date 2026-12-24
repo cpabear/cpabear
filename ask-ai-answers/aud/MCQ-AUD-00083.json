@@ -3,33 +3,33 @@
   "hash": "5537ed31342a",
   "answers": [
     {
-      "id": "MCQ-AUD-00083.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00083.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is high, but not absolute, assurance of no material misstatement. That is the definition of reasonable assurance, the level of assurance an audit opinion rests on.\n\n**High, but not absolute, assurance of no material misstatement.** This is the answer. An audit gives reasonable assurance that the financial statements as a whole are free from material misstatement, whether caused by error or fraud. The opinion gives Polar's lenders good reason to rely on the statements.\n\n**Absolute assurance that the statements are free of misstatement.** This overstates the audit twice. No audit gives absolute assurance, because of inherent limitations such as sampling, estimates, and concealed fraud. And an audit aims at material misstatements, not every misstatement, so the opinion does not certify that every number is exactly right.\n\n**Limited assurance that no material modifications are needed.** This is a review's level and a review's wording: the accountant is \"not aware of any material modifications that should be made.\" An audit gives more assurance than that and expresses it as an opinion.\n\n**Reasonable assurance about the effectiveness of internal control.** The level is right but the subject is wrong. An opinion on internal control comes from an integrated audit or an engagement to report on internal control, and the stem says Honeycomb was not engaged for one. Its opinion is on whether the financial statements are presented fairly.",
+      "text": "The answer is high, but not absolute, assurance of no material misstatement. That is reasonable assurance, what an audit opinion rests on.\n\n**High, but not absolute, assurance of no material misstatement.** This is the answer. It covers the statements as a whole, whether misstatement comes from error or fraud.\n\n**Absolute assurance that the statements are free of misstatement.** No audit is absolute, given sampling, estimates, and concealed fraud. It also targets only material misstatements.\n\n**Limited assurance that no material modifications are needed.** This is a review's level and wording. An audit gives more assurance, as an opinion.\n\n**Reasonable assurance about the effectiveness of internal control.** The level is right, but the subject is wrong. The firm was not engaged to report on internal control.",
       "followups": [
         "Why can't an audit give absolute assurance?",
         "What assurance does a compilation give?",
         "Who is responsible for Polar's internal control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00083.mcq-concept.v1",
+      "id": "MCQ-AUD-00083.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an audit opinion promises. The purpose of an audit is to enhance the degree of confidence that intended users, such as Polar's lenders, can place in the financial statements. The auditor does that by expressing an opinion on whether the statements are presented fairly, in all material respects, in accordance with the applicable financial reporting framework.\n\nThe opinion rests on reasonable assurance: a high, but not absolute, level of assurance that the financial statements as a whole are free from material misstatement, whether caused by error or fraud. Each part of that definition does work:\n\n- **High, but not absolute:** inherent limitations, such as sampling and concealed fraud, keep any audit short of certainty.\n- **As a whole:** the opinion covers the statements together, not each number separately.\n- **Material:** the audit aims at misstatements that would matter to users, not every error.\n- **Error or fraud:** both are within the audit's scope.\n\nThe other levels belong to other engagements. A review gives limited assurance, expressed as not being aware of any material modifications. Compilations and preparations give none. And an audit of the financial statements says nothing about the effectiveness of internal control unless the firm is engaged to report on it.\n\nSo the lender should hear: high, but not absolute, assurance of no material misstatement. See [What an Audit Is](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is).",
+      "text": "An audit's purpose is to raise users' confidence in the statements. The opinion says whether they are fairly presented, in all material respects, under the applicable framework.\n\nIt rests on **reasonable assurance**: high, but not absolute, assurance that the statements as a whole are free from material misstatement from error or fraud. Inherent limitations, such as sampling and concealed fraud, prevent certainty.\n\nA review gives limited assurance. Compilations and preparations give none. A financial statement audit gives no opinion on internal control unless the firm is engaged for one.\n\nSee [What an Audit Is](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is).",
       "followups": [
         "How does a review's conclusion differ from an opinion?",
         "When does a nonissuer get an opinion on internal control?",
         "What does \"presented fairly\" mean in the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00083.mcq-explain-choices": 1,
-    "MCQ-AUD-00083.mcq-concept": 1,
+    "MCQ-AUD-00083.mcq-explain-choices": 2,
+    "MCQ-AUD-00083.mcq-concept": 2,
     "MCQ-AUD-00083.mcq-remember": 1
   }
 }

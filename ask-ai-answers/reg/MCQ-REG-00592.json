@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00592.mcq-concept.v1",
+      "id": "MCQ-REG-00592.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the underpayment penalty is figured, and why withholding is treated differently from estimated payments.\n\n**The penalty works like interest, installment by installment.** It is figured separately for each of the four installments, at the federal short-term rate plus 3 percentage points, for as long as each one is short. A large payment late in the year does not cure an earlier shortfall; it only stops the penalty from running after the date it is paid.\n\n**Withholding is spread evenly.** Unless the taxpayer elects otherwise, all of the year's withholding is treated as paid evenly through the year, an equal part on each installment date. Tax withheld from a December paycheck counts as if part of it had been paid in April, part in June, and so on.\n\n| Step taken late in the year | Counts as paid | Cures April, June, and September? |\n|---|---|---|\n| Estimated payment in December | In December | No |\n| Estimated payment on January 15 | On January 15 | No (on time for the fourth installment only) |\n| Payment with the return | April 15 of the next year | No |\n| Extra withholding from final paychecks | Evenly on all four due dates | Yes |\n\nThat is why Gus, who has a job with withholding, can still fix a year of missed estimates in October. See [When the Penalty Applies](/reg/taxation-of-individuals/other-individual-taxes#when-the-penalty-applies).",
+      "text": "The underpayment penalty works like interest. It is figured separately on each of the four installments, for as long as each is short. A late payment only stops the penalty from running after its date. It does not cure an earlier shortfall.\n\nWithholding is different. Unless the taxpayer elects otherwise, the year's total is treated as paid evenly on the four installment dates. So tax withheld from a December paycheck counts partly as paid in April, June, and September.\n\nThat is why extra withholding from Gus's last paychecks can fix the missed installments, but an estimated payment made now cannot. See [When the Penalty Applies](/reg/taxation-of-individuals/other-individual-taxes#when-the-penalty-applies).",
       "followups": [
         "Is the underpayment penalty deductible?",
         "What if Gus's tax due were under $1,000?",
         "Which safe harbor should Gus aim for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00592.mcq-explain-choices": 1,
-    "MCQ-REG-00592.mcq-concept": 1,
+    "MCQ-REG-00592.mcq-concept": 2,
     "MCQ-REG-00592.mcq-remember": 1
   }
 }

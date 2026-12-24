@@ -3,33 +3,33 @@
   "hash": "8ce2d0fb25b8",
   "answers": [
     {
-      "id": "MCQ-FAR-00180.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00180.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Interest of $85 that the bank credited to Bear's account in December.\" Only book-side items need journal entries, and the interest is the one item here that the bank knew about and Bear did not.\n\n**Interest of $85 that the bank credited to Bear's account in December.** This is the answer. Bear first learned of the interest from the bank statement, so its ledger is missing it. Bear records it:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 85\nCr. Interest income[r] 85\n```\n\n**A $6,200 deposit recorded December 31 and credited by the bank January 2.** This is a deposit in transit. Bear's books already show it; the bank simply had not caught up by year-end. It is added to the balance per bank and clears on its own in January, with no entry.\n\n**A $3,400 check written December 29 that had not cleared the bank by year-end.** This is an outstanding check. Bear recorded it when it wrote it, so its books are right. It is subtracted from the balance per bank and clears when the payee cashes it.\n\n**A $500 check of another bank customer that the bank charged to Bear's account.** This is a bank error. Bear's books are right and the bank's balance is $500 too low, so the $500 is added back to the balance per bank. Bear asks the bank to reverse the charge; it makes no entry of its own.\n\nThe rule behind all four: adjust the books only for what the books do not yet show, such as interest, service charges, NSF checks, collections by the bank, and errors in Bear's own records.",
+      "text": "The answer is \"Interest of $85 that the bank credited to Bear's account in December.\" A journal entry is needed only when Bear's own books are missing something or are wrong.\n\n**Interest of $85 that the bank credited to Bear's account in December.** This is the answer. Bear has not recorded it, so it debits cash and credits interest income.\n\n**A $6,200 deposit recorded December 31 and credited by the bank January 2.** This deposit in transit is already in Bear's books. It adjusts the bank balance.\n\n**A $3,400 check written December 29 that had not cleared the bank by year-end.** Bear recorded this outstanding check when it wrote it, so no entry is needed.\n\n**A $500 check of another bank customer that the bank charged to Bear's account.** This is the bank's mistake. Bear adds it to the bank balance and asks for a correction.",
       "followups": [
         "How would an NSF check from a customer be recorded?",
         "What entry records a bank service charge?",
         "Where does the bank error go in the reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00180.mcq-concept.v1",
+      "id": "MCQ-FAR-00180.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which reconciling items in a bank reconciliation call for a journal entry.\n\nThe ledger and the bank statement disagree because each side knows about items the other has not yet recorded. A reconciliation brings both to the same true cash balance, and it sorts every item by who does not yet know about it:\n\n| Adjust the balance per bank for | Adjust the balance per books for |\n|---|---|\n| Deposits in transit (add) | Collections by the bank and interest earned (add) |\n| Outstanding checks (subtract) | Service charges and NSF checks (subtract) |\n| Bank errors | Errors in the company's books |\n\n**Only the book-side items need journal entries.** The ledger is the company's record, so it must pick up what it was missing. The bank-side items need no entry: deposits in transit and outstanding checks clear when the bank catches up, and the bank corrects its own errors.\n\nBear's four items:\n\n- **Interest of $85:** the bank knew, Bear did not. Book side, so Bear debits cash and credits interest income for $85.\n- **The $6,200 deposit:** Bear recorded it, the bank credited it January 2. Deposit in transit, bank side.\n- **The $3,400 check:** Bear recorded it, the bank had not paid it. Outstanding check, bank side.\n- **The $500 charge for another customer's check:** a bank error. Bank side; Bear asks the bank to fix it.\n\nSo the interest is the only item that requires an entry. See [Bank Reconciliations](/far/assets/cash-and-receivables#bank-reconciliations).",
+      "text": "**Only book-side items need journal entries.** The ledger must pick up what it was missing, such as interest, service charges, NSF checks, collections by the bank, and the company's own errors.\n\nBank-side items need no entry. Deposits in transit and outstanding checks clear when the bank catches up, and the bank corrects its own errors.\n\nOf Bear's four items, only the interest is a book-side item, so only it needs an entry. See [Bank Reconciliations](/far/assets/cash-and-receivables#bank-reconciliations).",
       "followups": [
         "Why doesn't a deposit in transit need an entry?",
         "What if Bear had made the $500 error itself?",
         "How does a note collected by the bank get recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00180.mcq-explain-choices": 1,
-    "MCQ-FAR-00180.mcq-concept": 1,
+    "MCQ-FAR-00180.mcq-explain-choices": 2,
+    "MCQ-FAR-00180.mcq-concept": 2,
     "MCQ-FAR-00180.mcq-remember": 1
   }
 }

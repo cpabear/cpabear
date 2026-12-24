@@ -100,9 +100,9 @@
       "hash": "3a8f1b5e7f04",
       "answers": [
         {
-          "id": "bar-risk-management.capacity-appetite-tolerance.card-plain.v1",
+          "id": "bar-risk-management.capacity-appetite-tolerance.card-plain.v2",
           "preset": "card-plain",
-          "text": "Take someone buying a house. The bank says they could just manage a $4,000 monthly payment before going under: that is **capacity**, the outer limit. They decide that they want a comfortable life and will not go near it, so they look at modest homes: that is **appetite**, a choice about how they want to live. Then they set a rule for one bill: heating should run $150 to $200 a month. That is **tolerance**, a range they can check each month.\n\nSo capacity is what you could survive, appetite is what you choose, and tolerance is how far one result may stray before you act.",
+          "text": "A home buyer could just manage a $4,000 payment before going under: that is **capacity**, the limit of survival. They choose a modest home to live comfortably: that is **appetite**, a choice. They want heating between $150 and $200 a month: that is **tolerance**, how far one result may stray before acting.",
           "followups": [
             "Can appetite ever be higher than capacity?",
             "Who sets each of the three?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "bar-risk-management.capacity-appetite-tolerance.card-plain": 1,
+        "bar-risk-management.capacity-appetite-tolerance.card-plain": 2,
         "bar-risk-management.capacity-appetite-tolerance.card-example": 1,
         "bar-risk-management.capacity-appetite-tolerance.card-matters": 1
       }
@@ -523,9 +523,9 @@
       "hash": "e0ecf830f08d",
       "answers": [
         {
-          "id": "bar-risk-management.portfolio-view-of-risk.card-plain.v1",
+          "id": "bar-risk-management.portfolio-view-of-risk.card-plain.v2",
           "preset": "card-plain",
-          "text": "A friend who pays a mortgage, a car loan, and a credit card each month may find every one of them manageable. Ask what happens if they lose their job, and all three become unmanageable at once. Looking at each bill alone never shows that.\n\nCompanies have the same blind spot, because each department watches its own risks. The question that matters is which of them would go wrong **together**, for the same reason. Several moderate risks with one shared cause behave like a single big one.\n\nIt can work the other way too: some risks offset each other, and then the whole is safer than its parts.",
+          "text": "A mortgage, car loan, and card bill may each be manageable, but a job loss hits all three at once. Departments that watch only their own risks miss this. Several moderate risks with a shared cause act like one big one. Others offset each other, making the whole safer.",
           "followups": [
             "How do I find risks that move together?",
             "Which ERM component includes the portfolio view?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "bar-risk-management.portfolio-view-of-risk.card-plain": 1,
+        "bar-risk-management.portfolio-view-of-risk.card-plain": 2,
         "bar-risk-management.portfolio-view-of-risk.card-example": 1,
         "bar-risk-management.portfolio-view-of-risk.card-matters": 1
       }
@@ -899,9 +899,9 @@
       "hash": "6ac5e45ce4f7",
       "answers": [
         {
-          "id": "bar-risk-management.esg-risk-categories.card-plain.v1",
+          "id": "bar-risk-management.esg-risk-categories.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask who or what is on the other side of the problem.\n\nIf it is the natural world, such as water, air, or the climate, it is **environmental**. If it is people, such as workers, customers, or neighbors, it is **social**. If it is how the company is run at the top, such as who sits on the board, how they are paid, or whether bribes are allowed, it is **governance**.\n\nData privacy is the one that surprises people. It feels like technology, but the harm falls on customers, so it is social. Executive pay involves people too, but the issue is who approves it and why, which is governance.",
+          "text": "Ask who is on the other side. Nature, such as water or climate, is **environmental**. People, such as workers or customers, is **social**. How the company is run, such as executive pay or bribery rules, is **governance**. So data privacy is social, and executive pay is governance.",
           "followups": [
             "Where does board independence belong?",
             "How might these risks affect the financial statements?",
@@ -936,7 +936,7 @@
         }
       ],
       "versions": {
-        "bar-risk-management.esg-risk-categories.card-plain": 1,
+        "bar-risk-management.esg-risk-categories.card-plain": 2,
         "bar-risk-management.esg-risk-categories.card-example": 1,
         "bar-risk-management.esg-risk-categories.card-matters": 1
       }
@@ -1040,9 +1040,9 @@
       "hash": "88b4f4a08587",
       "answers": [
         {
-          "id": "bar-risk-management.fixed-or-variable-borrowing.card-plain.v1",
+          "id": "bar-risk-management.fixed-or-variable-borrowing.card-plain.v2",
           "preset": "card-plain",
-          "text": "If you think rents are about to climb, you sign a long lease at today's price. A fixed-rate loan is that lease: whatever the market does, your cost stays put.\n\nWhat if you already have a loan whose rate floats? You could repay it and take a new one, but that brings fees and paperwork. A **swap** is a side deal with a bank instead. The bank sends you the floating rate, which covers your loan, and you send the bank a fixed rate. The loan stays where it is, and your cost behaves as if it were fixed.\n\nIf you expect rates to fall, you want to float.",
+          "text": "If you expect rates to rise, lock in a fixed rate, like a long lease before rents climb. If you already have a floating loan, you need not repay it to fix the cost. In a **swap**, a bank pays you the floating rate, covering your loan, and you pay the bank a fixed rate. Your cost behaves as fixed.",
           "followups": [
             "What if my forecast about rates is wrong?",
             "What does synthetic fixed-rate debt mean?",
@@ -1077,7 +1077,7 @@
         }
       ],
       "versions": {
-        "bar-risk-management.fixed-or-variable-borrowing.card-plain": 1,
+        "bar-risk-management.fixed-or-variable-borrowing.card-plain": 2,
         "bar-risk-management.fixed-or-variable-borrowing.card-example": 1,
         "bar-risk-management.fixed-or-variable-borrowing.card-matters": 1
       }
@@ -1228,9 +1228,9 @@
       "hash": "780b1a9a6758",
       "answers": [
         {
-          "id": "bar-risk-management.interest-rate-collar.card-plain.v1",
+          "id": "bar-risk-management.interest-rate-collar.card-plain.v2",
           "preset": "card-plain",
-          "text": "A borrower wants a ceiling on its rate, but the ceiling costs money. So it offers something in exchange: \"If rates fall below a certain point, you keep the savings, not me.\"\n\nNow it has a ceiling above and a floor below, and its rate can move only between the two, like a head in a collar. The money it gets for giving up the savings pays for the ceiling, sometimes all of it.\n\nIt is a fair trade for someone who fears high rates more than they hope for very low ones. But free up front does not mean free: the price is paid if rates drop.",
+          "text": "A borrower buys a cap so its rate cannot go above a ceiling. To pay for it, it sells a floor: if rates drop below that level, it gives up the savings. Its rate now moves only between the two. \"Free\" up front is paid for if rates fall.",
           "followups": [
             "When does a collar turn out worse than a cap?",
             "What makes a collar \"zero-cost\"?",
@@ -1265,7 +1265,7 @@
         }
       ],
       "versions": {
-        "bar-risk-management.interest-rate-collar.card-plain": 1,
+        "bar-risk-management.interest-rate-collar.card-plain": 2,
         "bar-risk-management.interest-rate-collar.card-example": 1,
         "bar-risk-management.interest-rate-collar.card-matters": 1
       }
@@ -1275,9 +1275,9 @@
       "hash": "071e339381e8",
       "answers": [
         {
-          "id": "bar-risk-management.currency-option-outcome.card-plain.v1",
+          "id": "bar-risk-management.currency-option-outcome.card-plain.v2",
           "preset": "card-plain",
-          "text": "An option is a right you may ignore. The company bought the right to sell its euros at $1.10. When the market offered $1.20, using that right would have been silly, so it threw the option away and took the better price.\n\nIt is out the $2,000 it paid for the right, and that is all. Had the euro crashed to $0.90, the same right would have been precious.\n\nA forward contract would have cost nothing up front, but it is a promise, not a right. The company would have had to sell at the agreed rate and watch the extra dollars go to the bank.",
+          "text": "An option is a right you may ignore. The company could sell at $1.10, but the market offered $1.20, so it let the option lapse. It gets $120,000 less the $2,000 premium. A forward contract costs nothing up front but must be honored, giving up the upside.",
           "followups": [
             "What if the euro had fallen to $1.00?",
             "When does the option beat a forward?",
@@ -1312,7 +1312,7 @@
         }
       ],
       "versions": {
-        "bar-risk-management.currency-option-outcome.card-plain": 1,
+        "bar-risk-management.currency-option-outcome.card-plain": 2,
         "bar-risk-management.currency-option-outcome.card-steps": 1,
         "bar-risk-management.currency-option-outcome.card-matters": 1
       }

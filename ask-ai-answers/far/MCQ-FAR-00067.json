@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00067.mcq-steps.v1",
+      "id": "MCQ-FAR-00067.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the revenue.** 100,000 francs × $1.10 = $110,000, at the rate on the sale date. It never changes.\n2. **Remeasure the receivable at year-end.** 100,000 francs × $1.14 = $114,000.\n3. **Find the Year 2 gain.** $114,000 - $110,000 = $4,000. The franc strengthened while Polar was owed francs, so it is a gain.\n4. **Set aside Year 3.** At collection, 100,000 francs × $1.12 = $112,000, a $2,000 loss in Year 3. The March 1 issue date does not pull it into Year 2.\n5. **Answer in the order asked.** Revenue first, then the gain: $110,000; $4,000.\n\nOn the exam, a foreign-currency sale gives two separate numbers: revenue at the sale-date rate and the gain or loss on the receivable. A choice that changes the revenue is wrong.",
+      "text": "1. **Measure revenue.** 100,000 francs × $1.10 = $110,000.\n2. **Remeasure the receivable at year-end.** 100,000 francs × $1.14 = $114,000.\n3. **Find the gain.** $114,000 - $110,000 = $4,000.\n4. **Answer in the order asked:** **$110,000; $4,000**.\n\nThe February rate belongs to Year 3, despite the March issue date.",
       "followups": [
         "What if the year-end rate had been $1.08?",
         "How would a purchase in francs differ?",
         "What does Polar report for this sale in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00067.mcq-explain-choices": 1,
     "MCQ-FAR-00067.mcq-concept": 1,
-    "MCQ-FAR-00067.mcq-steps": 1
+    "MCQ-FAR-00067.mcq-steps": 2
   }
 }

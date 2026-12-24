@@ -3,33 +3,33 @@
   "hash": "0bb8b9b0e16b",
   "answers": [
     {
-      "id": "MCQ-TCP-00014.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00014.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is selling ISO stock acquired by an exercise in 2024. An adjustment turns negative when an earlier timing difference reverses, and the later sale of ISO shares is the classic reversal.\n\n**Taking the standard deduction instead of itemizing.** This is a positive adjustment. The standard deduction is not allowed for AMT, so it is added back to regular taxable income.\n\n**Receiving interest on private activity bonds issued in 2020.** This is a tax preference item, and preference items are always added. The interest is exempt from regular tax but not from the AMT.\n\n**Exercising ISOs and holding the shares at year end.** This is a positive adjustment. The bargain element is added to AMTI in the year of exercise, even though the regular tax ignores it until the shares are sold.\n\n**Selling ISO stock acquired by an exercise in 2024.** This is the answer. When the bargain element was added to AMTI in 2024, it became part of the shares' AMT basis, while the regular basis stayed at the exercise price. So on a later sale the AMT gain is smaller than the regular gain, and the difference is subtracted.\n\nA quick example: an employee of Bear Co. exercises ISOs on 100 shares at $10 when the stock is worth $40, and sells them in a later year for $50. The regular gain is ($50 - $10) × 100 = $4,000. The AMT basis is $4,000, so the AMT gain is $5,000 - $4,000 = $1,000, and the difference, $3,000, is a negative adjustment. Depreciation reverses the same way in an asset's later years.",
+      "text": "The answer is selling ISO stock acquired by an exercise in 2024. A negative adjustment arises when an earlier timing difference reverses.\n\n**Taking the standard deduction instead of itemizing.** This is a positive adjustment: AMT does not allow the standard deduction, so it is added back.\n\n**Receiving interest on private activity bonds issued in 2020.** This is a preference item, and preference items are always added.\n\n**Exercising ISOs and holding the shares at year end.** This is a positive adjustment. The bargain element is added in the year of exercise.\n\n**Selling ISO stock acquired by an exercise in 2024.** This is the answer. The 2024 add-back raised the shares' AMT basis above their regular basis. The AMT gain on sale is therefore smaller, and the difference is subtracted.",
       "followups": [
         "What if the ISO shares were sold in the year of exercise?",
         "How does the depreciation adjustment turn negative?",
         "Does the negative adjustment free up minimum tax credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00014.mcq-concept.v1",
+      "id": "MCQ-TCP-00014.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which AMT items always add and which can turn negative.\n\nThe idea: most AMT items add to regular taxable income. Some are permanent differences, where the regular tax allows a deduction or exclusion that the AMT never allows. Others are timing differences, where the AMT counts an amount in a different year than the regular tax does. Only a timing difference can produce a negative adjustment, in the year it reverses.\n\n| Item | Kind | Direction |\n|---|---|---|\n| Standard deduction | Adjustment, never allowed for AMT | Always added back |\n| Private activity bond interest | Preference item | Always added |\n| ISO exercise, shares held at year end | Timing adjustment, starting | Added |\n| Later sale of those ISO shares | Timing adjustment, reversing | Subtracted |\n\nThe reversal works through basis. The bargain element added to AMTI at exercise becomes part of the shares' AMT basis, while their regular basis stays at the exercise price. When the shares are sold in a later year, the AMT gain is smaller than the regular gain by the amount added at exercise, so that amount is subtracted. That is why selling ISO stock acquired by a 2024 exercise is the negative adjustment. See [Common Adjustments and Preferences](/tcp/individual-compliance-and-tax-planning/#common-adjustments-and-preferences).",
+      "text": "Most AMT items add to regular taxable income. Some are permanent: the AMT never allows the deduction or exclusion. Others are timing differences, where the AMT counts income in a different year. Only a timing difference can turn negative, in the year it reverses.\n\nAn ISO exercise shows this. The bargain element is added in the exercise year and also raises the shares' AMT basis. At a later sale, the AMT gain is smaller than the regular gain, and the difference is subtracted.\n\nSee [Common Adjustments and Preferences](/tcp/individual-compliance-and-tax-planning/#common-adjustments-and-preferences).",
       "followups": [
         "What is the AMT basis of ISO shares?",
         "Can a preference item ever be subtracted?",
         "Is the state and local tax add-back ever reversed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00014.mcq-explain-choices": 1,
-    "MCQ-TCP-00014.mcq-concept": 1,
+    "MCQ-TCP-00014.mcq-explain-choices": 2,
+    "MCQ-TCP-00014.mcq-concept": 2,
     "MCQ-TCP-00014.mcq-remember": 1
   }
 }

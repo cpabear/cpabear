@@ -100,9 +100,9 @@
       "hash": "cc2718dc999a",
       "answers": [
         {
-          "id": "isc-the-system-description.description-criteria-list.card-plain.v1",
+          "id": "isc-the-system-description.description-criteria-list.card-plain.v2",
           "preset": "card-plain",
-          "text": "These nine items are the questions a careful customer would ask before handing over its data. What do you do for me, and what do you promise (1 and 2)? What is your system made of, and has anything gone wrong with it (3 and 4)? What protects it, and what do I have to do myself (5 and 6)? Who else is involved (7)? Is there anything you say does not apply (8)? And did anything big change during the year (9)?\n\nThe last one needs a stretch of time to make sense, so a Type 1 report, which looks at a single date, has no use for it.",
+          "text": "These are a careful customer's questions. What do you do and promise (1, 2)? What makes up the system, and what went wrong (3, 4)? What protects it, and what must I do (5, 6)? Who else is involved (7)? What doesn't apply (8)? What changed during the period (9, Type 2 only)?",
           "followups": [
             "Which of the nine have no counterpart in SOC 1?",
             "Must the description follow the order of the criteria?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "isc-the-system-description.description-criteria-list.card-plain": 1,
+        "isc-the-system-description.description-criteria-list.card-plain": 2,
         "isc-the-system-description.description-criteria-list.card-example": 1,
         "isc-the-system-description.description-criteria-list.card-matters": 1
       }
@@ -147,9 +147,9 @@
       "hash": "f9d7e1bb3469",
       "answers": [
         {
-          "id": "isc-the-system-description.source-of-description-criteria.card-plain.v1",
+          "id": "isc-the-system-description.source-of-description-criteria.card-plain.v2",
           "preset": "card-plain",
-          "text": "To grade any document, you need a grading sheet. For SOC 2, the AICPA wrote one sheet with nine items, and every company is graded on it.\n\nFor SOC 1, the company writes its own sheet, because each service touches its customers' books in its own way. That could be abused, so the attestation standards set a minimum: the sheet has to include the elements listed in AT-C section 320, such as the classes of transactions processed and any subservice organizations. Management may add to the list but may not drop an element that applies. It prints its criteria in its assertion, where readers can see them.",
+          "text": "SOC 2 grades every company on one published sheet of nine criteria. In SOC 1, management writes its own, because each service affects customers' books differently. The attestation standards (AT-C section 320) set a minimum, so management may add items but not drop ones that apply.",
           "followups": [
             "What elements must SOC 1 criteria include?",
             "What makes criteria suitable?",
@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-the-system-description.source-of-description-criteria.card-matters.v1",
+          "id": "isc-the-system-description.source-of-description-criteria.card-matters.v2",
           "preset": "card-matters",
-          "text": "The source of the criteria tells the service auditor where to be suspicious. In SOC 1, management could leave an awkward subject off its own list, say, the outside company that runs its servers, and then truthfully claim to meet every criterion it chose. User auditors would plan their audits without knowing about that company.\n\nSo the auditor checks the list itself against the required minimum before it checks the description. In SOC 2 that step is already settled, because the criteria are published and the same for everyone. Mix the two up, and either a short list slips through or time is spent questioning a list nobody can change.",
+          "text": "In SOC 1, management could leave an awkward subject, like an outside server host, off its own list and still claim to meet every criterion on the list. So the auditor first checks the list against the required minimum. In SOC 2, the criteria are published and the same for all.",
           "followups": [
             "What opinion wording does each report use?",
             "Why must criteria be available to users?",
@@ -184,9 +184,9 @@
         }
       ],
       "versions": {
-        "isc-the-system-description.source-of-description-criteria.card-plain": 1,
+        "isc-the-system-description.source-of-description-criteria.card-plain": 2,
         "isc-the-system-description.source-of-description-criteria.card-example": 1,
-        "isc-the-system-description.source-of-description-criteria.card-matters": 1
+        "isc-the-system-description.source-of-description-criteria.card-matters": 2
       }
     },
     {
@@ -194,9 +194,9 @@
       "hash": "ae88262f9255",
       "answers": [
         {
-          "id": "isc-the-system-description.criteria-without-soc-1-counterpart.card-plain.v1",
+          "id": "isc-the-system-description.criteria-without-soc-1-counterpart.card-plain.v2",
           "preset": "card-plain",
-          "text": "The two reports answer different worries. A SOC 1 reader wants to know, \"Can I trust the numbers this company feeds into my books?\" A SOC 2 reader wants to know, \"Will this company keep its promises about my data and its service?\"\n\nOnly the second reader needs a list of the promises (DC2), an account of the times they were broken or put at risk (DC4), and an explanation of any standard criterion that does not apply (DC8). In SOC 1 there is no standard set to explain away. Management states its own goals, called control objectives, and the auditor asks whether those goals are sensible.",
+          "text": "A SOC 1 reader asks, \"Can I trust the numbers?\" A SOC 2 reader asks, \"Will you keep your promises about my data and service?\" Only the SOC 2 reader needs the promises (DC2), incidents (DC4), and reasons any criterion does not apply (DC8).",
           "followups": [
             "What is a control objective?",
             "What does AT-C section 320 require instead?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "isc-the-system-description.criteria-without-soc-1-counterpart.card-plain": 1,
+        "isc-the-system-description.criteria-without-soc-1-counterpart.card-plain": 2,
         "isc-the-system-description.criteria-without-soc-1-counterpart.card-example": 1,
         "isc-the-system-description.criteria-without-soc-1-counterpart.card-matters": 1
       }
@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-the-system-description.cloud-control-placement.card-example.v1",
+          "id": "isc-the-system-description.cloud-control-placement.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries runs its claims application on carved-out IaaS servers. It sorts four controls:\n\n| Control | Whose | Goes under |\n|---|---|---|\n| Guards at the data center | Provider | DC7, a CSOC |\n| Security of the virtualization layer | Provider | DC7, a CSOC |\n| Rules on Panda's virtual firewall | Panda | DC5 |\n| Who can administer Panda's cloud account | Panda | DC5 |\n\nPanda sets the last two through the provider's website, which tempts people to call them the provider's. But Panda chooses the settings, so the service auditor tests them at Panda. If Panda later moves its database to a PaaS service, patching that database becomes the provider's job.",
+          "text": "| Control | Whose | Goes under |\n|---|---|---|\n| Guards at the data center | Provider | DC7, a CSOC |\n| Virtualization layer security | Provider | DC7, a CSOC |\n| Panda's virtual firewall rules | Panda | DC5 |\n| Who administers Panda's cloud account | Panda | DC5 |\n\nPanda sets the last two on the provider's website, but Panda chooses the settings, so they are its own.",
           "followups": [
             "Would moving to PaaS need a DC9 disclosure?",
             "How would the auditor test the firewall rules?",
@@ -1078,7 +1078,7 @@
       ],
       "versions": {
         "isc-the-system-description.cloud-control-placement.card-plain": 1,
-        "isc-the-system-description.cloud-control-placement.card-example": 1,
+        "isc-the-system-description.cloud-control-placement.card-example": 2,
         "isc-the-system-description.cloud-control-placement.card-matters": 1
       }
     },
@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-the-system-description.significant-change-disclosure.card-example.v1",
+          "id": "isc-the-system-description.significant-change-disclosure.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s Type 2 period is the calendar year. On May 15 it moved its customer database from its own servers to a cloud provider. The draft describes only the cloud setup.\n\nKodiak adds: \"On May 15, the customer database was moved to a cloud provider. Before that date, it ran on servers in Kodiak's own office, where Kodiak's staff controlled physical access. Since then, the provider controls physical access to the servers.\"\n\nIt leaves out the new chairs in the support center and a small update to the help page. Those changed nothing that customers rely on. For a Type 1 report as of December 31, the May move would not be disclosed as a change at all.",
+          "text": "In its calendar-year Type 2 report, Kodiak Co. writes: \"On May 15, the customer database moved to a cloud provider. Before then, it ran on servers in Kodiak's office, under Kodiak's physical access controls. Since then, the provider controls physical access.\" Minor changes are left out.",
           "followups": [
             "Does the new provider need its own disclosure?",
             "How would the auditor test controls before May 15?",
@@ -1172,7 +1172,7 @@
       ],
       "versions": {
         "isc-the-system-description.significant-change-disclosure.card-plain": 1,
-        "isc-the-system-description.significant-change-disclosure.card-example": 1,
+        "isc-the-system-description.significant-change-disclosure.card-example": 2,
         "isc-the-system-description.significant-change-disclosure.card-matters": 1
       }
     },
@@ -1205,9 +1205,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-the-system-description.not-relevant-vs-not-met.card-matters.v1",
+          "id": "isc-the-system-description.not-relevant-vs-not-met.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two labels send opposite messages. \"Not relevant\" says that there is no risk here. \"Not met\" says that there is a risk and nothing is dealing with it. Swap them, and a customer whose confidential files sit on a provider's servers for years after the contract ended is told that disposal does not concern it.\n\nThe company suffers as well. A mislabeled criterion is a misstatement in the description on top of the control gap, and if management will not correct it, an applicable criterion has been left out. That can end in a disclaimer of opinion or the auditor's withdrawal, which is far worse than one honest exception.",
+          "text": "\"Not relevant\" says there is no risk here. \"Not met\" says there is a risk that controls don't address. For example, calling an unmet disposal criterion \"not relevant\" tells customers that disposal of their files doesn't matter. It also misstates the description, and uncorrected, can lead to a disclaimer or withdrawal.",
           "followups": [
             "What question tests whether a criterion is relevant?",
             "Can an outsourced activity's criterion be not relevant?",
@@ -1220,7 +1220,7 @@
       "versions": {
         "isc-the-system-description.not-relevant-vs-not-met.card-plain": 1,
         "isc-the-system-description.not-relevant-vs-not-met.card-example": 1,
-        "isc-the-system-description.not-relevant-vs-not-met.card-matters": 1
+        "isc-the-system-description.not-relevant-vs-not-met.card-matters": 2
       }
     },
     {
@@ -1287,9 +1287,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-the-system-description.boundary-question.card-example.v1",
+          "id": "isc-the-system-description.boundary-question.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. offers online tax filing. Its team sorts four items by asking whether each is needed to provide the service or meet its commitments:\n\n- **The scanner that checks servers for weaknesses:** inside. Security controls depend on it.\n- **The tool that alerts staff when the site goes down:** inside. Koala promised availability.\n- **The payroll system for Koala's own employees:** outside. Customers' filings never depend on it.\n- **The team that imports new customers' old returns with separate tools:** can be outside, but the description must say so.\n\nThe first two are easy to leave out because customers never see them. They still count, since the promises cannot be kept without them.",
+          "text": "Koala Co. offers online tax filing. A server weakness scanner and a site-down alert tool are **inside**, since security and promised availability depend on them. Koala's own payroll system is **outside**. A team importing old returns with separate tools can be outside, if the description says so.",
           "followups": [
             "Would Koala's payroll provider be a subservice organization?",
             "What if the import team used the main application?",
@@ -1313,7 +1313,7 @@
       ],
       "versions": {
         "isc-the-system-description.boundary-question.card-plain": 1,
-        "isc-the-system-description.boundary-question.card-example": 1,
+        "isc-the-system-description.boundary-question.card-example": 2,
         "isc-the-system-description.boundary-question.card-matters": 1
       }
     },

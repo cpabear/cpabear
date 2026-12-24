@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00043",
+  "hash": "372c5d520a38",
+  "answers": [
+    {
+      "id": "TBS-BAR-00043.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A government's General Fund records its legal budget and its purchase commitments in budgetary accounts, alongside the actual transactions.\n\n- **Budget.** Estimated revenues and other sources are debited, and appropriations and other uses are credited. Budgetary Fund Balance takes the difference. Amendments record only the net changes.\n- **Encumbrances.** A purchase order is encumbered at estimated cost. When goods arrive, reverse that estimate and record the expenditure at actual cost.\n- **Year end.** Close the budgetary accounts by reversing the final budget. Open orders are shown within the fund balance classification of the resources that will pay them.\n\nRidgeline controls the budget by department, but these entries use control accounts for the fund as a whole. See [Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#encumbrances).",
+      "followups": [
+        "What happens when appropriations lapse at year end?",
+        "How do restricted, committed, and assigned fund balance differ?",
+        "Why is an encumbrance not an expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00043.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Budget (entry 1).** From the Adopted Budget, debit Estimated Revenues $11,600,000 and Estimated Other Financing Sources $250,000. Credit Appropriations $11,450,000 and Estimated Other Financing Uses $600,000. Debit Budgetary Fund Balance $200,000 for the planned deficit.\n2. **Amendment (entry 2).** The Council Minutes raise revenues $120,000 and appropriations $300,000. Debit Estimated Revenues and Budgetary Fund Balance (the $180,000 gap), and credit Appropriations. The departmental transfer and the calendar change no control account.\n3. **Salt order (entry 3).** Encumber the estimate, 2,000 × $85 = $170,000. Debit Encumbrances and credit Budgetary Fund Balance (Reserve for Encumbrances).\n4. **Salt received (entries 4 and 5).** Reverse the encumbrance at the estimate, 1,400 × $85 = $119,000. Then debit Expenditures and credit Vouchers Payable at the invoice, $121,800.\n5. **Cancellation (entry 6).** Reverse what is still encumbered for the unshipped 600 tons: $170,000 - $119,000 = $51,000.\n6. **Open orders (entry 7).** Only the $36,000 furniture order needs to move, from Fund Balance (Unassigned) to Fund Balance (Assigned). The radios are paid from the state grant, which is already restricted.\n7. **Closing (entry 8).** Reverse the final budget. Appropriations are $11,450,000 + $300,000 = $11,750,000, and estimated revenues are $11,600,000 + $120,000 = $11,720,000. Debit Appropriations and Estimated Other Financing Uses. Credit Estimated Revenues, Estimated Other Financing Sources $250,000, and Budgetary Fund Balance $380,000, its accumulated debit.",
+      "followups": [
+        "Why is the expenditure recorded at the invoice amount?",
+        "Why does the departmental transfer need no entry here?",
+        "Where is the unspent state grant reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00043.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Adopted Budget.** Use every section for entry 1, keeping estimated revenues, other financing sources, appropriations and other financing uses apart. The same figures, updated for the amendment, drive the closing entry (entry 8).\n\n**Council Minutes.** For entry 2, decide whether each of the four items changes a total in the General Fund's control accounts. Note which fund's estimates and appropriations each one names, and that the grant is limited to equipment.\n\n**Purchase Order Log.** Order 2-187 drives entries 3 to 6: note the tons, the estimated and invoiced prices, and the payment status. For entry 7, look at what will pay for each open order, using the note under the table about the grant. Order 2-114 is not tied to any requested entry.",
+      "followups": [
+        "How is a budget amendment recorded?",
+        "What does legal level of budgetary control mean?",
+        "How does a purchase order affect the available appropriation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00043.tbs-concept": 1,
+    "TBS-BAR-00043.tbs-steps": 1,
+    "TBS-BAR-00043.tbs-exhibits": 1
+  }
+}

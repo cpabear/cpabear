@@ -3,33 +3,33 @@
   "hash": "686c62630989",
   "answers": [
     {
-      "id": "MCQ-AUD-00695.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00695.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is vouching recorded December sales to orders and shipping documents. Fictitious sales violate occurrence, and occurrence is tested by starting with the recorded entries and working back to source documents. A December sale with no customer order or shipping document behind it is a red flag.\n\n**Tracing December bills of lading to the sales journal.** This runs the wrong way for this risk. Starting from shipping documents tests completeness, whether every shipment was recorded. A fictitious sale has no bill of lading, so a sample drawn from the shipping file can never select it.\n\n**Recalculating the aging and testing invoice ages.** The aging test bears on the allowance for credit losses. It treats every recorded balance as real and checks only how old it is, and a fictitious December sale would sit neatly in the newest category.\n\n**Reviewing the subsidiary-to-general ledger reconciliation.** A fictitious sale posted to both the customer's account and the general ledger leaves them in agreement, so the reconciliation would not reveal it.\n\n**Vouching recorded December sales to orders and shipping documents.** This is the answer. The sample starts in the sales journal, where the fictitious sales are, and looks for the evidence that each one happened.\n\nConfirming the related receivables with customers, and comparing December sales with other months, would also help respond to this risk.",
+      "text": "The answer is vouching recorded December sales. Fictitious sales violate occurrence, which is tested from recorded entries back to source documents.\n\n**Tracing December bills of lading to the sales journal.** This tests completeness. A fictitious sale has no bill of lading, so it cannot be selected.\n\n**Recalculating the aging and testing invoice ages.** This bears on the allowance. A fictitious sale would sit neatly in the newest category.\n\n**Reviewing the subsidiary-to-general ledger reconciliation.** A fictitious sale posted to both leaves them in agreement.\n\n**Vouching recorded December sales to orders and shipping documents.** This is the answer. The sample starts where the fictitious sales are and looks for proof that each happened.",
       "followups": [
         "How would a confirmation help expose fictitious sales?",
         "Which analytical procedures point to inflated December sales?",
         "What would January returns suggest here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00695.mcq-concept.v1",
+      "id": "MCQ-AUD-00695.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question connects the presumed fraud risk in revenue recognition with the direction of testing. Under AU-C 240 and AS 2401, the auditor presumes risks of fraud in revenue recognition and identifies which types of revenue, transactions, or assertions give rise to them. Here the risk is specific: sales staff with bonuses tied to annual sales may have recorded fictitious December sales. The response must aim at the assertion that a fictitious sale violates, occurrence.\n\nThe direction of a test decides the assertion:\n\n| Procedure | Starts from | Tests | Can it find a fictitious sale? |\n|---|---|---|---|\n| Vouching | Recorded sales in the journal | Occurrence | Yes: it is in the sample, with nothing behind it |\n| Tracing | Bills of lading in the shipping file | Completeness | No: a fictitious sale has no bill of lading |\n\nA sample can only find what its starting pile contains. Fictitious sales exist only in the records, so the sample has to start there.\n\nOther responses the chapter describes fit too: confirming receivables and contract terms with customers, testing cutoff, examining credit memos and returns recorded after year-end, and analytical procedures such as revenue by month and gross margin. A December spike followed by heavy January returns is the pattern to look for.\n\nFor Bear Co., vouching recorded December sales to customer orders and shipping documents responds most directly. See [Testing in Both Directions](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#testing-in-both-directions).",
+      "text": "Auditors presume a fraud risk in revenue recognition under AU-C 240 and AS 2401. Here, bonus-driven sales staff may have recorded fictitious sales, which violate occurrence.\n\nThe direction of a test decides the assertion:\n\n| Procedure | Starts from | Tests | Can it find a fictitious sale? |\n|---|---|---|---|\n| Vouching | Recorded sales in the journal | Occurrence | Yes: it is in the sample, with nothing behind it |\n| Tracing | Bills of lading in the shipping file | Completeness | No: a fictitious sale has no bill of lading |\n\nA sample can only find what its starting pile contains, and fictitious sales exist only in the records. Confirmations, cutoff tests, post-year-end credit memos and returns, and monthly analytics also help. See [Testing in Both Directions](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#testing-in-both-directions).",
       "followups": [
         "When can the revenue fraud presumption be overcome?",
         "How does cutoff testing respond to the same risk?",
         "Why do bonus plans raise the risk of fictitious sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00695.mcq-explain-choices": 1,
-    "MCQ-AUD-00695.mcq-concept": 1,
+    "MCQ-AUD-00695.mcq-explain-choices": 2,
+    "MCQ-AUD-00695.mcq-concept": 2,
     "MCQ-AUD-00695.mcq-remember": 1
   }
 }

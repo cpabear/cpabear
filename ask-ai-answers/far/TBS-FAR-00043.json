@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00043",
+  "hash": "03342fa9ea83",
+  "answers": [
+    {
+      "id": "TBS-FAR-00043.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A loss contingency is accrued, disclosed, or left out according to how likely the loss is and whether it can be estimated.\n\n- **Probable and estimable.** Accrue the best estimate in the range. If no amount is better, accrue the minimum.\n- **Reasonably possible.** Disclose it, with an estimate or a statement that none can be made. Do not accrue.\n- **Gain contingency.** Recognize nothing until it is realized.\n- **Guarantee.** Record a liability for standing ready to pay, even if default is remote.\n- **Commitments and general risks.** Disclose unperformed contracts. Accrue nothing for possible future storms.\n\nEach passage in Corvane's draft note turns on one of these rules. See [Decision Framework for Loss Contingencies](/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies).",
+      "followups": [
+        "When is an unasserted claim accrued?",
+        "Why is a gain contingency treated differently from a loss?",
+        "What must a guarantor disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00043.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Bayline (first passage).** The Letter from Counsel calls the loss probable and names $450,000 as most likely. So accrue $450,000 and disclose the reasonably possible excess: $700,000 - $450,000 = $250,000.\n2. **Boat owner (second passage).** The loss is only reasonably possible. Replace the passage with the one that accrues nothing and discloses the range of $200,000 to $600,000.\n3. **Float switch (third passage).** The Board Minutes show claims are probable once owners notice, and the Company would likely be liable. Accrue the cost for the 600 affected pumps: 600 × $150 = $90,000.\n4. **Hallam (fourth passage).** A favorable outcome, even if probable, is not yet realized. Use the passage saying no receivable or gain is recorded until the claim is realized.\n5. **Guarantee fee (fifth passage).** The arm's-length $36,000 fee is the guarantee's fair value, so it starts as a liability. It runs off evenly over 36 months. Three have passed, leaving $36,000 - $3,000 = $33,000.\n6. **Maximum payments (sixth passage).** Keep the original text. The maximum is the full $1,200,000 principal, not reduced by the equipment, even though default is remote.\n7. **Testing facility (seventh passage).** Keep the original text. The unperformed contract is only disclosed, and the deposit is already recorded: $2,400,000 - $400,000 = $2,000,000 remains.\n8. **Hurricane reserve (eighth passage).** Delete the text. No damage condition existed at year-end, so nothing is accrued, whatever the board directs.",
+      "followups": [
+        "Why isn't the midpoint of Bayline's range accrued?",
+        "How does the guarantee liability change over time?",
+        "Can the board set funds aside for hurricanes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00043.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Letter from Counsel.** Use it for the Bayline, boat owner, and Hallam passages. For each suit, note the likelihood counsel gives, any range, and any most likely amount. Also note who is suing whom. The amounts claimed in the lawsuits are not necessarily what to record.\n\n**Board Minutes.** The float switch item is for the replacement passage: note how many pumps are affected and the cost per pump. The testing facility item gives the contract price and deposit. Compare the hurricane item with the last passage. Ask whether a condition existed at year-end.\n\n**Guarantee Agreement Summary.** It covers the two guarantee passages. Use the fee, the dates, the principal, and the straight-line policy. Decide how default risk and the collateral affect what is recorded and disclosed.",
+      "followups": [
+        "What likelihood level requires an accrual?",
+        "Are commitments recorded or only disclosed?",
+        "How does recourse affect a guarantee disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00043.tbs-concept": 1,
+    "TBS-FAR-00043.tbs-steps": 1,
+    "TBS-FAR-00043.tbs-exhibits": 1
+  }
+}

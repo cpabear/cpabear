@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00458.mcq-concept.v1",
+      "id": "MCQ-TCP-00458.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a complex trust deducts a charitable contribution.\n\nA trust deducts a charitable gift, with no percentage limit, when two conditions hold: its instrument authorizes the gift, and the gift is paid out of the trust's gross income. A simple trust cannot make charitable contributions at all; a gift makes a trust complex for the year.\n\nThe wrinkle is tax-exempt income. The part of a gift paid from tax-exempt income is not deductible, since that income was never taxed. When the instrument does not say which income a gift comes from, the gift is treated as paid proportionately from each class of the trust's income.\n\n| Class | Income | Share | Part of the gift | Deductible? |\n|---|---:|---:|---:|---|\n| Taxable interest | $90,000 | 75% | $18,000 | Yes |\n| Tax-exempt interest | 30,000 | 25% | 6,000 | No |\n| Total | $120,000 | 100% | $24,000 | |\n\nTwo more rules matter for later computations. The charitable deduction is taken in figuring taxable income before the distribution deduction, so it reduces DNI. And a charity is not treated as a beneficiary, so the gift carries out no DNI and takes no part in the tier rules.\n\nThe deduction is $18,000. See [Charitable Contributions From Gross Income](/tcp/entity-tax-compliance/trusts#charitable-contributions-from-gross-income).",
+      "text": "A complex trust deducts a charitable gift with no percentage limit, if its instrument authorizes the gift and it is paid from gross income.\n\nThe part paid from tax-exempt income is not deductible, because that income was never taxed. If the instrument does not say which income pays the gift, each class of income pays its proportionate share.\n\nHere taxable interest is $90,000 of $120,000, or 75% of income. So 75% of the $24,000 gift, $18,000, is deductible. See [Charitable Contributions From Gross Income](/tcp/entity-tax-compliance/trusts#charitable-contributions-from-gross-income).",
       "followups": [
         "Can the trustee count next year's gift for this year?",
         "How does a charitable gift fit into the tier rules?",
         "What if the instrument did not authorize gifts to charity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00458.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00458.mcq-explain-choices": 1,
-    "MCQ-TCP-00458.mcq-concept": 1,
+    "MCQ-TCP-00458.mcq-concept": 2,
     "MCQ-TCP-00458.mcq-steps": 1
   }
 }

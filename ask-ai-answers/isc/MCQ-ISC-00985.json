@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00985.mcq-concept.v1",
+      "id": "MCQ-ISC-00985.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how to read an improvement from a before-and-after flowchart. Each flowchart symbol has one meaning, so a change in symbols tells you what changed in the process. A manual input, drawn as a shape with a sloped top, is data keyed in by a person, and every manual input is a point where data can be keyed wrong. Keying data that already exists electronically is a common root cause of cost and errors, and capturing the data once is the usual fix.\n\nPolar Inc.'s documented flowchart shows the AP clerk keying each vendor invoice into the ERP, then matching it by hand. The improved flowchart changes three things:\n\n- The manual input symbol is gone, because the ERP's invoice-capture module reads each e-invoice or PDF.\n- The match has moved from the clerk's lane to the ERP lane and covers every invoice, leaving the clerk only the exceptions.\n- The check has become an ACH file that a second person approves in the bank portal.\n\nWhat stays is just as telling: the invoice is still a document, the system still makes decisions (whether the invoice matches, and whether it is over $10,000), and the vendor master still sits in Purchasing, now enforced by ERP roles.\n\nSee [The Improved Process](/isc/data-management/reconciling-and-improving-processes#the-improved-process).",
+      "text": "Each flowchart symbol has one meaning, so a changed symbol shows what changed in the process. A **manual input** (a shape with a sloped top) is data keyed by a person, and each one can be keyed wrong. Capturing data once is the usual fix.\n\nThe improved flowchart has no manual input because the ERP's invoice-capture module reads each e-invoice or PDF. The ERP also now matches every invoice, leaving the clerk only exceptions, and payment is an ACH file approved by a second person. The invoice remains a document, decisions remain, and the vendor master stays in Purchasing.\n\nSee [The Improved Process](/isc/data-management/reconciling-and-improving-processes#the-improved-process).",
       "followups": [
         "What other differences did the walkthrough find?",
         "Why does the improved process cost less than today's?",
         "What controls does the automated match need?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00985.mcq-explain-choices": 1,
-    "MCQ-ISC-00985.mcq-concept": 1
+    "MCQ-ISC-00985.mcq-concept": 2
   }
 }

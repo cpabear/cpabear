@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00044",
+  "hash": "43dbcec91a88",
+  "answers": [
+    {
+      "id": "TBS-BAR-00044.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The reconciliation converts the governmental funds' change in fund balances, a current-resources measure, into governmental activities' change in net position, a full accrual measure.\n\n- **Capital assets.** Remove capital outlay and subtract depreciation. A sale counts only its gain or loss, and donated assets are added.\n- **Debt.** Remove borrowing, add back principal repaid, and adjust interest for accruals and premium amortization.\n- **Timing.** Recognize revenue when earned and expenses, such as leave and pensions, when incurred.\n- **Nonitems.** Anything treated alike on both bases, or netted within the total, needs no adjustment.\n\nFor Maple Hollow, enter the effect of each difference on the change in net position, with its sign. See [Reconciling the Change in Fund Balances to the Change in Net Position](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#reconciling-the-change-in-fund-balances-to-the-change-in-net-position).",
+      "followups": [
+        "What makes an item a reconciling item?",
+        "How do the two measurement focuses differ?",
+        "How are internal service funds handled in the conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00044.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Equipment sale (B7).** The Capital Asset and Debt Notes give a book value of $410,000 - $290,000 = $120,000. Replacing the $85,000 proceeds with a $35,000 loss gives -120,000.\n2. **Donated land (B8).** The funds recorded nothing. Add the acquisition value, 650,000, not the developer's cost.\n3. **Bonds (B9, B10).** Borrowing is not revenue, so remove the face and premium: -6,240,000. Amortizing the $240,000 premium over 20 years lowers interest expense, adding 12,000.\n4. **Issuance costs and transfers (B11, B12).** Issuance costs are expensed on both bases, and the transfers offset each other. Enter 0 for each.\n5. **Compensated absences (B13).** From the Email from Finance Director, the liability grew by expense the funds did not record: $3,275,000 - $3,120,000 = $155,000. Enter -155,000.\n6. **Pensions (B14).** The funds charged the contributions paid, but government-wide uses the larger pension expense: $2,900,000 - $3,380,000 = -480,000.\n7. **Property taxes (B15).** Taxes unavailable to the funds are still earned revenue. Add the increase: $1,060,000 - $940,000 = 120,000. Early payments for next year are deferred on both bases.\n8. **Change in net position (B16).** Total every line in column B, from the $4,555,000 net change down through property taxes. The result is 4,347,000.",
+      "followups": [
+        "Why is the sale adjustment not just the loss?",
+        "When would issuance costs be a reconciling item?",
+        "Why don't prepaid property taxes need an adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00044.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Governmental Funds Operating Statement.** Find what the funds already recorded for the sale, the new bonds, the issuance costs and the transfers. The starting net change is already entered. The individual function expenditures change none of the open rows.\n\n**Capital Asset and Debt Notes.** Use the sale's cost, accumulated depreciation and proceeds, and choose the right value for the donated land. Use the bond price and term for the premium rows. Decide whether the issuance costs are treated differently government-wide. The capital outlay, depreciation and accrued interest lines are already entered.\n\n**Email from Finance Director.** Use the two-year balances for compensated absences and the two pension figures for pensions. For property taxes, decide which deferred amounts are revenue government-wide. The notes on transfers and internal service funds bear on whether anything is left to adjust.",
+      "followups": [
+        "Which fund items never appear government-wide?",
+        "How is a donated capital asset measured?",
+        "When are property taxes considered available?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00044.tbs-concept": 1,
+    "TBS-BAR-00044.tbs-steps": 1,
+    "TBS-BAR-00044.tbs-exhibits": 1
+  }
+}

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00172.mcq-concept.v1",
+      "id": "MCQ-BAR-00172.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the analysis skill the chapter builds toward: working backward from a manager's question to the variance that answers it.\n\nThe method has two steps. First, name the cost driver the question is about. Then choose the variance that isolates that driver and holds everything else at standard or budget.\n\n| The question is about | Use |\n|---|---|\n| The price paid for an input | Materials price, labor rate, or variable overhead spending |\n| How much input the output used | Materials quantity, labor efficiency, or variable overhead efficiency |\n| Output against planned capacity | Production volume |\n\nThe plant manager asks whether the new layout let crews build beds faster. That is about how many labor hours the output used, so the driver is labor quantity, and the variance is labor efficiency: (actual hours - standard hours allowed) × standard rate.\n\nThe design of the variance matters as much as its name. Because the efficiency variance prices hours at the standard rate, the new union wage cannot leak into it; the $1.50 raise lands entirely in the labor rate variance. A change in the efficiency variance after the new layout reflects hours, not wages.",
+      "text": "To pick a variance, first find the cost driver the question asks about. Then choose the variance that isolates it and holds everything else at standard or budget.\n\n| The question is about | Use |\n|---|---|\n| The price paid for an input | Materials price, labor rate, or variable overhead spending |\n| How much input the output used | Materials quantity, labor efficiency, or variable overhead efficiency |\n| Output against planned capacity | Production volume |\n\n\"Did crews build faster?\" is about labor hours, so use labor efficiency: (actual hours - standard hours allowed) × standard rate.\n\nBecause it uses the standard rate, the $1.50 raise falls only in the labor rate variance.",
       "followups": [
         "Why does efficiency use standard rather than actual rates?",
         "Which variance answers whether purchasing paid too much?",
         "What variance shows idle capacity from lower demand?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00172.mcq-explain-choices": 1,
-    "MCQ-BAR-00172.mcq-concept": 1,
+    "MCQ-BAR-00172.mcq-concept": 2,
     "MCQ-BAR-00172.mcq-remember": 1
   }
 }

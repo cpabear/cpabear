@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00019",
+  "hash": "d94719d77c8e",
+  "answers": [
+    {
+      "id": "TBS-AUD-00019.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An auditor may use internal auditors and specialists, but keeps sole responsibility for the opinion and for significant judgments.\n\n- **Using internal audit's work.** The function needs objectivity, competence and a disciplined approach. The auditor reperforms some of the work.\n- **Direct assistance.** It is barred for people with significant threats to objectivity, their own reported work, and significant judgments. It needs written agreements.\n- **Specialists.** A management's specialist's work is evaluated as evidence. An auditor's specialist's findings must be relevant, reasonable and consistent with other evidence.\n- **Reporting.** An unmodified report does not mention a specialist.\n\nAt Thornlea, first decide whose work each matter involves. See [Using the Internal Audit Function](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-internal-audit-function).",
+      "followups": [
+        "What is direct assistance?",
+        "How does an auditor's specialist differ from management's specialist?",
+        "Why can't the auditor delegate significant judgments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00019.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Three-way match tests (B2).** Choose Appropriate as proposed. The function is objective, competent and systematic, the risk is moderate, and the team will reperform a sample.\n2. **Whitcomb and confirmations (B3).** Choose Not appropriate, because of the threats to her objectivity in receivables work. She supervised receivables until June and led the reported credit memo review.\n3. **Impairment assumptions (B4).** Choose Not appropriate, because the work requires significant judgments about a significant risk. The team must make those judgments itself.\n4. **Fuel expense vouching (B5).** Choose Appropriate, once Thornlea and the internal auditors give the written agreements that direct assistance requires. The work needs little judgment.\n5. **Management's actuary (B6).** Choose Evaluate the actuary's competence, capabilities and objectivity, understand the work, and evaluate it as audit evidence, since Ostley works for Thornlea.\n6. **Appraiser's projections (B7).** Choose Ask the appraiser to update the projections for current throughput, or perform additional procedures, before using the findings. Year 1 throughput ignores the 35% drop.\n7. **Report reference (B8).** Choose Remove the reference to the appraiser. It could suggest shared responsibility for an unmodified opinion.\n8. **IT auditors (B9).** Choose Direct, supervise and review their work as members of the engagement team, because they belong to our firm.",
+      "followups": [
+        "What written agreements does direct assistance require?",
+        "What makes internal auditors objective?",
+        "When would the report mention a specialist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00019.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Internal Audit Profile.** Use the reporting line, duties, methodology and quality review for the three-way match matter. Use each person's background and past work for the direct assistance matters. The note on written agreements matters for direct assistance. The warehouse food safety review changes no conclusion.\n\n**Planning Memo Excerpt.** For each row, identify the person and who engaged them. Note how much judgment the task needs, the assessed risk, and any facts that conflict with the data. For the Riverside draft, check the appraiser's inputs against the other facts in that row. The pension amount changes no answer.",
+      "followups": [
+        "How do I judge an internal audit function?",
+        "Which tasks suit direct assistance?",
+        "What should an auditor do with a specialist's findings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00019.tbs-concept": 1,
+    "TBS-AUD-00019.tbs-steps": 1,
+    "TBS-AUD-00019.tbs-exhibits": 1
+  }
+}

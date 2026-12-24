@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01233.mcq-concept.v1",
+      "id": "MCQ-BAR-01233.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how outstanding encumbrances are reported in fund balance at year-end.\n\nThe idea: an open purchase order is not an expenditure or a liability, because nothing has been received. But the government plans to honor it, so readers should see that part of fund balance is spoken for. GASB 54 handles this without a new category: the encumbered amount simply sits in the classification that already describes the money that will pay it.\n\nThe rule: an outstanding encumbrance is never an expenditure or a liability in the GAAP statements. Encumbered amounts are reported within **restricted**, **committed**, or **assigned**, whichever already applies to the resources. For ordinary general fund resources, that is usually **assigned**, because the purchase order reflects an intended use approved by management, not a formal commitment by the governing body. Significant encumbrances are also disclosed in the notes.\n\n| Open commitment | Resources that pay it | Reported within |\n|---|---|---|\n| Office equipment, $60,000 | Ordinary general fund money | Assigned |\n| Park renovation, $30,000 | Committed by ordinance | Committed |\n| Police radios, $40,000 | Restricted state grant | Restricted |\n\nBecause appropriations lapse, the city closes the encumbrances at year-end and re-establishes them in Year 3, but that does not change the classification. Assigned fund balance for these encumbrances is $60,000. See [Outstanding Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
+      "text": "An open order is not an expenditure or a liability. It is reported within fund balance, in the class that already describes the money: **restricted**, **committed**, or **assigned**.\n\n| Open commitment | Resources that pay it | Reported within |\n|---|---|---|\n| Office equipment, $60,000 | Ordinary general fund money | Assigned |\n| Park renovation, $30,000 | Committed by ordinance | Committed |\n| Police radios, $40,000 | Restricted state grant | Restricted |\n\nFor ordinary general fund money, the order shows management's intended use, so it is assigned. See [Outstanding Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
       "followups": [
         "What if appropriations did not lapse?",
         "Can an encumbrance ever be reported as unassigned?",
         "How does the budgetary schedule treat these open orders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01233.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01233.mcq-explain-choices": 1,
-    "MCQ-BAR-01233.mcq-concept": 1,
+    "MCQ-BAR-01233.mcq-concept": 2,
     "MCQ-BAR-01233.mcq-steps": 1
   }
 }

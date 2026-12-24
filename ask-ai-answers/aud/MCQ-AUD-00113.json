@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00113.mcq-concept.v1",
+      "id": "MCQ-AUD-00113.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the factors in the decision to accept a client, beyond the preconditions for an audit.\n\nThe idea is that an audit firm can avoid a bad audit by avoiding a bad engagement. Meeting the preconditions, an acceptable framework and management's acknowledgment of its responsibilities, is necessary but not enough. The firm also considers:\n\n- **Management's integrity:** the honesty and ethical values of those who own, manage, and govern the entity. Red flags include regulatory sanctions, known fraud, or a reputation for aggressive accounting.\n- **Competence and resources:** whether the firm has the people, expertise, and time to do the work properly.\n- **Independence and ethics:** whether the firm can meet all applicable independence requirements.\n\nPolar's facts walk through each:\n\n| Consideration | Polar's facts | Concern? |\n|---|---|---|\n| Preconditions | U.S. GAAP; management will acknowledge its responsibilities | No |\n| Integrity | Management has a good reputation | No |\n| Independence | The firm is independent | No |\n| Competence and resources | No one has audited insurance reserves; no specialists available in time | Yes |\n\nThe captive insurance subsidiary makes insurance reserves part of the consolidated statements, and the firm has neither the expertise nor a way to get it before fieldwork. So the consideration that most directly bears on acceptance is the firm's competence and resources. See [Deciding Whether to Accept the Client](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#deciding-whether-to-accept-the-client).",
+      "text": "Meeting the preconditions is necessary but not enough. Before accepting, the firm also considers:\n\n- **Management's integrity:** the honesty and ethical values of those who own, manage, and govern the entity. Red flags include regulatory sanctions, known fraud, or a reputation for aggressive accounting.\n- **Competence and resources:** whether the firm has the people, expertise, and time to do the work properly.\n- **Independence and ethics:** whether the firm can meet all applicable independence requirements.\n\nHere the only concern is that no one has audited insurance reserves and no specialist can be added in time. So competence and resources decide it.\n\nSee [Deciding Whether to Accept the Client](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#deciding-whether-to-accept-the-client).",
       "followups": [
         "Does a predecessor inquiry also inform the acceptance decision?",
         "What independence matters must the firm consider?",
         "Is lacking expertise a reason to decline outright?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00113.mcq-explain-choices": 1,
-    "MCQ-AUD-00113.mcq-concept": 1,
+    "MCQ-AUD-00113.mcq-concept": 2,
     "MCQ-AUD-00113.mcq-remember": 1
   }
 }

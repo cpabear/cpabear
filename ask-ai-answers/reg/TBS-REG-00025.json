@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00025",
+  "hash": "552ab029f5f3",
+  "answers": [
+    {
+      "id": "TBS-REG-00025.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An S corporation's income and deductions pass through to its shareholders. Items that could be treated differently on each owner's return are stated separately on the K-1.\n\n- **Keeps its character.** Interest, dividends, capital gains, Section 1231 items, charitable gifts, and tax-exempt income go to their own places on the return.\n- **Basis only.** Nondeductible expenses reduce stock basis. So do distributions within basis, from a corporation with no accumulated earnings and profits.\n- **No self-employment tax.** A shareholder's share of income is not self-employment income, even if the shareholder works there. Pay for work is W-2 wages.\n\nImogen reports each K-1 box by its nature, then adds her own items of the same kind. See [Why Items Are Separately Stated](/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated).",
+      "followups": [
+        "Why are Section 1231 items netted by the owner?",
+        "How does stock basis change each year?",
+        "How do partners differ from S corporation shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00025.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Capital gain (B2).** A long-term capital gain keeps its character, so it goes to Schedule D.\n2. **Section 1231 gain (B3).** It goes to Form 4797 to be netted with her own items and five-year history.\n3. **Charity (B4).** Imogen itemizes, so the cash gift goes on Schedule A, subject to her own limits.\n4. **Tax-exempt interest (B5).** Report it on Form 1040, line 2a. It is not taxed.\n5. **Nondeductible expenses and distributions (B6, B7).** Neither is income or a deduction. Both reduce stock basis; her distributions were less than basis.\n6. **Taxable interest (B2, second table).** Add the interest on the K-1 to the interest on her own savings account: $1,800 + $650 = $2,450.\n7. **Qualified dividends (B3, second table).** Add the box 5b amount to her brokerage qualified dividends: $2,400 + $1,100 = $3,500.\n8. **Schedule E (B4, second table).** She materially participates by working there full time. Subtract the Section 179 deduction from ordinary income: $142,000 - $6,000 = $136,000. Her wages are reported separately.\n9. **Self-employment (B5, second table).** An S corporation share is never self-employment income, so enter 0.",
+      "followups": [
+        "What if a distribution exceeded her stock basis?",
+        "Why are her wages not on Schedule E?",
+        "What is the five-year Section 1231 lookback?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00025.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule K-1 (Form 1120-S).** The box descriptions drive the first table. For the second, take the interest and qualified dividend boxes, ordinary business income, and the Section 179 deduction. Keep box 5a apart from box 5b, and taxable from tax-exempt interest.\n\n**Email from Imogen Strand.** Add her own interest and qualified dividends to the K-1 amounts. Her full-time work and wages matter for Schedule E and Schedule SE. She itemizes, which matters for the charity row. Her basis statement matters for distributions, and her Section 1231 history for Form 4797.",
+      "followups": [
+        "What are separately stated items?",
+        "How does an owner's material participation matter?",
+        "Which dividends are qualified dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00025.tbs-concept": 1,
+    "TBS-REG-00025.tbs-steps": 1,
+    "TBS-REG-00025.tbs-exhibits": 1
+  }
+}

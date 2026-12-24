@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01007.mcq-concept.v1",
+      "id": "MCQ-BAR-01007.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two ratios at the bottom of the schedule of changes in the net pension liability.\n\nThe idea: a net pension liability in dollars says little on its own. An $18,000,000 shortfall is small for a huge plan and large for a small one. The schedule adds two ratios to give it scale:\n\n| Ratio | Formula | What it shows |\n|---|---|---|\n| Plan fiduciary net position as a percentage of the total pension liability | Plan fiduciary net position ÷ total pension liability | How much of the promised benefits the plan's assets cover |\n| Net pension liability as a percentage of covered payroll | Net pension liability ÷ covered payroll | How large the shortfall is compared with the payroll that contributions are based on |\n\nBecause net pension liability = total pension liability - plan fiduciary net position, any two of the three amounts give the third.\n\nFor Bear City, plan fiduciary net position is $60,000,000 - $18,000,000 = $42,000,000, and the first ratio is $42,000,000 ÷ $60,000,000 = 70.0%. The second is $18,000,000 ÷ $20,000,000 = 90.0%. The question asks for the first, so the answer is 70.0%. See [Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)](/bar/governmental-financial-statements/required-supplementary-information#example-schedule-of-changes-in-net-pension-liability-three-years-accumulated).",
+      "text": "A net pension liability in dollars says little without scale, so the schedule adds two ratios:\n\n| Ratio | Formula |\n|---|---|\n| Funded ratio | Plan fiduciary net position ÷ total pension liability |\n| Liability to payroll | Net pension liability ÷ covered payroll |\n\nNet pension liability = total pension liability - plan fiduciary net position, so any two amounts give the third. The question asks for the funded ratio. See [Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)](/bar/governmental-financial-statements/required-supplementary-information#example-schedule-of-changes-in-net-pension-liability-three-years-accumulated).",
       "followups": [
         "Why did the funded ratio fall in the chapter's example?",
         "Can the funded ratio fall while plan assets grow?",
         "What does covered payroll mean in these schedules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01007.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01007.mcq-explain-choices": 1,
-    "MCQ-BAR-01007.mcq-concept": 1,
+    "MCQ-BAR-01007.mcq-concept": 2,
     "MCQ-BAR-01007.mcq-steps": 1
   }
 }

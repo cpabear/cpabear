@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00703.mcq-concept.v1",
+      "id": "MCQ-AUD-00703.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the ownership side of inventory: the balance sheet reports what the entity owns, wherever the goods happen to sit. A count only shows what is in the building, so the auditor adjusts it for goods in the wrong place.\n\nThe rule for consignments runs both ways:\n\n| Goods | Where they sit | Owner | In Bear's inventory? |\n|---|---|---|---|\n| Held by Bear for a consignor (the supplier) | Bear's warehouse | The supplier | No |\n| Shipped out by Bear on consignment | The retailers' stores | Bear | Yes, at cost |\n\nA consignee holds goods to sell them on the consignor's behalf; the consignor still owns them. That is why the auditor checks at the count that goods held for others are segregated and excluded, and why goods the entity has shipped out stay in its inventory, measured at cost (or a lower net realizable value), not at selling price.\n\nApplied to Bear: the $500,000 count, less the supplier's $40,000, plus Bear's $60,000 at the retailers, is $520,000. The $90,000 retail price is a distractor. And because $60,000 of Bear's inventory is held by others, the auditor obtains evidence of its existence and condition, for example by confirming it with the retailers. See [Inventory Held by Others](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others).",
+      "text": "The balance sheet reports what the entity owns, wherever the goods sit. So the auditor adjusts the count for goods in the wrong place.\n\n| Goods | Where they sit | Owner | In Bear's inventory? |\n|---|---|---|---|\n| Held by Bear for a consignor (the supplier) | Bear's warehouse | The supplier | No |\n| Shipped out by Bear on consignment | The retailers' stores | Bear | Yes, at cost |\n\nConsignors keep ownership, so goods held for others are excluded, and goods shipped out stay in inventory at cost (or lower net realizable value), not selling price.\n\nSo Bear reports $500,000 - $40,000 + $60,000 = $520,000. The $90,000 retail price is a distractor. The auditor also gets evidence about the $60,000 held by retailers, such as by confirmation. See [Inventory Held by Others](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others).",
       "followups": [
         "Would a confirmation from the retailers be enough evidence?",
         "How are goods held for a consignor handled at the count?",
         "What if Bear's goods at the retailers were damaged?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00703.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00703.mcq-explain-choices": 1,
-    "MCQ-AUD-00703.mcq-concept": 1,
+    "MCQ-AUD-00703.mcq-concept": 2,
     "MCQ-AUD-00703.mcq-steps": 1
   }
 }

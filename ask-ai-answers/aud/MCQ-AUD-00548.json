@@ -3,33 +3,33 @@
   "hash": "f281daf696d6",
   "answers": [
     {
-      "id": "MCQ-AUD-00548.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00548.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the amounts of all 60,000 vendor invoices, from $12 to $2.5 million. Benford's Law describes amounts that arise naturally, so a departure from it means something only in data that would otherwise follow it. This is the one population that fits.\n\n**Check numbers of all 8,000 checks Polar issued during Year 2.** Check numbers are assigned numbers, labels issued in sequence rather than amounts. Their leading digits depend on where the numbering started, not on any natural process.\n\n**Amounts of 9,000 meal claims, each capped at a $75 daily allowance.** A built-in limit shapes these amounts, which bunch at or just under the cap. Their leading digits will depart from Benford's Law whether or not anything is wrong, so the test would produce false alarms.\n\n**Amounts of all 60,000 vendor invoices, from $12 to $2.5 million.** This is the answer. The amounts come from ordinary purchasing, span several orders of magnitude from tens of dollars to millions, carry no cap or set price, and are numerous, well over the thousand or so records the test usually needs.\n\n**Amounts of 3,000 monthly service fees, each billed at $40 or $90.** Fees set by a price list cluster at a few values; here every amount begins with 4 or 9. That pattern reflects the prices, not a misstatement.\n\nThe controller's statement that every population was extracted from the ERP system and reconciled to the general ledger is there to distract. It supports each population's completeness, but it does not make any of them suitable for a Benford's Law test.",
+      "text": "The answer is the amounts of all 60,000 vendor invoices, from $12 to $2.5 million. Benford's Law suits amounts that arise naturally, and only this population does.\n\n**Check numbers of all 8,000 checks Polar issued during Year 2.** These are labels assigned in sequence, not amounts, so their first digits follow the numbering system.\n\n**Amounts of 9,000 meal claims, each capped at a $75 daily allowance.** The cap makes amounts bunch near it, so the test would give false alarms.\n\n**Amounts of all 60,000 vendor invoices, from $12 to $2.5 million.** This is the answer. They come from ordinary purchasing, span many sizes, have no cap, and are numerous.\n\n**Amounts of 3,000 monthly service fees, each billed at $40 or $90.** A price list clusters amounts at a few values, so every one starts with 4 or 9.",
       "followups": [
         "What would the test show for the service fees?",
         "Why does a population need a thousand or more records?",
         "What would a spike in the vendor invoices suggest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00548.mcq-concept.v1",
+      "id": "MCQ-AUD-00548.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when Benford's Law fits a population. The idea: the law describes the leading digits of amounts that arise naturally, so it is a useful benchmark only for data that would otherwise follow it. Run it on data that cannot follow it, and every result is a false alarm.\n\nA population generally fits when its amounts:\n\n- Come from ordinary business activity, such as quantities times prices\n- Span several orders of magnitude, from tens of dollars to hundreds of thousands or more\n- Are numerous, usually a thousand or more records, so that chance swings in the counts even out\n\nFour kinds of data do not fit:\n\n| Misfit | Why the digits are not natural | Polar's example |\n|---|---|---|\n| Assigned numbers | Labels issued in sequence | Check numbers |\n| Amounts with built-in limits | Amounts pile up at or under the cap | Meal claims capped at $75 |\n| Amounts set by policy or price | Amounts cluster at a few values | Service fees of $40 or $90 |\n| Small populations | Too few digits to settle into a pattern | None here |\n\nPolar's 60,000 vendor invoices, from $12 to $2.5 million, meet all three conditions. The other three populations each fall into a misfit category, so their leading digits reflect the numbering system, the cap, or the price list.\n\nOne more distinction: the controller's reconciliation to the general ledger speaks to completeness, a separate question from whether the data suit the test. So the vendor invoices are the population best suited to the analysis. See [When Benford's Law Fits](/aud/audit-evidence-and-procedures/audit-data-analytics#when-benfords-law-fits).",
+      "text": "Benford's Law describes leading digits in naturally arising amounts, so it is a fair benchmark only for data that should follow it. A population generally fits when its amounts come from ordinary business, span several orders of magnitude, and number a thousand or more.\n\n| Misfit | Why the digits are not natural | Polar's example |\n|---|---|---|\n| Assigned numbers | Labels issued in sequence | Check numbers |\n| Amounts with built-in limits | Amounts pile up at or under the cap | Meal claims capped at $75 |\n| Amounts set by policy or price | Amounts cluster at a few values | Service fees of $40 or $90 |\n| Small populations | Too few digits to settle into a pattern | None here |\n\nPolar's vendor invoices fit all three. The other populations are misfits. Reconciliation to the ledger shows completeness, which is separate from fitting the test.\n\nSee [When Benford's Law Fits](/aud/audit-evidence-and-procedures/audit-data-analytics#when-benfords-law-fits).",
       "followups": [
         "How do approval limits show up in a Benford's test?",
         "Is a Benford's Law test used in planning or testing?",
         "What does a departure mean in unsuitable data?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00548.mcq-explain-choices": 1,
-    "MCQ-AUD-00548.mcq-concept": 1,
+    "MCQ-AUD-00548.mcq-explain-choices": 2,
+    "MCQ-AUD-00548.mcq-concept": 2,
     "MCQ-AUD-00548.mcq-remember": 1
   }
 }

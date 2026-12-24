@@ -3,33 +3,33 @@
   "hash": "f88a9254207d",
   "answers": [
     {
-      "id": "MCQ-ISC-00593.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00593.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the chain-of-custody log for the drive and the image. Counsel must show who has had possession of the evidence at every point since collection, and that is exactly what a chain-of-custody log records.\n\n**The chain-of-custody log.** This is the answer. The log records who collected each item, when and where, and everyone who has held it since, with the date and purpose of each transfer. It must be kept for as long as the evidence may be needed, here into Year 3. A gap in it would let the other side argue that the evidence could have been altered, which can keep it out of court.\n\n**The SHA-256 hash recorded when the image was made.** The hash is the other half of evidence support: if the image's hash still matches the one recorded at the start, the image has not changed since it was made. That proves integrity, but it says nothing about who held the drive and the image along the way, which is what counsel must show.\n\n**The incident ticket that recorded the incident's severity.** The ticket records how the incident was classified and handled during the response. It does not track who held the evidence afterward.\n\n**The lessons-learned report.** The report captures what Polar learned and how it will improve, as part of post-incident activity. It says nothing about custody of the evidence.\n\nThe time between Year 1 and Year 3 is why the log must be kept for as long as the evidence may be needed, not only until the incident closes.",
+      "text": "The answer is The chain-of-custody log for the drive and the image. It shows who has had the evidence at every point since collection.\n\n**The chain-of-custody log.** This is the answer. It records who collected each item, when and where, and each later transfer with date and purpose. A gap could let the other side argue the evidence was altered.\n\n**The SHA-256 hash recorded when the image was made.** A matching hash shows the image is unchanged, not who held it.\n\n**The incident ticket that recorded the incident's severity.** It records how the incident was classified and handled, not who held the evidence.\n\n**The lessons-learned report.** It records what Polar learned and will improve, not who held the evidence.",
       "followups": [
         "How does a matching hash support the image in court?",
         "Why do analysts work on copies rather than the image?",
         "What should the custody log record at each transfer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00593.mcq-concept.v1",
+      "id": "MCQ-ISC-00593.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two kinds of support that digital evidence needs before it can be used in court: integrity and custody.\n\nWhen an incident may end in litigation, a regulatory action, an insurance claim, or a prosecution, the entity has to be able to show two things about each item of evidence:\n\n| Question | Record that answers it | How |\n|---|---|---|\n| Has it changed since it was collected? | The hash recorded when the forensic image was made | A matching hash later shows the image is unchanged |\n| Who has had it, and when? | The chain-of-custody log | Records who collected it, when and where, and everyone who has held it since, with the date and purpose of each transfer |\n\nThe two are complements, not substitutes. A matching hash shows the image is intact, but not who had it along the way. A complete custody log shows an unbroken line of possession, but on its own does not prove the contents are bit-for-bit the same. A gap in the chain lets an opposing party argue that the evidence could have been altered.\n\nPolar's counsel must show who has had possession of the drive and the image at every point since they were collected in Year 1. That is a custody question, so the record is the chain-of-custody log, kept for as long as the evidence may be needed. The incident ticket and the lessons-learned report serve the response and its aftermath, not the evidence. See [Preserving Evidence](/isc/confidentiality-privacy-and-incident-response/incident-response#preserving-evidence).",
+      "text": "Digital evidence needs both integrity and custody support:\n\n| Question | Record that answers it | How |\n|---|---|---|\n| Has it changed since it was collected? | The hash recorded when the forensic image was made | A matching hash later shows the image is unchanged |\n| Who has had it, and when? | The chain-of-custody log | Records who collected it, when and where, and everyone who has held it since, with the date and purpose of each transfer |\n\nA matching hash does not show who had the item, and a custody log alone does not prove the contents are unchanged.\n\nCounsel's question is who possessed the drive and image since Year 1, which the chain-of-custody log answers. Keep it as long as the evidence may be needed.\n\nSee [Preserving Evidence](/isc/confidentiality-privacy-and-incident-response/incident-response#preserving-evidence).",
       "followups": [
         "What does order of volatility mean for evidence collection?",
         "Which plan component sets out evidence handling?",
         "Would a CPA inspect custody logs when testing the plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00593.mcq-explain-choices": 1,
-    "MCQ-ISC-00593.mcq-concept": 1,
+    "MCQ-ISC-00593.mcq-explain-choices": 2,
+    "MCQ-ISC-00593.mcq-concept": 2,
     "MCQ-ISC-00593.mcq-remember": 1
   }
 }

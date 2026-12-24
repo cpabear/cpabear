@@ -3,33 +3,33 @@
   "hash": "82dd778e2420",
   "answers": [
     {
-      "id": "MCQ-REG-00298.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00298.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a long-term capital loss for 2026. A security that becomes wholly worthless is treated as sold for $0 on the last day of the tax year in which it became worthless, and that deemed sale date ends the holding period.\n\n**As a long-term capital loss for 2026.** This is the answer. The shares became worthless in 2026, so they are treated as sold on December 31, 2026. Elena's holding period runs from March 11, 2025, the day after she bought them, to December 31, 2026, more than one year, so her $12,000 loss is long-term.\n\n**As a short-term capital loss for 2026.** This ends the holding period on February 15, 2026, the day the shares became worthless. Counted from March 11, 2025, that is less than a year. But §165(g) fixes the deemed sale at the end of the year, not on the day the company failed.\n\n**As an ordinary loss for 2026.** This applies §1244, which allows an ordinary loss only on stock bought directly from a qualifying small business corporation. Elena bought her shares on a stock exchange, so her loss is a capital loss.\n\n**As a capital loss in a later year when sold.** A wholly worthless security needs no sale. Elena deducts the loss for the year the shares became worthless. Waiting for a sale is the rule for a security that has only fallen in value: that gives no deduction until it is sold or becomes wholly worthless.",
+      "text": "The answer is a long-term capital loss for 2026. A security that becomes wholly worthless is treated as sold for $0 on the last day of that tax year.\n\n**As a long-term capital loss for 2026.** This is the answer. The deemed sale is December 31, 2026. From March 11, 2025, to that date is more than one year.\n\n**As a short-term capital loss for 2026.** This ends the holding period on February 15, 2026, when the shares became worthless. The law ends it at year-end instead.\n\n**As an ordinary loss for 2026.** This needs §1244 stock, bought directly from a qualifying small business. Elena bought on an exchange.\n\n**As a capital loss in a later year when sold.** No sale is needed for wholly worthless stock. Only stock that has merely fallen in value waits for a sale.",
       "followups": [
         "What if Kodiak's shares had only dropped 90% in value?",
         "How much of the $12,000 can Elena deduct in 2026?",
         "Does the same rule apply to worthless bonds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00298.mcq-concept.v1",
+      "id": "MCQ-REG-00298.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "A capital loss normally needs a sale or exchange, and nobody buys worthless shares. Section 165(g) supplies the sale: a security held as a capital asset that becomes **wholly worthless** is treated as sold for $0 on the **last day of the tax year** in which it became worthless.\n\nThat one rule settles three things:\n\n- **Timing:** the loss belongs to the year the security became worthless, here 2026, with no actual sale needed.\n- **Character:** a capital loss, because the shares were a capital asset.\n- **Holding period:** it runs to the deemed sale date, December 31, not to the day the company failed. That can turn a loss that looks short-term into a long-term one.\n\nElena bought on March 10, 2025, so her holding period began March 11, 2025. The shares became worthless on February 15, 2026, less than a year later. But the deemed sale is December 31, 2026, more than a year after the purchase, so her $12,000 loss is long-term.\n\nOne exception produces an ordinary loss: §1244 stock, bought directly from a qualifying small business corporation. Elena bought her shares on an exchange, so §1244 does not apply, and the loss is a long-term capital loss for 2026. See [Worthless Securities and Section 1244 Stock](/reg/property-transactions/gains-and-losses#worthless-securities-and-section-1244-stock).",
+      "text": "A capital loss usually needs a sale, but nobody buys worthless stock. So a capital-asset security that becomes **wholly worthless** is treated as sold for $0 on the **last day of the tax year** in which it became worthless.\n\nThat means:\n\n- the loss belongs to that year,\n- it is a capital loss, and\n- the holding period runs to December 31.\n\nElena's shares failed less than a year after purchase. But the deemed sale on December 31, 2026, is more than a year after, so the loss is long-term. The exception for an ordinary loss, §1244 stock, needs shares bought directly from the corporation.\n\nSee [Worthless Securities and Section 1244 Stock](/reg/property-transactions/gains-and-losses#worthless-securities-and-section-1244-stock).",
       "followups": [
         "What if Elena had bought the shares in January 2026?",
         "Who qualifies for an ordinary loss under §1244?",
         "How does the $3,000 limit apply to this loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00298.mcq-explain-choices": 1,
-    "MCQ-REG-00298.mcq-concept": 1,
+    "MCQ-REG-00298.mcq-explain-choices": 2,
+    "MCQ-REG-00298.mcq-concept": 2,
     "MCQ-REG-00298.mcq-remember": 1
   }
 }

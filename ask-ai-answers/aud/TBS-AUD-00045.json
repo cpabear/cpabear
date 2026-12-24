@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00045",
+  "hash": "555287fd226e",
+  "answers": [
+    {
+      "id": "TBS-AUD-00045.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Under the SSARSs, the service decides what the accountant must issue and whether independence matters.\n\n- **Preparation.** No report and no independence requirement. Each page states that no assurance is provided.\n- **Compilation.** A report with no assurance. A nonindependent accountant may compile but must say so.\n- **Review.** A report with limited assurance. Independence is required.\n\nDepartures, omitted disclosures, and projections have their own rules, and some consulting work falls outside the preparation standard. For each client, first name the service, then look for what limits it. See [Overview of Service Levels](/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels).",
+      "followups": [
+        "When must an accountant withdraw from a compilation?",
+        "What must a projection include?",
+        "When does SSARS 27 apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00045.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Ostler Bakery (B2).** This is a preparation engagement, so issue no report and state on each page that no assurance is provided. Independence is not required.\n2. **Halvorsen Marine (B3).** A nonindependent firm may still compile, but the compilation report must state that the firm is not independent.\n3. **Quill and Tamarack (B4, B5).** Issue compilation reports with an added paragraph. Quill's says management omitted substantially all disclosures, and Tamarack's discloses the land departure.\n4. **Breck Clinic (B6).** Disclosure would not adequately communicate these departures, so withdraw from the engagement.\n5. **Larch Hotels (B7).** Decline as requested, because a projection must include its significant assumptions.\n6. **Wexley Brewing (B8).** Preparing statements is secondary to the consulting work, so use the consulting standards, not the SSARSs.\n7. **Juno Fitness (B9).** The partner's 8% ownership impairs independence, so do not perform the review.\n8. **Report and engagement letter (second table, B2, B3).** A report belongs to compilation only. A signed engagement letter is required in both.\n9. **Independence and representation letter (second table, B4, B5).** Neither engagement requires either one. Those requirements belong to reviews.\n10. **No-assurance statement and independence disclosure (second table, B6, B7).** The page statement is for preparation only. Disclosing a lack of independence is for compilation only, because it goes in a report.\n11. **Omitted disclosures (second table, B8).** Both allow it, if the omission is clearly indicated and not misleading.",
+      "followups": [
+        "Why can't a nonindependent firm perform a review?",
+        "How is a departure reported in a compilation?",
+        "Why does a preparation engagement need no report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00045.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Intake Notes.** For each client, first identify the service requested or the standards it falls under. Then check independence at Ostler, Halvorsen, and Juno, and weigh what each interest means for that service. For Quill, Tamarack, and Breck, look at the disclosures or departures and whether the report can communicate them. For Larch, check what the owner wants left out. For Wexley, check the main purpose of the engagement. The total fees and the year-ends change nothing. The second table relies on the standards rather than these notes.",
+      "followups": [
+        "Which SSARS engagements require independence?",
+        "What is the difference between preparation and compilation?",
+        "When can disclosures be omitted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00045.tbs-concept": 1,
+    "TBS-AUD-00045.tbs-steps": 1,
+    "TBS-AUD-00045.tbs-exhibits": 1
+  }
+}

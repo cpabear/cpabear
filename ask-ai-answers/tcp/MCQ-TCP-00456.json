@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00456.mcq-steps.v1",
+      "id": "MCQ-TCP-00456.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read DNI by class.** Taxable interest $40,000, qualified dividends $24,000, tax-exempt interest $16,000, total $80,000, each already net of its expenses.\n2. **Leave out the corpus gain.** The $20,000 capital gain is allocated to corpus and not distributed, so it is not part of DNI.\n3. **Compare the distribution with DNI.** $40,000 is less than $80,000, so all of Sam's distribution carries out DNI.\n4. **Find Sam's share.** $40,000 / $80,000 = 50%.\n5. **Apply it to the dividends.** $24,000 × 50% = $12,000.\n6. **Check the rest.** Interest $40,000 × 50% = $20,000, and tax-exempt interest $16,000 × 50% = $8,000. $20,000 + $12,000 + $8,000 = $40,000.\n\nThe answer is $12,000.\n\nDivide by total DNI, tax-exempt interest included, not by the taxable classes alone. Leaving it out of the denominator produces the $15,000 distractor.",
+      "text": "1. **Read DNI by class.** It is $40,000 of taxable interest, $24,000 of qualified dividends, and $16,000 of tax-exempt interest: $80,000. The corpus capital gain is not in it.\n2. **Compare the distribution with DNI.** $40,000 is less than $80,000, so all of it carries out DNI.\n3. **Find Sam's share.** $40,000 ÷ $80,000 = 50%, with tax-exempt interest in the total.\n4. **Apply it to the dividends.** $24,000 × 50% = **$12,000**.",
       "followups": [
         "What if the trust distributed $60,000 instead?",
         "Do Sam's dividends stay qualified on his return?",
         "What is the trust's distribution deduction for 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00456.mcq-explain-choices": 1,
     "MCQ-TCP-00456.mcq-concept": 1,
-    "MCQ-TCP-00456.mcq-steps": 1
+    "MCQ-TCP-00456.mcq-steps": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00166.mcq-concept.v1",
+      "id": "MCQ-TCP-00166.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between how the gift tax and the estate tax measure their base. Both use the same rate schedule, but:\n\n- The **estate tax is tax-inclusive.** It is figured on the whole estate, including the dollars that will go to pay the tax.\n- The **gift tax is tax-exclusive.** It is figured only on what the donee receives. The dollars the donor uses to pay it are never taxed themselves.\n\nSo for a donor who has used up the basic exclusion amount, a taxable gift costs less transfer tax than leaving the same property at death, even at the same 40% rate.\n\n| Dana's $700,000 | Gift now | Kept until death |\n|---|---:|---:|\n| Tax base | $500,000 | $700,000 |\n| Tax at 40% | (200,000) | (280,000) |\n| Daughter receives | $500,000 | $420,000 |\n\nWith the gift, the gift and its tax together must fit in the $700,000: gift × 1.40 = $700,000, so the gift is $500,000. At death, the tax base is the whole $700,000.\n\nThere is a backstop: gift tax paid on a gift made within 3 years of death is added to the gross estate, which takes the saving away. See [Paying Gift Tax Instead of Estate Tax](/tcp/gift-taxation/#paying-gift-tax-instead-of-estate-tax).",
+      "text": "The two taxes share one rate schedule but measure different bases.\n\n- The **estate tax is tax-inclusive**. It is figured on the whole estate, including the money used to pay the tax.\n- The **gift tax is tax-exclusive**. It is figured only on what the recipient gets.\n\nSo for a donor with no exclusion left, a lifetime gift passes more than a bequest. The catch: gift tax on a gift made within 3 years of death is added back to the estate.\n\nSee [Paying Gift Tax Instead of Estate Tax](/tcp/gift-taxation/#paying-gift-tax-instead-of-estate-tax).",
       "followups": [
         "Is the gift itself added back if Dana dies soon?",
         "How much does the chapter's $1,400,000 example save?",
         "Why does the 3-year rule exist?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00166.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00166.mcq-explain-choices": 1,
-    "MCQ-TCP-00166.mcq-concept": 1,
+    "MCQ-TCP-00166.mcq-concept": 2,
     "MCQ-TCP-00166.mcq-steps": 1
   }
 }

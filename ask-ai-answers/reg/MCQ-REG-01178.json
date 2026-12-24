@@ -3,28 +3,28 @@
   "hash": "86ffd97fcdf1",
   "answers": [
     {
-      "id": "MCQ-REG-01178.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01178.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $14,000. For a child who is not a U.S. citizen or resident, no adoption expenses count until the adoption becomes final; then all the expenses paid before or during that year are taken into account in that year.\n\n**$3,000.** This takes each year's expenses into account in the year they are paid, so only the 2027 payment would count on the 2027 return. For a foreign child, the $4,000 and $7,000 paid before the final year wait until 2027 and count then too.\n\n**$10,000.** This applies the rule for a U.S. child: expenses paid before the year the adoption becomes final count in the year after they are paid. Under that rule, the $4,000 from 2025 would count in 2026, and only the $7,000 from 2026 and the $3,000 from 2027 would count in 2027. The foreign-child rule makes all of it wait for the final year.\n\n**$14,000.** This is the answer: $4,000 + $7,000 + $3,000, all counted in 2027, the year the adoption became final. It is within the $18,250 limit for the adoption as a whole.\n\n**$18,250.** This allows the maximum credit whatever the expenses. That rule is for a child with special needs, meaning a U.S. citizen or resident whom a state has determined to have special needs. Nils and Uma's child is from another country and does not have special needs, so the credit is limited to the expenses paid.\n\n| Year paid | Amount | Counted on the return for |\n|---|---:|---|\n| 2025 | $4,000 | 2027 |\n| 2026 | $7,000 | 2027 |\n| 2027 | $3,000 | 2027 |",
+      "text": "The answer is $14,000. For a child who is not a U.S. citizen or resident, no expenses count until the adoption becomes final. Then all those paid before or during that year count.\n\n**$3,000.** This counts only 2027 payments. Earlier ones wait and count in 2027.\n\n**$10,000.** This uses the U.S. child rule, which would put the 2025 payment on the 2026 return.\n\n**$14,000.** This is the answer: $4,000 + $7,000 + $3,000, within the $18,250 limit.\n\n**$18,250.** This gives the maximum regardless of expenses. That applies only to a special-needs U.S. child.",
       "followups": [
         "What if the adoption never became final?",
         "How would a U.S. child change the timing?",
         "How much of the $14,000 is refundable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01178.mcq-concept.v1",
+      "id": "MCQ-REG-01178.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests when adoption expenses are taken into account for the adoption credit.\n\nThe idea: the adoption credit covers qualified adoption expenses up to a per-child maximum, but the year of the credit is not always the year of payment. The timing depends on whether the child is from the United States or another country, and on the year the adoption becomes final.\n\nThe rules:\n\n- **U.S. child.** Expenses paid before the year the adoption becomes final are taken into account in the year after they are paid; expenses paid in the final year or later count in the year paid. A domestic adoption that never becomes final can still produce a credit.\n- **Foreign child.** Nothing counts until the adoption becomes final. Expenses paid before or during that year all count in that year, and later expenses in the year paid.\n- **Dollar limit.** The maximum ($18,250 for 2027) applies to the adoption of the child as a whole, across all years.\n- **Special needs.** Only for a U.S. citizen or resident child with special needs is the full credit allowed whatever the expenses.\n\nApplied to Nils and Uma: their child is from Colombia, so the $4,000 paid in 2025 and the $7,000 paid in 2026 wait until 2027, the year the adoption becomes final, and join the $3,000 paid that year. The credit on the 2027 return is $14,000, within the $18,250 limit.\n\nThe chapter compares the two timing rules in [When Adoption Expenses Count](/reg/taxation-of-individuals/tax-computation-and-credits#when-adoption-expenses-count).",
+      "text": "When adoption expenses count depends on the child.\n\n- **U.S. child:** expenses paid before the year of finality count the year after payment. Those paid in the final year or later count when paid.\n- **Foreign child:** nothing counts until the adoption is final. Then all expenses paid through that year count together.\n\nThe dollar limit applies to the adoption as a whole. Nils and Uma's child is from Colombia, so all three years' payments count in 2027. See [When Adoption Expenses Count](/reg/taxation-of-individuals/tax-computation-and-credits#when-adoption-expenses-count).",
       "followups": [
         "What happens to the nonrefundable part they cannot use?",
         "Is part of the adoption credit refundable?",
         "Would expenses paid in 2028 count on the 2028 return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01178.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01178.mcq-explain-choices": 1,
-    "MCQ-REG-01178.mcq-concept": 1,
+    "MCQ-REG-01178.mcq-explain-choices": 2,
+    "MCQ-REG-01178.mcq-concept": 2,
     "MCQ-REG-01178.mcq-steps": 1
   }
 }

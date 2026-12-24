@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00818.mcq-concept.v1",
+      "id": "MCQ-BAR-00818.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a defined contribution plan reports participant loans that go into default.\n\nThe idea: a loan in good standing is money the participant owes back, so the plan reports it as a note receivable from the participant, and making or repaying a loan only shifts money between notes receivable and investments. A default ends that. Once the participant stops paying and the plan document treats the unpaid balance as a distribution (often called a deemed distribution), nothing is owed back: the money has become part of the participant's benefit.\n\nThe rule: the plan removes a defaulted balance from notes receivable from participants and reports it as a benefit paid. Unlike a new loan or a repayment, a default reduces net assets.\n\n| Event | Notes receivable | Benefits paid | Net assets |\n|---|---|---|---|\n| New loans, $250,000 | Increase | No effect | No effect |\n| Principal repaid, $180,000 | Decrease | No effect | No effect |\n| Defaults treated as distributions, $40,000 | Decrease | Increase | Decrease |\n| Cash paid to participants who retire or leave, $2,100,000 | No effect | Increase | Decrease |\n\nNotes receivable at December 31, Year 3: $600,000 + $250,000 - $180,000 - $40,000 = $630,000. Benefits paid: $2,100,000 + $40,000 = $2,140,000. See [Participant Loans in Default](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#participant-loans-in-default).",
+      "text": "A participant loan in good standing is money owed back, so it is a note receivable. Making or repaying it only shifts money within the plan.\n\nIf a participant stops paying and the plan document treats the balance as a distribution (a deemed distribution), nothing is owed back. The plan removes it from notes receivable and reports it as a **benefit paid**, which lowers net assets.\n\nSee [Participant Loans in Default](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#participant-loans-in-default).",
       "followups": [
         "Why is a default a deduction when a new loan is not?",
         "How are notes receivable from participants measured?",
         "When does a participant loan usually go into default?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00818.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00818.mcq-explain-choices": 1,
-    "MCQ-BAR-00818.mcq-concept": 1,
+    "MCQ-BAR-00818.mcq-concept": 2,
     "MCQ-BAR-00818.mcq-steps": 1
   }
 }

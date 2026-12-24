@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00879.mcq-concept.v1",
+      "id": "MCQ-BAR-00879.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the governmental fund operating statement builds to ending fund balance.\n\nThe statement follows a fixed order: revenues, then expenditures, then the excess (deficiency) of revenues over expenditures, then other financing sources and uses, then the net change in fund balance, which is added to beginning fund balance. Every flow above that bottom line counts, including those below the excess (deficiency) line.\n\n| Road fund, year ended September 30, Year 2 | Amount |\n|---|--:|\n| Motor fuel tax revenue | $2,400,000 |\n| Intergovernmental revenue: state road grant | 600,000 |\n| Total revenues | 3,000,000 |\n| Expenditures: public works | (2,300,000) |\n| Expenditures: capital outlay | (900,000) |\n| Deficiency of revenues over expenditures | (200,000) |\n| Transfer in from the general fund | 300,000 |\n| Proceeds from the sale of a capital asset | 40,000 |\n| Net change in fund balance | 140,000 |\n| Fund balance, October 1, Year 1 | 500,000 |\n| Fund balance, September 30, Year 2 | $640,000 |\n\nThe $150,000 of encumbrances does not appear on this statement at all. An encumbrance is a budgetary commitment for a purchase order not yet filled: not an expenditure and not a liability. It stays inside fund balance and affects only its classification (restricted, committed, or assigned). See [Worked Example: Grizzly County General Fund](/bar/governmental-financial-statements/governmental-funds-financial-statements#worked-example-grizzly-county-general-fund).",
+      "text": "The governmental fund operating statement runs in this order:\n\n1. Revenues minus expenditures gives the excess (deficiency).\n2. Add other financing sources and subtract other financing uses, giving the net change in fund balance.\n3. Add beginning fund balance.\n\nEvery flow counts, including those below the excess (deficiency) line, such as the transfer in and the sale proceeds. Encumbrances do not appear on this statement. They are commitments for unfilled purchase orders, so they stay inside fund balance and affect only its classification. See [Worked Example: Grizzly County General Fund](/bar/governmental-financial-statements/governmental-funds-financial-statements#worked-example-grizzly-county-general-fund).",
       "followups": [
         "Why is the grader sale not ordinary revenue?",
         "How would the balance sheet show this fund balance?",
         "What if the ordered goods arrived before year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00879.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00879.mcq-explain-choices": 1,
-    "MCQ-BAR-00879.mcq-concept": 1,
+    "MCQ-BAR-00879.mcq-concept": 2,
     "MCQ-BAR-00879.mcq-steps": 1
   }
 }

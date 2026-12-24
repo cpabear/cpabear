@@ -3,33 +3,33 @@
   "hash": "31417cae5d02",
   "answers": [
     {
-      "id": "MCQ-AUD-00029.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00029.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that she be able to justify the departure. Interpretations explain how the Code's rules apply in specific circumstances, and a member who departs from one must be able to justify the departure.\n\n**That she be able to justify the departure.** This is the answer. Interpretations are issued by the Professional Ethics Executive Committee, and members are expected to follow them. The Code allows a departure, but the burden of justifying it falls on the member.\n\n**Nothing, because interpretations are not enforceable.** This confuses interpretations with principles. The principles are the broad statements of the profession's ideals that are not enforceable on their own. Interpretations carry more weight: a departure from one has to be justified.\n\n**That she obtain the state board's approval in advance.** The Code does not require advance approval from a regulator for a departure from an interpretation. It places the burden of justifying the departure on the member.\n\n**That she disclose the departure in the attest report.** Disclosing a departure, its effects, and the reasons is what the Accounting Principles Rule requires when financial statements depart from GAAP because of unusual circumstances. It is not what the Code requires for a departure from one of its own interpretations.\n\nThe question turns on the Code's three levels of guidance (principles, rules, and interpretations) and what each one asks of a member.",
+      "text": "The answer is that she be able to justify the departure. Interpretations explain how the rules apply in specific circumstances, and a member who departs from one must justify it.\n\n**That she be able to justify the departure.** This is the answer. The Professional Ethics Executive Committee issues interpretations, and members are expected to follow them. A departure is possible, but the member carries the burden of justifying it.\n\n**Nothing, because interpretations are not enforceable.** This confuses interpretations with principles. It is the principles that are not enforceable on their own.\n\n**That she obtain the state board's approval in advance.** The Code asks for no advance approval from a regulator. It puts the burden of justifying the departure on the member.\n\n**That she disclose the departure in the attest report.** This borrows the rule for a departure from GAAP under the Accounting Principles Rule. It does not apply to an interpretation.",
       "followups": [
         "Who issues the Code's interpretations?",
         "What can happen to a member who violates a rule?",
         "How is the Code divided by the member's role?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00029.mcq-concept.v1",
+      "id": "MCQ-AUD-00029.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three levels of guidance in the AICPA Code and the weight each one carries.\n\n| Level | What it is | What it asks of a member |\n|---|---|---|\n| Principles | Broad statements of the profession's ideals | Guidance for the rules; not enforceable on their own |\n| Rules | Enforceable requirements, such as the Independence Rule | Compliance; a violation can lead to discipline by the AICPA or a state board |\n| Interpretations | Explanations of how a rule applies in specific circumstances, issued by the Professional Ethics Executive Committee | Compliance, or a departure the member can justify |\n\nInterpretations sit between the rules and the facts, and much of the Code's detail lives in them, such as the interpretations on records requests, valuations, and litigation. A member is expected to follow them, but the Code allows for the case in which following one would not fit the circumstances, as long as the member can justify the departure.\n\nThe member in the question faces a relationship that an interpretation of the Independence Rule addresses, concludes that following it would not serve its purpose in these particular circumstances, and departs from it. What the Code requires is that she be able to justify that departure. Treating interpretations as unenforceable confuses them with principles, advance approval from a state board is not part of the Code, and disclosure in a report belongs to the Accounting Principles Rule. See [How the Code Is Organized](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#how-the-code-is-organized).",
+      "text": "The AICPA Code has three levels of guidance:\n\n| Level | What it is | What it asks of a member |\n|---|---|---|\n| Principles | Broad statements of the profession's ideals | Guidance for the rules; not enforceable on their own |\n| Rules | Enforceable requirements, such as the Independence Rule | Compliance; a violation can lead to discipline by the AICPA or a state board |\n| Interpretations | Explanations of how a rule applies in specific circumstances, issued by the Professional Ethics Executive Committee | Compliance, or a departure the member can justify |\n\nMuch of the Code's detail is in interpretations. Members are expected to follow them, but may depart when following one would not fit the circumstances, if they can justify it. That is what she must be able to do. See [How the Code Is Organized](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#how-the-code-is-organized).",
       "followups": [
         "How do interpretations relate to the conceptual framework?",
         "Which part of the Code covers members in business?",
         "What does the Accounting Principles Rule require for a departure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00029.mcq-explain-choices": 1,
-    "MCQ-AUD-00029.mcq-concept": 1,
+    "MCQ-AUD-00029.mcq-explain-choices": 2,
+    "MCQ-AUD-00029.mcq-concept": 2,
     "MCQ-AUD-00029.mcq-remember": 1
   }
 }

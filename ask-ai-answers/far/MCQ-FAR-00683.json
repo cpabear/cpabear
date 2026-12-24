@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00683.mcq-concept.v1",
+      "id": "MCQ-FAR-00683.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a plan to sell a long-lived asset, made after year-end, is reported.\n\nAn asset is classified as held for sale only when a list of criteria is met, beginning with management's commitment to a plan to sell it. If the criteria are first met after the balance sheet date but before the statements are issued, the decision is a new development, not evidence about year-end. So ASC 360 keeps the asset held and used in the year-end statements: it stays in property, plant, and equipment, it is depreciated through year-end, and it is not remeasured to fair value less costs to sell.\n\n| | Year 1 statements | Year 2, once the criteria are met |\n|---|---|---|\n| Classification | Held and used | Held for sale |\n| Depreciation | Through December 31, Year 1 | Stops |\n| Measurement | Carrying amount, unless impaired | Lower of carrying amount and fair value less costs to sell |\n\nPolar's plant passed the impairment test for assets held and used, so it is reported at its $600,000 carrying amount. The notes describe the facts and circumstances leading to the expected sale and its expected manner and timing. In Year 2, Polar reclassifies the plant and, if its carrying amount is above fair value less costs to sell, writes it down then. See [Plans to Sell an Asset After Year-End](/far/special-topics-and-transactions/subsequent-events#plans-to-sell-an-asset-after-year-end).",
+      "text": "An asset is held for sale only when all the criteria are met. If they are first met after year-end but before the statements are issued, the asset stays **held and used** in the year-end statements. It is depreciated through year-end and reported at carrying amount unless impaired.\n\nIn Year 2, Polar reclassifies the plant, stops depreciation, and measures it at the lower of carrying amount and fair value less costs to sell. See [Plans to Sell an Asset After Year-End](/far/special-topics-and-transactions/subsequent-events#plans-to-sell-an-asset-after-year-end).",
       "followups": [
         "Why isn't the board's decision a recognized subsequent event?",
         "What if the board had committed to the plan before year-end?",
         "When does Polar stop depreciating the plant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00683.mcq-explain-choices": 1,
-    "MCQ-FAR-00683.mcq-concept": 1,
+    "MCQ-FAR-00683.mcq-concept": 2,
     "MCQ-FAR-00683.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00044",
+  "hash": "372dee5a1749",
+  "answers": [
+    {
+      "id": "TBS-TCP-00044.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Depreciation claimed on property changes how the gain on its sale is taxed, and the rule depends on the property and the seller.\n\n- **Equipment (§1245).** Gain is ordinary up to all depreciation, including bonus and §179.\n- **Buildings (§1250).** Only depreciation above straight-line is recaptured as ordinary income.\n- **Individuals.** Building gain that comes from depreciation but is not recaptured is taxed at a maximum 25%.\n- **C corporations (§291).** 20% of the lesser of the gain or depreciation on real property is ordinary income.\n- **Land.** It is not depreciated, so none of these rules reach it.\n\nHere one seller is an individual and one a C corporation, so the building rules differ. See [Unrecaptured Section 1250 Gain](/tcp/property-transactions/gains-and-losses-on-asset-disposition#unrecaptured-section-1250-gain).",
+      "followups": [
+        "Why is equipment treated differently from buildings?",
+        "Does the 25% rate apply to corporations?",
+        "What happens if equipment sells at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00044.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Building ordinary income (first table, C2).** Depreciation was straight-line, so there is no excess to recapture. Enter 0.\n2. **Unrecaptured gain (C3).** The gain is $760,000 - $432,000 = $328,000. The 25% layer is the lesser of that gain or the $192,000 depreciation, so enter 192,000.\n3. **Other §1231 gain (C4).** Take the $192,000 out of the building gain, leaving $136,000. Add that to the land gain of $40,000, for $176,000.\n4. **Scanner (C5).** All depreciation is recaptured, including bonus. The $70,000 gain is below the $95,000 claimed, so all of it is ordinary.\n5. **Factory §291 (C6).** The gain is $1,070,000 - $750,000 = $320,000. It is less than the $420,000 depreciation, so take 20% × $320,000 = $64,000.\n6. **Factory §1231 gain (C7).** Whatever §291 does not turn into ordinary income stays §1231 gain: $320,000 - $64,000 = $256,000.\n7. **Machining center (C8).** Its gain is $200,000 - $90,000 = $110,000, below the $150,000 depreciation. All is ordinary, so the draft's 110,000 stands.\n8. **Top rate (second table, B2).** Choose 25%, because that is the most an individual pays on unrecaptured §1250 gain.\n9. **Software message (B3).** A C corporation must apply §291, so choose the answer that enters the §291 amount: 20% of the lesser of gain or depreciation.",
+      "followups": [
+        "How much of the scanner gain would be §1231?",
+        "Why is land gain never in the 25% layer?",
+        "When would a building have ordinary recapture as an individual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00044.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Fixed Asset Ledger Extracts.** Use each asset's cost, depreciation, method, and adjusted basis to find gains and test recapture. Note who owns each asset, since an individual and a corporation get different building rules. Land is listed on its own line, apart from the building. The notes on the scanner's bonus depreciation matter for Desmond's scanner line.\n\n**Closing Statements Summary.** These give the prices, already net of selling expenses. The separate land price matters for Desmond's §1231 line. The buyers are all unrelated.\n\n**Draft Form 4797 Summary.** These are the lines to check, one by one. Test the software messages and the staff note against the ledger and your recapture rules before relying on either.",
+      "followups": [
+        "How is adjusted basis figured?",
+        "Which property is §1245 property?",
+        "Why does straight-line depreciation matter for buildings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00044.tbs-concept": 1,
+    "TBS-TCP-00044.tbs-steps": 1,
+    "TBS-TCP-00044.tbs-exhibits": 1
+  }
+}

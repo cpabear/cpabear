@@ -6,9 +6,9 @@
       "hash": "f23bc58da3f4",
       "answers": [
         {
-          "id": "aud-governmental-auditing.when-gagas-applies.card-plain.v1",
+          "id": "aud-governmental-auditing.when-gagas-applies.card-plain.v2",
           "preset": "card-plain",
-          "text": "Nobody has to follow the Yellow Book just because an audit involves a town or a charity. Something has to say so: a statute, a grant's terms, a contract, an agency's policy.\n\nIn practice something nearly always does. When public money is handed out, the giver usually writes in, \"and if you are audited, use Government Auditing Standards.\" That is why it turns up so often in cities, federal agencies, and nonprofits.\n\nSo the first step is to read the papers, not to guess from the type of client. A business can fall under it through one contract, and a charity that lives on private gifts may never meet it.",
+          "text": "The client being a town or charity is not enough. Something must require GAGAS, such as a law, contract, grant agreement, or agency policy.\n\nGovernment grants often require it, which is why it is common for cities and nonprofits. So read the documents. A business can fall under it through one contract, and a privately funded charity may not.",
           "followups": [
             "Who issues the Yellow Book?",
             "Does it cover performance audits too?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-governmental-auditing.when-gagas-applies.card-plain": 1,
+        "aud-governmental-auditing.when-gagas-applies.card-plain": 2,
         "aud-governmental-auditing.when-gagas-applies.card-example": 1,
         "aud-governmental-auditing.when-gagas-applies.card-matters": 1
       }
@@ -100,9 +100,9 @@
       "hash": "491df64bbaaa",
       "answers": [
         {
-          "id": "aud-governmental-auditing.gagas-cpe-hours.card-plain.v1",
+          "id": "aud-governmental-auditing.gagas-cpe-hours.card-plain.v2",
           "preset": "card-plain",
-          "text": "Three rules, three aims. Eighty hours in two years keeps auditors learning. Twenty in each year stops them from putting it all off until the last month. And 24 on government topics makes sure that they know the field that they are auditing.\n\nThat last one makes sense if you think of a CPA who knows retail inside out. Fund accounting, grants, and bidding rules would be new. Eighty hours on revenue recognition would not help much with a school district.\n\nThe rules overlap rather than add up. The 24 are part of the 80, and the hours taken in each year count toward both totals.",
+          "text": "The 80 hours every two years keep auditors learning. The 20-hour yearly minimum stops them from leaving it all to the end. The 24 government-related hours make sure they know the field they audit, such as fund accounting and grants.\n\nThese overlap: the 24 are part of the 80.",
           "followups": [
             "Can anyone be exempt from these hours?",
             "How are hours prorated for a new auditor?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "aud-governmental-auditing.gagas-cpe-hours.card-plain": 1,
+        "aud-governmental-auditing.gagas-cpe-hours.card-plain": 2,
         "aud-governmental-auditing.gagas-cpe-hours.card-example": 1,
         "aud-governmental-auditing.gagas-cpe-hours.card-matters": 1
       }
@@ -241,9 +241,9 @@
       "hash": "4f6f8849cf81",
       "answers": [
         {
-          "id": "aud-governmental-auditing.gagas-extra-reporting.card-plain.v1",
+          "id": "aud-governmental-auditing.gagas-extra-reporting.card-plain.v2",
           "preset": "card-plain",
-          "text": "Lenders mostly want to know whether the numbers are right. People who hand out public money want to know two more things: is the cash box well guarded, and were our rules followed?\n\nAn ordinary audit touches on both, but the public report says little about them. GAGAS makes the auditor write down what it found.\n\nIt stops short of an opinion. The auditor tested controls and compliance only as far as it needed to for the financial statements. That is enough to report what turned up, but not enough to say \"the controls are good\" or \"every rule was kept\". So it is a report of findings, not a grade.",
+          "text": "Users of public money want to know whether the money is well controlled and rules were followed, not just whether the numbers are right.\n\nSo GAGAS has the auditor report findings on controls over financial reporting and on compliance. There is no opinion, because testing only went as far as the financial audit needed.",
           "followups": [
             "Is the report separate from the opinion?",
             "When would there be an opinion on compliance?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "aud-governmental-auditing.gagas-extra-reporting.card-plain": 1,
+        "aud-governmental-auditing.gagas-extra-reporting.card-plain": 2,
         "aud-governmental-auditing.gagas-extra-reporting.card-example": 1,
         "aud-governmental-auditing.gagas-extra-reporting.card-matters": 1
       }
@@ -441,9 +441,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-example.v1",
+          "id": "aud-governmental-auditing.outside-reporting-funding-agency.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Foundation, a nonprofit, gets $2 million a year from a state health agency. Its auditor, working under GAGAS, finds that a program manager billed the grant for $350,000 of nurses' hours that were never worked, an amount material to the statements.\n\nThe director says that she will \"look into it\" and does nothing. The auditor tells the **board** in April. The board talks about it and puts it off. By June, with nothing done, the auditor reports the failure **directly to the state health agency**.\n\nIf the board had dismissed the manager and told the agency in May, the auditor would not have had to go outside. Nor would dismissing the auditor in May have ended its duty.",
+          "text": "A state agency funds Polar Foundation. Its auditor finds $350,000 of nurses' hours billed to the grant but never worked, a material amount. The director does nothing, so the auditor tells the board in April. By June the board still has not acted, so the auditor reports directly to the state health agency.\n\nIf the board had dismissed the manager and told the agency, the auditor would not have needed to.",
           "followups": [
             "What if the fraud involved only private donations?",
             "What if the board says it already told the agency?",
@@ -467,7 +467,7 @@
       ],
       "versions": {
         "aud-governmental-auditing.outside-reporting-funding-agency.card-plain": 1,
-        "aud-governmental-auditing.outside-reporting-funding-agency.card-example": 1,
+        "aud-governmental-auditing.outside-reporting-funding-agency.card-example": 2,
         "aud-governmental-auditing.outside-reporting-funding-agency.card-matters": 1
       }
     },

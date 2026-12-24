@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00002",
+  "hash": "2d604d525c16",
+  "answers": [
+    {
+      "id": "TBS-ISC-00002.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A process narrative should describe the process as management has approved it to operate. When a walkthrough finds that practice differs, the reason for the difference decides what to do.\n\n- **Approved change, risks still covered.** Revise the narrative to current practice.\n- **Documented control skipped, late, or done by the wrong person.** Keep the control as written and report a deviation.\n- **Step that adds no control, with approval to stop it.** Remove it.\n- **Control that is not in place.** Do not describe it. Report a control gap, and add it once it exists.\n\nEach marked passage here needs that test, using what internal audit saw and who approved it. See [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
+      "followups": [
+        "How does a deviation differ from a control gap?",
+        "What can a walkthrough not show?",
+        "Why should a narrative not simply copy current practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00002.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Customers mail payments to a lockbox\".** Keep the original text. The CFO approved the lockbox, and employees no longer handle these checks, covering the theft risk.\n2. **\"Checks that still arrive at the office\".** Keep the original text. The Walkthrough Notes confirm this procedure, with a log and weekly agreements that internal audit inspected.\n3. **\"The AR clerk applies each payment\".** Use \"The ERP system applies each payment whose invoice number and amount match an open invoice, and the AR clerk applies the rest from the check images and payment details.\" The change was approved. The system applied 181 of 212 payments on November 12.\n4. **\"Each day, the AR clerk compares\".** Use the version where the general accountant compares daily and does not handle cash or post receivables. The AR clerk doing it is a deviation, so report it and keep the control.\n5. **\"The AR clerk prints\".** Delete the text. Nobody uses the printout, the journal is in the ERP system, and the controller approved stopping it.\n6. **\"Each week, the AR manager reviews\".** Keep the original text. The walkthrough found the review performed as written.\n7. **\"Only the AR manager can issue\".** Say that the AR manager issues credit memos and that both the AR manager's and AR clerk's ERP roles allow it. The restriction is not in place, so report a control gap, even though the clerk has never used the access.\n8. **\"The general accountant prepares\".** Use the version with 10 business days. Finishing late in September was a deviation, and the requirement remains, so do not loosen it to 20.",
+      "followups": [
+        "Why is the clerk's unused credit memo access a problem?",
+        "Who reports deviations, and what happens to the narrative?",
+        "Why is automatic cash application an acceptable change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00002.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Cash Receipts Narrative.** This is the approved process before any changes. Compare each marked passage with the matching paragraph, watching for who performs each step, how often, and any time limit.\n\n**Walkthrough Notes.** Check the lockbox passages against the row for paragraphs 1 and 2, and each later passage against its own paragraph's row. For each difference, note who performs the step now, who approved any change, whether the old risk is still covered, and what internal audit inspected. For credit memos, compare what the access listing allows with what has actually happened.\n\n**Process Documentation Standard.** Section 3.1 covers how to describe steps and system access. Section 3.2 gives four treatments, (a) to (d). Pick one for each difference you find, and it tells you whether to revise, keep, remove, or leave out the step.",
+      "followups": [
+        "What does a walkthrough involve?",
+        "When should a narrative be revised to current practice?",
+        "How should system access be described in a narrative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00002.tbs-concept": 1,
+    "TBS-ISC-00002.tbs-steps": 1,
+    "TBS-ISC-00002.tbs-exhibits": 1
+  }
+}

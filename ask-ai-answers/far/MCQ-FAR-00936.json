@@ -3,33 +3,33 @@
   "hash": "9c31dd246a37",
   "answers": [
     {
-      "id": "MCQ-FAR-00936.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00936.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Record the debit memo in the ledger and in Panda's payables account.\" When two records disagree, the one that matches the source document is right. Kodiak's debit memo shows the stoves went back to Panda on December 18, and the perpetual records, at $146,000, reflect that. The ledger, at $148,500, does not.\n\n**Add the stoves back to the perpetual records to agree with the ledger.** This fixes the wrong record. The stoves are gone, so the perpetual records are correct. Adding them back would make both records show $148,500, including $2,500 of goods Kodiak no longer has.\n\n**Write the $2,500 off to cost of goods sold as inventory shrinkage.** Shrinkage is goods lost or stolen, with no document to explain them. These goods have one: they were returned, and Panda owes Kodiak a credit. Charging cost of goods sold would overstate it by $2,500 and leave accounts payable overstated by $2,500.\n\n**Wait for Panda's credit memo before recording the return.** Kodiak's own debit memo is the source document for a return that has already happened. Panda's delay in issuing its credit is a timing difference on the vendor's side, which appears when Kodiak reconciles Panda's statement. It is not a reason to leave Kodiak's books wrong at year-end.\n\n**Record the debit memo in the ledger and in Panda's payables account.** This is the answer. The entry brings the ledger to $148,500 - $2,500 = $146,000, in agreement with the perpetual records:\n\n```journal\nDec 31, Year 2\nDr. Accounts payable[l] 2,500\nCr. Inventory[a] 2,500\n```\n\nThe debit memo must also post to Panda's account in the payables subledger. Otherwise the ledger's accounts payable would fall by $2,500 while the subledger did not, and the payables reconciliation would be off by $2,500.",
+      "text": "The answer is \"Record the debit memo in the ledger and in Panda's payables account.\" The debit memo shows the stoves were returned, and only the ledger and subledger missed it.\n\n**Add the stoves back to the perpetual records to agree with the ledger.** This changes the correct record. The stoves are gone.\n\n**Write the $2,500 off to cost of goods sold as inventory shrinkage.** Shrinkage is loss with no explanation. This return is documented.\n\n**Wait for Panda's credit memo before recording the return.** The return already happened, and Kodiak's debit memo supports it.\n\n**Record the debit memo in the ledger and in Panda's payables account.** This is the answer. The ledger becomes $148,500 - $2,500 = $146,000:\n\n```journal\nDec 31, Year 2\nDr. Accounts payable[l] 2,500\nCr. Inventory[a] 2,500\n```\n\nPost it to Panda's subledger account too, or the payables reconciliation will be off.",
       "followups": [
         "What if Panda had already issued its credit memo?",
         "How does this return show on Panda's vendor statement?",
         "What if the stoves were still in the warehouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00936.mcq-concept.v1",
+      "id": "MCQ-FAR-00936.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to decide which of two disagreeing records to correct. The rule the chapter applies: the record that matches the source document is right, whichever record it is, and a ledger entry is made only when the ledger is the one that is wrong.\n\nHere the source document is Kodiak's debit memo for the returned stoves. Compare each record with it:\n\n| Record | Balance | Reflects the return? |\n|---|---:|---|\n| Perpetual records | $146,000 | Yes, the warehouse removed the stoves |\n| General ledger | $148,500 | No |\n| Payables subledger | | No |\n\nThe perpetual records are right, so they stay as they are. The ledger and the payables subledger both missed the debit memo, so both are corrected. A purchase return reduces inventory and the amount owed to the vendor, so the entry debits accounts payable and credits inventory for $2,500.\n\nTwo other ideas sit behind the wrong choices. Shrinkage is only what is left after every documented difference has been explained, so a documented return is never shrinkage. And a vendor that has not yet issued its credit memo creates a timing difference on the vendor's side, which clears when the vendor catches up; it does not change what Kodiak's own books should show. The chapter's exercise treats a $2,000 return the same way in [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-2).",
+      "text": "When two records disagree, the one matching the source document is right. Only a wrong ledger gets a ledger entry.\n\nHere the debit memo shows the return:\n\n| Record | Balance | Reflects the return? |\n|---|---:|---|\n| Perpetual records | $146,000 | Yes, the warehouse removed the stoves |\n| General ledger | $148,500 | No |\n| Payables subledger | | No |\n\nSo fix the ledger and subledger. A return reduces inventory and the amount owed.\n\nA documented return is never shrinkage. A missing vendor credit memo is a timing difference on the vendor's side and does not change Kodiak's books.\n\nSee [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-2).",
       "followups": [
         "When is a difference really inventory shrinkage?",
         "How is the payables subledger reconciled to the ledger?",
         "What makes something a vendor-side timing difference?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00936.mcq-explain-choices": 1,
-    "MCQ-FAR-00936.mcq-concept": 1,
+    "MCQ-FAR-00936.mcq-explain-choices": 2,
+    "MCQ-FAR-00936.mcq-concept": 2,
     "MCQ-FAR-00936.mcq-remember": 1
   }
 }

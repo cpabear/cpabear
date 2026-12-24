@@ -3,16 +3,16 @@
   "hash": "6e9f6e616d9c",
   "answers": [
     {
-      "id": "MCQ-REG-01145.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01145.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $71,000. Each K-1 item goes where it would go if the partner earned it directly, and the ordinary business income, rental real estate income, and guaranteed payments all go on Schedule E, Part II.\n\n**$45,000.** This counts only the ordinary business income. That income is on Schedule E, Part II, but so are the rental real estate income and the guaranteed payments passed through on the K-1.\n\n**$51,000.** This leaves out the $20,000 of guaranteed payments, as if they went only on Schedule SE. Guaranteed payments are ordinary income reported on Schedule E, Part II. Because they are for services, they are also self-employment income on Schedule SE, but that is in addition to Schedule E, not instead of it.\n\n**$65,000.** This leaves out the $6,000 of rental real estate income, as if it belonged in Part I. Part I is for rental property the taxpayer owns directly; a share of rental real estate income passed through on a K-1 goes in Part II, where the passive activity rules apply.\n\n**$71,000.** This is the answer: $45,000 + $6,000 + $20,000.\n\nThe other items go elsewhere:\n\n| K-1 item | Where it goes |\n|---|---|\n| Interest, $1,500, and qualified dividends, $2,500 | Schedule B |\n| Net long-term capital gain, $3,000 | Schedule D |\n| Tax-exempt interest, $1,000 | Form 1040, line 2a (reported, not taxed) |\n| Cash distributions, $25,000 | Not income; they reduce basis |",
+      "text": "The answer is $71,000. Ordinary business income, rental real estate income, and guaranteed payments passed through on a K-1 all go on Schedule E, Part II.\n\n**$45,000.** This counts only the ordinary business income and misses the rent and the guaranteed payments.\n\n**$51,000.** This leaves out the $20,000 of guaranteed payments. They go on Schedule E, Part II, and also on Schedule SE, not on Schedule SE instead.\n\n**$65,000.** This leaves out the $6,000 of rental real estate income, as if it went in Part I. Part I is for property the taxpayer owns directly.\n\n**$71,000.** This is the answer: $45,000 + $6,000 + $20,000.\n\nThe interest and dividends go on Schedule B, and the capital gain on Schedule D. Tax-exempt interest is reported but not taxed. Distributions are not income.",
       "followups": [
         "How much of Ava's K-1 income is self-employment income?",
         "Why must tax-exempt interest be reported at all?",
         "Do the passive rules apply to Ava's rental income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01145.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01145.mcq-explain-choices": 1,
+    "MCQ-REG-01145.mcq-explain-choices": 2,
     "MCQ-REG-01145.mcq-concept": 1,
     "MCQ-REG-01145.mcq-steps": 1
   }

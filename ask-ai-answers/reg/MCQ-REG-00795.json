@@ -3,45 +3,45 @@
   "hash": "10ad50e736cf",
   "answers": [
     {
-      "id": "MCQ-REG-00795.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00795.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $18,000. Jamie's $30,000 of basis is half of her $60,000 of losses and deductions, so half of each item is allowed, including half of the $36,000 ordinary loss.\n\n**$18,000.** This is the answer. Total basis is $18,000 + $12,000 = $30,000. Losses and deductions total $36,000 + $12,000 + $12,000 = $60,000. The ratio is $30,000 ÷ $60,000 = 50%, so Jamie deducts $18,000 of the ordinary loss, $6,000 of the §1231 loss, and $6,000 of the contributions. The other half of each is suspended and keeps its character.\n\n**$22,500.** This prorates the basis over the two losses but leaves out the charitable contributions: $30,000 × $36,000 ÷ $48,000 = $22,500. Separately stated deductions, contributions included, share in the proration with the losses.\n\n**$30,000.** This applies all of Jamie's basis to the ordinary loss first. The limit does not fall on any one item first; the available basis is spread over all of the year's loss and deduction items in proportion to their size.\n\n**$36,000.** This ignores the basis limit altogether. Losses and deductions pass through only up to stock basis plus debt basis, here $30,000, and the year's items total twice that.\n\nJamie's material participation, and the instruction to work before the at-risk and passive activity limits, leave the basis limit as the only one in play.",
+      "text": "The answer is $18,000. Jamie's basis is $18,000 + $12,000 = $30,000, half of her $60,000 of losses and deductions, so half of each item is allowed.\n\n**$18,000.** This is the answer. The items total $36,000 + $12,000 + $12,000 = $60,000. The allowed ratio is $30,000 ÷ $60,000 = 50%, and 50% × $36,000 = $18,000. The rest is suspended.\n\n**$22,500.** This spreads the basis over the two losses only, which total $36,000 + $12,000 = $48,000: $30,000 × $36,000 ÷ $48,000. The charitable contributions must share in the limit too.\n\n**$30,000.** This applies all the basis to the ordinary loss first. No item goes first; basis is spread over all of them in proportion to their size.\n\n**$36,000.** This ignores the basis limit. Losses and deductions pass through only up to stock plus debt basis, here $30,000.",
       "followups": [
         "Does the suspended §1231 loss stay a §1231 loss?",
         "Can Jamie choose which items to deduct first?",
         "What if Jamie's debt basis were $30,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00795.mcq-concept.v2",
+      "id": "MCQ-REG-00795.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how the basis limit is allocated when a shareholder's losses and deductions for the year exceed stock and debt basis. The limit does not fall on the ordinary loss first, and the shareholder does not get to choose which items to use. Instead, basis is spread across all of the year's loss and deduction items in proportion to their size, separately stated items included.\n\nThe rule:\n\n- Each item is allowed in the ratio of total basis to total losses and deductions.\n- The disallowed part of each item is suspended and keeps its character, so a suspended §1231 loss comes back later as a §1231 loss.\n- Nondeductible expenses are not part of the proration; they reduce basis before the losses.\n\nApplied to Jamie, with $30,000 of basis against $60,000 of items, the ratio is 50%:\n\n| Item | Amount | Allowed (50%) | Suspended |\n|---|---:|---:|---:|\n| Ordinary business loss | $36,000 | $18,000 | $18,000 |\n| Net §1231 loss | 12,000 | 6,000 | 6,000 |\n| Charitable contributions | 12,000 | 6,000 | 6,000 |\n| Total | $60,000 | $30,000 | $30,000 |\n\nSo Jamie deducts $18,000 of the ordinary loss. The suspended amounts carry forward until she has basis to absorb them. See [Allocating a loss that exceeds basis](/reg/taxation-of-entities/s-corporation#allocating-a-loss-that-exceeds-basis).",
+      "text": "When losses and deductions exceed stock plus debt basis, the shareholder cannot choose which to use. Basis is spread over all of them in proportion to their size, separately stated items included.\n\n- Each item is allowed in the ratio of total basis to total losses and deductions.\n- The disallowed part is suspended and keeps its character, so a suspended §1231 loss returns later as a §1231 loss.\n- Nondeductible expenses are not prorated. They reduce basis before the losses do.\n\nJamie has basis for half of her items, so half of the ordinary loss is deductible now. See [Allocating a loss that exceeds basis](/reg/taxation-of-entities/s-corporation#allocating-a-loss-that-exceeds-basis).",
       "followups": [
         "What happens to the suspended items if Jamie sells her stock?",
         "How could Jamie restore basis to use the suspended items?",
         "Would a $5,000 penalty change the 50% ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00795.mcq-steps.v2",
+      "id": "MCQ-REG-00795.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find total basis.** Stock basis of $18,000 + debt basis of $12,000 = $30,000.\n2. **Total the loss and deduction items.** $36,000 + $12,000 + $12,000 = $60,000. Include the charitable contributions, since separately stated deductions share in the limit.\n3. **Compare.** $60,000 exceeds $30,000, so the limit applies.\n4. **Compute the allowed ratio.** $30,000 ÷ $60,000 = 50%.\n5. **Apply it to the ordinary loss.** 50% × $36,000 = $18,000.\n6. **Check the other items.** 50% × $12,000 = $6,000 of the §1231 loss and $6,000 of the contributions. Allowed in total: $18,000 + $6,000 + $6,000 = $30,000, which equals basis.\n7. **Answer.** Jamie may deduct $18,000 of the ordinary loss; $18,000 is suspended.\n\nOn the exam, list every loss and deduction item before you prorate. Leaving out one separately stated item, as the $22,500 choice does, changes the ratio for all the others.",
+      "text": "1. **Find total basis.** $18,000 stock + $12,000 debt = $30,000.\n2. **Total all loss and deduction items.** $36,000 + $12,000 + $12,000 = $60,000. Include the charitable contributions.\n3. **Find the allowed ratio.** $30,000 ÷ $60,000 = 50%.\n4. **Apply it to the ordinary loss.** 50% × $36,000 = **$18,000**. The other $18,000 is suspended.\n\nList every item before you prorate. Leaving out the contributions changes the ratio and gives $22,500.",
       "followups": [
         "What if there had been no charitable contributions?",
         "What if Jamie's stock basis were $42,000?",
         "How much of the contributions is suspended?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00795.mcq-explain-choices": 2,
-    "MCQ-REG-00795.mcq-concept": 2,
-    "MCQ-REG-00795.mcq-steps": 2
+    "MCQ-REG-00795.mcq-explain-choices": 3,
+    "MCQ-REG-00795.mcq-concept": 3,
+    "MCQ-REG-00795.mcq-steps": 3
   }
 }

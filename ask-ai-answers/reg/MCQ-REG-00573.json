@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00573.mcq-steps.v1",
+      "id": "MCQ-REG-00573.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Child tax credit.** Her son is under 17 with an SSN: $2,200. MAGI of $83,000 is far below the $200,000 threshold, so there is no phase-out.\n2. **Eligible care expenses.** She paid $4,000, but the limit for one qualifying individual is $3,000, and her earned income is far higher. Eligible expenses: $3,000.\n3. **AGI above the plateau.** $83,000 - $75,000 = $8,000.\n4. **Rate reduction.** A head of household uses $2,000 steps: $8,000 ÷ $2,000 = 4 points.\n5. **Rate.** 35% - 4% = 31%.\n6. **Care credit.** $3,000 × 31% = $930.\n7. **Total.** $2,200 + $930 = $3,130.\n\nOn the exam, check the filing status before you count steps. Above the plateau, this credit's rate falls 1 point per $2,000 on a single or head of household return and per $4,000 on a joint one.",
+      "text": "1. **Child tax credit.** The son is under 17 with an SSN: $2,200. MAGI is below the phase-out.\n2. **Care expenses.** One child limits them to $3,000 of the $4,000.\n3. **Excess AGI.** The 35% rate holds to $75,000, so the excess is $83,000 - $75,000 = $8,000.\n4. **Rate.** A head of household loses 1 point per $2,000: 4 points, so 35% - 4% = 31%.\n5. **Care credit.** $3,000 × 31% = $930.\n6. **Total.** $2,200 + $930 = **$3,130**.",
       "followups": [
         "What if Nell paid only $2,500 for day care?",
         "How would excluded employer assistance change the care credit?",
         "What if Nell had two children in day care?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00573.mcq-explain-choices": 1,
     "MCQ-REG-00573.mcq-concept": 1,
-    "MCQ-REG-00573.mcq-steps": 1
+    "MCQ-REG-00573.mcq-steps": 2
   }
 }

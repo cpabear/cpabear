@@ -3,16 +3,16 @@
   "hash": "4aa9a338f0a2",
   "answers": [
     {
-      "id": "MCQ-ISC-00832.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00832.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Management accounting. An ERP system's modules share one database, but each supports its own business functions, and cost centers, profit centers, and product costing belong to management accounting.\n\n**Production planning.** This module holds the bills of materials, production schedules, and capacity plans that Panda's engineers maintain. It is the tempting choice because the work concerns products, but production planning supplies quantities and schedules. It does not set standard costs or measure departments and product lines.\n\n**Management accounting.** This is the answer. Setting a standard cost for each product is product costing, tracking each factory department's spending is cost center accounting, and comparing product-line margins is profit center accounting. All three sit in the management accounting module.\n\n**Financial accounting.** This module covers the general ledger, accounts payable, accounts receivable, fixed assets, and financial reporting. It records the company's transactions and produces its financial statements, not the internal view of what each product or department costs and earns.\n\n**Sales and distribution.** This module covers sales orders, pricing, shipping, billing, and customer records. Its sales data feeds the product-line margins, but it does not cost products or track cost centers.\n\n| Module | What it handles |\n|---|---|\n| Management accounting | Cost centers, profit centers, product costing |\n| Production planning | Bills of materials, scheduling, capacity planning |\n| Financial accounting | General ledger, payables, receivables, fixed assets, reporting |\n| Sales and distribution | Orders, pricing, shipping, billing, customer records |",
+      "text": "The answer is management accounting. Standard costs, cost centers, and profit centers belong to that module.\n\n**Production planning.** This holds bills of materials, schedules, and capacity plans. It does not set standard costs or measure departments.\n\n**Management accounting.** This is the answer. It handles product costing, cost centers, and profit centers.\n\n**Financial accounting.** This covers the ledger, payables, receivables, assets, and financial statements, not internal cost and margin analysis.\n\n**Sales and distribution.** This covers orders, pricing, shipping, and billing. Its data feeds margins but does not cost products.",
       "followups": [
         "What does the treasury module of an ERP system handle?",
         "Why does integration make one module's weakness spread?",
         "Which module handles requisitions and receiving?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00832.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00832.mcq-explain-choices": 1,
+    "MCQ-ISC-00832.mcq-explain-choices": 2,
     "MCQ-ISC-00832.mcq-concept": 1
   }
 }

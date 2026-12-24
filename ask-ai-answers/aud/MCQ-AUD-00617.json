@@ -3,33 +3,33 @@
   "hash": "3282a22ade24",
   "answers": [
     {
-      "id": "MCQ-AUD-00617.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00617.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is nonsampling risk; not reduced. To test completeness, the auditor has to sample from a population that would contain the omitted items. Vouching balances from Polar's payables listing points the wrong way: an unrecorded liability is not on the listing, so it can never be selected. A wrong conclusion caused by a procedure that cannot detect the problem is nonsampling risk, and sample size does nothing for it.\n\n**Risk of incorrect acceptance; reduced.** Incorrect acceptance is a sampling risk: a sample makes a misstated balance look fairly stated because of which items happened to be drawn. Here no draw from the listing could find an unrecorded payable, so the problem is the direction of the test, not the luck of the sample.\n\n**Risk of incorrect rejection; reduced.** Incorrect rejection is the risk of concluding that a fairly stated balance is misstated, an efficiency risk. The 40 balances showed no exceptions, so the auditor is not about to reject anything; the worry runs the other way.\n\n**Nonsampling risk; not reduced.** This is the answer. Doubling to 80 balances draws 40 more items from a listing that cannot contain an unrecorded liability. The fix is a change of population, such as cash disbursements after year-end or receiving reports, traced into the records.\n\n**Nonsampling risk; reduced.** The risk is named correctly, but a larger sample reduces only sampling risk. Nonsampling risk is addressed by planning and supervision, which here means changing the population.",
+      "text": "The answer is nonsampling risk; not reduced. An unrecorded liability is not on the payables listing, so vouching balances from that listing can never find it. Using a procedure that cannot detect the problem is nonsampling risk, which sample size does not reduce.\n\n**Risk of incorrect acceptance; reduced.** Incorrect acceptance is a sampling risk: the items that happen to be drawn make a misstated balance look fair. Here no draw from the listing could find an unrecorded payable.\n\n**Risk of incorrect rejection; reduced.** This is the risk of concluding that a fairly stated balance is misstated. With no exceptions found, the auditor is not about to reject anything.\n\n**Nonsampling risk; not reduced.** This is the answer. Forty more balances come from the same listing. The fix is a different population, such as cash disbursements after year-end or receiving reports, traced into the records.\n\n**Nonsampling risk; reduced.** The risk is named correctly, but a larger sample reduces only sampling risk.",
       "followups": [
         "Which population would test completeness of payables?",
         "What does vouching the 40 balances actually show?",
         "How do planning and supervision reduce nonsampling risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00617.mcq-concept.v1",
+      "id": "MCQ-AUD-00617.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question combines two parts of the chapter: choosing the population, and the difference between sampling and nonsampling risk.\n\n**The direction of the test.** To test existence, the auditor samples recorded items and looks for support. To test completeness, it samples from a population that would contain the omitted items, such as cash disbursements after year-end or receiving reports, and traces them into the records. An omitted payable is not on the payables listing, so sampling the listing cannot find it.\n\n**The two kinds of risk.** Sampling risk comes from testing only part of a population, and a larger sample reduces it. Nonsampling risk is the risk of a wrong conclusion for any other reason, such as choosing a procedure that cannot detect the problem, misreading the evidence, or failing to recognize a deviation. A larger sample does nothing for it; adequate planning, supervision, and quality management reduce it.\n\nAt Polar, the staff auditor vouched 40 recorded balances to vendor invoices and found no exceptions. That is evidence that those recorded payables exist, but it says nothing about payables that were never recorded. If the auditor concluded that payables were complete, the conclusion could be wrong for a reason unrelated to which balances were drawn, which makes the risk nonsampling risk. Doubling the sample to 80 balances would pull more items from the same listing and leave that risk where it is. So the answer is nonsampling risk; not reduced. See [Sampling Risk and Nonsampling Risk](/aud/audit-sampling/audit-sampling-concepts#sampling-risk-and-nonsampling-risk).",
+      "text": "Two ideas decide this.\n\n**The direction of the test.** To test existence, the auditor samples recorded items and looks for support. To test completeness, the auditor samples from a population that would contain the omitted items, such as cash disbursements after year-end or receiving reports, and traces them into the records.\n\n**The two kinds of risk.** Sampling risk comes from testing only part of a population, and a larger sample reduces it. Nonsampling risk is a wrong conclusion for any other reason, such as a procedure that cannot detect the problem. Planning, supervision, and quality management reduce it.\n\nPolar's test shows that recorded payables exist but says nothing about unrecorded ones. See [Sampling Risk and Nonsampling Risk](/aud/audit-sampling/audit-sampling-concepts#sampling-risk-and-nonsampling-risk).",
       "followups": [
         "How is tracing different from vouching?",
         "Is the clean result useful for testing existence?",
         "What are other examples of nonsampling risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00617.mcq-explain-choices": 1,
-    "MCQ-AUD-00617.mcq-concept": 1,
+    "MCQ-AUD-00617.mcq-explain-choices": 2,
+    "MCQ-AUD-00617.mcq-concept": 2,
     "MCQ-AUD-00617.mcq-remember": 1
   }
 }

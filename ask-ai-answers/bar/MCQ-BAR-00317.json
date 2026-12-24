@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00317.mcq-concept.v1",
+      "id": "MCQ-BAR-00317.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how each input to the Black-Scholes model moves the value of a call option, holding the others constant. The exam does not ask you to solve the formula, only to reason about direction.\n\nA call is the right to buy the stock at the exercise price. It pays off when the stock rises above that price. So anything that raises the chance or size of that payoff, or lowers what the holder must pay, makes the call worth more:\n\n| Input | Effect on a call | Why |\n|---|---|---|\n| Higher stock price | Raises value | Closer to, or further into, the money |\n| Higher exercise price | Lowers value | The holder must pay more to exercise |\n| More time to expiration | Raises value | More time for the price to rise |\n| Higher risk-free rate | Raises value | Lowers the present value of the exercise price |\n| Higher volatility | Raises value | Bigger swings, with the loss capped at the premium |\n| Higher expected dividends | Lowers value | Dividends lower the stock price, and the holder does not receive them |\n\nOnly two inputs lower a call's value: the exercise price and expected dividends. The exercise price is not among the choices, so higher expected dividends is the answer. Dividends work against a call holder because they move value out of the stock, through a lower share price, to the shareholders who receive them. See [Black-Scholes Option Pricing Model](/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model).",
+      "text": "A **call** is the right to buy stock at the exercise price. Whatever makes its payoff bigger or likelier, or exercise cheaper, raises its value.\n\n| Input | Effect on a call | Why |\n|---|---|---|\n| Higher stock price | Raises value | Closer to, or further into, the money |\n| Higher exercise price | Lowers value | The holder must pay more to exercise |\n| More time to expiration | Raises value | More time for the price to rise |\n| Higher risk-free rate | Raises value | Lowers the present value of the exercise price |\n| Higher volatility | Raises value | Bigger swings, with the loss capped at the premium |\n| Higher expected dividends | Lowers value | Dividends lower the stock price, and the holder does not receive them |\n\nEach effect holds the other inputs constant. See [Black-Scholes Option Pricing Model](/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model).",
       "followups": [
         "What assumptions does the basic Black-Scholes model make?",
         "How do these inputs affect a put option?",
         "Why does a higher interest rate help a call?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00317.mcq-explain-choices": 1,
-    "MCQ-BAR-00317.mcq-concept": 1,
+    "MCQ-BAR-00317.mcq-concept": 2,
     "MCQ-BAR-00317.mcq-remember": 1
   }
 }

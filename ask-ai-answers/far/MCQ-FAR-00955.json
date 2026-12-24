@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00955.mcq-concept.v1",
+      "id": "MCQ-FAR-00955.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a goods received not invoiced accrual is measured, and why its cutoff must match the payables balance.\n\n**The idea.** When goods arrive before their invoice, the company owns them and owes for them, but the payables system has nothing to record yet. So at year-end it accrues GRNI from its receiving reports that have no matched invoice. Together, accounts payable (invoiced) and GRNI (not yet invoiced) cover everything received and unpaid.\n\n**The rule.** For the two to fit together without gaps or overlap, the GRNI list must be run at the same cutoff as the payables balance. A list run a day early gets that day wrong both ways:\n\n| | Amount |\n|---|---:|\n| GRNI list, December 30 | $13,700 |\n| Less: invoice entered in payables December 31 | (3,200) |\n| Add: goods received December 31, not invoiced | 2,100 |\n| GRNI at December 31 | $12,600 |\n\nLeave the $3,200 in and it is counted in both GRNI and accounts payable. Leave the $2,100 out and a liability for owned goods is missing.\n\nThe chapter's exercise found the same double count: the GRNI list included a receiving report whose invoice was entered the next day, and the correct accrual was $10,500, not $13,700. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "text": "When goods arrive before the invoice, the company owes for them, so it accrues GRNI from unmatched receiving reports. Accounts payable plus GRNI should cover everything received and unpaid, with no gap or overlap.\n\nSo the list must use the same cutoff as payables:\n\n| | Amount |\n|---|---:|\n| GRNI list, December 30 | $13,700 |\n| Less: invoice entered in payables December 31 | (3,200) |\n| Add: goods received December 31, not invoiced | 2,100 |\n| GRNI at December 31 | $12,600 |\n\nSee [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
       "followups": [
         "Where do receiving reports come into the payables close?",
         "How does GRNI affect the inventory count reconciliation?",
         "Is GRNI accounts payable or an accrued liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00955.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00955.mcq-explain-choices": 1,
-    "MCQ-FAR-00955.mcq-concept": 1,
+    "MCQ-FAR-00955.mcq-concept": 2,
     "MCQ-FAR-00955.mcq-steps": 1
   }
 }

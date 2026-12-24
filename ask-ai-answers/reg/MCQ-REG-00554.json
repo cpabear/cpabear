@@ -3,33 +3,33 @@
   "hash": "b3986f1d0392",
   "answers": [
     {
-      "id": "MCQ-REG-00554.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00554.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the bargain element of incentive stock options exercised and held. Only AMT caused by a deferral item, a difference that reverses in a later year, becomes a minimum tax credit. The other three choices are exclusion items, which never reverse.\n\n**Interest received on private activity bonds.** This is an exclusion item. The interest is exempt from the regular tax every year and counted by the AMT every year, so the difference never turns around. The AMT it causes is a permanent cost.\n\n**The add-back of state and local taxes.** Also an exclusion item. The AMT never allows the deduction, in this year or any other, so there is nothing to reverse later and no credit.\n\n**The add-back of the standard deduction.** The same as the state and local tax add-back: the AMT never allows it, so the AMT it causes is never recovered.\n\n**The bargain element of incentive stock options exercised and held.** This is the answer. The AMT counts the bargain element at exercise, which gives the shares a higher basis for the AMT than for the regular tax. When the shares are sold, the AMT gain is smaller than the regular gain, so the difference reverses. So that the same income is not taxed twice, the AMT it caused becomes a credit that carries forward with no time limit.",
+      "text": "The answer is the bargain element of incentive stock options exercised and held. Only AMT from a deferral item, a difference that reverses later, becomes a minimum tax credit. Exclusion items never reverse.\n\n**Interest received on private activity bonds.** This is an exclusion item: the regular tax never counts it and AMT always does.\n\n**The add-back of state and local taxes.** AMT never allows this deduction in any year, so nothing reverses and no credit arises.\n\n**The add-back of the standard deduction.** AMT never allows it either, so this AMT is a permanent cost.\n\n**The bargain element of incentive stock options exercised and held.** This is the answer. AMT taxes it at exercise, raising the AMT basis, so the AMT gain at sale is smaller. The credit carries forward with no time limit.",
       "followups": [
         "How is the minimum tax credit computed?",
         "When can the credit reduce the regular tax?",
         "What if the ISO shares were sold the same year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00554.mcq-concept.v1",
+      "id": "MCQ-REG-00554.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two kinds of AMT adjustments and why only one of them earns a credit.\n\nIn plain English, some AMT adjustments are permanent and others only change when income is taxed. If the AMT taxes income early that the regular tax will reach later, the taxpayer would pay tax on it twice unless the law gives something back. The minimum tax credit is what it gives back.\n\n| Kind | What it is | Examples | Credit? |\n|---|---|---|---|\n| Exclusion items | Permanent differences that never reverse | Standard deduction add-back, state and local tax add-back, private activity bond interest | No |\n| Deferral items | Timing differences that reverse later | ISO bargain element, 150% declining balance depreciation | Yes |\n\nThe credit is the AMT paid minus the AMT that would have been owed if the exclusion items had been the only adjustments. It carries forward with no time limit and is nonrefundable.\n\nOf the four choices, only the bargain element on incentive stock options exercised and held is a deferral item. The AMT counts it at exercise, which raises the shares' AMT basis, and it reverses as a smaller AMT gain when the shares are sold. See [The Minimum Tax Credit](/reg/taxation-of-individuals/tax-computation-and-credits#the-minimum-tax-credit).",
+      "text": "Some AMT adjustments are permanent. Others only change when income is taxed. If AMT taxes income before the regular tax does, a minimum tax credit prevents taxing it twice.\n\n- **Exclusion items** never reverse and give no credit: the standard deduction, state and local taxes, and private activity bond interest.\n- **Deferral items** reverse and give a credit: the incentive stock option bargain element and accelerated depreciation.\n\nThe credit carries forward indefinitely and is nonrefundable. Only the stock option item is a deferral. See [The Minimum Tax Credit](/reg/taxation-of-individuals/tax-computation-and-credits#the-minimum-tax-credit).",
       "followups": [
         "How much of the credit can be used each year?",
         "Is private activity bond interest taxed by the regular tax?",
         "Why is depreciation a deferral item for the AMT?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00554.mcq-explain-choices": 1,
-    "MCQ-REG-00554.mcq-concept": 1,
+    "MCQ-REG-00554.mcq-explain-choices": 2,
+    "MCQ-REG-00554.mcq-concept": 2,
     "MCQ-REG-00554.mcq-remember": 1
   }
 }

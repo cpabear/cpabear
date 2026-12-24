@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00309.mcq-concept.v1",
+      "id": "MCQ-BAR-00309.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests **economic value added**, a measure of whether a business earns more than the cost of the capital it uses.\n\nThe idea: accounting profit charges for debt through interest, but it charges nothing for the shareholders' money. EVA charges for all of the capital, debt and equity alike, at the rate investors require. What is left is residual income, the profit beyond what investors expect.\n\n$$EVA = NOPAT - (WACC \\times \\text{Invested Capital})$$\n\nEach piece has a precise meaning:\n\n| Piece | Meaning | Northern division |\n|---|---|---:|\n| NOPAT | Operating income × (1 - tax rate), before interest | $1,200,000 × 75% = $900,000 |\n| Invested capital | Debt plus equity supplied by investors | $6,000,000 |\n| WACC | Blended required return of lenders and shareholders | 11% |\n| Capital charge | WACC × invested capital | $660,000 |\n| EVA | NOPAT less the capital charge | $240,000 |\n\nNOPAT is before interest because the capital charge already includes the lenders' required return. The charge uses the WACC because invested capital mixes debt and equity. And it applies to invested capital, not total assets, because only investors' money carries that required return.\n\nA positive EVA means the division creates value. EVA is used mainly to judge existing operations like this one, while NPV is used to choose new projects. See [Economic Value Added (EVA)](/bar/business-analysis-prospective/investment-alternatives#economic-value-added-eva).",
+      "text": "Accounting profit charges for debt through interest but not for shareholders' money. **Economic value added** (EVA) charges for both.\n\n$$EVA = NOPAT - (WACC \\times \\text{Invested Capital})$$\n\n- **NOPAT** is operating income after tax, before interest, because the capital charge already covers lenders.\n- **Invested capital** is the debt and equity investors supply, not total assets.\n- **WACC** is used because that capital mixes debt and equity.\n\nA positive EVA, like this division's $240,000, means value is being created. See [Economic Value Added (EVA)](/bar/business-analysis-prospective/investment-alternatives#economic-value-added-eva).",
       "followups": [
         "Why does EVA use WACC instead of the cost of equity?",
         "Can a division with positive net income have negative EVA?",
         "What makes EVA a form of residual income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00309.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00309.mcq-explain-choices": 1,
-    "MCQ-BAR-00309.mcq-concept": 1,
+    "MCQ-BAR-00309.mcq-concept": 2,
     "MCQ-BAR-00309.mcq-steps": 1
   }
 }

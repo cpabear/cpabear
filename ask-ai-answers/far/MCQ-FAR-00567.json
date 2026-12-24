@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00567.mcq-concept.v1",
+      "id": "MCQ-FAR-00567.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a lease liability with payments at the start of each period moves through its first year. Two ideas drive it: a payment made at commencement never sits in the liability, and interest accrues on the liability between payments.\n\nThe rules:\n\n- **Initial measurement.** The lease liability is the present value of the lease payments not yet paid. With the first payment made at commencement, that is the present value of all payments as an annuity due, less the first payment. The ROU asset includes the payment made at commencement.\n- **Afterward.** Like a loan, the liability grows by interest and falls by payments.\n\n| Date | Event | Lease liability |\n|---|---|--:|\n| January 1, Year 1 | PV of five payments ($40,000 × 4.312127) | $172,485 |\n| January 1, Year 1 | First payment | (40,000) |\n| | Balance after the first payment | $132,485 |\n| December 31, Year 1 | Interest ($132,485 × 8%) | 10,599 |\n| | Carrying amount, including accrued interest | $143,084 |\n\nThe next payment comes on January 1, Year 2, the day after the balance sheet date, so it has not reduced the liability yet. The ROU asset, by contrast, starts at the full $172,485. That is why the liability at December 31, Year 1, is $143,084. See [The ROU Asset](/far/special-topics-and-transactions/lease-accounting#the-rou-asset).",
+      "text": "With payments at the start of each year:\n\n- The payment made at commencement is never in the liability. It is in the ROU asset.\n- The liability then works like a loan: interest increases it and payments reduce it.\n\nAt December 31, the next payment is one day away but not yet made. So the balance is what remained after the first payment, plus a year of interest. See [The ROU Asset](/far/special-topics-and-transactions/lease-accounting#the-rou-asset).",
       "followups": [
         "Why does the ROU asset start higher than the liability?",
         "What is Grizzly's Year 1 amortization of the ROU asset?",
         "How is the January 1, Year 2, payment split?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00567.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00567.mcq-explain-choices": 1,
-    "MCQ-FAR-00567.mcq-concept": 1,
+    "MCQ-FAR-00567.mcq-concept": 2,
     "MCQ-FAR-00567.mcq-steps": 1
   }
 }

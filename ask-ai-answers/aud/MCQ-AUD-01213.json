@@ -3,33 +3,33 @@
   "hash": "37f2040bbdee",
   "answers": [
     {
-      "id": "MCQ-AUD-01213.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01213.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a nonprofit that decides which families qualify for rental assistance. A subrecipient carries out part of the federal program itself, and deciding who is eligible is a hallmark of that role.\n\n**An accounting firm that bid to process payroll.** Winning the work in a competition and providing a service the firm sells to many clients are characteristics of a contractor. Processing payroll supports the program, but the firm makes no programmatic decisions and is not subject to the program's compliance requirements.\n\n**A builder that repairs homes at its usual rates.** The builder provides services within its normal business operations to many public and private customers. That marks a contractor, even though the repairs help the housing program. Its fees are payment for services, not a federal award.\n\n**A software company that licenses its case-tracking system.** Selling the same product to many counties in a competitive market is a contractor relationship. The software is ancillary to the program; the company does not carry out the program's public purpose.\n\n**A nonprofit that decides which families qualify.** This is the answer. Determining who is eligible for the program's assistance and making programmatic decisions under the program's rules are characteristics of a subrecipient. The money Grizzly County passes to it is a federal award to the nonprofit, which counts what it spends toward its own $1,000,000 threshold and must follow the program's compliance requirements.\n\nThe county makes this call on the substance of the relationship, not the form of the agreement, and no single characteristic settles it. Either way, Grizzly County counts all four payments as its own federal awards expended.",
+      "text": "The answer is a nonprofit that decides which families qualify for rental assistance. A subrecipient carries out part of the federal program, and deciding who is eligible is a hallmark of that role.\n\n**An accounting firm that bid to process payroll.** Competing for the work and selling a service to many clients mark a contractor. Payroll supports the program but involves no program decisions.\n\n**A builder that repairs homes at its usual rates.** Services within its normal business, offered to many customers, mark a contractor.\n\n**A software company that licenses its case-tracking system.** Selling one product to many counties in a competitive market is a contractor relationship.\n\n**A nonprofit that decides which families qualify.** This is the answer. It determines eligibility and makes program decisions, so the money is a federal award to it.",
       "followups": [
         "Can one organization be both a subrecipient and a contractor?",
         "Does the county count its payments to the builder?",
         "Why does the classification matter for the nonprofit's own audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01213.mcq-concept.v1",
+      "id": "MCQ-AUD-01213.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between a subrecipient and a contractor. When a county passes part of a federal award to outside organizations, the money is a federal award to an organization only if it is a subrecipient. A contractor is simply being paid for goods or services.\n\nIn plain terms, a subrecipient does part of the program's work, while a contractor sells the program something it sells to everyone. The pass-through entity decides which each one is, using judgment: substance matters more than the form of the agreement, and no single characteristic settles it.\n\n| Subrecipient | Contractor |\n|---|---|\n| Determines who is eligible for the program's assistance | Provides goods or services within its normal business operations |\n| Has its performance measured against the program's objectives | Provides similar goods or services to many different purchasers |\n| Makes programmatic decisions | Normally operates in a competitive environment |\n| Must follow the program's compliance requirements | Provides goods or services ancillary to the program and is not subject to its compliance requirements |\n\nThe accounting firm won its work by bidding, the builder works at its usual rates for many customers, and the software company licenses one product to many counties: all three fit the contractor column. The nonprofit decides which families qualify for rental assistance, a programmatic decision about eligibility, which is the first item in the subrecipient column.\n\nSo the nonprofit is most likely the subrecipient, and it counts what it spends from the subaward toward its own single audit threshold. See [Subrecipients and Contractors](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#subrecipients-and-contractors).",
+      "text": "When a county passes part of a federal award to an outside organization, the money is a federal award to that organization only if it is a **subrecipient**. A subrecipient does part of the program's work. A **contractor** sells goods or services. Substance counts more than the form of the agreement, and no single trait settles it.\n\n| Subrecipient | Contractor |\n|---|---|\n| Determines who is eligible | Provides goods or services within its normal business |\n| Has performance measured against program objectives | Serves many different purchasers |\n| Makes programmatic decisions | Normally operates in a competitive environment |\n| Must follow program compliance requirements | Provides ancillary goods or services, not subject to those requirements |\n\nDeciding which families qualify is a program decision, so the nonprofit is the likely subrecipient. See [Subrecipients and Contractors](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#subrecipients-and-contractors).",
       "followups": [
         "How does the county count its payments to each organization?",
         "Could a nonprofit ever be a contractor under a federal program?",
         "Which compliance requirement covers monitoring subrecipients?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01213.mcq-explain-choices": 1,
-    "MCQ-AUD-01213.mcq-concept": 1,
+    "MCQ-AUD-01213.mcq-explain-choices": 2,
+    "MCQ-AUD-01213.mcq-concept": 2,
     "MCQ-AUD-01213.mcq-remember": 1
   }
 }

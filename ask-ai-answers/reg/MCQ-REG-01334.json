@@ -3,28 +3,28 @@
   "hash": "9d65369d0bfe",
   "answers": [
     {
-      "id": "MCQ-REG-01334.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01334.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $150,000; $250,000. A partner reports her share of each fund item for the year the fund earns it, and each gain keeps the character it has at the fund level, set by how long the fund held the stock it sold.\n\n**$0; $0.** This waits for a distribution. The fund distributed nothing, but a partner is taxed on her share of the partnership's items whether or not any cash comes out.\n\n**$0; $400,000.** This uses Sarah's own holding period. She has been a partner since 2021, so she has held her interest for years, but that does not decide the character of gains the fund realizes. The fund held the Cub stock for 10 months, so that gain is short-term to every partner.\n\n**$100,000; $250,000.** This subtracts Sarah's $50,000 share of the $500,000 management fee from her short-term gain. The fee is separately stated as a §212 investment expense. For an individual it would be a miscellaneous itemized deduction, which is permanently eliminated, so it gives her no deduction and cannot reduce her share of the gains.\n\n**$150,000; $250,000.** This is the answer: 10% × $1,500,000 = $150,000 of short-term capital gain and 10% × $2,500,000 = $250,000 of long-term capital gain.\n\n| Fund item | Fund amount | Sarah's 10% | On Sarah's return |\n|---|---:|---:|---|\n| Cub stock, held 10 months | $1,500,000 | $150,000 | Short-term capital gain |\n| Panda stock, held 3 years | $2,500,000 | $250,000 | Long-term capital gain |\n| Management fee | $500,000 | $50,000 | Not deductible |",
+      "text": "The answer is $150,000; $250,000. A partner reports a share of each fund item the year the fund earns it. Character follows how long the fund held the stock.\n\n**$0; $0.** This waits for a distribution. Partners are taxed even when no cash comes out.\n\n**$0; $400,000.** This uses Sarah's time as a partner since 2021. The fund held Cub for only 10 months, so that gain is short-term.\n\n**$100,000; $250,000.** This subtracts Sarah's $50,000 share of the fee. It is a §212 expense that individuals cannot deduct.\n\n**$150,000; $250,000.** This is the answer: 10% × $1,500,000 = $150,000 short-term and 10% × $2,500,000 = $250,000 long-term.",
       "followups": [
         "Why is the management fee not deductible for Sarah?",
         "What if the Panda stock were qualified small business stock?",
         "How does the fund report Sarah's share to her?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01334.mcq-concept.v1",
+      "id": "MCQ-REG-01334.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a venture fund's income reaches its partners. A fund taxed as a partnership is a conduit: it pays no income tax, and each partner reports a share of the fund's items, whether or not any cash is distributed.\n\nThe rule has two parts. First, timing: the fund files Form 1065 and gives each partner a Schedule K-1, and the partner reports her share for the year the fund earns it. Second, character: because a venture fund's income comes from investing, most of its items are separately stated. Gains on portfolio stock, dividends, and interest keep their character on the partners' returns, and that character is decided at the fund level. So the fund's holding period for the stock it sold, not the partner's holding period for her interest, decides whether a gain is short-term or long-term. The management fee is separately stated too, as a §212 investment expense that an individual cannot deduct.\n\nApplied to Sarah: the fund held the Cub stock for 10 months, so her 10% share, $150,000, is short-term capital gain. It held the Panda stock for three years, so her $250,000 share is long-term capital gain. Her $50,000 share of the fee changes neither amount, and the lack of a distribution changes nothing.\n\nSee [How fund income reaches the partners](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#how-fund-income-reaches-the-partners).",
+      "text": "A fund taxed as a partnership is a conduit. It pays no income tax and gives partners a Schedule K-1.\n\n- **Timing:** partners report shares for the year the fund earns items, with or without distributions.\n- **Character:** investment items are separately stated, and character is set at the fund level. The fund's holding period, not the partner's, makes a gain short-term or long-term.\n- **Management fee:** a §212 investment expense that an individual cannot deduct.\n\nSo Sarah's Cub share is short-term and her Panda share long-term, with no reduction for the fee.\n\nSee [How fund income reaches the partners](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#how-fund-income-reaches-the-partners).",
       "followups": [
         "How are dividends from a portfolio company reported to partners?",
         "Why is a venture fund not in a trade or business?",
         "What role does a limited partner play in the fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01334.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01334.mcq-explain-choices": 1,
-    "MCQ-REG-01334.mcq-concept": 1,
+    "MCQ-REG-01334.mcq-explain-choices": 2,
+    "MCQ-REG-01334.mcq-concept": 2,
     "MCQ-REG-01334.mcq-steps": 1
   }
 }

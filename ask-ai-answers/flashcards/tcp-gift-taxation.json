@@ -1193,9 +1193,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gift-taxation.taxable-gifts-formula.card-example.v1",
+          "id": "tcp-gift-taxation.taxable-gifts-formula.card-example.v2",
           "preset": "card-example",
-          "text": "Kai is single and makes four gifts. Suppose the annual exclusion is $20,000.\n\n| Gift | Amount | Exclusion | Deduction | Taxable |\n|---|---:|---:|---:|---:|\n| Cash to a friend | $45,000 | $20,000 | $0 | $25,000 |\n| Cash to a cousin | $15,000 | $15,000 | $0 | $0 |\n| Trust paying a nephew at 30 | $10,000 | $0 | $0 | $10,000 |\n| Cash to a charity | $60,000 | $20,000 | $40,000 | $0 |\n\nTaxable gifts are $25,000 + $10,000 = **$35,000**. The cousin's exclusion stops at the $15,000 given, so the unused $5,000 cannot help the friend's gift. The nephew's trust is a future interest and gets none.",
+          "text": "Kai is single and makes four gifts. Suppose the annual exclusion is $20,000.\n\n| Gift | Amount | Exclusion | Deduction | Taxable |\n|---|---:|---:|---:|---:|\n| Cash to a friend | $45,000 | $20,000 | $0 | $25,000 |\n| Cash to a cousin | $15,000 | $15,000 | $0 | $0 |\n| Trust paying a nephew at 30 | $10,000 | $0 | $0 | $10,000 |\n| Cash to a charity | $60,000 | $20,000 | $40,000 | $0 |\n\nTaxable gifts are $25,000 + $10,000 = **$35,000**. The nephew's trust is a future interest, so it gets no exclusion.",
           "followups": [
             "What if Kai were married and split gifts?",
             "What if the trust had a withdrawal right?",
@@ -1219,7 +1219,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.taxable-gifts-formula.card-plain": 1,
-        "tcp-gift-taxation.taxable-gifts-formula.card-example": 1,
+        "tcp-gift-taxation.taxable-gifts-formula.card-example": 2,
         "tcp-gift-taxation.taxable-gifts-formula.card-matters": 1
       }
     },
@@ -1240,9 +1240,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gift-taxation.taxable-gifts-computation.card-steps.v1",
+          "id": "tcp-gift-taxation.taxable-gifts-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Leave out what is not a gift.** The $30,000 of tuition went directly to the college.\n2. **Total the gifts.** $70,000 + $300,000 + $50,000 = $420,000.\n3. **Subtract annual exclusions**, one for each donee: 3 × $20,000 = $60,000.\n4. **Subtract the marital deduction** for the rest of the spouse's gift: $300,000 - $20,000 = $280,000.\n5. **Subtract the charitable deduction** for the rest of the charity's gift: $50,000 - $20,000 = $30,000.\n6. **Finish.** $420,000 - $60,000 - $280,000 - $30,000 = **$50,000**.\n\nThe usual slip is to deduct the spouse's full $300,000 and the charity's full $50,000 after already taking an exclusion for each. That counts $40,000 twice and leaves only $10,000.",
+          "text": "1. **Leave out the tuition.** Paying $30,000 directly to the college is not a gift.\n2. **Total the gifts:** $70,000 + $300,000 + $50,000 = $420,000.\n3. **Subtract exclusions:** 3 × $20,000 = $60,000.\n4. **Subtract the rest of the spouse's gift:** $300,000 - $20,000 = $280,000 marital deduction.\n5. **Subtract the rest of the charity's gift:** $50,000 - $20,000 = $30,000.\n6. **Finish:** $420,000 - $60,000 - $280,000 - $30,000 = **$50,000**.\n\nDo not deduct the full spouse and charity gifts after also excluding them.",
           "followups": [
             "What if Morgan and the spouse split gifts?",
             "What if the child's gift were in a trust?",
@@ -1266,7 +1266,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.taxable-gifts-computation.card-plain": 1,
-        "tcp-gift-taxation.taxable-gifts-computation.card-steps": 1,
+        "tcp-gift-taxation.taxable-gifts-computation.card-steps": 2,
         "tcp-gift-taxation.taxable-gifts-computation.card-matters": 1
       }
     },
@@ -1487,9 +1487,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters.v1",
+          "id": "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters.v2",
           "preset": "card-matters",
-          "text": "Parents who sign the house or the old shares over to their children \"to keep it simple\" often create a tax bill that need not exist. In this case, waiting would have saved the family $22,500 at a 15% rate, and for property held forty years, the amount is often much larger.\n\nIt is a mistake that is hard to undo, because the gift is complete once it is made. A CPA who hears \"we are thinking of putting it in the kids' names\" should compare two numbers before the papers are signed: the income tax the gift would cause and the estate tax it would save, which for most families is zero.",
+          "text": "Parents who sign old shares over to their children \"to keep it simple\" can create needless tax. Here, waiting would have saved $22,500 at 15%. A completed gift is hard to undo. So before signing, compare the income tax it causes with the estate tax it saves, which for most families is zero.",
           "followups": [
             "Which assets are better to give away?",
             "What if the parents' estate is over the exclusion?",
@@ -1502,7 +1502,7 @@
       "versions": {
         "tcp-gift-taxation.gift-vs-inheritance-gain.card-plain": 1,
         "tcp-gift-taxation.gift-vs-inheritance-gain.card-steps": 1,
-        "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters": 1
+        "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters": 2
       }
     },
     {
@@ -1557,9 +1557,9 @@
       "hash": "08b1bee86109",
       "answers": [
         {
-          "id": "tcp-gift-taxation.gift-of-loss-property.card-plain.v1",
+          "id": "tcp-gift-taxation.gift-of-loss-property.card-plain.v2",
           "preset": "card-plain",
-          "text": "The law does not want people to hand their losses to someone in a higher bracket. So for stock that has fallen, the new owner carries two numbers: the giver's $50,000 for measuring a profit, and the $30,000 it was worth on the gift date for measuring a loss.\n\nSell above $50,000, and there is a true profit. Sell below $30,000, and there is a loss that happened on the new owner's watch. In between, neither test is met, and nothing is reported. The first $20,000 of decline belonged to the giver, and once the stock is given away, usually no one gets to deduct it.",
+          "text": "The law stops people from handing losses to someone in a higher bracket. So the new owner uses the giver's $50,000 to measure a gain, and the $30,000 gift-date value to measure a loss. Between those two, there is neither. The first $20,000 of decline usually gets deducted by no one.",
           "followups": [
             "Which holding period applies in each case?",
             "What if the stock recovers completely?",
@@ -1569,9 +1569,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gift-taxation.gift-of-loss-property.card-steps.v1",
+          "id": "tcp-gift-taxation.gift-of-loss-property.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Sale at $55,000.** It is above the donor's basis, so test for gain with $50,000: $55,000 - $50,000 = **$5,000 gain**.\n2. **Sale at $25,000.** It is below the gift-date value, so test for loss with $30,000: $25,000 - $30,000 = **$5,000 loss**.\n3. **Sale at $40,000.** For a gain, compare with $50,000: the price is not higher, so there is no gain. For a loss, compare with $30,000: the price is not lower, so there is no loss. **$0**.\n\nThe common slip is to use one basis for everything. With $50,000, the $40,000 sale would show a $10,000 loss and the $25,000 sale a $25,000 loss, handing the donee the very decline the rule takes away.",
+          "text": "1. **Sale at $55,000:** above the donor's basis, so $55,000 - $50,000 = **$5,000 gain**.\n2. **Sale at $25,000:** below the gift-date value, so $25,000 - $30,000 = **$5,000 loss**.\n3. **Sale at $40,000:** not above $50,000 for a gain, nor below $30,000 for a loss. **$0**.\n\nDo not use $50,000 for losses. That would hand the donee the donor's earlier decline.",
           "followups": [
             "What if the donee sold for exactly $30,000?",
             "What does the donor lose by giving the stock?",
@@ -1594,8 +1594,8 @@
         }
       ],
       "versions": {
-        "tcp-gift-taxation.gift-of-loss-property.card-plain": 1,
-        "tcp-gift-taxation.gift-of-loss-property.card-steps": 1,
+        "tcp-gift-taxation.gift-of-loss-property.card-plain": 2,
+        "tcp-gift-taxation.gift-of-loss-property.card-steps": 2,
         "tcp-gift-taxation.gift-of-loss-property.card-matters": 1
       }
     },
@@ -1604,9 +1604,9 @@
       "hash": "fbaecd6bdc44",
       "answers": [
         {
-          "id": "tcp-gift-taxation.property-to-give.card-plain.v1",
+          "id": "tcp-gift-taxation.property-to-give.card-plain.v2",
           "preset": "card-plain",
-          "text": "A gift is measured once, on the day it is made. After that, it can grow to any size and the donor's estate will not hear of it. So if you have two things worth the same today, give away the one that is going to be worth more and keep the one that is not.\n\nIt is like choosing between a sapling and a finished table of the same price. You want the sapling to do its growing in someone else's garden. The gift uses the same amount of your exclusion either way, but only one of them takes future growth out of the estate.",
+          "text": "A gift is valued once, on the day you make it. Any later growth stays out of your estate. So of two assets worth the same today, give the one likely to grow more. Either one uses the same amount of your exclusion. Also weigh the income tax the recipient will owe on built-in gain.",
           "followups": [
             "What if the growth never happens?",
             "Should I give away cash or shares?",
@@ -1641,7 +1641,7 @@
         }
       ],
       "versions": {
-        "tcp-gift-taxation.property-to-give.card-plain": 1,
+        "tcp-gift-taxation.property-to-give.card-plain": 2,
         "tcp-gift-taxation.property-to-give.card-example": 1,
         "tcp-gift-taxation.property-to-give.card-matters": 1
       }
@@ -1816,9 +1816,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-gift-taxation.gift-within-three-years.card-matters.v1",
+          "id": "tcp-gift-taxation.gift-within-three-years.card-matters.v2",
           "preset": "card-matters",
-          "text": "A plan that counts on this saving is partly a bet on the donor's health. For a donor who pays $1,000,000 of gift tax and dies in the second year, $400,000 of expected saving disappears, and the heirs have a bill they were told would not come.\n\nThe gift may still have been worthwhile, since the growth after it stays out of the estate. But the executor has to know about it. Gift tax paid within three years of death must be added to the estate tax return, and leaving out $1,000,000 understates the tax by $400,000. Recent Forms 709 are among the first papers to ask for.",
+          "text": "The saving from paying gift tax depends on living three more years. A donor who pays $1,000,000 of gift tax and dies in year two loses $400,000 of expected saving. The executor must add that tax to the estate, so ask for recent Forms 709. Later growth of the gift still stays out.",
           "followups": [
             "Which gifts are safe to make late in life?",
             "Do annual exclusion gifts trigger this rule?",
@@ -1831,7 +1831,7 @@
       "versions": {
         "tcp-gift-taxation.gift-within-three-years.card-plain": 1,
         "tcp-gift-taxation.gift-within-three-years.card-example": 1,
-        "tcp-gift-taxation.gift-within-three-years.card-matters": 1
+        "tcp-gift-taxation.gift-within-three-years.card-matters": 2
       }
     }
   ]

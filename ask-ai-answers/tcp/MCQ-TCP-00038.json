@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00038.mcq-concept.v1",
+      "id": "MCQ-TCP-00038.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the required annual payment for individuals and the timing rule that makes withholding special.\n\nThe idea: the underpayment penalty works like interest on each late quarterly installment. A taxpayer avoids it by paying the required annual payment through withholding and estimates, a quarter of it by each due date.\n\nThe rules:\n\n- No penalty applies if the tax due after withholding is less than $1,000.\n- Otherwise, the required annual payment is the lesser of 90% of the current year's tax or 100% of the prior year's tax (110% if prior-year AGI exceeded $150,000).\n- Each installment is 25% of it, due April 15, June 15, September 15, and January 15 of the next year.\n- Withholding is treated as paid evenly through the year, whenever it was actually withheld. Estimated payments count when made.\n\n| Morgan's 2027 | Amount |\n|---|---:|\n| 90% of 2027 tax of $60,000 | $54,000 |\n| 110% of 2026 tax of $40,000 | 44,000 |\n| Required annual payment, the lesser | $44,000 |\n| Withholding already planned | (20,000) |\n| Still needed | $24,000 |\n\nBecause withholding counts as paid evenly, $24,000 more in December brings each quarter to $44,000 ÷ 4 = $11,000 and cures the first three installments after the fact. Morgan will still owe $60,000 - $44,000 = $16,000 with the return, without a penalty. See [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
+      "text": "The underpayment penalty works like interest on late quarterly installments. An individual avoids it by paying the required annual payment, a quarter by each due date.\n\nThat payment is the lesser of 90% of this year's tax or 100% of last year's (110% if last year's AGI exceeded $150,000). No penalty applies if less than $1,000 is owed after withholding.\n\nWithholding counts as paid evenly, whenever it is taken. Estimated payments count when made. So late withholding can fix early quarters, but a late estimate cannot.\n\nSee [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
       "followups": [
         "What if Morgan's 2026 AGI had been $140,000?",
         "Is the safe harbor lost if Morgan skipped the 2026 return?",
         "How does the underpayment penalty work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00038.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00038.mcq-explain-choices": 1,
-    "MCQ-TCP-00038.mcq-concept": 1,
+    "MCQ-TCP-00038.mcq-concept": 2,
     "MCQ-TCP-00038.mcq-steps": 1
   }
 }

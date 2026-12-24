@@ -3,28 +3,28 @@
   "hash": "ba0b4475649a",
   "answers": [
     {
-      "id": "MCQ-BAR-01625.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01625.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $195,204; finance lease. A lessee counts the full residual it guarantees when it classifies the lease, but includes only the amount it expects to owe when it measures the liability.\n\n**$184,509; operating lease.** This ignores the guarantee entirely: the liability is just the payments ($45,000 × 4.100197), and the present value test sees only 74% of fair value. Polar expects to owe $15,000 under the guarantee, and the full $80,000 guarantee counts in the test.\n\n**$195,204; operating lease.** The liability is right, but the classification test uses only the expected $15,000 shortfall: $195,204 is 78% of fair value. For classification, the lessee counts the full residual it guarantees, which brings the test to 97%.\n\n**$195,204; finance lease.** This is the answer. The test counts $184,509 + $57,039 = $241,548, 97% of the $250,000 fair value, which is substantially all. The liability counts only the expected shortfall: $184,509 + $10,695 = $195,204.\n\n**$241,548; finance lease.** The classification is right, but the liability includes the full $80,000 guarantee. Polar expects the equipment to be worth $65,000, so it expects to owe only $15,000, and that is all its lease payments include.\n\n| Purpose | Residual counted | Present value |\n|---|---|---:|\n| Classification test | Full $80,000 guaranteed | $57,039 |\n| Lease liability | $15,000 expected shortfall | $10,695 |\n\nGrizzly, the lessor, would include the full $80,000 in its lease receivable.",
+      "text": "The answer is $195,204; finance lease. To classify the lease, a lessee counts the full residual value it guarantees. To measure the liability, it counts only the amount it expects to owe.\n\n**$184,509; operating lease.** This ignores the guarantee. It discounts only the payments, $45,000 × 4.100197, which is 74% of fair value.\n\n**$195,204; operating lease.** The liability is right, but the classification test used only the expected $15,000 shortfall, giving 78%. With the full $80,000, it is 97%.\n\n**$195,204; finance lease.** This is the answer. The test adds the discounted full guarantee, $80,000 × 0.712986 = $57,039, to the payments: $241,548, or 97% of fair value. The liability adds only the discounted shortfall, $15,000 × 0.712986 = $10,695, for $195,204.\n\n**$241,548; finance lease.** The classification is right, but the liability includes the full $80,000. Polar expects a $65,000 value, so it expects to owe only $15,000.",
       "followups": [
         "How would Grizzly measure its lease receivable here?",
         "What if the equipment were expected to be worth $85,000?",
         "Why is the lease term test not met here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01625.mcq-concept.v1",
+      "id": "MCQ-BAR-01625.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the two different ways a lessee's residual value guarantee enters its accounting.\n\n**The idea.** A residual value guarantee is a promise to make up any shortfall if the asset is worth less than a set amount at the end of the lease. For classification, what matters is how much of the asset's value the lessee has taken on, so the whole guaranteed amount counts. For measurement, the liability should show what the lessee expects to pay, so only the expected shortfall counts.\n\n**The rule.** The lessee's present value test counts the lease payments plus the full residual it guarantees. Its lease payments, and so its lease liability, include only the amount probable of being owed under the guarantee. The lessor, by contrast, includes the full guaranteed amount in its lease receivable.\n\n**Applied to Polar.** The payments are worth $45,000 × 4.100197 = $184,509. The full guarantee adds $80,000 × 0.712986 = $57,039, for $241,548, or 97% of the $250,000 fair value, so the lease is a finance lease even though the term is only 56% of the economic life. The expected shortfall is $80,000 - $65,000 = $15,000, worth $10,695, so the liability is $195,204.\n\nSee [Residual Value Guarantees: Lessee Versus Lessor](/bar/technical-accounting-combinations-and-reporting/leases#residual-value-guarantees-lessee-versus-lessor) for the lessor's side of the same comparison.",
+      "text": "A residual value guarantee is a promise to make up the shortfall if the asset ends up worth less than a set amount. It enters the lessee's accounting in two ways:\n\n- **Classification:** count the **full** guaranteed amount with the lease payments, because it shows how much of the asset's value the lessee has taken on.\n- **Lease liability:** include only the amount **probable of being owed**, because that is what the lessee expects to pay.\n\nThe lessor, by contrast, includes the full guarantee in its lease receivable.\n\nFor Polar, the full $80,000 lifts the present value to 97% of fair value, so this is a finance lease. Only the $15,000 expected shortfall goes into the liability.\n\nSee [Residual Value Guarantees: Lessee Versus Lessor](/bar/technical-accounting-combinations-and-reporting/leases#residual-value-guarantees-lessee-versus-lessor).",
       "followups": [
         "Does a third party's guarantee count in Polar's test?",
         "How would the liability change if the expected value fell?",
         "Why does the lessor include the full guarantee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01625.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01625.mcq-explain-choices": 1,
-    "MCQ-BAR-01625.mcq-concept": 1,
+    "MCQ-BAR-01625.mcq-explain-choices": 2,
+    "MCQ-BAR-01625.mcq-concept": 2,
     "MCQ-BAR-01625.mcq-steps": 1
   }
 }

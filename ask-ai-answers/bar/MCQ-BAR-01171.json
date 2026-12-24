@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01171.mcq-concept.v1",
+      "id": "MCQ-BAR-01171.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which government-wide column an internal service fund belongs in, and how that changes its eliminations.\n\nMost internal service funds are folded into governmental activities, because most of their customers are governmental departments. But the rule turns on who the customers are. When enterprise funds are the predominant or only participants, as with Bear City's fleet fund, which maintains the utilities' trucks, the fund's assets and liabilities go in the **business-type activities** column. In the fund statements it is still an internal service fund; only its government-wide column changes.\n\nThe elimination rules depend on columns, not fund types. Balances within a column are eliminated, and balances between the columns become internal balances.\n\n| Balance | Columns | Treatment |\n|---|---|---|\n| General fund due from fleet fund, $200,000 | Governmental and business-type | Internal balance |\n| General fund due from water utility, $100,000 | Governmental and business-type | Internal balance |\n| Fleet fund due from electric utility, $60,000 | Both business-type | Eliminated |\n| Special revenue fund due from general fund, $30,000 | Both governmental | Eliminated |\n\nInternal balances for governmental activities are $200,000 + $100,000 = $300,000, with ($300,000) for business-type activities. Had the fleet fund mainly served governmental departments, the $200,000 loan would have been eliminated, leaving $100,000. See [Internal Service Funds That Mainly Serve Enterprise Funds](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#internal-service-funds-that-mainly-serve-enterprise-funds).",
+      "text": "Most internal service funds are part of governmental activities, because they mainly serve governmental departments. But the column follows the customers. When enterprise funds are the predominant or only participants, the fund goes in **business-type activities**. It is still an internal service fund in the fund statements.\n\nBalances within a column are eliminated. Balances between columns become internal balances. So the general fund's loan to the fleet fund is now an internal balance.\n\nSee [Internal Service Funds That Mainly Serve Enterprise Funds](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#internal-service-funds-that-mainly-serve-enterprise-funds).",
       "followups": [
         "Why do the elimination rules depend on columns, not fund types?",
         "How would the $200,000 loan appear in each column?",
         "Is a loan between two enterprise funds eliminated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01171.mcq-steps.v1",
+      "id": "MCQ-BAR-01171.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Place the fleet fund.** Its customers are almost entirely the water, sewer, and electric utilities, so it goes in business-type activities.\n2. **Place the other funds.** The general fund and the special revenue fund are governmental activities. The water and electric utilities, enterprise funds, are business-type activities.\n3. **Eliminate balances within a column.** The fleet fund's $60,000 from the electric utility is inside business-type activities. The special revenue fund's $30,000 from the general fund is inside governmental activities. Drop both.\n4. **Add the balances that cross.** The general fund's receivables from the fleet fund and from the water utility: $200,000 + $100,000 = $300,000.\n\nThe answer is $300,000.\n\nOn the exam, place every internal service fund by its main customers before eliminating anything. That one step decides whether its balances with the general fund disappear or become internal balances.",
+      "text": "1. **Place the fleet fund.** It serves mainly the utilities, so it belongs to business-type activities.\n2. **Eliminate balances within one column.** The fleet fund's $60,000 from the electric utility is business-type. The $30,000 between the general and special revenue funds is governmental.\n3. **Add the balances that cross.** The general fund is owed $200,000 by the fleet fund and $100,000 by the water utility: **$300,000**.",
       "followups": [
         "What would the answer be if the fleet fund served governmental departments?",
         "What internal balance do business-type activities report here?",
         "How are the fleet fund's billings to the utilities treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01171.mcq-explain-choices": 1,
-    "MCQ-BAR-01171.mcq-concept": 1,
-    "MCQ-BAR-01171.mcq-steps": 1
+    "MCQ-BAR-01171.mcq-concept": 2,
+    "MCQ-BAR-01171.mcq-steps": 2
   }
 }

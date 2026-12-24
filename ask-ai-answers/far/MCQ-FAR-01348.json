@@ -3,28 +3,28 @@
   "hash": "d080c8cdfc03",
   "answers": [
     {
-      "id": "MCQ-FAR-01348.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01348.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3.00; $2.00. A stock split after year-end is a nonrecognized event, but it restates EPS for every period presented, while a cash dividend declared after year-end changes no EPS figure.\n\n**$2.75; $2.00.** This subtracts the cash dividend from Year 2 income: ($1,440,000 - $120,000) ÷ 480,000 = $2.75, where $120,000 is 480,000 × $0.25. The dividend was declared on February 8, Year 3, so it is not a Year 2 event, and in any case dividends on common stock are a distribution of income, not a deduction from the income available to common shareholders. Only preferred dividends reduce that income.\n\n**$3.00; $2.00.** This is the answer. The split doubles the share count to 480,000 for both years: $1,440,000 ÷ 480,000 = $3.00 for Year 2 and $960,000 ÷ 480,000 = $2.00 for Year 1.\n\n**$3.00; $4.00.** This restates Year 2 but leaves the comparative Year 1 figure on the old 240,000 shares: $960,000 ÷ 240,000 = $4.00. The restatement covers all periods presented, so Year 1 must also use 480,000 shares, or the two years would not be comparable.\n\n**$6.00; $4.00.** This ignores the split: $1,440,000 ÷ 240,000 and $960,000 ÷ 240,000. A split effected before the statements are issued changes the share count without changing Polar's resources, so EPS is computed on the new share count.\n\n| Year | Net income | Shares after split | Basic EPS |\n|---|---:|---:|---:|\n| Year 2 | $1,440,000 | 480,000 | $3.00 |\n| Year 1 | $960,000 | 480,000 | $2.00 |",
+      "text": "The answer is $3.00; $2.00. The 2-for-1 split doubles the 240,000 shares to 480,000 for every period presented. A cash dividend declared after year-end changes no EPS figure.\n\n**$2.75; $2.00.** This subtracts the $120,000 cash dividend (480,000 × $0.25) from Year 2 income. Common dividends never reduce the EPS numerator; only preferred dividends do.\n\n**$3.00; $2.00.** This is the answer: $1,440,000 ÷ 480,000 and $960,000 ÷ 480,000.\n\n**$3.00; $4.00.** This leaves Year 1 on the old shares, $960,000 ÷ 240,000. Both years must use 480,000.\n\n**$6.00; $4.00.** This ignores the split and divides both years' income by the old 240,000 shares.",
       "followups": [
         "What if Polar sold new shares in February, Year 3?",
         "Does a 10% stock dividend work the same way?",
         "How should Polar report the cash dividend in Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01348.mcq-concept.v1",
+      "id": "MCQ-FAR-01348.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the one nonrecognized subsequent event that still changes a number in the statements. Most events after year-end are new developments, so they are disclosed and the statements stay as they were. A stock split or stock dividend is different: it changes the number of shares without changing the company's resources, so per-share figures on the old count would no longer compare with later ones.\n\nThe rule: when a stock split or stock dividend occurs after the balance sheet date but before the statements are issued, the company discloses it and computes EPS for all periods presented on the new share count. A cash dividend declared in the same window is also disclosed, but it does not change the number of shares, so it does not restate EPS.\n\nApplied to Polar: the 2-for-1 split turns 240,000 shares into 480,000, and both years presented use that count. Year 2 EPS is $1,440,000 ÷ 480,000 = $3.00, and Year 1 EPS is $960,000 ÷ 480,000 = $2.00. The $0.25 cash dividend on the post-split shares, $120,000 in all, is not a Year 2 liability and leaves both EPS figures unchanged.\n\nThe chapter's section on [Classifying Events in Practice](/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice) sets this exception beside other common events.",
+      "text": "A stock split or stock dividend changes the share count without changing the company's resources.\n\nSo if it occurs after year-end but before the statements are issued, the company discloses it and computes EPS for **all periods presented** on the new share count. A cash dividend declared then is disclosed, but it does not change the shares or restate EPS.\n\nPolar therefore uses 480,000 shares for both years. See [Classifying Events in Practice](/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice).",
       "followups": [
         "Why does a share sale after year-end not restate EPS?",
         "What if the split came after the statements were issued?",
         "How is a cash dividend declared in December reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01348.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01348.mcq-explain-choices": 1,
-    "MCQ-FAR-01348.mcq-concept": 1,
+    "MCQ-FAR-01348.mcq-explain-choices": 2,
+    "MCQ-FAR-01348.mcq-concept": 2,
     "MCQ-FAR-01348.mcq-steps": 1
   }
 }

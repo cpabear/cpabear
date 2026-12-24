@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00023",
+  "hash": "37ea9f0812c9",
+  "answers": [
+    {
+      "id": "TBS-TCP-00023.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A partner deducts a share of partnership loss only up to outside basis, which is the partner's tax basis in the interest.\n\n- **Starting basis.** It is the adjusted basis of contributed property, not its value.\n- **Liabilities.** A partner's share of partnership debt adds to outside basis. Nonrecourse debt follows the agreed sharing here, while a personally guaranteed part goes to the guarantor.\n- **Ordering.** Income items, including tax-exempt interest, raise basis before losses reduce it.\n- **Excess loss.** It is suspended and carried forward until basis is restored.\n- **Capital account.** Tax-basis capital leaves out liabilities and can be negative.\n\nHere Marcus's yard has a value far above its basis. See [Basis of a Partner's Interest](/tcp/entity-tax-compliance/partnerships#basis-of-a-partners-interest).",
+      "followups": [
+        "How does outside basis differ from the tax capital account?",
+        "Why do partnership liabilities increase a partner's basis?",
+        "What can restore a partner's basis in a later year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00023.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Opening basis (B2).** Marcus takes the yard's adjusted basis, not its $250,000 value, so enter $30,000.\n2. **Liability share (B3).** No member is liable for the note, so it is nonrecourse and shared as agreed. Use the year-end balance: 40% × $460,000 = $184,000.\n3. **Deductible and suspended loss (B4, B5).** Basis before the loss is $30,000 + $2,000 of tax-exempt interest (40% of $5,000) + $184,000 = $216,000. His share of the loss is 40% × $685,000 = $274,000. He deducts $216,000 and carries forward $274,000 - $216,000 = $58,000.\n4. **Tax capital (B6).** Liabilities stay out, and the whole loss share comes off: $30,000 + $2,000 - $274,000 = -$242,000.\n5. **Elena's basis (B7).** Add her cash, interest share, and debt share: $375,000 + $3,000 + $276,000 = $654,000. Subtract her $411,000 loss share to get $243,000.\n6. **\"That is the amount\" passage.** Keep it, because the LLC reports that amount on his Schedule K-1 whether or not his outside basis is large enough for him to deduct all of it.\n7. **The §704(c) passage.** Delete it, because the yard's built-in gain has no bearing on depreciation of equipment the LLC bought.\n8. **\"Holding period\" passage.** Replace it: the holding period includes his time holding the yard, a capital asset.\n9. **\"Nonrecourse liability\" and \"suspended\" passages.** Keep both. The debt share raises basis, and excess loss carries forward indefinitely.\n10. **\"Elect out\" passage.** Replace it: only the LLC can elect out of bonus depreciation, and it did not.\n11. **\"Guarantee\" passage.** Choose the guarantee with no right to repayment from Elena. That part is then allocated to Marcus alone and adds to his basis.",
+      "followups": [
+        "Why doesn't the LLC limit Marcus's K-1 loss?",
+        "Does nonrecourse debt count toward Marcus's amount at risk?",
+        "Who makes partnership tax elections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00023.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Operating Agreement Excerpts.** For Marcus's starting basis, compare the yard's value, its adjusted basis, and what section 5.2 credits to capital, and decide which one matters for tax. Sections 5.4 and 5.5 give the sharing ratios for loss and debt. The yard's use and holding history matter for the memo.\n\n**2026 Financial Summary.** Use the ordinary loss and the tax-exempt interest for both members. For the debt, note the year-end balance, who is liable, and how the equipment was paid for. That last fact also bears on the depreciation passage.\n\n**Email from Tax Partner.** Marcus's adviser's view is what you are testing. The partner says the allocations are respected and tells you to ignore the at-risk, passive activity, and excess business loss limits. You can skip the tax brackets.",
+      "followups": [
+        "What basis does a contributing partner take?",
+        "When is partnership debt nonrecourse?",
+        "Does a partner's holding period include contributed property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00023.tbs-concept": 1,
+    "TBS-TCP-00023.tbs-steps": 1,
+    "TBS-TCP-00023.tbs-exhibits": 1
+  }
+}

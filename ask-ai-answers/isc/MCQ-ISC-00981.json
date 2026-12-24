@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00981.mcq-concept.v1",
+      "id": "MCQ-ISC-00981.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests when to configure an ERP control as a warning rather than a block. A blocking control, or hard stop, refuses to let a transaction go on until a condition is met. A warning control, or soft stop, shows a message the user can acknowledge and then carry on.\n\nWarnings have their place where legitimate exceptions are common and a block would stop good work. A duplicate check is a classic case, since a vendor may really send two invoices for the same amount on the same day. Where a condition should never go through, block it. Either way, the control needs support: a warning needs a log of overrides reviewed by someone independent of the users who passed them, and a block must be one no user's role can override.\n\nAt Bear, three of the conditions have no legitimate exceptions: an invoice released without its required approval, a user approving his own purchase order, and an unbalanced journal entry. Each should be blocked. An order shipping to an address other than the billing address is different, because customers often ship to job sites, other locations, or gift recipients. Blocking those would stop good work, so a warning fits, with each override logged and reviewed by someone independent of the order clerks.\n\nSee [Blocking and Warning Controls](/isc/data-management/reconciling-and-improving-processes#blocking-and-warning-controls).",
+      "text": "A blocking control refuses to let a transaction continue until a condition is met. A warning control lets the user acknowledge a message and carry on.\n\nWarnings suit conditions with common legitimate exceptions, where a block would stop good work, such as two same-amount invoices from one vendor. A warning needs independently reviewed overrides.\n\nAt Bear, a missing required approval, self-approval, and an unbalanced entry have no legitimate exceptions, so block them. Shipping to a non-billing address is often legitimate, such as to job sites or gift recipients, so warn.\n\nSee [Blocking and Warning Controls](/isc/data-management/reconciling-and-improving-processes#blocking-and-warning-controls).",
       "followups": [
         "Who should review the overrides of Bear's warnings?",
         "What happens when a clerk's role can override a block?",
         "Why does a block need less follow-up than a warning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00981.mcq-explain-choices": 1,
-    "MCQ-ISC-00981.mcq-concept": 1
+    "MCQ-ISC-00981.mcq-concept": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00646.mcq-steps.v1",
+      "id": "MCQ-AUD-00646.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the method from the facts.** Cub's records are unreliable, so the auditor uses mean-per-unit, which does not rely on recorded values.\n2. **Find the mean audited value per item.** $104,000 ÷ 200 = $520. Use the audited total, not the recorded one; the recorded mean would be $100,000 ÷ 200 = $500, which leads to the $2,000,000 trap.\n3. **Project to the population.** $520 × 4,000 items = $2,080,000.\n4. **Set aside the recorded amounts.** The sample's $100,000 and the population's $1,980,000 are not part of the estimate.\n\nThe estimated value of the inventory is $2,080,000.\n\nOn the exam, the method named in the stem tells you which numbers to use. Mean-per-unit uses audited values and item counts; ratio estimation uses audited and recorded dollars; difference estimation uses the average difference per item and the item count.",
+      "text": "1. **Pick the method.** Cub's records are unreliable, so the auditor uses mean-per-unit, which ignores recorded values.\n2. **Find the mean audited value.** $104,000 ÷ 200 = $520 per item.\n3. **Project to all items.** $520 × 4,000 = **$2,080,000**.\n\nDo not use the recorded mean, $100,000 ÷ 200 = $500, which gives $2,000,000.",
       "followups": [
         "What if Cub's records had been reliable?",
         "How does precision turn this estimate into an interval?",
         "Would a larger sample change the point estimate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00646.mcq-explain-choices": 1,
     "MCQ-AUD-00646.mcq-concept": 1,
-    "MCQ-AUD-00646.mcq-steps": 1
+    "MCQ-AUD-00646.mcq-steps": 2
   }
 }

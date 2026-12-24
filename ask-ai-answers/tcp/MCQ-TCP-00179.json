@@ -3,33 +3,33 @@
   "hash": "dd919a013c40",
   "answers": [
     {
-      "id": "MCQ-TCP-00179.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00179.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a traditional 401(k) account in Bear Co.'s plan. Jamie reached her applicable age in 2024, and the still-working delay protects only the plan of the employer she works for now.\n\n**A traditional 401(k) account in Polar Co.'s plan.** No RMD is required for 2026. Jamie still works full time for Polar Co., and with 2% of its stock she is not a 5% owner. Such an employee can wait until the year she retires from that employer to begin RMDs from its plan.\n\n**A Roth 401(k) account in Polar Co.'s plan.** No RMD is required. Since 2024, Roth accounts in employer plans have no RMDs during the owner's lifetime, the same as Roth IRAs, whether or not the owner still works there.\n\n**A Roth IRA funded with annual contributions.** No RMD is required. A Roth IRA has no RMDs during the owner's lifetime.\n\n**A traditional 401(k) account in Bear Co.'s plan.** This is the answer. Born in 1951, Jamie has an applicable age of 73, which she reached in 2024, so RMDs from her traditional accounts began then. She left Bear Co. in 2015, and the still-working delay does not reach a former employer's plan. She must take a 2026 RMD from it, based on its balance at the end of 2025.\n\nHer 2% stake is the fact to watch: as a 5% owner, she would lose the delay for the Polar plan too.",
+      "text": "The answer is a traditional 401(k) account in Bear Co.'s plan. Jamie reached her applicable age, when required minimum distributions (RMDs) start, in 2024. The still-working delay covers only her current employer's plan.\n\n**A traditional 401(k) account in Polar Co.'s plan.** No RMD is due yet. She still works there and, with 2%, is not a 5% owner, so she can wait until the year she retires.\n\n**A Roth 401(k) account in Polar Co.'s plan.** No RMD is required. Since 2024, employer Roth accounts have none during the owner's lifetime.\n\n**A Roth IRA funded with annual contributions.** No RMD is required. A Roth IRA has none during the owner's lifetime.\n\n**A traditional 401(k) account in Bear Co.'s plan.** This is the answer. Born in 1951, Jamie has an applicable age of 73. She left Bear in 2015, so no delay applies, and a 2026 RMD is due, based on the balance at the end of 2025.",
       "followups": [
         "What if Jamie were a 5% owner of Polar Co.?",
         "When must Jamie start RMDs from Polar's plan?",
         "Does an IRA get the still-working delay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00179.mcq-concept.v1",
+      "id": "MCQ-TCP-00179.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which retirement accounts require minimum distributions, and the narrow reach of the still-working exception.\n\nIn plain English, RMDs force money out of tax-deferred accounts once the owner reaches the applicable age, so the deferred tax is eventually paid. Roth accounts are left alone during the owner's life. And an employer plan gives one break to people who keep working: they can wait to draw from that employer's plan until they retire from it.\n\nThe rules from the chapter:\n\n| Account | Lifetime RMDs? |\n|---|---|\n| Traditional IRA | Yes, from the applicable age (73, or 75 if born in 1960 or later) |\n| Traditional 401(k), former employer | Yes, from the applicable age |\n| Traditional 401(k), current employer, not a 5% owner | Not until the year the employee retires from that employer |\n| Roth 401(k) | No, since 2024 |\n| Roth IRA | No |\n\nJamie was born in 1951, so her applicable age is 73, which she reached in 2024. Her Roth IRA and Roth 401(k) need nothing. Her traditional account at Polar Co. qualifies for the delay: she works there full time and owns only 2%. Her traditional account at Bear Co., which she left in 2015, does not, because the delay applies only to the plan of the employer she works for. So the Bear Co. account is the one that needs a 2026 RMD, figured on its balance at the end of 2025. See [401(k) Plans](/tcp/personal-financial-planning/#401k-plans).",
+      "text": "RMDs force money out of tax-deferred accounts so the deferred tax is eventually paid.\n\n| Account | Lifetime RMDs? |\n|---|---|\n| Traditional IRA | Yes, from the applicable age (73, or 75 if born in 1960 or later) |\n| Traditional 401(k), former employer | Yes, from the applicable age |\n| Traditional 401(k), current employer, not a 5% owner | Not until the year of retiring from that employer |\n| Roth 401(k) | No, since 2024 |\n| Roth IRA | No |\n\nJamie is past 73, still works for Polar Co., and owns only 2% of it, so only her former employer's traditional account needs an RMD.\n\nSee [401(k) Plans](/tcp/personal-financial-planning/#401k-plans).",
       "followups": [
         "What is the applicable age for someone born in 1962?",
         "When was Jamie's first RMD from the Bear plan due?",
         "Which balance sets the amount of Jamie's 2026 RMD?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00179.mcq-explain-choices": 1,
-    "MCQ-TCP-00179.mcq-concept": 1,
+    "MCQ-TCP-00179.mcq-explain-choices": 2,
+    "MCQ-TCP-00179.mcq-concept": 2,
     "MCQ-TCP-00179.mcq-remember": 1
   }
 }

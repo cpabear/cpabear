@@ -1157,7 +1157,7 @@ export const simulations: TbsQuestion[] = [
               "On nights when the job finishes after 6:00 a.m., the reconciliation is replaced by a comparison with the previous night's totals.",
             ],
             "delete",
-            "Skipping the reconciliation on a late night removes the control when a load is most likely to be incomplete: on February 13 the job finished at 6:25 a.m. and reports went out with part of the data. The next sentence already says what must happen, so this one should go. A weekend reconciliation comes after the reports have been used, and the previous night's totals say nothing about tonight's completeness.",
+            "Skipping the reconciliation on a late night removes the control when a load is most likely to be incomplete. On February 13 the job finished at 6:25 a.m., and reports went out with part of the data. The next sentence already says what must happen, so this one should go. A weekend reconciliation comes after the reports have been used.",
           ),
           " ",
           segment(
@@ -1829,7 +1829,7 @@ export const simulations: TbsQuestion[] = [
               "Backups are taken nightly, so up to a full day of data could be lost if the database failed.",
             ],
             "Backups are taken nightly, with transaction log backups every 15 minutes, but the last test restore was in October, Year 1; a successful backup job does not show that a backup can be restored, so a restore should be tested now and on a regular schedule.",
-            "A job that reports success shows that a file was written, not that the database can be rebuilt from it; only a test restore shows that, and the last one was more than a year before year end. Copies in a second region protect against losing a site, not against unusable backups. With log backups every 15 minutes, the exposure is about 15 minutes of data, not a day.",
+            "A job that reports success shows that a file was written, not that the database can be rebuilt from it. Only a test restore shows that, and the last one was more than a year before year end. Copies in a second region protect against losing a site, not against unusable backups.",
           ),
         ),
       ),

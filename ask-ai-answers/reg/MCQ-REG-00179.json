@@ -3,33 +3,33 @@
   "hash": "826b0fae0348",
   "answers": [
     {
-      "id": "MCQ-REG-00179.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00179.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Polar sets her hours and trains her in its design methods.\" For employment taxes, the IRS asks whether the business has the right to control what work is done and how it is done, and this is the only fact that shows Polar controlling how.\n\n**Polar sets her hours and trains her in its design methods.** This is the answer. Deciding when a worker works and training her in the company's own methods is behavioral control, the heart of the common law test for an employee. A business that controls only the result is dealing with a contractor.\n\n**Her written contract describes her as an independent contractor.** A label in a contract does not decide the question when the facts show otherwise. And even taken at face value, the label points toward contractor status, not employee status.\n\n**She uses her own computer and design software for the work.** Investing in her own tools is a sign of financial independence, which points toward an independent contractor. An employee is usually given the tools by the business.\n\n**She is paid a flat fee for each completed project.** Payment by the job, rather than regular wages, means she can make or lose money on each project. That is financial control on her side, and it points toward an independent contractor.\n\nThree of the four facts point toward contractor status. The question asks which fact most strongly points the other way, and only behavioral control does.",
+      "text": "The answer is \"Polar sets her hours and trains her in its design methods.\" The IRS asks whether the business has the right to control how the work is done, and only this fact shows that.\n\n**Polar sets her hours and trains her in its design methods.** This is the answer. This is behavioral control, the heart of the test for an employee.\n\n**Her written contract describes her as an independent contractor.** A label does not decide against the facts, and this one points toward contractor status anyway.\n\n**She uses her own computer and design software for the work.** Investing in her own tools points toward a contractor.\n\n**She is paid a flat fee for each completed project.** Pay by the job means she can profit or lose on each one, which points toward a contractor.",
       "followups": [
         "What if Polar only told her what the site needed?",
         "Does one strong factor decide the question by itself?",
         "Would a written contract for one project matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00179.mcq-concept.v1",
+      "id": "MCQ-REG-00179.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the common law control test, which the IRS uses to decide whether a worker is an employee for employment taxes.\n\nThe idea is simple: a business that controls only the result is buying a finished product from a contractor. A business that has the right to control both what work is done and how it is done has an employee. The IRS groups the evidence into three categories:\n\n| Category | Points toward an employee | Points toward a contractor |\n|---|---|---|\n| Behavioral control | The business sets how, when, and where the work is done, and trains the worker in its methods | The worker decides how to do the job |\n| Financial control | Regular wages, reimbursed expenses, tools provided, no real chance of profit or loss | Own equipment and expenses, a chance of profit or loss, services offered to the public |\n| Relationship of the parties | Benefits, an indefinite relationship, work central to the business | A contract for a specific project, no benefits, a set end date |\n\nNo single factor decides, and a contract that calls the worker an \"independent contractor\" does not control if the facts show otherwise.\n\nHere, the designer's own computer and software and her flat fee per project are financial facts pointing toward a contractor, and the contract's label carries no weight on its own. Polar setting her hours and training her in its methods is behavioral control over how she works, so it is the fact that most strongly indicates an employee. See [The Common Law Control Test](/reg/business-law/government-regulation-of-business#the-common-law-control-test).",
+      "text": "Under the **common law control test**, a business that controls only the result has a contractor. One with the right to control both what is done and how has an employee. The evidence falls into three categories:\n\n- **Behavioral control:** who sets how, when, and where the work is done, including training.\n- **Financial control:** wages or fees, who provides tools, and the chance of profit or loss.\n- **Relationship:** benefits, how long it lasts, and how central the work is.\n\nNo single factor decides, and a contract label does not override the facts. Here, Polar's hours and training show control over how the designer works. See [The Common Law Control Test](/reg/business-law/government-regulation-of-business#the-common-law-control-test).",
       "followups": [
         "How can Polar ask the IRS to decide her status?",
         "Does the FLSA use the same test as the IRS?",
         "What does misclassifying an employee cost Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00179.mcq-explain-choices": 1,
-    "MCQ-REG-00179.mcq-concept": 1,
+    "MCQ-REG-00179.mcq-explain-choices": 2,
+    "MCQ-REG-00179.mcq-concept": 2,
     "MCQ-REG-00179.mcq-remember": 1
   }
 }

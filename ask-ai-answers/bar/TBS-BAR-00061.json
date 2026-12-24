@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00061",
+  "hash": "fc1bdaf4bb5c",
+  "answers": [
+    {
+      "id": "TBS-BAR-00061.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Ratios show how a company's liquidity, debt load, and efficiency have changed, but only when built consistently and read with the business facts behind them.\n\n- **Averages.** A ratio that pairs a balance sheet amount with an income statement amount uses the average balance here. A ratio of two balance sheet amounts uses year-end figures.\n- **Current ratio.** Current assets divided by current liabilities. Paying down both by the same amount moves a ratio above 1.00 up.\n- **Refinancing.** Moving debt from current to long-term raises the current ratio but leaves total liabilities unchanged.\n- **Selling receivables.** A loss on the sale reduces equity.\n\nHere the current ratio and debt-to-equity are tested against bank covenants, and each proposed transaction changes them differently. See [Liquidity Ratios](/bar/business-analysis-historical/financial-statement-analysis#liquidity-ratios).",
+      "followups": [
+        "Why do some ratios use average balances?",
+        "How does paying suppliers change the current ratio?",
+        "What is a loan covenant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00061.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Days sales outstanding (first table, B2).** Average the receivables from the balance sheets: ($4,600,000 + $7,300,000) ÷ 2 = $5,950,000. Divide by credit sales and multiply by 365: $5,950,000 ÷ $47,500,000 × 365 = 45.7 days.\n2. **Inventory turnover (B3).** Divide cost of goods sold by average inventories of $6,300,000: $33,725,000 ÷ $6,300,000 = 5.35.\n3. **Current ratio and liabilities to equity (B4, B5).** Both use projected year-end balances. The current ratio is $15,950,000 ÷ $11,350,000 = 1.41. Total liabilities divided by equity is $19,850,000 ÷ $14,200,000 = 1.40.\n4. **Transaction 1 (second table, B2, C2).** Remove the $3,900,000 credit line from current liabilities, but put back the $780,000 due in Year 3: $11,350,000 - $3,900,000 + $780,000 = $8,230,000. The current ratio is $15,950,000 ÷ $8,230,000 = 1.94. Total liabilities do not change, so C2 stays 1.40.\n5. **Transaction 2 (B3, C3).** Current assets lose the $2,000,000 of receivables, and the cash goes straight out, leaving $13,950,000. Current liabilities fall by the $1,940,000 paid to suppliers, to $9,410,000. The current ratio is $13,950,000 ÷ $9,410,000 = 1.48. Total liabilities fall to $17,910,000, and the $60,000 loss cuts equity to $14,140,000, so C3 is $17,910,000 ÷ $14,140,000 = 1.27.\n6. **Covenants (third table, B2).** Choose Transaction 1 only. Only the current ratio fails now, and Transaction 2 leaves it below 1.50. Tangible net worth, which is equity here, stays above $12,000,000 either way.\n7. **Days sales outstanding change (B3).** Choose Doverton's 75-day terms, in effect since July 1, Year 2, which slowed collections on many later sales. The CFO's email says Doverton was about 30% of second-half sales, while other customers pay in 30 days.\n8. **Inventory turnover change (B4).** Choose the Lowick line build. Inventory rose from October through December for a product that does not sell until February, Year 3.",
+      "followups": [
+        "Why would a higher cost of goods sold raise turnover?",
+        "How is tangible net worth computed?",
+        "Why does Transaction 2 reduce equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00061.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Comparative Balance Sheets.** Year 2 and Year 1 receivables and inventories feed the average balances for days sales outstanding and turnover. Year 2 current assets, current liabilities, total liabilities, and equity feed the other two ratios and both transactions. The revolving credit line balance matters for Transaction 1.\n\n**Comparative Income Statements.** Use net sales for days sales outstanding and cost of goods sold for inventory turnover. The note says all sales are on credit. Dividends change no answer.\n\n**Email from CFO.** Take the covenant limits and the averaging and 365-day policy, plus last year's ratios for comparison. The three background items help you explain the changes in collection and inventory. Read the two transaction descriptions for what each one moves, including the $780,000 due in Year 3, the sale price, and the loss. You are told to ignore income taxes.",
+      "followups": [
+        "Which balances are averaged in a turnover ratio?",
+        "How is a current portion of debt classified?",
+        "What makes a receivables transfer a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00061.tbs-concept": 1,
+    "TBS-BAR-00061.tbs-steps": 1,
+    "TBS-BAR-00061.tbs-exhibits": 1
+  }
+}

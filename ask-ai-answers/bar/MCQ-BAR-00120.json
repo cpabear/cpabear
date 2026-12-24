@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00120.mcq-concept.v1",
+      "id": "MCQ-BAR-00120.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the idea that what to inventory is a separate choice, and one a company can make differently for different purposes.\n\nA manufacturer makes three separate costing choices: how to accumulate costs (job order, process, or operation costing), how to assign overhead (one plantwide rate, departmental rates, or activity-based rates), and what to inventory (absorption or variable costing). This question is about the third, which can differ between external and internal reports.\n\n| Purpose | Method | Why |\n|---|---|---|\n| External statements under GAAP | Absorption costing | Required: fixed manufacturing overhead is inventoried |\n| Internal plant reports | Variable costing | Fixed overhead is expensed as incurred, so income moves only with sales |\n\nPanda's lenders get GAAP statements, so those use absorption costing. For its plants, Panda wants income that rises and falls with sales, not production. Absorption income does not do that: a plant that produces more than it sells defers fixed overhead in inventory and reports higher income without selling more. Variable costing income cannot be raised that way, which is why it suits performance reports.\n\nThe chapter's Polar Inc. example makes the same split: report under absorption costing, and evaluate plant managers on variable costing. See [Comparing the Methods](/bar/business-analysis-historical/activity-based-and-variable-costing#comparing-the-methods).",
+      "text": "A company can value inventory one way for outsiders and another way for its own managers.\n\n| Purpose | Method | Why |\n|---|---|---|\n| External statements under GAAP | Absorption costing | Required: fixed manufacturing overhead is inventoried |\n| Internal plant reports | Variable costing | Fixed overhead is expensed as incurred, so income moves only with sales |\n\nUnder absorption costing, a plant that produces more than it sells defers fixed overhead in inventory and reports higher income without selling more. Variable costing income cannot be raised that way. So Panda uses it for plant reports and uses absorption costing for its lenders.\n\nSee [Comparing the Methods](/bar/business-analysis-historical/activity-based-and-variable-costing#comparing-the-methods).",
       "followups": [
         "Which method uses the contribution margin format?",
         "Can Panda use ABC rates under absorption costing too?",
         "How does overproduction affect absorption income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00120.mcq-explain-choices": 1,
-    "MCQ-BAR-00120.mcq-concept": 1,
+    "MCQ-BAR-00120.mcq-concept": 2,
     "MCQ-BAR-00120.mcq-remember": 1
   }
 }

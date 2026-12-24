@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00414.mcq-concept.v1",
+      "id": "MCQ-BAR-00414.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the credit policy analysis run in reverse: tightening standards gives up some sales in exchange for lower bad debts and a smaller investment in receivables.\n\nTurning away weaker customers loses the margin on their sales, but it also cuts the bad debt rate on every remaining sale and speeds up collections. Each effect is priced the same way as for a looser policy:\n\n1. **Contribution margin lost:** lost sales × the contribution margin ratio. Fixed costs do not change.\n2. **Bad debts saved:** current bad debts less new bad debts on all remaining sales.\n3. **Carrying cost saved:** the drop in receivables × the variable cost ratio × the required return.\n\nDaily sales fall from $9,125,000 ÷ 365 = $25,000 to $8,395,000 ÷ 365 = $23,000, so receivables fall from 50 × $25,000 = $1,250,000 to 40 × $23,000 = $920,000.\n\n| Item | Amount |\n|---|---:|\n| Contribution margin lost ($730,000 × 25%) | ($182,500) |\n| Bad debts saved ($273,750 - $83,950) | 189,800 |\n| Carrying cost saved ($330,000 × 75% × 10%) | 24,750 |\n| Change in pretax income | $32,050 |\n\nTighter standards pay here because the lower bad debt rate applies to all of Sun Bear's remaining sales, not just to the customers it turns away. See [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "text": "Tighter credit standards give up some sales. In return, bad debts fall and less money is tied up in receivables. Price three effects:\n\n1. **Margin lost:** lost sales × contribution margin ratio. Fixed costs do not change.\n2. **Bad debts saved:** old bad debts less new bad debts on all remaining sales.\n3. **Carrying cost saved:** drop in receivables × variable cost ratio × required return.\n\nTightening pays here mainly because the lower bad debt rate applies to every remaining sale, not just to the customers turned away. See [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
       "followups": [
         "How does this compare with loosening standards?",
         "Which of the five Cs would Sun Bear raise the bar on?",
         "Would the aging schedule improve after tightening?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00414.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00414.mcq-explain-choices": 1,
-    "MCQ-BAR-00414.mcq-concept": 1,
+    "MCQ-BAR-00414.mcq-concept": 2,
     "MCQ-BAR-00414.mcq-steps": 1
   }
 }

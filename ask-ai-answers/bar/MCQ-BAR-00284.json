@@ -3,33 +3,33 @@
   "hash": "2e166fbbf221",
   "answers": [
     {
-      "id": "MCQ-BAR-00284.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00284.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Investors give up current income for the chance to share in a stock price rise.\" A convertible bond is a straight bond plus an option to convert into common stock, and investors pay for the option by accepting a lower coupon, 4.5% rather than 7%.\n\n**Interest on convertible bonds is deductible, while interest on straight bonds is not.** Interest on both kinds of bonds is deductible. The 25% tax rate lowers the after-tax cost of both, so it cannot explain why one coupon is lower than the other.\n\n**Convertible bondholders are paid before straight bondholders in a liquidation.** The conversion feature does not give the bonds a higher claim on assets. The lower coupon pays for the option to convert, not for priority.\n\n**Investors give up current income for the chance to share in a stock price rise.** This is the answer. Each $1,000 bond converts into 40 shares, a conversion price of $1,000 ÷ 40 = $25. If the stock rises well above $25, the bonds are worth more as stock, and investors can convert and share in the gain. They accept 2.5 percentage points less interest a year for that chance.\n\n**The conversion feature protects existing shareholders against later dilution.** It does the opposite. Conversion creates new common shares, so convertibles expose existing shareholders to dilution. That is the price Moon Bear pays for cheaper financing now.\n\nThe $20 stock price and the tax rate are not needed to answer. The price does show what investors are buying: at $20, a bond's 40 shares are worth only $800, less than its $1,000 face, so the value lies in the chance of a future rise.",
+      "text": "The answer is \"Investors give up current income for the chance to share in a stock price rise.\" A convertible is a bond plus an option to turn it into stock. Investors pay for the option with a lower coupon.\n\n**Interest on convertible bonds is deductible, while interest on straight bonds is not.** Interest on both kinds is deductible, so tax cannot explain why one coupon is lower.\n\n**Convertible bondholders are paid before straight bondholders in a liquidation.** The conversion right gives no higher claim on assets. The lower coupon pays for the option, not for priority.\n\n**Investors give up current income for the chance to share in a stock price rise.** This is the answer. Each bond converts into 40 shares, a $25 price per share. If the stock rises well above that, investors gain.\n\n**The conversion feature protects existing shareholders against later dilution.** The opposite: conversion creates new shares and dilutes them.",
       "followups": [
         "What happens to debt-to-equity if the bonds convert?",
         "When does conversion lower EPS?",
         "Why would management prefer convertibles over new stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00284.mcq-concept.v1",
+      "id": "MCQ-BAR-00284.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests convertible securities and why they carry a lower coupon than straight debt.\n\nA convertible bond is two things in one: a straight bond, and an option to exchange it for common stock. The option is valuable to investors, because if the stock price rises, they can convert and share in the gain. They pay for it by accepting less current income.\n\n| | Straight bond | Convertible bond |\n|---|---|---|\n| Coupon | 7% | 4.5% |\n| Claim on assets | Lender's claim | The same lender's claim |\n| Interest deductible? | Yes | Yes |\n| Upside if the stock rises | None | Convert into 40 shares |\n| Cost to existing shareholders | Higher fixed interest | Possible dilution later |\n\nFor Moon Bear, each $1,000 bond converts into 40 shares, a conversion price of $1,000 ÷ 40 = $25. The stock trades at $20, so converting would not pay today; investors are buying the chance that the stock rises well above $25. If it does, the bonds convert and the new shares dilute existing shareholders.\n\nSo the company gets cheaper financing now, at the risk of dilution later, which is why convertibles appeal most to management that expects the stock price to rise. See [Financing Strategies](/bar/business-analysis-prospective/capital-structure#financing-strategies).",
+      "text": "A convertible bond is a straight bond plus an option to exchange it for common stock. The option is worth something, so investors accept a lower interest rate.\n\nFor Moon Bear, the conversion price is $1,000 ÷ 40 = $25, above today's $20. Investors are betting on a rise. Moon Bear gets cheaper financing now but risks diluting shareholders later. See [Financing Strategies](/bar/business-analysis-prospective/capital-structure#financing-strategies).",
       "followups": [
         "How is a conversion recorded under U.S. GAAP?",
         "Can preferred stock be convertible too?",
         "What does the $25 conversion price mean for investors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00284.mcq-explain-choices": 1,
-    "MCQ-BAR-00284.mcq-concept": 1,
+    "MCQ-BAR-00284.mcq-explain-choices": 2,
+    "MCQ-BAR-00284.mcq-concept": 2,
     "MCQ-BAR-00284.mcq-remember": 1
   }
 }

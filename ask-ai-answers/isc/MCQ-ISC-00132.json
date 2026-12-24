@@ -3,33 +3,33 @@
   "hash": "8dcd202aa043",
   "answers": [
     {
-      "id": "MCQ-ISC-00132.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00132.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is meaning, from an order total that differs from revenue. The combined data set exceeds the ledger by $5,240,000 - $5,000,000 = $240,000, and 6% sales tax on $4,000,000 of online revenue is $4,000,000 × 6% = $240,000, exactly the difference. The store's order total and the ledger's revenue are different things.\n\n**Duplicate records, from customers who buy in both channels.** A customer can appear in both systems under different IDs, but that duplicates the customer record, not the sales. Each sale is recorded once, in the system where it happened.\n\n**Format differences, from dates stored differently in each system.** Date formats must be converted before the data is combined, but a different date format does not add $240,000 to the sales amounts.\n\n**Meaning, from an order total that differs from revenue.** This is the answer. The store records what the customer paid, which includes the 6% sales tax. Panda collects that tax for the taxing authority and owes it as a liability; it is not revenue. The ERP records sales net of tax, so the store's $4,000,000 + $240,000 = $4,240,000 of order totals plus the ERP's $1,000,000 gives $5,240,000. The analyst should use the store's net sales amount, or remove the tax, and confirm that the total agrees with the ledger's $5,000,000.\n\n**Timing, from systems that are updated on different schedules.** Timing differences arise when sources are pulled during a period. Both extracts were taken after Year 2 was closed.",
+      "text": "The answer is meaning, from an order total that differs from revenue. The data exceeds the ledger by $5,240,000 - $5,000,000 = $240,000. The 6% sales tax on $4,000,000 of online revenue is $4,000,000 × 6% = $240,000.\n\n**Duplicate records, from customers who buy in both channels.** A duplicate customer record does not duplicate sales, which are each recorded once.\n\n**Format differences, from dates stored differently in each system.** Dates must be converted before combining, but a different date format does not add $240,000 to sales.\n\n**Meaning, from an order total that differs from revenue.** This is the answer. The order totals include sales tax, a liability rather than revenue. Use the store's net sales amount instead.\n\n**Timing, from systems that are updated on different schedules.** Timing gaps arise when data is pulled during a period. Both extracts were taken after Year 2 closed.",
       "followups": [
         "Why is sales tax collected a liability, not revenue?",
         "What other terms often mean different things across systems?",
         "What control would catch this before the analysis is used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00132.mcq-concept.v1",
+      "id": "MCQ-ISC-00132.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the **meaning** challenge in data integration: the same term, or what looks like the same field, defined differently in two systems.\n\nThe idea: two systems can both have a field that looks like \"the sale amount\" and still mean different things by it. Combine them without noticing, and the total is wrong even though every row is right for its own system.\n\nThe chapter lists five integration challenges:\n\n| Challenge | Typical sign |\n|---|---|\n| Format differences | Dates or currencies stored differently |\n| Duplicate records | The same customer or vendor under different IDs or spellings |\n| Data quality | Missing values, errors, out-of-date records |\n| Timing | Sources updated on different schedules |\n| Meaning | A term such as \"revenue\" defined differently |\n\nReconciling the combined result to the sources is what exposes them.\n\nPanda's combined data is $240,000 over the ledger. The store's order total is what the customer paid, including the 6% sales tax Panda collects on online orders, while the ledger and the ERP record revenue net of tax. Sales tax on $4,000,000 of online revenue is $240,000, an exact match. A difference that equals a rate times a base is a strong sign of a definition difference. The facts rule out format and timing, and duplicate customers do not duplicate sales. So the challenge is meaning, from an order total that differs from revenue. See [Data Integration](/isc/data-management/#data-integration).",
+      "text": "The **meaning** challenge: two systems have a field that looks the same but is defined differently. Every row is right for its own system, yet the combined total is wrong.\n\nThe five integration challenges:\n\n| Challenge | Typical sign |\n|---|---|\n| Format differences | Dates or currencies stored differently |\n| Duplicate records | One customer under different IDs or spellings |\n| Data quality | Missing values, errors, stale records |\n| Timing | Sources updated on different schedules |\n| Meaning | A term such as \"revenue\" defined differently |\n\nReconciling to the sources exposes them. Here the store total includes sales tax, which the ledger's revenue does not. See [Data Integration](/isc/data-management/#data-integration).",
       "followups": [
         "How should the analyst adjust the store's order totals?",
         "How is a meaning difference different from a data quality problem?",
         "Would the combined total then agree with the ledger?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00132.mcq-explain-choices": 1,
-    "MCQ-ISC-00132.mcq-concept": 1,
+    "MCQ-ISC-00132.mcq-explain-choices": 2,
+    "MCQ-ISC-00132.mcq-concept": 2,
     "MCQ-ISC-00132.mcq-remember": 1
   }
 }

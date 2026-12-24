@@ -3,33 +3,33 @@
   "hash": "c7cee70b77ec",
   "answers": [
     {
-      "id": "MCQ-AUD-00176.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00176.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is evaluating whether the firm remains independent of Grizzly. Evaluating compliance with ethical requirements, including independence, is one of the three preliminary engagement activities, and the auditor performs all three at the start of every engagement, new or recurring.\n\n**Setting materiality for the financial statements as a whole.** Materiality is one of the significant factors the auditor considers in establishing the overall audit strategy. The strategy comes after the preliminary activities, so materiality is set later in planning, not as a preliminary step.\n\n**Evaluating whether the firm remains independent of Grizzly.** This is the answer. The three preliminary activities are procedures on the continuance of the client relationship and the engagement, an evaluation of compliance with ethical requirements, including independence, and establishing an understanding of the terms of the engagement. Their purpose is to make sure nothing, such as a threat to independence or doubts about management's integrity, would make the firm unwilling to proceed.\n\n**Selecting the customer balances to confirm at year-end.** Choosing the items for a substantive procedure is part of the audit plan, which sets out the nature, timing, and extent of further audit procedures. It comes after both the preliminary activities and the strategy.\n\n**Obtaining written representations from Grizzly's management.** Written representations come at the end of the audit, dated as of the date of the auditor's report, not at the start of the engagement.\n\nThe facts that this is the fourth audit and that Grizzly's year-end and senior management have not changed are there to distract. They might suggest the preliminary steps can be skipped on a familiar client, but the activities are performed for each engagement, including a recurring one.",
+      "text": "The answer is evaluating whether the firm remains independent of Grizzly. Checking ethics and independence is a preliminary activity, done at the start of every engagement.\n\n**Setting materiality for the financial statements as a whole.** Materiality belongs to the overall audit strategy, which comes after the preliminary activities.\n\n**Evaluating whether the firm remains independent of Grizzly.** This is the answer. The other two activities are deciding whether to continue the client and agreeing on the terms.\n\n**Selecting the customer balances to confirm at year-end.** This belongs to the audit plan, which sets out further procedures.\n\n**Obtaining written representations from Grizzly's management.** These come at the end of the audit, dated as of the report.",
       "followups": [
         "What could make the firm unwilling to continue with Grizzly?",
         "When in planning does the auditor set materiality?",
         "Are the preliminary activities different for a new client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00176.mcq-concept.v1",
+      "id": "MCQ-AUD-00176.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor does before planning in earnest. At the start of each engagement, the auditor performs three preliminary activities:\n\n1. Procedures on the **acceptance or continuance** of the client relationship and the engagement\n2. An evaluation of compliance with **ethical requirements**, including independence\n3. Establishing an **understanding of the terms of the engagement**, documented in an engagement letter\n\nThe idea is simple: before spending time on materiality, risks, and procedures, the firm confirms it can and should do the audit at all. A threat to independence or doubts about management's integrity could make it unwilling to proceed, and finding that out after the work is planned would waste the effort.\n\nThe activities sit at the front of a sequence:\n\n| Stage | Examples |\n|---|---|\n| Preliminary engagement activities | Continuance, ethics and independence, terms of the engagement |\n| Overall audit strategy | Scope, key dates, materiality, higher-risk areas, resources |\n| Audit plan | Nature, timing, and extent of procedures, such as which balances to confirm |\n| End of the audit | Written representations, dated as of the auditor's report |\n\nApplied to Grizzly, being a fourth-year client with the same year-end and management does not excuse the preliminary activities, because they are performed for each engagement, new or recurring. Of the four choices, only evaluating whether the firm remains independent is one of them. Materiality belongs to the strategy, selecting balances to confirm belongs to the plan, and written representations come at the end. See [Preliminary Engagement Activities](/aud/audit-planning-and-risk-assessment/planning-the-audit#preliminary-engagement-activities).",
+      "text": "Before spending time on planning, the firm confirms it can and should do the audit. There are three preliminary activities, done at the start of every engagement, new or recurring:\n\n1. procedures on **accepting or continuing** the client and engagement;\n2. evaluating compliance with **ethical requirements**, including independence; and\n3. understanding the **terms of the engagement**.\n\nAfter these come the overall strategy (including materiality), then the audit plan (such as which balances to confirm). Written representations come at the end. See [Preliminary Engagement Activities](/aud/audit-planning-and-risk-assessment/planning-the-audit#preliminary-engagement-activities).",
       "followups": [
         "Why evaluate independence again on a fourth-year audit?",
         "What does the overall audit strategy cover?",
         "Where are the terms of the engagement documented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00176.mcq-explain-choices": 1,
-    "MCQ-AUD-00176.mcq-concept": 1,
+    "MCQ-AUD-00176.mcq-explain-choices": 2,
+    "MCQ-AUD-00176.mcq-concept": 2,
     "MCQ-AUD-00176.mcq-remember": 1
   }
 }

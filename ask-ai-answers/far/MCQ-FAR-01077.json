@@ -3,16 +3,16 @@
   "hash": "01393fafbc10",
   "answers": [
     {
-      "id": "MCQ-FAR-01077.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01077.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is State A and Country X. Every entity breaks out any individual jurisdiction that accounts for 5% or more of total income taxes paid, net of refunds. Bear's total is $500,000, so the threshold is $25,000.\n\n**Country X only.** This uses a 10% threshold, $50,000, which leaves out State A's $40,000. Ten percent tests belong to segment reporting; the taxes-paid disclosure uses 5%.\n\n**State A, State B, and Country X.** This tests State B on its $30,000 of gross payments. The disclosure is built on taxes paid net of refunds, and State B's $8,000 refund brings it to $22,000, below $25,000.\n\n**State A, State B, Country X, and Country Y.** This borrows the rate reconciliation threshold: 5% of pretax income times the statutory rate, 5% × ($1,900,000 × 21%) = $19,950. That threshold decides which reconciling items a public business entity shows separately in its rate reconciliation. The taxes-paid disclosure has its own base, total taxes paid.\n\n**State A and Country X.** This is the answer. State A paid $40,000 and Country X $70,000, both at least $25,000. State B ($22,000), Country Y ($20,000), and the small states stay inside the state and foreign totals.\n\n| Jurisdiction | Net paid | At least $25,000? |\n|---|---:|---|\n| State A | $40,000 | Yes |\n| State B | 22,000 | No |\n| Country X | 70,000 | Yes |\n| Country Y | 20,000 | No |",
+      "text": "The answer is State A and Country X. A jurisdiction is listed if it is 5% or more of total taxes paid: 5% × $500,000 = $25,000.\n\n**Country X only.** This uses a 10% test, which drops State A.\n\n**State A, State B, and Country X.** This uses State B's $30,000 before the refund. Net of the refund, it paid $22,000.\n\n**State A, State B, Country X, and Country Y.** This uses the rate reconciliation threshold, $19,950, which does not apply to taxes paid.\n\n**State A and Country X.** This is the answer. They paid $40,000 and $70,000, each at least $25,000.",
       "followups": [
         "What are Bear's state and foreign totals of taxes paid?",
         "Must a private company give this taxes-paid breakdown?",
         "What else must every entity disclose about income taxes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01077.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01077.mcq-explain-choices": 1,
+    "MCQ-FAR-01077.mcq-explain-choices": 2,
     "MCQ-FAR-01077.mcq-concept": 1,
     "MCQ-FAR-01077.mcq-remember": 1
   }

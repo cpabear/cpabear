@@ -3,33 +3,33 @@
   "hash": "b5f84e456f34",
   "answers": [
     {
-      "id": "MCQ-ISC-00636.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00636.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to trace a sample of reports logged in the portal through to their resolution. The question asks for evidence that reports actually reach the right people and are resolved, and only following real reports shows that.\n\n**Inspect the support page on Polar's website that tells customers how to report.** This shows that external users are told how to report, which matters under CC2.3. But it stops at the front door: it says nothing about what happens to a report once it arrives.\n\n**Inquire of the help desk manager about how reports are routed and resolved.** Inquiry explains the process and is a sensible place to start, but it is never enough by itself. The manager's account has to be backed by procedures that show reports were handled the way the manager says.\n\n**Trace a sample of reports logged in the portal through to their resolution.** This is the answer. Following actual reports from receipt to resolution shows whether each one reached the right team and was resolved, which is exactly the matter in question.\n\n**Inspect the security policy that assigns responsibility for reported incidents.** A policy shows how reports should be handled, not how they were. It supports the design of the process rather than its operation.\n\nEach procedure answers a different question:\n\n| Procedure | What it shows |\n|---|---|\n| Inspect the website | Customers are told how to report |\n| Inspect the policy | Who is supposed to handle each report |\n| Inquire of the manager | How the process is meant to work |\n| Trace a sample | What actually happened to reports |\n\nThe service auditor usually performs all four to understand the mechanism, but for this question's matter, tracing gives the best evidence.",
+      "text": "The answer is to trace a sample of reports logged in the portal through to their resolution. Only following real reports shows they reached the right people and were resolved.\n\n**Inspect the support page on Polar's website that tells customers how to report.** This shows customers are told how to report, not what happens next.\n\n**Inquire of the help desk manager about how reports are routed and resolved.** Inquiry explains the process but is never enough by itself.\n\n**Trace a sample of reports logged in the portal through to their resolution.** This is the answer. It shows what actually happened to real reports.\n\n**Inspect the security policy that assigns responsibility for reported incidents.** A policy shows how reports should be handled, not how they were.",
       "followups": [
         "Which criterion covers telling customers how to report?",
         "Why does incident response depend on these reporting channels?",
         "What reporting mechanisms besides a help desk are common?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00636.mcq-concept.v1",
+      "id": "MCQ-ISC-00636.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the service auditor gathers evidence about a service organization's reporting mechanisms, and which procedure answers which question.\n\nThe idea: reporting channels matter because incident response depends on reports reaching the right people. A channel can be well documented and well explained and still lose reports. The only way to know that reports get through is to follow some of them.\n\nThe rule: the communication criteria, CC2.2 for internal communication and CC2.3 for external communication, expect the service organization to tell its personnel and external users how to report system failures, incidents, concerns, and other complaints. To understand the mechanisms, the service auditor:\n\n1. Inspects the documents that tell people how to report: policies, training materials, customer contracts, and the website.\n2. Asks personnel, and examines how reports are received and tracked.\n3. Traces a sample of reported issues to see that they reached the right people and were resolved.\n\nThe documents and the inquiry show how the process is supposed to work. Tracing shows how it did work.\n\nApplied to Polar: the description says the help desk portal routes each customer report to the right team for resolution. The website and the security policy would confirm that customers are told where to report and that responsibility is assigned, and the help desk manager could explain the routing. None of those shows that any particular report reached the right team and was resolved. Tracing a sample of portal reports through to resolution does, so it gives the best evidence. See [Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints](/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints).",
+      "text": "A reporting channel can be well documented and well explained and still lose reports. The criteria CC2.2 and CC2.3 expect the service organization to tell its personnel and external users how to report failures, incidents, concerns, and complaints.\n\nTo understand the mechanisms, the service auditor:\n\n1. Inspects the documents that tell people how to report: policies, training materials, customer contracts, and the website.\n2. Asks personnel, and examines how reports are received and tracked.\n3. Traces a sample of reported issues to see that they reached the right people and were resolved.\n\nDocuments and inquiry show how the process is meant to work. Tracing shows how it did, so it is the best evidence here. See [Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints](/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints).",
       "followups": [
         "How would the auditor examine the employee security mailbox?",
         "What is a separate communication line?",
         "Can inquiry ever be enough on its own?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00636.mcq-explain-choices": 1,
-    "MCQ-ISC-00636.mcq-concept": 1,
+    "MCQ-ISC-00636.mcq-explain-choices": 2,
+    "MCQ-ISC-00636.mcq-concept": 2,
     "MCQ-ISC-00636.mcq-remember": 1
   }
 }

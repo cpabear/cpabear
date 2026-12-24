@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01161.mcq-concept.v1",
+      "id": "MCQ-BAR-01161.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why a governmental fund treats borrowing from investors and borrowing from another fund so differently.\n\nA governmental fund reports no long-term debt. When it issues bonds, the cash comes in but the debt stays out of the fund: the bonds are general long-term debt, reported only in the government-wide statements. To account for the cash, the fund reports the proceeds as an **other financing source**, and its fund balance rises.\n\nBorrowing from another fund works the other way. Interfund loans are reported only as interfund receivables and payables. The borrowing fund records a liability, due to the lending fund or, for a long-term loan, an **advance from** it, and keeps it on its own balance sheet until the loan is repaid. Cash and the liability rise together, so fund balance does not change.\n\n| Inflow | Capital projects fund reports |\n|---|---|\n| Bond proceeds, $3,000,000 | Other financing source |\n| Transfer in, $400,000 | Other financing source |\n| State grant, $500,000 | Intergovernmental revenue |\n| Advance from the general fund, $800,000 | Liability |\n\nThe financing inflows in one entry:\n\n```journal\nDr. Cash[a] 4,200,000\nCr. Other Financing Sources (Bond Proceeds)[ofs] 3,000,000\nCr. Transfer In from General Fund[ofs] 400,000\nCr. Advance From General Fund[l] 800,000\n```\n\nOther financing sources total $3,000,000 + $400,000 = $3,400,000. See [Borrowing From Another Fund vs. Issuing Bonds](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#borrowing-from-another-fund-vs-issuing-bonds).",
+      "text": "A governmental fund reports no long-term debt. So borrowing from investors and borrowing from another fund look different.\n\n**Bonds:** the debt is reported only in the government-wide statements. The fund shows the proceeds as an **other financing source**, and fund balance rises.\n\n**Interfund loans:** the borrowing fund records a liability (due to the lending fund, or an advance from it) and keeps it until repaid. Cash and the liability rise together, so fund balance does not change.\n\nThe grant is revenue, and the transfer in is a financing source.\n\nSee [Borrowing From Another Fund vs. Issuing Bonds](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#borrowing-from-another-fund-vs-issuing-bonds).",
       "followups": [
         "How does the general fund record the $800,000 advance?",
         "Does the general fund report the $400,000 as an expenditure?",
         "How is the advance shown in the government-wide statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01161.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01161.mcq-explain-choices": 1,
-    "MCQ-BAR-01161.mcq-concept": 1,
+    "MCQ-BAR-01161.mcq-concept": 2,
     "MCQ-BAR-01161.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00652.mcq-concept.v2",
+      "id": "MCQ-TCP-00652.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the replacement periods under §1033, and the special rule for condemned real property.\n\nSection 1033 gives an owner time to reinvest, but how much time, and how close the replacement must be to the old property, depend on what happened and what was lost. When the government takes business or investment real estate, the owner gets the most generous treatment: an extra year and the broad like-kind standard.\n\n| Situation | Replacement standard | Period after the close of the year gain is first realized |\n|---|---|---|\n| General rule (destroyed, stolen, or condemned property) | Similar or related in service or use | 2 years |\n| Condemned real property held for business or investment | Like kind | 3 years |\n| Principal residence in a federally declared disaster area | Similar or related in service or use | 4 years |\n\nGrizzly's office building was real property held for rental to tenants, and the state condemned it, so the second row applies. Grizzly realized its gain in 2026, when it received the award, so the period ends 3 years after December 31, 2026: December 31, 2029. Any real property held for business or investment is like kind to the office building, so a warehouse leased to tenants qualifies. See [Replacement Property Requirements](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-requirements).",
+      "text": "Section 1033 gives an owner time to reinvest. The time allowed and the replacement standard depend on what happened and what was lost. Each period runs from the close of the first tax year in which gain is realized.\n\n| Situation | Replacement must be | Period |\n|---|---|---|\n| General rule | Similar or related in service or use | 2 years |\n| Condemned business or investment real property | Like kind | 3 years |\n| Principal residence in a federally declared disaster area | Similar or related in service or use | 4 years |\n\nGrizzly's condemned rental building gets the second row. The gain was realized in 2026, so the last day is December 31, 2029. A warehouse leased to tenants is like kind. See [Replacement Property Requirements](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-requirements).",
       "followups": [
         "When does Grizzly's replacement period begin?",
         "Would vacant land held for investment also qualify?",
         "What if Grizzly used the building for its own offices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00652.mcq-explain-choices": 2,
-    "MCQ-TCP-00652.mcq-concept": 2,
+    "MCQ-TCP-00652.mcq-concept": 3,
     "MCQ-TCP-00652.mcq-remember": 1
   }
 }

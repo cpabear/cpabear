@@ -3,33 +3,33 @@
   "hash": "47eaeaf5a003",
   "answers": [
     {
-      "id": "MCQ-ISC-00616.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00616.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a SOC 2® Type 1 examination. Two features identify an assertion: its wording names the kind of report, and its time frame names the type. Bear Co.'s assertion uses SOC 2® wording and stops at design as of a single date.\n\n**SOC 1® Type 1.** The time frame fits, but the wording does not. A SOC 1® assertion says that the description \"fairly presents\" the system and that the controls were suitably designed to achieve the \"control objectives.\" It does not refer to description criteria or trust services criteria.\n\n**SOC 2® Type 1.** This is the answer. \"Presents ... in accordance with the description criteria,\" \"service commitments and system requirements,\" and \"trust services criteria\" are SOC 2® wording. \"As of June 30, Year 2,\" with only two parts, the description and the suitability of design, is Type 1.\n\n**SOC 2® Type 2.** The wording fits, but the time frame does not. A Type 2 assertion covers a period (\"throughout the period\") rather than a date, and it adds a third part: that the controls operated effectively throughout the period. Bear Co.'s assertion has neither.\n\n**SOC 3®.** A SOC 3® assertion is a single statement that the controls within the system were effective throughout a period. A SOC 3® report has no detailed description presented in accordance with the description criteria, so an assertion about the description rules it out.",
+      "text": "The answer is a SOC 2® Type 1 examination. The wording names the report, and the time frame names the type.\n\n**SOC 1® Type 1.** The time frame fits, but SOC 1® wording says the description \"fairly presents\" the system and refers to \"control objectives.\"\n\n**SOC 2® Type 1.** This is the answer. \"Trust services criteria\" and \"service commitments and system requirements\" are SOC 2® wording. \"As of June 30, Year 2,\" with design only, is Type 1.\n\n**SOC 2® Type 2.** A Type 2 assertion covers a period and adds that the controls operated effectively. This one has neither.\n\n**SOC 3®.** A SOC 3® assertion says only that controls were effective throughout a period, with no detailed description.",
       "followups": [
         "How does the service auditor's opinion relate to the assertion?",
         "Why is a SOC 3® assertion only a single statement?",
         "What happens if management refuses to give an assertion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00616.mcq-concept.v1",
+      "id": "MCQ-ISC-00616.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests reading a management assertion to tell which SOC engagement it belongs to.\n\nManagement gives the service auditor a written assertion about its description and its controls, and the service auditor's opinion addresses the same matters. The assertions follow a pattern, so a few features identify one:\n\n| Feature of the assertion | Points to |\n|---|---|\n| The description \"fairly presents\" the system; controls achieve the \"control objectives\" | SOC 1® |\n| The description is \"presented in accordance with the description criteria\"; controls provide reasonable assurance that the service commitments and system requirements are achieved, based on the trust services criteria | SOC 2® |\n| \"As of\" a date, with design only (two parts) | Type 1 |\n| \"Throughout the period,\" with operating effectiveness added (three parts) | Type 2 |\n| A single statement that controls were effective throughout a period, with no detailed description | SOC 3® |\n\nBear Co.'s assertion says the description presents the system \"in accordance with the description criteria\" and that the controls were suitably designed to provide reasonable assurance that its service commitments and system requirements would be achieved based on the applicable trust services criteria. That is SOC 2® wording. It speaks \"as of June 30, Year 2,\" and it stops at design, with no statement that the controls operated effectively. That is Type 1. Together, they mark a SOC 2® Type 1 examination. See [Management's Assertions](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions).",
+      "text": "Management gives the service auditor a written assertion about its description and controls. A few features show which engagement it is for.\n\n| Feature of the assertion | Points to |\n|---|---|\n| The description \"fairly presents\" the system; controls achieve the \"control objectives\" | SOC 1® |\n| The description is \"presented in accordance with the description criteria\"; controls provide reasonable assurance that the service commitments and system requirements are achieved, based on the trust services criteria | SOC 2® |\n| \"As of\" a date, with design only (two parts) | Type 1 |\n| \"Throughout the period,\" with operating effectiveness added (three parts) | Type 2 |\n| A single statement that controls were effective throughout a period, with no detailed description | SOC 3® |\n\nBear Co.'s assertion uses SOC 2® wording, speaks as of one date, and stops at design. See [Management's Assertions](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions).",
       "followups": [
         "What does a SOC 1® Type 2 assertion add?",
         "Is the assertion evidence or a precondition of the engagement?",
         "Who prepares the system description and the assertion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00616.mcq-explain-choices": 1,
-    "MCQ-ISC-00616.mcq-concept": 1,
+    "MCQ-ISC-00616.mcq-explain-choices": 2,
+    "MCQ-ISC-00616.mcq-concept": 2,
     "MCQ-ISC-00616.mcq-remember": 1
   }
 }

@@ -6,9 +6,9 @@
       "hash": "6b9f790870b2",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.horizontal-vs-vertical.card-plain.v1",
+          "id": "bar-financial-statement-analysis.horizontal-vs-vertical.card-plain.v2",
           "preset": "card-plain",
-          "text": "Lay two years of an income statement side by side. Read **across** a row and you see how one item moved: rent went up 20%. That is horizontal analysis. Read **down** a single year's column and you see how the whole is divided: rent takes 8 cents of every sales dollar. That is vertical analysis.\n\nOne follows a single item through time. The other takes a snapshot of everything at once. Each is blind to something: across alone, you learn that costs rose but not whether sales rose with them. Down alone, you learn that costs take 60% but not whether that is getting better. Analysts often do both.",
+          "text": "Read **across** two years of an income statement to see how one item changed, such as rent up 20%. That is horizontal. Read **down** one year to see each item as a share of sales, such as rent at 8 cents per dollar. That is vertical. Analysts use both, since each misses what the other shows.",
           "followups": [
             "Which base does each statement use in vertical analysis?",
             "How do I compute a percentage change?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "bar-financial-statement-analysis.horizontal-vs-vertical.card-plain": 1,
+        "bar-financial-statement-analysis.horizontal-vs-vertical.card-plain": 2,
         "bar-financial-statement-analysis.horizontal-vs-vertical.card-example": 1,
         "bar-financial-statement-analysis.horizontal-vs-vertical.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "aa8dde4af0f4",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.current-and-quick-ratios.card-plain.v1",
+          "id": "bar-financial-statement-analysis.current-and-quick-ratios.card-plain.v2",
           "preset": "card-plain",
-          "text": "Both ratios ask the same thing: if the bills due within a year landed today, how much does the company have to pay them with? They differ in how strict they are.\n\nThe current ratio counts everything expected to be turned into cash or used up within a year. The quick ratio counts only what is already cash or one step away. Inventory still has to be sold and then collected, and a prepaid item, such as insurance, never becomes cash at all.\n\nSo this company has $2.00 of current assets for each $1.00 it owes, but only 94 cents of it is quick. It is counting on selling some inventory to pay its bills.",
+          "text": "Both ratios ask how well the company can pay bills due within a year. The current ratio counts all current assets: $2.00 per $1.00 owed. The quick ratio counts only cash and near-cash, 94 cents, because inventory must first be sold and collected, and prepaids never become cash. So it relies on selling some inventory.",
           "followups": [
             "What does the cash ratio leave out?",
             "Is a quick ratio below 1.0 always a problem?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "bar-financial-statement-analysis.current-and-quick-ratios.card-plain": 1,
+        "bar-financial-statement-analysis.current-and-quick-ratios.card-plain": 2,
         "bar-financial-statement-analysis.current-and-quick-ratios.card-steps": 1,
         "bar-financial-statement-analysis.current-and-quick-ratios.card-matters": 1
       }
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-financial-statement-analysis.lifo-effect-on-ratios.card-example.v1",
+          "id": "bar-financial-statement-analysis.lifo-effect-on-ratios.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. (LIFO) and Polar Inc. (FIFO) do exactly the same things. Each starts with 100 units at $10, buys 100 at $14, and sells 100 at $20, for revenue of $2,000.\n\n| | LIFO | FIFO |\n|---|---:|---:|\n| Cost of goods sold | $1,400 | $1,000 |\n| Gross margin | 30% | 50% |\n| Ending inventory | $1,000 | $1,400 |\n| Average inventory | $1,000 | $1,200 |\n| Inventory turnover | 1.40 | 0.83 |\n\nBear looks like the weaker seller and the better manager of stock. It is neither. The lower ending inventory also gives Bear the lower current ratio, for the same goods on the shelf.",
+          "text": "Bear Co. (LIFO) and Polar Inc. (FIFO) each start with 100 units at $10, buy 100 at $14, and sell 100 at $20, for revenue of $2,000.\n\n| | LIFO | FIFO |\n|---|---:|---:|\n| Cost of goods sold | $1,400 | $1,000 |\n| Gross margin | 30% | 50% |\n| Ending inventory | $1,000 | $1,400 |\n| Average inventory | $1,000 | $1,200 |\n| Inventory turnover | 1.40 | 0.83 |\n\nWith the same goods, Bear shows lower margin and higher turnover. Its lower ending inventory also lowers its current ratio.",
           "followups": [
             "How would I restate Bear to FIFO?",
             "What is Bear's LIFO reserve at year-end?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.lifo-effect-on-ratios.card-plain": 1,
-        "bar-financial-statement-analysis.lifo-effect-on-ratios.card-example": 1,
+        "bar-financial-statement-analysis.lifo-effect-on-ratios.card-example": 2,
         "bar-financial-statement-analysis.lifo-effect-on-ratios.card-matters": 1
       }
     },
@@ -664,9 +664,9 @@
       "hash": "87b8b8e89338",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.restating-lifo-to-fifo.card-plain.v1",
+          "id": "bar-financial-statement-analysis.restating-lifo-to-fifo.card-plain.v2",
           "preset": "card-plain",
-          "text": "The LIFO reserve is a running total: how much lower inventory stands on the books than it would under FIFO, built up over every year so far.\n\nThe balance sheet is a running total as well, so it takes the **whole** reserve, $70,000. The income statement covers one year only, so it takes only what was added **this year**, $20,000.\n\nA car's odometer works the same way. To know how far the car has ever gone, read the full number. To know how far it went this year, subtract last year's reading. Using the full reading for one year's driving would be absurd, and so would taking $70,000 off this year's cost.",
+          "text": "The LIFO reserve is a running total of how much lower LIFO inventory is than FIFO. The balance sheet is also a running total, so add the whole $70,000 to inventory. The income statement covers one year, so use only this year's $20,000 increase to lower cost of goods sold and raise pretax income.",
           "followups": [
             "What if the reserve had gone down this year?",
             "How does restating change inventory turnover?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "bar-financial-statement-analysis.restating-lifo-to-fifo.card-plain": 1,
+        "bar-financial-statement-analysis.restating-lifo-to-fifo.card-plain": 2,
         "bar-financial-statement-analysis.restating-lifo-to-fifo.card-steps": 1,
         "bar-financial-statement-analysis.restating-lifo-to-fifo.card-matters": 1
       }
@@ -711,9 +711,9 @@
       "hash": "8028dd6d2678",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.three-component-dupont.card-plain.v1",
+          "id": "bar-financial-statement-analysis.three-component-dupont.card-plain.v2",
           "preset": "card-plain",
-          "text": "There are only three ways to earn more for the owners: keep more of each sales dollar, squeeze more sales out of the same assets, or run the business with less of the owners' own money and more of someone else's.\n\nA jeweler lives on the first, selling slowly at a large markup. A grocer lives on the second, earning pennies per item but selling all day long. Either one can borrow to use the third.\n\nDuPont puts a number on each and multiplies them. Revenue and average assets cancel out along the way, which leaves net income ÷ average equity, the plain definition of return on equity.",
+          "text": "Owners can earn more in three ways: keep more of each sales dollar, sell more from the same assets, or fund more with other people's money. A jeweler leans on margin, a grocer on turnover, and either can add debt. Multiply the three and revenue and assets cancel, leaving return on equity.",
           "followups": [
             "Which component shows financial risk?",
             "How do I get the multiplier from debt-to-equity?",
@@ -748,7 +748,7 @@
         }
       ],
       "versions": {
-        "bar-financial-statement-analysis.three-component-dupont.card-plain": 1,
+        "bar-financial-statement-analysis.three-component-dupont.card-plain": 2,
         "bar-financial-statement-analysis.three-component-dupont.card-example": 1,
         "bar-financial-statement-analysis.three-component-dupont.card-matters": 1
       }
@@ -1134,9 +1134,9 @@
       "hash": "406aa3c6ce79",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.bond-discount-entry.card-plain.v1",
+          "id": "bar-financial-statement-analysis.bond-discount-entry.card-plain.v2",
           "preset": "card-plain",
-          "text": "Investors will not pay full price for a bond whose coupon is lower than what they could earn elsewhere. So the company collects $192,000 today and promises to repay $200,000 in ten years.\n\nThat extra $8,000 is not a loss on the day of the sale. It is **interest**, paid at the end instead of along the way, to make up for the low coupon. The books park it in Discount on Bonds Payable, which reduces the debt to what was actually borrowed. Then, a little each year, it moves into interest expense, and the debt climbs back to $200,000 by the time it is due.",
+          "text": "Investors pay less for a bond whose coupon is below the market rate. So the company receives $192,000 but must repay $200,000. The $8,000 gap is extra **interest**, paid at maturity. The discount account reduces the debt, and a little moves into interest expense each year until the debt reaches $200,000.",
           "followups": [
             "What does \"issued at 96\" mean?",
             "What happens if the bonds sell above face value?",
@@ -1171,7 +1171,7 @@
         }
       ],
       "versions": {
-        "bar-financial-statement-analysis.bond-discount-entry.card-plain": 1,
+        "bar-financial-statement-analysis.bond-discount-entry.card-plain": 2,
         "bar-financial-statement-analysis.bond-discount-entry.card-steps": 1,
         "bar-financial-statement-analysis.bond-discount-entry.card-matters": 1
       }
@@ -1228,9 +1228,9 @@
       "hash": "cca3220a14a4",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.bond-issue-ratio-effects.card-plain.v1",
+          "id": "bar-financial-statement-analysis.bond-issue-ratio-effects.card-plain.v2",
           "preset": "card-plain",
-          "text": "One loan can make a company look both safer and riskier, depending on where you stand.\n\nLook at the next twelve months and things are better: there is more cash in the bank, and the bonds are not due for years, so the **current ratio** goes up. Look at who finances the company and things are worse: it owes more, while the owners have added nothing, so **debt-to-equity** goes up. Look at the years ahead and there is a new interest bill to cover from the same earnings, so **times interest earned** goes down.\n\nNo ratio is wrong. Each looks at a different piece of the same transaction.",
+          "text": "Borrowing adds cash, and the bonds are not due for years, so the **current ratio** improves. The company owes more while owners added nothing, so **debt-to-equity** rises. And there is new interest to pay from the same earnings, so **times interest earned** falls. Each ratio looks at a different piece.",
           "followups": [
             "What happens to debt-to-assets?",
             "What if the cash is spent on equipment right away?",
@@ -1265,7 +1265,7 @@
         }
       ],
       "versions": {
-        "bar-financial-statement-analysis.bond-issue-ratio-effects.card-plain": 1,
+        "bar-financial-statement-analysis.bond-issue-ratio-effects.card-plain": 2,
         "bar-financial-statement-analysis.bond-issue-ratio-effects.card-example": 1,
         "bar-financial-statement-analysis.bond-issue-ratio-effects.card-matters": 1
       }
@@ -1275,9 +1275,9 @@
       "hash": "3e1172cb2c52",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.loss-contingency-reporting.card-plain.v1",
+          "id": "bar-financial-statement-analysis.loss-contingency-reporting.card-plain.v2",
           "preset": "card-plain",
-          "text": "Something bad may be coming, such as losing a lawsuit, but nobody knows yet. The rule sorts it by how likely it is.\n\nIf a loss will probably happen and you can put a reasonable number on it, treat it as already here: record the loss and the liability now, and explain it in the notes. If it could well happen but is not probable, leave the numbers alone and tell readers about it. If the chance is slight, you generally say nothing, or the notes would fill up with things that never occur.\n\nBoth conditions are needed to record it. A probable loss that nobody can estimate yet goes in the notes.",
+          "text": "Something bad may happen, such as losing a lawsuit, and the treatment depends on how likely it is. If it is probable and you can estimate it, record the loss and liability now. If it is reasonably possible, or probable but not estimable, only disclose it. If it is remote, you generally say nothing.",
           "followups": [
             "Who judges how likely the loss is?",
             "How are gain contingencies treated?",
@@ -1312,7 +1312,7 @@
         }
       ],
       "versions": {
-        "bar-financial-statement-analysis.loss-contingency-reporting.card-plain": 1,
+        "bar-financial-statement-analysis.loss-contingency-reporting.card-plain": 2,
         "bar-financial-statement-analysis.loss-contingency-reporting.card-example": 1,
         "bar-financial-statement-analysis.loss-contingency-reporting.card-matters": 1
       }
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-financial-statement-analysis.subsequent-event-rule.card-matters.v1",
+          "id": "bar-financial-statement-analysis.subsequent-event-rule.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leaving out the first kind of event lets known bad news slip into next year. A bank lends against receivables that management already knows it will not collect in full, because the bankruptcy \"happened in February.\"\n\nLeaving out the second kind hurts differently. The balance sheet can be perfectly correct for December 31 and still describe a warehouse that burned down in January. A buyer or lender working from it is counting on assets that are gone. Recording that fire in December would be wrong as well, since it would charge the old year with a loss it never had. The note solves the problem without distorting either year.",
+          "text": "If a condition existing at year-end is ignored, such as a customer already failing, receivables are overstated and lenders rely on them. If a January fire goes undisclosed, readers count on assets that are gone. Booking the fire in December would also be wrong, so a note handles it.",
           "followups": [
             "How should an analyst adjust ratios for a disclosed loss?",
             "What if insurance covers the loss?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "bar-financial-statement-analysis.subsequent-event-rule.card-plain": 1,
         "bar-financial-statement-analysis.subsequent-event-rule.card-example": 1,
-        "bar-financial-statement-analysis.subsequent-event-rule.card-matters": 1
+        "bar-financial-statement-analysis.subsequent-event-rule.card-matters": 2
       }
     },
     {
@@ -1416,9 +1416,9 @@
       "hash": "9ce10f725c2d",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.spike-in-a-chart.card-plain.v1",
+          "id": "bar-financial-statement-analysis.spike-in-a-chart.card-plain.v2",
           "preset": "card-plain",
-          "text": "A chart shows **what** happened. It cannot say why. A jump in December might be the holiday season, which comes every year. It might be the company persuading distributors to take more than they need so that this year's sales look better. Or it might be one large order that will never come again.\n\nAll three draw exactly the same line. They mean very different things for next year: the first repeats, the second takes sales away from January, and the third just disappears. So a spike is where the questions start: what did other Decembers look like, who bought, and did the goods come back?",
+          "text": "A chart shows what happened, not why. A December jump could be normal holiday season, distributors pushed to take extra goods, or a one-time order. The first repeats, the second steals January sales, and the third disappears. So compare past Decembers, see who bought, and check for returns.",
           "followups": [
             "What evidence would point to channel stuffing?",
             "How do I test for seasonality?",
@@ -1453,7 +1453,7 @@
         }
       ],
       "versions": {
-        "bar-financial-statement-analysis.spike-in-a-chart.card-plain": 1,
+        "bar-financial-statement-analysis.spike-in-a-chart.card-plain": 2,
         "bar-financial-statement-analysis.spike-in-a-chart.card-example": 1,
         "bar-financial-statement-analysis.spike-in-a-chart.card-matters": 1
       }
@@ -1487,9 +1487,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-financial-statement-analysis.completeness-vs-accuracy.card-matters.v1",
+          "id": "bar-financial-statement-analysis.completeness-vs-accuracy.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two problems need different repairs, and treating one as the other wastes the effort. Checking every record in a file again and again will never bring back the ones a filter dropped, and pulling the file a second time will not fix an amount keyed wrong.\n\nThe damage differs too. When a day of sales is missing, salespeople are paid too little commission and every customer who bought that day looks smaller than they are. When an amount is wrong, one customer may be billed $15,000 for a $1,500 purchase. An analyst who says \"I checked the data\" should be able to say which of the two was checked.",
+          "text": "The fixes differ. Rechecking records will not recover rows a filter dropped, and re-extracting will not fix a mistyped amount. The harm differs too: missing sales can underpay commissions, while a wrong amount can bill a customer $15,000 for a $1,500 purchase. Know which check you have done.",
           "followups": [
             "What causes records to be dropped from an extract?",
             "Which check should come first?",
@@ -1502,7 +1502,7 @@
       "versions": {
         "bar-financial-statement-analysis.completeness-vs-accuracy.card-plain": 1,
         "bar-financial-statement-analysis.completeness-vs-accuracy.card-example": 1,
-        "bar-financial-statement-analysis.completeness-vs-accuracy.card-matters": 1
+        "bar-financial-statement-analysis.completeness-vs-accuracy.card-matters": 2
       }
     },
     {

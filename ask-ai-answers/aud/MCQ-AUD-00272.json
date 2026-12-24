@@ -3,33 +3,33 @@
   "hash": "b5aaf116b4b1",
   "answers": [
     {
-      "id": "MCQ-AUD-00272.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00272.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to have the team set aside beliefs about the CFO's honesty in the discussion. The fraud discussion sets aside any belief that management is honest, and professional skepticism recognizes that fraud could exist regardless of past experience with management's honesty and integrity.\n\n**Agree, and limit the discussion to how employees could misappropriate assets.** The discussion must cover how management could commit and conceal fraudulent financial reporting, as well as how assets could be misappropriated. Dropping management fraud would drop the kind that is harder to detect, since management can override controls and direct others.\n\n**Agree, but document the senior's long experience with Polar's management.** Past experience is not a basis for skipping part of the discussion, and documenting it does not satisfy the requirement to consider how management could commit fraud.\n\n**Invite the CFO to join the discussion so the team can hear management's view.** The discussion is held within the engagement team. Discussing with the CFO how management could commit and conceal fraud would defeat its purpose and make the audit predictable.\n\n**Have the team set aside beliefs about the CFO's honesty in the discussion.** This is the answer. Eight years of good experience is exactly the kind of belief the discussion is meant to set aside. The team considers how management could commit and conceal fraudulent financial reporting, whatever its view of the CFO.",
+      "text": "The answer is to have the team set aside beliefs about the CFO's honesty in the discussion. Fraud could exist regardless of past experience with management.\n\n**Agree, and limit the discussion to how employees could misappropriate assets.** The discussion must also cover how management could commit fraudulent financial reporting.\n\n**Agree, but document the senior's long experience with Polar's management.** Documenting it does not allow the team to skip management fraud.\n\n**Invite the CFO to join the discussion so the team can hear management's view.** The discussion stays within the team. Sharing it would tell a possible fraudster how the auditor will look.\n\n**Have the team set aside beliefs about the CFO's honesty in the discussion.** This is the answer. Long good experience is exactly the belief to set aside.",
       "followups": [
         "Who takes part in the fraud discussion?",
         "When should the auditor doubt a document's authenticity?",
         "What should the team discuss about misappropriation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00272.mcq-concept.v1",
+      "id": "MCQ-AUD-00272.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two of the auditor's required steps: maintaining professional skepticism and discussing fraud risks as a team.\n\n**Professional skepticism.** The auditor approaches the audit with a questioning mind, recognizing that a material misstatement due to fraud could exist regardless of past experience with the honesty and integrity of management. Familiarity is not evidence.\n\n**The team discussion.** The engagement partner and key members of the team discuss how and where the statements could be materially misstated due to fraud, including how management could commit and conceal fraudulent financial reporting and how assets could be misappropriated. The discussion sets aside any belief that management is honest.\n\nThe two fit together. A long, good relationship with a client is what makes a team least likely to imagine management fraud, and management fraud is the harder kind to detect, because management can override controls and direct others. So the standard takes the relationship out of the discussion. The discussion also stays within the engagement team; inviting management would tell the people who could commit the fraud how the auditor expects to look for it.\n\nPolar's senior has eight years of good experience with the CFO and proposes to skip management fraud. The partner should keep management fraud in the discussion and have the team set aside beliefs about the CFO's honesty. See [2. Discuss Fraud Risks as a Team](/aud/audit-planning-and-risk-assessment/fraud-risk#2-discuss-fraud-risks-as-a-team).",
+      "text": "**Professional skepticism** means a questioning mind: material fraud could exist, whatever the auditor's past experience with management's honesty.\n\n**The fraud discussion** among the partner and key team members covers how and where the statements could be materially misstated by fraud, including how management could report fraudulently and how assets could be stolen. It sets aside any belief that management is honest, and it stays within the team.\n\nSo Polar's senior cannot skip management fraud because the CFO has been cooperative.\n\nSee [2. Discuss Fraud Risks as a Team](/aud/audit-planning-and-risk-assessment/fraud-risk#2-discuss-fraud-risks-as-a-team).",
       "followups": [
         "How should the team discuss ways management could conceal fraud?",
         "Are documents generally accepted as genuine?",
         "Why is management fraud harder to detect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00272.mcq-explain-choices": 1,
-    "MCQ-AUD-00272.mcq-concept": 1,
+    "MCQ-AUD-00272.mcq-explain-choices": 2,
+    "MCQ-AUD-00272.mcq-concept": 2,
     "MCQ-AUD-00272.mcq-remember": 1
   }
 }

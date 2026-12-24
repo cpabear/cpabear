@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00757.mcq-concept.v1",
+      "id": "MCQ-REG-00757.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a corporation uses NOLs from before 2018 together with NOLs from after 2017.\n\nAn NOL from a tax year beginning before 2018 can be carried forward 20 years and offsets up to 100% of taxable income. An NOL from after 2017 carries forward indefinitely but offsets only 80% of taxable income. A corporation can hold both kinds at once, and the order matters:\n\n1. Deduct the pre-2018 NOLs first, in full, up to taxable income.\n2. Then deduct the post-2017 NOLs, limited to 80% of the taxable income that remains after step 1.\n\nSo the year's NOL deduction is the pre-2018 NOLs plus the lesser of the post-2017 NOLs and 80% of the remaining taxable income.\n\n| Step | Amount |\n|---|---:|\n| Taxable income before NOLs | $400,000 |\n| 2017 NOL, deducted in full | (50,000) |\n| Remaining taxable income | 350,000 |\n| 2021 NOL: 80% × $350,000 (less than the $500,000 available) | (280,000) |\n| Taxable income | $70,000 |\n\nKodiak deducts $330,000 in all, more than 80% of $400,000, because the older NOL sits outside the limit. The remaining $220,000 of the 2021 NOL carries forward indefinitely. See [Using NOLs from before 2018 and after 2017](/reg/taxation-of-entities/c-corporation#using-nols-from-before-2018-and-after-2017).",
+      "text": "NOLs from years beginning before 2018 carry forward 20 years and can offset 100% of taxable income. NOLs from after 2017 carry forward indefinitely but are limited to 80%. With both:\n\n1. Deduct the pre-2018 NOLs first, in full, up to taxable income.\n2. Deduct the post-2017 NOLs, up to 80% of the income left after step 1.\n\n| Step | Amount |\n|---|---:|\n| Taxable income before NOLs | $400,000 |\n| 2017 NOL, deducted in full | (50,000) |\n| Remaining taxable income | 350,000 |\n| 2021 NOL: 80% × $350,000 (less than the $500,000 available) | (280,000) |\n| Taxable income | $70,000 |\n\nSo the deduction is more than 80% of $400,000, because the older NOL is outside the limit. See [Using NOLs from before 2018 and after 2017](/reg/taxation-of-entities/c-corporation#using-nols-from-before-2018-and-after-2017).",
       "followups": [
         "Why are the older NOLs deducted first?",
         "Can either NOL be carried back to an earlier year?",
         "What if Kodiak had only the 2021 NOL?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00757.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00757.mcq-explain-choices": 1,
-    "MCQ-REG-00757.mcq-concept": 1,
+    "MCQ-REG-00757.mcq-concept": 2,
     "MCQ-REG-00757.mcq-steps": 1
   }
 }

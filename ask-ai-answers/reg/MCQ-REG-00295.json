@@ -3,45 +3,45 @@
   "hash": "4b953549a364",
   "answers": [
     {
-      "id": "MCQ-REG-00295.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00295.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,000; $0: $5,000 taxed at up to 25% and nothing at 28%. The $30,000 long-term loss on stock sits in the 0/15/20% group, and a net loss there offsets the 28% group first, then the 25% group.\n\n**$0; $5,000.** This sends the $30,000 loss to the 25% group first: it wipes out the $15,000 unrecaptured §1250 gain, and the remaining $15,000 cuts the $20,000 collectibles gain to $5,000. The order runs the other way. A net loss in the 0/15/20% group offsets the 28% group first, the most heavily taxed long-term gain.\n\n**$5,000; $0.** This is the answer. The $30,000 loss eliminates the $20,000 collectibles gain in the 28% group, and the remaining $30,000 - $20,000 = $10,000 reduces the $15,000 unrecaptured §1250 gain to $5,000.\n\n**$13,000; $0.** This first uses $8,000 of the long-term loss against the short-term gain, leaving $22,000 of loss: $20,000 against the collectibles gain and $2,000 against the §1250 gain, so $15,000 - $2,000 = $13,000. Losses net among the long-term groups first. The short-term group ends with a gain, not a loss, so it stays out of the long-term netting and is simply taxed at ordinary rates.\n\n**$15,000; $20,000.** This leaves the $30,000 loss stuck in its own group and taxes both gains in full. A net loss in one group offsets net gains in the other groups.\n\nAfter netting, Priya has $8,000 of short-term gain taxed at ordinary rates, $5,000 of gain taxed at up to 25%, and nothing left in the 28% or 0/15/20% groups.",
+      "text": "The answer is $5,000; $0. Priya's $30,000 long-term stock loss is in the 0/15/20% group. It offsets the 28% group first, then the 25% group.\n\n**$0; $5,000.** This applies the loss to the 25% group first. The order is the reverse: the 28% group, taxed most heavily, comes first.\n\n**$5,000; $0.** This is the answer. The loss wipes out the $20,000 collectibles gain. The remaining $30,000 - $20,000 = $10,000 cuts the $15,000 unrecaptured §1250 gain to $5,000.\n\n**$13,000; $0.** This first uses $8,000 of the loss against the short-term gain. Long-term losses net among the long-term groups first, so the short-term gain stays at ordinary rates.\n\n**$15,000; $20,000.** This leaves the loss stuck in its own group. A net loss in one group offsets gains in the others.",
       "followups": [
         "What if Priya had a net short-term loss instead?",
         "Why are collectibles in a separate group from stock?",
         "What makes a gain unrecaptured §1250 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00295.mcq-concept.v2",
+      "id": "MCQ-REG-00295.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the order in which an individual nets capital gains and losses. Long-term gains are taxed at different maximum rates depending on their kind, so the Code cannot simply add everything up. It sorts the items into groups and then decides which gains each net loss absorbs. The guiding idea is that a loss offsets the most heavily taxed gains first.\n\n**Step 1: net within each group.**\n\n| Group | Priya's item | Net |\n|---|---|---:|\n| Short-term | Stock gain | $8,000 |\n| 28% | Collectible coins | 20,000 |\n| 25% | Unrecaptured §1250 gain | 15,000 |\n| 0/15/20% | Stock held 3 years | (30,000) |\n\n**Step 2: net across groups.** A net loss in the 0/15/20% group offsets the 28% group first, then the 25% group. (A net short-term loss would likewise start with the 28% group, then the 25%, then the 0/15/20%.)\n\nPriya's $30,000 loss wipes out the $20,000 in the 28% group and uses its remaining $10,000 on the 25% group, leaving $15,000 - $10,000 = $5,000. The short-term group ended with a gain, not a loss, so it does not join the long-term netting; the $8,000 is taxed at ordinary rates.\n\nThat leaves $5,000 taxed at up to 25% and nothing at 28%. See [Netting Gains and Losses](/reg/property-transactions/gains-and-losses#netting-gains-and-losses).",
+      "text": "Long-term gains have different maximum rates, so they are netted by group. A loss absorbs the most heavily taxed gain first.\n\nFirst, net within each group: short-term, 28% (collectibles), 25% (unrecaptured §1250 gain), and 0/15/20%.\n\nThen net across groups. A net loss in the 0/15/20% group offsets the 28% group first, then the 25% group.\n\nSo Priya's $30,000 loss removes the $20,000 collectibles gain and then $10,000 of the §1250 gain. That leaves $5,000 at up to 25% and nothing at 28%. The short-term gain is taxed at ordinary rates.\n\nSee [Netting Gains and Losses](/reg/property-transactions/gains-and-losses#netting-gains-and-losses).",
       "followups": [
         "How would a net loss in the 28% group be applied?",
         "When does the $3,000 loss limit come into the netting?",
         "Which gains fall in the 0/15/20% group?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00295.mcq-steps.v2",
+      "id": "MCQ-REG-00295.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item into its group.** Short-term: $8,000 gain. 28% group: the $20,000 collectibles gain on the coins. 25% group: the $15,000 unrecaptured §1250 gain. 0/15/20% group: the $30,000 loss on stock held 3 years.\n2. **Net within each group.** Each group holds one item, so the nets are the same amounts.\n3. **Find the groups that end in a net loss.** Only the 0/15/20% group: $30,000.\n4. **Apply that loss to the 28% group first.** $20,000 - $20,000 = $0, which uses $20,000 and leaves $30,000 - $20,000 = $10,000 of loss.\n5. **Apply what is left to the 25% group.** $15,000 - $10,000 = $5,000.\n6. **Leave the short-term gain alone.** It is a net gain taxed at ordinary rates, and the long-term loss is used up before it could reach it.\n7. **Answer in the order asked.** 25% first, then 28%: $5,000; $0.\n\nQuestions that end in \"respectively\" are easy to reverse. Write the two groups down in the order the question names them before you look at the choices.",
+      "text": "1. **Sort into groups.** Short-term: $8,000 gain. 28%: $20,000 gain. 25%: $15,000 gain. 0/15/20%: $30,000 loss.\n2. **Apply the loss to the 28% group.** $20,000 - $20,000 = $0. That leaves $30,000 - $20,000 = $10,000 of loss.\n3. **Apply the rest to the 25% group.** $15,000 - $10,000 = $5,000.\n4. **Answer in the order asked.** 25% first, then 28%: **$5,000; $0**.\n\nThe short-term gain stays at ordinary rates because the loss is used up.",
       "followups": [
         "What if the stock loss had been $40,000?",
         "What rate applies to Priya's $8,000 short-term gain?",
         "What would change if the coins were held 10 months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00295.mcq-explain-choices": 2,
-    "MCQ-REG-00295.mcq-concept": 2,
-    "MCQ-REG-00295.mcq-steps": 2
+    "MCQ-REG-00295.mcq-explain-choices": 3,
+    "MCQ-REG-00295.mcq-concept": 3,
+    "MCQ-REG-00295.mcq-steps": 3
   }
 }

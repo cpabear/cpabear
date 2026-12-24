@@ -3,32 +3,32 @@
   "hash": "8c43def3b2ee",
   "answers": [
     {
-      "id": "MCQ-ISC-00857.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00857.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Backups are stored in the production server.\" A backup strategy is judged on frequency, location, testing, protection, and a documented procedure, and Polar's falls short only on location.\n\n**Backups are taken every 3 hours.** The recovery point objective is 4 hours, so backups must run at least every 4 hours. Every 3 hours means no more than 3 hours of data could be lost, which meets the objective.\n\n**A test restore took 20 hours.** The recovery time objective is 24 hours, and the tested restore finished in 20. That meets the objective, and testing restores is itself sound practice, since an untested backup may be incomplete, corrupted, or impossible to restore.\n\n**Each backup is encrypted before it is stored.** Backup media holding sensitive data need the same protection as the original. Encryption is a strength, not a weakness.\n\n**Backups are stored in the production server.** A backup on the same server is lost along with it if the server fails, a fire or flood destroys the site, or ransomware encrypts what it can reach. Backups must be kept in a separate location, and keeping at least one copy offline or unchangeable also protects it from ransomware.\n\n| Question | Polar's practice | Meets it? |\n|---|---|---|\n| Does frequency meet the RPO? | Every 3 hours against a 4-hour RPO | Yes |\n| Separate location? | Second disk in the production server | No |\n| Restores tested? | 20 hours against a 24-hour RTO | Yes |\n| Encrypted? | Yes | Yes |\n| Procedure documented? | Yes | Yes |\n\nBecause the strategy as designed cannot survive the loss of the server or the site, this is a design weakness, however reliably the backups run.",
+      "text": "The answer is \"Backups are stored in the production server.\" Whatever destroys the server can destroy the backups with it.\n\n**Backups are taken every 3 hours.** This is a strength. At most 3 hours of data could be lost, within the 4-hour recovery point objective.\n\n**A test restore took 20 hours.** This meets the 24-hour recovery time objective, and testing restores is good practice.\n\n**Each backup is encrypted before it is stored.** Encryption protects sensitive data on the backup. It is a strength.\n\n**Backups are stored in the production server.** This is the answer. A server failure, a site disaster, or ransomware could take data and backups together. Keep them elsewhere.",
       "followups": [
         "Would a separate server in the same building be enough?",
         "Why should one backup copy be offline or immutable?",
         "What if the test restore had taken 30 hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00857.mcq-concept.v1",
+      "id": "MCQ-ISC-00857.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "Choosing a backup type is only part of a backup design. A strategy that runs often enough can still fail if the backups are not somewhere safe when disaster strikes.\n\nThe rule: when evaluating a backup strategy, the chapter asks five questions.\n\n1. Does the backup frequency meet the RPO?\n2. Are backups stored in a separate location? A backup on the same server, or in the same building, does not survive a site-level disaster, and keeping at least one copy offline or unchangeable also protects it from ransomware.\n3. Are restores tested?\n4. Are backups encrypted?\n5. Is the restore procedure documented, and is the procedure itself tested?\n\nA strategy that is not designed to meet the organization's objectives is deficient in design, however reliably it runs.\n\nApplied to Polar: backups every 3 hours meet the 4-hour RPO. The test restore of 20 hours meets the 24-hour RTO. The backups are encrypted, and the procedure is documented. But the backups sit on a second disk inside the production server, so a server failure, a fire, or ransomware that reaches the server destroys the data and its backups at once. Polar should copy its backups to a separate location, off site, with at least one copy kept offline or immutable.\n\nSee [Recovery Considerations](/isc/information-systems/availability#recovery-considerations).",
+      "text": "Judge a backup strategy with these questions:\n\n1. Do backups run often enough for the recovery point objective (RPO)?\n2. Are they kept in a separate location, ideally with a copy offline or immutable against ransomware?\n3. Are restores tested?\n4. Are backups encrypted?\n5. Is the restore procedure documented and tested?\n\nA design that cannot meet the objectives is deficient, however reliably it runs. Polar passes on frequency, testing, encryption, and documentation. It fails on location, since a second disk in the same server dies with the server.\n\nSee [Recovery Considerations](/isc/information-systems/availability#recovery-considerations).",
       "followups": [
         "How does the 3-2-1 rule address backup location?",
         "Why must the restore procedure itself be tested?",
         "Is a second server in the same building a separate location?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00857.mcq-explain-choices": 1,
-    "MCQ-ISC-00857.mcq-concept": 1
+    "MCQ-ISC-00857.mcq-explain-choices": 2,
+    "MCQ-ISC-00857.mcq-concept": 2
   }
 }

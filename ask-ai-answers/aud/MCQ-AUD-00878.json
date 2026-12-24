@@ -3,33 +3,33 @@
   "hash": "f72fb7d41b80",
   "answers": [
     {
-      "id": "MCQ-AUD-00878.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00878.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the risks and importance of the portion it audits, compared with the others. Under AS 2101, the engagement partner decides whether the firm's participation is sufficient for it to serve as lead auditor by weighing what the firm audits against what the other firms audit.\n\n**The number of years Honeycomb has served as Grizzly's auditor.** Tenure appears in an issuer's audit report, but it says nothing about how much of the current audit Honeycomb performs or how important that work is.\n\n**The risks and importance of the portion it audits, compared with the others.** This is the answer. The engagement partner weighs the importance of the portion of the financial statements Honeycomb audits, including the risks of material misstatement in that portion, against the portions the four other firms audit. With 70% of Grizzly's assets at the foreign subsidiaries, the partner must consider whether the headquarters and consolidation work is important enough. If it is not, Honeycomb would need to take on more of the work itself.\n\n**Whether each other firm is registered with the PCAOB and independent of Grizzly.** Those matters bear on using the other firms' work, but they do not show whether Honeycomb's own share of the audit is enough to make it the lead auditor.\n\n**Whether Grizzly's audit committee has approved the firm as lead auditor.** The audit committee appoints the auditor, but its approval does not show that the firm performs enough of the work to take responsibility for the opinion. The engagement partner makes that determination, and when other firms perform significant parts of the audit, tells the audit committee the basis for concluding that the firm can serve as lead auditor.",
+      "text": "The answer is the risks and importance of the portion it audits, compared with the others. AS 2101 requires this comparison before a firm serves as lead auditor.\n\n**The number of years Honeycomb has served as Grizzly's auditor.** Tenure says nothing about how much of this audit it performs.\n\n**The risks and importance of the portion it audits, compared with the others.** This is the answer. With 70% of assets abroad, the partner must judge whether headquarters and consolidation work is enough. If not, Honeycomb takes on more.\n\n**Whether each other firm is registered with the PCAOB and independent of Grizzly.** That matters for using their work, not for whether Honeycomb's share is enough.\n\n**Whether Grizzly's audit committee has approved the firm as lead auditor.** Approval does not show the firm does enough of the work.",
       "followups": [
         "What if Honeycomb's share is not enough?",
         "What does the lead auditor tell the audit committee?",
         "Why doesn't tenure bear on this decision?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00878.mcq-concept.v1",
+      "id": "MCQ-AUD-00878.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the lead auditor determination in an issuer audit that involves other firms.\n\nA firm that signs the report takes responsibility for the opinion, and it cannot do that credibly if other firms audit nearly everything that matters. So before relying on other firms, the engagement partner decides whether the firm is doing enough of the work to be the lead auditor at all.\n\nUnder AS 2101, the PCAOB's planning standard, the engagement partner determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such on the financial statements. To decide, the partner weighs:\n\n- the importance of the portion of the financial statements the firm audits, including the risks of material misstatement in that portion,\n- against the portions that other auditors audit.\n\nIf the firm's share falls short, it must take on more of the work itself before it can serve as lead auditor. When other firms perform significant parts of the audit, the auditor also tells the audit committee the basis for its conclusion.\n\nGrizzly's foreign subsidiaries hold 70% of its assets, and four other firms will perform procedures there, while Honeycomb audits the U.S. headquarters and the consolidation. The engagement partner must weigh the risks and importance of Honeycomb's portion against the others'. Tenure, the other firms' registration, and the audit committee's approval do not answer that question. See [Serving as Lead Auditor](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#serving-as-lead-auditor).",
+      "text": "The firm that signs the report takes responsibility for the opinion, so it must do enough of the work. Under AS 2101, the engagement partner decides whether the firm's participation is sufficient to act as lead auditor. The partner weighs the importance and risks of the portion the firm audits against the portions other auditors audit.\n\nIf the share falls short, the firm must take on more. When other firms perform significant parts, the auditor tells the audit committee the basis for its conclusion. Here, with 70% of assets abroad, this matters. See [Serving as Lead Auditor](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#serving-as-lead-auditor).",
       "followups": [
         "How could Honeycomb increase its share of the audit?",
         "What does AS 1201 govern when other auditors take part?",
         "Can a lead auditor divide responsibility with other firms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00878.mcq-explain-choices": 1,
-    "MCQ-AUD-00878.mcq-concept": 1,
+    "MCQ-AUD-00878.mcq-explain-choices": 2,
+    "MCQ-AUD-00878.mcq-concept": 2,
     "MCQ-AUD-00878.mcq-remember": 1
   }
 }

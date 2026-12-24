@@ -3,33 +3,33 @@
   "hash": "fe36c73f1411",
   "answers": [
     {
-      "id": "MCQ-BAR-00055.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00055.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that their EBITDA margins match, so the gap is depreciation policy. Once depreciation is added back, both companies earn $220,000 on $1,000,000 of revenue.\n\n**Their EBITDA margins match, so the gap is depreciation policy.** This is the answer. Bear's depreciation is $600,000 ÷ 5 = $120,000 and Panda's is $600,000 ÷ 10 = $60,000. Adding it back gives EBITDA of $100,000 + $120,000 = $220,000 for Bear and $160,000 + $60,000 = $220,000 for Panda, a 22% margin each. The whole $60,000 difference in operating income is the $60,000 difference in depreciation.\n\n**Panda runs its business more profitably than Bear does.** This reads the operating margins, 16% for Panda and 10% for Bear, at face value. Benchmarking first normalizes for accounting policies, and once the different useful lives are removed, the two perform alike.\n\n**Bear's equipment is wearing out twice as fast as Panda's.** The equipment is identical. A 5-year or 10-year useful life is an accounting estimate. It changes how fast the cost is expensed, not how fast the equipment physically wears out.\n\n**EBITDA would not help, since both companies depreciate equipment.** EBITDA adds back depreciation, so it removes the effect of different useful lives. That both companies depreciate does not matter; they depreciate the same cost at different speeds, and EBITDA takes that difference out.\n\nThe identical equipment and identical revenue are the key facts. They rule out a real difference in the business and leave accounting as the only explanation.",
+      "text": "The answer is that their EBITDA margins match, so the gap is depreciation policy. EBITDA adds depreciation back, which removes the effect of different useful lives.\n\n**Their EBITDA margins match, so the gap is depreciation policy.** This is the answer. Bear's EBITDA is $100,000 plus $120,000 of depreciation. Panda's is $160,000 plus $60,000. Each is $220,000, or 22%.\n\n**Panda runs its business more profitably than Bear does.** Its higher operating income comes only from spreading the same cost over more years.\n\n**Bear's equipment is wearing out twice as fast as Panda's.** The equipment is identical. A useful life is an accounting estimate and does not change physical wear.\n\n**EBITDA would not help, since both companies depreciate equipment.** It helps for that very reason, because it strips out the depreciation.",
       "followups": [
         "Is EBITDA the only way to normalize depreciation differences?",
         "What other accounting policies should be normalized in benchmarking?",
         "Would EBITDA still help if their equipment differed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00055.mcq-concept.v1",
+      "id": "MCQ-BAR-00055.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the normalizing step in benchmarking: before comparing companies, make sure differences in their numbers come from performance rather than accounting policies.\n\nThe chapter's competitor analysis runs in six steps, and the third is to normalize the data for comparability: accounting policies, business models, and geographic mix. A different depreciation method or useful life can make a profitable company look weaker than its peers, or the reverse. EBITDA is one tool for this, because it adds back depreciation and amortization and so removes the effect of how each company spreads the cost of its assets.\n\n| Year 2 | Bear Co. | Panda Industries |\n|---|---:|---:|\n| Revenue | $1,000,000 | $1,000,000 |\n| Operating income | $100,000 | $160,000 |\n| Operating margin | 10% | 16% |\n| Add: depreciation ($600,000 ÷ 5 and ÷ 10) | 120,000 | 60,000 |\n| EBITDA | $220,000 | $220,000 |\n| EBITDA margin | 22% | 22% |\n\nOn operating income, Panda looks 6 percentage points better. On EBITDA, the two are identical. Because the equipment is identical, the only thing the useful lives change is how fast the same $600,000 cost reaches the income statement. That is why the best conclusion is that their EBITDA margins match, so the gap is depreciation policy. See [Benchmarking](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking).",
+      "text": "Before benchmarking, adjust for differences in accounting policy, so that you compare performance.\n\nEBITDA helps here because it adds back depreciation and amortization. It removes the effect of different useful lives and methods.\n\n| | Bear | Panda |\n|---|---:|---:|\n| Operating margin | 10% | 16% |\n| EBITDA margin | 22% | 22% |\n\nThe equipment is identical, so the gap in operating margin is only a matter of how fast each company expenses it.\n\nSee [Benchmarking](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking).",
       "followups": [
         "How does lease accounting distort EBITDA comparisons?",
         "When would EBITDA hide real differences between companies?",
         "What comes after normalizing in a competitor analysis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00055.mcq-explain-choices": 1,
-    "MCQ-BAR-00055.mcq-concept": 1,
+    "MCQ-BAR-00055.mcq-explain-choices": 2,
+    "MCQ-BAR-00055.mcq-concept": 2,
     "MCQ-BAR-00055.mcq-remember": 1
   }
 }

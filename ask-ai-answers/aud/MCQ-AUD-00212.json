@@ -3,33 +3,33 @@
   "hash": "2d1c9686e8f8",
   "answers": [
     {
-      "id": "MCQ-AUD-00212.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00212.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is minutes of the board's meetings during the year. Board minutes are the primary record of the matters the board discussed and approved, including major transactions such as acquisitions and new financing.\n\n**Minutes of the board's meetings during the year.** This is the answer. The auditor wants to know what Polar's board approved this year, and the minutes record exactly that. A planned acquisition and a new credit facility are the kind of decisions a board takes up and records. Reading the minutes can also reveal approved plans that management has not mentioned in the auditor's inquiries.\n\n**Credit reports on Polar's largest customers.** Credit reports describe the creditworthiness of customers. They help the auditor judge collection risk, but they say nothing about what Polar's board approved.\n\n**AICPA audit and accounting guides for the industry.** Industry guides describe accounting and auditing practices across an industry. They help the auditor understand the industry, not the decisions of a particular entity's board.\n\n**The prior-year audit documentation for Polar.** Last year's documentation records what the auditor learned last year. It is a useful starting point for much of the understanding, but it cannot show what the board approved this year.\n\nEach source on the chapter's list answers a different question. The way to pick one is to ask where the information the auditor wants is actually recorded.",
+      "text": "The answer is minutes of the board's meetings during the year. Minutes are the main record of what the board discussed and approved.\n\n**Minutes of the board's meetings during the year.** This is the answer. A planned acquisition and new credit facility are board decisions, and the minutes can reveal plans management did not mention.\n\n**Credit reports on Polar's largest customers.** These help judge whether customers can pay. They say nothing about what Polar's board approved.\n\n**AICPA audit and accounting guides for the industry.** These describe accounting and auditing practice across an industry, not the decisions of one company's board.\n\n**The prior-year audit documentation for Polar.** It cannot show what the board approved this year.",
       "followups": [
         "What other sources does the auditor draw on for the understanding?",
         "How does the auditor use budgets and strategic plans?",
         "How do credit reports help the auditor's understanding?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00212.mcq-concept.v1",
+      "id": "MCQ-AUD-00212.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the sources the auditor uses to obtain its understanding of the entity. The understanding comes from many sources:\n\n- Inquiries of management, accounting staff, internal audit, and legal counsel\n- Prior-year audit documentation\n- Board minutes, budgets, and strategic plans\n- Industry publications and AICPA audit guides\n- Regulatory filings\n- Credit reports and economic data\n- Observation of operations\n\nEach answers a different question. Industry guides explain practices common to an industry, credit reports describe the financial health of the companies they cover, and last year's documentation tells the auditor what it learned before. When the question is what the board decided, the place to look is the board's own record of its decisions: the minutes.\n\nThe minutes matter because the board approves the entity's largest commitments. An acquisition or a new credit facility can bring new accounts, new risks, and new disclosures, so the auditor needs to know about them in planning. The minutes can also surface decisions management has not mentioned, which makes them a check on what the auditor hears in inquiries.\n\nPolar's auditor wants to learn which major transactions the board approved this year, such as a planned acquisition and a new credit facility. Board minutes from the year record those approvals; none of the other sources would. See [Sources of Information and Documentation](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#sources-of-information-and-documentation).",
+      "text": "The auditor gathers understanding from many sources, such as inquiries, prior-year documentation, board minutes, budgets and plans, industry guides, regulatory filings, credit reports, economic data, and observation. Each answers a different question, so pick the source where the fact is recorded.\n\nThe board records its own decisions in its minutes. They matter because an acquisition or credit facility can bring new accounts, risks, and disclosures. They also serve as a check on management's answers. See [Sources of Information and Documentation](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#sources-of-information-and-documentation).",
       "followups": [
         "How does the engagement team's discussion use these sources?",
         "What does the auditor document about its understanding?",
         "Can prior-year documentation still be used this year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00212.mcq-explain-choices": 1,
-    "MCQ-AUD-00212.mcq-concept": 1,
+    "MCQ-AUD-00212.mcq-explain-choices": 2,
+    "MCQ-AUD-00212.mcq-concept": 2,
     "MCQ-AUD-00212.mcq-remember": 1
   }
 }

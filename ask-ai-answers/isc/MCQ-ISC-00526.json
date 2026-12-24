@@ -3,33 +3,33 @@
   "hash": "d8c1ca0ff04a",
   "answers": [
     {
-      "id": "MCQ-ISC-00526.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00526.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is CC6, logical and physical access. CC6 covers access security, including the disposal of data: protections over physical assets may end only after the data on them can no longer be read or recovered.\n\n**CC2, communication and information.** CC2 covers the quality of information and how it is communicated inside and outside the entity. Throwing away readable drives is not a failure to communicate; it is a failure to protect data.\n\n**CC5, control activities and policies.** CC5 restates COSO's principles on selecting control activities and deploying them through policies and procedures, in general terms. The disposal of data is addressed specifically in the supplemental access criteria, and a finding is evaluated against the criterion that addresses it.\n\n**CC6, logical and physical access.** This is the answer. CC6.5 addresses ending protections over physical assets only after the data on them can no longer be read or recovered. Polar's retired laptops and server drives still hold readable customer data, so putting them in the ordinary trash leaves that data open to anyone who searches it.\n\n**CC7, system operations and incident response.** CC7 covers detecting vulnerabilities and anomalies and responding to security incidents. Discarding unwiped drives is a failure to protect data at disposal, not a failure to detect or respond.\n\nThat the examination addresses only the security category changes nothing here: the common criteria, CC1 through CC9, are the criteria for security and apply in every SOC 2 engagement, whatever other categories are included.",
+      "text": "The answer is CC6, logical and physical access. It covers disposal: protection of physical assets ends only after their data can no longer be read or recovered.\n\n**CC2, communication and information.** This covers information quality and communication. Throwing away readable drives is a failure to protect data.\n\n**CC5, control activities and policies.** This covers selecting and deploying controls in general terms. Disposal is addressed specifically in CC6.\n\n**CC6, logical and physical access.** This is the answer. CC6.5 covers disposal, and Polar's discarded devices still hold readable customer data.\n\n**CC7, system operations and incident response.** This covers detecting and responding to problems, not protecting data at disposal.",
       "followups": [
         "Is this finding a design deficiency or an operating deviation?",
         "Which CC6 criterion covers data sent over the internet?",
         "What would a suitable disposal control look like?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00526.mcq-concept.v1",
+      "id": "MCQ-ISC-00526.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the common criteria are organized, and where a finding about data disposal belongs.\n\nThe idea: the security criteria come in two layers. The first five series restate general internal control principles that fit any entity. The last four add security-specific detail. When a finding matches one of those specific criteria, that is where the service auditor evaluates it.\n\nThe rule: the criteria for security are the common criteria, CC1 through CC9, which apply in every SOC 2 engagement. CC1 through CC5 restate COSO's 17 internal control principles. CC6 through CC9 are supplemental criteria:\n\n| Series | Topic |\n|---|---|\n| CC6 | Logical and physical access, including disposal of data |\n| CC7 | System operations: detecting vulnerabilities and anomalies, responding to incidents |\n| CC8 | Change management |\n| CC9 | Risk mitigation: business disruption, vendors and business partners |\n\nWithin CC6, CC6.5 addresses ending protections over physical assets only after the data on them can no longer be read or recovered. The chapter's example of a finding it covers is drives thrown away without being wiped.\n\nPolar puts retired laptops and server drives that held customer data in the ordinary trash without wiping or destroying them. That is exactly the CC6.5 finding, so the service auditor evaluates it under CC6, logical and physical access. See [Matching Findings to the CC6 Criteria](/isc/security/security-testing#matching-findings-to-the-cc6-criteria).",
+      "text": "The security criteria are the common criteria, CC1 through CC9, which apply to every SOC 2 engagement. CC1 through CC5 restate COSO's internal control principles. CC6 through CC9 add specific topics:\n\n| Series | Topic |\n|---|---|\n| CC6 | Logical and physical access, including disposal of data |\n| CC7 | System operations: detecting vulnerabilities and anomalies, responding to incidents |\n| CC8 | Change management |\n| CC9 | Risk mitigation: business disruption, vendors and business partners |\n\nCC6.5 addresses ending protection over physical assets only after their data can no longer be read or recovered. Polar trashes unwiped drives, so the finding falls under CC6. See [Matching Findings to the CC6 Criteria](/isc/security/security-testing#matching-findings-to-the-cc6-criteria).",
       "followups": [
         "What does CC6.4 cover that CC6.5 does not?",
         "Do the common criteria apply if availability is added?",
         "Which series covers managing vendors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00526.mcq-explain-choices": 1,
-    "MCQ-ISC-00526.mcq-concept": 1,
+    "MCQ-ISC-00526.mcq-explain-choices": 2,
+    "MCQ-ISC-00526.mcq-concept": 2,
     "MCQ-ISC-00526.mcq-remember": 1
   }
 }

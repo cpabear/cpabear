@@ -3,33 +3,33 @@
   "hash": "b96a386464fa",
   "answers": [
     {
-      "id": "MCQ-ISC-00742.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00742.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a described SIEM alert on failed sign-ins tested effective all year. It is the only finding that is another control meeting all three conditions for carrying the criterion.\n\n**No security breach occurred on any of the 3 days missed.** Whether harm occurred is not the test. CC7.2 asks whether controls provided reasonable assurance, and on those 3 days nothing was watching the failed sign-ins. A quiet outcome is good fortune, not evidence of a working control.\n\n**A quarterly review of user access rights found no inappropriate accounts.** This addresses a different risk at a different speed. An access review checks who has access; the daily review is about attacks in progress. Once a quarter is far too late to catch failed sign-in attempts as they happen.\n\n**Management has since named a backup reviewer for absences.** A fix made after the deviations does not change what happened during the period. It belongs in management's response, not in the evaluation of the criterion.\n\n**A described SIEM alert on failed sign-ins tested effective all year.** This is the answer. A redundant control counts when it is in the description, was tested and operated effectively, and addresses the same risk in time. An automated alert on repeated failed sign-ins watches the same thing the daily review does, as it happens, and the service auditor's testing showed it worked all year.\n\nEven if CC7.2 is met through the SIEM alert, the 3 deviations in the daily review are still reported in the results, with the 40 days tested.",
+      "text": "The answer is a described SIEM alert on failed sign-ins tested effective all year. It is the only finding that meets all the conditions for another control to carry the criterion.\n\n**No security breach occurred on any of the 3 days missed.** Harm is not the test. On those days nothing was watching failed sign-ins.\n\n**A quarterly review of user access rights found no inappropriate accounts.** It addresses who has access, not attacks in progress, and quarterly is far too slow.\n\n**Management has since named a backup reviewer for absences.** A later fix does not change what happened during the period.\n\n**A described SIEM alert on failed sign-ins tested effective all year.** This is the answer. An automated alert watches the same risk as it happens, is in the description, and testing showed it worked.",
       "followups": [
         "Why is the review's 3 in 40 above the tolerable rate?",
         "Would the opinion be unmodified if the SIEM alert carries CC7.2?",
         "What if the SIEM alert were not in the description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00742.mcq-concept.v1",
+      "id": "MCQ-ISC-00742.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the service auditor reaches its conclusion on a criterion when one of the controls addressing it failed.\n\nThe idea: the opinion is not a scorecard of individual controls. It asks whether, taking all the relevant controls together, the criterion was met. A failed control is a serious finding, but if another described, tested, and timely control was guarding the same risk, the criterion can still be met.\n\nThe rule: the conclusion that drives the opinion is reached for the criterion as a whole, considering every control that addresses it. Another control counts only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. Whether harm occurred is not the test, and fixes made after the period's deviations do not enter the evaluation.\n\nApplied to the four findings:\n\n| Finding | Is it a control meeting all three conditions? |\n|---|---|\n| No breach on the 3 missed days | No: an outcome, not a control |\n| Quarterly access review | No: a different risk, and far too slow |\n| Backup reviewer named since | No: a later fix, for management's response |\n| SIEM alert on failed sign-ins, described and tested effective all year | Yes |\n\nApplied to Bear Co.: the daily review had 3 days without evidence in 40, more than the methodology tolerates, so it did not operate effectively. The SIEM alert covers the same risk, failed sign-in attempts, in real time, and was tested effective all year.\n\nSo the SIEM alert is the finding that would most likely support a conclusion that CC7.2 was still met. The 3 deviations are reported in the results either way. See [Is the Criterion Still Met?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-criterion-still-met)",
+      "text": "The opinion is not a scorecard of individual controls. It asks whether all the relevant controls, taken together, met the criterion.\n\nAnother control counts only if it is in the description, was tested and operated effectively, and addresses the same risk in time. A lack of harm and later fixes do not count.\n\nBear Co.'s daily review missed 3 days in 40, more than tolerated. A SIEM (security information and event management) alert on failed sign-ins covers the same risk in real time and tested effective all year. It can support CC7.2, though the 3 deviations are still reported.\n\nSee [Is the Criterion Still Met?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-criterion-still-met)",
       "followups": [
         "What qualitative factors weigh on whether a criterion is met?",
         "How does the decision table treat this situation?",
         "Where does management's backup reviewer fix appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00742.mcq-explain-choices": 1,
-    "MCQ-ISC-00742.mcq-concept": 1,
+    "MCQ-ISC-00742.mcq-explain-choices": 2,
+    "MCQ-ISC-00742.mcq-concept": 2,
     "MCQ-ISC-00742.mcq-remember": 1
   }
 }

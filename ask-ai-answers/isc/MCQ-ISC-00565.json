@@ -3,16 +3,16 @@
   "hash": "d87c0aceb07b",
   "answers": [
     {
-      "id": "MCQ-ISC-00565.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00565.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is considering context, such as who is sending the data and to whom. The two emails carry the same content from the same laptop on the same day; the only difference is the recipient, and weighing the recipient is the context step.\n\n**Inspecting content for patterns such as Social Security numbers.** Content inspection finds the same 300 Social Security numbers in both emails. Since it returns the same result for both, it cannot explain why one went through and the other was blocked.\n\n**Considering context, such as who is sending the data and to whom.** This is the answer. DLP weighs who is sending, to whom, and where. An approved payroll provider is an expected destination for payroll data, so the first email is allowed; a personal webmail account is not, so the second is blocked. Context lets DLP stop leaks without blocking transfers the business relies on.\n\n**Enforcing policy by blocking, quarantining, or encrypting messages.** Enforcement carries out the decision. The block on the second email is enforcement, but the decision to allow one email and block the other came from weighing the context. The question asks what accounts for the different treatment, not how it was carried out.\n\n**Classifying the spreadsheet as restricted when it is first created.** The spreadsheet has one classification, whichever email carries it. Classification tells DLP what to look for, not where the data may go.\n\nThe details \"same laptop\" and \"same day\" are there to rule out the device and the timing, leaving the recipient as the only thing that differs.",
+      "text": "The answer is Considering context, such as who is sending the data and to whom. The content, laptop, and day are the same. Only the recipient differs.\n\n**Inspecting content for patterns such as Social Security numbers.** Both emails hold the same numbers, so inspection cannot explain the different result.\n\n**Considering context, such as who is sending the data and to whom.** This is the answer. The payroll provider is an expected destination for payroll data. A personal webmail account is not.\n\n**Enforcing policy by blocking, quarantining, or encrypting messages.** Blocking carries out the decision. It does not explain why one email was treated differently.\n\n**Classifying the spreadsheet as restricted when it is first created.** The spreadsheet has one classification whichever email carries it.",
       "followups": [
         "What are the three DLP steps, in order?",
         "Which DLP type would inspect these emails?",
         "How should DLP rules relate to data classification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00565.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00565.mcq-explain-choices": 1,
+    "MCQ-ISC-00565.mcq-explain-choices": 2,
     "MCQ-ISC-00565.mcq-concept": 1,
     "MCQ-ISC-00565.mcq-remember": 1
   }

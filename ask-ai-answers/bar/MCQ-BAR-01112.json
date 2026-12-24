@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01112.mcq-concept.v1",
+      "id": "MCQ-BAR-01112.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a government measures a subscription asset for a subscription-based IT arrangement (SBITA) under GASB 96.\n\nThe idea: a SBITA works like a lease of software. The government records a subscription liability for the payments it owes and a subscription asset for its right to use the software. What sets SBITAs apart is implementation: a government often spends a lot before the software is usable, and only some of that spending builds the asset.\n\nThe rule: the subscription asset equals the subscription liability, plus payments made to the vendor at or before commencement, plus capitalizable implementation costs, less vendor incentives received at or before commencement. Implementation costs are sorted by stage:\n\n| Stage | Grizzly's cost | Treatment |\n|---|---|---|\n| Preliminary project | $25,000 evaluating alternatives and choosing the vendor | Expensed |\n| Initial implementation | $80,000 for configuration, coding, and testing | Capitalized |\n| Operation and additional implementation | None here | Generally expensed |\n| Training, any stage | $12,000 | Expensed |\n\nBuilding the asset:\n\n| Component | Amount |\n|---|--:|\n| Subscription liability | $300,000 |\n| Payment to the vendor at commencement | 75,000 |\n| Initial implementation costs | 80,000 |\n| Vendor incentive received | (15,000) |\n| Subscription asset | $440,000 |\n\nThe asset is then amortized over the shorter of the subscription term or the useful life of the underlying IT assets. See [Subscription-Based IT Arrangements](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#subscription-based-it-arrangements).",
+      "text": "A subscription-based IT arrangement (SBITA) is like a lease of software. Under GASB 96, the **subscription asset** equals:\n\n- The subscription liability\n- Plus payments to the vendor at or before commencement\n- Plus capitalizable implementation costs\n- Less vendor incentives received at or before commencement\n\nImplementation costs depend on the stage. Preliminary project costs are expensed, and initial implementation costs are capitalized. Operation costs are generally expensed. Training is expensed in any stage. See [Subscription-Based IT Arrangements](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#subscription-based-it-arrangements).",
       "followups": [
         "How is a SBITA like a lease under GASB 87?",
         "Where are subscription assets shown in the capital asset note?",
         "Are training costs ever capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01112.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01112.mcq-explain-choices": 1,
-    "MCQ-BAR-01112.mcq-concept": 1,
+    "MCQ-BAR-01112.mcq-concept": 2,
     "MCQ-BAR-01112.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00751.mcq-concept.v1",
+      "id": "MCQ-AUD-00751.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor recalculates a dividend and when it becomes a liability.\n\n**Which shares receive it.** For each declaration, the auditor reads the board minutes for the rate per share, the record date, and the payment date, and recalculates the total as the rate times the shares outstanding on the record date. The record date is the cutoff for who gets paid, so:\n\n| Shares | Count | Receive the dividend? |\n|---|---|---|\n| Issued at the record date | 480,000 | |\n| Less treasury shares, issued but not outstanding | (30,000) | No |\n| Outstanding at the record date | 450,000 | Yes |\n| Issued December 20, after the record date | 20,000 | No |\n\nSo the dividend is 450,000 × $0.50 = $225,000.\n\n**When it is a liability.** A cash dividend becomes a legal obligation when the board declares it. A dividend declared before year-end and paid after it is a liability at year-end. A dividend declared after year-end is not, though it may need to be disclosed as a subsequent event. Grizzly's board declared on November 20, Year 1, and pays on January 10, Year 2, so the full $225,000 is dividends payable at December 31, Year 1.\n\nThe auditor would also agree the shares outstanding to the transfer agent's records and check the declaration against any restriction on dividends, such as a loan covenant. See [Testing Dividends](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#testing-dividends).",
+      "text": "A cash dividend becomes a liability when the board declares it. The auditor reads the minutes for the rate, record date, and payment date, then recalculates the total using the shares outstanding on the record date.\n\nOutstanding shares are issued shares less treasury shares: 480,000 - 30,000 = 450,000. The 20,000 shares issued after the record date do not receive it. So the dividend is 450,000 × $0.50 = $225,000.\n\nIt was declared in Year 1 and paid in Year 2, so it is payable at December 31, Year 1. The auditor also agrees shares to the transfer agent and checks dividend restrictions. See [Testing Dividends](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#testing-dividends).",
       "followups": [
         "How does the auditor verify the record date and rate?",
         "What restrictions on dividends should the auditor look for?",
         "Do the shares issued December 20 get the next dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00751.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00751.mcq-explain-choices": 1,
-    "MCQ-AUD-00751.mcq-concept": 1,
+    "MCQ-AUD-00751.mcq-concept": 2,
     "MCQ-AUD-00751.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "56f5243a66d4",
   "answers": [
     {
-      "id": "MCQ-REG-00435.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00435.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Ari, whose daughter was born on November 2 and came home with him. A child born during the year is treated as living with the taxpayer for more than half the year if the taxpayer's home was her home for more than half of the time she was alive, and Ari's daughter lived with him from birth to year-end.\n\n**Ari, whose daughter was born on November 2 and came home with him.** This is the answer. She was alive for only about two months of 2026, and she spent all of that time in Ari's home, so she meets the residency test, is Ari's qualifying child, and qualifies him for head of household. A hospital stay required after birth would count as time in the home too.\n\n**Bo, whose son was stillborn on June 4.** A child must be born alive to be a dependent or a qualifying person. A child born alive qualifies even if he lived only a moment, but a stillborn child never does.\n\n**Cy, whose nephew, 10, lived with him from August 1 to December 31.** That is 5 months, less than half the year. The shorter measuring period applies only to a person who was born or died during the year. The nephew was alive all year, so the usual more-than-half-the-year test applies, and he fails it.\n\n**Di, whose son, 15, lived with her from January 1 until he moved out on May 31.** That is also 5 months. Moving out is not a temporary absence like time away at school, and the son was alive all year, so the special rule does not help Di.\n\nEach taxpayer is unmarried and pays all the costs of the home, so only the qualifying person is in question.",
+      "text": "The answer is Ari. A child born during the year passes the residency test if the taxpayer's home was the child's home for more than half of the time the child was alive.\n\n**Ari, whose daughter was born on November 2 and came home with him.** This is the answer. She spent all her time alive in 2026 in Ari's home, so she qualifies him for head of household.\n\n**Bo, whose son was stillborn on June 4.** A child must be born alive to be a dependent or qualifying person.\n\n**Cy, whose nephew, 10, lived with him from August 1 to December 31.** That is 5 months. The nephew was alive all year, so he had to live with Cy for more than half the year.\n\n**Di, whose son, 15, lived with her from January 1 until he moved out on May 31.** Also 5 months. Moving out is not a temporary absence like being away at school.",
       "followups": [
         "What if Ari's daughter stayed in the hospital a week?",
         "What if Di's son had left for boarding school?",
         "Does a child who lived only one day qualify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00435.mcq-concept.v1",
+      "id": "MCQ-REG-00435.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the residency test works for a child who is born or dies during the year.\n\nThe usual rule is that a qualifying child must live with the taxpayer for more than half the year. A child born in November, or one who died in March, cannot literally do that, so the rule changes the measuring period: such a child is treated as living with the taxpayer for more than half the year if the taxpayer's home was the child's home for more than half of the time the child was alive. Head of household follows the same idea for a qualifying person who is born or dies during the year.\n\nTwo details complete the rule. A hospital stay required after birth counts as time in the home. And the child must be born alive: a child who lived only a moment qualifies, but a stillborn child cannot be claimed.\n\n| Taxpayer | Born or died in 2026? | Measured over | Time in the home | Result |\n|---|---|---|---|---|\n| Ari | Born November 2 | Her life in 2026 | All of it | Qualifies |\n| Bo | Stillborn | Not applicable | Not applicable | Never qualifies |\n| Cy | No | The whole year | 5 months | Fails |\n| Di | No | The whole year | 5 months | Fails |\n\nCy and Di are the traps. Each looks like a short-stay case, but the nephew and the son were alive all year, so the test is measured over the whole year, and 5 months is not more than half. Only Ari may file as head of household. See [Birth or Death During the Year](/reg/taxation-of-individuals/filing-status#birth-or-death-during-the-year).",
+      "text": "A qualifying child normally must live with the taxpayer for more than half the year. For a child born or who died during the year, the test uses only the time the child was alive: the taxpayer's home must have been the child's home for more than half of it.\n\nA required hospital stay after birth counts as time at home. The child must be born alive: a child who lived only a moment counts, but a stillborn child does not.\n\nThe shorter period applies only to births and deaths, so Cy's and Di's 5 months fail. See [Birth or Death During the Year](/reg/taxation-of-individuals/filing-status#birth-or-death-during-the-year).",
       "followups": [
         "What if Cy's nephew had lived with him seven months?",
         "Does the rule work the same for a child who dies?",
         "Is Ari's daughter also his dependent for credits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00435.mcq-explain-choices": 1,
-    "MCQ-REG-00435.mcq-concept": 1,
+    "MCQ-REG-00435.mcq-explain-choices": 2,
+    "MCQ-REG-00435.mcq-concept": 2,
     "MCQ-REG-00435.mcq-remember": 1
   }
 }

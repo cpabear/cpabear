@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00692.mcq-concept.v1",
+      "id": "MCQ-BAR-00692.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how one asset can take a historical rate in one step and the current rate in the next.\n\nThe idea: in the two-step case, each step has its own purpose. Remeasurement rebuilds the books as if Grizzly Trading had kept them in yen from the start, so a nonmonetary asset stays at its yen cost on the day it was bought. Translation then expresses those yen statements in dollars at today's rate, the way any subsidiary with a foreign functional currency is translated.\n\n| Step | Rate for equipment | Calculation | Result |\n|---|---|---|--:|\n| Depreciate in HK$ | | HK$800,000 - HK$80,000 | HK$720,000 |\n| 1. Remeasure into yen | ¥16.0 historical | HK$720,000 × ¥16.0 | ¥11,520,000 |\n| 2. Translate into dollars | $0.0070 current | ¥11,520,000 × $0.0070 | $80,640 |\n\nThe mistake to avoid is carrying a rule from one step into the other. \"Equipment keeps its historical rate\" is a temporal method rule, and it applies only in step 1. In step 2, the current rate method translates all assets at the year-end rate. So the equipment is $80,640 in the consolidated balance sheet. The chapter's Cub Entertainment example handles its equipment the same way. See [Example: Cub Entertainment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-cub-entertainment).",
+      "text": "Each of the two steps has its own rule, so one asset can take a historical rate and then a current rate.\n\n1. **Remeasure into yen.** This rebuilds the books as if they had been kept in yen. Equipment is nonmonetary, so it keeps the rate from the day it was bought.\n2. **Translate into dollars.** The current rate method translates all assets at the year-end rate.\n\nDo not carry the historical rate into step 2. See [Example: Cub Entertainment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-cub-entertainment).",
       "followups": [
         "What rate does Year 1 depreciation take in each step?",
         "How does the step 2 change reach OCI?",
         "Would cash take the same kind of rate in both steps?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00692.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00692.mcq-explain-choices": 1,
-    "MCQ-BAR-00692.mcq-concept": 1,
+    "MCQ-BAR-00692.mcq-concept": 2,
     "MCQ-BAR-00692.mcq-steps": 1
   }
 }

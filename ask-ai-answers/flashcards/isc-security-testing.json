@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.phishing-simulation-trends.card-example.v1",
+          "id": "isc-security-testing.phishing-simulation-trends.card-example.v2",
           "preset": "card-example",
-          "text": "Two divisions of Polar Inc., over one year:\n\n| | Clicked: first quarter, then last | Reported: first quarter, then last |\n|---|---|---|\n| North | 20%, then 8% | 10%, then 45% |\n| South | 20%, then 19% | 10%, then 11% |\n\nBoth show 98% course completion.\n\nIn the North the training is working. By the fourth quarter a real attack would be reported by nearly half of those who received it, probably within minutes. In the South nothing has moved. Looking at completion alone, Polar would call the two divisions equally safe. The CPA asks what the South does differently, and learns that nobody there has ever been shown how to report an email.",
+          "text": "| | Clicked: first, last quarter | Reported: first, last quarter |\n|---|---|---|\n| North | 20%, 8% | 10%, 45% |\n| South | 20%, 19% | 10%, 11% |\n\nBoth divisions show 98% course completion, yet only the North's training works: fewer staff click, and many more report the email. The South barely changed, so completion alone proves nothing.",
           "followups": [
             "What should Polar change in the South?",
             "What if the simulated emails had become easier?",
@@ -138,7 +138,7 @@
       ],
       "versions": {
         "isc-security-testing.phishing-simulation-trends.card-plain": 1,
-        "isc-security-testing.phishing-simulation-trends.card-example": 1,
+        "isc-security-testing.phishing-simulation-trends.card-example": 2,
         "isc-security-testing.phishing-simulation-trends.card-matters": 1
       }
     },
@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.awareness-program-deficiencies.card-example.v1",
+          "id": "isc-security-testing.awareness-program-deficiencies.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s program looks solid: a yearly course, a quiz, and four simulations a year. A CPA goes through the results by name.\n\nOne accounts payable clerk has clicked in all four simulations. The policy says that anyone who clicks gets an automatic email, and they got it four times. No one talked to them, nobody told their manager, and nothing about their access changed. They can still release vendor payments.\n\nCompletion, current content, and tracking are all in order. The one gap is **follow-up on repeated failures**, and it sits exactly where the money leaves. Grizzly adds a step: after a second click, the manager and the security team meet with the person.",
+          "text": "Grizzly Inc. has a yearly course, a quiz, and four phishing simulations, with results tracked. One accounts payable clerk clicked in all four and got only an automatic email each time. The clerk can still release payments. The gap is **no follow-up on repeated failures**, such as a talk with the manager.",
           "followups": [
             "Would role-specific training have helped this clerk?",
             "What further step might follow a third click?",
@@ -185,7 +185,7 @@
       ],
       "versions": {
         "isc-security-testing.awareness-program-deficiencies.card-plain": 1,
-        "isc-security-testing.awareness-program-deficiencies.card-example": 1,
+        "isc-security-testing.awareness-program-deficiencies.card-example": 2,
         "isc-security-testing.awareness-program-deficiencies.card-matters": 1
       }
     },
@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.training-completion-rate.card-steps.v1",
+          "id": "isc-security-testing.training-completion-rate.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Count who should be trained.** The policy covers employees and contractors: 420 + 55 = 475. This is the denominator.\n2. **Take those who finished.** 380 people completed the course.\n3. **Divide.** 380 ÷ 475 = 0.80, so the completion rate is **80%**.\n4. **Explain the system's number.** It divides by the enrolled: 380 ÷ 400 = 95%. The gap comes from the people who were never enrolled: 475 - 400 = 75.\n\nIn all, 475 - 380 = 95 people aren't trained: 20 who enrolled and didn't finish, and 75 nobody enrolled.\n\nThe slip is to accept 400 as the base because it is the number on the report. Start from the policy instead. The second slip is to leave out the 55 contractors, which gives 380 ÷ 420, about 90%.",
+          "text": "1. **Count everyone required:** 420 employees + 55 contractors = 475.\n2. **Divide those trained by that:** 380 ÷ 475 = **80%**.\n3. **Explain the 95%:** the system divides by the enrolled, 380 ÷ 400. It leaves out 475 - 400 = 75 people never enrolled.\n\nDo not use 400 just because it is on the report.",
           "followups": [
             "What if 10 of the trained people had left?",
             "Which 75 people should be looked at first?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "isc-security-testing.training-completion-rate.card-plain": 1,
-        "isc-security-testing.training-completion-rate.card-steps": 1,
+        "isc-security-testing.training-completion-rate.card-steps": 2,
         "isc-security-testing.training-completion-rate.card-matters": 1
       }
     },
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.flat-click-rate.card-example.v1",
+          "id": "isc-security-testing.flat-click-rate.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s click rate has been 16% for four quarters. A CPA breaks it down.\n\nOf the 80 people who clicked last quarter, 52 had clicked before, and half of the 80 work in accounts payable. The emails they fell for were fake vendor invoices. The extra training they were sent to is a video about lottery scams.\n\nThe answers are now plain. The content doesn't match the emails, the repeat clickers get nothing beyond the same video, and the riskiest department has no training of its own. Bear replaces the video with real fake invoices, brings in managers after a second click, and holds a session for accounts payable. Two quarters later the rate is 9%.",
+          "text": "Bear Co.'s click rate stays at 16%. Of last quarter's 80 clickers, 52 had clicked before and half work in accounts payable. The phishing emails were fake vendor invoices, but the extra training was about lottery scams. Bear switches to invoice examples, escalates repeat clickers, and trains accounts payable.",
           "followups": [
             "How many people had never clicked before?",
             "What else should Bear measure?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "isc-security-testing.flat-click-rate.card-plain": 1,
-        "isc-security-testing.flat-click-rate.card-example": 1,
+        "isc-security-testing.flat-click-rate.card-example": 2,
         "isc-security-testing.flat-click-rate.card-matters": 1
       }
     },
@@ -394,9 +394,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.finding-five-elements.card-example.v1",
+          "id": "isc-security-testing.finding-five-elements.card-example.v2",
           "preset": "card-example",
-          "text": "Testing at Cub Co. turns up a weakness in its backups. The write-up:\n\n- **Condition:** 4 of 12 monthly restore tests were not performed.\n- **Criteria:** the backup policy requires a restore test every month.\n- **Cause:** the test is one person's side task, and no one covers when that person is away.\n- **Effect:** a damaged backup could go unnoticed, and Cub might be unable to recover its orders after an attack.\n- **Recommendation:** give the task to a role with a named backup person, and have the system open a ticket each month that stays open until the test is recorded.\n\nNotice how the recommendation answers the cause. \"Do the 4 missing tests\" would answer only the condition.",
+          "text": "- **Condition:** 4 of 12 monthly restore tests were skipped.\n- **Criteria:** policy requires one every month.\n- **Cause:** one person does it, with no backup.\n- **Effect:** a damaged backup could go unnoticed, and Cub Co. could not recover orders.\n- **Recommendation:** assign a backup person and open a monthly ticket that stays open until the test is recorded.",
           "followups": [
             "How would you rate this finding?",
             "What if Cub had no policy on restore tests?",
@@ -420,7 +420,7 @@
       ],
       "versions": {
         "isc-security-testing.finding-five-elements.card-plain": 1,
-        "isc-security-testing.finding-five-elements.card-example": 1,
+        "isc-security-testing.finding-five-elements.card-example": 2,
         "isc-security-testing.finding-five-elements.card-matters": 1
       }
     },
@@ -488,9 +488,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.finding-element-matching.card-example.v1",
+          "id": "isc-security-testing.finding-element-matching.card-example.v2",
           "preset": "card-example",
-          "text": "Label these four notes from a test at Panda Industries:\n\n- \"Six of 30 badges belong to people who have left\": what was seen, so **condition**.\n- \"The badge office gets HR's list only once a quarter\": why it happens, so **cause**.\n- \"Former staff could walk into the data center\": what could come of it, so **effect**.\n- \"Badges are to be turned off on the last day\": what should happen, so **criteria**.\n\nThis time it is the recommendation that is missing. The cause points to it: send HR's departures to the badge office daily, automatically. Turning off six badges would leave the quarterly list in place, and the next quarter's leavers with it.",
+          "text": "At Panda Industries: \"Six of 30 badges belong to leavers\" is the **condition**. \"HR sends the badge office its list only quarterly\" is the **cause**. \"Former staff could enter the data center\" is the **effect**. \"Badges must be disabled on the last day\" is the **criteria**. A recommendation: have HR send departures to the badge office daily.",
           "followups": [
             "Which CC6 criterion covers old badges?",
             "How would you rate this finding?",
@@ -514,7 +514,7 @@
       ],
       "versions": {
         "isc-security-testing.finding-element-matching.card-plain": 1,
-        "isc-security-testing.finding-element-matching.card-example": 1,
+        "isc-security-testing.finding-element-matching.card-example": 2,
         "isc-security-testing.finding-element-matching.card-matters": 1
       }
     },
@@ -582,9 +582,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.risk-rating-likelihood-impact.card-steps.v1",
+          "id": "isc-security-testing.risk-rating-likelihood-impact.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Rate it as found.** Likelihood 4 × impact 4 = 16. That is in the 10-16 band, so the rating is **high**, at the very top of it.\n2. **Apply the control to the right number.** Monitoring would catch misuse quickly, so it lowers likelihood from 4 to 2. The data at stake is the same, so impact stays at 4.\n3. **Rate it again.** 2 × 4 = 8. That is in the 5-9 band, so the rating is **medium**.\n\nThe slip is to lower both scores because the finding \"feels safer\": 2 × 2 = 4 would make it low. Ask what the control changes. Monitoring affects how likely harm is, not what is in the system.",
+          "text": "1. **Rate as found:** likelihood 4 × impact 4 = 16, **high**.\n2. **Apply monitoring:** it lowers likelihood from 4 to 2. Impact stays 4, because the data at stake is unchanged.\n3. **Rate again:** 2 × 4 = 8, **medium**.\n\nDo not lower both scores, since monitoring does not change what is in the system.",
           "followups": [
             "What would the rating be with an impact of 5?",
             "Does the finding still need fixing at medium?",
@@ -608,7 +608,7 @@
       ],
       "versions": {
         "isc-security-testing.risk-rating-likelihood-impact.card-plain": 1,
-        "isc-security-testing.risk-rating-likelihood-impact.card-steps": 1,
+        "isc-security-testing.risk-rating-likelihood-impact.card-steps": 2,
         "isc-security-testing.risk-rating-likelihood-impact.card-matters": 1
       }
     },
@@ -676,9 +676,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.retest-after-fix.card-example.v1",
+          "id": "isc-security-testing.retest-after-fix.card-example.v2",
           "preset": "card-example",
-          "text": "At Koala Co., 4 of 20 changes to the website had gone live without testing. On March 1 a new release tool begins to block any change with no test result attached.\n\nIn April the auditor wants to retest. One idea is to look at the 4 old changes, which have since been tested. They would all pass, and would have passed even if the tool had never been switched on.\n\nInstead the auditor lists the 31 changes made after March 1 and picks 15. For 13 the test came first. Two were pushed through with an \"emergency\" option that skips the check, with no reason recorded. The finding stays open, and Koala learns about a gap that the old four could never have shown.",
+          "text": "At Koala Co., 4 of 20 website changes went live untested. On March 1 a tool begins blocking untested changes. The auditor samples changes made after March 1, not the old four. Two used an \"emergency\" override with no reason recorded, so the finding stays open.",
           "followups": [
             "What should Koala do about the emergency option?",
             "Is this now a design or an operating problem?",
@@ -702,7 +702,7 @@
       ],
       "versions": {
         "isc-security-testing.retest-after-fix.card-plain": 1,
-        "isc-security-testing.retest-after-fix.card-example": 1,
+        "isc-security-testing.retest-after-fix.card-example": 2,
         "isc-security-testing.retest-after-fix.card-matters": 1
       }
     },
@@ -723,9 +723,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.walkthrough-steps.card-example.v1",
+          "id": "isc-security-testing.walkthrough-steps.card-example.v2",
           "preset": "card-example",
-          "text": "A CPA walks through how Bear Co. ends a leaver's access.\n\nThe policy says: HR opens a ticket on the last day, IT disables the account within 24 hours, and a supervisor confirms. The CPA picks one person who left in May. The ticket is there, opened on time, and the account was disabled in 5 hours. So far, so good.\n\nThen the CPA asks the technician who confirms it. \"Oh, we stopped doing that. The supervisor's job was cut.\" The ticket has a box for the confirmation, and it is blank.\n\nThe document says three steps, and the company does two. The CPA writes that down and asks what catches a mistake now.",
+          "text": "A CPA walks through leaver access at Bear Co. Policy says HR opens a ticket, IT disables the account within 24 hours, and a supervisor confirms. One May leaver's account was disabled in 5 hours, but no one confirms anymore. The CPA documents the difference and asks what catches mistakes.",
           "followups": [
             "Should Bear change the practice or the policy?",
             "Would inspecting the ticket alone have been enough?",
@@ -749,7 +749,7 @@
       ],
       "versions": {
         "isc-security-testing.walkthrough-steps.card-plain": 1,
-        "isc-security-testing.walkthrough-steps.card-example": 1,
+        "isc-security-testing.walkthrough-steps.card-example": 2,
         "isc-security-testing.walkthrough-steps.card-matters": 1
       }
     },
@@ -770,9 +770,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.practice-differs-from-policy.card-example.v1",
+          "id": "isc-security-testing.practice-differs-from-policy.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s policy says that staff change passwords every 60 days. In three departments the CPA finds that they don't.\n\n- In sales, they know the rule and click \"remind me later\" for months. They are **not following** it. *Enforce it in the system.*\n- In IT, the sign-in system was replaced last year, and security chose longer passwords plus a second factor, with no 60-day change. **The policy is out of date.** *Update it.*\n- In the warehouse, new staff have never heard of the rule. **Training is inadequate.** *Add it to onboarding.*\n\nOne line in the policy, one observation, and three different repairs. A single recommendation to \"remind all staff\" would have fixed only one of them.",
+          "text": "Grizzly Inc. requires new passwords every 60 days. Sales staff keep dismissing the reminder: **not followed**, so enforce it. IT dropped the rule when it moved to longer passwords with a second factor: **outdated policy**, so update it. Warehouse hires never heard of it: **training gap**, so add onboarding.",
           "followups": [
             "Which of the three is the most serious?",
             "What cause would you write for each finding?",
@@ -796,7 +796,7 @@
       ],
       "versions": {
         "isc-security-testing.practice-differs-from-policy.card-plain": 1,
-        "isc-security-testing.practice-differs-from-policy.card-example": 1,
+        "isc-security-testing.practice-differs-from-policy.card-example": 2,
         "isc-security-testing.practice-differs-from-policy.card-matters": 1
       }
     },
@@ -946,9 +946,9 @@
       "hash": "d9b1d1516822",
       "answers": [
         {
-          "id": "isc-security-testing.trace-accounts-backward.card-plain.v1",
+          "id": "isc-security-testing.trace-accounts-backward.card-plain.v2",
           "preset": "card-plain",
-          "text": "Suppose you want to know whether anyone is staying at a hotel without having checked in. Reading the guest book won't help, since they aren't in it. You go through the rooms, and for each occupied one you ask, \"Is this person in the book?\"\n\nThe system's active accounts are the rooms. Take each and look for someone who should have it: a current employee or contractor, with an approved request. The ones with no match are the interesting ones, such as a test login from an old project, a supplier's account, or a consultant whom HR never heard of. No staff list would ever have mentioned them.",
+          "text": "To find unapproved accounts, start with what exists, like checking every hotel room rather than the guest book. Match each active account to a current employee or contractor with an approved request. Unmatched ones, such as old test logins or vendor accounts, would not appear on any staff list.",
           "followups": [
             "What does the forward direction find instead?",
             "What should happen to an account nobody owns?",
@@ -983,7 +983,7 @@
         }
       ],
       "versions": {
-        "isc-security-testing.trace-accounts-backward.card-plain": 1,
+        "isc-security-testing.trace-accounts-backward.card-plain": 2,
         "isc-security-testing.trace-accounts-backward.card-example": 1,
         "isc-security-testing.trace-accounts-backward.card-matters": 1
       }
@@ -1040,9 +1040,9 @@
       "hash": "3de3150cc1fa",
       "answers": [
         {
-          "id": "isc-security-testing.scans-and-pen-tests-criteria.card-plain.v1",
+          "id": "isc-security-testing.scans-and-pen-tests-criteria.card-plain.v2",
           "preset": "card-plain",
-          "text": "The criteria sort these by *what they are for*, not by how technical they are.\n\nScanning is part of running the systems from day to day: keep looking for new weak spots and close them. So it sits with system operations, **CC7.1**, the way checking the oil belongs to driving a car.\n\nA penetration test is a step back. Every so often, somebody other than the usual crew asks whether the whole set of defenses really holds. That is checking on the controls themselves, so it sits with monitoring, **CC4.1**, the way a yearly inspection is a check on how well you have been looking after the car.",
+          "text": "Sort them by purpose. Scanning is routine upkeep, finding and closing new weaknesses, so it is system operations, **CC7.1**. A penetration test is a separate check of whether the defenses hold, so it is monitoring, **CC4.1**. It is like checking oil versus a yearly car inspection.",
           "followups": [
             "What is a separate evaluation?",
             "What do the CC4 and CC7 series cover?",
@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.scans-and-pen-tests-criteria.card-example.v1",
+          "id": "isc-security-testing.scans-and-pen-tests-criteria.card-example.v2",
           "preset": "card-example",
-          "text": "A service auditor at Koala Co. collects evidence in two folders.\n\nFor **CC7.1**: twelve monthly scan reports, plus one that was run the day after a new payment server went live. For each serious item, a later scan shows that it is gone.\n\nFor **CC4.1**: the report of an outside firm that spent a week in September trying to break in, together with the minutes in which management went through its results.\n\nThen the auditor sees that no scan was run after the August move to a new database. That is a point for the first folder: \"after significant changes\" was missed. The September test, good as it was, doesn't fill that gap, since it did another job.",
+          "text": "Koala Co.'s monthly scans, plus one after a new payment server went live, with later scans showing serious items fixed, support **CC7.1**. An outside firm's September penetration test and management's review support **CC4.1**. A missed scan after an August database move is a CC7.1 deviation, and the penetration test does not fill the gap.",
           "followups": [
             "How would the auditor classify the missed scan?",
             "Could one report support both criteria?",
@@ -1077,8 +1077,8 @@
         }
       ],
       "versions": {
-        "isc-security-testing.scans-and-pen-tests-criteria.card-plain": 1,
-        "isc-security-testing.scans-and-pen-tests-criteria.card-example": 1,
+        "isc-security-testing.scans-and-pen-tests-criteria.card-plain": 2,
+        "isc-security-testing.scans-and-pen-tests-criteria.card-example": 2,
         "isc-security-testing.scans-and-pen-tests-criteria.card-matters": 1
       }
     },
@@ -1099,9 +1099,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.reviewing-test-reports.card-example.v1",
+          "id": "isc-security-testing.reviewing-test-reports.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. hands its service auditor a 90-page penetration test report. The four questions:\n\n1. **Coverage:** the test covered the website. The engagement also covers the mobile app and its database, and neither was tested. *Problem.*\n2. **Frequency:** policy says yearly, and the test was done 8 months ago. *Fine.*\n3. **Testers:** skilled people, but from the team that runs the website. *Problem: they were grading their own work.*\n4. **Follow-up:** 5 serious findings. Four were fixed within the deadline, and one was accepted by the CIO in writing before it. *Fine.*\n\nIt is a thorough report on part of the system, by people too close to it. The auditor can use some of it and needs other evidence for the rest.",
+          "text": "Grizzly Inc. hands over a penetration test report:\n\n1. **Coverage:** the website was tested, but not the in-scope mobile app. *Problem.*\n2. **Frequency:** yearly policy, done 8 months ago. *Fine.*\n3. **Testers:** staff who run the website. *Problem.*\n4. **Follow-up:** findings fixed or accepted on time. *Fine.*\n\nThe auditor needs other evidence for the gaps.",
           "followups": [
             "What other evidence could the auditor use?",
             "Is the lack of independence a deviation?",
@@ -1125,7 +1125,7 @@
       ],
       "versions": {
         "isc-security-testing.reviewing-test-reports.card-plain": 1,
-        "isc-security-testing.reviewing-test-reports.card-example": 1,
+        "isc-security-testing.reviewing-test-reports.card-example": 2,
         "isc-security-testing.reviewing-test-reports.card-matters": 1
       }
     },
@@ -1134,9 +1134,9 @@
       "hash": "f0a14457f4ff",
       "answers": [
         {
-          "id": "isc-security-testing.remediation-deadline-test.card-plain.v1",
+          "id": "isc-security-testing.remediation-deadline-test.card-plain.v2",
           "preset": "card-plain",
-          "text": "Think of a library book due in 30 days. People argue about three things, and the rules settle each.\n\n\"I told them I returned it\" isn't the same as the book being on the shelf. In (b) the ticket says fixed, but the scan on day 40 still sees the flaw, so it wasn't returned, and it is late.\n\nAn extension must be asked for *before* the due date. In (d) it came on day 45, so the book was already overdue.\n\nAnd if someone counts the books on day 12, yours isn't late. It is just still out, as in (c). In (a) it came back on day 21, and the shelf proves it.",
+          "text": "The deadline is a library due date. A closed ticket is not proof: the flaw must be gone from a rescan, so (b) is late. Accepting the risk must happen before the due date, so day 45 in (d) is too late. An item still open on day 12, as in (c), is not yet late.",
           "followups": [
             "When does the clock start?",
             "What if the acceptance in (d) had come on day 20?",
@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.remediation-deadline-test.card-example.v1",
+          "id": "isc-security-testing.remediation-deadline-test.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. allows 20 days for high-rated flaws. The CPA takes four from the year:\n\n| Finding | What the records show | Result |\n|---|---|---|\n| 1 | Clean rescan on day 18 | Met |\n| 2 | Risk accepted by the CIO on day 10 | Met: policy allows it |\n| 3 | Still open at year-end, day 26 | **Deviation** |\n| 4 | Ticket closed day 9, in the day 19 scan, gone on day 34 | **Deviation** |\n\nFinding 4 is the one people miss. The team believed that it was fixed on day 9. The first evidence of a real fix is the scan on day 34, which is 14 days late. Had the CPA looked only at tickets, it would have been the fastest fix of the four.",
+          "text": "| Finding (20-day limit) | Records | Result |\n|---|---|---|\n| 1 | Clean rescan day 18 | Met |\n| 2 | Risk accepted day 10 | Met: allowed by policy |\n| 3 | Open on day 26 | **Deviation** |\n| 4 | Ticket closed day 9, gone in rescan day 34 | **Deviation** |\n\nFinding 4 is the trap. Only a clean rescan proves a fix.",
           "followups": [
             "What if finding 3 had been open for 15 days?",
             "What might explain finding 4's early closing?",
@@ -1171,8 +1171,8 @@
         }
       ],
       "versions": {
-        "isc-security-testing.remediation-deadline-test.card-plain": 1,
-        "isc-security-testing.remediation-deadline-test.card-example": 1,
+        "isc-security-testing.remediation-deadline-test.card-plain": 2,
+        "isc-security-testing.remediation-deadline-test.card-example": 2,
         "isc-security-testing.remediation-deadline-test.card-matters": 1
       }
     },
@@ -1193,9 +1193,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.credentials-vs-access-rights.card-example.v1",
+          "id": "isc-security-testing.credentials-vs-access-rights.card-example.v2",
           "preset": "card-example",
-          "text": "Sort three findings from Cub Co.:\n\n- An account was created for a new analyst, and nobody can find an approved request. Should this person have been given credentials? Nobody said so: **CC6.2**.\n- A buyer moved to marketing in March and can still place purchase orders. They still work at Cub and need a login. It just does too much: **CC6.3**.\n- An intern can change salaries, although the job calls only for reading schedules. The login is right, and the rights are wrong: **CC6.3**.\n\nTo sort them, ask what the repair would be. If you would *delete the account*, or shouldn't have made it yet, think CC6.2. If you would *change what it can do*, think CC6.3.",
+          "text": "A Cub Co. analyst got an account with no approved request: **CC6.2**, whether there should be a credential at all. A buyer who moved to marketing can still place purchase orders: **CC6.3**, what the access allows. An intern who can change salaries, but should only read schedules, is also **CC6.3**.",
           "followups": [
             "How would the auditor test for each?",
             "What if the analyst's manager approves it afterward?",
@@ -1219,7 +1219,7 @@
       ],
       "versions": {
         "isc-security-testing.credentials-vs-access-rights.card-plain": 1,
-        "isc-security-testing.credentials-vs-access-rights.card-example": 1,
+        "isc-security-testing.credentials-vs-access-rights.card-example": 2,
         "isc-security-testing.credentials-vs-access-rights.card-matters": 1
       }
     },
@@ -1428,9 +1428,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.termination-notice-by-email.card-example.v1",
+          "id": "isc-security-testing.termination-notice-by-email.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. has the same 24-hour rule and a different process. When HR records a departure, the system opens a ticket by itself. If the account is still active after 20 hours, the IT manager gets an alert. Every Monday a report compares HR's leavers with active accounts.\n\nIn August a technician overlooks a ticket, the manager overlooks the alert, and an account stays open for three days, until Monday's report shows it.\n\nThat is an **operating deviation**. The process was able to meet the rule, and two people didn't do their part. With only an email, a missed notice would leave no alert, no report, and no one who knew, and the fault would lie in the process and not in the people.",
+          "text": "At Grizzly Inc., a departure opens a ticket automatically, a manager is alerted after 20 hours, and a weekly report lists leavers with active accounts. A technician and manager both miss one, and the report finds it: an **operating deviation**. With only an untracked email, nothing would catch it, a **design deficiency**.",
           "followups": [
             "Why does the weekly report strengthen the design?",
             "How would the auditor test Grizzly's process?",
@@ -1454,7 +1454,7 @@
       ],
       "versions": {
         "isc-security-testing.termination-notice-by-email.card-plain": 1,
-        "isc-security-testing.termination-notice-by-email.card-example": 1,
+        "isc-security-testing.termination-notice-by-email.card-example": 2,
         "isc-security-testing.termination-notice-by-email.card-matters": 1
       }
     }

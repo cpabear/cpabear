@@ -3,33 +3,33 @@
   "hash": "7926f90c471d",
   "answers": [
     {
-      "id": "MCQ-ISC-00722.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00722.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the omission is acceptable, since the newsletter does not affect clients' financial reporting. A SOC 1® description covers the services likely to be relevant to user entities' internal control over financial reporting, and a wellness newsletter produces nothing that reaches clients' books.\n\n**As an omitted service, so the description is not fairly presented.** A SOC 1® description need not cover every service a company sells. It must cover the services likely to be relevant to user entities' internal control over financial reporting. Leaving out one that has no effect on clients' accounting does not make the description unfair.\n\n**As a sign that the control objectives are not reasonable in the circumstances.** Control objectives must cover the services that affect user entities' financial statements. Kodiak's objectives would need to cover claims adjudication, payment, and the monthly claims reports, because those feed the plan costs employers record. A newsletter feeds nothing, so no objective is missing.\n\n**As acceptable, since it does not affect clients' financial reporting.** This is the answer. The newsletter sends health tips to employees. It creates no liability, expense, or record that reaches clients' financial statements, so leaving it out of a SOC 1® description is appropriate. The 30% of clients who buy it is there to distract: popularity does not make a service relevant to financial reporting.\n\n**As acceptable only if the description lists it as a criterion not relevant.** Identifying criteria that are not relevant is a SOC 2® requirement (DC8), and it concerns criteria, not services. A SOC 1® description simply covers the services relevant to user entities' financial reporting and leaves others out.\n\nContrast Bear Co.'s payroll tax service in the chapter: it had to come in because it creates liabilities and expense clients record.",
+      "text": "The answer is that the omission is acceptable, since it does not affect clients' financial reporting. A SOC 1® description covers services likely to be relevant to user entities' internal control over financial reporting.\n\n**As an omitted service, so the description is not fairly presented.** A SOC 1® description need not cover every service sold, only those relevant to financial reporting.\n\n**As a sign that the control objectives are not reasonable in the circumstances.** Objectives must cover services that affect clients' financial statements, such as claims payment. A newsletter affects nothing there.\n\n**As acceptable, since it does not affect clients' financial reporting.** This is the answer. Health tips create no liability, expense, or record on clients' books. That 30% of clients buy it does not make it relevant.\n\n**As acceptable only if the description lists it as a criterion not relevant.** Listing criteria that are not relevant is a SOC 2® requirement (DC8), and it concerns criteria, not services.",
       "followups": [
         "Why must the monthly claims reports be described?",
         "What made Bear Co.'s tax service different?",
         "Which records behind clients' statements must be described?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00722.mcq-concept.v1",
+      "id": "MCQ-ISC-00722.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how far a SOC 1® description has to reach.\n\nThe idea: a SOC 1® report exists for user entities and their auditors, to support their work on the user entities' financial statements. So its description follows the money: every service that produces amounts, liabilities, or records in clients' financial statements belongs in it, and a service that produces nothing for them does not.\n\nThe rule: a SOC 1® examination addresses controls likely to be relevant to user entities' internal control over financial reporting. The description must cover the services that feed clients' financial statements and the records behind them, with control objectives that are reasonable in the circumstances. It need not cover a service that produces nothing for clients' accounting.\n\n| Kodiak service | Reaches clients' financial statements? | In the SOC 1® description? |\n|---|---|---|\n| Claims adjudication and payment | Yes: determines plan costs | Yes, with control objectives |\n| Monthly claims reports | Yes: employers use them to record plan costs | Yes |\n| Wellness newsletter | No: health tips to employees | No |\n\nThe same judgment works both ways. Bear Co.'s payroll tax service had to be added because it creates liabilities and expense that clients record; an advisory service with no effect on clients' accounting could stay out without making the description unfair or the control objectives incomplete. Kodiak's newsletter is in the second group, however many clients buy it. See [A Shorter SOC 1® Comparison: Bear Co.](/isc/soc-engagements/evaluating-the-system-description#a-shorter-soc-1-comparison-bear-co)",
+      "text": "A SOC 1® report helps user entities and their auditors with the user entities' financial statements. So the description follows the money.\n\nIt must cover services that feed clients' financial statements and the records behind them, with control objectives that are reasonable in the circumstances. A service producing nothing for clients' accounting can be left out.\n\nKodiak's claims adjudication, payment, and monthly reports set the plan costs employers record, so they belong. The wellness newsletter only sends health tips, so leaving it out is fine.\n\nSee [A Shorter SOC 1® Comparison: Bear Co.](/isc/soc-engagements/evaluating-the-system-description#a-shorter-soc-1-comparison-bear-co)",
       "followups": [
         "What did Bear Co.'s SOC 1 comparison not need to check?",
         "How is fair presentation different from the SOC 2 criteria?",
         "What objective was added for Bear Co.'s tax service?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00722.mcq-explain-choices": 1,
-    "MCQ-ISC-00722.mcq-concept": 1,
+    "MCQ-ISC-00722.mcq-explain-choices": 2,
+    "MCQ-ISC-00722.mcq-concept": 2,
     "MCQ-ISC-00722.mcq-remember": 1
   }
 }

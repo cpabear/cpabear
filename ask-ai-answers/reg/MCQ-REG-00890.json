@@ -3,33 +3,33 @@
   "hash": "1e5f5cdb8970",
   "answers": [
     {
-      "id": "MCQ-REG-00890.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00890.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a C corporation. Cub's investors decide the structure: a tax-exempt endowment and a foreign pension fund that both want convertible preferred stock, plus employees who will receive stock options. Only a C corporation handles all of them.\n\n**A limited partnership.** A partnership passes its operating income through to its partners. That would give the university endowment unrelated business income and the foreign pension fund income effectively connected with a U.S. business, the results both kinds of investor try to avoid.\n\n**An LLC taxed as a partnership.** Because it is taxed as a partnership, it has the same pass-through problem for the exempt and foreign investors. It can work at an early stage, but it becomes less attractive once investors want preferred equity and corporate-style stock options.\n\n**An S corporation.** A foreign investor is not an eligible shareholder, and convertible preferred stock would be a second class of stock. Either one would end the election as soon as the investors bought in.\n\n**A C corporation.** This is the answer. It keeps the business income at the corporate level, so the exempt and foreign investors receive no pass-through business income. It can issue preferred stock alongside common stock, admit investors of any type, and grant stock options easily.\n\nThe expected operating losses are the one fact pointing the other way: in a partnership they would pass through to the owners. That benefit does not outweigh the problems the pass-through creates for these investors, which is why venture-backed startups are usually C corporations.",
+      "text": "The answer is a C corporation. It alone suits a tax-exempt endowment and a foreign pension fund that want preferred stock, plus employee stock options.\n\n**A limited partnership.** Its operating income passes through, giving the endowment unrelated business income and the foreign fund income effectively connected with a U.S. business.\n\n**An LLC taxed as a partnership.** It has the same pass-through problem, and preferred equity and options are harder.\n\n**An S corporation.** A foreign investor is ineligible, and preferred stock is a second class of stock.\n\n**A C corporation.** This is the answer. Business income stays at the corporate level, and preferred stock and options are easy to issue. Early losses would pass through in a partnership, but that does not outweigh the problems.",
       "followups": [
         "What does an exempt investor receive from a C corporation?",
         "Why do foreign investors avoid operating partnerships?",
         "What tax break can a C corporation offer its investors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00890.mcq-concept.v1",
+      "id": "MCQ-REG-00890.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why venture-backed operating companies are usually C corporations. The chapter's point is that the investors decide the structure.\n\nIn plain English, a pass-through entity sends its income to its owners' returns. That is usually an advantage, but not for every owner. When a partnership or LLC runs an operating business, each partner's share of the business income arrives with its character intact. For a tax-exempt investor it is unrelated business income, and for a foreign investor it is income effectively connected with a U.S. business. Both kinds of investor generally avoid partnerships that run operating businesses for that reason. A C corporation keeps the business income at the corporate level.\n\n| Structure | Problem for Cub Robotics |\n|---|---|\n| Limited partnership, or LLC taxed as a partnership | Business income flows through to the exempt and foreign investors; preferred equity and stock options are harder |\n| S corporation | A foreign investor is ineligible, and preferred stock is a second class of stock |\n| C corporation | None of these: business income stays at the corporate level, and preferred stock and options are easy to issue |\n\nCub's expected early losses would pass through to a partnership's owners, which is the usual argument for a pass-through. Here that benefit does not outweigh the problems, so the C corporation fits Cub Robotics. See [LLC limits](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#llc-limits).",
+      "text": "Investors often decide the structure. A pass-through sends business income to its owners' returns. For a tax-exempt investor that is unrelated business income, and for a foreign investor it is income effectively connected with a U.S. business. Both generally avoid partnerships that run operating businesses.\n\nA C corporation keeps the income at the corporate level and can issue preferred stock and options easily. An S corporation cannot take a foreign investor or a second class of stock. So venture-backed operating companies are usually C corporations, even though early losses would not pass through.\n\nSee [LLC limits](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#llc-limits).",
       "followups": [
         "What is unrelated business taxable income?",
         "When does an LLC still make sense for a startup?",
         "Why are venture funds partnerships if startups are C corporations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00890.mcq-explain-choices": 1,
-    "MCQ-REG-00890.mcq-concept": 1,
+    "MCQ-REG-00890.mcq-explain-choices": 2,
+    "MCQ-REG-00890.mcq-concept": 2,
     "MCQ-REG-00890.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ed38f6a808e4",
   "answers": [
     {
-      "id": "MCQ-FAR-00393.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00393.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A noncancelable contract with 18 months left, negotiated so the supplier could finance its plant.\" An unrecorded take-or-pay contract is disclosed as an unconditional purchase obligation only when it has all three features: it is noncancelable, it was negotiated as part of arranging financing for the supplier's facilities, and more than one year of it remains. Each wrong choice lacks one.\n\n**A noncancelable contract with 8 months left, negotiated so the supplier could finance its plant.** This fails the term test. The remaining term must be more than one year, and 8 months is less.\n\n**A noncancelable contract with 30 months left, negotiated as part of Grizzly's ordinary supply arrangements.** This fails the financing test. The requirement covers contracts negotiated as part of arranging financing for the facilities that provide the goods. This one may still need disclosure as a significant commitment, but not as an unconditional purchase obligation.\n\n**A contract with 30 months left that Grizzly may cancel at any time without penalty.** This fails the noncancelable test. A contract Grizzly can walk away from for free is not unconditional. A contract cancelable only on a remote contingency, with the other party's permission, by signing a replacement agreement, or by paying a penalty large enough that continuing is reasonably assured would still count.\n\n**A noncancelable contract with 18 months left, negotiated so the supplier could finance its plant.** This is the answer. It is noncancelable, it supports the supplier's financing, and 18 months is more than one year. Grizzly discloses its nature and term, the fixed and determinable portion in total and for each of the next five years, any variable components, and the amounts purchased in each year presented.",
+      "text": "The answer is the noncancelable 18-month contract for supplier financing. A take-or-pay contract is disclosed as an unconditional purchase obligation only if it is noncancelable (or cancelable only in remote or costly circumstances), was part of arranging the supplier's financing, and has more than one year left.\n\n**A noncancelable contract with 8 months left, negotiated so the supplier could finance its plant.** The remaining term is not more than one year.\n\n**A noncancelable contract with 30 months left, negotiated as part of Grizzly's ordinary supply arrangements.** It is not tied to financing. It may still need disclosure as a significant commitment.\n\n**A contract with 30 months left that Grizzly may cancel at any time without penalty.** A contract Grizzly can leave for free is not unconditional.\n\n**A noncancelable contract with 18 months left, negotiated so the supplier could finance its plant.** This is the answer. It passes all three tests.",
       "followups": [
         "What penalty makes a contract effectively noncancelable?",
         "How is the fixed and determinable portion measured?",
         "Where would the ordinary supply contract be disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00393.mcq-concept.v1",
+      "id": "MCQ-FAR-00393.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three features that make a take-or-pay contract an **unconditional purchase obligation**, which ASC 440 requires the buyer to disclose.\n\nA take-or-pay or throughput contract obliges the buyer to pay for a minimum quantity whether or not it takes delivery. Suppliers often use these contracts to finance the plant that will make the goods: a lender will fund the plant because the buyer has promised to pay. The goods have not been bought yet, so nothing is recorded, but the buyer has taken on a long, fixed obligation that readers should know about.\n\nDisclosure is required when the unrecorded obligation is:\n\n1. **Noncancelable**, or cancelable only on a remote contingency, with the other party's permission, by signing a replacement agreement, or by paying a penalty large enough that continuing is reasonably assured.\n2. **Tied to financing**: negotiated as part of arranging financing for the facilities that will provide the goods or services.\n3. **Long enough**: a remaining term of more than one year.\n\nGrizzly's four contracts against the tests:\n\n| Contract | Noncancelable | Financing | Over one year left | Disclose? |\n|---|---|---|---|---|\n| 8 months, supplier financing | Yes | Yes | No | No |\n| 30 months, ordinary supply | Yes | No | Yes | No |\n| 30 months, cancel without penalty | No | Not stated | Yes | No |\n| 18 months, supplier financing | Yes | Yes | Yes | Yes |\n\nOnly the 18-month contract passes all three, so it is the answer. See [Unconditional Purchase Obligations](/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations).",
+      "text": "Suppliers often fund a new plant on the strength of a buyer's promise to pay a minimum, whether or not it takes the goods. Nothing is recorded yet, so ASC 440 requires disclosure.\n\nThe unrecorded obligation must be:\n\n1. **Noncancelable**, or cancelable only on a remote contingency, with the other party's permission, by signing a replacement agreement, or by paying a penalty so large that continuing is reasonably assured\n2. **Tied to financing** of the facilities that will provide the goods or services\n3. **More than one year** from ending\n\nOnly the 18-month supplier-financing contract meets all three.\n\nSee [Unconditional Purchase Obligations](/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations).",
       "followups": [
         "What does the note say about the 18-month contract?",
         "Is an unconditional purchase obligation ever recorded?",
         "How are amounts split across the next five years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00393.mcq-explain-choices": 1,
-    "MCQ-FAR-00393.mcq-concept": 1,
+    "MCQ-FAR-00393.mcq-explain-choices": 2,
+    "MCQ-FAR-00393.mcq-concept": 2,
     "MCQ-FAR-00393.mcq-remember": 1
   }
 }

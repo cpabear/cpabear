@@ -3,33 +3,33 @@
   "hash": "148d53eb491b",
   "answers": [
     {
-      "id": "MCQ-BAR-00045.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00045.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that strong income may be masking problems that will hurt later. Panda beat its financial target but missed every non-financial one, and those measures tend to predict future financial results.\n\n**Panda is performing well, since it beat its financial target.** This judges Panda on the financial perspective alone, which is exactly what the balanced scorecard exists to prevent. Operating income grew 12% against an 8% target, but retention, defects, and training all missed.\n\n**The measures conflict, so the scorecard cannot be relied on.** Conflicting signals across perspectives are what the scorecard is designed to reveal. They are the information it provides, not a flaw in it.\n\n**Strong income may be masking problems that will hurt later.** This is the answer. Customer, internal process, and learning and growth measures are leading indicators. Retention of 84% against a 90% target, a defect rate of 2.4% against a target under 1.5%, and 18 training hours against 30 (60% of the target) all tend to show up in financial results in later periods.\n\n**Cutting training raised income and should continue next year.** Less training may have helped this year's income, but training sits at the start of the cause-and-effect chain. Less of it can lead to more defects and lower retention, which hurt future income.\n\nThe pattern here, one strong financial result and weak everything else, is the chapter's favorite exam point: strong financial results can hide weakening drivers.",
+      "text": "The answer is that strong income may be masking problems that will hurt later. Panda beat its financial target but missed the other three.\n\n**Panda is performing well, since it beat its financial target.** This judges only one perspective. A balanced scorecard exists to stop that.\n\n**The measures conflict, so the scorecard cannot be relied on.** The conflict is not a flaw. Showing that income rose while other areas slipped is what the scorecard is designed to do.\n\n**Strong income may be masking problems that will hurt later.** This is the answer. Retention, defects, and training all missed target, and such problems tend to reach the financial results later.\n\n**Cutting training raised income and should continue next year.** Less training may have helped this year's income. It can also bring more defects and lost customers, hurting future income.",
       "followups": [
         "Which of Panda's misses should management address first?",
         "How could the defect rate affect customer retention?",
         "Why are non-financial measures called leading indicators?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00045.mcq-concept.v1",
+      "id": "MCQ-BAR-00045.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The balanced scorecard translates strategy into measures from four perspectives so that management does not watch financial results while ignoring the drivers that produce them.\n\nThe perspectives are linked in a cause-and-effect chain. Learning and growth (skilled, trained employees) drives internal processes (fewer defects), which drive customer results (higher retention), which drive financial results. Because the first three come earlier in the chain, they are leading indicators. Financial results are the lagging indicator.\n\n| Perspective | Panda's measure | Target | Actual | Status |\n|---|---|---|---|---|\n| Learning and growth | Training hours per employee | 30 hrs | 18 hrs | Missed |\n| Internal process | Defect rate | Under 1.5% | 2.4% | Missed |\n| Customer | Retention rate | 90% | 84% | Missed |\n| Financial | Operating income growth | 8% | 12% | Met |\n\nRead from the top, the table tells one story: training was cut, defects rose, customers left at a higher rate, and income still grew this year. The early links in the chain have weakened, and the financial link usually follows with a lag. The scorecard's job is to surface that conflict before it reaches the income statement. That is why the best conclusion is that strong income may be masking problems that will hurt later. See [Balanced Scorecard Example: Cub Entertainment](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#balanced-scorecard-example-cub-entertainment).",
+      "text": "A balanced scorecard tracks four linked perspectives, so management does not watch profits while ignoring what produces them.\n\nThe chain runs: **learning and growth** (skilled employees), then **internal processes** (fewer defects), then **customers** (retention), then **financial results**.\n\nThe first three are **leading indicators**. Financial results lag behind them. So good income alongside missed training, defect, and retention targets is a warning.\n\nSee [Balanced Scorecard Example: Cub Entertainment](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#balanced-scorecard-example-cub-entertainment).",
       "followups": [
         "What should Panda do about its training cuts?",
         "What financial measures could a scorecard include besides income?",
         "How did Cub Entertainment's scorecard show the same pattern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00045.mcq-explain-choices": 1,
-    "MCQ-BAR-00045.mcq-concept": 1,
+    "MCQ-BAR-00045.mcq-explain-choices": 2,
+    "MCQ-BAR-00045.mcq-concept": 2,
     "MCQ-BAR-00045.mcq-remember": 1
   }
 }

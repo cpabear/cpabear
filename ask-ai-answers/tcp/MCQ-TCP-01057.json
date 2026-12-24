@@ -3,28 +3,28 @@
   "hash": "957e9ec86031",
   "answers": [
     {
-      "id": "MCQ-TCP-01057.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01057.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $337,500. When an excess benefit is not corrected within the taxable period, the disqualified person owes both the 25% initial tax and the 200% additional tax, each figured on the excess benefit.\n\nThe excess benefit is the pay above what comparable organizations pay: $450,000 - $300,000 = $150,000.\n\n**$37,500.** This is the initial tax alone, 25% × $150,000. It would be the whole answer if the chief executive had corrected the excess by repaying it within the taxable period. Without the correction, the additional tax applies too.\n\n**$112,500.** This applies the 200% rate to the initial tax instead of the excess benefit: $37,500 + 200% × $37,500. Both taxes use the same base, the $150,000 excess benefit.\n\n**$300,000.** This is the additional tax alone, 200% × $150,000. The additional tax is imposed on top of the initial tax, not in its place.\n\n**$337,500.** This is the answer: $37,500 + $300,000.\n\n| Tax | Base | Rate | Amount |\n|---|---:|---:|---:|\n| Initial tax on the chief executive | $150,000 | 25% | $37,500 |\n| Additional tax, not corrected | 150,000 | 200% | 300,000 |\n| Total | | | $337,500 |\n\nTwo other points. No organization manager is taxed here, because the board did not know the pay was excessive; a manager who knowingly approved it would owe 10% of the excess benefit, up to $20,000 per transaction. And Panda itself owes nothing and keeps its exemption: intermediate sanctions fall on the insiders.",
+      "text": "The answer is $337,500. The excess benefit is $450,000 - $300,000 = $150,000. Left uncorrected, it draws a 25% initial tax and a 200% additional tax.\n\n**$37,500.** This is the initial tax alone. It would be right if the chief executive had repaid the excess in time.\n\n**$112,500.** This applies 200% to the initial tax: $37,500 + 200% × $37,500. The 200% applies to the $150,000 excess.\n\n**$300,000.** This is the additional tax alone. It comes on top of the initial tax.\n\n**$337,500.** This is the answer: $37,500 + $300,000.",
       "followups": [
         "Who counts as a disqualified person for §4958?",
         "Does §4958 apply to private foundations?",
         "What would a manager owe for knowingly approving the pay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01057.mcq-concept.v2",
+      "id": "MCQ-TCP-01057.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the intermediate sanctions of §4958, the excise taxes on excess benefit transactions.\n\nThe idea: revoking a charity's exemption for overpaying an insider would punish the charity and the people it serves. So the Code taxes the insider who received the excess instead, and taxes much more heavily if the insider keeps it.\n\nThe rule: when a public charity, or a §501(c)(4) social welfare organization, gives a disqualified person an economic benefit that exceeds the value it receives in return, the difference is an excess benefit. The disqualified person owes an initial tax of 25% of it. If the excess is not corrected within the taxable period, an additional tax of 200% of it applies. An organization manager who knowingly approved the transaction owes 10%, up to $20,000 per transaction.\n\nApplied to Panda's chief executive: the pay exceeds what comparable organizations pay by $450,000 - $300,000 = $150,000. The initial tax is 25% × $150,000 = $37,500. The chief executive does not repay the excess within the taxable period, so the additional tax of 200% × $150,000 = $300,000 also applies, for $337,500 in all. The board did not know the pay was excessive, so no manager is taxed, and Panda keeps its exemption.\n\nThe rates are in [Excess Benefit Transactions (§4958)](/tcp/entity-tax-compliance/tax-exempt-organizations#excess-benefit-transactions-4958).",
+      "text": "Rather than revoke the exemption and punish those the charity serves, §4958 taxes the insider. An excess benefit is value given to a disqualified person by a public charity or §501(c)(4) organization beyond what it receives in return.\n\nThe insider owes 25% of it, plus 200% if it is not corrected within the taxable period. A manager who knowingly approves owes 10%, up to $20,000 per transaction.\n\nThe excess here is $150,000, so the taxes are $37,500 and $300,000. No manager is taxed, since the board did not know. See [Excess Benefit Transactions (§4958)](/tcp/entity-tax-compliance/tax-exempt-organizations#excess-benefit-transactions-4958).",
       "followups": [
         "How does correcting the excess benefit avoid the 200% tax?",
         "How is §4958 different from the self-dealing tax?",
         "Could Panda also owe the §4960 tax on this pay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01057.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01057.mcq-explain-choices": 2,
-    "MCQ-TCP-01057.mcq-concept": 2,
+    "MCQ-TCP-01057.mcq-explain-choices": 3,
+    "MCQ-TCP-01057.mcq-concept": 3,
     "MCQ-TCP-01057.mcq-steps": 2
   }
 }

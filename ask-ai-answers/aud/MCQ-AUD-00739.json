@@ -3,33 +3,33 @@
   "hash": "e4a5b9898816",
   "answers": [
     {
-      "id": "MCQ-AUD-00739.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00739.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is inquiring of purchasing staff and reading contracts. A commitment to buy in future periods has not been delivered or billed, so it leaves no trace in the accounting records, and the auditor has to look for it where it does exist: with the people who negotiate it and in the documents that create it.\n\n**Vouching recorded purchases to the related vendor invoices.** Vouching starts from purchases already recorded and looks for support. A commitment for future deliveries has not been recorded, so there is nothing to select.\n\n**Tracing receiving reports to entries in the purchases journal.** This starts from goods that have arrived and tests whether they were recorded. Goods under a commitment for future periods have not arrived yet, so no receiving report exists.\n\n**Confirming year-end balances owed to Polar's major vendors.** A balance confirmation asks what Polar owes now. Nothing is owed yet under a commitment for future deliveries, so a standard request would not bring it up unless it asked about contracts specifically.\n\n**Inquiring of purchasing staff and reading contracts.** This is the answer. Purchasing personnel negotiate the contracts, and the contracts themselves, along with the board minutes that approve significant ones, show the quantities, prices, and terms. The auditor also reviews open purchase orders for unusually large or long-term orders and may confirm the terms of significant contracts with the vendors.\n\nOnce it finds the commitments, the auditor compares their prices with year-end market prices to see whether a loss must be recognized, and checks that significant commitments are disclosed.",
+      "text": "The answer is inquiring of purchasing staff and reading contracts. A commitment for future deliveries has not been delivered or billed, so the accounting records do not show it.\n\n**Vouching recorded purchases to the related vendor invoices.** Vouching starts from recorded purchases, and this commitment has not been recorded.\n\n**Tracing receiving reports to entries in the purchases journal.** This starts from goods that have arrived. Goods due in future periods have no receiving report.\n\n**Confirming year-end balances owed to Polar's major vendors.** Nothing is owed yet, so a standard balance confirmation would not reveal the contract unless it asked about contracts specifically.\n\n**Inquiring of purchasing staff and reading contracts.** This is the answer. Purchasing staff negotiate these commitments. The contracts, and board minutes approving significant ones, show quantities, prices, and terms. The auditor also reviews unusually large or long-term open purchase orders and may confirm significant terms with vendors.",
       "followups": [
         "When does a purchase commitment require a recognized loss?",
         "What makes an open purchase order worth a closer look?",
         "Which assertion does reviewing commitments address?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00739.mcq-concept.v1",
+      "id": "MCQ-AUD-00739.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where an auditor looks for something that the accounting records cannot show.\n\nA purchase commitment is a contract to buy goods or services in the future at a set price. Until the goods or services are received, nothing is recorded: no purchase, no payable, no invoice. Yet a large commitment binds the entity to future cash outflows, so significant commitments are disclosed in the notes, and a fall in market price below the contract price can even require a loss.\n\nThat shapes the procedures. Any test that starts from the records (vouching recorded purchases), from goods received (tracing receiving reports), or from balances owed (confirming year-end balances) comes up empty, because a commitment for future deliveries has none of these. The chapter lists where the auditor looks instead:\n\n- Significant contracts and the board minutes\n- Inquiry of purchasing personnel\n- Open purchase orders, for unusually large or long-term orders\n- Confirmation of the terms of significant contracts with the vendors\n\nThen the auditor compares contract prices with year-end market prices.\n\nPolar's auditor wants to learn whether significant fixed-price contracts exist, so inquiring of purchasing staff and reading contracts is the procedure most likely to bring them to light. See [Purchase Commitments](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#purchase-commitments).",
+      "text": "A purchase commitment is a contract to buy goods or services later at a set price. Nothing is recorded until they are received, yet significant commitments must be disclosed, and a price drop can require a loss.\n\nSo tests that start from recorded purchases, receiving reports, or balances owed miss them. The auditor looks instead at contracts and board minutes, asks purchasing staff, reviews unusually large or long-term open purchase orders, and may confirm significant terms with vendors. Inquiry and contract reading are how Polar's auditor would find significant fixed-price commitments. See [Purchase Commitments](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#purchase-commitments).",
       "followups": [
         "How does the auditor confirm a contract's terms?",
         "Why are significant purchase commitments disclosed in the notes?",
         "Is a rise in market price ever recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00739.mcq-explain-choices": 1,
-    "MCQ-AUD-00739.mcq-concept": 1,
+    "MCQ-AUD-00739.mcq-explain-choices": 2,
+    "MCQ-AUD-00739.mcq-concept": 2,
     "MCQ-AUD-00739.mcq-remember": 1
   }
 }

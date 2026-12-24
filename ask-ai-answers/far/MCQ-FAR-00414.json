@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00414.mcq-concept.v1",
+      "id": "MCQ-FAR-00414.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the matching idea behind the expense warranty approach for an **assurance-type warranty**: the cost belongs to the period of the sale, however many years the repairs take.\n\nWhen Bear sells an appliance with a two-year warranty, the sale is the past event that creates the obligation. Experience says repairs on those sales will cost 1% of sales in the year of sale and 2% the next year. All 3% arises from the sale, so all 3% is expensed in the year of the sale, with a warranty liability. When the repairs happen, in either year, they reduce the liability, not expense.\n\nFor Year 2:\n\n```journal\nYear 2\nDr. Warranty expense[x] 27,000\nCr. Warranty liability[l] 27,000\n```\n\nThe liability over the two years:\n\n| Warranty liability | Year 1 | Year 2 |\n|---|---:|---:|\n| Beginning balance | $0 | $13,000 |\n| Accrual (3% of sales) | 18,000 | 27,000 |\n| Claims paid | (5,000) | (20,000) |\n| Ending balance | $13,000 | $20,000 |\n\nThe answer is $27,000. Splitting the estimate into \"this year\" and \"next year\" percentages only tells Bear when it expects to pay; it does not move any of the expense out of the year of sale. See [Warranties](/far/liabilities/commitments-and-warranties#warranties).",
+      "text": "An **assurance-type warranty** cost belongs to the year of the sale, however long the repairs take. The sale creates the obligation.\n\nSo Bear expenses 1% + 2% = 3% of each year's sales and records a liability. Repairs paid later reduce the liability, not expense.\n\nThe split between years only shows when Bear expects to pay. For Year 2, expense is 3% × $900,000 = $27,000.\n\nSee [Warranties](/far/liabilities/commitments-and-warranties#warranties).",
       "followups": [
         "Why don't claims paid in Year 2 change the expense?",
         "How would a service-type warranty be recognized instead?",
         "What if Year 1 claims exceed the liability left for them?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00414.mcq-steps.v1",
+      "id": "MCQ-FAR-00414.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the percentages.** The warranty costs 1% of sales in the year of sale and 2% the next year: 3% in total, all arising from the sale.\n2. **Apply the total rate to Year 2 sales.** 3% × $900,000 = $27,000.\n3. **Ignore claims paid for expense.** The $20,000 paid in Year 2 reduces the liability; it is not expense.\n4. **Ignore Year 1 sales for Year 2 expense.** Their 3%, $18,000, was expensed in Year 1.\n\nThe answer is $27,000.\n\nAs a check on the liability: Year 1 ends at $18,000 - $5,000 = $13,000, and Year 2 ends at $13,000 + $27,000 - $20,000 = $20,000.\n\nOn the exam, when a warranty rate is split by year, add the parts and apply the total to the current year's sales.",
+      "text": "1. **Add the rates.** 1% + 2% = 3%.\n2. **Apply to Year 2 sales.** 3% × $900,000 = **$27,000**.\n3. **Ignore claims paid.** The $20,000 reduces the liability.\n4. **Ignore Year 1 sales.** Their cost was expensed in Year 1.",
       "followups": [
         "What is the warranty liability at December 31, Year 2?",
         "What was warranty expense for Year 1?",
         "What if Year 2 sales were $1,000,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00414.mcq-explain-choices": 1,
-    "MCQ-FAR-00414.mcq-concept": 1,
-    "MCQ-FAR-00414.mcq-steps": 1
+    "MCQ-FAR-00414.mcq-concept": 2,
+    "MCQ-FAR-00414.mcq-steps": 2
   }
 }

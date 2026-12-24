@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00840.mcq-concept.v1",
+      "id": "MCQ-BAR-00840.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what counts as charges for services, the first of the three program revenue columns.\n\nThe idea: charges for services is broader than its name. It holds revenue from the people and governments a function deals with directly, whether they buy a service from it or are penalized under it.\n\nThe rule: charges for services include fees for specific services, licenses and permits, operating special assessments, fines and forfeitures, and payments from other governments for services. They belong to the function that generates them. Grants restricted to a function are program revenue too, but in their own columns. Taxes are always general revenues.\n\n| Inflow | Amount | Classification |\n|---|---:|---|\n| Ambulance fees | $700,000 | Charges for services |\n| Payments from Bear City for housing prisoners | 400,000 | Charges for services |\n| Traffic fines | 300,000 | Charges for services |\n| State grant restricted to jail operations | 500,000 | Operating grants and contributions |\n| Voter-approved property tax levy | 2,000,000 | General revenues |\n\nCharges for services of public safety total $700,000 + $400,000 + $300,000 = $1,400,000. Fines fit even though those who pay them get nothing in return, because they are charged to those directly affected by the program. See [Classifying Program Revenues](/bar/governmental-financial-statements/government-wide-financial-statements#classifying-program-revenues).",
+      "text": "**Charges for services** is revenue from those a function deals with directly, whether they buy a service or are penalized. It includes fees, licenses and permits, operating special assessments, fines and forfeitures, and payments from other governments for services. It belongs to the function that generates it.\n\nGrants restricted to a function are program revenue in their own columns. Taxes are always general revenue. So the fees, prisoner payments, and fines count. See [Classifying Program Revenues](/bar/governmental-financial-statements/government-wide-financial-statements#classifying-program-revenues).",
       "followups": [
         "How are multipurpose grants classified?",
         "What is public safety's total program revenue here?",
         "Are investment earnings ever program revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00840.mcq-steps.v1",
+      "id": "MCQ-BAR-00840.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Recall what counts as charges for services.** Fees, licenses and permits, operating special assessments, fines and forfeitures, and payments from other governments for services.\n2. **Classify each inflow.**\n   - Ambulance fees, $700,000: a fee. Charges for services.\n   - Bear City's payments for housing prisoners, $400,000: another government paying for a service. Charges for services.\n   - Traffic fines, $300,000: fines. Charges for services.\n   - State jail grant, $500,000: program revenue, but in operating grants and contributions.\n   - Property tax levy, $2,000,000: a tax, so a general revenue.\n3. **Add the charges for services.** $700,000 + $400,000 + $300,000 = $1,400,000.\n\nThe answer is $1,400,000.\n\nOn the exam, ask who paid and why. A customer, a violator, or a government buying a service is a charge; a grantor funding the program goes in a grants column; a taxpayer is general revenue.",
+      "text": "1. **Ambulance fees, $700,000:** a fee, so count it.\n2. **Prisoner housing, $400,000:** another government buying a service, so count it.\n3. **Traffic fines, $300,000:** count them.\n4. **State grant, $500,000:** an operating grant, not a charge.\n5. **Property tax, $2,000,000:** general revenue.\n6. **Add.** $700,000 + $400,000 + $300,000 = **$1,400,000**.",
       "followups": [
         "What if Bear City's payment were a grant instead?",
         "Where does the property tax levy appear?",
         "Which function reports fines from traffic citations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00840.mcq-explain-choices": 1,
-    "MCQ-BAR-00840.mcq-concept": 1,
-    "MCQ-BAR-00840.mcq-steps": 1
+    "MCQ-BAR-00840.mcq-concept": 2,
+    "MCQ-BAR-00840.mcq-steps": 2
   }
 }

@@ -3,16 +3,16 @@
   "hash": "bdb0f58dd7b8",
   "answers": [
     {
-      "id": "MCQ-REG-01130.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01130.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the investment land worth $7,000. A qualified appraisal is generally required for a noncash gift worth more than $5,000, unless the property is a publicly traded security.\n\n**Cash of $8,000.** Cash never needs an appraisal. Because the gift is $250 or more, Rosa needs a written acknowledgment from the church, and she has one. The appraisal rules apply only to gifts of property.\n\n**Publicly traded stock worth $12,000.** This is noncash and well over $5,000, but publicly traded securities are the stated exception. Their value is set by the market on the date of the gift, so an appraiser would add nothing. Rosa still reports the gift on Form 8283, because it is a noncash gift over $500.\n\n**Used household furniture worth $900.** A noncash gift over $500 is reported on Form 8283, so Rosa files the form for the furniture. But $900 is far below the $5,000 level at which an appraisal is required.\n\n**Investment land worth $7,000.** This is the answer. Land is noncash property, it is worth more than $5,000, and it has no market price to rely on, so Rosa generally needs a qualified appraisal to support the deduction.\n\n| Gift | Written acknowledgment | Form 8283 | Qualified appraisal |\n|---|---|---|---|\n| Cash, $8,000 | Yes | No | No |\n| Publicly traded stock, $12,000 | Yes | Yes | No |\n| Furniture, $900 | Yes | Yes | No |\n| Land, $7,000 | Yes | Yes | Yes |",
+      "text": "The answer is the investment land worth $7,000. A qualified appraisal is generally required for a noncash gift over $5,000, except publicly traded securities.\n\n**Cash of $8,000.** Cash never needs an appraisal. Gifts of $250 or more need a written acknowledgment, which she has.\n\n**Publicly traded stock worth $12,000.** Publicly traded securities are the exception, since the market sets their value. She still files Form 8283.\n\n**Used household furniture worth $900.** Over $500, it goes on Form 8283, but it is far below $5,000.\n\n**Investment land worth $7,000.** This is the answer. Land is noncash, over $5,000, and has no market price.",
       "followups": [
         "How much may Rosa deduct for the land?",
         "What AGI limit applies to a gift of land held long-term?",
         "What does the 0.5% floor do to Rosa's total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01130.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01130.mcq-explain-choices": 1,
+    "MCQ-REG-01130.mcq-explain-choices": 2,
     "MCQ-REG-01130.mcq-concept": 1
   }
 }

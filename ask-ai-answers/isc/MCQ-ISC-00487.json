@@ -3,33 +3,33 @@
   "hash": "716be255c812",
   "answers": [
     {
-      "id": "MCQ-ISC-00487.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00487.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a SIEM that correlates events across the three systems. Each step of the attack looked routine in its own log, so only a control that links events from different systems into one pattern could have spotted it while it was under way.\n\n**Reviewing each system's log every day instead of weekly.** Daily reviews would be faster, but they would still examine each log on its own, where each step looked routine: a VPN sign-in, a file download, an email forward. The pattern appears only when the logs are combined, and a day's delay is still too slow to catch an attack in progress.\n\n**Keeping each system's logs for seven years instead of one.** Longer retention helps an investigation that starts months later. It analyzes nothing, so it detects nothing while the attack is under way.\n\n**A SIEM that correlates events across the three systems.** This is the answer. A security information and event management system gathers the logs from the VPN, the file server, and the email system in one place, puts them in a common format, and applies rules that link events from different sources. Failed sign-ins from another country, then a successful one, then a large download, then forwarding to an outside address can raise one alert as they happen.\n\n**An intrusion prevention system at the network perimeter.** An IPS blocks traffic matching known attack patterns. The attacker signed in with a valid password over the VPN, so the traffic matched no attack signature. An IPS also does not link events across systems.\n\nThe attack in the stem is almost the chapter's own example of a stolen account: each event looks routine in its own system's log, and together they tell the story.",
+      "text": "The answer is a SIEM that correlates events across the three systems. Each step looked routine in its own log, so only linking the logs would reveal the attack.\n\n**Reviewing each system's log every day instead of weekly.** Each log is still examined on its own, where every step looks normal. A day's delay is also too slow to catch an attack in progress.\n\n**Keeping each system's logs for seven years instead of one.** Longer retention helps later investigations. It analyzes nothing, so it detects nothing.\n\n**A SIEM that correlates events across the three systems.** This is the answer. A security information and event management system links events from all three logs. The sign-ins, the large copy, and the forwarding can raise one alert as they happen.\n\n**An intrusion prevention system at the network perimeter.** An IPS blocks known attack patterns. The attacker used a valid password, so nothing matched, and an IPS does not link events across systems.",
       "followups": [
         "Why must the systems' clocks be synchronized for a SIEM?",
         "What would have prevented the stolen password from working?",
         "Is a SIEM a detective or preventive control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00487.mcq-concept.v1",
+      "id": "MCQ-ISC-00487.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests log analysis and what a SIEM adds to it.\n\nLogs record what happens on a system: sign-ins and failed sign-in attempts, changes to accounts and permissions, administrators' actions, and traffic allowed or blocked. Log analysis is a detective control only if someone, or something, reviews the logs and acts on what they show. A log no one reads detects nothing.\n\nEven a small organization produces far more log entries than people can read, and an attack often spreads across systems in steps that each look normal. A **security information and event management (SIEM)** system answers both problems. It:\n\n1. Gathers logs from firewalls, servers, applications, and endpoints in one place.\n2. Puts them in a common format.\n3. **Correlates** them, applying rules that link events from different sources into one pattern, and raises an alert when the pattern appears.\n\nKodiak's setup has the weakness a SIEM is built to fix. Its VPN, file server, and email system keep separate logs, reviewed separately once a week. The attack (failed VPN sign-ins from abroad, a successful sign-in, a large copy from the file server, forwarding to an outside address) looked routine in each log. Only correlation across the three systems would show the pattern, and only an automated system would show it while the attack was under way. That is why a SIEM that correlates events across the three systems would most likely have detected it. See [Log Analysis and SIEM](/isc/security/mitigation#log-analysis-and-siem).",
+      "text": "Logs record what happens on a system, such as sign-ins and account changes. A log no one reads detects nothing. People cannot read them all, and an attack often spreads across systems in steps that each look normal. A **security information and event management (SIEM)** system addresses both problems. It:\n\n1. Gathers logs from firewalls, servers, applications, and endpoints in one place.\n2. Puts them in a common format.\n3. **Correlates** them, applying rules that link events from different sources into one pattern, and raises an alert when the pattern appears.\n\nKodiak reviews three separate logs once a week. Only automated correlation would show the whole pattern while the attack was under way. See [Log Analysis and SIEM](/isc/security/mitigation#log-analysis-and-siem).",
       "followups": [
         "How long should Kodiak keep its logs?",
         "Who should be able to alter the central log store?",
         "Does a SIEM replace an intrusion detection system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00487.mcq-explain-choices": 1,
-    "MCQ-ISC-00487.mcq-concept": 1,
+    "MCQ-ISC-00487.mcq-explain-choices": 2,
+    "MCQ-ISC-00487.mcq-concept": 2,
     "MCQ-ISC-00487.mcq-remember": 1
   }
 }

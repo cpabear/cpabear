@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00454.mcq-steps.v1",
+      "id": "MCQ-BAR-00454.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the cost.** $400,000 price + $15,000 of legal fees to complete the transfer = $415,000.\n2. **Leave out the advertising.** The $60,000 promotes the trade name after it is acquired, so it is a Year 1 expense, not part of the asset.\n3. **Decide on amortization.** Renewal costs a negligible amount and Kodiak expects to use the name indefinitely, so the life is indefinite: no amortization.\n4. **Run the impairment test.** Fair value $470,000 against carrying amount $415,000. Fair value is higher, so there is no loss.\n5. **Do not write up.** The carrying amount stays at cost: $415,000.\n\nThe answer is $415,000.\n\nOn the exam, a fair value above the carrying amount in an impairment question is there only to rule out a loss; no intangible is written up to it.",
+      "text": "1. **Find the cost.** A purchased trade name is recorded at its price plus the costs to acquire it: $400,000 + $15,000 of legal fees = $415,000.\n2. **Leave out the advertising.** The $60,000 promotes the name after purchase, so it is a Year 1 expense.\n3. **Check for amortization.** Kodiak can renew cheaply and expects to use the name indefinitely, so there is no amortization.\n4. **Test for impairment.** The $470,000 fair value is above the $415,000 cost, so there is no loss. There is also no write-up.\n\nThe carrying amount is **$415,000**.",
       "followups": [
         "What if the trade name's fair value were $400,000?",
         "How would a 10-year life with no renewal change this?",
         "What makes this trade name indefinite-lived?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00454.mcq-explain-choices": 1,
     "MCQ-BAR-00454.mcq-concept": 1,
-    "MCQ-BAR-00454.mcq-steps": 1
+    "MCQ-BAR-00454.mcq-steps": 2
   }
 }

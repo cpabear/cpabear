@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01445.mcq-concept.v1",
+      "id": "MCQ-BAR-01445.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the cost of skipping a trade discount with the simple formula. Trade credit is free through the discount period; skipping the discount means paying more to keep the money longer, which works like a loan from the supplier.\n\nThe rule: simple annual cost = d ÷ (1 - d) × days in the year ÷ (N - D). The first part is the cost per period, since the buyer gives up the discount to keep the net amount. The second converts the period, the extra days of credit N - D, to a year. Some questions use a 360-day year; use whatever the question gives.\n\nUnder 1.5/10, net 40, Panda gives up $1.50 to keep $98.50 for 30 more days. The cost per period is 1.5 ÷ 98.5 = 1.5228%, and a 360-day year has 12 such periods, so the cost is 18.27% a year. The decision rule is to borrow to take the discount whenever the borrowing rate is below the cost of skipping it. Panda's line costs 6.67%, so it should borrow and pay on day 10, keeping 1.5% × $3,600,000 = $54,000 a year of discounts for much less in interest.\n\nSee [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
+      "text": "Skipping a trade discount is like borrowing from the supplier. The simple annual cost is:\n\nd ÷ (1 - d) × days in the year ÷ (N - D)\n\n- **d ÷ (1 - d)** is the cost per period: the discount given up, over the amount kept.\n- **N - D** is the extra days of credit, from the last discount day to the due day.\n\nUse the year length the question gives. If borrowing costs less, borrow and take the discount. Panda's 6.67% line is far cheaper than 18.27%. See [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
       "followups": [
         "Why does paying on day 4 waste money?",
         "What does 2/10, net 30 cost a year?",
         "How does the compounded formula differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01445.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01445.mcq-explain-choices": 1,
-    "MCQ-BAR-01445.mcq-concept": 1,
+    "MCQ-BAR-01445.mcq-concept": 2,
     "MCQ-BAR-01445.mcq-steps": 1
   }
 }

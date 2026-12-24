@@ -3,33 +3,33 @@
   "hash": "20e5fdc29109",
   "answers": [
     {
-      "id": "MCQ-BAR-00690.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00690.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Remeasure them into yen, then translate them into U.S. dollars.\" Kodiak Asia keeps its books in Singapore dollars, its functional currency is the yen, and Bear reports in U.S. dollars, so both methods apply, in that order.\n\n**Translate them into yen, then remeasure them into U.S. dollars.** This reverses the order. Getting from the bookkeeping currency to the functional currency is remeasurement, because the first step has to produce the yen statements Kodiak Asia would have had if it kept its books in yen. Getting from the functional currency to the reporting currency is translation.\n\n**Remeasure them into yen, then translate them into U.S. dollars.** This is the answer. Step 1 remeasures the Singapore-dollar books into yen under the temporal method, with the gain or loss in net income. Step 2 translates the yen statements into U.S. dollars under the current rate method, with the adjustment in OCI.\n\n**Remeasure them directly into U.S. dollars.** This would be right if the U.S. dollar were Kodiak Asia's functional currency. Its business is tied to the Japanese market, so the yen is, and statements in the functional currency are translated into dollars, not remeasured.\n\n**Translate them directly into U.S. dollars.** This would be right if the Singapore dollar were the functional currency. Books kept in a currency other than the functional currency must first be remeasured into it; translation starts only from there.",
+      "text": "The answer is \"Remeasure them into yen, then translate them into U.S. dollars.\" The books are in Singapore dollars, the functional currency is the yen, and Bear reports in U.S. dollars.\n\n**Translate them into yen, then remeasure them into U.S. dollars.** This reverses the methods. Books to functional currency is remeasurement, and functional to reporting is translation.\n\n**Remeasure them into yen, then translate them into U.S. dollars.** This is the answer.\n\n**Remeasure them directly into U.S. dollars.** This fits only if the U.S. dollar were the functional currency. The yen is.\n\n**Translate them directly into U.S. dollars.** This fits only if the Singapore dollar were the functional currency.",
       "followups": [
         "Where do the two steps' adjustments end up?",
         "Why must remeasurement always come first?",
         "How does the Cub Entertainment example work the two steps?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00690.mcq-concept.v1",
+      "id": "MCQ-BAR-00690.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two-step case: books kept in a currency that is neither the functional currency nor the reporting currency.\n\nThe idea: there are three currencies to keep apart.\n\n| Role | For Kodiak Asia |\n|---|---|\n| Books (local currency) | Singapore dollar |\n| Functional currency | Yen |\n| Reporting currency | U.S. dollar |\n\nEach move between them has its own method. Remeasurement turns books kept in the wrong currency into the statements the company would have kept in its functional currency, so it is the move from local to functional. Translation turns statements already in the functional currency into the reporting currency, so it is the move from functional to reporting.\n\nThe rule: always remeasure first, then translate.\n\n1. Remeasure the Singapore-dollar books into yen under the temporal method: monetary items at the current rate, nonmonetary items at historical rates, gain or loss in net income.\n2. Translate the yen statements into U.S. dollars under the current rate method: assets and liabilities at the current rate, income at the average rate, adjustment in OCI.\n\nSkipping a step treats one currency as something it is not. Remeasuring straight into dollars treats the dollar as functional; translating straight into dollars treats the Singapore dollar as functional. So Bear remeasures into yen, then translates into U.S. dollars. See [Two Steps: Local to Functional to Reporting Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#two-steps-local-to-functional-to-reporting-currency).",
+      "text": "There are three currencies here: the books (Singapore dollar), the functional currency (yen), and the reporting currency (U.S. dollar). Remeasure first, then translate.\n\n1. **Remeasure into yen.** Monetary items take the current rate and nonmonetary items historical rates. The gain or loss goes to net income.\n2. **Translate into U.S. dollars.** Assets and liabilities take the current rate and income the average rate. The adjustment goes to OCI.\n\nSee [Two Steps: Local to Functional to Reporting Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#two-steps-local-to-functional-to-reporting-currency).",
       "followups": [
         "Can both steps produce adjustments in the same year?",
         "How is equipment treated in each step?",
         "What if Kodiak Asia kept its books in yen?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00690.mcq-explain-choices": 1,
-    "MCQ-BAR-00690.mcq-concept": 1,
+    "MCQ-BAR-00690.mcq-explain-choices": 2,
+    "MCQ-BAR-00690.mcq-concept": 2,
     "MCQ-BAR-00690.mcq-remember": 1
   }
 }

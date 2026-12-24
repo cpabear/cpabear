@@ -3,33 +3,33 @@
   "hash": "c719d49e43b6",
   "answers": [
     {
-      "id": "MCQ-ISC-00369.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00369.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no notice, because the PHI was not unsecured. The Breach Notification Rule applies only to unsecured PHI, and encryption that meets HHS's guidance, with the key kept safe, makes the PHI secured.\n\n**No notice, because the PHI was not unsecured.** This is the answer. Unsecured PHI is PHI not rendered unusable, unreadable, or indecipherable to unauthorized people under HHS's guidance. Bear's laptop data was encrypted in a way that meets that guidance, the key was not on the laptop, and the key has not been compromised. Whoever has the laptop cannot read the PHI, so the theft triggers no notice to members, HHS, or the media.\n\n**Notice to the members within 60 days of discovery.** This would be the minimum if the PHI were unsecured: every breach of unsecured PHI requires notice to the affected individuals without unreasonable delay and within 60 days. But encrypted PHI whose key is safe is not unsecured, so the rule's notices do not apply.\n\n**Notice to the members and HHS within 60 days of discovery.** This describes what a breach of unsecured PHI affecting 2,000 people would require: 2,000 is 500 or more, so HHS would be notified at the same time as the members. Encryption removes that duty.\n\n**Notice to the members and HHS within 72 hours of discovery.** Seventy-two hours is the GDPR's deadline for notifying a supervisory authority. HIPAA has no 72-hour rule, and here no notice is due at all.\n\nThe 2,000 members are there to distract. The count would decide who gets notice if the PHI were unsecured, but encryption ends the analysis before the count matters.",
+      "text": "The answer is no notice, because the PHI was not unsecured. The HIPAA Breach Notification Rule applies only to unsecured protected health information (PHI).\n\n**No notice, because the PHI was not unsecured.** This is the answer. The encryption meets HHS's guidance, and the key was not exposed. Whoever has the laptop cannot read the PHI, so members, HHS, and the media get no notice.\n\n**Notice to the members within 60 days of discovery.** A breach of unsecured PHI requires notice to affected individuals without unreasonable delay and within 60 days. This PHI is secured.\n\n**Notice to the members and HHS within 60 days of discovery.** This fits unsecured PHI affecting 500 or more people, but encryption removes the duty.\n\n**Notice to the members and HHS within 72 hours of discovery.** Seventy-two hours is the GDPR's deadline for notifying a supervisory authority. HIPAA has no 72-hour rule.",
       "followups": [
         "What if the decryption key had been taped to the laptop?",
         "Would the GDPR also excuse notice to the individuals?",
         "What does PCI DSS require for stored card numbers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00369.mcq-concept.v1",
+      "id": "MCQ-ISC-00369.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the word \"unsecured\" in the HIPAA Breach Notification Rule, and how one good control can take a stolen device out of the notice rules.\n\nThe idea: notice exists so that people can protect themselves when their information may be in the wrong hands. If a thief cannot read the information, there is nothing to protect against. So HIPAA's notices apply only to **unsecured PHI**: PHI not rendered unusable, unreadable, or indecipherable to unauthorized people under HHS's guidance. Encryption that meets that guidance, with the key kept separate and uncompromised, secures the PHI.\n\n| Laptop data | Unsecured? | Notice required |\n|---|---|---|\n| Unencrypted, 2,000 members | Yes | Members within 60 days; HHS at the same time; media in any state with more than 500 affected residents |\n| Encrypted under HHS's guidance, key safe | No | None |\n\nThe chapter notes that the same control counts under more than one source. Encrypted health records with the key out of an attacker's reach are not unsecured PHI under HIPAA; Article 34 of the GDPR would not require notice to the individuals either; and PCI DSS's Requirement 3 likewise says stored card numbers must be rendered unreadable.\n\nBear's laptop held encrypted PHI meeting HHS's guidance, and the key was neither on the laptop nor compromised. So the PHI was secured, and Bear owes no breach notice. See [One Organization Under All Three](/isc/regulations-standards-and-frameworks/#one-organization-under-all-three).",
+      "text": "Notice lets people protect themselves when their information may be in the wrong hands. If a thief cannot read it, there is nothing to protect against.\n\nSo HIPAA's notices apply only to **unsecured PHI**: protected health information not made unusable, unreadable, or indecipherable to unauthorized people under HHS's guidance. Encryption that meets the guidance, with the key kept separate and uncompromised, secures the data.\n\nBear's laptop data meets that test, so no notice is due. Had it been unencrypted, the 2,000 members would have had to be notified. See [One Organization Under All Three](/isc/regulations-standards-and-frameworks/#one-organization-under-all-three).",
       "followups": [
         "Would Grizzly Health have avoided notice with encrypted portal records?",
         "What makes PHI unsecured under HIPAA?",
         "Are encrypted backup tapes covered the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00369.mcq-explain-choices": 1,
-    "MCQ-ISC-00369.mcq-concept": 1,
+    "MCQ-ISC-00369.mcq-explain-choices": 2,
+    "MCQ-ISC-00369.mcq-concept": 2,
     "MCQ-ISC-00369.mcq-remember": 1
   }
 }

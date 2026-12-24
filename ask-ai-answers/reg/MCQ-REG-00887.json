@@ -3,33 +3,33 @@
   "hash": "8537d815065c",
   "answers": [
     {
-      "id": "MCQ-REG-00887.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00887.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Priya, who buys newly issued stock of a C corporation that makes robots. Hers is the only stock that passes every test: issued by a C corporation, acquired at original issuance, from a small company that runs a qualified business.\n\nThe stem settles two tests for everyone. Every company's gross assets have stayed at or below $40 million, under the $75 million limit for stock issued after July 4, 2025, and every investor plans to hold for more than five years. So each wrong choice fails on one other requirement.\n\n**Sarah, who buys shares from one of the founders.** The company is fine, but the purchase is not. Qualified small business stock must be acquired from the corporation itself, for money, property, or services. Shares bought from another shareholder fail the original issuance requirement.\n\n**Marcus, who buys newly issued stock of an accounting practice.** The stock is newly issued by a C corporation, but at least 80% of the corporation's assets must be used in a qualified business. Professional services, including accounting, do not qualify, so the company's stock cannot either.\n\n**Ava, who buys newly issued stock of an S corporation.** Only a C corporation's stock qualifies. Stock issued while a company is an S corporation never qualifies, even if the company later becomes a C corporation.\n\n**Priya, who buys newly issued stock of a robotics C corporation.** This is the answer. She buys from the corporation at original issuance, the corporation is a C corporation within the size limit, and making robots is a qualified business. Priya is a person, not a corporation, so she can use the exclusion when she sells.",
+      "text": "The answer is Priya, who buys newly issued stock of a C corporation that makes robots. It alone is C corporation stock, bought at original issuance, in a qualified business. All companies are under the $75 million asset limit.\n\n**Sarah, who buys shares from one of the founders.** The stock must come from the corporation itself, not another shareholder.\n\n**Marcus, who buys newly issued stock of an accounting practice.** At least 80% of assets must be used in a qualified business, and professional services do not qualify.\n\n**Ava, who buys newly issued stock of an S corporation.** Only C corporation stock qualifies, and S corporation stock never does, even after conversion.\n\n**Priya, who buys newly issued stock of a robotics C corporation.** This is the answer. Robotics qualifies, and she is not a corporation.",
       "followups": [
         "Which other businesses cannot be qualified businesses?",
         "What if the company's gross assets grew to $100 million later?",
         "Can stock bought through a venture fund qualify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00887.mcq-concept.v1",
+      "id": "MCQ-REG-00887.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which stock is qualified small business stock (QSBS) under §1202. The exclusion rewards investors who put new money directly into small operating C corporations, and each requirement points at that purpose.\n\nThe stock must meet all of these:\n\n- **A C corporation's stock.** Stock issued while the company is an S corporation never qualifies, even after the company becomes a C corporation.\n- **Original issuance.** The holder acquires it from the corporation itself, for money, property, or services, not from another shareholder.\n- **Small at issuance.** The corporation's gross assets are no more than $50 million when the stock is issued, or $75 million for stock issued after July 4, 2025.\n- **An active business.** At least 80% of the assets are used in a qualified business. Professional services (health, law, accounting, engineering, consulting), banking, investing, farming, and hotels and restaurants do not qualify.\n- **A noncorporate holder.** Corporations get no exclusion.\n\nThe stem clears the size test for every company, since none has had more than $40 million of gross assets, so the choices turn on the other tests. Sarah bought from a founder, so her shares were not originally issued to her. Marcus's company runs an accounting practice, an excluded service business. Ava's company is an S corporation. Priya bought new shares directly from a small robotics C corporation, so hers is the only stock that meets every test. See [Qualifying for the QSBS exclusion](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#qualifying-for-the-qsbs-exclusion).",
+      "text": "The §1202 exclusion rewards new money put into small operating C corporations. Qualified small business stock must meet all of these:\n\n- **C corporation stock,** never stock issued during S status.\n- **Original issuance** from the corporation, for money, property, or services.\n- **Small at issuance:** gross assets no more than $50 million, or $75 million for stock issued after July 4, 2025.\n- **Active business:** at least 80% of assets in a qualified business. Professional services, banking, investing, farming, hotels, and restaurants do not count.\n- **Noncorporate holder.**\n\nOnly Priya's stock passes every test.\n\nSee [Qualifying for the QSBS exclusion](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#qualifying-for-the-qsbs-exclusion).",
       "followups": [
         "Can stock received for services meet original issuance?",
         "How long must Priya hold her stock for a full exclusion?",
         "Why do venture investors accept a C corporation's double tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00887.mcq-explain-choices": 1,
-    "MCQ-REG-00887.mcq-concept": 1,
+    "MCQ-REG-00887.mcq-explain-choices": 2,
+    "MCQ-REG-00887.mcq-concept": 2,
     "MCQ-REG-00887.mcq-remember": 1
   }
 }

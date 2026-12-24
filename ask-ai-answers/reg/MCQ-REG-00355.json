@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00355.mcq-concept.v1",
+      "id": "MCQ-REG-00355.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests Section 197 amortization: which intangibles it covers, over what period, and when it begins.\n\nIn plain English, when a business buys another business's assets, intangibles such as goodwill, customer lists, trade names, and the seller's promise not to compete are written off evenly over 15 years, whatever their real or legal life.\n\nThe rule: a Section 197 intangible is amortized straight-line over 180 months, beginning with the month it is acquired. There is no half-year or mid-month convention; amortization runs month by month. A covenant not to compete entered into in connection with buying a business is a Section 197 intangible, so it is amortized over 15 years even if it lasts only four.\n\n| Intangible | Cost | Period | Starts |\n|---|---:|---|---|\n| Goodwill | $300,000 | 180 months | October 2026 |\n| Covenant not to compete, four-year term | 60,000 | 180 months | October 2026 |\n| Total | $360,000 | | |\n\nTogether they amortize at $360,000 ÷ 180 = $2,000 a month, and Polar held them for October, November, and December: 3 × $2,000 = $6,000. Both go on the schedule as amortization, reported on Form 4562-B, not as depreciation. See [Amortization Periods](/reg/property-transactions/how-to-review-a-depreciation-schedule#amortization-periods).",
+      "text": "When a business buys another's assets, intangibles such as goodwill, customer lists, trade names, and a covenant not to compete are Section 197 intangibles. They are amortized straight-line over 180 months, starting with the month acquired, with no half-year convention. A covenant connected to buying a business gets 15 years even if it lasts only four.\n\nSo the two total $360,000, or $2,000 a month. From October through December, that is $6,000, reported on Form 4562-B as amortization.\n\nSee [Amortization Periods](/reg/property-transactions/how-to-review-a-depreciation-schedule#amortization-periods).",
       "followups": [
         "How are start-up costs amortized compared with goodwill?",
         "Do Section 197 intangibles count in the 40% test?",
         "What is Polar's 2027 amortization for these intangibles?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00355.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00355.mcq-explain-choices": 1,
-    "MCQ-REG-00355.mcq-concept": 1,
+    "MCQ-REG-00355.mcq-concept": 2,
     "MCQ-REG-00355.mcq-steps": 1
   }
 }

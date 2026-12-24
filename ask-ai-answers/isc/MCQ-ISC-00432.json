@@ -3,33 +3,33 @@
   "hash": "c64e008b9deb",
   "answers": [
     {
-      "id": "MCQ-ISC-00432.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00432.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is worm. The malware copied itself from server to server through an unpatched flaw, with no one opening, clicking, or installing anything.\n\n**Rootkit.** A rootkit hides deep in the operating system to give an attacker persistent, hidden access, and it is installed after an initial compromise. Hiding is its job, not spreading. The stem describes 140 servers infected in two hours, not concealment.\n\n**Trojan horse.** A Trojan horse is malware disguised as legitimate software, and it spreads when a user installs what looks like a useful program. The stem rules that out: no employee installed a program.\n\n**Virus.** A virus attaches to a legitimate program or file and runs when that program or file runs, so it needs a user action, such as opening an infected attachment, to spread. No employee opened an attachment or clicked a link here.\n\n**Worm.** This is the answer. A worm is self-replicating malware that spreads across networks by itself, through network vulnerabilities. Reaching 140 servers overnight through an unpatched file-sharing service, with no human help, is exactly how a worm behaves.\n\nThe stem's list of things no one did is the key: each item rules out a type of malware that needs that action. The defenses follow from how the worm spread: patch the vulnerable service promptly, and segment the network so servers can reach only the systems they need.",
+      "text": "The answer is worm. The malware copied itself from server to server through an unpatched flaw, with no one opening, clicking, or installing anything.\n\n**Rootkit.** A rootkit hides deep in the operating system to keep an attacker's access. Its job is concealment, not spreading.\n\n**Trojan horse.** A Trojan is disguised as legitimate software and spreads when a user installs it. No employee installed anything.\n\n**Virus.** A virus attaches to a program or file and needs a user to run it. No employee opened or clicked anything.\n\n**Worm.** This is the answer. A worm replicates itself across networks through vulnerabilities, which explains 140 servers overnight.",
       "followups": [
         "How does segmentation slow a worm's spread?",
         "Which malware type records keystrokes?",
         "How does ransomware usually spread?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00432.mcq-concept.v1",
+      "id": "MCQ-ISC-00432.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the types of malware differ, and the most useful difference is how each one spreads.\n\nMalware is software designed to damage, disrupt, or gain unauthorized access to systems. The chapter's table sorts the types by what they do and how they get around. Three are easily confused, and asking who has to act tells them apart:\n\n| Type | How it spreads | Does a person have to act? |\n|---|---|---|\n| Virus | Attaches to a legitimate program or file and runs when it runs | Yes, someone opens or runs the file |\n| Trojan horse | Disguised as legitimate software | Yes, someone installs it |\n| Worm | Replicates itself across networks through vulnerabilities | No |\n\nThe others do different jobs once inside. A rootkit hides in the operating system to keep the attacker's access, spyware and keyloggers collect information, and ransomware encrypts data for payment.\n\nAt Polar, the malware reached 140 file servers in two hours, and the stem says no employee opened an attachment, clicked a link, or installed a program. It moved by exploiting an unpatched flaw in a file-sharing service. Spreading on its own, through a network vulnerability, is what makes it a worm, and it is why a worm can do so much damage so fast. The defenses are prompt patching of the vulnerable service and segmentation that limits which servers can reach each other. See [Malware](/isc/security/threats-and-attacks#malware).",
+      "text": "The types of malware differ most in how they spread:\n\n| Type | How it spreads | Does a person have to act? |\n|---|---|---|\n| Virus | Attaches to a legitimate program or file and runs when it runs | Yes, someone opens or runs the file |\n| Trojan horse | Disguised as legitimate software | Yes, someone installs it |\n| Worm | Replicates itself across networks through vulnerabilities | No |\n\nOther types do different jobs: a rootkit hides to keep access, spyware and keyloggers collect information, and ransomware encrypts data for payment.\n\nPolar's malware spread on its own through an unpatched flaw, so it is a worm. The defenses are prompt patching and network segmentation to limit which servers can reach each other.\n\nSee [Malware](/isc/security/threats-and-attacks#malware).",
       "followups": [
         "How is a rootkit usually installed?",
         "What makes spyware different from a keylogger?",
         "Why does patching matter so much against worms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00432.mcq-explain-choices": 1,
-    "MCQ-ISC-00432.mcq-concept": 1,
+    "MCQ-ISC-00432.mcq-explain-choices": 2,
+    "MCQ-ISC-00432.mcq-concept": 2,
     "MCQ-ISC-00432.mcq-remember": 1
   }
 }

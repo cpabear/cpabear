@@ -3,28 +3,28 @@
   "hash": "b16565dfd3d6",
   "answers": [
     {
-      "id": "MCQ-FAR-01321.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01321.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $27,000. Fair value adjustments live only in the consolidation worksheet, and each is expensed the way its asset is used up: inventory when sold, buildings and finite-lived intangibles over their lives, and land and a public business entity's goodwill never.\n\n**$27,000.** Year 2 carries one year of depreciation on the building step-up, $240,000 ÷ 20 = $12,000, and one year of amortization on the customer list, $90,000 ÷ 6 = $15,000. Together, $27,000.\n\n**$31,000.** This adds $4,000 a year of depreciation on the $80,000 land step-up, as if land had a 20-year life. Land is not depreciated, so its step-up stays at $80,000 as long as the group holds the land.\n\n**$54,000.** This is two years of depreciation and amortization, $27,000 × 2. The Year 2 worksheet does reduce the step-ups by both years' amounts, because the adjustments exist only in the worksheet and must be recorded again each year. But Year 1's $27,000 was Year 1's expense; only one year belongs in the Year 2 income statement.\n\n**$77,000.** This expenses the $50,000 inventory step-up again. All of the inventory was sold in Year 1, so its step-up became Year 1 cost of goods sold and has no effect on Year 2. In fact, $77,000 is the Year 1 total.\n\n| Adjustment | Year 1 expense | Year 2 expense |\n|---|---:|---:|\n| Inventory | $50,000 | $0 |\n| Land | 0 | 0 |\n| Building | 12,000 | 12,000 |\n| Customer list | 15,000 | 15,000 |\n| Goodwill | 0 | 0 |\n| Total | $77,000 | $27,000 |",
+      "text": "The answer is $27,000. Year 2 has only the building depreciation and the customer list amortization.\n\n**$27,000.** This is the answer: $240,000 ÷ 20 = $12,000 of depreciation, plus $90,000 ÷ 6 = $15,000 of amortization.\n\n**$31,000.** This also depreciates the $80,000 land step-up, $4,000 a year. Land is not depreciated.\n\n**$54,000.** This counts both years' expense. Only Year 2's belongs in the Year 2 income statement.\n\n**$77,000.** This expenses the $50,000 inventory step-up again. All that inventory was sold in Year 1, so $77,000 is the Year 1 total.",
       "followups": [
         "What were the step-up balances at December 31, Year 2?",
         "What if Panda were a private company amortizing goodwill?",
         "How would pushdown accounting change Sloth's own books?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01321.mcq-concept.v1",
+      "id": "MCQ-FAR-01321.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how acquisition-date fair value adjustments affect consolidated income in later years.\n\nThe idea: a stepped-up asset cost the group more than it cost Sloth, so as the asset is used up, the group has more expense than Sloth's own books show. Sloth keeps its old carrying amounts unless it elects pushdown accounting, so the extra expense exists only in the consolidation worksheet, which records the step-ups again each year and then records what they have cost.\n\nThe rule: each adjustment is expensed the way its asset is used. An inventory step-up becomes cost of goods sold when the goods are sold, usually in the first year. A building or equipment step-up is depreciated over the remaining useful life, and a finite-lived intangible such as a customer list is amortized over its useful life. Land is never depreciated, and neither indefinite-lived intangibles nor a public business entity's goodwill is amortized.\n\nApplied here, Year 2 has no inventory effect, since all the goods were sold in Year 1. The building step-up adds $240,000 ÷ 20 = $12,000 of depreciation, and the customer list adds $90,000 ÷ 6 = $15,000 of amortization, for $27,000. The land step-up and goodwill add nothing. By December 31, Year 2, the building step-up is down to $216,000 and the customer list to $60,000.\n\nThe chapter's example in [Fair Value Adjustments in Later Years](/far/special-topics-and-transactions/business-combinations#fair-value-adjustments-in-later-years) follows the same pattern.",
+      "text": "A stepped-up asset cost the group more than it cost Sloth, so the group has more expense as the asset is used up. Without pushdown accounting, that expense exists only in the consolidation worksheet.\n\nEach adjustment follows its asset:\n\n- Inventory goes to cost of goods sold when sold.\n- Buildings, equipment, and finite-lived intangibles are depreciated or amortized over their lives.\n- Land, indefinite-lived intangibles, and a public business entity's goodwill are not.\n\nSo in Year 2, only the building and customer list create expense.\n\nSee [Fair Value Adjustments in Later Years](/far/special-topics-and-transactions/business-combinations#fair-value-adjustments-in-later-years).",
       "followups": [
         "What was the total Year 1 expense from these adjustments?",
         "How is goodwill tested if it is not amortized?",
         "What if only half the inventory sold in Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01321.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01321.mcq-explain-choices": 1,
-    "MCQ-FAR-01321.mcq-concept": 1,
+    "MCQ-FAR-01321.mcq-explain-choices": 2,
+    "MCQ-FAR-01321.mcq-concept": 2,
     "MCQ-FAR-01321.mcq-steps": 1
   }
 }

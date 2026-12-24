@@ -3,33 +3,33 @@
   "hash": "f7b0b8b56942",
   "answers": [
     {
-      "id": "MCQ-BAR-00028.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00028.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is format. The chapter describes data by three attributes: structure (how it is organized), format (data types and encoding, including how dates are written), and source (where it comes from). Writing day and month in different orders is a difference in encoding, so it is a format problem.\n\n**Format.** This is the answer. One system reads 03/04 as month first, March 4; the other reads it as day first, April 3. Both files hold dates, but they encode them differently. The analyst must convert both to one format, such as YYYY-MM-DD, before combining them, or sales will land in the wrong months and any trend built on them will be wrong.\n\n**Source.** The two files do come from two sources, the subsidiaries' systems, so this choice is tempting. But where data comes from is not the problem; two sources can produce data that combines cleanly. The problem is how each system writes its dates.\n\n**Structure.** Structure is how the data is organized: tables, hierarchies, time series. Both files could have exactly the same columns and layout and still disagree on what 03/04 means.\n\n**Timeliness.** Timeliness asks whether data is current enough for the analysis. It is a quality the data should have, not one of the three attributes that describe it, and nothing in the stem says either file is out of date. The word \"date\" in the stem pulls toward it, but the issue is how the dates are encoded, not how old the data is.",
+      "text": "The answer is format. Format covers data types and encoding, including how dates are written.\n\n**Format.** This is the answer. The two systems write day and month in different orders. Convert both to one form, such as YYYY-MM-DD, before combining.\n\n**Source.** The files do come from two systems, but that is not the problem. Data from two sources can combine cleanly.\n\n**Structure.** Structure is how data is organized, such as tables or time series. Identical layouts could still disagree on 03/04.\n\n**Timeliness.** Timeliness asks whether data is current enough. Nothing says either file is out of date.",
       "followups": [
         "What would a structure difference between the files look like?",
         "Would a range check catch these misread dates?",
         "Why is YYYY-MM-DD a safer date format?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00028.mcq-concept.v2",
+      "id": "MCQ-BAR-00028.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the three attributes the chapter uses to describe data before any analysis starts.\n\nThe idea: before combining or analyzing data, an analyst needs to know what shape it is in, how it is written, and where it came from. Each is a separate question, and a mismatch in any one can spoil the result.\n\n| Attribute | Question it answers | Chapter's example |\n|---|---|---|\n| Structure | How is the data organized? | Tables, hierarchies, time series; monthly revenue by product line |\n| Format | How is each value typed and encoded? | Numeric, text, date; currency in USD, dates in YYYY-MM-DD |\n| Source | Where does the data come from? | ERP system, general ledger, external feeds |\n\nGrizzly's two files may share a structure (say, one row per sale with a date and an amount), and they plainly come from different sources. What differs is how the date field is encoded: month first in one system, day first in the other. That is format.\n\nThe danger is that 03/04 is a valid date either way, so the misread dates look normal. Sales from March would be filed under April and the reverse, and a monthly trend from the combined file would be wrong. Converting both files to one format, such as YYYY-MM-DD, before combining them fixes it. That is why the answer is format. See [Data Attributes and Sources](/bar/business-analysis-historical/financial-statement-analysis#data-attributes-and-sources).",
+      "text": "Before using data, an analyst checks three attributes:\n\n| Attribute | Question it answers |\n|---|---|\n| Structure | How is it organized (tables, hierarchies, time series)? |\n| Format | How is each value typed and encoded? |\n| Source | Where does it come from? |\n\nHere the date field is encoded differently, so the problem is format. It is easy to miss, because 03/04 is a valid date either way. March sales could land in April and distort any trend.\n\nSee [Data Attributes and Sources](/bar/business-analysis-historical/financial-statement-analysis#data-attributes-and-sources).",
       "followups": [
         "How does the analyst test the combined file for completeness?",
         "What is the difference between completeness and accuracy?",
         "Which analytic outputs would rely on these sales dates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00028.mcq-explain-choices": 2,
-    "MCQ-BAR-00028.mcq-concept": 2,
+    "MCQ-BAR-00028.mcq-explain-choices": 3,
+    "MCQ-BAR-00028.mcq-concept": 3,
     "MCQ-BAR-00028.mcq-remember": 2
   }
 }

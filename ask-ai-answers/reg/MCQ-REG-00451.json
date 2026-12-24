@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00451.mcq-concept.v1",
+      "id": "MCQ-REG-00451.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the HSA contribution limit and how employer contributions fit into it.\n\nA taxpayer covered by a high-deductible health plan, and by no other health coverage that is not an HDHP, may contribute to a health savings account and deduct the contribution as an adjustment. Three rules set the deduction:\n\n- **The annual limit depends on coverage.** For 2026, $4,400 for self-only coverage and $8,750 for family coverage.\n- **Age 55 or older adds a catch-up.** $1,000, an amount fixed by statute.\n- **Employer contributions share the limit.** They are excluded from the employee's income rather than deducted, so they are not deducted a second time, but they use up part of the same limit.\n\nApplied to Jamie:\n\n| Item | Amount |\n|---|---:|\n| Family limit | $8,750 |\n| Catch-up (age 56) | 1,000 |\n| Total limit | $9,750 |\n| Less: employer contribution | (1,500) |\n| Room for Jamie's deduction | $8,250 |\n\nJamie contributed $9,000, more than the $8,250 of room, so he deducts $8,250, and the other $750 is an excess contribution. Between his own deduction and his employer's exclusion, $9,750 of contributions escape tax, exactly the limit. See [Health Savings Accounts (HSAs)](/reg/taxation-of-individuals/adjustments-and-deductions#health-savings-accounts-hsas).",
+      "text": "Someone with a high-deductible health plan, and no other disqualifying coverage, may contribute to an HSA and deduct it as an adjustment.\n\n- The 2026 limit is $4,400 self-only and $8,750 family.\n- Age 55 or older adds a $1,000 catch-up.\n- Employer contributions are excluded from income, not deducted, and use up part of the same limit.\n\nJamie's limit is $8,750 + $1,000 = $9,750. Less his employer's $1,500, he may deduct $8,250. His other $750 is an excess contribution. See [Health Savings Accounts (HSAs)](/reg/taxation-of-individuals/adjustments-and-deductions#health-savings-accounts-hsas).",
       "followups": [
         "Which health plans now count as HDHPs?",
         "How are HSA withdrawals for medical bills taxed?",
         "What if Jamie had coverage for only part of the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00451.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00451.mcq-explain-choices": 1,
-    "MCQ-REG-00451.mcq-concept": 1,
+    "MCQ-REG-00451.mcq-concept": 2,
     "MCQ-REG-00451.mcq-steps": 1
   }
 }

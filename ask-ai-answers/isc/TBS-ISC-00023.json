@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00023",
+  "hash": "f4b17bc94df5",
+  "answers": [
+    {
+      "id": "TBS-ISC-00023.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An attack moves through stages, and each event is named by what the attacker is trying to achieve at that point.\n\n- **Reconnaissance.** Gathering information, such as which services are exposed.\n- **Gaining access.** Getting into a system, for example with stolen credentials.\n- **Escalation of privileges.** Getting higher rights than the account had.\n- **Maintaining access.** Setting up ways to get back in.\n- **Network exploitation.** Moving through systems to reach and take data.\n- **Covering tracks.** Removing evidence.\n\nIn Ashdown's timeline, check first whether the attacker did the event at all. Then match a control to the specific weakness used. See [Stages of a Cyber-Attack](/isc/security/threats-and-attacks#stages-of-a-cyber-attack).",
+      "followups": [
+        "What is MFA fatigue?",
+        "Why should logs be sent off the server?",
+        "How does reconnaissance differ from gaining access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00023.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Probing (first table, B2).** E1 tests every public address on several ports to see what is exposed: Reconnaissance.\n2. **Scan (B3).** E2 was Ashdown's own scheduled scan, so it is Not part of the attack.\n3. **Push requests (B4).** The attacker used a reused password and repeated prompts until one was approved: Gaining access.\n4. **Exploit (B5).** E4 raised an ordinary account to SYSTEM and Domain Admins: Escalation of privileges.\n5. **New account (B6).** The account and restart tasks keep the attacker in: Maintaining access.\n6. **Movement and upload (B7).** Reaching other servers and taking data is Network exploitation.\n7. **Cleared log (B8).** Clearing the log and stopping logging removes evidence, which is Covering tracks.\n8. **Push control (second table, B2).** Number matching in the multi-factor authentication app stops a tap from approving a sign-in the user did not start. Lockout fails here, because the password was correct.\n9. **Print flaw (B3).** The patch existed since January 20, so choose Applying the vendor's patch for the print service flaw.\n10. **Upload (B4).** Choose Blocking uploads to file-sharing sites that are not on an approved list, which keeps the archive inside. Log forwarding only preserves evidence.",
+      "followups": [
+        "Why would account lockout not have helped?",
+        "Why did the SIEM still have the cleared entries?",
+        "Why doesn't blocking port 3389 stop the lateral movement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00023.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**SIEM Event Timeline.** This is the list of events both tables ask about. Read the Source and Event columns together. Note who ran each action, from which address, with which account, and what it was aiming to do.\n\n**Notes from Incident Response Lead.** Use these to check which events Ashdown itself planned, and to find each weakness for the second table. Look at how the password and push approval happened, the patch dates, what was in the archive, and how logs were forwarded. The note about the outside address helps you link events to one actor.",
+      "followups": [
+        "What does a credentialed vulnerability scan do?",
+        "What is escalation of privileges?",
+        "How does number matching improve multi-factor authentication?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00023.tbs-concept": 1,
+    "TBS-ISC-00023.tbs-steps": 1,
+    "TBS-ISC-00023.tbs-exhibits": 1
+  }
+}

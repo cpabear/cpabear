@@ -3,33 +3,33 @@
   "hash": "ab60dec1ad5f",
   "answers": [
     {
-      "id": "MCQ-BAR-00053.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00053.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is off track: about 30% a year against a 15% target. First-quarter turnover is 12 ÷ 160 = 7.5%, and four quarters at that pace is about 30%.\n\n**On track: 7.5% for the quarter is under the 15% target.** The 7.5% is computed correctly, but it covers one quarter, and the target is annual. At 7.5% a quarter, turnover for the year would be about 4 × 7.5% = 30%, twice the target.\n\n**Off track: about 28% a year against a 15% target.** This divides by ending headcount: 12 ÷ 170 = 7.1% for the quarter, or about 28% a year. Turnover is measured against average headcount, (150 + 170) ÷ 2 = 160.\n\n**Off track: about 30% a year against a 15% target.** This is the answer. Average headcount is (150 + 170) ÷ 2 = 160, quarterly turnover is 12 ÷ 160 = 7.5%, and the annual pace is 4 × 7.5% = 30%.\n\n**Off track: about 32% a year against a 15% target.** This divides by starting headcount: 12 ÷ 150 = 8.0% for the quarter, or 32% a year. Like the 28% figure, it uses one end of the quarter instead of the average.\n\nThree of the four choices reach the right verdict, off track. The question is testing whether the rate behind the verdict is computed on the right base and the right time period.",
+      "text": "The answer is off track: about 30% a year against a 15% target. Average headcount is (150 + 170) ÷ 2 = 160. Quarterly turnover is 12 ÷ 160 = 7.5%.\n\n**On track: 7.5% for the quarter is under the 15% target.** The target is for a year. Comparing one quarter with it understates the problem.\n\n**Off track: about 28% a year against a 15% target.** This divides the 12 by ending headcount of 170. Turnover uses the average.\n\n**Off track: about 30% a year against a 15% target.** This is the answer. Four quarters at 7.5% is about 30%, twice the target.\n\n**Off track: about 32% a year against a 15% target.** This divides the 12 by starting headcount of 150. The average, 160, is the right base.",
       "followups": [
         "Why does high turnover matter for a balanced scorecard?",
         "Is multiplying by four the right way to annualize?",
         "How does Panda's rate compare with Grizzly's example?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00053.mcq-concept.v1",
+      "id": "MCQ-BAR-00053.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines the employee turnover formula with how a balanced scorecard is read.\n\nThe turnover rate is separations divided by average headcount. Averaging the opening and closing counts reflects the pool of employees the leavers came from during the period. For Panda's plant, average headcount is (150 + 170) ÷ 2 = 160, so first-quarter turnover is 12 ÷ 160 = 7.5%.\n\nA rate and its target have to cover the same period before they can be compared. The target, 15% a year, is annual, and the 7.5% covers one quarter. At the same pace, the year comes to about 4 × 7.5% = 30%, double the target. The chapter's Grizzly example makes the same move: 9% turnover in one quarter is roughly 36% for a full year.\n\n| Step | Panda's plant |\n|---|---:|\n| Average headcount | 160 |\n| Turnover for the quarter | 7.5% |\n| Annual pace | About 30% |\n| Annual target | 15% |\n\nEmployee turnover sits in the learning and growth perspective, at the start of the scorecard's cause-and-effect chain. High turnover means a less experienced workforce, which tends to raise defects and hurt customer results before it ever shows up in the financial perspective. That is why the best assessment is off track, at about 30% a year against a 15% target. See [Worked Example: Grizzly Industries](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#worked-example-grizzly-industries).",
+      "text": "**Turnover rate = Separations ÷ Average headcount**\n\nA rate and its target must cover the same period. The target is annual, so annualize the quarter's rate: roughly multiply by four, assuming the same pace.\n\nTurnover sits in the scorecard's learning and growth perspective. High turnover means less experienced workers, which tends to hurt quality and customers before it shows in financial results.\n\nSee [Worked Example: Grizzly Industries](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#worked-example-grizzly-industries).",
       "followups": [
         "What other measures belong in learning and growth?",
         "How would high turnover show up in the customer perspective?",
         "Why average the opening and closing headcounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00053.mcq-explain-choices": 1,
-    "MCQ-BAR-00053.mcq-concept": 1,
+    "MCQ-BAR-00053.mcq-explain-choices": 2,
+    "MCQ-BAR-00053.mcq-concept": 2,
     "MCQ-BAR-00053.mcq-remember": 1
   }
 }

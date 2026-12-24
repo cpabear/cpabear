@@ -3,28 +3,28 @@
   "hash": "de28bdbfa1b8",
   "answers": [
     {
-      "id": "MCQ-FAR-01128.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01128.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $180,000. Land being developed qualifies for interest capitalization, but the interest on the land expenditures becomes part of the building the development produces, not of the land.\n\n**$0; $108,000.** This computes interest only on the $1,200,000 of plant expenditures: $1,200,000 × 9%. Land qualifies while activities to develop it are in progress, so the $800,000 spent on the land belongs in WAAE.\n\n**$0; $180,000.** This is the answer. Avoidable interest is $2,000,000 × 9% = $180,000, below the $225,000 actually incurred, and all of it goes to the plant.\n\n**$0; $225,000.** This capitalizes all the interest on the $2,500,000 loan. Only avoidable interest, the rate times WAAE, is capitalized. The other $45,000 is interest expense.\n\n**$72,000; $108,000.** This splits the interest between the two assets: $800,000 × 9% to the land and $1,200,000 × 9% to the plant. The total is right, but when land is prepared for a building, the interest on the land expenditures is part of the cost of the building.\n\nTwo other facts do not change the answer. WAAE of $2,000,000 is below the $2,500,000 loan, so the 9% specific rate applies to all of it. And Kodiak's move-in date of February 1, Year 3, is irrelevant, because capitalization ends when the plant is substantially complete and ready for use, on December 31, Year 2.",
+      "text": "The answer is $0; $180,000. Land being developed qualifies for interest capitalization, but that interest goes to the building.\n\n**$0; $108,000.** This leaves the land out and takes only $1,200,000 × 9%. Land under development belongs in weighted-average accumulated expenditures (WAAE).\n\n**$0; $180,000.** This is the answer: $2,000,000 × 9% = $180,000, below the $225,000 actually incurred. All of it goes to the plant.\n\n**$0; $225,000.** This capitalizes all interest on the $2,500,000 loan. Only the rate times WAAE is capitalized; the other $45,000 is expense.\n\n**$72,000; $108,000.** This gives the land its share, $800,000 × 9%. Interest on land prepared for a building is part of the building.",
       "followups": [
         "What if Kodiak held the land for investment instead?",
         "Why does the interest go to the plant, not the land?",
         "What if the plant were ready in October instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01128.mcq-concept.v1",
+      "id": "MCQ-FAR-01128.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests where interest on land goes during development. Land sitting idle is not a qualifying asset, because nothing is being done to get it ready. Once a company starts developing land for a particular use, the money tied up in the land is part of the project, so interest on it can be capitalized. Because land is never depreciated, the interest is attached to the asset that will be: the structure being built.\n\nThe rule: land qualifies only while it is being developed. When land is being prepared for a building, the interest on the land expenditures becomes part of the cost of the building, not of the land. Capitalization runs from the time expenditures, development activities, and interest cost are all present until the asset is substantially complete and ready for use.\n\nFor Kodiak, all three conditions were met on January 1, Year 2, and the plant was ready on December 31. WAAE includes both the land ($800,000) and the plant ($1,200,000), so avoidable interest is $2,000,000 × 9% = $180,000. That is below the $225,000 Kodiak incurred, so $180,000 is capitalized, all of it as part of the plant, and $45,000 is expensed. The land stays at its $800,000 cost.\n\nSee [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
+      "text": "Idle land does not qualify for interest capitalization. Land does while it is **being developed**. If it is developed for a building, the interest on the land spending is added to the **building**, not the land.\n\nCapitalization runs while spending, development work, and interest are all present, until the asset is substantially complete. So it ends December 31, Year 2, not at move-in. Here $2,000,000 × 9% = $180,000 goes to the plant. See [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
       "followups": [
         "Does the later move-in date extend capitalization?",
         "Would interest on land held for speculation be capitalized?",
         "How would a deliberate halt in construction affect this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01128.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01128.mcq-explain-choices": 1,
-    "MCQ-FAR-01128.mcq-concept": 1,
+    "MCQ-FAR-01128.mcq-explain-choices": 2,
+    "MCQ-FAR-01128.mcq-concept": 2,
     "MCQ-FAR-01128.mcq-steps": 1
   }
 }

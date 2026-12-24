@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00866.mcq-concept.v1",
+      "id": "MCQ-AUD-00866.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the main exception to the issuer rule.\n\nNormally, the client's status decides the standards: issuers, companies with securities registered with the SEC, are audited under PCAOB standards, and nonissuers under the AICPA's SASs. Two situations blur that line, and this question is the first: a company that is not an issuer but is still audited under PCAOB standards.\n\nBrokers and dealers registered with the SEC are the main example. The Dodd-Frank Act gave the PCAOB oversight of their audits, and SEC rules require those audits to follow PCAOB standards, even when the broker-dealer's shares are privately held and it has no securities registered with the SEC.\n\n| Company | Issuer? | Standards |\n|---|---|---|\n| Has securities registered with the SEC (stock or bonds) | Yes | PCAOB |\n| Registered broker-dealer with no registered securities | No | PCAOB, because SEC rules require them |\n| Neither | No | AICPA (GAAS) |\n\nPolar is owned by its three founders and has no securities registered with the SEC, so it is a nonissuer. But it is a broker and dealer registered with the SEC, so its audit follows PCAOB standards anyway. The bank's requirement and Polar's net capital do not move it from one row to another. See [Reporting Under More Than One Set of Standards](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-under-more-than-one-set-of-standards).",
+      "text": "Usually the client's status decides the standards: issuers, with securities registered with the SEC, use PCAOB standards, and nonissuers use the AICPA's.\n\nBrokers and dealers registered with the SEC are the main exception. The Dodd-Frank Act gave the PCAOB oversight of their audits, and SEC rules require PCAOB standards, even if they have no registered securities.\n\nSo Polar is a nonissuer, yet its audit follows PCAOB standards. The bank's requirement and its net capital change nothing. See [Reporting Under More Than One Set of Standards](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-under-more-than-one-set-of-standards).",
       "followups": [
         "What if Polar were not a registered broker-dealer?",
         "What is the second situation that blurs the line?",
         "Can a nonissuer's report cite both GAAS and the ISAs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00866.mcq-explain-choices": 1,
-    "MCQ-AUD-00866.mcq-concept": 1,
+    "MCQ-AUD-00866.mcq-concept": 2,
     "MCQ-AUD-00866.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f3bc9f989e77",
   "answers": [
     {
-      "id": "MCQ-ISC-00327.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00327.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an inefficiency, because the log adds time but serves no control. The AP log repeats what the ERP already holds, no one else uses it, and dropping it loses nothing.\n\n**An inefficiency, because the log adds time but serves no control.** This is the answer. The clerk spends about 3 minutes an invoice on the log, no one else uses it, and the ERP's open-invoice report shows the same fields: vendor, invoice number, PO, amount, and due date. A step that adds cost or delay but no control is an inefficiency, and the response is to eliminate it. At 1,500 invoices a month, the case puts the cost at 75 clerk hours a month, or $36,000 a year.\n\n**A deviation, because the narrative does not mention the spreadsheet.** A deviation is a well-designed control that is not performed, or not as designed. The clerk still keys every invoice into the ERP as step 3 requires. The log is an extra step added on top, not a documented control that was skipped.\n\n**A control gap, because the spreadsheet keeps payables data outside the ERP.** The ownerless copy of payables data is a real risk, since it can disagree with the ERP, and that is one more reason to stop it. But no control is missing: the ERP remains the record of payables, and nothing in the process depends on the log.\n\n**A documentation update, because the clerk relies on the log to track invoices.** A documentation update fits a process that changed for an acceptable reason with the risk still covered. The clerk says the log \"is how we know what came in,\" but the ERP report already does that job. The log duplicates it, so the response is to stop the log, not to write it into the narrative.",
+      "text": "The answer is an inefficiency, because the log adds time but serves no control. It repeats what the ERP already holds, and no one else uses it.\n\n**An inefficiency, because the log adds time but serves no control.** This is the answer. The ERP's open-invoice report shows the same fields. At 3 minutes for each of 1,500 invoices, the log takes 75 hours a month, so eliminate it.\n\n**A deviation, because the narrative does not mention the spreadsheet.** A deviation is a control not performed as designed. The clerk still keys each invoice into the ERP; the log is just an extra step.\n\n**A control gap, because the spreadsheet keeps payables data outside the ERP.** The extra copy could disagree with the ERP, but no control is missing.\n\n**A documentation update, because the clerk relies on the log to track invoices.** The ERP report already tracks them, so stop the log rather than write it into the narrative.",
       "followups": [
         "How much clerk time does the log cost Polar a year?",
         "What should replace the log for tracking incoming invoices?",
         "Why is an ownerless copy of payables data risky?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00327.mcq-concept.v1",
+      "id": "MCQ-ISC-00327.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the inefficiency classification: a difference that adds cost but has nothing to do with control.\n\nThe idea in plain English: not every difference a walkthrough finds is a control problem. Habits and workarounds pile up, and some of them simply waste time. The chapter's two sorting questions separate these out. First, does the difference affect a control, a step that prevents or detects an error or fraud? If the answer is no, it cannot be a deviation or a control gap. It is either a legitimate change to document or an inefficiency to remove.\n\nThe rule: an inefficiency is a step that adds cost or delay but no control, and the response is to eliminate, combine, or automate it.\n\nApplied to Polar's AP log:\n\n| Question | Answer |\n|---|---|\n| Does the log prevent or detect any error or fraud? | No, no one reviews it or compares it with anything |\n| Does it hold anything the ERP does not? | No, the open-invoice report shows the same fields |\n| What does it cost? | About 3 minutes an invoice, 75 hours a month |\n\nThe log is a document created but never used, so it is an inefficiency, and the recommendation is to stop it and use the ERP report, then capture invoices directly so that no one keys them at all. The chapter's improvement order applies: eliminate before you automate, since automating a useless step only makes it faster. See [The Walkthrough Notes](/isc/data-management/reconciling-and-improving-processes#the-walkthrough-notes).",
+      "text": "Not every difference is a control problem. First ask whether it affects a control, a step that prevents or detects error or fraud. If not, it is neither a deviation nor a control gap: it is a legitimate change to document or an inefficiency to remove.\n\nAn **inefficiency** adds cost or delay but no control, so eliminate, combine, or automate it.\n\nPolar's AP log is reviewed by no one and holds nothing the ERP lacks, so stop it. Eliminate before automating, since automating a useless step only makes it faster.\n\nSee [The Walkthrough Notes](/isc/data-management/reconciling-and-improving-processes#the-walkthrough-notes).",
       "followups": [
         "What does \"eliminate before you automate\" mean in practice?",
         "How would invoice capture remove the keying entirely?",
         "What makes a step a control rather than an inefficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00327.mcq-explain-choices": 1,
-    "MCQ-ISC-00327.mcq-concept": 1,
+    "MCQ-ISC-00327.mcq-explain-choices": 2,
+    "MCQ-ISC-00327.mcq-concept": 2,
     "MCQ-ISC-00327.mcq-remember": 1
   }
 }

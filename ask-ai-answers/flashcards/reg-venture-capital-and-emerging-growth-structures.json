@@ -194,9 +194,9 @@
       "hash": "a2a1a5baa564",
       "answers": [
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-plain.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-plain.v2",
           "preset": "card-plain",
-          "text": "The exclusion is meant for people who put new money into small companies that do real work. Each test checks a part of that sentence.\n\nNew money: you bought the shares from the company, not from someone who was selling theirs. Small: the company's assets were under the limit when it issued the shares, though it may grow later. Real work: most of its assets are used in the right kind of business. People: the holder is not itself a corporation. And the company has to be a C corporation, the kind whose profits are taxed twice, which is part of the reason for the break.",
+          "text": "The exclusion rewards people who put new money into small operating companies. So you must buy the shares from the company itself, which must be a C corporation and small when it issues them. It may grow later. Most of its assets must be used in a qualified business. And the holder cannot be a corporation.",
           "followups": [
             "What is the gross assets limit?",
             "Which businesses do not qualify?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-plain": 1,
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-plain": 2,
         "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-example": 1,
         "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-matters": 1
       }

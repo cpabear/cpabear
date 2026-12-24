@@ -4,6 +4,7 @@ import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 import { useBaseUrlUtils } from "@docusaurus/useBaseUrl";
 import { Check, Copy, Download, X } from "lucide-react";
+import SectionCode from "@site/src/components/SectionCode";
 import styles from "./brand.module.css";
 
 // The brand guidelines (/brand), linked in the footer: how to write the
@@ -485,8 +486,8 @@ export default function Brand(): React.JSX.Element {
 
         <Section id="type" title="Typefaces">
           <p>
-            Two open-source typefaces, both free to use under the SIL Open Font
-            License.
+            Two open-source typefaces, and a third for the exam sections' codes,
+            all free to use under the SIL Open Font License.
           </p>
           <div className={styles.pair}>
             <div>
@@ -509,8 +510,14 @@ export default function Brand(): React.JSX.Element {
             </div>
           </div>
           <p>
+            The six sections' codes, such as <SectionCode>FAR</SectionCode> and{" "}
+            <SectionCode>AUD</SectionCode>, are always in{" "}
+            <Link href="https://fonts.google.com/specimen/Archivo">Archivo</Link> Expanded, at the
+            size and weight of the text around them. Nothing else is.
+          </p>
+          <p>
             Write labels in sentence case with normal letter spacing. Capitals
-            are for names that have them, such as FAR and CPA, not for emphasis.
+            are for names that have them, such as <SectionCode>FAR</SectionCode> and CPA, not for emphasis.
           </p>
         </Section>
 

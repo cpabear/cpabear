@@ -3,16 +3,16 @@
   "hash": "4d95fe937fac",
   "answers": [
     {
-      "id": "MCQ-AUD-00930.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00930.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a description of the nature of the omitted information. Under AU-C 705, the basis section always describes what is missing, and includes the missing information itself only when that is practicable. Here it is not.\n\n**The omitted disclosures, prepared by the auditor from Bear's records.** Including omitted information is required only when it is practicable and the auditor has sufficient appropriate evidence about it. It is not practicable when management has not prepared the disclosures or when they would be unduly voluminous in relation to the report. Bear's pension notes fail on both counts: management has not prepared them, and they would run to several pages. And the auditor does not prepare the disclosures for management.\n\n**A description of the nature of the omitted information.** This is the answer. The Basis for Qualified Opinion section explains that the statements omit the defined benefit pension plan disclosures GAAP requires, so readers know what is missing and why the opinion is qualified, without the auditor writing the notes itself.\n\n**A statement that the auditor could not obtain evidence about the plan.** That is how a scope limitation is described. Nothing kept the auditor from evidence; management simply left required disclosures out of the statements, which is a departure from GAAP.\n\n**Nothing, because the opinion paragraph refers to the omission.** The opinion only points to the basis section (\"except for the effects of the matter described in the Basis for Qualified Opinion section\"). The basis section must explain the reason for the modification, and for omitted information that means at least describing its nature.",
+      "text": "The answer is a description of the nature of the omitted information. Under AU-C 705, the basis section always describes what is missing. It includes the information itself only when practicable and backed by sufficient appropriate evidence.\n\n**The omitted disclosures, prepared by the auditor from Bear's records.** Including them is not practicable when management has not prepared them or they would be unduly voluminous. Bear's pension notes are both, and the auditor does not prepare them for management.\n\n**A description of the nature of the omitted information.** This is the answer. Readers learn that the pension plan disclosures are missing and why the opinion is qualified.\n\n**A statement that the auditor could not obtain evidence about the plan.** That describes a scope limitation. Here management left out required disclosures, a departure from GAAP.\n\n**Nothing, because the opinion paragraph refers to the omission.** The opinion only points to the basis section, which must explain the modification.",
       "followups": [
         "When would the auditor include the omitted disclosures?",
         "What does the qualified opinion sentence say here?",
         "Could omitted pension disclosures ever call for an adverse opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00930.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00930.mcq-explain-choices": 1,
+    "MCQ-AUD-00930.mcq-explain-choices": 2,
     "MCQ-AUD-00930.mcq-concept": 1,
     "MCQ-AUD-00930.mcq-remember": 1
   }

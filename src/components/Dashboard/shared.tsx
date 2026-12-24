@@ -71,15 +71,6 @@ export function Spinner({ size = 14 }: { size?: number }): React.JSX.Element {
   return <LoaderCircle size={size} className={styles.spin} aria-hidden />;
 }
 
-export function Loading({ children = "Loading..." }: { children?: ReactNode }): React.JSX.Element {
-  return (
-    <p className={styles.loading} role="status">
-      <Spinner />
-      {children}
-    </p>
-  );
-}
-
 export function Switch({
   checked,
   onChange,

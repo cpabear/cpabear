@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00049",
+  "hash": "2efbb27b49e2",
+  "answers": [
+    {
+      "id": "TBS-ISC-00049.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A system description is judged against the description criteria, not on how good it sounds. It must be accurate, must not overstate controls, and must not omit what users need.\n\n- **Commitments and boundaries.** State the principal commitments, and include every component used to deliver the service.\n- **Incidents and changes.** Disclose significant failures and, in a Type 2, significant changes with dates and before and after.\n- **Controls.** Describe only controls actually implemented, plus the complementary user entity controls.\n- **Carved-out vendors.** Disclose their services, assumed controls, and the monitoring of them.\n\nTest each passage in Larkmoor's draft against the engagement team's notes. See [The SOC 2® Description Criteria, One by One](/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one).",
+      "followups": [
+        "What makes a system incident reportable?",
+        "Why can't a description include marketing claims?",
+        "What is inside a system's boundaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00049.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "Each passage is checked against the Engagement Team Notes and the Description Criteria (Summary).\n\n1. **\", giving Larkmoor's customers\".** A \"most secure\" claim cannot be measured against any criterion, so delete the text.\n2. **\"Larkmoor's service commitments are\".** DC2 needs them stated. List the three that apply to every customer: encryption in transit and at rest, authorized access, and deletion within 30 days.\n3. **\"Larkmoor's document conversion service is\".** Every board book passes through it, so say it is part of the system.\n4. **\"Larkmoor's subscription billing system\".** It never holds board materials, so keep the original text.\n5. **\"No system incidents occurred\".** On August 14, a release's sharing-permission error let users at three customers open one board book of another customer for about six hours. Say so, and that Larkmoor disabled sharing, notified the affected customer, and added an automated permissions test.\n6. **\"An independent firm performs\".** The notes confirm that an independent firm tests the portal yearly and the security manager tracks findings, so keep the original text.\n7. **\"A data loss prevention tool\".** It was never installed, so delete the text.\n8. **\"No complementary user entity controls\".** Each customer's administrator manages users. Say Larkmoor's controls assume they grant access only to authorized individuals and remove users promptly.\n9. **\"Pinnacrest Cloud hosts\".** The passage already gives the hosting services, carve-out method, assumed controls, criteria, and yearly monitoring, so keep the original text.\n10. **\"There were no significant changes\".** The July 1 move to a new identity provider changed sign-in from a password alone to multifactor authentication. Describe it with the date and before and after.",
+      "followups": [
+        "Why leave the Canada storage promise out?",
+        "Should a description name affected customers?",
+        "Why keep the billing system outside the boundaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00049.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Team Notes.** Check each passage against the matching note: commitments, data flow and billing, incidents, penetration testing, data loss prevention, user access, Pinnacrest, and sign-in changes. Decide what applies to every customer, what was actually in place, and what happened during the year.\n\n**Description Criteria (Summary).** Match each passage's heading to its criterion, then see what that criterion requires. DC2, DC3, DC4, DC5, DC6, DC7, and DC9 are the ones to use.",
+      "followups": [
+        "What does DC9 require in a Type 2 description?",
+        "Who is responsible for preparing the description?",
+        "How does the service auditor check the description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00049.tbs-concept": 1,
+    "TBS-ISC-00049.tbs-steps": 1,
+    "TBS-ISC-00049.tbs-exhibits": 1
+  }
+}

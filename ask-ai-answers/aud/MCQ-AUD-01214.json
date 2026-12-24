@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01214.mcq-concept.v1",
+      "id": "MCQ-AUD-01214.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a pass-through entity counts its federal awards expended when it spends a grant partly through others. The classification of each outside organization decides what **that organization** counts. It does not change what the pass-through entity counts.\n\nThe rule from the chapter: the pass-through entity counts both kinds of payment as its own federal awards expended. Disbursing funds to a subrecipient is an expenditure of the award, just as paying a contractor is. Separately:\n\n- A **subrecipient** also counts what it spends from the subaward toward its own $1,000,000 threshold.\n- A **contractor** counts nothing, because what it earns is payment for goods or services.\n\n| Payment from the grant | Bear County counts | The recipient counts |\n|---|---|---|\n| County staff salaries, $450,000 | Yes | Not applicable |\n| Polar Inc., a contractor, $150,000 | Yes | Nothing |\n| Bruin, a subrecipient, $500,000 | Yes | The $500,000, as federal awards it expends |\n| Unspent balance, $400,000 | No | Not applicable |\n\nSo Bear County counts $450,000 + $150,000 + $500,000 = $1,100,000 for this grant, which on its own meets the $1,000,000 threshold. Its SEFA would also show the $500,000 as an amount passed through to subrecipients. See [Subrecipients and Contractors](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#subrecipients-and-contractors).",
+      "text": "The pass-through entity counts everything it spends from the award as its own federal awards expended, whether it pays contractors or subrecipients. The classification changes only what the **other organization** counts: a subrecipient counts its subaward toward its own $1,000,000 threshold, and a contractor counts nothing.\n\n| Payment from the grant | Bear County counts | The recipient counts |\n|---|---|---|\n| Staff salaries, $450,000 | Yes | Not applicable |\n| Polar Inc., a contractor, $150,000 | Yes | Nothing |\n| Bruin, a subrecipient, $500,000 | Yes | The $500,000 it expends |\n| Unspent balance, $400,000 | No | Not applicable |\n\nSo Bear County counts $1,100,000. Its schedule of expenditures of federal awards also shows the $500,000 passed through to subrecipients. See [Subrecipients and Contractors](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#subrecipients-and-contractors).",
       "followups": [
         "Does Bruin need a single audit with only $500,000?",
         "What made Polar a contractor rather than a subrecipient?",
         "Would the answer change if Bruin were a contractor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01214.mcq-steps.v1",
+      "id": "MCQ-AUD-01214.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List what came out of the grant this year.** Staff salaries of $450,000, payments to Polar of $150,000, and disbursements to Bruin of $500,000.\n2. **Keep the subrecipient disbursements.** Bruin counts the $500,000 too, but disbursing funds to a subrecipient is still an expenditure of Bear County's award. Keep $500,000.\n3. **Keep the contractor payments.** Polar counts nothing as a federal award, but Bear County's payments for goods and services used in the program are expenditures of its award. Keep $150,000.\n4. **Drop the unspent balance.** $1,500,000 - $450,000 - $150,000 - $500,000 = $400,000 was not spent, so it is not expended.\n5. **Add.** $450,000 + $150,000 + $500,000 = $1,100,000.\n\nThe answer is $1,100,000.\n\nOn the exam, keep two questions apart: what the pass-through entity counts (everything it spent, directly or through others) and what the other organization counts (only a subrecipient's share). The distractors come from mixing them up.",
+      "text": "1. **List what was spent.** Staff salaries $450,000, Polar $150,000, and Bruin $500,000.\n2. **Keep the subrecipient disbursements.** Passing money to Bruin is still an expenditure of Bear County's award.\n3. **Keep the contractor payments.** Polar counts nothing, but Bear County spent the money on the program.\n4. **Drop the unspent $400,000.** It has not been expended.\n5. **Add.** $450,000 + $150,000 + $500,000 = **$1,100,000**.",
       "followups": [
         "What if the county spent the remaining $400,000 next year?",
         "How would the SEFA present the $500,000 to Bruin?",
         "Must the county monitor Bruin's compliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01214.mcq-explain-choices": 1,
-    "MCQ-AUD-01214.mcq-concept": 1,
-    "MCQ-AUD-01214.mcq-steps": 1
+    "MCQ-AUD-01214.mcq-concept": 2,
+    "MCQ-AUD-01214.mcq-steps": 2
   }
 }

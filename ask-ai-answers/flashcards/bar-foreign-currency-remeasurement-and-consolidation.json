@@ -65,9 +65,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-example.v1",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s subsidiary keeps its books in a local currency (LCU), and the dollar is its functional currency. One LCU was worth $0.40 when it bought its inventory and paid its rent, and it is worth $0.30 now.\n\n| Item | LCU | Rate | Dollars |\n| --- | ---: | --- | ---: |\n| Receivables | 100,000 | $0.30 | $30,000 |\n| Long-term debt | 250,000 | $0.30 | $75,000 |\n| Inventory at cost | 80,000 | $0.40 | $32,000 |\n| Prepaid rent | 10,000 | $0.40 | $4,000 |\n\nThe first two will be settled in LCU, so today's rate applies. The last two are goods and a right to use space, already paid for.",
+          "text": "Cub Co.'s subsidiary keeps books in a local currency (LCU), and the dollar is its functional currency. One LCU was $0.40 when it bought inventory and paid rent, and $0.30 now.\n\n| Item | LCU | Rate | Dollars |\n| --- | ---: | --- | ---: |\n| Receivables | 100,000 | $0.30 | $30,000 |\n| Long-term debt | 250,000 | $0.30 | $75,000 |\n| Inventory at cost | 80,000 | $0.40 | $32,000 |\n| Prepaid rent | 10,000 | $0.40 | $4,000 |\n\nReceivables and debt are settled in a set number of LCU, so they use today's rate. Inventory and prepaid rent keep the old rate.",
           "followups": [
             "Does the subsidiary gain or lose from the falling LCU?",
             "What if the inventory had to be written down?",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-example": 2,
         "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-matters": 1
       }
     },
@@ -394,9 +394,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps.v1",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **The opening debt, exposed all year.** MXN 1,000,000 × ($0.060 - $0.050) = $10,000. It owed a falling currency, so this is a gain.\n2. **The pesos collected, exposed from then on.** MXN 400,000 × ($0.056 - $0.050) = $2,400. It held a falling currency, so this is a loss.\n3. **Net them.** $10,000 - $2,400 = **$7,600 gain**, in net income.\n4. **Check.** The debt began at $60,000, and the collections were worth $22,400, so $37,600 should be left. The MXN 600,000 still owed is worth only $30,000, which is $7,600 less.\n\nThe slip is to net the pesos first and apply the full fall to MXN 600,000, for $6,000. The collections were not there all year.",
+          "text": "1. **Debt owed all year:** MXN 1,000,000 × ($0.060 - $0.050) = $10,000 gain, because the peso owed fell.\n2. **Pesos collected:** MXN 400,000 × ($0.056 - $0.050) = $2,400 loss, because the pesos held fell.\n3. **Net:** $10,000 - $2,400 = **$7,600 gain** in net income.\n\nDo not net the pesos first, which would ignore when the collections came in.",
           "followups": [
             "How would I find this as a balancing figure?",
             "What if collections came in evenly all year?",
@@ -420,7 +420,7 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps": 2,
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-matters": 1
       }
     },

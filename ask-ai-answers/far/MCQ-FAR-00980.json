@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00980.mcq-concept.v1",
+      "id": "MCQ-FAR-00980.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the retained earnings roll-forward, one column of the statement of changes in stockholders' equity.\n\nRetained earnings is the income a company has earned and kept. It grows by net income and shrinks by dividends declared. Other changes in equity go to their own columns: OCI to accumulated other comprehensive income, stock issued to common stock and additional paid-in capital, and treasury stock bought under the cost method to the treasury stock column.\n\nThe one computation inside is the dividend, which is paid per share outstanding when it is declared. Outstanding shares are those issued less those held in the treasury:\n\n| Shares | Count |\n|---|---:|\n| Issued at December 31, Year 1 | 200,000 |\n| Issued in Year 2 | 10,000 |\n| Less held in the treasury | (5,000) |\n| Outstanding when the dividend was declared | 205,000 |\n\nSo the dividend is $1.20 × 205,000 = $246,000, and the roll-forward is $1,621,000 + $591,000 - $246,000 = $1,966,000.\n\nThat is the retained earnings line on Bear's December 31, Year 2, balance sheet. The retained earnings column of Bear's equity statement in [Statements of Changes in Stockholders' Equity](/far/financial-statement-presentation/sample-financial-statements#statements-of-changes-in-stockholders-equity) shows the same three rows. The $225,000 of treasury stock and the $1,500 of OCI appear in that statement too, but in other columns.",
+      "text": "Retained earnings is the income a company has earned and kept. It grows by net income and shrinks by dividends declared. Other changes in equity go elsewhere: other comprehensive income goes to accumulated other comprehensive income, and treasury stock has its own account.\n\nA dividend per share is paid only on shares outstanding when it is declared. Those are the issued shares less the treasury shares. Bear had 200,000 + 10,000 - 5,000 = 205,000.\n\nSee [Statements of Changes in Stockholders' Equity](/far/financial-statement-presentation/sample-financial-statements#statements-of-changes-in-stockholders-equity).",
       "followups": [
         "How does the stock issue split between common stock and APIC?",
         "What does the AOCI column show for Year 2?",
         "Why is treasury stock given its own column?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00980.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00980.mcq-explain-choices": 1,
-    "MCQ-FAR-00980.mcq-concept": 1,
+    "MCQ-FAR-00980.mcq-concept": 2,
     "MCQ-FAR-00980.mcq-steps": 1
   }
 }

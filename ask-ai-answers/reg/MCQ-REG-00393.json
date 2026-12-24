@@ -3,28 +3,28 @@
   "hash": "533973d20321",
   "answers": [
     {
-      "id": "MCQ-REG-00393.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00393.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,700; $60,000. Quinn reports only the interest that accrued while he owned the bond, and the $900 of accrued interest he paid the seller is not part of his basis.\n\n**$1,800; $60,000.** This treats the entire June 30 payment as the seller's and counts only the December 31 payment. Only $900 of the June payment, for January through March, accrued before Quinn bought the bond. The other $900, for April through June, is his interest.\n\n**$2,700; $60,000.** This is the answer. Quinn receives $1,800 + $1,800 = $3,600 and subtracts the $900 he paid the seller: $3,600 - $900 = $2,700. That is 9 months at $300 a month ($60,000 × 6% ÷ 12). His basis is the $60,000 he paid for the bond itself.\n\n**$3,600; $60,000.** This reports every dollar Quinn received. The $900 he paid at purchase comes back to him in the June payment, so that part is a return of his own money, not income.\n\n**$3,600; $60,900.** This adds the $900 of accrued interest to the bond's basis instead of subtracting it from interest income. Accrued interest paid at purchase reduces the buyer's interest income; it is not part of the bond's cost.\n\nThe $61,500 year-end market value is there to distract. A change in value is not income until Quinn sells the bond.",
+      "text": "The answer is $2,700; $60,000. Quinn reports only interest that accrued while Quinn owned the bond. The $900 paid to the seller is not part of basis.\n\n**$1,800; $60,000.** This drops the June payment entirely. Its April to June portion, $900, is Quinn's interest.\n\n**$2,700; $60,000.** This is the answer: $3,600 received minus the $900 paid = $2,700.\n\n**$3,600; $60,000.** This reports everything. The $900 paid at purchase comes back as a return of Quinn's own money, not income.\n\n**$3,600; $60,900.** This adds the $900 to basis. The $900 reduces interest income instead.\n\nThe $61,500 market value is not income until a sale.",
       "followups": [
         "How does the seller report the $900?",
         "What if Quinn had bought the bond on May 1?",
         "Why isn't the $900 added to Quinn's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00393.mcq-concept.v1",
+      "id": "MCQ-REG-00393.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how interest is split when a bond changes hands between interest dates.\n\nThe idea: bond interest accrues every day but is paid only on fixed dates. When the bond is sold in between, the buyer pays the seller the interest accrued so far, on top of the bond's price. The buyer then collects the whole next payment, part of which simply returns that advance. So the tax law splits the interest by ownership:\n\n| Party | Reports |\n|---|---|\n| Seller | Interest accrued before the sale, as interest income (not as part of the amount realized on the sale) |\n| Buyer | Interest received, less the accrued interest paid to the seller |\n\nThe accrued interest the buyer pays is not added to the bond's basis. (On Schedule B, the buyer lists the full payment shown on Form 1099-INT and then subtracts the accrued interest.)\n\nFor Quinn, the bond pays $1,800 every six months, or $300 a month. The seller owned it January through March, so the seller's share is 3 × $300 = $900, which Quinn paid at purchase. Quinn owned it April through December: 9 × $300 = $2,700, the same as the $3,600 he received less the $900 he advanced. His basis is the $60,000 price of the bond. See [Bonds Bought Between Interest Dates](/reg/taxation-of-individuals/gross-income#bonds-bought-between-interest-dates).",
+      "text": "Bond interest accrues daily but is paid on fixed dates. A buyer between dates pays the seller the accrued interest, then collects the whole next payment.\n\n| Party | Reports |\n|---|---|\n| Seller | Interest accrued before the sale, as interest income (not as part of the amount realized on the sale) |\n| Buyer | Interest received, less the accrued interest paid to the seller |\n\nThe accrued interest is not added to basis. On Schedule B, the buyer lists the full Form 1099-INT amount, then subtracts it.\n\nSo Quinn reports $3,600 - $900 = $2,700, with a $60,000 basis.\n\nSee [Bonds Bought Between Interest Dates](/reg/taxation-of-individuals/gross-income#bonds-bought-between-interest-dates).",
       "followups": [
         "What if Quinn sold the bond on October 1?",
         "How does Quinn show this on Schedule B?",
         "When would Quinn report the $1,500 rise in value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00393.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00393.mcq-explain-choices": 1,
-    "MCQ-REG-00393.mcq-concept": 1,
+    "MCQ-REG-00393.mcq-explain-choices": 2,
+    "MCQ-REG-00393.mcq-concept": 2,
     "MCQ-REG-00393.mcq-steps": 1
   }
 }

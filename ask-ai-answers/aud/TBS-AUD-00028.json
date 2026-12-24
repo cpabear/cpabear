@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00028",
+  "hash": "8fe7ff7345c8",
+  "answers": [
+    {
+      "id": "TBS-AUD-00028.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A confirmation is evidence only if the reply is reliable, and every exception or nonresponse must be followed up.\n\n- **Reliability.** A reply from an unexpected address needs checking directly with the customer through contact details the auditor obtains.\n- **Exceptions.** A timing difference is not a misstatement once verified. A cutoff or pricing error is.\n- **Nonresponses.** Alternative procedures, such as matching later cash receipts to open invoices, can support a balance.\n- **Undeliverable requests.** They raise whether the customer exists.\n\nThe overstatement is only the part that is wrong at year end. Quillfeather's six results each test one of these points. See [Evaluating Responses](/aud/audit-evidence-and-procedures/external-confirmations#evaluating-responses).",
+      "followups": [
+        "What counts as an alternative procedure for receivables?",
+        "How is a timing difference different from a misstatement?",
+        "Why must the auditor control the confirmation process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00028.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Arbor Point (B2, C2).** Control passed at installation on January 6, Year 3, so billing on December 30 is a cutoff error: Misstatement. The customer does owe the other $25,000, so only the January invoice is overstated: $42,500 - $25,000 = $17,500.\n2. **Brookhollow (B3, C3).** The library's check was mailed before year end and deposited January 4, which the bank statement verifies. This is a Timing difference, so the overstatement is $0.\n3. **Cedar Lane (B4, C4).** No reply arrived, but receipts of $18,900 and $8,400 match the open invoices and total $27,300. The alternative procedures support the balance, with $0 overstated.\n4. **Dunlin (B5, C5).** A reply from free webmail may not come from Dunlin. Verify it through independently obtained contact details, and treat the overstatement as not yet determinable.\n5. **Eastmark (B6, C6).** An undelivered request, a new account, and no website raise doubt it exists. Resend to a verified address, consider fraud, and perform alternative procedures. The amount cannot yet be determined.\n6. **Fairhaven (B7, C7).** The contract and sales manager confirm overbilling: Misstatement, of 40 × ($890 - $650) = $9,600.",
+      "followups": [
+        "Why can't Dunlin's agreeing reply be accepted?",
+        "Why shouldn't Quillfeather's controller contact Eastmark?",
+        "What does a cutoff error tell the auditor to check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00028.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Confirmation Procedures.** Note how addresses were chosen and that replies come to the firm, which bears on each reply's reliability. Note also that second requests were sent, and the team's judgment about whether any reply was necessary. That judgment matters when a customer stayed silent and you weigh other evidence. The total receivables figure changes no response.\n\n**Confirmation Results.** Start each row here: what the customer said, the dates, the amounts, and how the reply or the returned request reached the team.\n\n**Follow-up Notes.** Test each result against Quillfeather's records: installation and contract dates, deposits, how Eastmark was added, and the contract price. Then decide what is still unproven.",
+      "followups": [
+        "What makes a confirmation reply unreliable?",
+        "When is a positive confirmation used?",
+        "How do later cash receipts support a receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00028.tbs-concept": 1,
+    "TBS-AUD-00028.tbs-steps": 1,
+    "TBS-AUD-00028.tbs-exhibits": 1
+  }
+}

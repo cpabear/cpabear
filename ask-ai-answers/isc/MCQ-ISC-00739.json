@@ -3,33 +3,33 @@
   "hash": "aaf9fa825175",
   "answers": [
     {
-      "id": "MCQ-ISC-00739.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00739.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to test 15 more tickets and evaluate all 40 together. One deviation with an isolated cause is more than a sample of 25 can support on its own, but extending the sample gives the control a fair chance to show it operated.\n\n**Conclude the control operated effectively, since 1 in 25 is only 4%.** The sample rate, 1 ÷ 25 = 4%, is not the test. Samples are planned on the expectation of no deviations, and at 90% confidence, 1 deviation in 25 leaves open a population rate as high as about 14.7%, above the 10% tolerable rate set before testing.\n\n**Conclude the control did not operate effectively.** This is premature. A single deviation with an isolated cause can be evaluated further by extending the sample, so the service auditor does not have to give up on the control yet.\n\n**Test 15 more tickets and evaluate all 40 together.** This is the answer. The cause, a fire drill that interrupted the technician partway through a call, is one-time and corroborated by the evacuation log, and his other tickets in the sample are complete. If none of the 15 added tickets deviates, 1 deviation in 40 limits the population rate to about 9.4% at 90% confidence, within the 10% tolerable rate, and the control is supported.\n\n**Examine every ticket the technician handled during the period.** Examining a whole group of items suits a systematic cause tied to that technician, such as a habit of skipping the step. The cause here was a one-time interruption, not his practice.\n\nWhatever the extended sample shows, the deviation is reported in the results with the number of items tested.",
+      "text": "The answer is to test 15 more tickets and evaluate all 40 together. One isolated deviation is more than a sample of 25 can support, but extending it gives the control a fair chance to show it operated.\n\n**Conclude the control operated effectively, since 1 in 25 is only 4%.** The sample rate is not the test. At 90% confidence, 1 deviation in 25 allows a population rate up to about 14.7%, above the 10% tolerable rate.\n\n**Conclude the control did not operate effectively.** This is premature. A deviation with an isolated cause can be evaluated by extending the sample.\n\n**Test 15 more tickets and evaluate all 40 together.** This is the answer. The fire drill was a one-time interruption, corroborated by the evacuation log. A clean extension gives 1 in 40, a limit of about 9.4%, within the 10% tolerable rate.\n\n**Examine every ticket the technician handled during the period.** That suits a systematic cause, such as a habit of skipping the step. Here it was one interruption.",
       "followups": [
         "What if a second deviation turns up in the 15?",
         "Why was the evacuation log important to the conclusion?",
         "Does a 25-item sample ever tolerate a deviation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00739.mcq-concept.v1",
+      "id": "MCQ-ISC-00739.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a single deviation is evaluated against the tolerable rate, and why the cause decides the next step.\n\nThe idea: a sample does not measure the population rate exactly. It sets an upper limit on how bad the rate could be. A sample of 25 is sized to show, when it comes back clean, that the rate is low enough. One deviation pushes that upper limit too high. Testing more items can bring it back down, but only if the cause gives no reason to expect more failures.\n\nThe rule: the **tolerable rate of deviation** is the highest rate at which a control can fail and still be considered effective, set before testing. Samples are planned on the expectation of no deviations. If a sample of 25 finds one deviation with an isolated cause, the service auditor may test 15 more items and evaluate all 40 together; the control is supported only if nothing else turns up. At 90% confidence:\n\n| Result | Upper limit on the population rate | Within 10%? |\n|---|---:|---|\n| 0 in 25 | 8.8% | Yes |\n| 1 in 25 | 14.7% | No |\n| 1 in 40 | 9.4% | Yes |\n| 2 in 40 | 12.8% | No |\n\nApplied to Polar: one reset ticket lacks the identity confirmation. The investigation finds a one-time cause, a fire drill, corroborated by the evacuation log, and nothing in the technician's other tickets suggests a pattern. So the cause is isolated, and the right step is to test 15 more tickets. If they are clean, 1 in 40 supports the control.\n\nSo the service auditor tests 15 more tickets and evaluates all 40 together, and reports the deviation either way. See [Isolated or Systematic](/isc/soc-engagements/evaluating-soc-2-controls#isolated-or-systematic).",
+      "text": "A sample does not measure the population's failure rate exactly. It sets an upper limit on how bad it could be. The tolerable rate, set before testing, is the highest rate at which the control is still considered effective.\n\nSamples are planned expecting no deviations. After one isolated deviation in 25, the service auditor may test 15 more and evaluate all 40. At 90% confidence:\n\n| Result | Upper limit on the population rate | Within 10%? |\n|---|---:|---|\n| 0 in 25 | 8.8% | Yes |\n| 1 in 25 | 14.7% | No |\n| 1 in 40 | 9.4% | Yes |\n| 2 in 40 | 12.8% | No |\n\nPolar's fire drill cause is isolated, so the auditor extends the sample and reports the deviation either way.\n\nSee [Isolated or Systematic](/isc/soc-engagements/evaluating-soc-2-controls#isolated-or-systematic).",
       "followups": [
         "Why are samples planned on the expectation of no deviations?",
         "What drives the sample size of 25 for this control?",
         "How is the extended sample described in the results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00739.mcq-explain-choices": 1,
-    "MCQ-ISC-00739.mcq-concept": 1,
+    "MCQ-ISC-00739.mcq-explain-choices": 2,
+    "MCQ-ISC-00739.mcq-concept": 2,
     "MCQ-ISC-00739.mcq-remember": 1
   }
 }

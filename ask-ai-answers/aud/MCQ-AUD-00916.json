@@ -3,33 +3,33 @@
   "hash": "acf92055a030",
   "answers": [
     {
-      "id": "MCQ-AUD-00916.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00916.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it says, without qualification, that the audit followed GAAS. In a nonissuer report, the qualification attaches to the possible effects of the matter on the financial statements, not to the audit, so the GAAS paragraph is the usual one with \"qualified\" added before \"audit opinion.\"\n\n**It begins \"Except as discussed above,\" to show the audit was incomplete.** That wording belongs to the issuer report. AS 3105 requires a scope limitation to be referred to in two places, the opinion paragraph and the Basis for Opinion section, where the scope paragraph begins \"Except as discussed above, we conducted our audits in accordance with the standards of the PCAOB.\" AU-C 705 has no such requirement.\n\n**It states that the audit was not conducted in accordance with GAAS.** The firm did follow GAAS. Being denied information about one investment is a limitation on the evidence available, not a failure to follow the standards, and GAAS itself tells the auditor how to report it.\n\n**It leaves out any statement about GAAS, as a disclaimer of opinion does.** Only a disclaimer drops the usual GAAS paragraph, because there the auditor has no basis for an opinion at all, and the independence statement moves to the auditor's responsibilities section. A qualified report keeps the paragraph, because the evidence the auditor did obtain still supports an opinion.\n\n**It says, without qualification, that the audit followed GAAS.** This is the answer. After describing the Fjord Bear AB investment and saying the auditor was unable to determine whether any adjustments were necessary, the section states, \"We conducted our audits in accordance with auditing standards generally accepted in the United States of America (GAAS),\" and ends that the evidence obtained is sufficient and appropriate \"to provide a basis for our qualified audit opinion.\"",
+      "text": "The answer is that it says, without qualification, that the audit followed GAAS. The qualification concerns the possible effects on the financial statements, not how the audit was done.\n\n**It begins \"Except as discussed above,\" to show the audit was incomplete.** That is issuer wording. AS 3105 begins the scope paragraph this way; AU-C 705 has no such requirement.\n\n**It states that the audit was not conducted in accordance with GAAS.** The firm did follow GAAS. Being denied information limits the evidence, and GAAS says how to report that.\n\n**It leaves out any statement about GAAS, as a disclaimer of opinion does.** Only a disclaimer drops the usual GAAS paragraph. With a qualified opinion, the evidence obtained still supports an opinion.\n\n**It says, without qualification, that the audit followed GAAS.** This is the answer. The section describes the denied access, then states that the audit followed GAAS and that the evidence supports \"our qualified audit opinion.\"",
       "followups": [
         "Why does the issuer report qualify its scope paragraph?",
         "What changes in the GAAS paragraph for a disclaimer?",
         "Does the qualified opinion mention the foreign affiliate by name?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00916.mcq-concept.v1",
+      "id": "MCQ-AUD-00916.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where a scope limitation leaves its marks in a nonissuer report, and where it does not.\n\nThe idea: when the auditor cannot get evidence about one item, the qualification is about what the missing evidence might mean for the financial statements, not about how the audit was conducted. The auditor still followed GAAS, which is exactly what told it to qualify the opinion. So the report says the statements might be affected and says plainly that the audit followed the standards.\n\nThe nonissuer sample for Bear's Fjord Bear AB investment shows the pattern:\n\n- The first section becomes **Qualified Opinion**, with \"except for the possible effects of the matter described in the Basis for Qualified Opinion section of our report.\"\n- The **Basis for Qualified Opinion** section describes the investment and the denied access, and ends \"we were unable to determine whether any adjustments to these amounts were necessary.\"\n- The **GAAS paragraph** follows, stating without qualification that the audits were conducted in accordance with GAAS, and ends with the evidence providing a basis for \"our qualified audit opinion.\"\n\nThe issuer version differs on this point. AS 3105 requires the limitation to be referred to in both the opinion paragraph and the scope paragraph, which begins \"Except as discussed above.\"\n\n| | Nonissuer | Issuer |\n|---|---|---|\n| Statement that the audit followed the standards | Unqualified | \"Except as discussed above, ...\" |\n\nSo in the nonissuer report, the basis section says, without qualification, that the audit followed GAAS. See [Qualified Opinion: Scope Limitation](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-scope-limitation).",
+      "text": "A scope limitation qualifies the opinion for what the missing evidence might mean for the financial statements. It does not mean the auditor failed to follow the standards. GAAS itself tells the auditor to qualify.\n\nSo a nonissuer report changes in these places:\n\n- The first section becomes **Qualified Opinion**, with \"except for the possible effects.\"\n- The **Basis for Qualified Opinion** section describes the limitation.\n- The **GAAS statement** stays unqualified, and the evidence supports \"our qualified audit opinion.\"\n\nThe issuer version differs: AS 3105 begins its scope paragraph \"Except as discussed above.\" See [Qualified Opinion: Scope Limitation](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-scope-limitation).",
       "followups": [
         "How does the issuer opinion word a scope qualification?",
         "Is the independence statement in its usual place here?",
         "What makes these possible effects not pervasive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00916.mcq-explain-choices": 1,
-    "MCQ-AUD-00916.mcq-concept": 1,
+    "MCQ-AUD-00916.mcq-explain-choices": 2,
+    "MCQ-AUD-00916.mcq-concept": 2,
     "MCQ-AUD-00916.mcq-remember": 1
   }
 }

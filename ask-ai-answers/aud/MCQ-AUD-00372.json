@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00372.mcq-concept.v1",
+      "id": "MCQ-AUD-00372.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the standard flowchart symbols.\n\nFlowcharts show a process with a few shapes linked by arrows, and each shape tells the reader what kind of thing it is:\n\n| Symbol | Represents | In Grizzly's payroll process |\n|---|---|---|\n| Rounded box | Start or end | Where the process begins and ends |\n| Rectangle | A processing step | The clerk's entry of time sheets; the system's pay rate lookup |\n| Diamond | A decision | The payroll manager's decision to release the run |\n| Parallelogram | A document or other input or output | The approved time sheets |\n| Cylinder | A file or database | The employee master file |\n\nThe symbols matter because they let a reader see at a glance where data are stored, where decisions are made, and where a branch is missing. A cylinder in the right place also reminds the auditor that a stored file feeds the process, and that the pay rate on every paycheck depends on it. A diamond with only one branch, or a document that leads nowhere, stands out the same way.\n\nThe employee master file is stored data that the system reads during processing, so it is drawn as a cylinder. See [Documenting a Process](/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
+      "text": "A flowchart's shapes show what kind of thing each element is, so a reader can see where data is stored, where decisions happen, and where a branch is missing.\n\n| Symbol | Represents | In Grizzly's payroll process |\n|---|---|---|\n| Rounded box | Start or end | Where the process begins and ends |\n| Rectangle | A processing step | The clerk's entry of time sheets; the system's pay rate lookup |\n| Diamond | A decision | The payroll manager's decision to release the run |\n| Parallelogram | A document or other input or output | The approved time sheets |\n| Cylinder | A file or database | The employee master file |\n\nGrizzly's employee master file is stored data, so it is a cylinder. See [Documenting a Process](/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
       "followups": [
         "How does a process diagram differ from a flowchart?",
         "When is a narrative a better choice?",
         "What questions does a good flowchart raise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00372.mcq-explain-choices": 1,
-    "MCQ-AUD-00372.mcq-concept": 1,
+    "MCQ-AUD-00372.mcq-concept": 2,
     "MCQ-AUD-00372.mcq-remember": 1
   }
 }

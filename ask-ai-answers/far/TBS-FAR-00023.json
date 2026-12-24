@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00023",
+  "hash": "17165d08fa82",
+  "answers": [
+    {
+      "id": "TBS-FAR-00023.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A transfer of receivables is a sale only if the company gives up control. Otherwise it is a secured borrowing: the receivables stay on the books and the cash is a liability.\n\n- **Legal isolation.** The receivables must be beyond the reach of the company and its creditors, even in bankruptcy.\n- **Free to pledge or exchange.** The buyer must be able to do so, with no restriction that gives the seller more than a trivial benefit.\n- **No effective control.** The seller keeps none, for example through a right and duty to repurchase.\n\nRecourse alone does not block a sale. It adds a liability at fair value. Here, run these tests on each transfer. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
+      "followups": [
+        "How does factoring with recourse affect the loss?",
+        "What is a factor's holdback?",
+        "How does assigning receivables differ from factoring them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00023.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **March 1 sale (entry 1).** All three control tests are met with no recourse, so remove the receivables. The 3% fee is a loss, $6,000. The 6% holdback, $12,000, is Due from factor. Cash is $200,000 - $6,000 - $12,000 = $182,000.\n\n```journal\nDr. Cash[a] 182,000\nDr. Due from factor[a] 12,000\nDr. Loss on sale of receivables[lo] 6,000\nCr. Accounts receivable[a] 200,000\n```\n\n2. **June 30 sale (entry 2).** Counsel confirms the control tests, so recourse leaves it a sale. The fee is $3,000 and the holdback $7,500. Cash is $139,500. Record the $2,500 recourse liability, which makes the loss $3,000 + $2,500 = $5,500.\n\n```journal\nDr. Cash[a] 139,500\nDr. Due from factor[a] 7,500\nDr. Loss on sale of receivables[lo] 5,500\nCr. Accounts receivable[a] 150,000\nCr. Recourse liability[l] 2,500\n```\n\n3. **Lakeshore assignment (entry 3).** This is a loan. Debit Cash and credit Notes payable for $90,000. Also move $120,000 from Accounts receivable to Accounts receivable assigned, as policy requires.\n4. **September payment (entry 4).** Collections were already recorded. Debit Notes payable $50,000 and Interest expense $900, which is $90,000 × 12% × 1/12, and credit Cash $50,900.\n5. **No recourse (B2).** Control passes and no recourse remains: Sale, with no liability recorded.\n6. **With recourse (B3).** The control tests are met: Sale, with a recourse liability recorded.\n7. **Repurchase (B4).** The right and duty to repurchase mean Secured borrowing: Brightwater keeps effective control.\n8. **Bankruptcy doubt (B5).** Secured borrowing: the receivables are not legally isolated.\n9. **Pledge ban (B6).** The restriction benefits Brightwater, so choose Secured borrowing: the transferee cannot pledge or exchange the receivables.",
+      "followups": [
+        "Why is the holdback not part of the loss?",
+        "Why does a repurchase agreement keep effective control?",
+        "How is interest on the assignment loan computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00023.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Receivables Financing, Year 2.** Use it for all four entries. For each Ferro sale, take the face amount, fee rate, holdback rate, and recourse terms. For Lakeshore, take the amount assigned, the loan, the interest rate, and how monthly payments work. You can skip the 45-day payment term and the total receivables.\n\n**Letter from Legal Counsel.** Check what it concludes about isolation, Ferro's freedom to sell or pledge, and any repurchase right or duty. Use these facts to decide how to treat the March 1 and June 30 transfers.\n\n**Email from Controller.** The assignment policy shapes entry 3. The September collection amount drives entry 4, and the email says it is already recorded.",
+      "followups": [
+        "What are the three conditions for a sale?",
+        "What makes receivables legally isolated?",
+        "How is a secured borrowing recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00023.tbs-concept": 1,
+    "TBS-FAR-00023.tbs-steps": 1,
+    "TBS-FAR-00023.tbs-exhibits": 1
+  }
+}

@@ -1440,9 +1440,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gross-income.assignment-of-income.card-matters.v1",
+          "id": "reg-gross-income.assignment-of-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "Tax rates climb with income, so families would gain a lot by spreading it around on paper. On $10,000, a consultant in the 35% bracket owes $3,500, while a son in the 10% bracket would owe $1,000. If a simple instruction to the client could shift it, the tax on high earners would be whatever they chose.\n\nA consultant who tries it ends up in a bad spot. They owe the $3,500 without having the $10,000, and they may owe self-employment tax and penalties for leaving the fee off the return. The son, who has only received a gift, may even have paid tax that was never due.",
+          "text": "Without this rule, families could shift income to lower brackets just by instruction: a consultant at 35% would owe $3,500 on $10,000, a son at 10% about $1,000. A consultant who tries owes the $3,500 without the money, and may face self-employment tax and penalties.",
           "followups": [
             "Can a parent hire a child and shift income that way?",
             "What did the court decide in Lucas v. Earl?",
@@ -1455,7 +1455,7 @@
       "versions": {
         "reg-gross-income.assignment-of-income.card-plain": 1,
         "reg-gross-income.assignment-of-income.card-example": 1,
-        "reg-gross-income.assignment-of-income.card-matters": 1
+        "reg-gross-income.assignment-of-income.card-matters": 2
       }
     },
     {

@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-business-combinations.asset-acquisition-differences.card-matters.v1",
+          "id": "bar-business-combinations.asset-acquisition-differences.card-matters.v2",
           "preset": "card-matters",
-          "text": "The same cash leads to different income for years. In an asset purchase, every dollar goes into assets that are mostly depreciated or amortized. In a business combination, the fees hit income at once, and any premium sits in goodwill, which most companies do not amortize.\n\nThat gives managers a reason to argue. One who wants to protect this year's income would rather capitalize the fees. One who bought cheaply would rather have a business, because only a business produces a gain. Investors depend on the screen test and the search for a substantive process to settle the question, rather than on the result that management would like.",
+          "text": "The classification changes reported income. A combination expenses fees at once and records goodwill, generally not amortized, or a gain for a bargain. An asset purchase capitalizes everything into assets that are often depreciated. Managers may prefer one result, so set tests of what was bought, not their preference, must decide.",
           "followups": [
             "What does the screen test look at?",
             "Why must a buyer reassess before recording a bargain gain?",
@@ -186,7 +186,7 @@
       "versions": {
         "bar-business-combinations.asset-acquisition-differences.card-plain": 1,
         "bar-business-combinations.asset-acquisition-differences.card-example": 1,
-        "bar-business-combinations.asset-acquisition-differences.card-matters": 1
+        "bar-business-combinations.asset-acquisition-differences.card-matters": 2
       }
     },
     {

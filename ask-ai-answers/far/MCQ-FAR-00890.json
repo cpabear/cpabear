@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00890.mcq-concept.v1",
+      "id": "MCQ-FAR-00890.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between an expense and a loss. Both reduce equity and both are debits, so the difference is not in the bookkeeping but in what caused them.\n\n- An **expense** is a cost of carrying out the entity's central operations: wages, rent, depreciation, cost of goods sold. The entity gives something up in order to earn revenue.\n- A **loss** is a decrease in equity from a peripheral or incidental transaction or event, outside the company's primary business: selling a used asset for less than its book value, settling a lawsuit, writing down an impaired asset, or a casualty such as a flood.\n\nFor Panda, a furniture maker:\n\n| Item | Why | Type |\n|---|---|---|\n| Sales staff wages | Cost of selling furniture | Expense |\n| Depreciation on delivery trucks | Cost of delivering furniture | Expense |\n| Cost of furniture sold | Cost of the goods that earned the revenue | Expense |\n| Inventory destroyed by flood | Incidental event; earns no revenue | Loss |\n\nThe flood is not part of making or selling furniture, and the destroyed goods will never bring in revenue. Panda carries no insurance, so nothing offsets the cost, and the whole decrease in equity is a loss. See [Gains and Losses](/far/accounting-basics/types-of-accounts#gains-and-losses).",
+      "text": "Both expenses and losses reduce equity and are debits. The difference is their cause.\n\n- An **expense** is a cost of the entity's central operations, incurred to earn revenue: wages, depreciation, cost of goods sold.\n- A **loss** comes from a peripheral or incidental transaction or event: selling a used asset below book value, a lawsuit, or a flood.\n\nThe same furniture is an expense when sold and a loss when a flood destroys it.\n\nSee [Gains and Losses](/far/accounting-basics/types-of-accounts#gains-and-losses).",
       "followups": [
         "Are gains and revenues told apart the same way?",
         "How is a loss closed at year-end?",
         "What is the normal balance of a loss account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00890.mcq-explain-choices": 1,
-    "MCQ-FAR-00890.mcq-concept": 1,
+    "MCQ-FAR-00890.mcq-concept": 2,
     "MCQ-FAR-00890.mcq-remember": 1
   }
 }

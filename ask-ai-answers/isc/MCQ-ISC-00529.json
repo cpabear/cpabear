@@ -3,33 +3,33 @@
   "hash": "b726f9445b6c",
   "answers": [
     {
-      "id": "MCQ-ISC-00529.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00529.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is training content is not updated. Employees recognize the old tactics Panda's four-year-old course teaches but not a current one, which is what happens when content does not keep up with new tactics such as convincing AI-generated phishing.\n\n**Not all personnel complete the training.** Every employee completes the course each year, so participation is not the problem.\n\n**Training content is not updated.** This is the answer. The course was written four years ago and has not changed. The regular simulations copy the tactics the course describes, so their 3% click rate shows only that employees learned those tactics. When the security team copied a recent attack, an AI-written message that appeared to come from the CEO, 31% clicked. The jump from 3% to 31% measures how far the content has fallen behind.\n\n**Completion and results are not tracked.** Panda knows who completed the course and measures the click rate of each simulation, so it tracks both. Tracking is how it learned about the 31%.\n\n**Repeat clickers get no follow-up.** Nothing suggests the same employees keep failing. A click rate that jumps on one new kind of message points to what the training covers, not to how clickers are followed up.\n\nThe fix follows from the cause: update the course regularly, and base some simulations on current attacks so the metrics test what employees will actually face.",
+      "text": "The answer is training content is not updated. Employees catch the old tactics the course teaches but miss a current one.\n\n**Not all personnel complete the training.** Every employee completes it each year, so participation is not the problem.\n\n**Training content is not updated.** This is the answer. The simulations copy the course's four-year-old tactics, so 3% reflects only those. On a recent AI-written attack, 31% clicked.\n\n**Completion and results are not tracked.** Panda tracks both, which is how it learned of the 31%.\n\n**Repeat clickers get no follow-up.** Nothing suggests the same people keep failing. A jump on one new message points to content.",
       "followups": [
         "Which procedure would have caught the stale content earlier?",
         "Should simulations always copy what the course teaches?",
         "What facts would point to missing follow-up with clickers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00529.mcq-concept.v1",
+      "id": "MCQ-ISC-00529.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a common deficiency in security awareness programs: content that is not updated, and how familiar metrics can hide it.\n\nThe idea: a training program teaches people to recognize the attacks it describes. If the attacks change and the course does not, people stay good at spotting yesterday's tricks and miss today's. And if the program's own tests are built from the same old material, the metrics keep looking good, because they measure only what the course already taught.\n\nThe chapter's table of common deficiencies explains why stale content matters: people do not recognize new tactics, such as convincing AI-generated phishing. Testing Panda's facts against each deficiency:\n\n| Deficiency | Panda's facts | Fits? |\n|---|---|---|\n| Not all personnel complete training | Every employee completes the course | No |\n| Content is not updated | Course unchanged for four years; 31% click on a current attack | Yes |\n| One-size-fits-all content | 31% of all employees clicked, not one role | No |\n| No follow-up on repeated simulation failures | Nothing suggests the same people keep failing | No |\n| No tracking of completion or results | Completions and click rates are known | No |\n\nThe low 3% rate is real, but it measures recognition of the course's own tactics. The 31% on a message modeled on a recent attack is the evidence that matters.\n\nSo the results point to training content that is not updated. See [Common Deficiencies](/isc/security/security-testing#common-deficiencies).",
+      "text": "Training teaches people to recognize the attacks it describes. If attacks change and the course does not, people miss new ones, such as convincing AI-generated phishing. Tests built from the same old material will still look good.\n\nPanda's 3% rate measures only the course's own tactics. The 31% on a message copying a recent attack shows the gap, so the deficiency is content that is not updated. See [Common Deficiencies](/isc/security/security-testing#common-deficiencies).",
       "followups": [
         "How can phishing simulations avoid this blind spot?",
         "What metric trends would show the updated course works?",
         "Would refresher frequency matter if content stays stale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00529.mcq-explain-choices": 1,
-    "MCQ-ISC-00529.mcq-concept": 1,
+    "MCQ-ISC-00529.mcq-explain-choices": 2,
+    "MCQ-ISC-00529.mcq-concept": 2,
     "MCQ-ISC-00529.mcq-remember": 1
   }
 }

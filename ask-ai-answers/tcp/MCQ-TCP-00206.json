@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00206.mcq-concept.v1",
+      "id": "MCQ-TCP-00206.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who may stretch an inherited IRA over a lifetime, and who must empty it within 10 years.\n\nIn plain English, an inherited IRA can keep growing tax-deferred, and the longer the payout, the bigger that benefit. Most heirs get up to 10 years. A short list of beneficiaries, those close to the owner or in particular need, can instead stretch distributions over their own life expectancies.\n\nThe rules from the chapter:\n\n- **Most individual beneficiaries** must empty the inherited IRA by the end of the tenth year after the year of the owner's death, and take annual distributions in the meantime if the owner had already reached the required beginning date.\n- **Eligible designated beneficiaries** may use their own life expectancies instead:\n\n| Eligible designated beneficiary | Note |\n|---|---|\n| The owner's surviving spouse | |\n| The owner's child under 21 | Until 21, when the 10-year period starts |\n| A disabled beneficiary | |\n| A chronically ill beneficiary | |\n| A beneficiary not more than 10 years younger than the owner | Age gap only; no family tie needed |\n\nA grandchild does not count as a minor child, however young.\n\nKim's brother is 7 years younger, within 10 years, so he qualifies. Her friend is 15 years younger, her grandson is not her child, and her son is 40, so all three fall under the 10-year rule and must empty their accounts by December 31, 2036. See [Inherited IRAs](/tcp/personal-financial-planning/#inherited-iras).",
+      "text": "Longer payouts keep money growing tax-deferred. Most individual heirs must empty an inherited IRA by the end of the tenth year after the year of the owner's death. If the owner had reached the required beginning date, they also take annual distributions meanwhile.\n\n**Eligible designated beneficiaries** may use their life expectancies instead:\n\n- the surviving spouse,\n- the owner's child under 21 (the 10-year period then starts at 21),\n- a disabled or chronically ill person,\n- anyone not more than 10 years younger than the owner.\n\nOnly Kim's brother fits. A grandchild is not the owner's child. The others have until December 31, 2036. See [Inherited IRAs](/tcp/personal-financial-planning/#inherited-iras).",
       "followups": [
         "Do inherited IRA distributions bear the 10% additional tax?",
         "What happens when an estate is the IRA's beneficiary?",
         "What choices does a surviving spouse have with an inherited IRA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00206.mcq-explain-choices": 1,
-    "MCQ-TCP-00206.mcq-concept": 1,
+    "MCQ-TCP-00206.mcq-concept": 2,
     "MCQ-TCP-00206.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00031",
+  "hash": "7c4eb28a301d",
+  "answers": [
+    {
+      "id": "TBS-AUD-00031.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A subsequent event's treatment depends on when the underlying condition arose, not on when you learned of it.\n\n- **Recognized (Type 1).** The event gives better evidence about a condition that existed at the balance sheet date. The statements are adjusted.\n- **Nonrecognized (Type 2).** The condition arose after the balance sheet date. The statements are not adjusted, but a material event is disclosed.\n- **Dating a later change.** When a note is added after the report date but before release, the auditor may dual date the report or move the whole report to a later date. A single later date extends responsibility for all subsequent events.\n\nSo for each Harrowgate event, ask what was already true on December 31, Year 2. See [Two Types of Subsequent Events](/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events).",
+      "followups": [
+        "What makes a subsequent event recognized rather than nonrecognized?",
+        "What must a nonrecognized event's disclosure include?",
+        "Why does the report date matter for subsequent events?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00031.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Bayline Charters (B2, C2).** The Subsequent Events Inquiry Notes show missed payments since August, Year 2, so the bankruptcy confirms an existing condition. Adjust the financial statements. All $184,000 is uncollectible and $40,000 is already in the allowance. The extra expense is $184,000 - $40,000 = $144,000, so enter -144,000.\n2. **Navigation units (B3, C3).** Software support ended before year-end, so the February sale shows their value at December 31. Adjust the financial statements. The write-down is the $90,000 cost less $52,000 net realizable value, or $38,000. Enter -38,000.\n3. **Winch lawsuit (B4, C4).** The injury and suit existed at year-end, and the Board Minutes Excerpt gives the settlement. Adjust the financial statements. The added loss is $120,000 - $75,000 accrued = $45,000. Enter -45,000.\n4. **Warehouse storm (B5, C5).** The warehouse was intact at December 31, so the storm is a new condition. Disclose without adjusting, and enter 0.\n5. **Equity securities (B6, C6).** The February market decline is also a new condition, and year-end fair value stays. Disclose without adjusting, and enter 0.\n6. **Report date (B2 of the second table).** Choose \"March 6, Year 3, except for Note 16, as to which the date is March 18, Year 3.\" This limits added responsibility to the note. March 18 is when the team finished its evidence on it.\n7. **Single later date (B3 of the second table).** Extend subsequent events procedures for all matters through March 18, and obtain written representations dated March 18. The one date covers everything through that day.",
+      "followups": [
+        "What procedures does the auditor use to find subsequent events?",
+        "How does dual dating limit the auditor's responsibility?",
+        "Why isn't the stock market decline recorded in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00031.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Subsequent Events Inquiry Notes.** These feed the Bayline, navigation unit, lawsuit, and securities rows. For each, look for when the trouble began and what was known or recorded at December 31, Year 2. Use the amounts owed, accrued, carried, or received for column C. You can skip the line of credit and collections notes.\n\n**Board Minutes Excerpt.** Item 1 is for the storm row: check the storm's date and the warehouse's condition at year-end. Item 2 gives the settlement for the lawsuit row. Items 3 and 4 change no answer.\n\n**Email From Controller.** This is for Part 2. Note when the report was dated, when the agreement was signed, and that only Note 16 was added. The task gives the date the team finished its work on that note.",
+      "followups": [
+        "What does a recognized subsequent event look like?",
+        "How does a condition's timing affect the accounting?",
+        "What happens if a note is added after the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00031.tbs-concept": 1,
+    "TBS-AUD-00031.tbs-steps": 1,
+    "TBS-AUD-00031.tbs-exhibits": 1
+  }
+}

@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.ebitda-vs-cash-flow.card-matters.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.ebitda-vs-cash-flow.card-matters.v2",
           "preset": "card-matters",
-          "text": "Lenders often size a loan as a multiple of EBITDA. For a consulting firm, that may be reasonable. For a trucking company, which has to replace its fleet every few years, it can be a disaster: the EBITDA is large precisely because the cost of the trucks was taken out of it.\n\nThe company borrows up to the limit, then discovers that the trucks still have to be bought and the principal still has to be repaid. It can miss a loan payment in a year of record EBITDA. The lender, the employees, and the owners who paid themselves a dividend on that record all bear the cost.",
+          "text": "A lender sizing a loan on EBITDA may badly overestimate what a trucking company can repay. EBITDA leaves out the cost of replacing trucks, and principal still comes due. The company can miss a payment in a year of record EBITDA, hurting lenders, staff, and owners.",
           "followups": [
             "Which industries does EBITDA flatter most?",
             "How do coverage covenants use EBITDA?",
@@ -45,7 +45,7 @@
       "versions": {
         "bar-non-financial-and-non-gaap-measures.ebitda-vs-cash-flow.card-plain": 1,
         "bar-non-financial-and-non-gaap-measures.ebitda-vs-cash-flow.card-example": 1,
-        "bar-non-financial-and-non-gaap-measures.ebitda-vs-cash-flow.card-matters": 1
+        "bar-non-financial-and-non-gaap-measures.ebitda-vs-cash-flow.card-matters": 2
       }
     },
     {
@@ -147,9 +147,9 @@
       "hash": "95b1592b5bc9",
       "answers": [
         {
-          "id": "bar-non-financial-and-non-gaap-measures.excluding-stock-compensation.card-plain.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.excluding-stock-compensation.card-plain.v2",
           "preset": "card-plain",
-          "text": "Employees given shares instead of a bigger paycheck are still being paid. The company saves cash today, and the bill goes to the existing shareholders, who now own a smaller slice of the business. If the shares stopped, most of those employees would ask for more salary.\n\nLeaving that cost out makes sense only if it were a freak event, like a flood. It is closer to the electric bill: it arrives every year, and the company could not run without it. No cash going out is a fair point when you are measuring cash, but not when you are asking what it costs to run the business.",
+          "text": "Shares given to employees are still pay. The company saves cash, but existing owners bear the cost by owning less of it. It also comes back every year, unlike a flood. Leaving it out is fair for measuring cash, not for measuring what it costs to run the business.",
           "followups": [
             "What other excluded costs deserve the same question?",
             "Is restructuring ever a fair exclusion?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "bar-non-financial-and-non-gaap-measures.excluding-stock-compensation.card-plain": 1,
+        "bar-non-financial-and-non-gaap-measures.excluding-stock-compensation.card-plain": 2,
         "bar-non-financial-and-non-gaap-measures.excluding-stock-compensation.card-example": 1,
         "bar-non-financial-and-non-gaap-measures.excluding-stock-compensation.card-matters": 1
       }
@@ -1005,9 +1005,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-example.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries makes 10,000 units in each of two years. In Year 2, a faster machine cuts labor but wastes material. Both years are priced at Year 2's $25 an hour and $5 a pound.\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Labor hours | 5,000 | 4,000 |\n| Pounds of material | 20,000 | 26,000 |\n| Units per hour | 2.0 | 2.5 |\n| Cost of inputs | $225,000 | $230,000 |\n| Units per $1,000 of inputs | 44.4 | 43.5 |\n\nLabor productivity is up 25%. Total factor productivity **fell**, because the extra material cost more than the hours saved. And this leaves out the cost of the machine itself.",
+          "text": "Panda Industries makes 10,000 units in each of two years. A faster Year 2 machine cuts labor but wastes material. Both years use Year 2 prices: $25 an hour and $5 a pound.\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Labor hours | 5,000 | 4,000 |\n| Pounds of material | 20,000 | 26,000 |\n| Units per hour | 2.0 | 2.5 |\n| Cost of inputs | $225,000 | $230,000 |\n| Units per $1,000 of inputs | 44.4 | 43.5 |\n\nLabor productivity rose 25%, but total factor productivity **fell**. This even ignores the machine's cost.",
           "followups": [
             "How would I add the cost of the machine?",
             "What if Year 1 were priced at Year 1's prices?",
@@ -1031,7 +1031,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-example": 1,
+        "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-example": 2,
         "bar-non-financial-and-non-gaap-measures.partial-vs-total-productivity.card-matters": 1
       }
     },
@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.scorecard-perspectives.card-example.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.scorecard-perspectives.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. runs a grocery delivery service and picks one measure for each question:\n\n| Perspective | Measure | Target | Actual |\n|---|---|---:|---:|\n| Financial | Revenue growth | 8% | 10% |\n| Customer | On-time deliveries | 95% | 88% |\n| Internal process | Orders packed wrong | 1% | 3% |\n| Learning and growth | Training hours per driver | 24 | 10 |\n\nOn revenue alone, Koala had an excellent year. The other three rows say that drivers got less than half of the planned training, that orders are being packed badly, and that one delivery in eight is late. Those customers have not left yet.",
+          "text": "Koala Co., a grocery delivery service, picks one measure for each perspective:\n\n| Perspective | Measure | Target | Actual |\n|---|---|---:|---:|\n| Financial | Revenue growth | 8% | 10% |\n| Customer | On-time deliveries | 95% | 88% |\n| Internal process | Orders packed wrong | 1% | 3% |\n| Learning and growth | Training hours per driver | 24 | 10 |\n\nRevenue looks excellent. The other rows show undertrained drivers, badly packed orders, and late deliveries, problems that may soon cost customers.",
           "followups": [
             "Which of these should Koala fix first?",
             "What other financial measure would help Koala?",
@@ -1078,7 +1078,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.scorecard-perspectives.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.scorecard-perspectives.card-example": 1,
+        "bar-non-financial-and-non-gaap-measures.scorecard-perspectives.card-example": 2,
         "bar-non-financial-and-non-gaap-measures.scorecard-perspectives.card-matters": 1
       }
     },
@@ -1087,9 +1087,9 @@
       "hash": "8f251a8b71b5",
       "answers": [
         {
-          "id": "bar-non-financial-and-non-gaap-measures.classify-scorecard-measures.card-plain.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.classify-scorecard-measures.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask who feels the measure first.\n\nIf owners or lenders do, it is **financial**: economic value added is in dollars and is about returns. If the customer does, it is **customer**: a late delivery is noticed at the customer's front door. If only the company sees it, because it describes how the work gets done inside, it is **internal process**: customers never see how long an order waits in the warehouse. If it builds what employees will be able to do later, it is **learning and growth**.\n\nFulfillment time and on-time delivery sound alike. One is the company's own stopwatch, and the other is a promise kept or broken.",
+          "text": "Ask who feels it first. Economic value added is about returns to owners: **financial**. A late delivery is felt by the buyer: **customer**. Order fulfillment time describes work inside the company: **internal process**. Training hours build future skills: **learning and growth**.",
           "followups": [
             "Where does employee turnover belong?",
             "Where does the defect rate belong?",
@@ -1124,7 +1124,7 @@
         }
       ],
       "versions": {
-        "bar-non-financial-and-non-gaap-measures.classify-scorecard-measures.card-plain": 1,
+        "bar-non-financial-and-non-gaap-measures.classify-scorecard-measures.card-plain": 2,
         "bar-non-financial-and-non-gaap-measures.classify-scorecard-measures.card-example": 1,
         "bar-non-financial-and-non-gaap-measures.classify-scorecard-measures.card-matters": 1
       }
@@ -1158,9 +1158,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.scorecard-cause-and-effect.card-matters.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.scorecard-cause-and-effect.card-matters.v2",
           "preset": "card-matters",
-          "text": "When money is tight, training is often the first thing cut. The saving shows at once, in the current quarter's profit, while the damage has to travel through slower service and unhappy customers before it reaches revenue a year or two later. By then nobody connects the two, and management blames the sales team.\n\nDrawing the chain beforehand makes the cost of the cut visible on the day it is proposed. It also stops waste in the other direction. If a company cannot say how a program would improve the work, please customers, or bring in money, the chain has a gap, and so does the case for paying for it.",
+          "text": "Cutting training saves money at once, but slower service and unhappy customers hurt revenue a year or two later, and nobody connects the two. Drawing the chain shows that cost when the cut is proposed. It also exposes spending that cannot be linked to better work or revenue.",
           "followups": [
             "How do missed targets early in the chain warn management?",
             "What does a strategy have to do with a scorecard?",
@@ -1173,7 +1173,7 @@
       "versions": {
         "bar-non-financial-and-non-gaap-measures.scorecard-cause-and-effect.card-plain": 1,
         "bar-non-financial-and-non-gaap-measures.scorecard-cause-and-effect.card-example": 1,
-        "bar-non-financial-and-non-gaap-measures.scorecard-cause-and-effect.card-matters": 1
+        "bar-non-financial-and-non-gaap-measures.scorecard-cause-and-effect.card-matters": 2
       }
     },
     {
@@ -1193,9 +1193,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.conflicting-scorecard-signals.card-example.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.conflicting-scorecard-signals.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' year:\n\n| Measure | Target | Actual |\n|---|---:|---:|\n| Revenue growth | 10% | 15% |\n| Customer retention | 90% | 82% |\n| Training hours per employee | 30 | 12 |\n| Free cash flow | $1.5 million | $0.4 million |\n\nLooking closer, management finds that the growth came from first-time buyers who were offered large discounts and 90 days to pay. Existing customers, answered by staff who had not learned the new products, went elsewhere.\n\nPanda sold more and collected less, and will have to replace even more customers next year just to stand still. The first row alone would have earned everyone a bonus.",
+          "text": "Here is Panda Industries' year:\n\n| Measure | Target | Actual |\n|---|---:|---:|\n| Revenue growth | 10% | 15% |\n| Customer retention | 90% | 82% |\n| Training hours per employee | 30 | 12 |\n| Free cash flow | $1.5 million | $0.4 million |\n\nThe growth came from new buyers given big discounts and 90 days to pay. Untrained staff lost existing customers. Panda sold more but collected less, and must replace even more customers next year. Revenue alone would have earned a bonus.",
           "followups": [
             "What should Panda do first?",
             "How do the payment terms affect free cash flow?",
@@ -1219,7 +1219,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.conflicting-scorecard-signals.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.conflicting-scorecard-signals.card-example": 1,
+        "bar-non-financial-and-non-gaap-measures.conflicting-scorecard-signals.card-example": 2,
         "bar-non-financial-and-non-gaap-measures.conflicting-scorecard-signals.card-matters": 1
       }
     },
@@ -1322,9 +1322,9 @@
       "hash": "c34c7ea9c17d",
       "answers": [
         {
-          "id": "bar-non-financial-and-non-gaap-measures.ebitdar.card-plain.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.ebitdar.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two families live in identical houses. One pays rent, and the other pays a mortgage. Ask how much each has left \"before the cost of the house,\" and you must leave out the rent as well as the mortgage, or the renters will look poorer than they are.\n\nEBITDA leaves out the owner's version of the cost, depreciation and interest, but keeps the renter's, operating lease cost. So a company that rents its stores looks weaker than one that bought them. The extra **R** stands for rent. Adding it back leaves the cost of the space out for both, and the comparison is about running the stores.",
+          "text": "Two families live in identical houses: one rents, one pays a mortgage. To compare what is left, remove both housing costs. EBITDA removes the owner's depreciation and interest but keeps the renter's lease cost. EBITDAR adds back that rent, so renters and owners of stores compare fairly.",
           "followups": [
             "How are finance leases treated in EBITDA?",
             "Which industries use EBITDAR?",
@@ -1359,7 +1359,7 @@
         }
       ],
       "versions": {
-        "bar-non-financial-and-non-gaap-measures.ebitdar.card-plain": 1,
+        "bar-non-financial-and-non-gaap-measures.ebitdar.card-plain": 2,
         "bar-non-financial-and-non-gaap-measures.ebitdar.card-steps": 1,
         "bar-non-financial-and-non-gaap-measures.ebitdar.card-matters": 1
       }

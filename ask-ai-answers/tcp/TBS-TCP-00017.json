@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00017",
+  "hash": "173f1c6a6fa9",
+  "answers": [
+    {
+      "id": "TBS-TCP-00017.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A distribution is a dividend to the extent of earnings and profits (E&P). Any excess first reduces stock basis, then is capital gain.\n\n- **Current E&P.** Adjust taxable income toward economic income. It is shared pro rata among all the year's distributions.\n- **Accumulated E&P.** It goes to distributions in date order.\n- **Property.** The amount distributed and the shareholder's basis are fair market value.\n- **Corporate effect.** The corporation recognizes gain on appreciated property, but no loss. Distributions cannot create an E&P deficit.\n\nHere, compute current E&P first, then allocate it to each holder. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "followups": [
+        "Why is E&P different from taxable income?",
+        "What happens when distributions exceed stock basis?",
+        "Why can't a corporation deduct a distribution loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00017.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Current E&P (B2).** Begin with taxable income of $280,000 and subtract $58,800 of tax. Add the $13,000 dividends-received deduction, the excess depreciation of $116,000 - $23,200 = $92,800, and $10,000 of municipal interest. Subtract the $4,000 fine and $3,000 of nondeductible meals. The result is $330,000.\n2. **Hollis's dividend (B3).** Current E&P covers $330,000 of $550,000 distributed, or 60%. Hollis gets ($150,000 + $180,000) × 60% = $198,000, plus 60% of the $50,000 accumulated E&P, used in March: $30,000. Total $228,000.\n3. **Hollis's excess (B4, B5).** Of $330,000 received, $102,000 is not a dividend. $80,000 recovers basis, and $22,000 is capital gain.\n4. **Grace (B6, B7).** Grace's dividend is $220,000 × 60% + $20,000 = $152,000. Of the remaining $68,000, $40,000 recovers basis, leaving $28,000 of gain.\n5. **Parcel basis (B8).** Hollis takes the parcel at its fair market value, $180,000, rather than Linden's lower basis.\n6. **Ending E&P (B9).** Add both E&P amounts and subtract the $380,000 of dividends: $50,000 + $330,000 - $380,000 leaves 0.\n7. **Loss (B10).** A corporation recognizes no loss on distributing property, so enter 0.",
+      "followups": [
+        "Why is accumulated E&P used in March first?",
+        "How would selling parcel B first change things?",
+        "Why is Hollis's gain long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00017.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Shareholders and 2026 Distributions.** Use ownership, acquisition dates, and January 1 basis for each holder's results. Use each distribution's date and amount for allocating E&P. For parcel B, note its value, basis, and lack of debt; these drive Hollis's basis and the loss question.\n\n**2026 Tax and E&P Data.** Use it for current E&P, deciding for each item whether it changes economic income. The gain on parcel B is already inside taxable income. Use accumulated E&P for the dividend split and the ending balance. Net income per books is not where the calculation starts.",
+      "followups": [
+        "Which items adjust taxable income to reach E&P?",
+        "How is current E&P divided among distributions?",
+        "What basis does a shareholder take in distributed property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00017.tbs-concept": 1,
+    "TBS-TCP-00017.tbs-steps": 1,
+    "TBS-TCP-00017.tbs-exhibits": 1
+  }
+}

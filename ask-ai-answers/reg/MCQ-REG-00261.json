@@ -3,33 +3,33 @@
   "hash": "54332e208048",
   "answers": [
     {
-      "id": "MCQ-REG-00261.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00261.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Grizzly, whose new dishwasher from an appliance dealer leaks in normal use. The implied warranty of merchantability arises only in a sale by a merchant who deals in goods of the kind, and it promises that the goods are fit for their ordinary purposes and of fair average quality for goods of that description.\n\n**Grizzly, whose new dishwasher from an appliance dealer leaks in normal use.** This is the answer. An appliance dealer is a merchant in dishwashers, so the warranty arose with the sale, and a dishwasher that leaks in normal use is not fit for the ordinary purpose of dishwashers.\n\n**Kodiak, whose used van from Bear, a furniture dealer, breaks down within a month.** Only a merchant who deals in goods of the kind gives the warranty of merchantability. Bear deals in furniture, not vans, so selling its old van carries no such warranty.\n\n**Panda, whose interior paint from a paint store peels on its outdoor fence.** The paint store is a merchant in paint, but the warranty promises fitness for ordinary purposes. Painting an outdoor fence is not an ordinary purpose of interior paint, so peeling there is no breach.\n\n**Ava, whose drill from a tool dealer is of fair average quality but not the best.** The warranty requires fair average quality for goods of that description, not the best on the market. Ava's drill meets that standard.\n\nBecause none of the contracts mentions warranties, any warranty here must be implied by law, which is why the seller's status and the goods' ordinary use decide the question.",
+      "text": "The answer is Grizzly, whose new dishwasher from an appliance dealer leaks in normal use. The implied warranty of merchantability needs a merchant who deals in goods of that kind. It promises fitness for ordinary use and fair average quality.\n\n**Grizzly, whose new dishwasher from an appliance dealer leaks in normal use.** This is the answer. The dealer is a merchant in dishwashers, and a leaking one is unfit for ordinary use.\n\n**Kodiak, whose used van from Bear, a furniture dealer, breaks down within a month.** Bear deals in furniture, not vans, so selling its van carries no such warranty.\n\n**Panda, whose interior paint from a paint store peels on its outdoor fence.** The store is a merchant, but an outdoor fence is not an ordinary use of interior paint.\n\n**Ava, whose drill from a tool dealer is of fair average quality but not the best.** Fair average quality is all the warranty requires, not the best.",
       "followups": [
         "Could Panda claim the warranty of fitness for a particular purpose?",
         "Would an \"as is\" clause have defeated Grizzly's claim?",
         "Does Bear give any warranty when it sells its van?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00261.mcq-concept.v1",
+      "id": "MCQ-REG-00261.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests both halves of the implied warranty of merchantability: who gives it, and what it promises.\n\n**Who gives it.** Every sale by a merchant who deals in goods of the kind includes the warranty. A business selling something outside its line, such as a furniture dealer selling its old van, does not give it.\n\n**What it promises.** Merchantable goods are:\n\n- Fit for the **ordinary purposes** for which such goods are used,\n- Of **fair average quality** for goods of that description,\n- Able to **pass without objection in the trade**,\n- Adequately **packaged and labeled**, and conform to any statements on the label.\n\nThe standard is ordinary and average. It does not promise the best goods on the market, and it does not promise that goods will work for an unusual use.\n\n| Buyer | Seller deals in goods of the kind? | Goods fail the standard? | Claim? |\n|---|---|---|---|\n| Grizzly: dishwasher leaks in normal use | Yes, an appliance dealer | Yes, unfit for ordinary use | Yes |\n| Kodiak: used van from a furniture dealer | No | Not reached | No |\n| Panda: interior paint on an outdoor fence | Yes | No, an outdoor fence is not an ordinary use | No |\n| Ava: drill of fair average quality | Yes | No, fair average quality is enough | No |\n\nOnly Grizzly passes both tests. See [Implied Warranty of Merchantability](/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-merchantability).",
+      "text": "The implied warranty of merchantability is given only by a merchant who deals in goods of the kind. A furniture dealer selling its old van gives none.\n\nMerchantable goods must, among other things:\n\n- be **fit for the ordinary purposes** of such goods,\n- be of **fair average quality**,\n- **pass without objection in the trade**, and\n- be adequately **packaged and labeled**, matching the label's statements.\n\nThe warranty does not promise the best goods or fitness for unusual uses. Only Grizzly has both a merchant seller and goods that fail the standard. See [Implied Warranty of Merchantability](/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-merchantability).",
       "followups": [
         "Can a merchant disclaim the warranty of merchantability?",
         "What does \"pass without objection in the trade\" mean?",
         "Does merchantability cover the packaging and label?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00261.mcq-explain-choices": 1,
-    "MCQ-REG-00261.mcq-concept": 1,
+    "MCQ-REG-00261.mcq-explain-choices": 2,
+    "MCQ-REG-00261.mcq-concept": 2,
     "MCQ-REG-00261.mcq-remember": 1
   }
 }

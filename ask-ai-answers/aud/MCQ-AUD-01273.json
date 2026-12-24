@@ -3,33 +3,33 @@
   "hash": "e3cee2379664",
   "answers": [
     {
-      "id": "MCQ-AUD-01273.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01273.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is setting performance materiality for the audit. Professional judgment covers the auditor's own decisions about the audit; the accounting choices in the financial statements belong to management, and the auditor's judgment is whether they are reasonable.\n\n**Choosing useful lives for the new equipment.** Useful lives are an accounting estimate, and the estimate is management's. The auditor's judgment comes in deciding whether management's methods, assumptions, and data are reasonable, not in picking the lives.\n\n**Selecting a revenue recognition policy for the new line.** Selecting and applying accounting policies is part of preparing the financial statements, which is management's responsibility. The team evaluates whether the policy is appropriate; it does not choose it.\n\n**Drafting the note on significant accounting policies.** The notes are part of the financial statements, so they are management's too. The team's judgment is whether the statements, notes included, are free of material misstatement.\n\n**Setting performance materiality for the audit.** This is the auditor's own decision and one of the areas that call for the most judgment, along with materiality for the financial statements as a whole, risk assessment, the nature, timing, and extent of procedures, evaluating estimates and evidence, and forming the opinion.\n\n| Decision | Whose? |\n|---|---|\n| Useful lives | Management's estimate |\n| Revenue policy | Management's choice |\n| Policy note | Management's statements |\n| Performance materiality | Auditor's judgment |",
+      "text": "The answer is setting performance materiality. The auditor's professional judgment covers decisions about the audit. Accounting choices belong to management, and the auditor judges whether they are reasonable.\n\n**Choosing useful lives for the new equipment.** This is management's accounting estimate. The auditor evaluates its methods, assumptions, and data but does not pick the lives.\n\n**Selecting a revenue recognition policy for the new line.** Preparing the statements, including choosing policies, is management's responsibility. The team only evaluates whether the policy is appropriate.\n\n**Drafting the note on significant accounting policies.** Notes are part of the financial statements, so management prepares them. The team judges whether they are free of material misstatement.\n\n**Setting performance materiality for the audit.** This is the answer. It is the auditor's own decision and one that calls for much judgment.",
       "followups": [
         "How must the auditor document a significant judgment?",
         "Can two auditors reach different judgments on the same facts?",
         "How does the auditor evaluate management's useful lives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01273.mcq-concept.v1",
+      "id": "MCQ-AUD-01273.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests what professional judgment is and which decisions it covers.\n\nProfessional judgment is the application of relevant training, knowledge, and experience, within the context of auditing, accounting, and ethical standards, in making informed decisions about the appropriate course of action in the circumstances of the engagement. It is not a license to do whatever seems reasonable: a judgment must be grounded in the facts, consistent with the standards, and documented well enough that an experienced auditor with no connection to the engagement could understand its basis.\n\nThe areas that call for the most judgment shape the whole audit: materiality and performance materiality, risk assessment, the nature, timing, and extent of procedures, whether management's accounting estimates are reasonable, whether sufficient appropriate evidence has been obtained, and the opinion.\n\nAt Grizzly, the new equipment and product line call for decisions by management: useful lives, a revenue policy, and the policy note. Those belong to management as preparer of the financial statements. The audit team's own decisions are about how to plan and perform the audit, and setting performance materiality is one of the central ones. The team's judgment then extends to whether management's choices are reasonable.\n\nSee [Professional Judgment](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-judgment) for the definition and the table of judgment areas.",
+      "text": "Professional judgment is applying training, knowledge, and experience, within auditing, accounting, and ethical standards, to decide what is appropriate on the engagement. A judgment must fit the facts and standards and be documented so an experienced auditor unconnected to the engagement can understand it.\n\nIt matters most for materiality and performance materiality, risk assessment, the nature, timing, and extent of procedures, reasonableness of estimates, sufficiency of evidence, and the opinion.\n\nAt Grizzly, useful lives, the revenue policy, and the note are management's. Performance materiality is the audit team's.\n\nSee [Professional Judgment](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-judgment).",
       "followups": [
         "Why must a significant judgment be documented?",
         "Is judgment a license to skip procedures?",
         "How does judgment work with professional skepticism?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01273.mcq-explain-choices": 1,
-    "MCQ-AUD-01273.mcq-concept": 1,
+    "MCQ-AUD-01273.mcq-explain-choices": 2,
+    "MCQ-AUD-01273.mcq-concept": 2,
     "MCQ-AUD-01273.mcq-remember": 1
   }
 }

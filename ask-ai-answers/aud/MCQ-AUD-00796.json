@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00796.mcq-concept.v1",
+      "id": "MCQ-AUD-00796.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor spots related parties that management has not identified.\n\nInquiry of management is the starting point, but it is not enough, because the risk is precisely that management leaves something out. So throughout the audit the auditor stays alert for transactions whose terms or counterparties suggest a related party. The chapter's warning signs:\n\n- Prices or terms far from market, such as a loan to an officer at no interest or a purchase at twice the going rate\n- Complex structures or entities with no apparent economic substance\n- Transactions with no sensible business purpose\n- Sales to or purchases from parties that share an address, owner, or officer with the entity\n\nThe logic: unrelated parties bargain for their own interests, so a deal no independent party would accept points to someone with influence on the other side. Size and importance do not. A big customer or a sole supplier on ordinary terms is a concentration.\n\nGrizzly's equipment purchase hits two signs at once: twice the market price, from a newly formed company. The other three choices are large or important relationships on ordinary terms. So the equipment purchase most likely indicates an undisclosed related party. See [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
+      "text": "Management may leave related parties out, so asking is not enough. Throughout the audit, the auditor watches for transactions whose terms or counterparties suggest one:\n\n- Prices or terms far from market, such as an interest-free loan to an officer or a purchase at twice the going rate\n- Complex structures or entities with no apparent economic substance\n- Transactions with no sensible business purpose\n- Dealings with parties that share an address, owner, or officer with the entity\n\nA deal no independent party would accept suggests influence on the other side. Size alone does not: a big customer or sole supplier on ordinary terms is just a concentration.\n\nGrizzly paid twice the market price to a new company, which points to an undisclosed related party.\n\nSee [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
       "followups": [
         "Which records help identify related parties?",
         "What are significant unusual transactions?",
         "What does the auditor do after finding an undisclosed party?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00796.mcq-explain-choices": 1,
-    "MCQ-AUD-00796.mcq-concept": 1,
+    "MCQ-AUD-00796.mcq-concept": 2,
     "MCQ-AUD-00796.mcq-remember": 1
   }
 }

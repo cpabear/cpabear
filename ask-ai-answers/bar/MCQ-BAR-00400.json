@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00400.mcq-concept.v1",
+      "id": "MCQ-BAR-00400.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how ABC analysis matches the effort of inventory control to an item's dollar usage.\n\nControl takes effort: counting, keeping records, calculating order sizes and safety stock, and reviewing them. That effort pays only where a lot of money flows through an item. For cheap items, the better strategy is nearly the opposite of tight control: hold plenty, reorder simply, and accept a little extra holding cost to avoid running out.\n\n| Class | Dollar usage | Control |\n|---|---|---|\n| A | High: often 70-80% of the total | Careful EOQ and safety stock, frequent review, accurate perpetual records, frequent counts |\n| C | Low: a small share of the total | Simple control, such as a two-bin system; large orders and generous safety stock |\n\nPanda's tent stakes have dollar usage of 200,000 × $0.20 = $40,000 a year, and Panda classes them as C items. Running out of a $0.20 stake could cost a tent sale, while holding extra stakes costs almost nothing. So the right control is a two-bin system with ample safety stock: when the first bin empties, Panda reorders, and the second bin covers usage until the order arrives. See [ABC Inventory Control](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#abc-inventory-control).",
+      "text": "Control takes effort, which pays only where much money flows through an item. Dollar usage is the units used in a year times unit cost.\n\n| Class | Dollar usage | Control |\n|---|---|---|\n| A | High | Careful EOQ and safety stock, frequent counts and review |\n| C | Low | Simple, such as a two-bin system, with large orders and ample safety stock |\n\nA stockout of a $0.20 stake could lose a tent sale, while extra stakes cost almost nothing. See [ABC Inventory Control](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#abc-inventory-control).",
       "followups": [
         "What controls do B items usually get?",
         "How is dollar usage calculated?",
         "Why are C items ordered in large quantities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00400.mcq-explain-choices": 1,
-    "MCQ-BAR-00400.mcq-concept": 1,
+    "MCQ-BAR-00400.mcq-concept": 2,
     "MCQ-BAR-00400.mcq-remember": 1
   }
 }

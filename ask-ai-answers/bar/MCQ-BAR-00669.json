@@ -3,16 +3,16 @@
   "hash": "d129a7325fc2",
   "answers": [
     {
-      "id": "MCQ-BAR-00669.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00669.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $425,000. Polar applies the equity method to Bruin's translated statements. Its shares of net income and of the translation adjustment both increase the investment, and dividends reduce it at the dollars received.\n\n**$415,000.** This leaves out Polar's share of the translation gain: $400,000 + $30,000 - $15,000 = $415,000. An equity method investor records its share of the investee's OCI, including the translation adjustment, in both the investment account and its own OCI: 25% × $40,000 = $10,000.\n\n**$425,000.** This is the answer: the $400,000 opening balance, plus 25% × $120,000 = $30,000 of equity in earnings, plus 25% × $40,000 = $10,000 of translation gain, less the dividend of 25% × CAD 80,000 = CAD 20,000 × $0.75 = $15,000. $400,000 + $30,000 + $10,000 - $15,000 = $425,000.\n\n**$440,000.** This leaves out the dividend: $400,000 + $30,000 + $10,000 = $440,000. Dividends from an equity method investee are a return of the investment and reduce its carrying amount.\n\n**$455,000.** This adds the whole translation gain: $400,000 + $30,000 + $40,000 - $15,000 = $455,000. Polar owns 25% of Bruin, so it records only its 25% share, $10,000.\n\nTwo facts are there to distract. The $350,000 Polar paid years ago is already built into the $400,000 carrying amount. The $0.78 year-end rate does not apply to the dividend, which reduces the investment at the $0.75 rate on the day it was received.",
+      "text": "The answer is $425,000. Polar applies the equity method to Bruin's translated figures: add 25% of income and translation gain, subtract dividends at the dollars received.\n\n**$415,000.** This leaves out Polar's share of the translation gain, 25% × $40,000 = $10,000.\n\n**$425,000.** This is the answer. Add income, 25% × $120,000 = $30,000, and gain, $10,000, to $400,000. Subtract the dividend, 25% × CAD 80,000 = CAD 20,000, at $0.75, or $15,000.\n\n**$440,000.** This leaves out the dividend. A dividend returns part of the investment, so it reduces the balance.\n\n**$455,000.** This adds the whole $40,000 translation gain. Polar owns only 25%.",
       "followups": [
         "What entries does Polar record for Bruin's Year 2 results?",
         "What happens to Polar's $10,000 when it sells the shares?",
         "Why isn't the dividend translated at the year-end rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00669.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00669.mcq-explain-choices": 1,
+    "MCQ-BAR-00669.mcq-explain-choices": 2,
     "MCQ-BAR-00669.mcq-concept": 1,
     "MCQ-BAR-00669.mcq-steps": 1
   }

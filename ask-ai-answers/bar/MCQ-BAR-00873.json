@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00873.mcq-concept.v1",
+      "id": "MCQ-BAR-00873.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which interfund payments are transfers, and how a component unit's presentation decides the answer for payments to it.\n\nA **transfer** is a flow between the government's own funds with no repayment and no exchange. The paying fund reports an other financing use, and the receiving fund an other financing source. Two related rules sort the rest of Bear City's payments:\n\n- **Component units.** A blended component unit is reported as one of the government's funds, so a subsidy to it is a transfer. A discretely presented component unit is not, so a subsidy to it is reported as if paid to an outside party: an expenditure.\n- **Loans not repaid.** A loan is a receivable in the lending fund, but the part not expected to be repaid within a reasonable time is reported as a transfer.\n\n| Payment | Classification | Other financing uses |\n|---|---|--:|\n| Transit authority subsidy (discretely presented), $500,000 | Expenditure | $0 |\n| Housing authority subsidy (blended), $200,000 | Transfer out | 200,000 |\n| Capital projects fund, no repayment, $700,000 | Transfer out | 700,000 |\n| Parking fund loan, part not repaid, $100,000 | Transfer out | 100,000 |\n| Parking fund loan, rest, $200,000 | Receivable | 0 |\n| Total | | $1,000,000 |\n\nSee [Interfund Activity in the Operating Statement](/bar/governmental-financial-statements/governmental-funds-financial-statements#interfund-activity-in-the-operating-statement).",
+      "text": "A **transfer** is a flow between the government's own funds with no repayment and no exchange. The paying fund reports an other financing use.\n\n- **Component units.** Blended ones are the government's funds, so payments to them are transfers. Discretely presented ones are not, so payments are expenditures.\n- **Loans not repaid.** A loan is a receivable, but the part not expected back within a reasonable time is a transfer.\n\nSee [Interfund Activity in the Operating Statement](/bar/governmental-financial-statements/governmental-funds-financial-statements#interfund-activity-in-the-operating-statement).",
       "followups": [
         "Would a loan to the transit authority be an expenditure?",
         "What does the capital projects fund report for the $700,000?",
         "What does the general fund report as expenditures here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00873.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00873.mcq-explain-choices": 1,
-    "MCQ-BAR-00873.mcq-concept": 1,
+    "MCQ-BAR-00873.mcq-concept": 2,
     "MCQ-BAR-00873.mcq-steps": 1
   }
 }

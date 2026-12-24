@@ -3,33 +3,33 @@
   "hash": "7691811b9416",
   "answers": [
     {
-      "id": "MCQ-REG-00889.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00889.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the election ends on June 1, 2027, the date of the sale. The sale breaks two S corporation rules at once, and when a corporation ceases to be eligible, the election ends on the date of the disqualifying event.\n\n**It ends on June 1, 2027, the date of the sale.** This is the answer. Kodiak Ventures LP is a partnership, and a partnership is not an eligible shareholder. Convertible preferred stock carries rights to distributions and liquidation proceeds that the founders' common stock lacks, so it is a second class of stock. Either problem alone would end the election. Cub Robotics' S corporation year runs from January 1 through May 31, 2027, and it is a C corporation from June 1.\n\n**It ends on January 1, 2028, the start of the next tax year.** This borrows the rule for a voluntary revocation filed after the 15th day of the 3rd month, which takes effect at the start of the following year. Ceasing to be eligible is not a revocation; it ends the election on the day it happens.\n\n**It continues, because preferred stock may be nonvoting.** Differences in voting rights alone are allowed, so nonvoting common stock would be fine. But preferred stock also differs in its rights to distributions and liquidation proceeds, which makes it a second class whether or not it votes. And the buyer would still be ineligible.\n\n**It continues, because the fund's partners are individuals.** A partnership cannot hold S corporation stock, whoever its partners are. The rules do not look through the fund to its investors. And the preferred stock would end the election anyway.",
+      "text": "The answer is that the election ends on June 1, 2027, the date of the sale. The sale brings in an ineligible shareholder and a second class of stock, and the election ends on the date of the disqualifying event.\n\n**It ends on June 1, 2027, the date of the sale.** This is the answer. A partnership cannot hold S corporation stock, and preferred stock has different distribution and liquidation rights. Either alone ends it.\n\n**It ends on January 1, 2028, the start of the next tax year.** That timing applies to a revocation filed after the 15th day of the 3rd month, not to losing eligibility.\n\n**It continues, because preferred stock may be nonvoting.** Only voting differences are allowed. Preferred stock differs in economic rights too.\n\n**It continues, because the fund's partners are individuals.** The rules do not look through a partnership to its partners.",
       "followups": [
         "What if Kodiak had bought common stock instead?",
         "What if a U.S. citizen had bought the preferred stock?",
         "Why do venture investors expect a C corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00889.mcq-concept.v1",
+      "id": "MCQ-REG-00889.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two S corporation eligibility rules and what happens when a corporation breaks one.\n\nIn plain English, an S corporation is a corporation allowed to pass its income through to a small, simple group of owners. To keep that status it may have only eligible shareholders, no more than 100 of them, and one class of stock. Eligible shareholders are individuals who are U.S. citizens or residents, estates, and certain trusts and exempt organizations; a partnership or a corporation is not. Shares may differ in voting rights, but not in their rights to distributions or liquidation proceeds.\n\nWhen a corporation stops meeting a requirement, the election ends on the date of the disqualifying event, not at year-end. The S corporation year ends the day before, and a C corporation year begins that day.\n\n| What happens | When the election ends |\n|---|---|\n| Ceasing to be eligible: an ineligible shareholder, a second class of stock, or a 101st shareholder | The date of the event |\n| A revocation filed after the 15th day of the 3rd month, naming no date | The start of the next tax year |\n\nApply it to Cub Robotics. On June 1, 2027, it sells convertible preferred stock to Kodiak Ventures LP. The buyer is a partnership, and the stock is a second class, so the election ends on June 1, 2027. Cub files a short S corporation return through May 31 and is a C corporation from June 1. Venture deals almost always involve a partnership investor and preferred stock, which is why venture-backed startups are rarely S corporations. See [S corporation limits](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#s-corporation-limits).",
+      "text": "An S corporation may have only eligible shareholders, no more than 100, and one class of stock. Partnerships and corporations are not eligible. Shares may differ in voting rights but not in distribution or liquidation rights.\n\n| Event | When the election ends |\n|---|---|\n| Losing eligibility | The date of the event |\n| Revocation filed after the 15th day of the 3rd month, naming no date | Start of the next tax year |\n\nCub's S year runs through May 31, and it is a C corporation from June 1. Venture deals usually involve a partnership investor and preferred stock, so venture-backed startups are rarely S corporations.\n\nSee [S corporation limits](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#s-corporation-limits).",
       "followups": [
         "Why is preferred stock a second class but nonvoting common isn't?",
         "How many shareholders can an S corporation have?",
         "Would a sale to a foreign individual also end the election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00889.mcq-explain-choices": 1,
-    "MCQ-REG-00889.mcq-concept": 1,
+    "MCQ-REG-00889.mcq-explain-choices": 2,
+    "MCQ-REG-00889.mcq-concept": 2,
     "MCQ-REG-00889.mcq-remember": 1
   }
 }

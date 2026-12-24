@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00914.mcq-concept.v1",
+      "id": "MCQ-AUD-00914.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a point the sample reports could hide: in comparative statements, the opinion on each year stands on its own.\n\nThe chapter's qualified sample qualifies both years because Bear's inventories needed write-downs at both year-ends. That is not automatic. Both the AICPA's and the PCAOB's standards let the auditor express a qualified or adverse opinion, disclaim an opinion, or add an emphasis or explanatory paragraph for one or more statements or periods while expressing a different opinion on the rest.\n\nThe test for each period is simple: are that period's statements misstated?\n\n| Period | Polar's facts | Opinion |\n|---|---|---|\n| Year 2 | No warranty liability for the new line; material, not pervasive | Qualified |\n| Year 1 | No misstatements; the product line did not exist yet | Unmodified |\n\nPolar's misstatement begins with Year 2 sales, so it reaches the Year 2 balance sheet (the missing liability) and the Year 2 income statement (the missing expense) and nothing in Year 1. The auditor qualifies the opinion on the Year 2 statements, expresses an unmodified opinion on the Year 1 statements, and describes and quantifies the effects for Year 2 alone.\n\nThat is why the answer is qualified; unmodified. See [Different Opinions for Different Years](/aud/completing-the-audit-and-reporting/sample-audit-reports#different-opinions-for-different-years).",
+      "text": "In comparative statements, the opinion on each year stands on its own. The auditor may qualify or give an adverse opinion on one period and a different opinion on another. The test for each period is whether that period's statements are misstated.\n\n| Period | Polar's facts | Opinion |\n|---|---|---|\n| Year 2 | No warranty liability for the new line; material, not pervasive | Qualified |\n| Year 1 | No misstatements; the product line did not exist yet | Unmodified |\n\nSo the answer is qualified; unmodified, and the report quantifies the effects for Year 2 only. See [Different Opinions for Different Years](/aud/completing-the-audit-and-reporting/sample-audit-reports#different-opinions-for-different-years).",
       "followups": [
         "Why did the chapter's sample qualify both years?",
         "Does this rule apply to issuer reports as well?",
         "What does the qualified Year 2 opinion sentence say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00914.mcq-explain-choices": 1,
-    "MCQ-AUD-00914.mcq-concept": 1,
+    "MCQ-AUD-00914.mcq-concept": 2,
     "MCQ-AUD-00914.mcq-remember": 1
   }
 }

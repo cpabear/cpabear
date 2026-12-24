@@ -3,33 +3,33 @@
   "hash": "df31bcf63924",
   "answers": [
     {
-      "id": "MCQ-AUD-00313.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00313.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to have human resources approve each new employee. The clerk now authorizes new employees (by adding them with no approval), records the hours, and has custody of the paychecks. Moving the authorization to a department independent of payroll means the clerk can no longer create a fictitious employee alone.\n\n**Have human resources approve each new employee.** This is the answer. A fictitious employee has to get into the payroll master file before anyone can be paid, and HR approval closes that door. To add a fake name, the clerk would now need someone in HR to collude.\n\n**Pay all employees by direct deposit rather than by check.** This changes how pay is delivered, not who controls it. The clerk could enter his or her own bank account as the fictitious employee's, so the incompatible duties are still combined.\n\n**Have a supervisor recompute gross pay on a sample of paychecks.** Recomputing gross pay tests the arithmetic. A fictitious employee's pay can be computed correctly from the hours the clerk entered, so the check finds nothing.\n\n**Require the clerk to take an annual two-week vacation.** A required vacation can bring a scheme to light while someone else does the work, but for the rest of the year the clerk can still authorize, record, and collect pay for a fictitious employee.\n\nHaving someone other than the clerk hand out the paychecks would also help, by separating custody, but that is not one of the choices.",
+      "text": "The answer is to have human resources approve each new employee. Then the clerk cannot create a fictitious employee alone.\n\n**Have human resources approve each new employee.** This is the answer. An independent department controls who gets onto the master file.\n\n**Pay all employees by direct deposit rather than by check.** The clerk could enter his or her own bank account for the fake employee.\n\n**Have a supervisor recompute gross pay on a sample of paychecks.** Recomputing tests the arithmetic only. A fake employee's pay can be calculated correctly from hours the clerk entered.\n\n**Require the clerk to take an annual two-week vacation.** This may expose a scheme, but the clerk keeps all the duties the rest of the year.",
       "followups": [
         "Why would separating paycheck distribution also help?",
         "How does collusion get around segregation of duties?",
         "What if Honey were too small to involve human resources?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00313.mcq-concept.v1",
+      "id": "MCQ-AUD-00313.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question applies segregation of duties to payroll, where the classic fraud is a fictitious employee.\n\nSegregation of duties keeps any one person from being able to both commit and conceal an error or fraud by separating three functions: authorization of transactions, recordkeeping, and custody of the related assets. When one person holds all three, a fraud needs no help from anyone.\n\nHoney's payroll clerk holds all three:\n\n| Function | The clerk's duty |\n|---|---|\n| Authorization | Adds new employees to the payroll master file with no one's approval, in effect authorizing them |\n| Recordkeeping | Enters each week's hours |\n| Custody | Hands out the paychecks |\n\nThe clerk could add a fictitious employee, enter hours for that person, and pocket the paycheck, and every record would agree.\n\nThe best fix breaks the chain at a point the fraud cannot get around. Having human resources, which is independent of payroll, approve every addition to the master file removes the clerk's ability to create the fictitious employee in the first place. The other choices leave all three duties with the clerk: direct deposit only changes where the pay goes, recomputing gross pay checks arithmetic the clerk can get right, and a vacation helps for two weeks a year. Separating paycheck distribution would also help, by removing custody.\n\nSo the best change is to have human resources approve each new employee. See [Segregation of Duties](/aud/internal-control/coso-framework#segregation-of-duties).",
+      "text": "Segregation of duties separates authorization, recordkeeping, and custody. Honey's clerk has all three: adds employees without approval, enters hours, and hands out paychecks. So the clerk could invent an employee and pocket the pay, with records that agree.\n\nThe best fix takes authorization away from the clerk: HR, independent of payroll, approves each new employee. Separating paycheck distribution would also help. See [Segregation of Duties](/aud/internal-control/coso-framework#segregation-of-duties).",
       "followups": [
         "Is HR approval of new employees a preventive control?",
         "What does ARC stand for in segregation of duties?",
         "Which compensating control fits a very small payroll?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00313.mcq-explain-choices": 1,
-    "MCQ-AUD-00313.mcq-concept": 1,
+    "MCQ-AUD-00313.mcq-explain-choices": 2,
+    "MCQ-AUD-00313.mcq-concept": 2,
     "MCQ-AUD-00313.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00028",
+  "hash": "4562e91091a6",
+  "answers": [
+    {
+      "id": "TBS-REG-00028.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The QBI deduction is generally 20% of qualified business income from a pass-through business. Above a taxable income threshold, limits phase in.\n\n- **What qualifies.** Wages earned as an employee are not QBI. Proprietor QBI is reduced by related deductions, such as half of self-employment tax and self-employed health insurance.\n- **Wage and property limit.** The component is limited to the greater of 50% of W-2 wages, or 25% of wages plus 2.5% of property basis (UBIA).\n- **Specified service businesses (SSTBs).** Fields such as consulting lose the benefit gradually across the phase-in range.\n- **Overall cap.** 20% of taxable income less net capital gain, including qualified dividends.\n\nThe Kerrigans are inside the range, so both limits apply only partly. See [Qualified Business Income (QBI) Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-business-income-qbi-deduction).",
+      "followups": [
+        "What makes a business a specified service business?",
+        "What is UBIA?",
+        "Does the QBI deduction reduce AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00028.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Activities (B2 to B4).** Cabinet manufacturing is a qualified business, not an SSTB. Consulting is an SSTB. Ansel's work as an employee is not a qualified business.\n2. **Phase-in (B2, second table).** Income is $463,500 - $403,500 = $60,000 over the threshold. That is $60,000 ÷ $150,000 = 40% of the range.\n3. **Halvard QBI (B3, second table).** Only the ordinary business income in box 1, $250,000, counts as QBI. Interest, capital gain, and distributions do not.\n4. **Advisory QBI (B4, second table).** Start with net profit and subtract the related self-employment tax and health insurance deductions: $170,000 - $12,010 - $7,990 = $150,000.\n5. **Halvard component (B5, second table).** The tentative amount is 20% × $250,000 = $50,000. The wage limit is the larger: 50% × $80,000 = $40,000. Phase in 40% of the $10,000 shortfall: $50,000 - $4,000 = $46,000.\n6. **Advisory component (B6, second table).** An SSTB keeps only 100% - 40% = 60%, giving QBI of $90,000, wages of $18,000, and property of $14,400. The tentative amount is $18,000, and the wage limit is $9,000. Phase in 40% of the $9,000 shortfall: $18,000 - $3,600 = $14,400.\n7. **Overall limit (B7, second table).** Take 20% of taxable income after removing net capital gain and qualified dividends: 20% × ($463,500 - $14,000 - $6,000) = $88,700.\n8. **Deduction (B8, second table).** Add the components, $46,000 + $14,400 = $60,400, which is below the cap.",
+      "followups": [
+        "What happens above the phase-in range?",
+        "Why are Ansel's wages not QBI?",
+        "Why do qualified dividends reduce the overall limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00028.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule K-1 from Halvard Cabinetry.** Box 1 and the two 17V lines feed Halvard's QBI and its wage and property limit. Decide which other boxes count as QBI. The note on what Halvard makes helps you classify it for the first table.\n\n**Kerrigan Advisory Summary.** The type of work classifies the practice. Use net profit and the two Schedule 1 items for QBI, and employee wages and property basis for the limit.\n\n**Draft Return Notes.** Taxable income places the Kerrigans in the phase-in range. Capital gain and qualified dividends matter for the overall limit. Ansel's W-2 covers the employee row. Decide whether the itemized total and child credit affect any entry.",
+      "followups": [
+        "How do the threshold and phase-in range work?",
+        "Which deductions reduce a proprietor's QBI?",
+        "How does the W-2 wage limit work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00028.tbs-concept": 1,
+    "TBS-REG-00028.tbs-steps": 1,
+    "TBS-REG-00028.tbs-exhibits": 1
+  }
+}

@@ -3,33 +3,33 @@
   "hash": "74a7103d277c",
   "answers": [
     {
-      "id": "MCQ-FAR-00310.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00310.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a software license, accounted for as internal-use software.\" Grizzly can take possession of the software without significant penalty and can feasibly run it elsewhere, so the arrangement includes a software license.\n\n**As a service contract, with the fees expensed over the term.** A cloud computing arrangement is a service contract only when the customer cannot take possession of the software without significant penalty, or cannot feasibly run it on its own or another company's hardware. Grizzly can do both, so this is not a service contract.\n\n**As a software license, accounted for as internal-use software.** This is the answer. Meeting both conditions means the arrangement includes a software license. Grizzly accounts for it as purchased internal-use software, an intangible asset amortized over its useful life.\n\n**As a lease, with a right-of-use asset and a lease liability.** Licenses of internal-use software are intangible assets and fall outside the lease standard, which covers property, plant, and equipment. Paying to use something for three years does not make it a lease.\n\n**As a service contract, with the fees capitalized as a prepaid asset.** This mixes up two rules. The arrangement is a license, not a service contract. And even in a service contract, the hosting fees are expensed as the service is received; only implementation costs are capitalized.\n\nThe $40,000 annual fee does not affect the answer. The classification turns only on the two conditions.",
+      "text": "The answer is \"As a software license, accounted for as internal-use software.\" Grizzly can take the software without significant penalty and can feasibly run it elsewhere.\n\n**As a service contract, with the fees expensed over the term.** That applies only if the customer lacks either of those two abilities. Grizzly has both.\n\n**As a software license, accounted for as internal-use software.** This is the answer. Grizzly records purchased internal-use software, an intangible asset, and amortizes it over its useful life.\n\n**As a lease, with a right-of-use asset and a lease liability.** Software licenses are intangible assets, outside the lease standard.\n\n**As a service contract, with the fees capitalized as a prepaid asset.** This is a license, not a service contract. Even in a service contract, only implementation costs are capitalized.",
       "followups": [
         "What if taking possession carried a significant penalty?",
         "How are implementation costs treated in a service contract?",
         "Is cash paid for the license investing or operating?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00310.mcq-concept.v1",
+      "id": "MCQ-FAR-00310.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the first question in any cloud computing arrangement: has the customer bought a software license, or a service?\n\nThe idea: \"cloud\" describes where the software runs, not what the customer has bought. If Grizzly can take the software and run it somewhere else whenever it likes, it effectively controls the software, which is what a license gives. If it can use the software only on the vendor's servers, it is buying a service.\n\nThe rule: a cloud computing arrangement includes a **software license** when both conditions are met:\n\n1. The customer has the contractual right to take possession of the software at any time without significant penalty.\n2. It is feasible for the customer to run the software on its own hardware or a third party's.\n\n| Both conditions met? | Accounting |\n|---|---|\n| Yes | Software license: purchased internal-use software, an intangible asset |\n| No | Service contract: fees expensed as the service is received; implementation costs follow the stage model |\n\nGrizzly's contract meets both: it can take possession without significant penalty, and it could run the software on its own servers or have another company host it. So the arrangement includes a software license, accounted for as internal-use software. See [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
+      "text": "\"Cloud\" only says where software runs. The question is whether the customer bought a license or a service.\n\nA cloud computing arrangement includes a **software license** only if both are true:\n\n1. The customer has the contractual right to take possession of the software at any time without significant penalty.\n2. It is feasible to run the software on its own hardware or a third party's.\n\n| Both conditions met? | Accounting |\n|---|---|\n| Yes | Software license: purchased internal-use software, an intangible asset |\n| No | Service contract: fees expensed as the service is received; implementation costs follow the stage model |\n\nGrizzly meets both, so it has a license.\n\nSee [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
       "followups": [
         "Why isn't this arrangement a lease?",
         "What if Grizzly could not run the software itself?",
         "How is the license amortized once recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00310.mcq-explain-choices": 1,
-    "MCQ-FAR-00310.mcq-concept": 1,
+    "MCQ-FAR-00310.mcq-explain-choices": 2,
+    "MCQ-FAR-00310.mcq-concept": 2,
     "MCQ-FAR-00310.mcq-remember": 1
   }
 }

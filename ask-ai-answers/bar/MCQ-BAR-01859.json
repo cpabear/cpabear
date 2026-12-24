@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01859.mcq-concept.v1",
+      "id": "MCQ-BAR-01859.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests closing the actual accounts and how the year-end encumbrance entry splits fund balance.\n\n**The idea.** At year-end, two different sets of accounts are closed. The budgetary accounts are reversed, which wipes out the plan. Separately, the actual accounts, what really came in and went out, are closed to fund balance, which changes it by the real surplus or deficit. Then any open orders the government means to honor are shown as an earmarked part of fund balance.\n\n**The rule.** Revenues, expenditures, and other financing sources and uses are temporary accounts, closed to fund balance at year-end. In the chapter's entries, the net is closed to unassigned fund balance. The entry that reports open purchase orders within assigned fund balance then moves the encumbered amount out of unassigned. That entry only moves amounts between classifications, so total fund balance does not change. The budgetary accounts play no part.\n\n**Applied here.** Bear City's actual results are $7,400,000 + $200,000 - $7,550,000 - $150,000 = -$100,000, so unassigned fund balance falls from $900,000 to $800,000. The $70,000 of open orders, payable from ordinary resources, moves to assigned, leaving $730,000 unassigned. Total fund balance is $800,000, and the $90,000 planned surplus never touches these accounts.\n\nSee [Closing the Actual Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-actual-accounts).",
+      "text": "At year-end, revenues, expenditures, and other financing sources and uses are closed to fund balance, here to unassigned.\n\nOpen purchase orders payable from ordinary general fund money then move from unassigned to **assigned**. The total fund balance does not change.\n\nThe budgetary accounts are reversed in their own entry, so Bear's planned $90,000 surplus plays no part here. See [Closing the Actual Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-actual-accounts).",
       "followups": [
         "How are the budgetary accounts closed at year-end?",
         "What if appropriations did not lapse?",
         "What entry re-establishes the orders in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01859.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01859.mcq-explain-choices": 1,
-    "MCQ-BAR-01859.mcq-concept": 1,
+    "MCQ-BAR-01859.mcq-concept": 2,
     "MCQ-BAR-01859.mcq-steps": 1
   }
 }

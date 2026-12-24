@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00849.mcq-concept.v1",
+      "id": "MCQ-AUD-00849.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what written representations are for and where they carry the most weight.\n\nThey do two jobs. They confirm management's responsibilities for the financial statements, and they support other audit evidence about specific matters, especially matters within management's knowledge that are hard to verify any other way. The rule that goes with them: written representations are necessary but not sufficient. They never replace a procedure the auditor could perform, and a representation that contradicts other evidence is a problem to investigate, not a tiebreaker in management's favor.\n\nSo the value of a representation depends on what other evidence exists:\n\n| Matter | Best evidence | Role of a representation |\n|---|---|---|\n| Cash at the bank | Bank confirmation and reconciliation | Adds little |\n| Inventory quantities | Observing the count and test counting | Adds little |\n| Fair value of a listed security | Quoted market prices | Not needed |\n| Intent to hold a debt security to maturity | Management's past actions, plus the representation | Important |\n\nWhen classification depends on what management plans to do, such as holding a debt security to maturity or refinancing a short-term loan on a long-term basis, the auditor looks at whether management's past actions fit the stated intent and obtains a written representation about it.\n\nKodiak's cash, inventory, and listed security can all be verified without relying on management. Its plan for the debt security cannot, which is why a written representation is most likely to be an important part of the evidence for management's intent to hold the security until it matures. See [What Written Representations Are For](/aud/completing-the-audit-and-reporting/written-representations#what-written-representations-are-for).",
+      "text": "Written representations confirm management's responsibilities and support other evidence, especially on matters within management's knowledge that are hard to verify otherwise. They are necessary but not sufficient. They never replace a procedure the auditor can perform, and one that contradicts other evidence must be investigated.\n\nSo their value depends on what other evidence exists. Cash has bank confirmations, inventory has observation and test counts, and a listed security has quoted prices.\n\nIntent is different. For holding a debt security to maturity, the auditor checks whether past actions fit the stated intent and obtains a representation about it. That makes it an important part of the evidence.\n\nSee [What Written Representations Are For](/aud/completing-the-audit-and-reporting/written-representations#what-written-representations-are-for).",
       "followups": [
         "Who should sign a representation about management's intent?",
         "Why are representations necessary but never sufficient?",
         "Does a plan to refinance debt need a representation too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00849.mcq-explain-choices": 1,
-    "MCQ-AUD-00849.mcq-concept": 1,
+    "MCQ-AUD-00849.mcq-concept": 2,
     "MCQ-AUD-00849.mcq-remember": 1
   }
 }

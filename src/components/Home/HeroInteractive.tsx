@@ -27,7 +27,7 @@ const TABS: { id: TabId; label: string; icon: LucideIcon }[] = [
 /** A section's code (FAR, AUD, ...), in a column of its own, so the full
  *  names after it line up. */
 function SectionCode({ id }: { id: SectionId }) {
-  return <span className={styles.pickerCode}>{examSection(id).code}</span>;
+  return <span className={clsx("cpab-code", styles.pickerCode)}>{examSection(id).code}</span>;
 }
 
 /** The trigger's moving light, in the link color, as on Dataslope's pickers. */

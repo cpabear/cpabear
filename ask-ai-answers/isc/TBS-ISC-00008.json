@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00008",
+  "hash": "2c209f8e0029",
+  "answers": [
+    {
+      "id": "TBS-ISC-00008.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A change control works only if each change is authorized, tested, and deployed the way the policy says for its type.\n\n- **Normal.** Approved and tested before deployment, and deployed by someone other than the developer.\n- **Emergency.** For outages or active attacks. Approval and testing may be completed after, by a set deadline.\n- **Standard.** Only listed, pre-authorized types skip approval.\n- **CI/CD pipeline.** Independent review before merging and required tests act as gates, and the gates' settings need protection.\n\nHere, compare each change's dates, people, and records with its real type, and each setting with section 4.4. See [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
+      "followups": [
+        "What makes a change an emergency?",
+        "Who may approve a standard change?",
+        "Where do controls sit in a CI/CD pipeline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00008.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **CHG-2214 (first table, B2).** The Sample of Changes shows deployment on April 16 but approval on April 20: Approved only after deployment.\n2. **CHG-2222 (B3).** A developer's note is not a staging test with results: No evidence of testing in staging.\n3. **CHG-2231 (B4).** L. Brandt wrote and deployed it: Deployed by its own developer.\n4. **CHG-2240 (B5).** Checkout was down, and testing and approval arrived the next business day: No exception.\n5. **CHG-2247 (B6).** The August 10 fix needed testing and approval by August 11 but got them August 18: Emergency change not completed by the next business day.\n6. **CHG-2252 (B7).** A tolerance change is not in the standard catalog: Normal change logged as a standard change.\n7. **CHG-2258 (B8).** Adding storage is catalog item SC-01: No exception.\n8. **Merge approvals (second table, B2).** The Customer Portal Pipeline Settings require one independent approval with no bypass, which is Consistent with the policy.\n9. **Regression stage (B3).** Allowing failure Lets a change that fails a test reach production.\n10. **Automatic deployment (B4).** The policy provides for it once every test passes: Consistent with the policy.\n11. **Configuration file (B5).** All 14 developers can edit it unreviewed: Lets the pipeline's gates be changed without approval.",
+      "followups": [
+        "Why can't a later approval fix CHG-2214?",
+        "Why does raising a match tolerance need approval?",
+        "Is automatic deployment a weakness in itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00008.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Change Control Policy.** This is your yardstick for every response. Note who approves and who deploys each type of change, what testing each type needs, when emergency paperwork is due, which three standard types exist, and the pipeline rules in section 4.4.\n\n**Sample of Changes.** It feeds the first table. For each ticket, check that the logged type fits the change described. Then compare the approval and deployment dates, the testing record, and whether the developer also deployed it.\n\n**Customer Portal Pipeline Settings.** Use the settings on approvals, the regression stage, deployment, and the configuration file for the second table. Compare each with section 4.4. The build history setting changes no response.",
+      "followups": [
+        "What is a standard change?",
+        "How should emergency changes be documented?",
+        "What protects a pipeline's configuration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00008.tbs-concept": 1,
+    "TBS-ISC-00008.tbs-steps": 1,
+    "TBS-ISC-00008.tbs-exhibits": 1
+  }
+}

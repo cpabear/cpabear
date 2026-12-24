@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00258.mcq-concept.v1",
+      "id": "MCQ-AUD-00258.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the fraud triangle, the three conditions generally present when fraud occurs. AU-C 240 organizes fraud risk factors around them.\n\n| Condition | What it means | Examples |\n|---|---|---|\n| Incentive or pressure | A reason to commit fraud | Earnings targets, bonuses tied to results, debt covenants, a declining industry |\n| Opportunity | Circumstances that allow fraud to be committed | Weak or absent controls, poor segregation of duties, ineffective oversight, management able to override controls |\n| Attitude or rationalization | A mindset that lets the person justify the act | Disregard for controls, frequent disputes with the auditor, \"Everyone does it\" |\n\nThe three work together. Pressure supplies the motive, rationalization quiets the conscience, and opportunity supplies the means. Internal controls act mainly on opportunity. They cannot remove pressure or rationalization, and management can override them.\n\nGrizzly's four factors sort onto the triangle. The earnings-based bonus and the declining industry are pressures. Frequent disputes with the auditor show an attitude. Only one executive dominating management without effective board oversight is an opportunity: with no one checking that executive, he or she can override controls and direct others to record or hide transactions. See [The Fraud Triangle](/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle).",
+      "text": "AU-C 240 sorts fraud risk factors into the three sides of the fraud triangle:\n\n| Condition | What it means | Examples |\n|---|---|---|\n| Incentive or pressure | A reason to commit fraud | Earnings targets, debt covenants |\n| Opportunity | A way to commit it | Weak controls or oversight, management override |\n| Attitude or rationalization | A mindset that justifies it | Disregard for controls, disputes with the auditor |\n\nInternal controls mainly reduce opportunity, though management can override them. Only the unchecked executive among Grizzly's factors is an opportunity.\n\nSee [The Fraud Triangle](/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle).",
       "followups": [
         "Must all three conditions be present for fraud to occur?",
         "How did the Sloth Security clerk's fraud fit the triangle?",
         "Which side of the triangle do controls affect most?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00258.mcq-explain-choices": 1,
-    "MCQ-AUD-00258.mcq-concept": 1,
+    "MCQ-AUD-00258.mcq-concept": 2,
     "MCQ-AUD-00258.mcq-remember": 1
   }
 }

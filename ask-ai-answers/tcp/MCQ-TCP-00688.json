@@ -3,28 +3,28 @@
   "hash": "c90c09cfeeb1",
   "answers": [
     {
-      "id": "MCQ-TCP-00688.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00688.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000. Recapture is computed asset by asset and can never exceed an asset's gain, so only Machine A produces any.\n\n**$5,000.** This nets the two machines first: Machine A's $20,000 gain less Machine B's $15,000 loss. Recapture is applied to each asset sold at a gain before any netting, so Machine B's loss cannot reduce Machine A's recapture. The loss goes into the §1231 netting instead.\n\n**$20,000.** This is the answer. Machine A's adjusted basis is $100,000 - $70,000 = $30,000, so its gain is $50,000 - $30,000 = $20,000. That is less than its $70,000 of depreciation, so all $20,000 is §1245 recapture. Machine B's adjusted basis is $80,000 - $30,000 = $50,000, so its sale for $35,000 is a $15,000 loss, with nothing to recapture.\n\n**$70,000.** This recaptures all of Machine A's depreciation. Recapture is the lesser of the gain or the depreciation, and Machine A's gain is only $20,000. The other $50,000 of depreciation was never recovered by the sale, so there is nothing to recapture.\n\n**$100,000.** This recaptures the depreciation on both machines: $70,000 + $30,000. Recapture is limited to each asset's gain, and Machine B has no gain.\n\nGrizzly reports $20,000 of ordinary income from Machine A. Machine B's $15,000 loss is a §1231 loss, and with no other §1231 transactions it is a net §1231 loss, which is ordinary too.",
+      "text": "The answer is $20,000. Recapture is figured asset by asset and cannot exceed that asset's gain, so only Machine A has any.\n\n**$5,000.** This nets A's $20,000 gain with B's $15,000 loss first. Recapture comes before netting.\n\n**$20,000.** This is the answer. A's basis is $100,000 - $70,000 = $30,000, so its gain is $50,000 - $30,000 = $20,000, all recapture. B's basis is $80,000 - $30,000 = $50,000, so selling at $35,000 is a loss.\n\n**$70,000.** This recaptures all of A's depreciation. Recapture is limited to A's $20,000 gain.\n\n**$100,000.** This adds both machines' depreciation, $70,000 + $30,000. B has no gain to recapture.",
       "followups": [
         "How is Machine B's $15,000 loss deducted?",
         "What if Machine B had sold for $60,000?",
         "Can recapture ever turn a gain into a loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00688.mcq-concept.v2",
+      "id": "MCQ-TCP-00688.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests two limits on §1245 recapture: it is measured asset by asset, and it can never create or increase a loss.\n\nIn plain English, recapture claws back depreciation only to the extent a sale actually recovered it. If a machine sells for less than its depreciated basis, the depreciation did not produce any gain, so there is nothing to claw back. And each asset stands alone: a loss on one machine does not shrink the recapture on another.\n\nThe rules:\n\n1. **§1245 recapture** is the lesser of the asset's gain or the depreciation taken on that asset.\n2. An asset **sold at a loss** has no recapture; its loss is a §1231 loss.\n3. Recapture comes **before** the §1231 netting, so losses offset only §1231 gains, not recapture.\n\nGrizzly's two machines:\n\n| | Machine A | Machine B |\n|---|---:|---:|\n| Adjusted basis | $30,000 | $50,000 |\n| Sale price | 50,000 | 35,000 |\n| Gain (loss) | 20,000 | (15,000) |\n| §1245 recapture | 20,000 | 0 |\n| §1231 gain (loss) | 0 | (15,000) |\n\nOnly Machine A has recapture, and it is capped at its $20,000 gain. That is why the answer is $20,000. See [Sale at a Loss](/tcp/property-transactions/gains-and-losses-on-asset-disposition#sale-at-a-loss).",
+      "text": "Recapture takes back depreciation only as far as a sale actually recovered it, and each asset stands alone.\n\n- §1245 recapture is the lesser of the asset's gain or the depreciation taken on it.\n- An asset sold at a loss has no recapture. Its loss is a §1231 loss.\n- Recapture comes before the §1231 netting, so a loss cannot reduce another asset's recapture.\n\nOnly Machine A was sold at a gain, so its recapture is capped at that $20,000 gain. See [Sale at a Loss](/tcp/property-transactions/gains-and-losses-on-asset-disposition#sale-at-a-loss).",
       "followups": [
         "Why does recapture come before §1231 netting?",
         "Would a gift of Machine A trigger recapture?",
         "Does Grizzly's corporate status change the §1245 result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00688.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00688.mcq-explain-choices": 2,
-    "MCQ-TCP-00688.mcq-concept": 2,
+    "MCQ-TCP-00688.mcq-explain-choices": 3,
+    "MCQ-TCP-00688.mcq-concept": 3,
     "MCQ-TCP-00688.mcq-steps": 2
   }
 }

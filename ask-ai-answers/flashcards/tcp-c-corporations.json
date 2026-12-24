@@ -6,9 +6,9 @@
       "hash": "77f7b8c402af",
       "answers": [
         {
-          "id": "tcp-c-corporations.nol-dividends-received-deduction.card-plain.v1",
+          "id": "tcp-c-corporations.nol-dividends-received-deduction.card-plain.v2",
           "preset": "card-plain",
-          "text": "A company that owns stock in another company gets to ignore part of the dividends it receives, because the payer already paid tax on that money. That is the dividends-received deduction, half the dividend here.\n\nIn a normal year there is a brake on it, tied to the company's income. The brake comes off when the full deduction leaves the company with a loss. This company is already $20,000 in the red from its business, so the whole $50,000 counts and makes the loss that much bigger. No one spent that $50,000. It is a deduction on paper, and it can still cut tax in a later year.",
+          "text": "A company that receives dividends on stock may deduct part of them, here half. Normally the company's income limits that deduction. The limit drops away when the full deduction creates or increases a loss. This company is already $20,000 in the red, so the whole $50,000 counts and can save tax in another year.",
           "followups": [
             "When does the taxable income limit apply?",
             "Why don't charitable gifts add to the loss?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "tcp-c-corporations.nol-dividends-received-deduction.card-plain": 1,
+        "tcp-c-corporations.nol-dividends-received-deduction.card-plain": 2,
         "tcp-c-corporations.nol-dividends-received-deduction.card-steps": 1,
         "tcp-c-corporations.nol-dividends-received-deduction.card-matters": 1
       }
@@ -241,9 +241,9 @@
       "hash": "1c7e19841a40",
       "answers": [
         {
-          "id": "tcp-c-corporations.section-382-ownership-change.card-plain.v1",
+          "id": "tcp-c-corporations.section-382-ownership-change.card-plain.v2",
           "preset": "card-plain",
-          "text": "A company with big past losses is worth something to a profitable buyer, just for the tax savings. The law does not want losses bought and sold like that. So it watches who owns the company, and if new owners take over, it slows the use of the old losses to a trickle.\n\n\"Take over\" has an exact meaning. Look back three years, and add up how much the large owners' stakes have grown. If the growth is more than 50 percentage points in all, there has been a change. It does not matter if one person did it or several, in one purchase or five.",
+          "text": "The law does not want profitable buyers acquiring companies just to use their past losses. So if ownership shifts enough, the old losses can be used only up to a yearly limit. To test it, look back three years and add up how much the large owners' stakes grew. More than 50 percentage points is a change.",
           "followups": [
             "How is the annual limit computed?",
             "Do sales between small shareholders count?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "tcp-c-corporations.section-382-ownership-change.card-plain": 1,
+        "tcp-c-corporations.section-382-ownership-change.card-plain": 2,
         "tcp-c-corporations.section-382-ownership-change.card-example": 1,
         "tcp-c-corporations.section-382-ownership-change.card-matters": 1
       }
@@ -570,9 +570,9 @@
       "hash": "e24157012b8e",
       "answers": [
         {
-          "id": "tcp-c-corporations.section-351-basis-formulas.card-plain.v1",
+          "id": "tcp-c-corporations.section-351-basis-formulas.card-plain.v2",
           "preset": "card-plain",
-          "text": "Section 351 postpones tax; it does not cancel it. Basis is where the postponed tax is stored. The shareholder's stock keeps the old cost of the property, and so does the property itself in the company's hands. Whoever sells first will show the gain that was skipped.\n\nThe adjustments follow from that. Cash taken out, or a debt the company takes over, is part of your cost coming back, so your basis falls. Any gain you were taxed on raises basis, so that you are not taxed on it again. The company adds the same gain to the property, because tax has now been paid on that part.",
+          "text": "Section 351 postpones tax, and basis keeps track of what is still untaxed. Cash you take out, or debt the company takes over, returns part of your cost, so your basis falls. Gain you already paid tax on raises it, so you are not taxed twice. The company adds that same gain to its basis in the property.",
           "followups": [
             "Why do liabilities lower stock basis?",
             "When is the corporation's basis limited to FMV?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "tcp-c-corporations.section-351-basis-formulas.card-plain": 1,
+        "tcp-c-corporations.section-351-basis-formulas.card-plain": 2,
         "tcp-c-corporations.section-351-basis-formulas.card-example": 1,
         "tcp-c-corporations.section-351-basis-formulas.card-matters": 1
       }
@@ -676,9 +676,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.liabilities-assumed-by-corporation.card-example.v1",
+          "id": "tcp-c-corporations.liabilities-assumed-by-corporation.card-example.v2",
           "preset": "card-example",
-          "text": "Sam forms Kodiak Co. alone, giving it land worth $200,000 with a basis of $60,000 for all of its stock. Kodiak takes over a debt on the land.\n\n- **An old purchase mortgage of $75,000.** It exceeds basis by $75,000 - $60,000 = **$15,000**, which is Sam's gain. Stock basis is $60,000 - $75,000 + $15,000 = $0.\n- **A $40,000 loan Sam took out last week and spent on a boat.** It is below basis, so the first test is met. But it has no business purpose, so all **$40,000** is boot. Sam's realized gain is $140,000, so the full $40,000 is recognized.\n\nThe smaller debt costs Sam more, because of why it was there.",
+          "text": "Sam alone forms Kodiak Co. for all its stock, giving it land worth $200,000 with a basis of $60,000. Kodiak takes over a debt on the land.\n\n- **An old purchase mortgage of $75,000:** it exceeds basis, so $75,000 - $60,000 = **$15,000** is Sam's gain.\n- **A $40,000 loan taken out last week to buy a boat:** it is below basis, but has no business purpose. All **$40,000** is boot, and Sam's $140,000 realized gain means all of it is taxed.",
           "followups": [
             "What if Sam also put in $20,000 of cash?",
             "What is Kodiak's basis in the land each time?",
@@ -702,7 +702,7 @@
       ],
       "versions": {
         "tcp-c-corporations.liabilities-assumed-by-corporation.card-plain": 1,
-        "tcp-c-corporations.liabilities-assumed-by-corporation.card-example": 1,
+        "tcp-c-corporations.liabilities-assumed-by-corporation.card-example": 2,
         "tcp-c-corporations.liabilities-assumed-by-corporation.card-matters": 1
       }
     },
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.stock-for-services.card-matters.v1",
+          "id": "tcp-c-corporations.stock-for-services.card-matters.v2",
           "preset": "card-matters",
-          "text": "One generous grant of shares can bring a tax bill to every founder. In a company where the property has grown by $400,000, giving 25% to the partner who brings only skill costs the others $80,000 at a 20% rate, in a year when no one has been paid any cash. The partner is taxed too, on shares that cannot be sold.\n\nThe cure is in the numbers and the timing. Keep the stock issued for services to 20% or less, or have that person contribute real property too, more than a token. A lawyer or CPA who sees the plan before anything is signed can spot this in minutes.",
+          "text": "One grant of shares for services can tax every founder. If the property has grown $400,000 in value, giving 25% to the partner who brings only skill costs the others $80,000 at 20%, with no cash received.\n\nA plan caught early can be fixed: keep service stock at 20% or less, or have that person also contribute more than token property.",
           "followups": [
             "How much property is more than a token?",
             "Do later stock grants undo Section 351?",
@@ -797,7 +797,7 @@
       "versions": {
         "tcp-c-corporations.stock-for-services.card-plain": 1,
         "tcp-c-corporations.stock-for-services.card-example": 1,
-        "tcp-c-corporations.stock-for-services.card-matters": 1
+        "tcp-c-corporations.stock-for-services.card-matters": 2
       }
     },
     {
@@ -1381,9 +1381,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.related-shareholder-liquidation-losses.card-example.v1",
+          "id": "tcp-c-corporations.related-shareholder-liquidation-losses.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is owned 60% by Ava and 40% by Ben, who are unrelated. It liquidates with $40,000 of cash and a machine it bought years ago, with a basis of $90,000 and an FMV of $60,000.\n\n- **Machine to Ava, cash to Ben:** each gets the right total value, but the machine went to Ava alone. That is not pro rata, so the $30,000 loss is **disallowed**.\n- **Machine and cash each shared 60/40:** the distribution is pro rata, and the machine was not contributed. The $30,000 loss is **allowed**.\n- **Shared 60/40, but Ava had contributed the machine three years ago:** the loss on Ava's share, 60% × $30,000 = $18,000, is disallowed.",
+          "text": "Grizzly Inc. is owned 60% by Ava and 40% by Ben, who are unrelated. It liquidates with $40,000 of cash and a machine it bought years ago, with a basis of $90,000 and FMV of $60,000, a $30,000 loss.\n\n- **Machine to Ava alone:** not pro rata, so the loss is **disallowed**.\n- **Everything shared 60/40:** the loss is **allowed**.\n- **Shared 60/40, but Ava contributed the machine three years ago:** Ava's share, 60% × $30,000 = $18,000, is disallowed.",
           "followups": [
             "What if the machine went to Ben alone?",
             "What if Grizzly sold the machine to an outsider?",
@@ -1407,7 +1407,7 @@
       ],
       "versions": {
         "tcp-c-corporations.related-shareholder-liquidation-losses.card-plain": 1,
-        "tcp-c-corporations.related-shareholder-liquidation-losses.card-example": 1,
+        "tcp-c-corporations.related-shareholder-liquidation-losses.card-example": 2,
         "tcp-c-corporations.related-shareholder-liquidation-losses.card-matters": 1
       }
     },
@@ -1604,9 +1604,9 @@
       "hash": "1d69c0d21139",
       "answers": [
         {
-          "id": "tcp-c-corporations.debt-vs-equity-features.card-plain.v1",
+          "id": "tcp-c-corporations.debt-vs-equity-features.card-plain.v2",
           "preset": "card-plain",
-          "text": "An owner can put money into a company in two ways: lend it, or invest it. On paper it is easy to call an investment a loan, and tempting, because the company can deduct interest but not dividends.\n\nSo the law asks whether a stranger would recognize this as a loan. A real lender wants a date for repayment, fair interest, and payments that actually arrive, and would not lend to a company that has almost nothing of its own at stake. No single item settles it. But the more the \"loan\" depends on the business doing well, the more it looks like a share in it.",
+          "text": "Owners like to call their investment a loan, because the company can deduct interest but not dividends. So the law asks whether an outside lender would see a real loan: a repayment date, fair interest, payments actually made, and a company not overloaded with debt. No single item settles it.",
           "followups": [
             "What does thinly capitalized mean?",
             "What happens to repayments if it is really equity?",
@@ -1641,7 +1641,7 @@
         }
       ],
       "versions": {
-        "tcp-c-corporations.debt-vs-equity-features.card-plain": 1,
+        "tcp-c-corporations.debt-vs-equity-features.card-plain": 2,
         "tcp-c-corporations.debt-vs-equity-features.card-example": 1,
         "tcp-c-corporations.debt-vs-equity-features.card-matters": 1
       }
@@ -1651,9 +1651,9 @@
       "hash": "385f5edb66f5",
       "answers": [
         {
-          "id": "tcp-c-corporations.worthless-shareholder-loan.card-plain.v1",
+          "id": "tcp-c-corporations.worthless-shareholder-loan.card-plain.v2",
           "preset": "card-plain",
-          "text": "You lent money to your company, and it failed. The tax law first asks why you made the loan.\n\nIf you were mostly protecting your **investment**, the loss is an investment loss. It counts as a short-term capital loss, so it is good against capital gains but does little against a salary, and you must wait until the whole debt is hopeless. If you were mostly protecting how you **earn your living**, the debt belongs to your trade or business, and the loss is ordinary. What counts is your main motive when you made the loan, and the size of your stake compared with your pay is strong evidence of it.",
+          "text": "The tax law asks why you lent your company the money. If mainly to protect your **investment**, the loss is a short-term capital loss. It offsets capital gains but little salary, and only once the whole debt is worthless. If mainly to protect your **job**, it is an ordinary business loss. Your stake compared with your pay is strong evidence.",
           "followups": [
             "How does a court decide which motive was dominant?",
             "What if the loan is only partly worthless?",
@@ -1675,9 +1675,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.worthless-shareholder-loan.card-matters.v1",
+          "id": "tcp-c-corporations.worthless-shareholder-loan.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides whether the loss is any use. Someone with $100,000 of nonbusiness bad debt and no capital gains deducts $3,000 a year, and would need more than 30 years to use it all. An ordinary loss tied to a business of the lender's own can offset other income at once.\n\nCharacter is not the whole story for an employee, though. Protecting a job makes the loss ordinary, but for an employee it is then a miscellaneous itemized deduction, which individuals cannot take under current law. An owner should weigh this before lending. Buying qualifying stock instead may allow part of a loss to be ordinary under Section 1244.",
+          "text": "The label decides how useful the loss is. With a $100,000 nonbusiness bad debt and no capital gains, you deduct only $3,000 a year. Using it all takes over 30 years.\n\nBut an employee's job-related loss, though ordinary, is a miscellaneous itemized deduction that current law does not allow. Weigh this before lending.",
           "followups": [
             "How does Section 1244 treat a loss on stock?",
             "What evidence shows the loan was real?",
@@ -1688,9 +1688,9 @@
         }
       ],
       "versions": {
-        "tcp-c-corporations.worthless-shareholder-loan.card-plain": 1,
+        "tcp-c-corporations.worthless-shareholder-loan.card-plain": 2,
         "tcp-c-corporations.worthless-shareholder-loan.card-example": 1,
-        "tcp-c-corporations.worthless-shareholder-loan.card-matters": 1
+        "tcp-c-corporations.worthless-shareholder-loan.card-matters": 2
       }
     },
     {
@@ -1886,9 +1886,9 @@
       "hash": "852e4602c7e3",
       "answers": [
         {
-          "id": "tcp-c-corporations.branch-profits-tax.card-plain.v1",
+          "id": "tcp-c-corporations.branch-profits-tax.card-plain.v2",
           "preset": "card-plain",
-          "text": "Suppose the foreign company had set up an American corporation instead of a branch. That corporation would pay 21% on its profit, and then the dividend sent home would lose another 30%. Two taxes.\n\nA branch is only an office of the foreign company, so it has no dividend to tax. Money just goes home. To keep the two choices even, the law treats whatever the branch earned and did not put back into its U.S. business as if it were a dividend, and charges the same 30%. It applies to what is left after the first tax, since that is all there is to send.",
+          "text": "An American subsidiary would pay 21% on its profit, then lose 30% on the dividend it sends home. A branch pays no dividend, since it is just an office of the foreign company. To even things up, the law treats after-tax earnings not reinvested in the U.S. business as if they were a dividend, and taxes them at 30%.",
           "followups": [
             "What counts as reinvesting in U.S. assets?",
             "What happens when a branch later shrinks?",
@@ -1923,7 +1923,7 @@
         }
       ],
       "versions": {
-        "tcp-c-corporations.branch-profits-tax.card-plain": 1,
+        "tcp-c-corporations.branch-profits-tax.card-plain": 2,
         "tcp-c-corporations.branch-profits-tax.card-steps": 1,
         "tcp-c-corporations.branch-profits-tax.card-matters": 1
       }
@@ -1992,9 +1992,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-c-corporations.foreign-branch-vs-subsidiary.card-example.v1",
+          "id": "tcp-c-corporations.foreign-branch-vs-subsidiary.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co., a U.S. C corporation with plenty of income at home, expects to lose $200,000 in Country X in Year 1 and earn $300,000 there in Year 2. Country X has no income tax.\n\n| | Branch | Wholly owned subsidiary |\n|---|---|---|\n| Year 1 | Loss saves 21% × $200,000 = $42,000 | No U.S. benefit |\n| Year 2 | 21% × $300,000 = $63,000 of tax | If all is tested income, 21% × 60% × $300,000 = $37,800 |\n\nOver two years the branch costs $21,000 and the subsidiary $37,800. If the good years go on, the subsidiary's lower rate on tested income soon makes up the difference.",
+          "text": "Cub Co., a U.S. C corporation with ample U.S. income, expects to lose $200,000 in Country X in Year 1 and earn $300,000 there in Year 2. Country X has no income tax.\n\n- **Branch:** the loss saves 21% × $200,000 = $42,000. Year 2 costs 21% × $300,000 = $63,000.\n- **Subsidiary:** no U.S. benefit for the loss. If all Year 2 income is tested income, tax is 21% × 60% × $300,000 = $37,800.\n\nOver two years, the branch costs less: $21,000. If good years continue, the subsidiary's lower rate catches up.",
           "followups": [
             "What if Country X had a 25% tax?",
             "How is the subsidiary's later dividend taxed?",
@@ -2018,7 +2018,7 @@
       ],
       "versions": {
         "tcp-c-corporations.foreign-branch-vs-subsidiary.card-plain": 1,
-        "tcp-c-corporations.foreign-branch-vs-subsidiary.card-example": 1,
+        "tcp-c-corporations.foreign-branch-vs-subsidiary.card-example": 2,
         "tcp-c-corporations.foreign-branch-vs-subsidiary.card-matters": 1
       }
     },
@@ -2168,9 +2168,9 @@
       "hash": "5fcc393ee115",
       "answers": [
         {
-          "id": "tcp-c-corporations.net-cfc-tested-income.card-plain.v1",
+          "id": "tcp-c-corporations.net-cfc-tested-income.card-plain.v2",
           "preset": "card-plain",
-          "text": "Bear Co. owns a foreign company that made $500,000. The law does not wait for the money to come home. It counts the profit as Bear Co.'s income now.\n\nBut it does not tax it as heavily as profit earned at home. Bear Co. may ignore 40 cents of each dollar, so only $300,000 is taxed at the usual 21%. That works out to 12.6% of the whole. Think of it as a middle course: high enough that moving profit abroad does not escape tax, low enough that a U.S. company can still compete there. Once taxed this way, the money can come home later with no second bill.",
+          "text": "Bear Co.'s foreign company earned $500,000. The law counts that profit as Bear Co.'s income now, even before any money comes home. But Bear Co. may deduct 40%, so only $300,000 is taxed at 21%, or 12.6% of the whole. A later distribution of these earnings is not taxed again.",
           "followups": [
             "What was this income called before 2026?",
             "What if the CFC paid foreign tax?",
@@ -2205,7 +2205,7 @@
         }
       ],
       "versions": {
-        "tcp-c-corporations.net-cfc-tested-income.card-plain": 1,
+        "tcp-c-corporations.net-cfc-tested-income.card-plain": 2,
         "tcp-c-corporations.net-cfc-tested-income.card-steps": 1,
         "tcp-c-corporations.net-cfc-tested-income.card-matters": 1
       }

@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00785.mcq-concept.v2",
+      "id": "MCQ-TCP-00785.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the full §267(c) count when family and entity attribution meet in one problem, and the 50% line the count feeds.\n\nIn plain English, a taxpayer owns what is in his own name, all of what his close family owns, and his proportionate share of what his companies own. The two kinds of attribution work differently, which is the chapter's exam tip: multiply through a chain of entities, but add family shares in full.\n\n| Source | Rule | Shares |\n|---|---|---:|\n| Alex | Direct | 200 |\n| Blake, his brother | Family, in full | 150 |\n| Cub Inc., 40% × 300 | Entity, in proportion | 120 |\n| His uncle | Not family under §267 | 0 |\n| Total | | 470 |\n\n470 ÷ 1,000 = 47%. The test is more than 50%, so Alex and Polar are not related parties, and a loss on a sale between them would not be disallowed by §267. Stock owned by a corporation is attributed to its shareholders in proportion with no minimum stake, so a 40% owner of Cub still picks up his share.\n\nThe question rewards care at the margin: one misplaced rule (the uncle counted, Blake dropped, or Cub's stock taken in full) moves the answer across or away from the line. See [Chains of Ownership](/tcp/property-transactions/related-party-transactions#chains-of-ownership).",
+      "text": "A taxpayer counts their own stock, close family's stock in full, and a proportionate share of stock their companies own.\n\n| Source | Shares |\n|---|---:|\n| Alex, directly | 200 |\n| Blake (brother), in full | 150 |\n| Cub, 40% × 300 | 120 |\n| Uncle (not family) | 0 |\n| Total | 470 |\n\nCorporate stock passes to shareholders with no minimum stake. That gives 470 ÷ 1,000 = 47%. The test is **more than** 50%, so Alex and Polar are not related, and §267 would not disallow a loss. See [Chains of Ownership](/tcp/property-transactions/related-party-transactions#chains-of-ownership).",
       "followups": [
         "How would a 70% stake in Cub change the answer?",
         "Do cousins ever count as family under §267?",
         "How do partnerships measure ownership for these tests?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00785.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00785.mcq-explain-choices": 2,
-    "MCQ-TCP-00785.mcq-concept": 2,
+    "MCQ-TCP-00785.mcq-concept": 3,
     "MCQ-TCP-00785.mcq-steps": 2
   }
 }

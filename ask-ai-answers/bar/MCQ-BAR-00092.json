@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00092.mcq-concept.v1",
+      "id": "MCQ-BAR-00092.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the weighted average cost per equivalent unit, and why its numerator and denominator must match.\n\nWeighted average treats beginning work in process as if it belonged to the current month. It counts all the work in the units completed and in ending inventory, including work done last month on the beginning gallons, and it divides all the costs, including the cost that came with that work:\n\nCost per equivalent unit = (beginning work in process cost + current month's cost) ÷ (units completed + equivalent units in ending work in process)\n\nThe numerator and denominator have to cover the same work. If the denominator includes July's work on the beginning gallons, the numerator must include July's cost for it.\n\n| Conversion | Equivalent units | Cost |\n|---|---:|---:|\n| Work done in July on the beginning gallons (4,000 × 50%) | 2,000 | $12,000 |\n| Work done in August | 18,000 | 144,000 |\n| **Weighted average total** | **20,000** | **$156,000** |\n\nSo the cost per equivalent unit is $156,000 ÷ 20,000 = $7.80. It is a blend of July's $6.00 ($12,000 ÷ 2,000) and August's $8.00 ($144,000 ÷ 18,000), weighted by the work done in each month. FIFO would report August's $8.00 alone. See [Weighted Average](/bar/business-analysis-historical/costing-methods#weighted-average).",
+      "text": "Weighted average treats beginning work in process as if it belonged to the current month:\n\n(Beginning cost + current cost) ÷ (units completed + equivalent units in ending work in process)\n\nThe top and bottom must cover the same work. The bottom includes last month's work on the beginning gallons, so the top must include its cost.\n\nThe result blends both months. FIFO would use August's cost and work alone, giving $8.00.\n\nSee [Weighted Average](/bar/business-analysis-historical/costing-methods#weighted-average).",
       "followups": [
         "How do I find August's 18,000 equivalent units directly?",
         "When would the two methods give nearly the same cost?",
         "What conversion cost goes out with the 16,000 gallons?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00092.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00092.mcq-explain-choices": 1,
-    "MCQ-BAR-00092.mcq-concept": 1,
+    "MCQ-BAR-00092.mcq-concept": 2,
     "MCQ-BAR-00092.mcq-steps": 1
   }
 }

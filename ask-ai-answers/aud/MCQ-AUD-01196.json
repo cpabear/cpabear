@@ -3,33 +3,33 @@
   "hash": "79e5ec3ebdb6",
   "answers": [
     {
-      "id": "MCQ-AUD-01196.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01196.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that First Den Bank agreed to the procedures as appropriate for its purpose. The agreed-upon procedures report states that the engaging party has agreed to and acknowledged that the procedures performed are appropriate to meet the intended purpose.\n\n**That First Den Bank agreed to the procedures as appropriate for its purpose.** This is the answer. The chapter's sample reads: \"First Den Bank has agreed to and acknowledged that the procedures performed are appropriate to meet the intended purpose of assisting users in understanding the cash and accounts receivable of Sun Bear Sporting Goods ...\" The same paragraph adds that the report may not be suitable for any other purpose and that users are responsible for deciding whether the procedures suit their purposes.\n\n**That Sun Bear provided a written assertion about its cash and receivables.** Under the current standard, the responsible party does not have to provide a written assertion in an agreed-upon procedures engagement, so the report need not mention one. The sample says only that Sun Bear is responsible for its cash and accounts receivable.\n\n**That the procedures are sufficient for the bank's decision on the line of credit.** The practitioner makes no claim that the procedures are sufficient. The report says the opposite: the procedures may not address all items of interest or meet all users' needs, and users are responsible for deciding whether they are appropriate.\n\n**That the report's use is restricted to First Den Bank and Sun Bear.** An agreed-upon procedures report is not automatically restricted under AT-C 215 as revised by SSAE 19. The practitioner adds an alert only when it decides one is needed, so a restriction is optional, not required.",
+      "text": "The answer is that First Den Bank agreed to the procedures as appropriate for its purpose. The report must state that the engaging party agreed to and acknowledged this.\n\n**That First Den Bank agreed to the procedures as appropriate for its purpose.** This is the answer. The report also says it may not suit other purposes, and users must judge the procedures.\n\n**That Sun Bear provided a written assertion about its cash and receivables.** The responsible party no longer has to give an assertion, so the report need not mention one.\n\n**That the procedures are sufficient for the bank's decision on the line of credit.** The practitioner makes no such claim. Users decide whether the procedures are enough for them.\n\n**That the report's use is restricted to First Den Bank and Sun Bear.** Restriction is optional under AT-C 215, as revised by SSAE 19.",
       "followups": [
         "What does the report say about the practitioner's independence?",
         "How must the findings in the report be worded?",
         "What if Sun Bear had been the engaging party?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01196.mcq-concept.v1",
+      "id": "MCQ-AUD-01196.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an agreed-upon procedures report must say about who chose the procedures. The engagement gives no assurance: the practitioner performs procedures and reports findings, and users draw their own conclusions. Because the procedures decide what the findings can show, the report must make clear who chose them and who is responsible for judging whether they are enough.\n\nThe chapter's sample report, adapted from AT-C 215, does that in its first two paragraphs:\n\n- It identifies the subject matter and the **responsible party**: Sun Bear is responsible for its cash and accounts receivable.\n- It identifies the **engaging party** and states that First Den Bank \"has agreed to and acknowledged that the procedures performed are appropriate to meet the intended purpose.\"\n- It states that the report may not be suitable for any other purpose and that users are responsible for determining whether the procedures are appropriate for their purposes.\n\nThen it lists the procedures and findings, states that the practitioner did not perform an examination or review and expresses no opinion or conclusion, and states that the practitioner is required to be independent.\n\nWhat the current standard dropped matters as much. The responsible party no longer has to give a written assertion, and the report is not automatically restricted to the parties that agreed to the procedures. The practitioner never vouches that the procedures are sufficient.\n\nSo the report must state that First Den Bank agreed to the procedures as appropriate for its purpose. See [Agreed-Upon Procedures Report](/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report).",
+      "text": "Agreed-upon procedures give no assurance, and users draw their own conclusions. So the report must show who chose the procedures and who judges whether they are enough.\n\nIt identifies the responsible party (Sun Bear) and the engaging party, and says the bank \"has agreed to and acknowledged that the procedures performed are appropriate to meet the intended purpose.\" It says the report may not suit other purposes and users must judge. It gives findings, no opinion or conclusion, and states that the practitioner must be independent.\n\nNo written assertion or automatic restriction is required. See [Agreed-Upon Procedures Report](/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report).",
       "followups": [
         "Who is responsible for the sufficiency of the procedures?",
         "Can the engaging and responsible parties be the same company?",
         "Must the practitioner be independent of First Den Bank?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01196.mcq-explain-choices": 1,
-    "MCQ-AUD-01196.mcq-concept": 1,
+    "MCQ-AUD-01196.mcq-explain-choices": 2,
+    "MCQ-AUD-01196.mcq-concept": 2,
     "MCQ-AUD-01196.mcq-remember": 1
   }
 }

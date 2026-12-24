@@ -1228,9 +1228,9 @@
       "hash": "5bd7317b5084",
       "answers": [
         {
-          "id": "aud-materiality.documenting-materiality.card-plain.v1",
+          "id": "aud-materiality.documenting-materiality.card-plain.v2",
           "preset": "card-plain",
-          "text": "In a math class, the answer alone gets half credit. The teacher wants to see how you got there. Materiality is a judgment, so the \"how\" matters even more, since there is no answer key to check it against.\n\nThe file has to show each amount and what lay behind it: which figure the auditor started from and why it suits these readers, what percentage it used, and why the margin is wide or narrow. When an amount changes along the way, both the old and the new one stay, with the reason. And the decision is the auditor's own, so the client does not sign off on it.",
+          "text": "Materiality is a judgment with no answer key, so the file must show how you got each amount, not just the number.\n\nThat means the benchmark, why it suits the users, the percentage, and why. When an amount is revised, keep the reason. The auditor decides; management does not approve it.",
           "followups": [
             "Is the clearly trivial amount documented too?",
             "Should the auditor tell management the amount?",
@@ -1265,7 +1265,7 @@
         }
       ],
       "versions": {
-        "aud-materiality.documenting-materiality.card-plain": 1,
+        "aud-materiality.documenting-materiality.card-plain": 2,
         "aud-materiality.documenting-materiality.card-example": 1,
         "aud-materiality.documenting-materiality.card-matters": 1
       }

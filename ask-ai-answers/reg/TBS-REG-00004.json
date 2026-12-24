@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00004",
+  "hash": "6ba5ff60a1f2",
+  "answers": [
+    {
+      "id": "TBS-REG-00004.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A taxpayer disputing an IRS examination moves through set steps, and each court has its own price of entry.\n\n- **30-day letter.** It offers an Appeals conference, with no payment needed.\n- **90-day letter.** The IRS must mail this notice of deficiency before it may assess additional income tax.\n- **Courts.** The Tax Court takes cases before payment. The District Court and Court of Federal Claims hear refund suits only, and only the District Court offers a jury.\n- **Time limits.** The IRS generally has three years to assess, and six if the omission exceeds 25% of gross income.\n\nImani wants to avoid paying first and would like a jury, so check how those goals fit. See [The Federal Judicial Process](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#the-federal-judicial-process).",
+      "followups": [
+        "What happens at an Appeals conference?",
+        "What is a small tax case?",
+        "How is gross income measured for the six-year period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00004.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"You have 30 days...\"** The 30-day letter does allow 30 days to ask for an Appeals conference. Keep the original text.\n2. **\"To request the conference...\"** Appeals requires no payment or court petition first. Delete the text.\n3. **\"If you do not respond...\"** The IRS cannot assess right away. Choose the version saying it mails a notice of deficiency and waits out the Tax Court petition period.\n4. **\"You will then have 90 days...\"** The statute fixes this period for Imani, who is in Columbus. Choose the 90-day version saying the IRS cannot extend it.\n5. **\"The Tax Court is the only...\"** The other trial courts hear refund suits after payment. Keep the original text.\n6. **\"If the decision in a small...\"** The $45,600 dispute is within $50,000, but small tax case decisions cannot be appealed. Choose the version saying so, and that the decision is not precedent.\n7. **\"you would pay the tax...\"** Only the District Court offers a jury. Choose the version with a refund suit in the U.S. District Court.\n8. **\"A claim for refund...\"** Three years from filing or two years from payment, whichever is later, is correct. Keep the original text.\n9. **\"Because the $120,000...\"** Gross income for a business counts receipts before cost of goods sold: $640,000 + $10,000 = $650,000. A quarter of that is $162,500, which is more than the $120,000 omitted. The return counts as filed April 15, 2024. Choose the three-year version ending April 15, 2027, unless she agrees to extend.",
+      "followups": [
+        "Why can't Imani have a jury without paying first?",
+        "Should Imani sign the form extending 2023?",
+        "What if Imani lived outside the United States?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00004.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**IRS 30-Day Letter (Excerpt).** Check the draft's opening passages against its date and response deadline. The tax and penalty amounts matter for the passages on small tax cases.\n\n**Email from Client.** This gives Imani's goals: no payment first, and a jury. Check the passages on the courts against both. It also raises the 2023 receipts and the request for more time, and says where she lives, which matters for the petition and appeal passages.\n\n**Return Data.** Use the 2023 column for the last passage. Find the filing date and due date, and decide which income lines measure the 25% test. The 2024 column changes no passage.",
+      "followups": [
+        "When does the time to assess a return start?",
+        "Which court appeals are open to a taxpayer?",
+        "When must a refund claim be filed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00004.tbs-concept": 1,
+    "TBS-REG-00004.tbs-steps": 1,
+    "TBS-REG-00004.tbs-exhibits": 1
+  }
+}

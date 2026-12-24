@@ -3,33 +3,33 @@
   "hash": "d4f628056418",
   "answers": [
     {
-      "id": "MCQ-REG-00093.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00093.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the CPA is not liable, because a reasonable call on an unsettled issue is not a breach. The standard of care is reasonable competence, not perfection, and the CPA met it.\n\n**Liable for the tax and interest, because she owed Panda a duty of care.** A duty is only the first of the four elements of negligence. Panda must also prove a breach, causation, and damages, and it cannot prove a breach here. The $25,000 of tax also fails as damages, because Panda owed it whatever the CPA did.\n\n**Liable for the tax, because the courts later rejected the position she took.** This judges the CPA with hindsight. The standard is what a reasonably competent practitioner would have done when the work was done, not whether the position later held up. A Tax Court decision two years after the return, in another taxpayer's case, does not turn a reasonable judgment into a breach.\n\n**Liable for the interest only, because Panda would have owed the tax anyway.** This gets one point right: the tax itself is not damages, since Panda owed it in any event. But it still assumes a breach. Without a breach, nothing is recoverable, the interest included.\n\n**Not liable, because a reasonable call on an unsettled issue is not a breach.** This is the answer. The CPA researched the unsettled question, found authorities on both sides, explained the risk to Panda, and took a reasonable position. That is what a reasonably competent practitioner does. Being wrong on an unsettled question, after careful research and a clear warning, is not negligence, so Panda's claim fails at the breach element.",
+      "text": "The answer is that the CPA is not liable, because a reasonable call on an unsettled issue is not a breach. The standard is reasonable competence, not perfection.\n\n**Liable for the tax and interest, because she owed Panda a duty of care.** A duty is only one element. There was no breach, and Panda owed the tax anyway.\n\n**Liable for the tax, because the courts later rejected the position she took.** This is hindsight. Her work is judged when it was done.\n\n**Liable for the interest only, because Panda would have owed the tax anyway.** The tax is indeed not damages, but with no breach the interest is not either.\n\n**Not liable, because a reasonable call on an unsettled issue is not a breach.** This is the answer. She researched, warned Panda, and chose a reasonable position.",
       "followups": [
         "What would have made her position a breach?",
         "How does Circular 230 evidence help prove a breach?",
         "Could Panda still sue for breach of contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00093.mcq-concept.v1",
+      "id": "MCQ-REG-00093.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the standard of care in a negligence claim: reasonable competence, not perfection.\n\nA tax practitioner is not a guarantor. Many tax questions have no settled answer, and a CPA who handles them carefully has done the job even when a court later disagrees. Negligence asks whether the CPA's work met the standard of a reasonably competent tax practitioner at the time it was done, not whether it turned out to be right.\n\nThe client must prove all four elements, and Panda's claim breaks at the second:\n\n| Element | Panda's facts |\n|---|---|\n| Duty | Yes: the engagement created a duty of reasonable care |\n| Breach | No: careful research, authority on both sides, a clear warning, a reasonable position |\n| Causation | Never reached |\n| Damages | The $25,000 of tax was owed in any event |\n\nEvidence that a CPA ignored Circular 230, professional standards, or the firm's own procedures helps show a breach. Panda has the opposite: a CPA who did what a careful practitioner does. The Tax Court's later decision in another taxpayer's case is hindsight, and hindsight is not the standard. So Panda recovers nothing, and the CPA is not liable. See [Negligence](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#negligence).",
+      "text": "A tax practitioner does not guarantee the result. Negligence asks whether the work met the standard of a reasonably competent practitioner **when it was done**.\n\nIgnoring Circular 230, professional standards, or firm procedures can help show a breach. This CPA did the opposite: careful research, a clear warning, and a reasonable position. A later Tax Court loss in another case does not change that. See [Negligence](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#negligence).",
       "followups": [
         "What defenses besides no breach could the CPA raise?",
         "How does constructive fraud differ from simple negligence?",
         "When would extra tax count as damages?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00093.mcq-explain-choices": 1,
-    "MCQ-REG-00093.mcq-concept": 1,
+    "MCQ-REG-00093.mcq-explain-choices": 2,
+    "MCQ-REG-00093.mcq-concept": 2,
     "MCQ-REG-00093.mcq-remember": 1
   }
 }

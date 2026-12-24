@@ -8,18 +8,21 @@
 
 /* The faint lines: --dash-rule between rows, --dash-field around fields
    and outlined buttons (a little stronger, so they read as controls), and
-   --dash-field-hover on hover. Global, since dialogs render outside the
+   --dash-field-hover on hover; and --dash-bone, the bars shown while a page
+   loads. Global, since dialogs render outside the
    page's own markup. */
 :global(:root) {
   --dash-rule: color-mix(in srgb, var(--ifm-font-color-base) 6%, transparent);
   --dash-field: color-mix(in srgb, var(--ifm-font-color-base) 12%, transparent);
   --dash-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 28%, transparent);
+  --dash-bone: color-mix(in srgb, var(--ifm-font-color-base) 8%, transparent);
 }
 
 :global([data-theme="dark"]) {
   --dash-rule: color-mix(in srgb, var(--ifm-font-color-base) 8%, transparent);
   --dash-field: color-mix(in srgb, var(--ifm-font-color-base) 15%, transparent);
   --dash-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 32%, transparent);
+  --dash-bone: color-mix(in srgb, var(--ifm-font-color-base) 12%, transparent);
 }
 
 .shell {
@@ -961,44 +964,37 @@
   text-align: center;
 }
 
-.loading {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  margin: 0;
-  padding: 3rem 0;
-  color: var(--ifm-color-emphasis-700);
-  font-size: 0.875rem;
-}
-
-/* Held in place while the account loads */
+/* While a page loads (Skeletons.tsx): a bar in place of each piece of data,
+   in a line of the text it stands for, so the line keeps its height. The bars
+   fade slowly in and out together. */
 .skeleton {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
+  animation: skeleton 1.8s ease-in-out infinite;
 }
 
-.skeletonCircle,
-.skeletonLine {
-  display: block;
-  border-radius: 9999px;
-  background: var(--ifm-color-emphasis-100);
+@keyframes skeleton {
+  50% {
+    opacity: 0.55;
+  }
 }
 
-.skeletonCircle {
-  width: 3.5rem;
-  height: 3.5rem;
+.bone {
+  display: inline-block;
+  flex-shrink: 0;
+  max-width: 100%;
+  height: 0.8em;
+  border-radius: 0.25rem;
+  background: var(--dash-bone);
+  vertical-align: middle;
 }
 
-.skeletonLine {
-  width: 12rem;
-  height: 0.875rem;
+.bone[data-round] {
+  border-radius: 50%;
 }
 
-.skeletonLine + .skeletonLine {
-  width: 16rem;
-  margin-top: 0.6rem;
+/* A tab is a button, whose line is a little shorter. */
+.skeleton .tab {
+  line-height: 1.2;
+  cursor: default;
 }
 
 .pager {
@@ -1342,6 +1338,10 @@
 @media (prefers-reduced-motion: reduce) {
   .spin {
     animation-duration: 2s;
+  }
+
+  .skeleton {
+    animation: none;
   }
 
   .switch,

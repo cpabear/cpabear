@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00154.mcq-concept.v1",
+      "id": "MCQ-REG-00154.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a secured party does with collateral after a default, and who shares the money from its sale.\n\nAfter a default, the secured party may repossess the collateral without going to court if it can do so without a breach of the peace. It may then sell it in a commercially reasonable manner after giving the debtor reasonable notice. The proceeds are applied in a fixed order:\n\n1. The reasonable expenses of repossessing and selling the collateral\n2. The debt secured by the interest under which the collateral was sold\n3. Any junior secured party that sends a signed demand for payment before the proceeds are distributed\n4. The debtor, who receives any surplus (or owes any deficiency if the proceeds fall short)\n\nApply the order to the $60,000 auction:\n\n| Step | Paid | Left |\n|---|---:|---:|\n| Expenses of repossession and sale | $3,000 | $57,000 |\n| Polar Bank's loan | $45,000 | $12,000 |\n| Kodiak's junior interest, after its signed demand | $8,000 | $4,000 |\n| Grizzly, the debtor | $4,000 | $0 |\n\nKodiak's signed demand before distribution is what puts it ahead of Grizzly. Without it, Kodiak would not share in these proceeds, and Grizzly would receive $12,000. That is why Grizzly receives $4,000. See [Default](/reg/business-law/debtor-creditor-relationships#default).",
+      "text": "After a default, a secured party may repossess without a court if there is no breach of the peace. It may sell the collateral in a commercially reasonable way, after reasonable notice to the debtor. The money is then paid out in this order:\n\n1. The reasonable expenses of repossessing and selling the collateral\n2. The debt secured by the interest under which the collateral was sold\n3. Any junior secured party that sends a signed demand for payment before the proceeds are distributed\n4. The debtor, who receives any surplus (or owes any deficiency if the proceeds fall short)\n\nKodiak is junior, meaning its interest ranks behind the bank's. It shares only because it sent a signed demand before distribution. Grizzly gets what remains. See [Default](/reg/business-law/debtor-creditor-relationships#default).",
       "followups": [
         "What does commercially reasonable mean for a sale?",
         "Could Polar Bank keep the equipment instead of selling it?",
         "What does the debtor owe if proceeds fall short?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00154.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00154.mcq-explain-choices": 1,
-    "MCQ-REG-00154.mcq-concept": 1,
+    "MCQ-REG-00154.mcq-concept": 2,
     "MCQ-REG-00154.mcq-steps": 1
   }
 }

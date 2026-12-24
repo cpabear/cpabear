@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00621.mcq-concept.v1",
+      "id": "MCQ-REG-00621.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where fees reported on Form 1099-NEC belong, and what the move to Schedule C does to AGI.\n\nForm 1099-NEC tells the reviewer only that someone who is not an employee was paid. When the work is a trade or business, carried on regularly for profit, the fees belong on Schedule C, with the expenses of earning them. The net profit is subject to self-employment tax on Schedule SE, and half of that tax is an adjustment to income on Schedule 1. Schedule 1, line 8z is for income with no line of its own that does not come from a business.\n\nA draft that puts business fees on line 8z skips the expenses, the self-employment tax, and the deduction for half of it:\n\n| Sky's consulting | Draft | Corrected |\n|---|---:|---:|\n| Income in total income | $30,000 | $26,000 |\n| Adjustment for half of self-employment tax | 0 | (1,837) |\n| Net addition to AGI | $30,000 | $24,163 |\n\nAGI falls by $30,000 - $24,163 = $5,837. The self-employment tax behind the adjustment is $26,000 × 92.35% × 15.3% = $3,674, at the full rate because Sky's $50,000 of wages leave plenty of room under the Social Security wage base.\n\nSo the correction usually lowers AGI while it raises total tax. Here AGI falls by $5,837, but $3,674 of self-employment tax is now due. See [Nonemployee Compensation on Form 1099-NEC](/reg/taxation-of-individuals/how-to-review-form-1040#nonemployee-compensation-on-form-1099-nec).",
+      "text": "Form 1099-NEC shows only that a nonemployee was paid. If the work is a trade or business (regular and for profit), the fees go on Schedule C with their expenses. Net profit bears self-employment tax, and half of that tax is an adjustment to income. Line 8z is for income with no line of its own that is not from a business.\n\nSo moving Sky's fees lowers AGI twice, by expenses and by half the tax, while total tax rises. See [Nonemployee Compensation on Form 1099-NEC](/reg/taxation-of-individuals/how-to-review-form-1040#nonemployee-compensation-on-form-1099-nec).",
       "followups": [
         "What makes the consulting a trade or business?",
         "Would a one-time fee also go on Schedule C?",
         "Does the QBI deduction reduce AGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00621.mcq-steps.v1",
+      "id": "MCQ-REG-00621.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the fees.** Consulting that Sky does regularly as a side business is a trade or business, so the $30,000 moves from line 8z to Schedule C.\n2. **Compute net profit.** $30,000 - $4,000 of expenses = $26,000.\n3. **Compute net earnings from self-employment.** $26,000 × 92.35% = $24,011.\n4. **Compute self-employment tax.** $24,011 × 15.3% = $3,674. Her wages leave plenty of room under the Social Security wage base, so the full rate applies.\n5. **Compute the adjustment.** Half of $3,674 = $1,837, on Schedule 1.\n6. **Compare AGI.** The draft added $30,000. The correction adds $26,000 - $1,837 = $24,163. AGI falls by $30,000 - $24,163 = $5,837, which is $4,000 + $1,837.\n\nOn the exam, moving income to Schedule C changes AGI in two pieces: the expenses and half of the self-employment tax. Missing either one leads to a distractor.",
+      "text": "1. **Classify the fees.** A regular side business goes on Schedule C.\n2. **Net profit.** $30,000 - $4,000 = $26,000.\n3. **Self-employment tax.** $26,000 × 92.35% = $24,011, and $24,011 × 15.3% = $3,674. Her wages leave room under the wage base.\n4. **Deduct half.** $3,674 ÷ 2 = $1,837.\n5. **Compare AGI.** New addition: $26,000 - $1,837 = $24,163. AGI falls $30,000 - $24,163 = **$5,837**.",
       "followups": [
         "What if Sky's expenses had been $10,000?",
         "What if the consulting had been a one-time job?",
         "Does Sky's total tax go up or down?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00621.mcq-explain-choices": 1,
-    "MCQ-REG-00621.mcq-concept": 1,
-    "MCQ-REG-00621.mcq-steps": 1
+    "MCQ-REG-00621.mcq-concept": 2,
+    "MCQ-REG-00621.mcq-steps": 2
   }
 }

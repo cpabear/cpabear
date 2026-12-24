@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00896.mcq-concept.v1",
+      "id": "MCQ-FAR-00896.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests counterbalancing errors, the way a missed accrual or deferral corrects itself over two years.\n\nA missed accrual leaves an expense out of the year it belongs to. It doesn't vanish: when the cash is paid the next year, the payment, with no payable to reduce, is charged to that year's expense. So one year's income is too high and the next year's too low by the same amount.\n\n| Item | Year 1 | Year 2 |\n|---|---|---|\n| Interest expense | Understated $9,000 | Overstated $9,000 |\n| Net income | Overstated $9,000 | Understated $9,000 |\n| Retained earnings, end of year | Overstated $9,000 | Correct |\n| Interest payable, end of year | Understated $9,000 | Correct |\n\nRetained earnings is cumulative, so at December 31, Year 2, the Year 1 overstatement and the Year 2 understatement cancel. The balance sheet at that date is right too, because Grizzly accrued correctly at the end of Year 2; had it missed that accrual as well, a new error would start.\n\nNot every error behaves this way. A missed depreciation entry stays wrong until it is corrected or the asset is retired, because nothing in the next year's routine entries brings it back. See [Counterbalancing Errors](/far/accounting-basics/adjusting-journal-entries#counterbalancing-errors).",
+      "text": "A missed accrual is usually a **counterbalancing error**. The expense is left out of Year 1, then charged to Year 2 when paid. So one year's income is too high and the next is too low by the same amount:\n\n| Item | Year 1 | Year 2 |\n|---|---|---|\n| Interest expense | Understated $9,000 | Overstated $9,000 |\n| Net income | Overstated $9,000 | Understated $9,000 |\n| Retained earnings, end of year | Overstated $9,000 | Correct |\n| Interest payable, end of year | Understated $9,000 | Correct |\n\nThe December 31, Year 2, balance sheet is right only because Grizzly accrued correctly then. Not all errors reverse: missed depreciation stays wrong until corrected or the asset is retired.\n\nSee [Counterbalancing Errors](/far/accounting-basics/adjusting-journal-entries#counterbalancing-errors).",
       "followups": [
         "How does a missed prepaid insurance adjustment counterbalance?",
         "Why doesn't missed depreciation reverse on its own?",
         "What was understated on the Year 1 balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00896.mcq-explain-choices": 1,
-    "MCQ-FAR-00896.mcq-concept": 1,
+    "MCQ-FAR-00896.mcq-concept": 2,
     "MCQ-FAR-00896.mcq-remember": 1
   }
 }

@@ -53,9 +53,9 @@
       "hash": "bc4fcce575b4",
       "answers": [
         {
-          "id": "aud-supplementary-information.rsi-limited-procedures.card-plain.v1",
+          "id": "aud-supplementary-information.rsi-limited-procedures.card-plain.v2",
           "preset": "card-plain",
-          "text": "The auditor asks, compares, and gets it in writing.\n\nHow did you put this together, and did you follow the rules for it? Do your answers and these figures fit the statements we just audited and what we learned along the way? Now sign a letter saying so.\n\nWhat is missing tells you more than what is there. Nobody traces the figures to source documents or confirms them with outsiders. The auditor would notice a page that is absent or clearly at odds with the statements, but could easily miss a wrong number that looks reasonable. That is why these steps support no opinion at all.",
+          "text": "The auditor asks management how the information was prepared, compares it with their answers, the statements, and audit knowledge, and gets written representations.\n\nIt does not trace figures to source documents or confirm them. So a plausible wrong number could slip through, and no assurance is given.",
           "followups": [
             "What if management won't answer the inquiries?",
             "How does the report describe these procedures?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "aud-supplementary-information.rsi-limited-procedures.card-plain": 1,
+        "aud-supplementary-information.rsi-limited-procedures.card-plain": 2,
         "aud-supplementary-information.rsi-limited-procedures.card-example": 1,
         "aud-supplementary-information.rsi-limited-procedures.card-matters": 1
       }
@@ -476,9 +476,9 @@
       "hash": "dc6ca079c20a",
       "answers": [
         {
-          "id": "aud-supplementary-information.three-categories-compared.card-plain.v1",
+          "id": "aud-supplementary-information.three-categories-compared.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two questions sort every extra page in the package.\n\nDoes an accounting standard setter require it? Then it is RSI. The auditor makes a few inquiries and comparisons and promises nothing.\n\nIf not, did the client hire the auditor to report on it? Then it is supplementary information. The auditor ties it to the books and gives an opinion, scaled to the statements as a whole.\n\nIf neither, and it appears in the annual report, it is other information, such as the president's letter. The auditor reads it to see whether it contradicts the statements, and again promises nothing. Only the middle one earns an opinion.",
+          "text": "If a standard setter requires it, it is RSI: a few inquiries and comparisons, no assurance.\n\nIf the client asks the auditor to report on it, it is supplementary information: it is tied to the records and gets an \"in relation to\" opinion.\n\nOtherwise, if it is in the annual report, it is other information: read and considered, no assurance.",
           "followups": [
             "Where does each one appear in the auditor's report?",
             "Which category do combining fund statements belong to?",
@@ -513,7 +513,7 @@
         }
       ],
       "versions": {
-        "aud-supplementary-information.three-categories-compared.card-plain": 1,
+        "aud-supplementary-information.three-categories-compared.card-plain": 2,
         "aud-supplementary-information.three-categories-compared.card-example": 1,
         "aud-supplementary-information.three-categories-compared.card-matters": 1
       }

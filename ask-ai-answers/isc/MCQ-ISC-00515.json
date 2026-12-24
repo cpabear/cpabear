@@ -3,33 +3,33 @@
   "hash": "c67a7368d69f",
   "answers": [
     {
-      "id": "MCQ-ISC-00515.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00515.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is scans showing patches released since September applied to all 40. The finding's cause was manual patching that depended on administrators' time, so the evidence that matters is how patching has worked since the automated tool went live.\n\n**Scans showing patches released since September applied to all 40.** This is the answer. A retest looks at what happened after the fix, and at enough instances to show the fixed control operating. Scans of every server showing that patches released after September were applied within the policy's deadlines show that the cause has been fixed, not just the original gaps.\n\n**Confirmation that the 12 servers now have the missing patches.** Installing the 12 missing patches in August corrected the condition the report found. It shows only that those gaps are gone. It happened before the tool was deployed, so it says nothing about whether patches released since September have been applied without anyone's effort.\n\n**Management's written statement that the new tool is working.** Management's statement is where follow-up starts, not where it ends. A finding is closed on evidence that the fix works, not on management's word.\n\n**The tool vendor's documentation of its automatic patching features.** Documentation shows what the tool can do. It does not show that Panda set it up to cover every server, or that it has actually applied patches.\n\nIf the December scans showed servers still missing recent patches, the finding would stay open, with a note that the earlier fix did not work.",
+      "text": "The answer is scans showing patches released since September applied to all 40. The cause was manual patching, so the evidence must show how patching has worked since the automated tool went live.\n\n**Scans showing patches released since September applied to all 40.** This is the answer. They show the new control operating on every server, which proves the cause is fixed.\n\n**Confirmation that the 12 servers now have the missing patches.** These were installed before the tool was deployed, so this shows only the old gaps are closed.\n\n**Management's written statement that the new tool is working.** Follow-up starts with this statement, but closing the finding requires evidence that the fix works.\n\n**The tool vendor's documentation of its automatic patching features.** This shows what the tool can do, not that Panda set it up and it works.",
       "followups": [
         "Why must the scans cover all 40 servers?",
         "What if the scans showed two servers still unpatched?",
         "What would make this a repeat finding later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00515.mcq-concept.v1",
+      "id": "MCQ-ISC-00515.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a finding is closed: on evidence that the fix works.\n\nThe idea: management's report that a problem is solved, or a ticket marked closed, is where follow-up starts. Whoever tracks findings obtains evidence that the fix works before closing the item, usually by retesting: rescanning a system, inspecting a changed configuration, or testing instances of a control.\n\nThe rule about what to retest: look at what happened after the fix, and at enough instances to show the fixed control operating. Correcting the instances the original test found shows only that those instances are gone. Testing instances that occurred after the fix shows whether the cause has been fixed.\n\nApplied to Panda, each piece of evidence answers a different question:\n\n| Evidence | What it shows |\n|---|---|\n| The 12 servers now have the missing patches | The original condition was corrected |\n| Management's written statement | Management believes the fix works |\n| The vendor's documentation | What the tool is capable of |\n| Scans of all 40 servers showing patches released since September applied | The automated tool is actually patching every server |\n\nOnly the scans test the cause, patching that depended on administrators finding time, after the fix went live. So they best support closing the finding. If a later assessment found the same problem again, it would usually be reported as a repeat finding and escalated. See [Following Up on Findings](/isc/security/security-testing#following-up-on-findings).",
+      "text": "A finding is closed on evidence that the fix works, not on management's word. The CPA usually retests, for example by rescanning systems.\n\nThe retest should look at what happened after the fix, across enough instances to show the fixed control operating. Correcting the original cases shows only that those cases are gone.\n\nPanda's cause was manual patching. Only scans of all 40 servers for patches released since September show that the automated tool is now patching them. See [Following Up on Findings](/isc/security/security-testing#following-up-on-findings).",
       "followups": [
         "What happens to the finding if the retest fails?",
         "Why is a repeat finding escalated?",
         "Who usually tracks findings until they are closed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00515.mcq-explain-choices": 1,
-    "MCQ-ISC-00515.mcq-concept": 1,
+    "MCQ-ISC-00515.mcq-explain-choices": 2,
+    "MCQ-ISC-00515.mcq-concept": 2,
     "MCQ-ISC-00515.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "9642369fdb2f",
   "answers": [
     {
-      "id": "MCQ-REG-00009.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00009.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Polar may charge no more than $250, because it last published the fee within 30 days. Under Circular 230, a practitioner who publishes a fee must adhere to it for at least 30 calendar days after the last date it was published. Polar's advertisement last ran on February 10, so the 30 days run into mid-March, and March 1 falls inside them.\n\n**Polar may charge $300, because more than 30 days have passed since the advertisement first ran.** This counts from January 5, the first run. More than 30 days have passed since then, but the period runs from the last publication, and each new run of the advertisement starts it over. The weekly runs kept the $250 fee alive through February 10.\n\n**Polar may charge $300, because a published fee is only an estimate it may revise.** A published fixed fee is a commitment, not an estimate. That is the point of the rule: a client who answers an advertisement can get the advertised price for at least 30 days after it last appeared.\n\n**Polar may charge $300, if it tells Marcus about the increase before starting work.** Notice to the client does not shorten the period. The duty lasts 30 calendar days after the last publication, whatever the practitioner says later.\n\n**Polar may charge no more than $250, because it last published the fee within 30 days.** This is the answer. March 1 is less than three weeks after February 10, so Polar must honor the $250 fee for Marcus's simple Form 1040.\n\nPolar's rising software costs are there to distract. Higher costs do not end the duty to adhere to a published fee. Once 30 days pass after February 10 with no new run of the advertisement, Polar may quote a new price.",
+      "text": "The answer is that Polar may charge no more than $250, because it last published the fee within 30 days. A practitioner must honor a published fee for at least 30 calendar days after the last date it was published.\n\n**Polar may charge $300, because more than 30 days have passed since the advertisement first ran.** The 30 days run from the last publication, February 10, not the first.\n\n**Polar may charge $300, because a published fee is only an estimate it may revise.** A published fixed fee is a commitment, so Polar must honor it for 30 days.\n\n**Polar may charge $300, if it tells Marcus about the increase before starting work.** Neither notice to the client nor higher software costs shorten the 30 days.\n\n**Polar may charge no more than $250, because it last published the fee within 30 days.** This is the answer. Marcus engaged Polar on March 1, and the 30 days run into mid-March.",
       "followups": [
         "What if the advertisement had last run on January 20?",
         "What fee information may a practitioner publish?",
         "Can an enrolled agent advertise as IRS certified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00009.mcq-concept.v2",
+      "id": "MCQ-REG-00009.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the Circular 230 rule on published fees.\n\nPractitioners may advertise their fees, including fixed fees for specific routine services, hourly rates, a range of fees for particular services, and the fee for an initial consultation. The rule that comes with that freedom is that a published fee is a commitment. The practitioner must adhere to it for **at least 30 calendar days after the last date it was published**, and each new run of the advertisement starts the 30 days over. The rule keeps fee advertising from being misleading: a client who responds to a published price should be able to get it.\n\n| Date | Event |\n|---|---|\n| January 5 | The weekly advertisement first runs |\n| February 10 | It runs for the last time; the 30 days start here |\n| March 1 | Marcus engages Polar, within the 30 days |\n| Mid-March | The 30 days end |\n\nThe January 5 start date does not matter, because every weekly run restarted the period. Rising costs and advance notice to Marcus do not shorten it. So on March 1, Polar may charge Marcus no more than the $250 it advertised.\n\nThe chapter's own example shows the other side: Kodiak Tax Group's $300 fee last ran on January 31, so by March 15, more than 30 days later, it could quote $350. See [Publishing Fees and Soliciting Clients](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#publishing-fees-and-soliciting-clients).",
+      "text": "Practitioners may advertise their fees, but a published fee is a commitment. The practitioner must honor it for **at least 30 calendar days after the last date it was published**. Each new run of the advertisement starts the 30 days over. A client who responds to a published price should be able to get it.\n\nPolar's advertisement last ran on February 10, so the 30 days end in mid-March. Marcus engaged Polar on March 1, so he pays no more than $250. Rising costs and advance notice do not shorten the period. See [Publishing Fees and Soliciting Clients](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#publishing-fees-and-soliciting-clients).",
       "followups": [
         "Could Polar charge a contingent fee for a return instead?",
         "How long must a practitioner keep a direct mail solicitation?",
         "What makes a fee unconscionable under Circular 230?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00009.mcq-explain-choices": 2,
-    "MCQ-REG-00009.mcq-concept": 2,
+    "MCQ-REG-00009.mcq-explain-choices": 3,
+    "MCQ-REG-00009.mcq-concept": 3,
     "MCQ-REG-00009.mcq-remember": 2
   }
 }

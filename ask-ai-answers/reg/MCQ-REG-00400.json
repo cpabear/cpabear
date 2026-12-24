@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00400.mcq-concept.v1",
+      "id": "MCQ-REG-00400.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the exceptions to the 10% additional tax on early distributions (§72(t)).\n\nIn plain English, money taken from a traditional IRA or an employer plan before age 59½ generally bears an extra 10% tax on top of the income tax, unless an exception applies. Some exceptions, such as death, disability, a series of substantially equal periodic payments, and medical expenses above 7.5% of AGI, apply to both kinds of account. Others apply to only one kind, and that is what this question tests:\n\n| Exception | IRA | Employer plan |\n|---|---|---|\n| Separation from service in or after the year the employee turns 55 | No | Yes |\n| Qualified higher education expenses | Yes | No |\n| First-time home purchase, up to $10,000 lifetime | Yes | No |\n\nFor Kim:\n\n- **401(k), $40,000:** an employer plan, and she left Polar in a year she was 55 or older. Excepted.\n- **IRA for tuition, $10,000:** an IRA, and the education exception applies. Excepted.\n- **IRA for a car, $15,000:** no exception. 10% × $15,000 = $1,500.\n\nThe exceptions remove only the 10% additional tax. All three distributions are still ordinary income. See [Exceptions to the 10% Additional Tax](/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax).",
+      "text": "Money taken from a traditional IRA or employer plan before age 59½ generally bears a 10% additional tax (§72(t)). Some exceptions apply to both, such as death, disability, substantially equal periodic payments, and medical expenses above 7.5% of AGI. Others apply to only one:\n\n| Exception | IRA | Employer plan |\n|---|---|---|\n| Separation from service in or after the year the employee turns 55 | No | Yes |\n| Qualified higher education expenses | Yes | No |\n| First-time home purchase, up to $10,000 lifetime | Yes | No |\n\nKim's 401(k) and tuition withdrawals are excepted. The $15,000 car withdrawal is not: $1,500. All three are still ordinary income.\n\nSee [Exceptions to the 10% Additional Tax](/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax).",
       "followups": [
         "Which exceptions apply to both IRAs and employer plans?",
         "Can an IRA pay for a first home without the 10% tax?",
         "Does the 10% tax apply to a return of after-tax basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00400.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00400.mcq-explain-choices": 1,
-    "MCQ-REG-00400.mcq-concept": 1,
+    "MCQ-REG-00400.mcq-concept": 2,
     "MCQ-REG-00400.mcq-steps": 1
   }
 }

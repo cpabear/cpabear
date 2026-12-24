@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01192.mcq-concept.v1",
+      "id": "MCQ-REG-01192.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the 10% additional tax on early distributions and one of its best-known exceptions.\n\nA distribution from an IRA or an employer plan before age 59½ is taxable like any other, and the taxable amount not rolled over also bears a 10% additional tax unless an exception applies. The exceptions include disability, a series of substantially equal periodic payments, and separation from an employer's service in or after the year the employee turns 55. That last one is narrow: it applies to the plan of the employer the employee left, and never to an IRA.\n\nThe reviewer checks each distribution against the exceptions rather than accepting a draft's computation. Form 1099-R helps, since code 1 means the payer knows of no exception, but the facts decide.\n\nApplied to Nell: she turned 56 in 2026 and retired from Polar Inc. the same year, so her $30,000 401(k) distribution meets the separation exception. Her $10,000 IRA withdrawal does not, and no other exception covers it, so it bears 10% × $10,000 = $1,000. Both distributions remain fully taxable, $40,000 in all, and the $6,000 withheld from the 401(k) distribution is credited as a payment.\n\nSee [Retirement Distributions and Social Security Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#retirement-distributions-and-social-security-benefits).",
+      "text": "A distribution from an IRA or employer plan before age 59½ is taxable, and the taxable amount not rolled over also bears a 10% additional tax unless an exception applies.\n\nOne exception is leaving an employer in or after the year you turn 55. It covers only that employer's plan, never an IRA. Check each distribution against the exceptions rather than accepting the draft's figure.\n\nSo Nell's 401(k) payout is exempt, because she turned 56 and retired in 2026. Her IRA withdrawal is not. See [Retirement Distributions and Social Security Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#retirement-distributions-and-social-security-benefits).",
       "followups": [
         "How does the 20% withholding on plan distributions work?",
         "What does code 1 in box 7 mean?",
         "Would a direct rollover of the 401(k) balance be taxable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01192.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01192.mcq-explain-choices": 1,
-    "MCQ-REG-01192.mcq-concept": 1,
+    "MCQ-REG-01192.mcq-concept": 2,
     "MCQ-REG-01192.mcq-steps": 1
   }
 }

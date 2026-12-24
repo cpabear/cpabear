@@ -3,16 +3,16 @@
   "hash": "afa7b88b4453",
   "answers": [
     {
-      "id": "MCQ-BAR-01857.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01857.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $720,000. A progress billing is a liability once the work is billed, and retainage stays a liability until the project is accepted.\n\n**$120,000.** This counts only the retainage, 10% of the $1,200,000 of billings already paid. It misses the $600,000 December billing. The contractor has done that work, so the township owes it, paid or not.\n\n**$600,000.** This counts only the unpaid December billing and forgets the retainage. When the township paid the earlier billings, it held back $120,000. Retainage does not reduce what the township owes, it only delays payment, so the $120,000 stays a liability, Contracts Payable (Retained Percentage), until the center is accepted.\n\n**$720,000.** This is the answer: the $600,000 unpaid billing plus the $120,000 of retainage.\n\n**$1,400,000.** This is the part of the contract not yet billed: $3,200,000 - $1,800,000. That amount is still an outstanding encumbrance, a budgetary commitment. The contractor has not done that work, so nothing is owed for it yet.\n\n| Piece of the contract | Amount | Liability? |\n|---|---:|---|\n| Billings paid, net of retainage | $1,080,000 | No, paid |\n| Retainage on paid billings | 120,000 | Yes |\n| December billing, unpaid | 600,000 | Yes |\n| Contract not yet billed | 1,400,000 | No, encumbered |\n| Total contract | $3,200,000 | |",
+      "text": "The answer is $720,000: the unpaid $600,000 December billing plus $120,000 of retainage on the earlier billings.\n\n**$120,000.** This counts only the retainage. It misses the December billing, which is owed because the contractor has done the work.\n\n**$600,000.** This forgets the $120,000 held back from the paid billings. Retainage delays payment but is still owed.\n\n**$720,000.** This is the answer: $600,000 + $120,000 = $720,000.\n\n**$1,400,000.** This is the part not yet billed: $3,200,000 less $1,800,000 of billings. It is still an encumbrance, not a liability.",
       "followups": [
         "What are the capital projects fund's Year 2 expenditures?",
         "What entry records paying a billing less retainage?",
         "When is the retainage paid and removed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01857.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01857.mcq-explain-choices": 1,
+    "MCQ-BAR-01857.mcq-explain-choices": 2,
     "MCQ-BAR-01857.mcq-concept": 1,
     "MCQ-BAR-01857.mcq-steps": 1
   }

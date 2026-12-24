@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00032",
+  "hash": "0cc6d98df715",
+  "answers": [
+    {
+      "id": "TBS-BAR-00032.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A foreign subsidiary's functional currency decides how its statements become dollars. When that currency is the local one, the current rate method translates them.\n\n- **Assets and liabilities.** Use the current rate at the balance sheet date.\n- **Revenues and expenses.** Use the rates when recognized, or a weighted average if they arise evenly.\n- **Common stock.** Keep the historical rate from the date it was issued.\n- **Retained earnings.** Roll forward the prior dollar balance, add translated income, and subtract dividends at the declaration date rate.\n\nThe difference that makes the balance sheet balance is the translation adjustment. Kessel's memo facts tell you which currency is functional. See [Translation: The Current Rate Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translation-the-current-rate-method).",
+      "followups": [
+        "How is remeasurement different from translation?",
+        "What indicators decide a subsidiary's functional currency?",
+        "When does the translation adjustment reach net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00032.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Method (first table, B2).** The Memo from Corporate Controller shows that Kessel's prices, costs, loan, and cash flows are in euros. The euro is functional, so use the current rate method and report the adjustment in OCI.\n2. **Equipment and stock (second table, C2, C3).** Equipment takes the year-end rate: 680,000 × 1.04 = $707,200. Common stock keeps its issue rate: 500,000 × 1.20 = $600,000.\n3. **Depreciation and net income (C5, C6).** Both use the 1.08 average rate. Depreciation is 80,000 × 1.08 = $86,400, and net income is 210,000 × 1.08 = $226,800.\n4. **Dividends (C7).** The dividend is translated at the rate on the date it was declared, so it is 60,000 × 1.06 = $63,600.\n5. **Retained earnings (C8).** Start with last year's dollar balance, add income, and subtract dividends: $171,000 + $226,800 - $63,600 = $334,200.\n6. **Cumulative adjustment (C9).** Translated net assets are 800,000 euros × 1.04 = $832,000. Stock plus retained earnings is $600,000 + $334,200 = $934,200. The shortfall is a debit, so enter -102,200.\n7. **Year 2 adjustment (C10).** The debit balance grew from $56,000 to $102,200, a loss of $46,200. Enter -46,200.\n8. **Reporting (third table, B2).** The year's loss goes to other comprehensive income and accumulates in AOCI within equity. It stays out of net income until Corvallis sells or substantially liquidates Kessel.",
+      "followups": [
+        "How can I prove the $46,200 loss by source?",
+        "Why aren't retained earnings translated at one rate?",
+        "What would change if the dollar were functional?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00032.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Kessel Trial Balance.** These euro amounts feed the worksheet. Use the revenue and expense lines for net income. Use the asset and liability accounts to find net assets for the cumulative adjustment.\n\n**Exchange Rates.** For each item, decide which date or period its rate belongs to: issue, the year as a whole, the dividend, or year-end. The January 1, Year 2, rate helps if you check the year's adjustment by source. Choose the method before deciding whether the March, Year 1, equipment rate matters. The forward rate is not needed.\n\n**Memo from Corporate Controller.** The facts about prices, costs, financing, and dealings with Corvallis decide the functional currency, and so the method and reporting. From last year's file, take retained earnings and the translation balance, noting whether it is a debit. The reinvestment and tax note changes nothing.",
+      "followups": [
+        "Which rate applies to dividends?",
+        "What is a functional currency?",
+        "Why does last year's retained earnings balance matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00032.tbs-concept": 1,
+    "TBS-BAR-00032.tbs-steps": 1,
+    "TBS-BAR-00032.tbs-exhibits": 1
+  }
+}

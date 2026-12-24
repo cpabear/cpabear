@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00192.mcq-concept.v1",
+      "id": "MCQ-ISC-00192.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas: a view runs its query every time it is read, and an inner join silently drops a row with no match, including an orphan.\n\nA **view** is a saved query that users read as though it were a table. It stores no data, so its definition decides what every report built on it sees. Each clause of OpenByCustomer removes some of the eight invoices:\n\n| Clause | What it removes |\n|---|---|\n| `JOIN Customers AS c ON i.CustomerID = c.CustomerID` | Invoice 5007, whose customer 199 does not exist |\n| `WHERE i.Status = 'Open'` | Invoice 5001 (Paid) and invoice 5004 (Disputed) |\n\nThe result is five invoices, 5002, 5003, 5005, 5006, and 5008, totaling $106,000.\n\nThe referential integrity point is the one auditors care about. Invoice 5007 is an orphan: its CustomerID matches no customer. A join to Customers removes it with no error or warning, so a report built on the view understates open receivables by $4,000. A failure of referential integrity therefore becomes a completeness problem in every report that joins the two tables, which is why the auditor reads the view's definition and reconciles the report to the Invoices table itself.\n\nSo the view returns $106,000. See [Views](/isc/data-management/relational-databases#views).",
+      "text": "A **view** is a saved query that reads like a table but stores no data. Its definition decides what every report built on it sees.\n\nThis view uses an inner join, which drops rows with no match, without any error. So the orphan invoice 5007 vanishes, and open receivables are understated. A referential integrity failure thus becomes a completeness problem, so reconcile the report to the Invoices table. The `WHERE` keeps only Open. The view also leaves out the disputed invoice, which has not been paid either. See [Views](/isc/data-management/relational-databases#views).",
       "followups": [
         "How would an enforced foreign key have changed the result?",
         "Why is the disputed invoice still a receivable?",
         "Can a user read a view without reading Invoices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00192.mcq-steps.v1",
+      "id": "MCQ-ISC-00192.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the invoices with status Open.** 5002 ($45,000), 5003 ($18,000), 5005 ($30,000), 5006 ($7,000), 5007 ($4,000), and 5008 ($6,000). Paid 5001 and disputed 5004 are out.\n2. **Total them as a check.** $45,000 + $18,000 + $30,000 + $7,000 + $4,000 + $6,000 = $110,000.\n3. **Apply the join.** `JOIN` is an inner join, so each invoice needs a matching customer. Customers 101, 102, 103, and 104 exist; customer 199 does not, so invoice 5007 drops out.\n4. **Total what remains.** $110,000 - $4,000 = $106,000.\n5. **Match the choices.** $110,000 is the total before the join removes 5007, $115,500 adds disputed 5004, and $4,000 is the orphan alone.\n\nWhen a query joins tables, check every row for a match before totaling: a plain `JOIN` drops orphans without any error.",
+      "text": "1. **List the Open invoices:** 5002 ($45,000), 5003 ($18,000), 5005 ($30,000), 5006 ($7,000), 5007 ($4,000), and 5008 ($6,000). Together they are $110,000.\n2. **Apply the join:** customer 199 does not exist, so invoice 5007 ($4,000) drops out.\n3. **Total what remains:** $110,000 - $4,000 = **$106,000**.\n\nA plain `JOIN` drops orphans silently, so check for a match before totaling.",
       "followups": [
         "Which invoices in the result belong to Grizzly Inc.?",
         "What query finds orphans like invoice 5007?",
         "What would the view return if invoice 5004 were reopened?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00192.mcq-explain-choices": 1,
-    "MCQ-ISC-00192.mcq-concept": 1,
-    "MCQ-ISC-00192.mcq-steps": 1
+    "MCQ-ISC-00192.mcq-concept": 2,
+    "MCQ-ISC-00192.mcq-steps": 2
   }
 }

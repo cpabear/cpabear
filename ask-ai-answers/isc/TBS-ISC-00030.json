@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00030",
+  "hash": "37ee4772f952",
+  "answers": [
+    {
+      "id": "TBS-ISC-00030.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A security assessment finding should report only what testing showed, in parts that fit together, with a fix aimed at the root cause.\n\n- **Condition.** What was found, stated for the items actually tested.\n- **Criteria.** The requirement the condition departs from.\n- **Cause and effect.** Why it happened and what risk it creates.\n- **Rating.** Apply the company's scoring method as written.\n- **Recommendation and follow-up.** Fix the cause, and close only when evidence shows the fix works.\n\nIn Calloway's draft, check each marked passage against the work papers, and reject any claim the testing cannot support. See [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).",
+      "followups": [
+        "What is the difference between condition and criteria?",
+        "Why can't an assessment report certify security?",
+        "What makes a recommendation address the root cause?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00030.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Because our testing found no exceptions\".** Testing supports no certification, so choose Delete the text.\n2. **\"Of the 64 firewall rule changes\".** Only 20 changes were tested. Choose the sentence saying 5 of those 20 had no approval recorded before they were made.\n3. **\"Policy NS-9 requires\".** The finding concerns approval of each change, so choose the NS-4 sentence requiring approval before the change.\n4. **\"Firewall administrators can change rules\".** The Test Results Summary shows this cause, so keep the original text.\n5. **\"Because all five changes were made\".** Authorized people can still make risky changes. Choose the sentence about exposing systems, blocking traffic, and unnoticed changes.\n6. **\"Critical (likelihood 3\".** The product 3 × 5 = 15 is in the 12-16 band. Choose High (likelihood 3 × impact 5 = 15).\n7. **\"Obtain the network team lead's approval\".** That leaves the cause in place. Choose requiring an approved ticket number in the console and comparing the log with tickets weekly.\n8. **\"Medium (likelihood 2\".** The product 2 × 4 = 8 is in the 6-10 band, so keep the original text.\n9. **\"We will close this finding when\".** A written assignment proves nothing has operated. Choose closing after inspecting a new quarterly review with evidence that unneeded access was removed.",
+      "followups": [
+        "Why does late approval still count as an exception?",
+        "What does a High rating require?",
+        "When can a finding be closed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00030.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Test Results Summary.** Use it for the Condition, Cause, and Effect passages, the scores behind both ratings, and the opening claim. Note how many changes were selected from how many, when approvals happened, and what T-3 actually inspected. Also note how changes can be made in the console, and what T-2 found about the privileged access review for the follow-up.\n\n**Policy Excerpts.** Check the Criteria passage, and Finding 2's text, against the policy that governs the control tested. Read each policy's timing requirement closely.\n\n**Risk Rating Method.** Use it for both Rating passages. Multiply each finding's two scores, then find the band. The last column shows how soon remediation is expected, which changes no passage.",
+      "followups": [
+        "How is a finding's rating calculated?",
+        "What should a finding's condition describe?",
+        "What evidence shows a fix is working?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00030.tbs-concept": 1,
+    "TBS-ISC-00030.tbs-steps": 1,
+    "TBS-ISC-00030.tbs-exhibits": 1
+  }
+}

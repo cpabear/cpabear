@@ -3,16 +3,16 @@
   "hash": "3b5948c19a8e",
   "answers": [
     {
-      "id": "MCQ-FAR-01278.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01278.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is by timing of transfer, with qualitative information. That is the minimum disaggregation a nonpublic entity may elect.\n\n**Geographic region.** Geography is one of the categories an entity may use to show how economic factors affect its revenue. Grizzly sells in three countries, so it may choose to show them, but geography is not the minimum a nonpublic entity may elect.\n\n**Type of good or service.** Splitting products from services is another common category. For Grizzly it happens to line up with timing, since products transfer at a point in time and services over time, but the category the minimum calls for is timing of transfer.\n\n**Major customer.** Revenue from customers over 10% of the total comes from the segment reporting guidance. It is not the disaggregation the revenue guidance sets as the nonpublic minimum.\n\n**Timing of transfer.** This is the answer. A nonpublic entity may elect to disclose, at a minimum, revenue disaggregated by timing of transfer, goods and services transferred at a point in time versus over time, plus qualitative information.\n\n| Entity | Disaggregation |\n|---|---|\n| Public | Categories that show how economic factors affect revenue, such as type, geography, market, contract type, and timing |\n| Nonpublic electing the minimum | Timing of transfer, plus qualitative information |\n\nOn the income statement itself, revenue may still be presented as a single line item.",
+      "text": "The answer is by timing of transfer, with qualitative information. That is the least a nonpublic entity may disclose when it elects the reduced disclosure.\n\n**Geographic region.** Geography is one category an entity may use to break down revenue. It is not the required minimum, even though Grizzly sells in three countries.\n\n**Type of good or service.** Products and services happen to line up with timing here. The minimum is still stated as timing of transfer, not type.\n\n**Major customer.** Reporting customers over 10% of revenue comes from the segment reporting guidance, not from this revenue requirement.\n\n**Timing of transfer.** This is the answer. Grizzly shows revenue from goods transferred at a point in time separately from services transferred over time, and adds explanation.",
       "followups": [
         "What qualitative information should a nonpublic entity give?",
         "Can revenue be one line on the income statement?",
         "What categories might a public company choose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01278.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01278.mcq-explain-choices": 1,
+    "MCQ-FAR-01278.mcq-explain-choices": 2,
     "MCQ-FAR-01278.mcq-concept": 1,
     "MCQ-FAR-01278.mcq-remember": 1
   }

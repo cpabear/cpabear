@@ -3,16 +3,16 @@
   "hash": "35c8022f3ab8",
   "answers": [
     {
-      "id": "MCQ-ISC-00030.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00030.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is disbursements. The clerk's comparison of the vendor's invoice with the purchase order and the receiving report is the three-way match, and in the chapter's list of AIS business processes, matching invoices is the first activity of disbursements.\n\n**Purchasing.** Purchasing covers requisitioning, selecting vendors, issuing purchase orders, and receiving. It produces two of the three documents in the match, the purchase order and the receiving report, which is what makes it tempting. But purchasing ends when the goods arrive. The invoice comes later, and so does the match.\n\n**Cash collections.** Cash collections covers receiving and depositing customers' payments and applying them to receivables. Kodiak is paying a vendor, not collecting from a customer, so this process is on the wrong side of the transaction.\n\n**Disbursements.** This is the answer. Disbursements covers matching invoices, then authorizing and making payments, and its documents are vendor invoices, payment vouchers, and checks or electronic payments. The comparison decides whether Kodiak pays, since the system schedules payment only for invoices that agree, so it is the first control in disbursements.\n\n**General ledger and reporting.** This process records journal entries and prepares the trial balance and financial statements. The payment will eventually be recorded there, but the invoice match happens before any payment is recorded.\n\nThe details about the buyer issuing a purchase order and the receiving dock preparing a receiving report describe purchasing. They set the scene, but the question asks only about the clerk's comparison.",
+      "text": "The answer is disbursements. Comparing the invoice with the purchase order and receiving report is the three-way match, and matching invoices is the first step of disbursements.\n\n**Purchasing.** Purchasing covers requisitions, choosing vendors, purchase orders, and receiving. It produces two of the documents, but ends when the goods arrive.\n\n**Cash collections.** This is receiving and applying customers' payments. Kodiak is paying a vendor.\n\n**Disbursements.** This is the answer. It covers matching invoices and authorizing and making payments. The clerk's match decides whether Kodiak pays.\n\n**General ledger and reporting.** This records journal entries and prepares financial statements. The match happens before any payment is recorded.",
       "followups": [
         "Where does the purchase-to-pay cycle begin and end?",
         "Which process records the payment in the ledger?",
         "Could an RPA bot perform this three-way match?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00030.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00030.mcq-explain-choices": 1,
+    "MCQ-ISC-00030.mcq-explain-choices": 2,
     "MCQ-ISC-00030.mcq-concept": 1,
     "MCQ-ISC-00030.mcq-remember": 1
   }

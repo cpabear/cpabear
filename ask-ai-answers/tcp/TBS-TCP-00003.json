@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00003",
+  "hash": "eac7deb6d2ea",
+  "answers": [
+    {
+      "id": "TBS-TCP-00003.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The type of stock option decides when the spread at exercise, market value less exercise price, is taxed.\n\n- **Incentive stock option.** Exercise creates no regular income or wages. The spread is an AMT adjustment if the shares are still held at year end.\n- **Nonqualified option.** If the option had no readily ascertainable value at grant, the spread is wages at exercise. It is added to basis, and the holding period starts at exercise.\n- **Qualifying ISO sale.** Shares must be held more than two years from grant and more than one year from exercise. A sale before then produces some ordinary income.\n\nTeodora exercised one grant of each type, so check each sentence against its own type. See [Equity Compensation Awards](/tcp/individual-compliance-and-tax-planning/#equity-compensation-awards).",
+      "followups": [
+        "Why is the ISO spread an AMT adjustment?",
+        "What is a disqualifying disposition?",
+        "How does an NQSO differ from an ISO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00003.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Exercising the ISOs\".** Keep it. ISO exercise gives no regular income, and the W-2's $75,000 is the nonqualified spread alone.\n2. **\"is ignored for\".** Replace with the positive AMT adjustment for 2026 if the shares are still held at year end. The adjustment is the $56,000 spread.\n3. **\"Bramblewood will also include\".** Delete it. An ISO exercise creates no wages or payroll tax. It is reported on Form 3921.\n4. **\"The $75,000 spread\".** Keep it. The spread, ($40 - $15) × 3,000 = $75,000, is wages at exercise.\n5. **\"Your basis in each\".** Use $40 basis, the $15 paid plus $25 taxed as wages, with the holding period starting March 10, 2026.\n6. **\"Your sale of 1,000\".** Use $6,000 short-term: $46,000 proceeds less $40,000 basis, held under one year.\n7. **\"Because your Form 1099-B\".** Choose raising the basis from $15,000 to $40,000 on Form 8949, so $25,000 of wages is not taxed again.\n8. **\"you need to hold\".** Choose the two-year and one-year test, which a sale on or after March 11, 2027, meets.\n9. **\"If you sell them\".** Keep it. A December 2026 sale is disqualifying. The gain is $64,000: $56,000 is ordinary income and $8,000 is short-term. Selling in the exercise year removes the AMT adjustment.",
+      "followups": [
+        "When does the ISO holding period end?",
+        "Why does Form 1099-B show the wrong basis?",
+        "What AMT basis do the ISO shares have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00003.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Stock Option Summary.** Use the type of each grant and its grant, exercise, and sale dates for the holding period passages. Use the exercise and market prices with the share counts for the spread and gain passages. Check the shares still held for the AMT passage and the December 4 price for the last passage.\n\n**Information Returns.** Check the passages about W-2 reporting against box 1 and box 12, code V. Form 3921 covers the ISO exercise. Compare the Form 1099-B basis and the note under it with what Teodora paid and what was already taxed, for the basis, sale, and reporting passages.",
+      "followups": [
+        "What does box 12, code V, report?",
+        "What is Form 3921 for?",
+        "When does a holding period start for option shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00003.tbs-concept": 1,
+    "TBS-TCP-00003.tbs-steps": 1,
+    "TBS-TCP-00003.tbs-exhibits": 1
+  }
+}

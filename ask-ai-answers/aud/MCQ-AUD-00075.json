@@ -3,33 +3,33 @@
   "hash": "efce807d12e2",
   "answers": [
     {
-      "id": "MCQ-AUD-00075.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00075.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the firm is independent, because she was never on Polar's audit engagement team. The one-year cooling-off rule applies only to former members of the audit engagement team, and as a former partner she has also cut her financial ties to the firm, as the SEC requires of a former partner in a financial reporting oversight role.\n\n**The firm is not independent, because she was a covered person in the lead partner's office.** Her office did make her a covered person while she was a partner, but that status matters for the SEC's investment rules: she could not own Polar stock. The employment cooling-off rule asks a different question, whether she was on the audit engagement team.\n\n**The firm is not independent until one year has passed since she left.** The one-year cooling-off period applies to people who participated in the audit during the year before audit procedures began for the period that includes the hiring date. She never worked on Polar's audit, so there is no period to wait out.\n\n**The firm is not independent unless Polar's audit committee approves the hire.** The SEC's rule does not make this hire depend on audit committee approval. What matters is that she never served on the audit team and has cut her financial ties to the firm.\n\n**The firm is independent, because she was never on Polar's audit engagement team.** This is the answer. The cooling-off rule does not reach her. And any former partner in such a role must have no influence over the firm, no capital balance in it, and no financial arrangement other than fixed payments, such as from a fully funded retirement plan. She meets each condition.",
+      "text": "The answer is that the firm is independent, because she was never on Polar's audit engagement team. The one-year cooling-off rule covers only former team members. A former partner who becomes CFO or takes a similar role must also cut financial ties.\n\n**The firm is not independent, because she was a covered person in the lead partner's office.** That status matters for the investment rules, not for this employment rule.\n\n**The firm is not independent until one year has passed since she left.** She never worked on the audit, so there is nothing to wait out.\n\n**The firm is not independent unless Polar's audit committee approves the hire.** This hire does not turn on committee approval. It turns on audit team service and financial ties.\n\n**The firm is independent, because she was never on Polar's audit engagement team.** This is the answer. She has no influence, capital, or profit-linked pay.",
       "followups": [
         "What if she had worked 20 hours on Polar's audit?",
         "Would a revenue-based retirement payment change the answer?",
         "Who are the covered persons in the SEC's rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00075.mcq-concept.v1",
+      "id": "MCQ-AUD-00075.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two SEC rules that both involve partners in the lead partner's office, but ask different questions.\n\n**Covered persons, for investments.** The SEC's investment rules apply to the firm and to covered persons: the audit engagement team, the chain of command, other partners and managerial employees who provide ten or more hours of nonaudit services to the client, and other partners in the office where the lead audit engagement partner primarily practices. As a tax partner in that office, she was a covered person and could not hold a direct investment in Polar.\n\n**Cooling-off, for employment.** When a member of the audit engagement team joins an issuer audit client in a financial reporting oversight role, such as CFO, the firm is not independent unless the person did not participate in the audit during the one-year period before audit procedures began for the period that includes the hiring date. The rule looks only at former members of the audit engagement team.\n\n| Rule | Question it asks | Her answer |\n|---|---|---|\n| Covered persons | Is she in one of the four groups? | Yes, while a partner, through her office |\n| Cooling-off | Was she on the audit team in the year before? | No, she never worked on the audit |\n| Former partner's ties | No influence, no capital balance, only fixed retirement payments? | Yes, all three |\n\nBeing a covered person did not make her a team member. Since she never worked on Polar's audit, the cooling-off rule does not apply, and her retirement terms satisfy the conditions for a former partner in an oversight role. The firm remains independent. See [Employment Cooling-Off](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#employment-cooling-off).",
+      "text": "Two SEC rules look at partners in the lead partner's office but ask different questions.\n\n**Investments:** covered persons are the audit team, the chain of command, partners and managers with ten or more hours of nonaudit services to the client, and partners in the lead engagement partner's office. As a tax partner there, she could not own Polar stock.\n\n**Employment:** an audit team member who joins an issuer client in a financial reporting oversight role impairs independence unless that person did not participate in the audit during the one-year period before audit procedures began for the period including the hiring date.\n\nA former partner must also have no influence, no capital balance, and only fixed payments. She meets these and was never on the team, so the firm is independent.\n\nSee [Employment Cooling-Off](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#employment-cooling-off).",
       "followups": [
         "Which hires does the cooling-off rule cover?",
         "Is a CFO always a financial reporting oversight role?",
         "How does the AICPA treat a former partner joining a client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00075.mcq-explain-choices": 1,
-    "MCQ-AUD-00075.mcq-concept": 1,
+    "MCQ-AUD-00075.mcq-explain-choices": 2,
+    "MCQ-AUD-00075.mcq-concept": 2,
     "MCQ-AUD-00075.mcq-remember": 1
   }
 }

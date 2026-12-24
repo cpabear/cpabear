@@ -3,33 +3,33 @@
   "hash": "e7eabac80f1b",
   "answers": [
     {
-      "id": "MCQ-ISC-00458.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00458.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the backups answered the loss of access but not the threat to publish. They let Panda recover its encrypted files without paying, but the gang had already copied the customer records, and no backup can take those copies back.\n\n**They answered the loss of access but not the threat to publish.** This is the answer. Offline backups the malware could not reach let Panda restore every file within a day, so the encryption cost it time but no ransom. But the gang's post of 200 records shows it stole the data before encrypting it. That is a threat to confidentiality, and restoring files does nothing about copies held by someone else.\n\n**They answered both the loss of access and the threat to publish.** Backups restore data that was encrypted or destroyed. They cannot pull back data that has already left. The gang still holds the 40,000 records whatever Panda restores.\n\n**They answered the threat to publish but not the loss of access.** This reverses the two. Panda recovered its files from the backups; it is the stolen copies that remain a threat.\n\n**They answered neither, because only the gang holds the key.** Panda did not need the gang's key. It restored its files from backups the malware never reached, which is exactly what offline backups are for.\n\nThe $500,000 demand is the second extortion, and it shows why many ransomware groups now steal before they encrypt: the threat to publish is aimed at victims who restore from backups instead of paying. Answering it takes other controls, such as limiting and monitoring large outbound transfers, encrypting sensitive data, and detecting the intrusion before the data leaves.",
+      "text": "The answer is that the backups answered the loss of access but not the threat to publish. Panda recovered its files without paying, but the gang already holds copies of the records.\n\n**They answered the loss of access but not the threat to publish.** This is the answer. Restoring files handles encryption. It cannot take back data already stolen.\n\n**They answered both the loss of access and the threat to publish.** Backups restore data; they cannot pull back data that has left.\n\n**They answered the threat to publish but not the loss of access.** This reverses the two. The backups restored the files.\n\n**They answered neither, because only the gang holds the key.** Panda did not need the key. It restored from backups the malware never reached.",
       "followups": [
         "Why do backups need to be out of the malware's reach?",
         "How can monitoring outbound transfers stop data theft?",
         "Which security objectives does modern ransomware attack?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00458.mcq-concept.v1",
+      "id": "MCQ-ISC-00458.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests modern ransomware, which attacks two security objectives at once, and what backups can and cannot do about it.\n\nThe chapter's malware table describes ransomware as malware that encrypts the victim's data and demands payment for the key, and adds that many groups also steal the data and threaten to publish it. The two parts hit different objectives, so they need different defenses:\n\n| Part of the attack | Objective hit | Answered by offline backups? |\n|---|---|---|\n| Encrypting the files | Availability | Yes, the files can be restored without the key |\n| Stealing the data and threatening to publish it | Confidentiality | No, the copies are already out |\n\nThe theft is the gang's insurance against backups. A victim that can restore its files has no reason to pay for a key, so the gang threatens something backups cannot fix. Answering that threat takes other controls: limiting and monitoring large outbound transfers, encrypting sensitive data, and detecting the intrusion before the data leaves.\n\nPanda restored all its files within a day from offline backups the malware could not reach, and refused to pay. That answered the loss of access. A week later the gang posted 200 customer records and threatened to publish all 40,000 unless Panda pays $500,000, which shows the data was copied before it was encrypted. Nothing in a backup can undo that. So the backups answered the loss of access but not the threat to publish. See [Malware](/isc/security/threats-and-attacks#malware).",
+      "text": "Many ransomware groups both encrypt data and steal it, hitting two objectives:\n\n| Part of the attack | Objective hit | Answered by offline backups? |\n|---|---|---|\n| Encrypting the files | Availability | Yes, the files can be restored without the key |\n| Stealing the data and threatening to publish it | Confidentiality | No, the copies are already out |\n\nThe theft is the gang's insurance against backups: a victim that can restore has no reason to pay for a key. Answering it takes other controls, such as monitoring large outbound transfers, encrypting sensitive data, and detecting intrusions early.\n\nPanda restored its files within a day, but the posted records show they were copied first.\n\nSee [Malware](/isc/security/threats-and-attacks#malware).",
       "followups": [
         "How does ransomware usually spread?",
         "Why does the data theft happen before encryption?",
         "Which control detects data leaving before encryption?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00458.mcq-explain-choices": 1,
-    "MCQ-ISC-00458.mcq-concept": 1,
+    "MCQ-ISC-00458.mcq-explain-choices": 2,
+    "MCQ-ISC-00458.mcq-concept": 2,
     "MCQ-ISC-00458.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00017",
+  "hash": "a7820bf4c860",
+  "answers": [
+    {
+      "id": "TBS-BAR-00017.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Choose a hedge by asking which price movement hurts, then take a position that gains when it happens. Stay within the company's policy.\n\n- **Currency.** Net what you will receive and pay in the same currency and date, then sell or buy that amount forward.\n- **Interest rates.** A pay-fixed swap turns floating-rate debt into fixed-rate debt.\n- **Commodities.** A future buyer buys futures; a holder or producer sells them.\n- **Bond values.** Shorter duration means a smaller loss when yields rise.\n- **Liquidity.** A shortage of cash calls for borrowing capacity, not a price derivative.\n\nCalloway expects rates to rise and limits how derivatives may be used. See [Mitigating Financial Risks](/bar/business-analysis-prospective/risk-management#mitigating-financial-risks).",
+      "followups": [
+        "What is a natural hedge?",
+        "How does a swap change floating-rate interest?",
+        "What does modified duration measure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00017.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Euros (B2).** Calloway expects a net €2,500,000 on June 29, so sell euros under a 90-day forward contract.\n2. **Term loan (B3).** Rates are expected to rise, so enter a swap to pay fixed and receive SOFR.\n3. **Wheat (B4).** A buyer loses if the price rises, so buy wheat futures contracts.\n4. **Bonds (B5).** Yields should rise and policy manages this portfolio through its bonds, so shift to a shorter duration.\n5. **Shortfall (B6).** Arrange a committed revolving credit facility to have cash when it is needed.\n6. **Euros to sell (second table, B2).** Both amounts are due the same day, so net the receivable against the payable: €4,000,000 - €1,500,000 = €2,500,000.\n7. **Unhedged loss (B3).** A fall from $1.10 to $1.04 is $0.06 per euro. On the net €2,500,000, the loss is $150,000.\n8. **Loan cost (B4).** SOFR received on the swap offsets SOFR on the loan. What is left is 1.75% + 4.10% = 5.85%, and $20,000,000 × 5.85% = $1,170,000.\n9. **Wheat net cost (B5).** More than 60 days ahead, policy allows two-thirds, or 400,000 bushels. Wheat costs 600,000 × $6.90 = $4,140,000, less a futures gain of 400,000 × ($6.90 - $6.20) = $280,000, for $3,860,000.\n10. **Portfolio decline (B6).** Multiply duration by the yield change and value: 4.0 × 1.5% × $5,000,000 = $300,000.",
+      "followups": [
+        "Why is the euro position netted before hedging?",
+        "Why does SOFR cancel out in the swap?",
+        "Why can't a derivative fix a cash shortfall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00017.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Treasury Exposure Report.** Each row of the first table matches an exposure here. For each, note the amount, date, and which price or rate movement would hurt. The loan spread, bushels, bond duration, and shortfall feed the second table or the choice of action.\n\n**Market Quotes.** Use the euro spot and forward, the swap's fixed rate, the wheat futures price, and the facility terms. Decide which quoted prices each measure needs, as the task fixes some future prices itself.\n\n**Risk Committee Minutes.** Items 1 to 3 limit your choices: the risk appetite, the rate outlook, what derivatives may cover, how currency is hedged, how the portfolio is managed, and how much wheat may be hedged early. You can skip item 4.",
+      "followups": [
+        "How does a forward contract lock in a rate?",
+        "Which way does a futures hedge protect a buyer?",
+        "What risk does a committed credit line address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00017.tbs-concept": 1,
+    "TBS-BAR-00017.tbs-steps": 1,
+    "TBS-BAR-00017.tbs-exhibits": 1
+  }
+}

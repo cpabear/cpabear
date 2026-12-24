@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01146.mcq-concept.v1",
+      "id": "MCQ-FAR-01146.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the measurement alternative for equity securities without a readily determinable fair value. The idea: shares of a private company have no market price to remeasure to each year. Rather than force an estimate, the investor may carry them at cost and move that cost only when the market gives a real signal, a price from an actual, orderly sale of the same issuer's shares.\n\nThe rule: for an equity security without a readily determinable fair value, an entity may elect, investment by investment, to measure it at cost, plus or minus observable price changes in orderly transactions for the identical or a similar security of the same issuer, less impairment. The changes go to net income. At each reporting date, the entity makes a qualitative assessment of impairment.\n\nApplied to Grizzly: the August sale to a venture fund was orderly and in identical shares, so it is an observable price change, and the 5,000 shares go from $250,000 to $280,000. The December sale was a distress sale, forced on a founder facing bankruptcy and rushed through in a week, so it is not orderly and gives no reliable signal of value. The dividend is income, not a reduction, and no impairment was indicated. The carrying amount is $280,000.\n\nThe chapter's section on [The Measurement Alternative](/far/assets/investments#the-measurement-alternative) gives the formula and the impairment test.",
+      "text": "For shares without a readily determinable fair value, an entity may elect, investment by investment, the **measurement alternative**:\n\ncost ± observable price changes - impairment\n\nA price counts only if the transaction is **orderly**, involves identical or similar securities, and is of the **same issuer**. A rushed distress sale is not orderly, so it is ignored. Dividends are income. See [The Measurement Alternative](/far/assets/investments#the-measurement-alternative).",
       "followups": [
         "Would a later orderly sale at $50 lower the carrying amount?",
         "How is impairment measured under the measurement alternative?",
         "Can a listed company's shares use this alternative?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01146.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01146.mcq-explain-choices": 1,
-    "MCQ-FAR-01146.mcq-concept": 1,
+    "MCQ-FAR-01146.mcq-concept": 2,
     "MCQ-FAR-01146.mcq-steps": 1
   }
 }

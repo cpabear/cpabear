@@ -3,32 +3,32 @@
   "hash": "fa22d9db81e1",
   "answers": [
     {
-      "id": "MCQ-AUD-01372.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01372.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Its materiality level for related party transactions.\" AU-C 320 requires the auditor to document each materiality amount it sets, including any level for particular items, along with the factors considered in determining it.\n\n**Management's written approval.** Materiality is the auditor's judgment. Nothing in the standard asks management to approve the amounts, so there is no approval to document.\n\n**The predecessor auditor's amounts.** AU-C 320's requirement covers the auditor's own amounts and the reasons behind them. Bear's change of auditors does not add another firm's materiality to that list.\n\n**Its materiality level for related party transactions.** This is the answer. Materiality for particular classes of transactions, account balances, or disclosures, if any, is one of the amounts the auditor must document, with its factors. Honeycomb set $40,000 for related party transactions because Bear's shareholders follow dealings with officers closely, so the file shows that amount and that reason.\n\n**Each misstatement below the clearly trivial amount.** Misstatements below the clearly trivial amount are not accumulated. What the file shows, under the standard on evaluating misstatements, is the clearly trivial amount itself and the misstatements accumulated during the audit.\n\nThe full AU-C 320 list, each with the factors considered in determining it:\n\n- Materiality for the financial statements as a whole\n- Materiality for particular classes of transactions, account balances, or disclosures, if any\n- Performance materiality\n- Any revision of these amounts as the audit progressed",
+      "text": "The answer is \"Its materiality level for related party transactions.\" AU-C 320 requires the auditor to document each materiality amount it sets, with the factors behind it.\n\n**Management's written approval.** Materiality is the auditor's judgment. No approval is required, so there is none to document.\n\n**The predecessor auditor's amounts.** The requirement covers the auditor's own amounts, even after a change of auditors.\n\n**Its materiality level for related party transactions.** This is the answer. Any materiality level for particular transactions, balances, or disclosures must be documented. Here that is the $40,000 level and why it was set.\n\n**Each misstatement below the clearly trivial amount.** These are not accumulated. The file shows the clearly trivial amount itself and the misstatements that were accumulated.",
       "followups": [
         "What should the file show when materiality is revised?",
         "Where is the clearly trivial amount documented?",
         "Why must the factors be documented, not just the amounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01372.mcq-concept.v2",
+      "id": "MCQ-AUD-01372.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests documenting materiality: what the working papers must show about the amounts the auditor set.\n\nIn plain English, materiality rests on judgment, so a reviewer has to be able to see what the auditor decided and why. A bare number is not enough; the file shows the benchmark chosen and why it suits the users, the percentage applied, and the reasons for the other amounts.\n\nThe rule: AU-C 320 requires the auditor to document these amounts and the factors considered in determining each one: materiality for the financial statements as a whole; materiality for particular classes of transactions, account balances, or disclosures, if any; performance materiality; and any revision of these amounts as the audit progressed. When an amount is revised, the file keeps both the original and the revised amounts, with the reason. The clearly trivial amount and the misstatements accumulated are documented under the standard on evaluating misstatements. Nothing asks management to approve the amounts.\n\nApplied to Bear: Honeycomb documents overall materiality of $400,000 (5% of estimated pretax income of $8,000,000), performance materiality of $300,000, and the $40,000 level for related party transactions, each with its reasons, such as the shareholders' close attention to dealings with officers. The predecessor's amounts and the misstatements below the clearly trivial amount are not part of the requirement.\n\nSee [Documenting Materiality](/aud/audit-planning-and-risk-assessment/materiality#documenting-materiality) for the chapter's example.",
+      "text": "Materiality rests on judgment, so the file must show what the auditor decided and why. AU-C 320 requires these amounts, with the factors used to set each:\n\n- Materiality for the financial statements as a whole\n- Materiality for particular classes of transactions, account balances, or disclosures, if any\n- Performance materiality\n- Any revision of these amounts as the audit progressed\n\nThe clearly trivial amount and accumulated misstatements are documented under the standard on evaluating misstatements. Management's approval is not required.\n\nSo Honeycomb documents its $40,000 related party level along with overall and performance materiality.\n\nSee [Documenting Materiality](/aud/audit-planning-and-risk-assessment/materiality#documenting-materiality).",
       "followups": [
         "What if Bear's actual pretax income came in at $6,000,000?",
         "What reasons could support performance materiality at 75%?",
         "Does management have to approve the materiality amounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01372.mcq-explain-choices": 2,
-    "MCQ-AUD-01372.mcq-concept": 2
+    "MCQ-AUD-01372.mcq-explain-choices": 3,
+    "MCQ-AUD-01372.mcq-concept": 3
   }
 }

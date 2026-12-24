@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00292.mcq-concept.v1",
+      "id": "MCQ-TCP-00292.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a departing member takes with it when it leaves a group that has a CNOL.\n\nThe idea: the CNOL belongs to the group while all its members stay, and the group keeps using it in the year a member leaves. Whatever part of the departing member's share the group has not used by the end of that year goes with the member to its own separate returns.\n\nThe rules:\n\n- A CNOL is attributed to the members that produced it, in proportion to their separate losses. Here all $500,000 is Cub Supply's.\n- The group deducts the CNOL up to 80% of CTI before the NOL deduction.\n- A departing member takes the part of its share that the group has not used by the end of the year it leaves.\n\n| | Amount |\n|---|---:|\n| CNOL attributed to Cub Supply | $500,000 |\n| Used by the group in 2026: 80% × $400,000 | (320,000) |\n| Taken by Cub Supply to its 2027 separate return | $180,000 |\n\nThe group's 2026 CTI is $400,000 - $320,000 = $80,000. Cub Supply leaves at the end of 2026 with $180,000, and the group has no CNOL left. See [The CNOL and the 80% Limit](/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit).",
+      "text": "The CNOL belongs to the group while its members stay, but it is attributed to the members whose losses created it. The group still deducts it in the year a member leaves, up to 80% of consolidated taxable income (CTI) before the deduction. The departing member then takes its unused share to its own returns.\n\nHere all $500,000 is Cub Supply's. The group uses $320,000, leaving CTI of $80,000, and Cub Supply takes $180,000. See [The CNOL and the 80% Limit](/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit).",
       "followups": [
         "What if half the CNOL were attributed to Kodiak Realty?",
         "Why does attribution matter only when a member leaves?",
         "Can Cub Supply rejoin the Bear Co. group later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00292.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00292.mcq-explain-choices": 1,
-    "MCQ-TCP-00292.mcq-concept": 1,
+    "MCQ-TCP-00292.mcq-concept": 2,
     "MCQ-TCP-00292.mcq-steps": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "b523d845c885",
   "answers": [
     {
-      "id": "MCQ-AUD-00689.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00689.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the negative requests must be combined with other substantive procedures. Polar is an issuer, so PCAOB AS 2310 governs, and under it negative confirmations are never sufficient on their own. They provide evidence only together with other substantive procedures, such as examining cash received after year-end.\n\n**Negative requests may be the only substantive procedure.** This is the AICPA rule for a nonissuer that meets all four conditions, and Polar's facts meet every one of them. But Polar is an issuer, and meeting the AICPA conditions does not change the PCAOB rule.\n\n**Negative requests are not permitted for an issuer.** AS 2310 does not prohibit negative requests. It accepts them as evidence when they are combined with other substantive procedures.\n\n**The negative requests must be combined with other substantive procedures.** This is the answer. Silence is weak evidence: a customer who does not reply may agree with the balance or may simply have ignored the request, so the PCAOB requires more.\n\n**Blank requests must be used instead.** Blank requests are a form of positive request, used when the auditor wants customers to fill in the balance themselves rather than sign without checking. Many small, similar balances are the setting where negative requests fit, not a reason to require blank ones.\n\nThe long list of favorable facts in the stem is what makes the AICPA rule tempting; the one word that decides the question is \"issuer.\"",
+      "text": "The answer is to combine them with other substantive procedures. Polar is an issuer, so PCAOB AS 2310 applies, and negative confirmations are never enough alone.\n\n**Negative requests may be the only substantive procedure.** This is the AICPA rule for a nonissuer meeting all its conditions. Polar is an issuer.\n\n**Negative requests are not permitted for an issuer.** This goes too far. AS 2310 does not forbid them; it accepts them as evidence alongside other substantive procedures.\n\n**The negative requests must be combined with other substantive procedures.** This is the answer. Silence is weak evidence: the customer may simply have ignored the request. Examining later cash receipts is one complement.\n\n**Blank requests must be used instead.** Blank requests are positive requests in which the customer fills in the balance. Small, similar balances do not require them.",
       "followups": [
         "What other procedures pair well with negative confirmations?",
         "When would positive requests fit Polar's receivables better?",
         "Why are blank requests more reliable but less used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00689.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00689.mcq-explain-choices": 1,
+    "MCQ-AUD-00689.mcq-explain-choices": 2,
     "MCQ-AUD-00689.mcq-concept": 1,
     "MCQ-AUD-00689.mcq-remember": 1
   }

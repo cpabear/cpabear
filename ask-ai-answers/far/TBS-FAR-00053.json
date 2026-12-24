@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00053",
+  "hash": "05c01cbe2134",
+  "answers": [
+    {
+      "id": "TBS-FAR-00053.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A not-for-profit splits net assets into two classes, with and without donor restrictions. Only donors create restrictions.\n\n- **With donor restrictions.** This holds gifts limited by purpose or time, including perpetual endowments and their unappropriated returns.\n- **Board designations.** Amounts the board sets aside stay without donor restrictions, because the board can reverse its choice.\n- **Conditional promises.** A barrier plus a right of release or return means no revenue yet. Cash received early is a liability.\n- **Limited cash.** Cash a donor limits to long-term purposes is shown apart from cash for current use.\n\nHere, ask who limited each amount, and whether the limit has ended. See [What the Statement Must Show](/far/specialized-reporting/nfp-statement-of-financial-position#what-the-statement-must-show).",
+      "followups": [
+        "What is an underwater endowment?",
+        "How is a quasi-endowment different from a true endowment?",
+        "When does a restriction on a building gift expire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00053.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Cash (B2).** From the Development Office Notes, the $100,000 Pruitt gift is for a permanent endowment, so remove it from current cash: $418,000 - $100,000 = $318,000.\n2. **Board-designated (B4).** The board reserve fund can be spent by board vote, so report its $268,000 fair value here.\n3. **With donor restrictions (B5).** Add the Ferris and Lindqvist funds at fair value, the Pruitt gift, the unspent Abernathy gift, and the Corwin pledge: $684,000 + $371,000 + $100,000 + $45,000 + $60,000 = $1,260,000.\n4. **Undesignated (B3).** Subtract both other amounts from total net assets: $2,294,000 - $1,260,000 - $268,000 = $766,000.\n5. **Underwater (B6).** The Lindqvist fund is the only donor fund worth less than its required gift. The shortfall is $400,000 - $371,000 = $29,000.\n6. **Endowment gain and loss (second table, B2, B3).** Unappropriated gains and underwater losses both stay in Net assets with donor restrictions.\n7. **Merriam (B4, B5).** The matching requirement and right of release make the grant conditional. The advance is a Liability. The rest is Not recognized; disclosed in the notes.\n8. **Van and pledge (B6, B7).** The van was placed in service with no required period of use, so that gift is in Net assets without donor restrictions, undesignated. The Corwin pledge is due next year, which implies a time restriction: Net assets with donor restrictions.",
+      "followups": [
+        "Why is the Abernathy balance still in current cash?",
+        "What happens when Larkfield meets the matching requirement?",
+        "How would the volunteers' hours qualify as revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00053.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Year-End Balances.** Use cash and total net assets for the first table. The balances are already correctly measured, so only their presentation is open.\n\n**Endowment Report.** This is for the board-designated and underwater rows and the two fund items. For each fund, note who set the terms, then compare the original amount with fair value. The appropriation note matters for the Ferris fund.\n\n**Development Office Notes.** Use these for cash, donor-restricted net assets, and the second table. For each gift, look for a purpose or time limit, a barrier, and what has been spent or placed in service. Decide whether the volunteer hours affect any amount.",
+      "followups": [
+        "What makes a restriction donor-imposed?",
+        "How is a conditional promise reported?",
+        "What is a board-designated endowment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00053.tbs-concept": 1,
+    "TBS-FAR-00053.tbs-steps": 1,
+    "TBS-FAR-00053.tbs-exhibits": 1
+  }
+}

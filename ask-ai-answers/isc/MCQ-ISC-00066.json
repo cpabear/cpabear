@@ -3,33 +3,33 @@
   "hash": "76bd282ad9cc",
   "answers": [
     {
-      "id": "MCQ-ISC-00066.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00066.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is warm site; no. The facility has hardware but needs systems and data loaded, which makes it a warm site, and about two days of recovery misses an 8-hour RTO.\n\n**Hot site; yes.** A hot site is ready to take over with current systems and data, in minutes to hours. Polar's facility needs about two days of installing and restoring first, so it is not a hot site, and it would not meet the RTO either.\n\n**Cold site; no.** The verdict is right, but the site type is wrong. A cold site has only space, power, and cooling, and equipment must be delivered and installed. Polar's facility already has servers and network connections.\n\n**Warm site; yes.** The site type is right, but about two days is far longer than 8 hours. Two days does fit within the 72-hour maximum tolerable downtime, and that is the trap: the recovery design must meet the RTO, not merely the outer limit.\n\n**Warm site; no.** This is the answer. Hardware and connections are in place, but staff must install applications and restore backups, which is what defines a warm site. Recovery takes about two days against an 8-hour objective, a design deficiency in the plan.\n\nPolar needs a hot site or cloud-based recovery that can bring the order processing system back within hours.",
+      "text": "The answer is warm site; no. The site has hardware but needs applications and data loaded, and about two days misses the 8-hour recovery time objective (RTO).\n\n**Hot site; yes.** A hot site already has current systems and data and takes over in minutes to hours. Polar's site takes about two days.\n\n**Cold site; no.** \"No\" is right, but a cold site has only space, power, and cooling. Polar's site already has servers and network connections.\n\n**Warm site; yes.** The type is right, but two days is far more than 8 hours. It fits within the 72-hour maximum tolerable downtime, but recovery must meet the RTO.\n\n**Warm site; no.** This is the answer. Hardware and connections are ready, but staff must install applications and restore backups. The plan cannot meet its own 8-hour objective.",
       "followups": [
         "What would Polar need to meet the 8-hour RTO?",
         "Why is the RTO usually shorter than the MTD?",
         "Is missing the RTO a design or operating problem?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00066.mcq-concept.v1",
+      "id": "MCQ-ISC-00066.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas: classifying a recovery site, and testing the plan against the recovery time objective (RTO).\n\n**Site type.** The chapter sorts recovery sites by what is already there:\n\n| Site | What it has | Time to resume |\n|---|---|---|\n| Hot | Current systems and data, ready to take over | Minutes to hours |\n| Warm | Hardware and connections; systems and data must be loaded | Hours to days |\n| Cold | Space, power, and cooling only | Days to weeks |\n\nPolar's facility has servers and network connections, but staff must install applications and restore backups. That is a warm site.\n\n**Meeting the objective.** The business impact analysis sets two time limits. The RTO is the longest acceptable time to restore the function. The maximum tolerable downtime (MTD) is the total time it can be unavailable before the damage becomes severe or irreversible. The RTO can be no longer than the MTD and is usually shorter, and the recovery design must meet the RTO. The chapter's exam tip calls a mismatch between the stated objectives and the actual practice the most common availability deficiency on the exam.\n\nPolar's recovery takes about two days, roughly 48 hours. That fits inside the 72-hour MTD, but it is about six times the 8-hour RTO. So the answer is warm site; no. See [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
+      "text": "Recovery sites are classed by what is already there.\n\n| Site | What it has | Time to resume |\n|---|---|---|\n| Hot | Current systems and data | Minutes to hours |\n| Warm | Hardware and connections; systems and data must be loaded | Hours to days |\n| Cold | Space, power, and cooling | Days to weeks |\n\nThe **RTO** is the longest acceptable time to restore a function. The **maximum tolerable downtime** is the point where damage becomes severe or irreversible. The RTO cannot be longer than it, and the recovery design must meet the RTO, not just that outer limit.\n\nPolar's two days, about 48 hours, is within 72 hours but far over 8. See [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
       "followups": [
         "What makes a cold site different from a warm one?",
         "What does the maximum tolerable downtime measure?",
         "Which recovery options could meet an 8-hour RTO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00066.mcq-explain-choices": 1,
-    "MCQ-ISC-00066.mcq-concept": 1,
+    "MCQ-ISC-00066.mcq-explain-choices": 2,
+    "MCQ-ISC-00066.mcq-concept": 2,
     "MCQ-ISC-00066.mcq-remember": 1
   }
 }

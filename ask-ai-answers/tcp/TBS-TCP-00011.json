@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00011",
+  "hash": "b218d113beda",
+  "answers": [
+    {
+      "id": "TBS-TCP-00011.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Gift splitting treats a gift by one spouse to a third party as made half by each. Each spouse then applies an annual exclusion for each person.\n\n- **Exclusion.** The first $19,000 from each donor to each donee in 2026 is not taxable.\n- **Not gifts.** Tuition paid directly to a school, and medical bills paid directly to the provider, are left out entirely.\n- **Spouses.** Splitting does not reach gifts between them. A gift to a U.S. citizen spouse also gets the unlimited marital deduction.\n- **Cumulative tax.** Earlier taxable gifts reduce the basic exclusion amount still available.\n- **Filing.** Form 709 is due April 15 of the next year.\n\nHere, decide which transfers are gifts, split those to third parties, then apply the exclusion donee by donee. See [Gift Splitting](/tcp/gift-taxation/#gift-splitting).",
+      "followups": [
+        "What consent does gift splitting require?",
+        "Why can splitting make a spouse file a return?",
+        "How does the unified credit prevent gift tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00011.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Nora (Table 1, B2).** The Email from Graham Whitcombe shows $90,000 from Graham and $24,000 from Elise, $114,000 in all. Graham's half is $57,000. After the exclusion, $57,000 - $19,000 = $38,000.\n2. **Owen (B3).** Listed stock is valued at the average of the day's high and low: ($64.00 + $60.00) ÷ 2 = $62, or $62,000. Graham's half is $31,000, and $31,000 - $19,000 = $12,000.\n3. **Felix and Ivy (B4, B5).** Elise's $30,000 check splits into $15,000 each, within the exclusion. Direct payments to the hospital and the college are not gifts. Enter 0 in both.\n4. **Elise (B6).** The $250,000 transfer is not split. The $19,000 exclusion and the marital deduction for the other $231,000 leave 0.\n5. **Elise's total (B7).** Elise reports the other half of each split gift: $38,000 + $12,000 = $50,000.\n6. **Exclusion remaining (B8).** Gift tax is cumulative, so add Graham's 2019 and 2026 taxable gifts: $2,000,000 + $50,000 = $2,050,000. Subtract that from the basic exclusion amount: $15,000,000 - $2,050,000 = $12,950,000.\n7. **Who files (second table, B2).** Both Graham and Elise, because each has taxable gifts after splitting, even though no tax is due.\n8. **Due date (B3).** Form 709 is due April 15, 2027, the year after the gifts.\n9. **Extension (B4).** Extending Form 1040 also extends the time to file Forms 709 to October 15, 2027. It does not extend the time to pay gift tax.",
+      "followups": [
+        "How would the totals change without gift splitting?",
+        "Why does Graham's basis not set the stock's value?",
+        "What if Elise were not a U.S. citizen?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00011.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from Graham Whitcombe.** Start here for every donee. For each transfer, note who received it, who paid, and whether it went to the person or directly to a school or hospital. Elise's payments matter too, because splitting combines both spouses' gifts. The note about extending Form 1040 is for the last filing question.\n\n**Stock Transfer Confirmation.** This is for Owen's row. Value the shares using the June 10 trading prices. You can skip the June 9 prices and the carryover cost basis, which do not set the gift's value.\n\n**Gift Tax Planning Notes.** Use the per-donee annual exclusion for every donee. Graham's 2019 gifts matter only for the exclusion remaining. Check the citizenship line before deciding how to treat the transfer to Elise.",
+      "followups": [
+        "How is listed stock valued for gift tax?",
+        "Which direct payments are not gifts at all?",
+        "Do earlier taxable gifts affect this year's return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00011.tbs-concept": 1,
+    "TBS-TCP-00011.tbs-steps": 1,
+    "TBS-TCP-00011.tbs-exhibits": 1
+  }
+}

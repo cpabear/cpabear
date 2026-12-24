@@ -3,28 +3,28 @@
   "hash": "30db43762b02",
   "answers": [
     {
-      "id": "MCQ-ISC-00941.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00941.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 28. When tables are listed in `FROM` with commas, every table needs a condition linking it to the others; a table with none multiplies the result.\n\n**7.** This is the count of Invoices matched to Customers, as if Periods were not in the query. But Periods is in `FROM`, and with no condition tying it to the other tables, every matched row is paired with each of its four rows.\n\n**28.** This is the answer. `i.CustomerID = c.CustomerID` leaves the 7 invoices that have a customer, since invoice 5007's customer 199 does not exist. Each of those 7 rows is then paired with all four quarters: 7 × 4 = 28.\n\n**32.** This is 8 × 4, which keeps invoice 5007. The matching condition in `WHERE` works as an inner join does: an invoice with no matching customer fails it and drops out before the quarters multiply anything.\n\n**160.** This is 8 × 5 × 4, the full Cartesian product of the three tables. It would be right only with no condition at all. The query does match invoices to customers; only Periods is left unconnected.\n\n| Tables combined | Condition | Rows |\n|---|---|---:|\n| Invoices and Customers | `i.CustomerID = c.CustomerID` | 7 |\n| That result and Periods | None | 7 × 4 = 28 |\n\nThe quick check the chapter recommends catches this: reconcile the record count to the source. A list of invoices should have no more than 8 rows, not 28, and every amount in the result would be counted four times.",
+      "text": "The answer is 28. With comma-listed tables, a table that no condition links to the others multiplies the result.\n\n**7.** This ignores Periods. It is listed in `FROM` with nothing linking it, so each matched row pairs with all four quarters.\n\n**28.** This is the answer. Matching on CustomerID leaves 7 invoices, since 5007's customer does not exist. Then 7 × 4 = 28.\n\n**32.** This is 8 × 4, which keeps invoice 5007. The condition in `WHERE` drops it, as an inner join would.\n\n**160.** This is 8 × 5 × 4, every combination of all three tables. It would apply only with no condition at all.",
       "followups": [
         "What condition would place each invoice in its quarter?",
         "How does CROSS JOIN relate to this result?",
         "Why does invoice 5007 drop out of a comma join?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00941.mcq-concept.v1",
+      "id": "MCQ-ISC-00941.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the Cartesian product that a missing join condition creates. In the older style of join, tables are listed in `FROM` separated by commas, and the matching conditions go in `WHERE`. With no condition relating two tables, the database pairs every row of one with every row of the other.\n\nThe rule: comma-separated tables form every combination of their rows, and `WHERE` then keeps the combinations that pass. A condition linking two of the tables acts like an inner join between them. A table with no linking condition multiplies the result by its own row count. As the chapter puts it, when a query joins three tables and connects only two of them, every row of the result is repeated once for each row of the unconnected table.\n\nHere Invoices and Customers are linked on CustomerID, which leaves the 7 invoices that have a customer; invoice 5007 drops out, as it would in an inner join. Periods, with four rows, is linked to nothing, so each of the 7 rows appears four times: 28 rows.\n\nThe analyst meant to place each invoice in one quarter, which takes a condition comparing InvoiceDate with each quarter's start and end dates. Reconciling the record count, 28 against 8 invoices, exposes the error immediately. See [Missing Join Conditions](/isc/data-management/sql-joins-and-query-review#missing-join-conditions).",
+      "text": "When tables are listed in `FROM` with commas, the database forms every combination of their rows, and `WHERE` keeps those that pass. A condition linking two tables acts like an inner join. A table with **no** linking condition multiplies the result by its own row count.\n\nHere Invoices and Customers are linked, leaving 7 invoices, but Periods is linked to nothing, so each appears four times. Placing each invoice in one quarter needs a condition comparing InvoiceDate with each quarter's start and end dates. A record count of 28 against 8 invoices exposes the error. See [Missing Join Conditions](/isc/data-management/sql-joins-and-query-review#missing-join-conditions).",
       "followups": [
         "How does explicit JOIN syntax help prevent this?",
         "What would the count be with no conditions at all?",
         "Do other WHERE filters undo the multiplication?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00941.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00941.mcq-explain-choices": 1,
-    "MCQ-ISC-00941.mcq-concept": 1,
+    "MCQ-ISC-00941.mcq-explain-choices": 2,
+    "MCQ-ISC-00941.mcq-concept": 2,
     "MCQ-ISC-00941.mcq-steps": 1
   }
 }

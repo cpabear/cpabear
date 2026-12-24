@@ -3,33 +3,33 @@
   "hash": "253f87adaa60",
   "answers": [
     {
-      "id": "MCQ-ISC-00392.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00392.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Control-P. Letting each shopper turn tracking off, view or delete his or her location history, and destroying all history after 90 days are ways of managing the data itself with enough granularity to manage privacy risk, which is what Control-P covers.\n\n**Govern-P.** Govern-P builds the governance structure for ongoing privacy risk management, such as policies, roles, and the risk strategy. The privacy officer's decision to use the framework is governance, but the settings and the automatic deletion work at the level of the data.\n\n**Control-P.** This is the answer. Control-P covers managing data with enough granularity to manage privacy risks: honoring individuals' preferences, letting them view or delete their data, and destroying data under policy. The off switch honors a preference, viewing and deleting history give shoppers access to their own data, and the 90-day purge is destruction under policy.\n\n**Communicate-P.** Communicate-P gives organizations and individuals a reliable understanding of how data is processed, as through privacy notices and ways for individuals to give feedback. Polar's posted notice is a Communicate-P activity, which is why it is in the stem. But telling shoppers what the app collects is different from giving them the means to stop and delete the processing.\n\n**Protect-P.** Protect-P puts data processing safeguards in place to prevent cybersecurity-related privacy events, such as access controls and encryption that keep attackers out. Turning tracking off and deleting old history manage the processing itself, not its security.",
+      "text": "The answer is Control-P. It covers managing the data itself closely enough to manage privacy risk, which is what these settings and deletions do.\n\n**Govern-P.** This builds the governance structure, such as policies, roles, and risk strategy, not data-level settings.\n\n**Control-P.** This is the answer. It includes honoring preferences (the off switch), letting people view or delete their data, and destroying data under policy (the 90-day purge).\n\n**Communicate-P.** This helps people understand processing, as through Polar's notice. A notice does not let shoppers stop or delete anything.\n\n**Protect-P.** This puts safeguards in place to prevent cybersecurity-related privacy events, such as encryption. These settings manage processing, not security.",
       "followups": [
         "What would Polar's notice fall under?",
         "What does Identify-P cover?",
         "Where does the Privacy Framework send breach response?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00392.mcq-concept.v1",
+      "id": "MCQ-ISC-00392.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the five Functions of the NIST Privacy Framework Core, and what separates Control-P from its neighbors.\n\nThe idea: privacy risk comes from data processing that can cause problems for people, such as surveillance. One way to manage that risk is to shape the processing itself: what is collected, who can see it, how long it is kept, and whether individuals can say no.\n\n| Function | Purpose |\n|---|---|\n| Identify-P | Understand the privacy risks to individuals from data processing |\n| Govern-P | Build the governance structure for ongoing privacy risk management |\n| **Control-P** | Manage data with enough granularity to manage privacy risks |\n| Communicate-P | Give a reliable understanding of how data is processed, as through notices |\n| Protect-P | Put safeguards in place to prevent cybersecurity-related privacy events |\n\nThe chapter gives Control-P's examples: honoring individuals' preferences, letting them view or delete their data, and destroying data under policy.\n\nPolar's app records shoppers' locations, a classic surveillance risk. Each shopper can turn tracking off (a preference), view or delete the history (access and deletion), and all history is destroyed after 90 days (destruction under policy). All three are Control-P. The posted notice is Communicate-P, which is why the question asks only about the settings and the deletion. So the Function supported most directly is Control-P. See [NIST Privacy Framework](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework).",
+      "text": "Privacy risk can be managed by shaping the processing itself: what is collected, how long it is kept, and whether people can say no.\n\n| Function | Purpose |\n|---|---|\n| Identify-P | Understand privacy risks to individuals |\n| Govern-P | Build the governance structure |\n| **Control-P** | Manage data with enough granularity to manage privacy risk |\n| Communicate-P | Explain processing, as through notices |\n| Protect-P | Safeguards against cybersecurity-related privacy events |\n\nPolar's off switch, view and delete options, and 90-day purge are all Control-P. See [NIST Privacy Framework](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework).",
       "followups": [
         "How does privacy risk differ from cybersecurity risk?",
         "What are the three parts of the Privacy Framework?",
         "What is a problematic data action?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00392.mcq-explain-choices": 1,
-    "MCQ-ISC-00392.mcq-concept": 1,
+    "MCQ-ISC-00392.mcq-explain-choices": 2,
+    "MCQ-ISC-00392.mcq-concept": 2,
     "MCQ-ISC-00392.mcq-remember": 1
   }
 }

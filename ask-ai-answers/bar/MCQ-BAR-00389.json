@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00389.mcq-concept.v1",
+      "id": "MCQ-BAR-00389.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the five Cs of credit, the framework credit managers use to decide whether one customer meets the company's credit standards.\n\nEach C answers a different question, so a customer can be strong on some and weak on others:\n\n| C | Question it answers | This customer |\n|---|---|---|\n| Character | Will it try to pay? | Strong: ten years paid on time |\n| Capacity | Can it pay from the cash its business generates? | Weak: negative operating cash flow, borrowing for payroll |\n| Capital | How large a financial cushion does it have? | Strong: equity large relative to debt |\n| Collateral | What secures the debt if it does not pay? | Not mentioned |\n| Conditions | How will the economy and its industry affect it? | Favorable: a growing industry |\n\nThe key distinction is between character and capacity. Character is about willingness to pay, and capacity is about ability. A customer with a spotless record can still fail to pay if its operations stop producing cash, and that is this customer's position: it is funding payroll from its bank line, which can be cut off. So capacity is the analyst's main concern. Collateral is the C Grizzly could lean on to offset it, by asking for security before raising the limit. See [Setting Credit Standards: The Five Cs of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#setting-credit-standards-the-five-cs-of-credit).",
+      "text": "The five Cs test whether a customer meets credit standards.\n\n| C | Question | This customer |\n|---|---|---|\n| Character | Will it try to pay? | Strong |\n| Capacity | Can it pay from operating cash? | Weak |\n| Capital | How big is its cushion? | Strong |\n| Collateral | What secures the debt? | Not mentioned |\n| Conditions | How will economy and industry affect it? | Favorable |\n\nA clean payment record shows willingness, not ability. Collateral could offset the capacity concern. See [Setting Credit Standards: The Five Cs of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#setting-credit-standards-the-five-cs-of-credit).",
       "followups": [
         "How do the five Cs relate to credit standards?",
         "What would weak character look like?",
         "Can strong collateral make up for weak capacity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00389.mcq-explain-choices": 1,
-    "MCQ-BAR-00389.mcq-concept": 1,
+    "MCQ-BAR-00389.mcq-concept": 2,
     "MCQ-BAR-00389.mcq-remember": 1
   }
 }

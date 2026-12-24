@@ -2,8 +2,8 @@ import { cardChapter } from "../Flashcards/address";
 
 // Saved answers: answers to the suggested questions (presets.ts), written
 // ahead of time by scripts/write-ask-ai-answers.ts and kept in the
-// repository under ask-ai-answers/, one file per practice question, and one
-// per chapter for its flashcards. The build serves the ones that still match
+// repository under ask-ai-answers/, one file per practice question or
+// task-based simulation, and one per chapter for its flashcards. The build serves the ones that still match
 // their question; the panel plays a saved answer back as if it were
 // streaming, with no call to the API, and the API adds it to the chat only
 // when the reader asks something after it.
@@ -59,7 +59,8 @@ export type SavedAnswersSource = {
 /** A chapter's file of flashcard answers in the repository. */
 export type SavedCardAnswersSource = { chapter: string; cards: SavedAnswersSource[] };
 
-/** What the build serves for a question: its current answers. */
+/** What the build serves for a question: its current answers. Every
+ *  simulation has a file, with no answers while it has none. */
 export type SavedAnswers = { question: string; answers: SavedAnswer[] };
 
 /** What the build serves for a chapter's flashcards: each card's answers, by
@@ -94,7 +95,8 @@ export function savedAnswersIn(
 }
 
 /** The question and preset an answer is for:
- *  MCQ-FAR-00012.mcq-explain-choices, or for a flashcard
+ *  MCQ-FAR-00012.mcq-explain-choices, for a simulation
+ *  TBS-FAR-00012.tbs-steps, or for a flashcard
  *  far-inventory.lifo-liquidation.card-plain. */
 export function savedKey(questionId: string, presetId: string): string {
   return `${questionId}.${presetId}`;
@@ -109,7 +111,7 @@ export function savedId(key: string, version: number): string {
 }
 
 const SAVED_ID =
-  /^((?:MCQ|PRB)-(?:FAR|AUD|REG|BAR|ISC|TCP)-\d{5}|[a-z0-9-]+\.[a-z0-9-]+)\.([a-z][a-z0-9-]{0,60})\.v(\d{1,4})$/;
+  /^((?:MCQ|PRB|TBS)-(?:FAR|AUD|REG|BAR|ISC|TCP)-\d{5}|[a-z0-9-]+\.[a-z0-9-]+)\.([a-z][a-z0-9-]{0,60})\.v(\d{1,4})$/;
 
 export function parseSavedId(id: string): {
   question: string;
@@ -130,7 +132,8 @@ export type ChoiceMarks = Record<string, "right" | "wrong">;
  *  choice, each opening with the choice in bold. */
 export const EXPLAIN_CHOICES_PRESET = "mcq-explain-choices";
 
-const CHOICE_LABEL = /(?:^|\n\n)\*\*([^*\n]+?)\*\*/g;
+// A label may hold inline code with an asterisk in it, as in `COUNT(*)`.
+const CHOICE_LABEL = /(?:^|\n\n)\*\*((?:`[^`\n]*`|[^*`\n])+)\*\*/g;
 
 function words(text: string): string[] {
   return text

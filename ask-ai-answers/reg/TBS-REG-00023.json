@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00023",
+  "hash": "11b87166d2cc",
+  "answers": [
+    {
+      "id": "TBS-REG-00023.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Everything you receive is gross income unless a specific rule excludes it. So test each item for an exclusion, and check how far that exclusion reaches.\n\n- **Interest and gifts.** State and local bond interest and gifts received are excluded. U.S. Treasury interest is federally taxable.\n- **Recoveries.** A refund of a deducted tax is income only to the extent the deduction helped. Damages for a physical injury are excluded, but punitive damages are not.\n- **Payments with a taxable part.** Interest inside life insurance installments is taxable. So is scholarship money for room and board.\n- **Fringe benefits.** Group-term life, employee discounts, small gifts, and service awards are excluded only within limits.\n\nSeveral Ledesma items are only partly taxable, so split them. See [Major Exclusions](/reg/taxation-of-individuals/gross-income#major-exclusions).",
+      "followups": [
+        "How does the tax benefit rule work?",
+        "Why are punitive damages always taxable?",
+        "Which fringe benefits are de minimis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00023.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Interest (B2).** The municipal bond interest is excluded. The certificate and Treasury interest are taxable: $1,400 + $600 = $2,000.\n2. **Gift (B3).** A gift is not income to the person who receives it, so include $0.\n3. **State refund (B4).** Itemizing beat the standard deduction by only $33,100 - $31,500 = $1,600. Only that much of the $2,400 refund gave a tax benefit, so include $1,600.\n4. **Settlement (B5).** Compensation for the broken leg, including lost wages, is excluded. The $20,000 of punitive damages is taxable.\n5. **Life insurance (B6).** Spread the $180,000 death benefit over 10 payments, which excludes $18,000 a year. The rest is interest: $21,600 - $18,000 = $3,600.\n6. **Fellowship (B7).** Tuition, fees, and required books are excluded for a degree candidate. Room and board is not, so include $5,800.\n7. **Group-term life (B8).** Only the first $50,000 of coverage is free. For the other $150,000, use the IRS premium, not Kestrel's: 150 × $0.15 × 12 = $270.\n8. **Refrigerator (B9).** The discount is $3,600 - $2,160 = $1,440. The exclusion is limited to the gross profit share, 30% × $3,600 = $1,080. Include the excess, $360.\n9. **Gifts and award (B10).** A gift card works like cash, so include $200. The ham is de minimis. The watch qualifies as a length of service award within the $400 limit, so it is excluded.",
+      "followups": [
+        "What if the Ledesmas had taken the standard deduction?",
+        "Why are lost wages excluded from the settlement?",
+        "When is a service award taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00023.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Client Organizer Notes.** This covers the interest, gift, refund, and settlement rows. Separate the interest by issuer. For the refund, compare last year's itemized deductions with the standard deduction and the tax cap. Split the settlement by what each amount pays for.\n\n**Letter from Bellweather Mutual Life.** Use the death benefit, the number of installments, and the installment amount to decide what part of the first payment is taxable.\n\n**Benefits Statement from Kestrel Home Goods.** For life insurance, use the coverage and IRS uniform premium; decide whether Kestrel's premium matters. For the refrigerator, use both prices and the gross profit percentage. For the gifts and award, look at the form of each, its value, and the last award's date.\n\n**Scholarship Award Letter.** For the fellowship row, check what each part pays for and whether Tomas must work for it.",
+      "followups": [
+        "How are municipal and Treasury interest taxed?",
+        "What limits a qualified employee discount?",
+        "Which scholarship uses are tax-free?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00023.tbs-concept": 1,
+    "TBS-REG-00023.tbs-steps": 1,
+    "TBS-REG-00023.tbs-exhibits": 1
+  }
+}

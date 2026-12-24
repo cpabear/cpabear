@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00578.mcq-concept.v1",
+      "id": "MCQ-BAR-00578.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where R&D ends and commercial production begins.\n\nThe idea: R&D is the search for new knowledge and the work of turning it into a design for a new product or process. Once commercial production starts, work on the product supports operations, serves customers, or refines what already exists. That work may look technical, but it is not R&D.\n\nThe rule: ASC 730 includes laboratory research, designing, building, and testing preproduction prototypes, and building and operating a pilot plant that is not of a scale economically feasible for commercial production. It excludes, among others:\n\n| Activity | Why it is not R&D |\n|---|---|\n| Routine quality control testing during commercial production | Supports ongoing operations |\n| Engineering follow-through in an early phase of commercial production | Production start-up, not experimentation |\n| Adapting an existing product to a particular customer's requirements | Customization within a continuing commercial activity |\n\nExcluded costs still have to be accounted for: they are expensed or capitalized under other GAAP.\n\nPolar's first three costs all come before commercial production: $250,000 + $180,000 + $120,000 = $550,000 of R&D expense. The last three come after it or serve one customer, so they are left out. See [Costs That Are Not R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd).",
+      "text": "R&D is the search for new knowledge and the design of new products or processes. Once commercial production starts, work on the product is operations or customer service, not R&D, even if it looks technical.\n\nR&D includes laboratory research, preproduction prototypes, and a pilot plant too small for economical commercial production. It excludes, among others, routine quality control, early-production engineering follow-through, and adapting a product to one customer. Those are expensed or capitalized under other GAAP.\n\nPolar's first three costs qualify. See [Costs That Are Not R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd).",
       "followups": [
         "Is troubleshooting a production line breakdown R&D?",
         "Does designing molds ever count as R&D?",
         "How are the excluded costs reported instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00578.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00578.mcq-explain-choices": 1,
-    "MCQ-BAR-00578.mcq-concept": 1,
+    "MCQ-BAR-00578.mcq-concept": 2,
     "MCQ-BAR-00578.mcq-steps": 1
   }
 }

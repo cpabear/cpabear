@@ -3,33 +3,33 @@
   "hash": "a1b9ea37c0a8",
   "answers": [
     {
-      "id": "MCQ-AUD-00469.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00469.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is understanding the service's model and inputs for the bonds. When an external source provides a model's output rather than an observed price, the auditor needs to understand the method and inputs before relying on it, and may compare the price with a second source.\n\n**Agreeing the bond price to the pricing service's published report.** This shows that Polar used the service's figure correctly. It does not show whether the figure itself is reliable, which is the open question for a model-based price.\n\n**Recomputing the bonds' fair value by multiplying the price by the units held.** Recomputation tests the arithmetic of the valuation and takes the price as given. If the price is unreliable, the recomputed fair value is unreliable too.\n\n**Relying on the bond price because the share price from the service was reliable.** The share price is the closing price of a stock listed on a major exchange, an observed fact the service passes on. The bond price is the output of the service's model, built on prices of similar bonds and its own assumptions. Reliability for one does not carry over to the other, even from the same service.\n\n**Understanding the service's model and inputs for the bonds.** This is the answer. Because the bonds rarely trade, there is no observed price to pass on, so the reliability of the figure depends on the service's method, the similar bonds it chose, and its assumptions. Understanding those, and possibly comparing the price with a second source, is how the auditor judges whether to rely on it.\n\nThe detail that both prices come from the same service is the hook for the third choice. The source is the same; how the information was developed is not.",
+      "text": "The answer is understanding the service's model and inputs for the bonds. A model's output needs that understanding, and possibly a second source.\n\n**Agreeing the bond price to the pricing service's published report.** This shows Polar used the figure correctly, not that it is reliable.\n\n**Recomputing the bonds' fair value by multiplying the price by the units held.** This tests only the arithmetic. An unreliable price would give an unreliable fair value.\n\n**Relying on the bond price because the share price from the service was reliable.** The share price is an observed closing price. The bond price is a model estimate, so reliability does not carry over.\n\n**Understanding the service's model and inputs for the bonds.** This is the answer. With no observed price, reliability depends on the method, the similar bonds chosen, and the assumptions.",
       "followups": [
         "Is comparing with a second source required?",
         "Why does a rarely traded bond need a model at all?",
         "How much evaluation does the listed share price need?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00469.mcq-concept.v1",
+      "id": "MCQ-AUD-00469.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests one of the factors in evaluating an external information source: **how the information was developed**. For prices, the chapter says it matters most.\n\nThe idea in plain English: some outside information is a fact that someone observed, such as the price at which a heavily traded stock closed on an exchange. Other outside information is an estimate that someone built, such as a model's view of what a rarely traded bond would sell for. A fact is only as good as its source; an estimate is only as good as its method, inputs, and assumptions.\n\n| Polar's investment | What the service provides | What the auditor needs |\n|---|---|---|\n| Shares listed on a major exchange | An observed closing price | Little evaluation |\n| Corporate bonds that rarely trade | A model's output, based on similar bonds and the service's own assumptions | An understanding of the method and inputs, and possibly a comparison with a second source |\n\nThe same service supplies both prices, but that does not make them equally reliable. Agreeing the bond price to the service's report or recomputing fair value would only show that Polar used the price correctly, not that the price is right.\n\nSo the most important procedure before relying on the bond price is understanding the service's model and inputs for the bonds. See [Evaluating an External Information Source](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#evaluating-an-external-information-source).",
+      "text": "How information was developed matters, especially for prices. An observed price, such as a heavily traded stock's close, is a fact that is only as good as its source. A modeled price is an estimate, only as good as its method, inputs, and assumptions.\n\nPolar's shares have an observed price and need little evaluation. The rarely traded bonds have a modeled price, so the auditor must understand the model and inputs, even though the same service supplies both. See [Evaluating an External Information Source](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#evaluating-an-external-information-source).",
       "followups": [
         "What other factors affect an external source's reliability?",
         "Does market acceptance help with model-based prices?",
         "What if the auditor cannot understand the service's model?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00469.mcq-explain-choices": 1,
-    "MCQ-AUD-00469.mcq-concept": 1,
+    "MCQ-AUD-00469.mcq-explain-choices": 2,
+    "MCQ-AUD-00469.mcq-concept": 2,
     "MCQ-AUD-00469.mcq-remember": 1
   }
 }

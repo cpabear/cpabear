@@ -5,14 +5,15 @@ import { Search } from "lucide-react";
 import { HistoryLink, Reader } from "./adminActions";
 import { request } from "./api";
 import HistoryEntries, { KindTabs, MoreEntries } from "./HistoryEntries";
-import Shell, { PageHeader } from "./Shell";
+import Shell from "./Shell";
 import {
   DASHBOARD_API,
   HISTORY,
   type AdminHistoryList,
   type HistoryKind,
 } from "./protocol";
-import { Loading, Message, styles } from "./shared";
+import { Message, styles } from "./shared";
+import { EntryBones, SearchBones, Skeleton, TabBones } from "./Skeletons";
 
 // /admin/history: what every reader has read and practiced, newest first, from
 // /api/admin/history (worker/admin.ts). The address names one reader's
@@ -27,8 +28,18 @@ export default function AdminHistoryPage(): React.JSX.Element {
     <Shell
       page="all-history"
       title="Readers' history"
+      lead={`The chapters readers opened while signed in and how their practice went, newest first, for the last ${HISTORY.retentionDays} days. A reader who pauses their history is not recorded.`}
       description="What readers have read and practiced, for the book's admins."
       wide
+      skeleton={
+        <>
+          <Skeleton>
+            <SearchBones />
+            <TabBones widths={["1.25rem", "4rem", "3.5rem"]} />
+          </Skeleton>
+          <EntryBones label="Loading readers' history" who />
+        </>
+      }
     >
       <AllHistory />
     </Shell>
@@ -77,10 +88,6 @@ function AllHistory(): React.JSX.Element {
   const one = reader ? list?.user : null;
   return (
     <>
-      <PageHeader
-        title="Readers' history"
-        lead={`The chapters readers opened while signed in and how their practice went, newest first, for the last ${HISTORY.retentionDays} days. A reader who pauses their history is not recorded.`}
-      />
       {reader ? (
         <div className={styles.toolbar}>
           {one ? <Reader user={one} /> : null}
@@ -115,11 +122,9 @@ function AllHistory(): React.JSX.Element {
         <Message kind="info">There is no account with this ID. It may have been deleted.</Message>
       ) : null}
 
-      {list === null ? (
-        loading ? (
-          <Loading />
-        ) : null
-      ) : entries.length === 0 ? (
+      {loading && entries.length === 0 ? (
+        <EntryBones label="Loading readers' history" who={!reader} />
+      ) : list === null ? null : entries.length === 0 ? (
         <p className={styles.empty}>
           {query.trim() && !reader ? "No entries match your search." : "No entries here."}
         </p>

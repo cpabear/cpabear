@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.entity-legal-characteristics.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.entity-legal-characteristics.card-matters.v2",
           "preset": "card-matters",
-          "text": "The legal form is hard to change once something has gone wrong. Two friends who start a business without filing anything are general partners, and one bad contract signed by either of them can reach the savings of both.\n\nThe ownership limits hurt more quietly. An S corporation that gives one investor a preferred return has two classes of stock, so its S election ends. From then on its profit is taxed at 21% inside and again when it is paid out, for every owner, not just the one who wanted the special deal. Checking who will own the business, and on what terms, comes before comparing tax rates.",
+          "text": "Two friends who start a business without filing anything are general partners. One bad contract signed by either can reach both their savings.\n\nOwnership limits bite more quietly. An S corporation that gives an investor a preferred return creates a second class of stock and loses its election. Then every owner faces two levels of tax.",
           "followups": [
             "Which entity suits a business that will go public?",
             "Can a former S corporation elect again soon?",
@@ -45,7 +45,7 @@
       "versions": {
         "tcp-formation-and-liquidation.entity-legal-characteristics.card-plain": 1,
         "tcp-formation-and-liquidation.entity-legal-characteristics.card-example": 1,
-        "tcp-formation-and-liquidation.entity-legal-characteristics.card-matters": 1
+        "tcp-formation-and-liquidation.entity-legal-characteristics.card-matters": 2
       }
     },
     {
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-matters.v2",
           "preset": "card-matters",
-          "text": "A founder makes this choice on the first day and feels it on the last. Someone who elects S status to save a few thousand dollars a year in the early days can lose an exclusion worth hundreds of thousands at the sale. Revoking the election later does not help the stock already issued.\n\nIt is not an automatic answer. While the founder waits, a C corporation keeps its early losses inside and taxes its dividends twice. If the business will never be sold for a large gain, or will pay its profit out each year, a pass-through is still cheaper. The question to ask a founder is simple: do you plan to live on this company, or to sell it?",
+          "text": "The first-day choice shows up at the sale. A founder who elects S status to save a few thousand dollars a year can lose an exclusion worth hundreds of thousands. Revoking later does not fix stock already issued.\n\nBut if the founder plans to live on the profits rather than sell, a pass-through is often cheaper.",
           "followups": [
             "What requirements must the company itself meet?",
             "Which businesses cannot issue qualifying stock?",
@@ -327,7 +327,7 @@
       "versions": {
         "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-plain": 1,
         "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-example": 1,
-        "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-matters": 1
+        "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-matters": 2
       }
     },
     {
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.owners-that-rule-out-s-status.card-example.v1",
+          "id": "tcp-formation-and-liquidation.owners-that-rule-out-s-status.card-example.v2",
           "preset": "card-example",
-          "text": "Ava and Ben, both U.S. citizens, run Cub Co. as an S corporation. Three people want to invest:\n\n- **Kai,** a citizen of Spain who lives in Texas and is a U.S. resident for tax. Kai is **eligible**.\n- **Lena,** a citizen of Spain who lives in Madrid and is a nonresident alien. Lena is **not eligible**.\n- **Polar Inc.,** a corporation. It is **not eligible**, even though its own shareholders are all U.S. citizens.\n\nCub can sell shares to Kai and stay an S corporation. The day Lena or Polar becomes a shareholder, it is a C corporation. Had Ava and Ben expected those two from the start, an LLC taxed as a partnership would have fit all three.",
+          "text": "Ava and Ben, U.S. citizens, run Cub Co. as an S corporation. Three want to invest:\n\n- **Kai,** a Spanish citizen living in Texas as a U.S. resident for tax, is **eligible**.\n- **Lena,** a Spanish citizen living in Madrid, is a nonresident alien and **not eligible**.\n- **Polar Inc.,** a corporation, is **not eligible**, even though its shareholders are all U.S. citizens.\n\nIf Lena or Polar buys in, Cub becomes a C corporation.",
           "followups": [
             "Could Lena or Polar lend Cub money instead?",
             "What if Lena became a U.S. resident?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "tcp-formation-and-liquidation.owners-that-rule-out-s-status.card-plain": 1,
-        "tcp-formation-and-liquidation.owners-that-rule-out-s-status.card-example": 1,
+        "tcp-formation-and-liquidation.owners-that-rule-out-s-status.card-example": 2,
         "tcp-formation-and-liquidation.owners-that-rule-out-s-status.card-matters": 1
       }
     },
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.early-losses-and-borrowing.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.early-losses-and-borrowing.card-matters.v2",
           "preset": "card-matters",
-          "text": "Early losses are worth the most when cash is shortest. If a founder at a 32% rate can deduct $45,000 rather than $15,000, that is $9,600 of tax saved in the year they need it, not some later year when the business turns a profit.\n\nThe answer can change with time. Once the company makes money, the working owners pay self-employment tax on all of their profit in a partnership, and an S corporation may cost less. Moving to one later is usually possible without tax, but a business whose debts are larger than the basis of its assets, which early losses tend to cause, can trigger gain when it converts.",
+          "text": "Early losses help most when cash is shortest. A founder at 32% who can deduct $45,000 instead of $15,000 saves $9,600 that year.\n\nThe best choice can change later. Once profitable, a partnership's working owners pay self-employment tax on their profit, so an S corporation may cost less. But converting can trigger gain if debts exceed asset basis.",
           "followups": [
             "How is a partnership's conversion to a corporation taxed?",
             "Why do early losses reduce asset basis?",
@@ -421,7 +421,7 @@
       "versions": {
         "tcp-formation-and-liquidation.early-losses-and-borrowing.card-plain": 1,
         "tcp-formation-and-liquidation.early-losses-and-borrowing.card-example": 1,
-        "tcp-formation-and-liquidation.early-losses-and-borrowing.card-matters": 1
+        "tcp-formation-and-liquidation.early-losses-and-borrowing.card-matters": 2
       }
     },
     {
@@ -500,9 +500,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.check-the-box-timing.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.check-the-box-timing.card-matters.v2",
           "preset": "card-matters",
-          "text": "A missed window leaves months of income in the wrong place. If the owner is at 37% with no QBI deduction and the plan was a 21% corporate rate, $100,000 earned before the earliest possible date costs $16,000 more this year than expected.\n\nThe five-year wait is the bigger commitment. An owner who elects corporate status for one good reason and regrets it cannot simply switch back, and even after the wait, leaving is taxed as if the corporation had liquidated, at two levels. So the form, which takes ten minutes, deserves the same care as a merger. Run the numbers for several years, not for the first one.",
+          "text": "A missed window leaves income taxed the wrong way. An owner in the 37% bracket with no QBI deduction who wanted the 21% corporate rate pays $16,000 more on $100,000 earned before the earliest possible effective date.\n\nThe 60-month wait matters even more: switching back is not quick, and leaving corporate status is taxed like a liquidation.",
           "followups": [
             "Why is leaving corporate status taxed so heavily?",
             "When does the 60-month rule not apply?",
@@ -515,7 +515,7 @@
       "versions": {
         "tcp-formation-and-liquidation.check-the-box-timing.card-plain": 1,
         "tcp-formation-and-liquidation.check-the-box-timing.card-example": 1,
-        "tcp-formation-and-liquidation.check-the-box-timing.card-matters": 1
+        "tcp-formation-and-liquidation.check-the-box-timing.card-matters": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.electing-corporate-status.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.electing-corporate-status.card-matters.v2",
           "preset": "card-matters",
-          "text": "Businesses most likely to get caught have written off their equipment quickly. Bonus depreciation can cut an asset's basis to zero while the loan that paid for it is still nearly full. An owner with $95,000 of debt and $70,000 of basis pays tax on $25,000, $5,000 at a 20% rate, for filling in a form.\n\nThe figure to check is basis, not value. A healthy business worth far more than its debts can still have gain. If the preparer looks before the election date, the owner can pay the loan down or put in cash to close the gap. Afterward, the exchange is treated as done, and so is the gain.",
+          "text": "Fast write-offs create the trap. Bonus depreciation can cut equipment's basis to zero while its loan is still large. An owner with $95,000 of debt and $70,000 of basis has $25,000 of gain just from filing a form.\n\nCheck basis, not value, before the election date. The owner can still pay down debt or add cash.",
           "followups": [
             "What if the owner later wants to switch back?",
             "Does the same gain arise in a partnership?",
@@ -609,7 +609,7 @@
       "versions": {
         "tcp-formation-and-liquidation.electing-corporate-status.card-plain": 1,
         "tcp-formation-and-liquidation.electing-corporate-status.card-example": 1,
-        "tcp-formation-and-liquidation.electing-corporate-status.card-matters": 1
+        "tcp-formation-and-liquidation.electing-corporate-status.card-matters": 2
       }
     },
     {
@@ -688,9 +688,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.small-stake-for-appreciated-property.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.small-stake-for-appreciated-property.card-matters.v2",
           "preset": "card-matters",
-          "text": "An existing corporation that wants an investor's land may offer a fair number of shares and never mention the tax. The investor who gives up $200,000 of property learns in April that $28,000 is due and that the shares cannot easily be sold to pay it.\n\nThere is a repair, if it is made before the exchange. When existing shareholders also transfer property of real value for new stock at the same time, their holdings count toward the 80%. Token amounts do not work: the usual guide is at least 10% of what their existing stock is worth. If they will not put that in, a partnership or a lease of the land may suit the investor better.",
+          "text": "An investor who gives a corporation $200,000 of property for stock may learn in April that $28,000 of tax is due on shares that are hard to sell.\n\nThe fix comes before the exchange. Existing owners also contribute property worth usually at least 10% of what their current stock is worth, so their shares count toward 80%.",
           "followups": [
             "Why does a token transfer not count?",
             "How does a lease of the land compare?",
@@ -703,7 +703,7 @@
       "versions": {
         "tcp-formation-and-liquidation.small-stake-for-appreciated-property.card-plain": 1,
         "tcp-formation-and-liquidation.small-stake-for-appreciated-property.card-example": 1,
-        "tcp-formation-and-liquidation.small-stake-for-appreciated-property.card-matters": 1
+        "tcp-formation-and-liquidation.small-stake-for-appreciated-property.card-matters": 2
       }
     },
     {
@@ -735,9 +735,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-matters.v2",
           "preset": "card-matters",
-          "text": "Sam gets no cash in either case, so a $30,000 gain has to be paid from somewhere else: $6,000 at a 20% rate. People with real estate that has been refinanced or depreciated are the ones who meet this rule, because their debt has outgrown their basis while the property is worth plenty.\n\nIt is one of the reasons advisers steer mortgaged property toward partnerships. If the business must be a corporation, Sam can fix the gap before the transfer by contributing $30,000 of cash along with the land or by paying the mortgage down by $30,000. That costs cash, but it leaves the money in Sam's own business instead of sending part of it to the IRS.",
+          "text": "Sam gets no cash, so the $30,000 gain in a corporation means finding $6,000 of tax at 20% elsewhere. This often hits real estate that has been refinanced or depreciated.\n\nIt is one reason advisers prefer partnerships for mortgaged property. If a corporation is required, Sam can contribute $30,000 of cash or pay down the mortgage first.",
           "followups": [
             "Why does adding cash remove the gain?",
             "When is the entire mortgage treated as boot?",
@@ -750,7 +750,7 @@
       "versions": {
         "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-plain": 1,
         "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-steps": 1,
-        "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-matters": 1
+        "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-matters": 2
       }
     },
     {
@@ -829,9 +829,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.separate-cost-limits.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.separate-cost-limits.card-matters.v2",
           "preset": "card-matters",
-          "text": "Lump the two together and the corporation gives up $7,000 of immediate deductions, worth $1,470 at 21%. It gets them back slowly, over 15 years, when the money would have helped most at the start.\n\nSorting the bills is the real work. A lawyer's invoice may cover both the charter and advice about a lease. A cost of selling stock belongs in neither category and is never deducted. And as the numbers show, the size of the start-up budget matters: at $55,000 the quick deduction is gone, so a business near the line should look at which costs can wait until after it opens, when they are ordinary expenses.",
+          "text": "Lumping the two together loses $7,000 of immediate deductions, worth $1,470 at 21%. The money comes back slowly, over 15 years.\n\nSo sort the bills with care. One lawyer's invoice may cover both the charter and a lease. Stock-selling costs fit neither category and are never deducted.",
           "followups": [
             "How are costs of issuing stock treated?",
             "Is the amortization period the same for both?",
@@ -844,7 +844,7 @@
       "versions": {
         "tcp-formation-and-liquidation.separate-cost-limits.card-plain": 1,
         "tcp-formation-and-liquidation.separate-cost-limits.card-steps": 1,
-        "tcp-formation-and-liquidation.separate-cost-limits.card-matters": 1
+        "tcp-formation-and-liquidation.separate-cost-limits.card-matters": 2
       }
     },
     {
@@ -970,9 +970,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.s-liquidation-character-mismatch.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.s-liquidation-character-mismatch.card-matters.v2",
           "preset": "card-matters",
-          "text": "The cost falls on someone who has gained nothing. On $120,000 of ordinary income at a 35% rate, the tax is $42,000, while the matching loss is worth about $1,050 a year if the shareholder has no capital gains to use it on.\n\nA buyer can head it off before the deal closes. Buying the assets instead of the stock gives a full cost basis and no recapture for the buyer. If only the stock is for sale, the price should be lower to reflect the tax inside. After closing, the best options are to keep the corporation running or to time the liquidation for a year with large capital gains.",
+          "text": "The shareholder can owe tax with no real gain. $120,000 of ordinary income at 35% costs $42,000, while the matching capital loss saves only about $1,050 a year without capital gains.\n\nA buyer can head this off before closing by buying assets instead of stock, or by paying less for the stock.",
           "followups": [
             "Can the capital loss carry forward?",
             "How is the seller taxed in each kind of sale?",
@@ -985,7 +985,7 @@
       "versions": {
         "tcp-formation-and-liquidation.s-liquidation-character-mismatch.card-plain": 1,
         "tcp-formation-and-liquidation.s-liquidation-character-mismatch.card-example": 1,
-        "tcp-formation-and-liquidation.s-liquidation-character-mismatch.card-matters": 1
+        "tcp-formation-and-liquidation.s-liquidation-character-mismatch.card-matters": 2
       }
     },
     {
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.built-in-gains-tax-on-liquidation.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.built-in-gains-tax-on-liquidation.card-matters.v2",
           "preset": "card-matters",
-          "text": "An owner who believes that \"S corporations have no entity tax\" may close the business in its third year and owe 21% of the old gain, $21,000 on every $100,000, after the cash has been paid out. The tax belongs to the corporation, but shareholders who have received its property may have to pay it.\n\nWaiting out the five years removes the tax, and that is the usual advice when the end is close. It is not always right. Two more years of property tax and upkeep, or a buyer who will not wait, can cost more. An appraisal on the date of the switch settles which part of the gain is old.",
+          "text": "An owner who thinks S corporations never pay tax may close in year three and owe 21% on the old gain, $21,000 per $100,000, after the cash has been paid out. Shareholders who received the property may have to pay it. Waiting out the five years removes the tax.",
           "followups": [
             "Do the shareholders also pay tax on the gain?",
             "Can built-in losses offset built-in gains?",
@@ -1032,7 +1032,7 @@
       "versions": {
         "tcp-formation-and-liquidation.built-in-gains-tax-on-liquidation.card-plain": 1,
         "tcp-formation-and-liquidation.built-in-gains-tax-on-liquidation.card-example": 1,
-        "tcp-formation-and-liquidation.built-in-gains-tax-on-liquidation.card-matters": 1
+        "tcp-formation-and-liquidation.built-in-gains-tax-on-liquidation.card-matters": 2
       }
     },
     {
@@ -1064,9 +1064,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.comparing-liquidations-by-entity.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.comparing-liquidations-by-entity.card-matters.v2",
           "preset": "card-matters",
-          "text": "On the same piece of land, the bill can be $82,000, $40,000, or nothing for now. Owners rarely ask about it when they form the business, because closing it feels far away, and that is the only time the choice is free.\n\nIt matters most for assets that grow and may one day be handed back to the owners, such as real estate. For a consulting firm with a few laptops, the difference is close to nothing, and other factors should decide. The partnership's advantage is also a delay, not a gift: the partner who takes the land at $100,000 still owes tax on the $200,000 when they sell.",
+          "text": "On the same appreciated property, a C corporation usually pays the most, an S corporation less, and a partnership often nothing for now. It matters most for assets that grow, such as real estate. Owners can choose freely only when they form the business. The partnership's edge is a delay: the partner still owes tax on a later sale.",
           "followups": [
             "When can a contributing partner be taxed early?",
             "Is there a way to move to a better entity?",
@@ -1079,7 +1079,7 @@
       "versions": {
         "tcp-formation-and-liquidation.comparing-liquidations-by-entity.card-plain": 1,
         "tcp-formation-and-liquidation.comparing-liquidations-by-entity.card-example": 1,
-        "tcp-formation-and-liquidation.comparing-liquidations-by-entity.card-matters": 1
+        "tcp-formation-and-liquidation.comparing-liquidations-by-entity.card-matters": 2
       }
     },
     {
@@ -1158,9 +1158,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Debt relief does not show up in a bank account, so it is the piece people leave out. A partner who gives the land a $45,000 basis instead of $20,000 will underreport gain by $25,000 on selling it, or $5,000 of tax at a 20% rate.\n\nIt can also bring tax on the day of leaving. Had this partner's share of the debt been $50,000, the relief and the cash would come to $65,000 against $60,000 of basis, and $5,000 would be gain at once, with only $15,000 of cash in hand. Someone negotiating an exit from a heavily indebted partnership should ask for their share of the debt before agreeing to a price.",
+          "text": "Debt relief never shows in a bank account, so people leave it out. A partner who gives the land a $45,000 basis instead of $20,000 underreports gain by $25,000 on selling it.\n\nIt can also tax the partner right away. With a $50,000 debt share, cash plus relief would be $65,000, leaving $5,000 of gain against $60,000 basis.",
           "followups": [
             "Where can a partner find their share of debt?",
             "Does the land's market value matter here?",
@@ -1173,7 +1173,7 @@
       "versions": {
         "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-plain": 1,
         "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-steps": 1,
-        "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-matters": 1
+        "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-matters": 2
       }
     },
     {
@@ -1205,9 +1205,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.lifo-recapture.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.lifo-recapture.card-matters.v2",
           "preset": "card-matters",
-          "text": "Owners are told that switching to S status is tax-free, and for most companies it is. A distributor with an old LIFO reserve is the exception. A $1,000,000 reserve means 21% × $1,000,000 = $210,000 of tax, due in four pieces of $52,500 from cash the business may need for stock.\n\nIt does not have to stop the switch. If the company pays out large profits, avoiding a second tax each year may recover the cost quickly. But the owners should see the figure and the payment dates before they sign Form 2553, and a buyer or a lender should know that three more installments may still be owed.",
+          "text": "Switching to S status is usually tax-free, but an old LIFO reserve is the exception. A $1,000,000 reserve costs 21% × $1,000,000 = $210,000, paid in four installments of $52,500 from cash the business may need for stock. Owners should see those amounts and dates before signing Form 2553.",
           "followups": [
             "How do I estimate the years needed to recover it?",
             "Who pays installments due after the conversion?",
@@ -1220,7 +1220,7 @@
       "versions": {
         "tcp-formation-and-liquidation.lifo-recapture.card-plain": 1,
         "tcp-formation-and-liquidation.lifo-recapture.card-example": 1,
-        "tcp-formation-and-liquidation.lifo-recapture.card-matters": 1
+        "tcp-formation-and-liquidation.lifo-recapture.card-matters": 2
       }
     },
     {
@@ -1228,9 +1228,9 @@
       "hash": "3fbb1b238d63",
       "answers": [
         {
-          "id": "tcp-formation-and-liquidation.c-corporation-to-partnership.card-plain.v1",
+          "id": "tcp-formation-and-liquidation.c-corporation-to-partnership.card-plain.v2",
           "preset": "card-plain",
-          "text": "A corporation cannot just slip into partnership clothes. The tax law treats the old company as closing for good: it hands everything to the shareholders, who then put it into a new partnership. Closing a C corporation means tax for the corporation and tax for the shareholders, on all the growth that has built up, even though the business goes on running the next day and nobody was paid.\n\nAn S election gets most of what the owners want, one level of tax from now on, without the pretend closing. The old growth is taxed at the corporate level only if it comes out within five years.",
+          "text": "A corporation cannot simply turn into a partnership. The law treats it as closing: its assets go to the shareholders, who put them into a new partnership. So the corporation and the shareholders are both taxed on all the built-up growth, though the business keeps running and no cash is paid.",
           "followups": [
             "Can an S corporation become a partnership tax-free?",
             "What stops a C corporation from electing S status?",
@@ -1252,9 +1252,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.c-corporation-to-partnership.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.c-corporation-to-partnership.card-matters.v2",
           "preset": "card-matters",
-          "text": "State law often makes this conversion look like a filing: one form, a small fee, and the corporation is an LLC. The tax arrives the following spring. For a business with $400,000 of growth, it can be well over $100,000, and it cannot be undone by converting back.\n\nPeople tend to do it for sensible reasons, such as flexible profit sharing or simpler governance, without asking a tax adviser. The cheaper route depends on the goal. For one level of tax, an S election usually works. For a new venture with new investors, the corporation can stay as it is and the new activity can start in a partnership.",
+          "text": "State law can make this conversion look like a simple filing. But the tax arrives later. With $400,000 of growth, it can be well over $100,000, and converting back does not undo it. If the goal is one level of tax, an S election usually works instead.",
           "followups": [
             "Can conversion be cheap when a company has losses?",
             "What does check-the-box do for this conversion?",
@@ -1265,9 +1265,9 @@
         }
       ],
       "versions": {
-        "tcp-formation-and-liquidation.c-corporation-to-partnership.card-plain": 1,
+        "tcp-formation-and-liquidation.c-corporation-to-partnership.card-plain": 2,
         "tcp-formation-and-liquidation.c-corporation-to-partnership.card-example": 1,
-        "tcp-formation-and-liquidation.c-corporation-to-partnership.card-matters": 1
+        "tcp-formation-and-liquidation.c-corporation-to-partnership.card-matters": 2
       }
     },
     {
@@ -1299,9 +1299,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.stock-sale-vs-asset-sale.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.stock-sale-vs-asset-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "A seller who shakes hands on \"$800,000 for the business\" without saying which kind of sale can lose more than $80,000 to a word left out of the letter of intent. The buyer may be giving up $500,000 of future deductions, worth up to $105,000 over the years at a 21% rate, by agreeing to stock.\n\nKnowing both numbers makes a deal possible. A buyer who takes stock can ask for a lower price, and a seller who agrees to assets can ask for a higher one. The choice also has a side that is not about tax: a stock buyer takes the company with its old debts and lawsuits, known and unknown.",
+          "text": "Agreeing on \"$800,000 for the business\" without naming the sale type can cost a seller over $80,000. A buyer who takes stock may give up $500,000 of future deductions, worth $105,000 at 21%.\n\nKnowing both figures lets them bargain over price. A stock buyer also takes on old debts and lawsuits.",
           "followups": [
             "Why would a seller ever accept an asset sale?",
             "How fast can a buyer deduct the assets' cost?",
@@ -1314,7 +1314,7 @@
       "versions": {
         "tcp-formation-and-liquidation.stock-sale-vs-asset-sale.card-plain": 1,
         "tcp-formation-and-liquidation.stock-sale-vs-asset-sale.card-example": 1,
-        "tcp-formation-and-liquidation.stock-sale-vs-asset-sale.card-matters": 1
+        "tcp-formation-and-liquidation.stock-sale-vs-asset-sale.card-matters": 2
       }
     },
     {
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-formation-and-liquidation.s-corporation-asset-sale.card-matters.v1",
+          "id": "tcp-formation-and-liquidation.s-corporation-asset-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"One level of tax either way\" can lull a seller into giving the buyer an asset sale for nothing. If most of the value is in depreciated equipment, the owner may pay ordinary rates on gain that a stock sale would have taxed at capital gain rates, a difference of up to 17 points.\n\nIt is still far easier to reach a deal than with a C corporation. The buyer gets a full cost basis to deduct, and the seller asks for a higher price to cover the extra tax. When the value lies mostly in goodwill or land rather than equipment, the gap nearly closes, and an asset sale may suit both sides.",
+          "text": "\"One level of tax either way\" can lead a seller to give the buyer an asset sale for nothing. If much of the value is depreciated equipment, an asset sale's recapture gain is taxed at ordinary rates, up to 17 points above capital gain rates.\n\nA buyer who wants assets, for the full cost basis, should pay more for it.",
           "followups": [
             "How should the price be split among the assets?",
             "What does a buyer of S corporation stock risk?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "tcp-formation-and-liquidation.s-corporation-asset-sale.card-plain": 1,
         "tcp-formation-and-liquidation.s-corporation-asset-sale.card-example": 1,
-        "tcp-formation-and-liquidation.s-corporation-asset-sale.card-matters": 1
+        "tcp-formation-and-liquidation.s-corporation-asset-sale.card-matters": 2
       }
     }
   ]

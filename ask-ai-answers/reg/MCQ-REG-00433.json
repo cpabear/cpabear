@@ -3,33 +3,33 @@
   "hash": "46d5aefc177d",
   "answers": [
     {
-      "id": "MCQ-REG-00433.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00433.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is his daughter, 23, a full-time student living in a college dorm. She is a close relative, she meets the age test as a full-time student under 24, her time at college is a temporary absence that counts as living in Ken's home, and she does not provide more than half of her own support.\n\n**His daughter, 23, a full-time student living in a college dorm.** This is the answer. Under 24 and a full-time student passes the age test, and she is younger than Ken. Living in a dorm does not break the residency test, because temporary absences, such as for school, count as time at home.\n\n**His son, 20, who works full time and lived with Ken all year.** He passes residency and support but fails the age test. A child who is 19 or older at year-end meets the age test only as a full-time student under 24 or if permanently and totally disabled, and he works instead of studying. His income is not the problem, since a qualifying child has no gross income test.\n\n**His niece, 16, who lived with Ken for four months of the year.** A niece is a close relative, a descendant of Ken's sibling, and at 16 she meets the age test. But she lived with Ken for only four months, and the residency test requires the same main home for more than half the year.\n\n**His brother, 25, a full-time student who lived with Ken all year.** A sibling can be a qualifying child, but the student extension of the age test reaches only those under 24 at year-end. At 25 the brother is too old. He could still be Ken's qualifying relative if his gross income is under the limit.",
+      "text": "The answer is his daughter, 23, a full-time student living in a college dorm. She passes every qualifying child test.\n\n**His daughter, 23, a full-time student living in a college dorm.** This is the answer. A student under 24 passes the age test. Dorm time counts as living with Ken.\n\n**His son, 20, who works full time and lived with Ken all year.** He fails the age test. At 19 or older, a child must be a full-time student under 24 or permanently and totally disabled.\n\n**His niece, 16, who lived with Ken for four months of the year.** Her age and relationship qualify, but she did not live with Ken for more than half the year.\n\n**His brother, 25, a full-time student who lived with Ken all year.** The student must be under 24. He could still be a qualifying relative if his gross income is under the limit.",
       "followups": [
         "Could Ken's brother be his qualifying relative?",
         "What if the niece had lived with Ken seven months?",
         "What if Ken's son were permanently and totally disabled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00433.mcq-concept.v1",
+      "id": "MCQ-REG-00433.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the qualifying child tests, which the chapter sums up as CARES:\n\n| Test | Requirement |\n|---|---|\n| Close relative | Child, stepchild, eligible foster child, sibling, step-sibling, half-sibling, or a descendant of any of them |\n| Age | Under 19 at year-end, or under 24 and a full-time student, or permanently and totally disabled; and younger than the taxpayer (unless disabled) |\n| Residency | Same main home for more than half the year, with temporary absences such as school counted as time at home |\n| Exempt from the gross income test | Any amount of income is allowed |\n| Support | The child did not provide more than half of his or her own support |\n\nThe stem settles support, since none of the four provides more than half of his or her own, and all four are close relatives. So the question turns on age and residency:\n\n| Relative | Age | Residency |\n|---|---|---|\n| Daughter, 23, full-time student in a dorm | Passes: under 24 and a student | Passes: school is a temporary absence |\n| Son, 20, works full time | Fails: 19 or older and not a student | Passes |\n| Niece, 16 | Passes | Fails: four months |\n| Brother, 25, full-time student | Fails: not under 24 | Passes |\n\nOnly the daughter passes every test. The brother's story does not end there: a person who fails the qualifying child tests can still be a qualifying relative, which has its own gross income and support tests. See [Qualifying Child: The CARES Test](/reg/taxation-of-individuals/filing-status#qualifying-child-the-cares-test).",
+      "text": "A qualifying child passes five tests, known as CARES: a close relative; the age test (under 19, or under 24 and a full-time student, or permanently and totally disabled; and younger than the taxpayer unless disabled); the same main home for more than half the year, with school counted as time at home; exempt from any gross income test; and support (the child did not provide over half of their own).\n\nRelationship and support are met by all four here, so age and residency decide. The son and brother fail on age, and the niece on residency. Only the daughter passes. See [Qualifying Child: The CARES Test](/reg/taxation-of-individuals/filing-status#qualifying-child-the-cares-test).",
       "followups": [
         "Does a foster child count as a close relative?",
         "What if the daughter turned 24 in December?",
         "Must a qualifying child be younger than the taxpayer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00433.mcq-explain-choices": 1,
-    "MCQ-REG-00433.mcq-concept": 1,
+    "MCQ-REG-00433.mcq-explain-choices": 2,
+    "MCQ-REG-00433.mcq-concept": 2,
     "MCQ-REG-00433.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00218.mcq-concept.v1",
+      "id": "MCQ-BAR-00218.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a change in sales mix moves operating income even when total units hit the budget.\n\nThe idea: the weighted-average contribution margin is an average across products, so it depends on what share of the units each product makes up. Shift the mix toward the lower-margin product and the average falls, so every unit sold earns less, even if the count of units is exactly as planned.\n\nThe rule: weighted-average CM per unit = the sum of each product's share of units × its CM per unit. Operating income = units × weighted-average CM - fixed costs.\n\n| | Budget (60/40) | Actual (75/25) |\n|---|---:|---:|\n| Weighted-average CM per chair | $46 | $40 |\n| Contribution margin on 12,000 chairs | $552,000 | $480,000 |\n| Fixed costs | (450,000) | (450,000) |\n| Operating income | $102,000 | $30,000 |\n| Breakeven chairs | about 9,783 | 11,250 |\n\nThe shift moves 15% of the 12,000 chairs, 1,800 chairs, from the Pro to the Basic. Each gives up $70 - $30 = $40 of margin, and 1,800 × $40 = $72,000, exactly the fall in income. The chapter's Bear Co. example shows the same effect: a shift from 60/40 to 70/30 cuts income at 10,000 coolers from $240,000 to $190,000. See [When the Mix Shifts](/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts).",
+      "text": "The weighted-average contribution margin depends on each product's share of units. Shift the mix toward the lower-margin product and the average falls, so income drops even if total units are on budget.\n\nWeighted-average CM = the sum of each product's unit share × its CM per unit\n\nOperating income = units × weighted-average CM - fixed costs\n\nHere the average falls from $46 to $40, and on 12,000 chairs that costs $72,000.\n\nSee [When the Mix Shifts](/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts).",
       "followups": [
         "Why does breakeven rise when the mix shifts?",
         "How does variance analysis measure this after the fact?",
         "Would a shift toward the Pro lower breakeven?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00218.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00218.mcq-explain-choices": 1,
-    "MCQ-BAR-00218.mcq-concept": 1,
+    "MCQ-BAR-00218.mcq-concept": 2,
     "MCQ-BAR-00218.mcq-steps": 1
   }
 }

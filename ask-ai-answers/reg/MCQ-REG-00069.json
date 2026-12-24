@@ -3,33 +3,33 @@
   "hash": "7bd06a3bb026",
   "answers": [
     {
-      "id": "MCQ-REG-00069.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00069.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a summary opinion issued in a Tax Court small tax case. A decision in a small tax case is not treated as precedent for any other case, and it cannot be appealed. The other three decisions can all be treated as precedent, though with different weight.\n\n**A Court of Appeals decision from the circuit where Polar is located.** This is precedent, and binding precedent at that. A Court of Appeals decision binds the trial courts in its circuit, and the Tax Court follows the law of the circuit to which a case would be appealed.\n\n**A memorandum opinion of the Tax Court applying settled law.** This is precedent, just weaker precedent. A memorandum opinion applies settled law to its own facts and carries less weight than a regular opinion, but it may still be cited.\n\n**A summary opinion issued in a Tax Court small tax case.** This is the answer. Summary opinions come from the small tax case procedure, available for disputes of $50,000 or less for a year. That procedure is informal, and its decisions are not precedent for any other case and cannot be appealed.\n\n**A regular Tax Court opinion in which the IRS has nonacquiesced.** A nonacquiescence means the IRS disagrees and will not follow the decision for other taxpayers, so Polar should expect the IRS to challenge the same position on audit. But it does not take away the decision's weight. A regular opinion is the Tax Court's strongest form of precedent, and it stays that way.",
+      "text": "The answer is a summary opinion issued in a Tax Court small tax case. It is not precedent for any other case.\n\n**A Court of Appeals decision from the circuit where Polar is located.** This is binding precedent. The Tax Court follows the circuit that would hear the appeal.\n\n**A memorandum opinion of the Tax Court applying settled law.** It carries less weight than a regular opinion, but it may still be cited.\n\n**A summary opinion issued in a Tax Court small tax case.** This is the answer. The small tax case procedure, for disputes of $50,000 or less for a year, gives decisions that are not precedent and cannot be appealed.\n\n**A regular Tax Court opinion in which the IRS has nonacquiesced.** Nonacquiescence means the IRS disagrees and may challenge the position again. The opinion keeps its weight as precedent.",
       "followups": [
         "What does an IRS acquiescence mean?",
         "Who decides whether a Tax Court case gets a regular opinion?",
         "Why would a taxpayer choose the small tax case procedure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00069.mcq-concept.v1",
+      "id": "MCQ-REG-00069.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how much weight different court decisions carry as precedent, and in particular the three forms of Tax Court decisions.\n\nIn plain English, not every court decision is equally useful when you research a position. Some bind other courts, some can be cited but carry less weight, and one kind counts for nothing outside its own case.\n\n| Form of Tax Court decision | When it is used | Weight as precedent |\n|---|---|---|\n| Regular opinion | Generally a case on a new or important point of law, as the chief judge decides | The most weight; published in the Tax Court's official reports |\n| Memorandum opinion | Applies settled law to its own facts | May be cited, but less weight |\n| Summary opinion | A small tax case, $50,000 or less for a year | Not precedent for any other case; cannot be appealed |\n\nTwo more rules fill in the picture. A Court of Appeals decision binds the trial courts in its circuit. And the IRS's announced response to a loss, acquiescence or nonacquiescence, tells taxpayers whether the IRS will follow the decision, but a nonacquiescence does not change the decision's status as authority.\n\nSo of Polar's four decisions, the circuit decision binds, the memorandum opinion and the nonacquiesced regular opinion may be cited, and only the summary opinion may not be treated as precedent. See [Weighing Tax Court Decisions](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#weighing-tax-court-decisions).",
+      "text": "Court decisions differ in weight. The Tax Court issues:\n\n| Form of Tax Court decision | When it is used | Weight as precedent |\n|---|---|---|\n| Regular opinion | Generally a case on a new or important point of law, as the chief judge decides | The most weight; published in the Tax Court's official reports |\n| Memorandum opinion | Applies settled law to its own facts | May be cited, but less weight |\n| Summary opinion | A small tax case, $50,000 or less for a year | Not precedent for any other case; cannot be appealed |\n\nA Court of Appeals decision binds the trial courts in its circuit. An IRS **nonacquiescence** says the IRS will not follow a decision, but it does not change the decision's status.\n\nSo only the summary opinion cannot be precedent. See [Weighing Tax Court Decisions](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#weighing-tax-court-decisions).",
       "followups": [
         "Does the Tax Court follow circuit court precedent?",
         "Is a private letter ruling precedent for others?",
         "Which Supreme Court case ended Chevron deference?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00069.mcq-explain-choices": 1,
-    "MCQ-REG-00069.mcq-concept": 1,
+    "MCQ-REG-00069.mcq-explain-choices": 2,
+    "MCQ-REG-00069.mcq-concept": 2,
     "MCQ-REG-00069.mcq-remember": 1
   }
 }

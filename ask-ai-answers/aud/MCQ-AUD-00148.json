@@ -3,33 +3,33 @@
   "hash": "2166d21ad304",
   "answers": [
     {
-      "id": "MCQ-AUD-00148.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00148.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an adverse opinion on internal control over financial reporting. In an integrated audit, the auditor reports publicly on internal control as well as on the financial statements. A material weakness means internal control over financial reporting is not effective, so the auditor expresses an adverse opinion on it, in addition to the written communication to the audit committee.\n\n**An adverse opinion on internal control over financial reporting.** This is the answer. Bear is an accelerated filer, so it has an integrated audit, and the material weakness in revenue controls appears in the public report as an adverse opinion on internal control.\n\n**A qualified opinion on the financial statements as a whole.** The opinion on the financial statements depends on whether they are fairly presented, and after Bear recorded the proposed adjustments, they are. A control weakness does not by itself modify that opinion, so it can be unqualified even while the opinion on internal control is adverse.\n\n**A qualified opinion on internal control over financial reporting.** This treats the material weakness as an \"except for\" matter. A material weakness leads to an adverse opinion on internal control, not a qualified one.\n\n**No change to the report, because the communication is private.** That describes a nonissuer audit with no engagement to report on internal control. In an integrated audit of an issuer, the material weakness is not only communicated privately to the audit committee; it also appears in the auditor's public report.\n\nThe key fact in the stem is that Bear corrected the misstatements. That separates the two opinions: the statements are now right, but the controls that let the errors through still did not work.",
+      "text": "The answer is an adverse opinion on internal control over financial reporting. In an integrated audit, a material weakness means internal control is not effective, and the auditor says so publicly.\n\n**An adverse opinion on internal control over financial reporting.** This is the answer. Bear is an accelerated filer, so it has an integrated audit.\n\n**A qualified opinion on the financial statements as a whole.** After the adjustments, the statements are fairly presented. A control weakness alone does not modify that opinion.\n\n**A qualified opinion on internal control over financial reporting.** A material weakness leads to an adverse opinion on internal control, not a qualified one.\n\n**No change to the report, because the communication is private.** That is true for a nonissuer with no engagement on internal control. An issuer's integrated audit reports the weakness publicly too.",
       "followups": [
         "Which issuers must have an integrated audit?",
         "When is the material weakness due to the audit committee?",
         "How would a nonissuer's material weakness be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00148.mcq-concept.v2",
+      "id": "MCQ-AUD-00148.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a material weakness affects the auditor's reporting in an integrated audit. In plain English, an integrated audit answers two separate questions, and a material weakness gives a \"no\" to the second even when the first is a \"yes.\"\n\n**The two opinions:**\n\n| Opinion | The question it answers | Bear's result |\n|---|---|---|\n| Financial statements | Are they presented fairly? | Yes, after the adjustments: unqualified |\n| Internal control over financial reporting | Is internal control effective? | No, because of a material weakness: adverse |\n\nThe rules from the chapter:\n\n- An integrated audit is required for accelerated and large accelerated filers, and material weaknesses appear in the public report on internal control. For a nonissuer, an integrated audit is optional, under AU-C 940.\n- In an integrated audit, a material weakness is not only communicated privately to the audit committee; it leads to an **adverse opinion** on internal control in the auditor's public report.\n- For an issuer, the written communication of the material weakness to the audit committee must come **before the auditor's report is issued**.\n\nAt Bear, an accelerated filer, the firm found a material weakness in revenue controls, and Bear recorded the proposed adjustments, so the statements are presented fairly. The financial statement opinion stays unqualified, and the opinion on internal control is adverse. See [AICPA and PCAOB Differences](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#aicpa-and-pcaob-differences).",
+      "text": "An integrated audit gives two separate opinions:\n\n| Opinion | Question | Bear's result |\n|---|---|---|\n| Financial statements | Fairly presented? | Yes, after adjustments: unqualified |\n| Internal control over financial reporting | Effective? | No, material weakness: adverse |\n\nIntegrated audits are required for accelerated and large accelerated filers, and optional for nonissuers (AU-C 940). A material weakness is still communicated in writing to the audit committee before an issuer's report is issued. In an integrated audit, it also leads to an **adverse opinion** on internal control in the public report. See [AICPA and PCAOB Differences](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#aicpa-and-pcaob-differences).",
       "followups": [
         "Why doesn't the weakness qualify the financial statement opinion?",
         "Can a nonissuer choose an integrated audit?",
         "What is a material weakness, exactly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00148.mcq-explain-choices": 2,
-    "MCQ-AUD-00148.mcq-concept": 2,
+    "MCQ-AUD-00148.mcq-explain-choices": 3,
+    "MCQ-AUD-00148.mcq-concept": 3,
     "MCQ-AUD-00148.mcq-remember": 1
   }
 }

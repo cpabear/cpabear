@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00042",
+  "hash": "5026e91dfbe6",
+  "answers": [
+    {
+      "id": "TBS-ISC-00042.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The right report depends on what the readers need to rely on, over what time, and who may read it.\n\n- **SOC 1.** Controls relevant to user entities' financial reporting. It is restricted to the service organization, user entities, and their auditors.\n- **SOC 2.** Security, availability, processing integrity, confidentiality, or privacy, in detail. It is restricted to specified parties.\n- **SOC 3.** The same categories without the detailed description and tests, for general use.\n- **SOC for Cybersecurity.** An entity-wide cybersecurity risk management program, for any entity, for general use.\n- **Type 1 or Type 2.** Type 1 covers design at a date. Type 2 also covers operating effectiveness over a period.\n\nEach inquiry turns on subject, timing, and audience. See [Types of SOC Reports](/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports).",
+      "followups": [
+        "Why is a SOC 2 report restricted but not a SOC 3?",
+        "What does a Type 2 report add to a Type 1?",
+        "Who is a user entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00042.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The first six steps use the Inquiry Log, and the last four use the Email from Marrowind's Controller.\n\n1. **Claim payments (B2 in the first table).** They affect the employers' financial statements, and auditors want to rely on controls for a whole year. Select SOC 1 Type 2.\n2. **Security detail (B3).** Security officers want security and confidentiality controls and tests for Year 2, which is SOC 2 Type 2.\n3. **Pickering (B4).** Payroll taxes affect financial reporting. The new system has no useful period to cover, and only design is requested: SOC 1 Type 1.\n4. **Ventrice (B5).** Security design for newly placed controls calls for SOC 2 Type 1.\n5. **Cobaltline (B6).** Anyone may read a report posted on a website, so it must be general use: SOC 3.\n6. **Hartsell (B7).** It serves no other entities and wants an entity-wide program report, so select SOC for Cybersecurity.\n7. **Delacroix's auditor (B2 in the second table).** A user entity's auditor is a specified party for both reports, so select Both reports.\n8. **County (B3).** A prospective user may receive the SOC 2 report, but not the SOC 1: The SOC 2 Type 2 report only.\n9. **Insurance department (B4).** A knowledgeable regulator is a specified party only for SOC 2: The SOC 2 Type 2 report only.\n10. **Private equity fund (B5).** Investors are not specified parties of either report, so select Neither report.",
+      "followups": [
+        "Why can't a prospective user receive a SOC 1 report?",
+        "When is a Type 1 report useful?",
+        "What kind of report can investors read?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00042.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Inquiry Log.** Each row of the first table matches one inquiry. For each, mark whether the concern is financial reporting, security and similar categories, or an entity-wide cybersecurity program. Then check who will read the report, whether detail and tests are wanted, and how long the controls have operated by the deadline. The counts of employers and clients change no answer.\n\n**Email from Marrowind's Controller.** This drives the second table. Assume Marrowind has the reports that fit inquiries 1 and 2. For each party, settle its relationship to Marrowind: current user entity's auditor, possible future customer, regulator, or possible investor. Note the period in which Delacroix was a user. Then check that relationship against each report's restriction on use. The December board date does not matter.",
+      "followups": [
+        "What limits who may read a SOC 1 report?",
+        "Who are the specified parties of a SOC 2 report?",
+        "How does a SOC 1 differ from a SOC 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00042.tbs-concept": 1,
+    "TBS-ISC-00042.tbs-steps": 1,
+    "TBS-ISC-00042.tbs-exhibits": 1
+  }
+}

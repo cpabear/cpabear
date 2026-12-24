@@ -3,33 +3,33 @@
   "hash": "70a087336937",
   "answers": [
     {
-      "id": "MCQ-AUD-00090.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00090.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the auditor performs only specified procedures on it. When plan management makes the ERISA election in the stem, it has the auditor exclude the certified investment information from audit procedures, but AU-C 703 still requires the auditor to perform specified procedures on that information.\n\n**The auditor audits it like the plan's other balances.** That is what happens without the election. The election is exactly what lets the auditor exclude the investment information certified by a qualified bank or insurance company from audit procedures.\n\n**The auditor performs only specified procedures on it.** This is the answer. The certified investments are carved out of the audit procedures, but not out of the auditor's work altogether. AU-C 703 requires specified procedures on the certified information.\n\n**The auditor performs no procedures, relying on the certification.** This takes the election one step too far. The bank's certification removes the need for audit procedures on the investments, not the auditor's specified procedures on them.\n\n**The auditor reports on it in a separate compliance audit report.** A compliance audit under AU-C 935 is a different engagement, performed when a law, regulation, or the terms of an award require an opinion on compliance. ERISA plan audits follow AU-C 703, and the election changes only the procedures on the certified investment information.\n\nThat the investments are about 90% of net assets is there to distract. The rule does not depend on how large the certified investments are.",
+      "text": "The answer is that the auditor performs only specified procedures on it. The election lets the auditor exclude certified investment information from audit procedures, but AU-C 703 still requires specified procedures.\n\n**The auditor audits it like the plan's other balances.** That is the treatment without the election, but management made the election here.\n\n**The auditor performs only specified procedures on it.** This is the answer.\n\n**The auditor performs no procedures, relying on the certification.** The certification removes audit procedures, not the specified procedures.\n\n**The auditor reports on it in a separate compliance audit report.** A compliance audit under AU-C 935 is a different engagement.",
       "followups": [
         "Who may certify the plan's investment information?",
         "Which AU-C section governs ERISA plan audits?",
         "What does a compliance audit opinion cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00090.mcq-concept.v1",
+      "id": "MCQ-AUD-00090.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a special kind of audit: an audit of an employee benefit plan subject to ERISA, which follows AU-C 703.\n\nIn plain terms, a plan's investments are often held by a bank or insurance company that already tracks them and certifies the information. ERISA lets plan management elect a form of audit, the one named in the stem, that takes advantage of that certification. The rule has two halves:\n\n- **What the election removes:** the auditor may exclude from audit procedures the investment information certified by a qualified bank or insurance company.\n- **What it keeps:** the auditor still performs specified procedures on that certified information.\n\nSo the election narrows the work on the certified investments; it does not eliminate it, and it does not turn the engagement into a different kind of audit. A compliance audit under AU-C 935 is a separate engagement, required when a law, regulation, or award calls for an opinion on compliance.\n\nFor the Polar Inc. 401(k) plan, the investments are held and certified by a qualified bank, and plan management made the election. The auditor therefore performs only specified procedures on the certified investment information, and audits the rest of the plan's financial statements as usual. The investments' size, about 90% of net assets, does not change the rule. See [Types of Audit Engagements](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#types-of-audit-engagements).",
+      "text": "ERISA plan audits follow AU-C 703. A bank or insurance company often holds the plan's investments and certifies the information. Plan management may elect an ERISA section 103(a)(3)(C) audit:\n\n- the auditor may exclude the certified investment information from audit procedures; but\n- the auditor still performs specified procedures on it.\n\nThe rest of the plan's statements are audited as usual. The size of the certified investments does not matter.\n\nSee [Types of Audit Engagements](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#types-of-audit-engagements).",
       "followups": [
         "What happens to investments without the election?",
         "Does the election cover uncertified investment information?",
         "Who decides whether to make the ERISA election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00090.mcq-explain-choices": 1,
-    "MCQ-AUD-00090.mcq-concept": 1,
+    "MCQ-AUD-00090.mcq-explain-choices": 2,
+    "MCQ-AUD-00090.mcq-concept": 2,
     "MCQ-AUD-00090.mcq-remember": 1
   }
 }

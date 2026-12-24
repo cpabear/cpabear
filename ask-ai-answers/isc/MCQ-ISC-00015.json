@@ -3,33 +3,33 @@
   "hash": "6cb1a2c4f5fc",
   "answers": [
     {
-      "id": "MCQ-ISC-00015.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00015.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the IaaS provider's own SOC report covering those controls. The SaaS report carved the IaaS provider out, so its data center and hardware controls were never described or tested in that report, and Kingfisher must get assurance over them somewhere else.\n\n**Nothing further, because the SaaS report's opinion is unmodified.** An unmodified opinion covers only what is in the report's scope. Under the carve-out method, the IaaS provider's controls are outside that scope, so the clean opinion says nothing about them.\n\n**A bridge letter from the SaaS provider's management.** A bridge letter fills a gap in time: it states whether the system or controls changed materially between the end of the report period and a later date. Kingfisher's gap is in scope, not time. The carved-out controls were never in the report, for any period.\n\n**The SaaS report's list of complementary user entity controls.** Complementary user entity controls (CUECs) are controls the SaaS provider assumes Kingfisher itself performs. Kingfisher must perform them, but they give no assurance over the IaaS provider. The list that does refer to the IaaS provider is the complementary subservice organization controls, and it states only what the SaaS provider assumes, not that those controls work.\n\n**The IaaS provider's own SOC report covering those controls.** This is the answer. The IaaS provider is a subservice organization of the SaaS provider, and its own SOC report is the usual source of assurance over its data center and hardware controls.\n\nIn practice Kingfisher relies on both reports: the SaaS report for the application and the SaaS provider's controls, and the IaaS report for the layers beneath.",
+      "text": "The answer is the IaaS provider's own SOC report covering those controls. The SaaS report carved out the IaaS provider, so it did not describe or test those controls.\n\n**Nothing further, because the SaaS report's opinion is unmodified.** The opinion covers only what is in the report's scope. Carved-out controls are outside it.\n\n**A bridge letter from the SaaS provider's management.** A bridge letter covers a gap in time, after the report period ends. Kingfisher's gap is in scope.\n\n**The SaaS report's list of complementary user entity controls.** These are controls the SaaS provider assumes Kingfisher performs. They give no assurance over the IaaS provider.\n\n**The IaaS provider's own SOC report covering those controls.** This is the answer. The IaaS provider is a subservice organization, meaning a provider that the SaaS provider uses. Its own report is the usual source of assurance over its data center and hardware.",
       "followups": [
         "How would the inclusive method change what Kingfisher needs?",
         "What are complementary subservice organization controls?",
         "Would Kingfisher also need a bridge letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00015.mcq-concept.v1",
+      "id": "MCQ-ISC-00015.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the subservice organization gap in a cloud provider's SOC report, and how a customer closes it.\n\nMany SaaS and PaaS providers run their services on an IaaS provider's data centers and hardware. That makes the IaaS provider a subservice organization of the SaaS provider. A SOC report can treat a subservice organization in one of two ways:\n\n| Method | The subservice organization's controls | Where the customer gets assurance over them |\n|---|---|---|\n| Inclusive | Described and tested in the report | The same report |\n| Carve-out | Left out; the report lists the complementary subservice organization controls (CSOCs) it assumes the subservice organization performs | Usually the subservice organization's own SOC report |\n\nThe carve-out method is common in cloud reports, and its effect is easy to miss. The report's opinion, however clean, covers only the service organization's own controls. The CSOCs are assumptions, not tested controls.\n\nKingfisher's SaaS provider used the carve-out method for its IaaS host. So the unmodified opinion covers the application and the SaaS provider's controls, and nothing at the data center and hardware layers. To rely on those layers, Kingfisher obtains and reviews the IaaS provider's own SOC report. It also still performs the complementary user entity controls the SaaS report lists, which are Kingfisher's own duties.\n\nThe chapter's Bear Co. example works the same way: Bear's payroll provider carves out its IaaS host, so Bear obtains the IaaS provider's SOC report too. See [Reading a Provider's SOC Report](/isc/information-systems/it-infrastructure#reading-a-providers-soc-report).",
+      "text": "Many SaaS providers run on an IaaS provider's data centers and hardware. The IaaS provider is then a subservice organization, and a SOC report can treat it in two ways:\n\n| Method | The subservice organization's controls | Where the customer gets assurance over them |\n|---|---|---|\n| Inclusive | Described and tested in the report | The same report |\n| Carve-out | Left out; the report lists the complementary subservice organization controls (CSOCs) it assumes the subservice organization performs | Usually the subservice organization's own SOC report |\n\nUnder the carve-out method, a clean opinion covers only the service organization's own controls. The complementary subservice organization controls are untested assumptions.\n\nSo Kingfisher needs the IaaS provider's own SOC report, and must still perform the user entity controls in the SaaS report. See [Reading a Provider's SOC Report](/isc/information-systems/it-infrastructure#reading-a-providers-soc-report).",
       "followups": [
         "Why is a SOC 1 report the right type here?",
         "What does a Type 2 report add over a Type 1?",
         "What if the SaaS report ended before Kingfisher's year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00015.mcq-explain-choices": 1,
-    "MCQ-ISC-00015.mcq-concept": 1,
+    "MCQ-ISC-00015.mcq-explain-choices": 2,
+    "MCQ-ISC-00015.mcq-concept": 2,
     "MCQ-ISC-00015.mcq-remember": 1
   }
 }

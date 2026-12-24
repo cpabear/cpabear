@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00541.mcq-concept.v1",
+      "id": "MCQ-FAR-00541.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "ASC 606 capitalizes two kinds of contract costs, each with its own test:\n\n| Kind | Test | Sloth's cost |\n|---|---|---|\n| Incremental cost of obtaining a contract | Would not have been incurred without the contract; expected to be recovered | $30,000 commission |\n| Cost to fulfill a contract, not covered by another standard | Relates directly to the contract; generates or enhances resources used to satisfy future obligations; expected to be recovered | $60,000 data migration and testing |\n\nTwo costs fail. The $8,000 of legal fees would have been paid even if Sloth lost the bid, so they are not incremental: they are expensed. The $15,000 of cameras is covered by another standard: Sloth owns the cameras, so they are property, plant, and equipment, depreciated under that guidance.\n\nCapitalized contract costs are **amortized** on a systematic basis consistent with the transfer of the related service. Sloth provides monitoring evenly for five years, so the $90,000 is amortized at $18,000 a year, leaving $72,000 at December 31, Year 1. The asset is also tested for impairment, and under U.S. GAAP an impairment loss on contract costs is never reversed. See [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
+      "text": "Two kinds of contract costs are capitalized:\n\n1. **Costs of obtaining a contract** that are incremental (not incurred without the contract) and expected to be recovered, such as the commission.\n2. **Costs of fulfilling a contract**, if not covered by another standard, that relate directly to it, create or improve resources used to perform, and are expected to be recovered, such as the setup work.\n\nThe legal fees are not incremental. The cameras are equipment under another standard. The capitalized costs are amortized as the service is provided and tested for impairment. See [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
       "followups": [
         "What journal entry records the Year 1 amortization?",
         "Why is the setup work not a performance obligation?",
         "When is the practical expedient for commissions available?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00541.mcq-steps.v1",
+      "id": "MCQ-FAR-00541.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the costs.** The $30,000 commission is an incremental cost of obtaining the contract: capitalize. The $60,000 of data migration and testing meets all three fulfillment criteria: capitalize. The $15,000 of cameras is owned equipment, covered by other guidance: not a contract cost. The $8,000 of legal fees would have been paid anyway: expense.\n2. **Total the capitalized costs.** $30,000 + $60,000 = $90,000.\n3. **Set the amortization period.** The monitoring is provided evenly over the five-year contract.\n4. **Amortize Year 1.** $90,000 ÷ 5 = $18,000.\n5. **Find the year-end asset.** $90,000 - $18,000 = $72,000.\n\nOn the exam, run each cost through three questions in order: Is it covered by another standard? Is it an incremental cost of obtaining the contract? Does it meet the three fulfillment criteria?",
+      "text": "1. **Sort the costs.** Capitalize the $30,000 commission and $60,000 setup work. The cameras are equipment. Expense the legal fees.\n2. **Total the capitalized costs.** $30,000 + $60,000 = $90,000.\n3. **Amortize Year 1.** $90,000 ÷ 5 = $18,000.\n4. **Find the year-end asset.** $90,000 - $18,000 = **$72,000**.",
       "followups": [
         "What if Sloth expected a renewal without a new commission?",
         "What if the contract ran three years instead?",
         "Is the commission amortized over the same period as the setup?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00541.mcq-explain-choices": 1,
-    "MCQ-FAR-00541.mcq-concept": 1,
-    "MCQ-FAR-00541.mcq-steps": 1
+    "MCQ-FAR-00541.mcq-concept": 2,
+    "MCQ-FAR-00541.mcq-steps": 2
   }
 }

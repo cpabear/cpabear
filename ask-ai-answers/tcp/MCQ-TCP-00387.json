@@ -3,16 +3,16 @@
   "hash": "b875d9e3740e",
   "answers": [
     {
-      "id": "MCQ-TCP-00387.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00387.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $50,000. Relief from Alex's $30,000 share of Kodiak's liabilities counts as cash, so $50,000 of cash comes out of his $100,000 basis first, and in a liquidation the land takes all that remains.\n\n**$50,000.** This is the answer. Deemed cash of $30,000 plus actual cash of $20,000 is $50,000, which reduces Alex's basis from $100,000 to $50,000. There are no receivables or inventory, so all $50,000 goes to the land, more than Kodiak's $40,000 basis in it. He recognizes no gain, since the cash is less than his basis, and no loss, since he received land.\n\n**$70,000.** This subtracts the $30,000 of liability relief but forgets the $20,000 of actual cash: $100,000 - $30,000 = $70,000. Cash, real or deemed, reduces outside basis first, before any basis is assigned to the land.\n\n**$75,000.** This is the land's FMV. A partner never takes distributed property at FMV; in a liquidation, the land takes the outside basis left after cash, whatever the land is worth.\n\n**$80,000.** This subtracts the $20,000 of cash but leaves out the $30,000 of liabilities Alex is relieved of: $100,000 - $20,000 = $80,000. His outside basis includes his share of the liabilities, and leaving the partnership relieves him of that share, a deemed cash distribution.\n\nKodiak's $40,000 basis in the land does not cap Alex's basis. In a liquidation that includes other property, the partner's whole remaining basis must go somewhere, so the land can take more than the partnership's basis.",
+      "text": "The answer is $50,000. Relief from Alex's $30,000 share of liabilities counts as cash, so $50,000 of cash reduces the $100,000 basis, and the land takes the rest.\n\n**$50,000.** This is the answer. $30,000 deemed cash plus $20,000 actual is $50,000, leaving $50,000 for the land.\n\n**$70,000.** This forgets the $20,000 of actual cash, which also reduces outside basis first.\n\n**$75,000.** This is the land's FMV. A partner's basis comes from outside basis, not value.\n\n**$80,000.** This leaves out the $30,000 of liability relief. That share is part of Alex's basis, and relief from it is a deemed distribution.",
       "followups": [
         "What if Alex had received inventory instead of land?",
         "Does Alex recognize any gain on the liability relief?",
         "Can a §754 election adjust Kodiak's remaining assets here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00387.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00387.mcq-explain-choices": 1,
+    "MCQ-TCP-00387.mcq-explain-choices": 2,
     "MCQ-TCP-00387.mcq-concept": 1,
     "MCQ-TCP-00387.mcq-steps": 1
   }

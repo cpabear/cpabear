@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00567.mcq-concept.v1",
+      "id": "MCQ-BAR-00567.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a liability award is measured after it vests but before it is settled.\n\nThe idea: Panda owes its employees cash equal to the rise in its share price whenever they exercise, and they can wait until Year 6. Until then, the amount Panda will pay keeps changing. So the liability is remeasured at fair value at every reporting date until settlement, not just until vesting.\n\nThe rule: cumulative cost equals the current fair value times the number of awards times the portion of service completed. Before vesting, the portion is a fraction. After vesting, it is 100%, so the liability is simply the full fair value, and every change in it goes to compensation cost, up or down.\n\n| Date | Fair value | Service completed | Liability |\n|---|--:|--:|--:|\n| Dec 31, Year 2 (vesting) | $11 | 2/2 | $33,000 |\n| Dec 31, Year 3 | $8 | Fully vested | $24,000 |\n\nThe drop from $33,000 to $24,000 is a $9,000 reduction of compensation cost in Year 3. For a public company like Panda, the measure is fair value; only a nonpublic entity may elect intrinsic value. And the $7 grant-date fair value never enters the accounting for a cash-settled award. See [Example: Polar Inc. Cash-Settled SARs](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-polar-inc-cash-settled-sars).",
+      "text": "Panda owes cash that keeps changing until the SARs are exercised. So the liability is remeasured at fair value at every reporting date until settlement, not just until vesting.\n\nCumulative cost is current fair value × awards × share of service completed. After vesting, that share is 100%. Every change in the liability goes to compensation cost, up or down.\n\nHere the liability falls from $33,000 to $24,000, a $9,000 reduction of Year 3 cost. A public company uses fair value. See [Example: Polar Inc. Cash-Settled SARs](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-polar-inc-cash-settled-sars).",
       "followups": [
         "Can compensation cost go negative for a liability award?",
         "What entry records the cash payment at exercise?",
         "How would equity-settled SARs be measured instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00567.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00567.mcq-explain-choices": 1,
-    "MCQ-BAR-00567.mcq-concept": 1,
+    "MCQ-BAR-00567.mcq-concept": 2,
     "MCQ-BAR-00567.mcq-steps": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00697.mcq-steps.v1",
+      "id": "MCQ-FAR-00697.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the approach.** Panda converts future cash flows to a present value, so this is the income approach.\n2. **Choose the rate.** Market participants would discount at 10%. Panda's 8% borrowing rate is entity-specific, so it is out.\n3. **Choose the factor.** The $40,000 arrives at the end of each year for 4 years, an ordinary annuity. The 4-period ordinary annuity factor at 10% is 3.169865.\n4. **Discount.** $40,000 × 3.169865 = $126,794.60, or $126,795 rounded.\n5. **Check it against the undiscounted total.** The four cash flows add up to 4 × $40,000 = $160,000, and their present value must be well below that.\n\nThe answer is $126,795.\n\nOn the exam, when a table offers two rates and two kinds of annuity, settle the rate (whose assumptions?) and the timing (start or end of each period?) before you pick a factor.",
+      "text": "1. **Choose the rate:** 10%, what market participants require, not Panda's own 8%.\n2. **Choose the factor:** payments come at each year-end, so use the 4-year ordinary annuity factor, 3.169865.\n3. **Discount the cash flows.** $40,000 × 3.169865 = **$126,795**.",
       "followups": [
         "How is the annuity factor computed without a table?",
         "Would a higher risk premium raise or lower fair value?",
         "What if the license lasted 5 years instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00697.mcq-explain-choices": 1,
     "MCQ-FAR-00697.mcq-concept": 1,
-    "MCQ-FAR-00697.mcq-steps": 1
+    "MCQ-FAR-00697.mcq-steps": 2
   }
 }

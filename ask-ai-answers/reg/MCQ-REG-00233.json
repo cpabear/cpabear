@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00233.mcq-concept.v1",
+      "id": "MCQ-REG-00233.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the UCC's statute of limitations: how long a buyer has to sue, and when the clock starts.\n\nIn plain English, a buyer gets a fixed window to sue after the breach, and for a warranty, the breach happens the day the goods arrive in their defective condition, whether or not anyone has noticed yet. The parties can make the window shorter but not longer.\n\nThe rule:\n\n- A suit for breach of a sales contract must be brought within **4 years** after the breach occurs.\n- A breach of warranty occurs when delivery is tendered, whether or not the buyer knows of the breach, unless the warranty explicitly extends to future performance.\n- The parties may shorten the period to as little as **1 year** but may not lengthen it.\n\nApply it to Kodiak and Polar:\n\n| Fact | Effect |\n|---|---|\n| Contract shortens the period to 2 years | Valid, since 2 years is between 1 and 4 |\n| Polar delivers the machine on March 1, Year 1 | The breach of warranty occurs then |\n| Kodiak discovers the defect on August 1, Year 1 | No effect on the clock |\n| Contract signed January 15, Year 1 | No effect on the clock |\n\nThe 2-year period runs from March 1, Year 1, so the last day to sue is March 1, Year 3. See [Other Defenses](/reg/business-law/sales-article-of-the-ucc#other-defenses).",
+      "text": "A suit for breach of a sales contract must be brought within **4 years** after the breach. The parties may shorten this to no less than **1 year**, but may not lengthen it.\n\nA warranty is breached when delivery is tendered, even if the buyer does not yet know, unless the warranty explicitly extends to future performance.\n\nSo the clock here started when Polar delivered the machine, and the 2-year term is valid. The signing date and Kodiak's discovery date do not move it. See [Other Defenses](/reg/business-law/sales-article-of-the-ucc#other-defenses).",
       "followups": [
         "Why does the UCC ignore when the buyer discovers the defect?",
         "Does the same 4-year period apply to nonpayment claims?",
         "What if Polar had delivered on March 15, Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00233.mcq-explain-choices": 1,
-    "MCQ-REG-00233.mcq-concept": 1,
+    "MCQ-REG-00233.mcq-concept": 2,
     "MCQ-REG-00233.mcq-remember": 1
   }
 }

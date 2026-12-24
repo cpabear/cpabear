@@ -100,9 +100,9 @@
       "hash": "921d04432fcb",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.main-procedures.card-plain.v1",
+          "id": "aud-review-of-interim-financial-information.main-procedures.card-plain.v2",
           "preset": "card-plain",
-          "text": "A review comes down to two activities: looking for numbers that seem odd, and asking the people who know why.\n\nThe auditor sets this quarter beside last quarter, the same quarter last year, and the budget. Anything that breaks the pattern leads to a question for management. It also asks about things that numbers may not show, such as a new lawsuit, a changed policy, or a sale to a related party.\n\nWhat it generally does not do is go outside for proof. It writes to no banks or customers and counts no stock. Those steps are slow and costly, and they are what turns a look into an audit.",
+          "text": "A review mainly looks for odd numbers and asks people why.\n\nThe auditor compares results with earlier periods and the budget, then asks management about surprises and about events numbers may miss, such as lawsuits. It generally does not confirm with outsiders or count inventory. Those costly steps belong to an audit.",
           "followups": [
             "What else is done besides these two?",
             "Which comparisons does the auditor make?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "aud-review-of-interim-financial-information.main-procedures.card-plain": 1,
+        "aud-review-of-interim-financial-information.main-procedures.card-plain": 2,
         "aud-review-of-interim-financial-information.main-procedures.card-example": 1,
         "aud-review-of-interim-financial-information.main-procedures.card-matters": 1
       }
@@ -147,9 +147,9 @@
       "hash": "07306cacdcbb",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-plain.v1",
+          "id": "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two accountants can both sign a \"review\", and they start from different places.\n\nThe interim reviewer is the company's own auditor. It already knows how the company records sales, where the controls are weak, and what went wrong last December. The standard tells it to keep that knowledge up to date and use it to decide what to ask.\n\nThe accountant under the SSARSs may never have audited the company. Requiring a study of its controls would push up the price of a service meant to be modest, so that is not asked. The accountant needs to know the business and its industry, but not how its internal control works.",
+          "text": "The interim reviewer is the company's own auditor. It already knows the company's controls and weak spots, so it keeps that knowledge current and uses it to plan.\n\nA SSARS accountant may never have audited the client. Studying controls would add cost to a modest service, so it is not required.",
           "followups": [
             "Why is the annual auditor the one who reviews?",
             "What if a CPA who is not the auditor reviews?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-plain": 1,
+        "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-plain": 2,
         "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-example": 1,
         "aud-review-of-interim-financial-information.internal-control-vs-ssars-review.card-matters": 1
       }
@@ -394,9 +394,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-review-of-interim-financial-information.departure-from-framework.card-example.v1",
+          "id": "aud-review-of-interim-financial-information.departure-from-framework.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. is private. In its March quarter it did not record $800,000 of rent for a new store, saying that it would \"catch up in December\". The amount is material to the quarter.\n\nThe auditor tells the CFO, and then the board. Neither will change it. So the review report has a **separate paragraph**: generally accepted accounting principles require the rent expense to be recorded, and leaving it out understates expenses and liabilities by $800,000. The conclusion begins, \"Based on our review, **with the exception of the matter described in the following paragraph**, we are not aware of any material modifications...\"\n\nThe bank can now add the $800,000 back in for itself.",
+          "text": "Private Kodiak Co. did not record $800,000 of quarterly rent, a material amount, and will not fix it.\n\nThe review report adds a separate paragraph explaining that expenses and liabilities are understated by $800,000. The conclusion says that, **with the exception of the matter described**, the auditor is not aware of any material modifications.",
           "followups": [
             "What if Kodiak had recorded the rent after all?",
             "Could several small errors lead to the same report?",
@@ -420,7 +420,7 @@
       ],
       "versions": {
         "aud-review-of-interim-financial-information.departure-from-framework.card-plain": 1,
-        "aud-review-of-interim-financial-information.departure-from-framework.card-example": 1,
+        "aud-review-of-interim-financial-information.departure-from-framework.card-example": 2,
         "aud-review-of-interim-financial-information.departure-from-framework.card-matters": 1
       }
     },
@@ -429,9 +429,9 @@
       "hash": "340de527dfa9",
       "answers": [
         {
-          "id": "aud-review-of-interim-financial-information.incomplete-review.card-plain.v1",
+          "id": "aud-review-of-interim-financial-information.incomplete-review.card-plain.v2",
           "preset": "card-plain",
-          "text": "A review is already the smallest amount of work that can support any assurance. Take a piece out, and what remains cannot support a conclusion at all.\n\nThat is different from an audit. An audit rests on a great deal of evidence, so one missing area can sometimes be fenced off: \"except for inventory, which we could not check.\" A review has no such spare weight. If management will not put its answers in a signed letter, then the answers, which are half of the review, cannot be relied on.\n\nSo there is no \"partial\" review report. The auditor explains why to management and the board, and issues nothing.",
+          "text": "A review is already limited work, mainly questions and analysis. Without management's written representations, there is not enough to support any conclusion.\n\nAn audit can sometimes be qualified for a missing area, but a review cannot. So the auditor issues no report and tells management and the board why.",
           "followups": [
             "What else can make a review incomplete?",
             "Which representations does management give?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "aud-review-of-interim-financial-information.incomplete-review.card-plain": 1,
+        "aud-review-of-interim-financial-information.incomplete-review.card-plain": 2,
         "aud-review-of-interim-financial-information.incomplete-review.card-example": 1,
         "aud-review-of-interim-financial-information.incomplete-review.card-matters": 1
       }

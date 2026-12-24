@@ -3,33 +3,33 @@
   "hash": "cd036436e335",
   "answers": [
     {
-      "id": "MCQ-AUD-01237.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01237.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is June 19, Year 2; no. The package was due 30 days after the county received the reports, which came before the nine-month date, and the late filing keeps the county from qualifying as a low-risk auditee for the next audit.\n\n**June 11, Year 2; no.** The low-risk half is right, but June 11 is 30 days after May 12, the date of the auditor's reports. The 30 days run from the date the auditee receives the reports, May 20.\n\n**June 19, Year 2; no.** This is the answer. Thirty days after receipt on May 20, Year 2, is June 19, Year 2, which is earlier than nine months after year-end, June 30, Year 2. Filing on June 25 was late. Low-risk status requires single audits submitted on time in each of the two preceding audit periods, and for the fiscal year ending September 30, Year 2, the preceding periods include the late one.\n\n**June 19, Year 2; yes.** The due date is right, but the late filing disqualifies the county. That its earlier audits were on time and met every other condition does not help, because every condition must be met in each of the two preceding periods.\n\n**June 30, Year 2; yes.** June 30 is the nine-month date, and measured against it, the June 25 filing would look on time. But the deadline is the earlier of that date and 30 days after receipt, June 19, so the filing was late and the county does not qualify.",
+      "text": "The answer is June 19, Year 2; no. The package was due 30 days after the county received the reports, which came before the nine-month date. Filing late keeps the county from being low risk next year.\n\n**June 11, Year 2; no.** June 11 is 30 days after May 12, the report date. The 30 days run from receipt, May 20.\n\n**June 19, Year 2; no.** This is the answer. June 19 comes before the nine-month date of June 30, so the June 25 filing was late. Low-risk status requires on-time submission in each of the two preceding periods.\n\n**June 19, Year 2; yes.** The date is right, but the late filing disqualifies the county, however clean the earlier audits.\n\n**June 30, Year 2; yes.** June 30 is the nine-month date, but the earlier deadline controls.",
       "followups": [
         "How many future audits does one late filing affect?",
         "What else can follow a late submission?",
         "What does low-risk auditee status change in the audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01237.mcq-concept.v1",
+      "id": "MCQ-AUD-01237.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules: the deadline for the reporting package and the timely-submission condition for low-risk auditee status.\n\n**The deadline.** The package is due by the earlier of 30 calendar days after the auditee receives the auditor's reports or nine months after the end of the audit period.\n\n| Clock | Starts | Ends |\n|---|---|---|\n| 30 days after receipt | May 20, Year 2 | June 19, Year 2 |\n| Nine months after year-end | September 30, Year 1 | June 30, Year 2 |\n\nJune 19 comes first, so the June 25 submission was six days late. The report date, May 12, does not start either clock.\n\n**Low-risk status.** An auditee is low risk only if it meets every condition in **each of the two preceding audit periods**, and the first condition is that single audits were performed annually and submitted on time. For the audit of the fiscal year ending September 30, Year 2, the preceding periods include the year whose package was late, so the county cannot qualify, even though its earlier audits met every condition.\n\nLate submission can also lead federal agencies to impose sanctions, such as withholding payments. So the answer is June 19, Year 2; no. See [Submission Deadline](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#submission-deadline).",
+      "text": "**The deadline.** The reporting package is due by the earlier of 30 calendar days after the auditee receives the auditor's reports or nine months after the end of the audit period. Here receipt on May 20, Year 2, gives June 19, and nine months after September 30, Year 1, gives June 30. June 19 comes first, so June 25 was late. The report date starts neither clock.\n\n**Low-risk status.** An auditee must meet every condition in **each of the two preceding audit periods**, including timely submission. So the late year disqualifies the county for the next audit.\n\nLate filing can also bring sanctions, such as withheld payments. See [Submission Deadline](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#submission-deadline).",
       "followups": [
         "Would the county need 40% coverage next year?",
         "What other conditions does the low-risk auditee test include?",
         "Does the auditor's report date ever matter for the deadline?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01237.mcq-explain-choices": 1,
-    "MCQ-AUD-01237.mcq-concept": 1,
+    "MCQ-AUD-01237.mcq-explain-choices": 2,
+    "MCQ-AUD-01237.mcq-concept": 2,
     "MCQ-AUD-01237.mcq-remember": 1
   }
 }

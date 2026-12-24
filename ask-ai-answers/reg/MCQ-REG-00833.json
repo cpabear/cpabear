@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00833.mcq-concept.v1",
+      "id": "MCQ-REG-00833.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes up the total that a partnership's Schedule M-1 reconciles to: line 1 of the Analysis of Net Income (Loss).\n\nIn plain English, the analysis is the partnership's total net income for tax purposes, before any partner applies his or her own limits. It takes ordinary business income and adds back everything that was pulled out to Schedule K as income or deduction. Items that are not income or deductions at all stay out.\n\n| Schedule K item | In the analysis? | Amount |\n|---|---|---:|\n| Ordinary business income | Add | $180,000 |\n| Guaranteed payments | Add | 40,000 |\n| Interest income | Add | 3,000 |\n| Ordinary dividends | Add | 2,000 |\n| Net long-term capital gain | Add | 10,000 |\n| §179 deduction | Subtract | (15,000) |\n| Charitable contributions | Subtract | (6,000) |\n| Tax-exempt interest | Leave out | 0 |\n| Nondeductible expenses | Leave out | 0 |\n| Distributions | Leave out | 0 |\n| Line 1 | | $214,000 |\n\nGuaranteed payments are the item candidates most often miss. They are deducted on page 1, but they are still income to the partners, so the analysis adds them.\n\nThis explains a key review point: because separately stated items are inside the total, moving one between page 1 and Schedule K never changes it. Only an error that wrongly brings in or leaves out tax-exempt income, a nondeductible expense, a distribution, or an omitted item does. See [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution-1).",
+      "text": "Line 1 of the Analysis of Net Income (Loss) is the partnership's total net income before any partner's limits. Schedule M-1 reconciles to it.\n\n- **Add** ordinary business income, guaranteed payments, and separately stated income (interest, dividends, capital gains).\n- **Subtract** separately stated deductions, such as §179 and charitable contributions.\n- **Leave out** tax-exempt interest, nondeductible expenses, and distributions.\n\nGuaranteed payments are easy to miss: deducted on page 1 but income to partners. Moving a separately stated item between page 1 and Schedule K does not change the total. See [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution-1).",
       "followups": [
         "What is the S corporation's version of this total?",
         "Would moving the capital gain to page 1 change line 1?",
         "How did deducted draws affect Grizzly's analysis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00833.mcq-steps.v1",
+      "id": "MCQ-REG-00833.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with ordinary business income.** $180,000.\n2. **Add the guaranteed payments.** They were deducted on page 1 but are income to the partners: $180,000 + $40,000 = $220,000.\n3. **Add the separately stated income items.** Interest, dividends, and the capital gain: $3,000 + $2,000 + $10,000 = $15,000, for $220,000 + $15,000 = $235,000.\n4. **Subtract the separately stated deductions.** §179 and charitable contributions: $15,000 + $6,000 = $21,000, for $235,000 - $21,000 = $214,000.\n5. **Leave out the rest.** Tax-exempt interest ($4,000), nondeductible expenses ($2,000), and distributions ($50,000) are not part of the total.\n\nThe answer is $214,000. On the exam, sort each Schedule K line into add, subtract, or leave out before you compute. Guaranteed payments go in the add column, even though they reduced ordinary business income.",
+      "text": "1. **Add ordinary income and guaranteed payments.** $180,000 + $40,000 = $220,000.\n2. **Add separately stated income.** $220,000 + $3,000 + $2,000 + $10,000 = $235,000.\n3. **Subtract deductions.** $235,000 - $15,000 - $6,000 = **$214,000**.\n4. **Leave out** the $4,000 of tax-exempt interest, $2,000 of nondeductible expenses, and $50,000 of distributions.",
       "followups": [
         "What if Kodiak also had $5,000 of investment interest expense?",
         "What if the guaranteed payments were $60,000 instead?",
         "Where does the $4,000 of tax-exempt interest go on Schedule K?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00833.mcq-explain-choices": 1,
-    "MCQ-REG-00833.mcq-concept": 1,
-    "MCQ-REG-00833.mcq-steps": 1
+    "MCQ-REG-00833.mcq-concept": 2,
+    "MCQ-REG-00833.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "99245fd6c54c",
   "answers": [
     {
-      "id": "MCQ-ISC-00814.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00814.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to omit the procedures performed but describe the design deficiency. A disclaimer leaves out the procedures because describing them might overshadow the disclaimer, but it still identifies the deficiencies the service auditor found, so users learn of known problems.\n\n**Omit the procedures performed but describe the design deficiency.** This is the answer. Honeycomb & Hollow cannot form an opinion because of a scope limitation with pervasive possible effects, so it disclaims. Before the limitation arose, it had found a design deficiency in Kodiak's change management controls. That is a known problem, and the disclaimer identifies it even though no opinion is given.\n\n**Describe the procedures performed so users see the work that was done.** Describing the procedures could suggest that the service auditor reached conclusions it did not reach. A list of tests sitting next to \"we do not express an opinion\" might lead users to treat the work as a partial clean bill of health, overshadowing the disclaimer.\n\n**Omit both the procedures and the design deficiency, since no opinion is given.** The first half is right, the second is not. Disclaiming an opinion does not mean staying silent about what the service auditor knows. A disclaimer still identifies the deficiencies found, so users are not left unaware of the change management problem.\n\n**Describe the procedures and express an opinion on the deficient control.** This contradicts itself. A disclaimer expresses no opinion, so it cannot also give one on a single control, and it does not describe the procedures either.\n\nThe pattern to remember: a disclaimer drops the work and keeps the findings.",
+      "text": "The answer is to omit the procedures performed but describe the design deficiency. Listing procedures might overshadow the disclaimer, but users should still learn of known problems.\n\n**Omit the procedures performed but describe the design deficiency.** This is the answer. No opinion can be formed, but the design deficiency in change management is a known problem and is identified.\n\n**Describe the procedures performed so users see the work that was done.** Listing tests beside a disclaimer could suggest conclusions that the service auditor never reached.\n\n**Omit both the procedures and the design deficiency, since no opinion is given.** Omitting procedures is right. But a disclaimer still identifies deficiencies found.\n\n**Describe the procedures and express an opinion on the deficient control.** A disclaimer gives no opinion, not even on one control.",
       "followups": [
         "Why might listing procedures overshadow a disclaimer?",
         "What kind of scope limitation leads to a disclaimer?",
         "How would a confined scope limitation be reported instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00814.mcq-concept.v1",
+      "id": "MCQ-ISC-00814.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question tests what a disclaimer of opinion contains.\n\nThe idea: a disclaimer says the service auditor could not obtain enough evidence to form an opinion at all. Two pulls work against each other. On one side, any detail about the work done might make users think the service auditor concluded something after all. On the other, the service auditor may already know of real problems, and users deserve to hear about them.\n\nThe rule balances the two:\n\n| In a disclaimer | Treatment | Why |\n|---|---|---|\n| The procedures performed | Left out | Describing them might overshadow the disclaimer |\n| Deficiencies the service auditor found | Identified | Users learn of known problems even without an opinion |\n| An opinion | None | The possible effects of the scope limitation are pervasive |\n\nThe disclaimer itself comes from the usual decision: a scope limitation, an inability to obtain sufficient appropriate evidence, leads to a qualified opinion when its possible effects are material but confined, and to a disclaimer when they are pervasive.\n\nHoneycomb & Hollow disclaims on Kodiak's SOC 2® Type 2 examination because of a scope limitation with pervasive possible effects, and before that it had identified a design deficiency in Kodiak's change management controls. So the disclaimer report omits the procedures performed but describes the design deficiency. See [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "text": "A disclaimer means the service auditor could not get enough evidence to form an opinion. It arises when a scope limitation's possible effects are material and pervasive.\n\n| In a disclaimer | Treatment | Why |\n|---|---|---|\n| Procedures performed | Left out | Might overshadow the disclaimer |\n| Deficiencies found | Identified | Users learn of known problems |\n| An opinion | None | Possible effects are pervasive |\n\nSo a disclaimer drops the work but keeps the findings.\n\nSee [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
       "followups": [
         "How does a disclaimer differ from an adverse opinion?",
         "Can pervasive control failures ever lead to a disclaimer?",
         "When does a design deficiency modify the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00814.mcq-explain-choices": 1,
-    "MCQ-ISC-00814.mcq-concept": 1,
+    "MCQ-ISC-00814.mcq-explain-choices": 2,
+    "MCQ-ISC-00814.mcq-concept": 2,
     "MCQ-ISC-00814.mcq-remember": 1
   }
 }

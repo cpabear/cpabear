@@ -3,33 +3,33 @@
   "hash": "dd137a374056",
   "answers": [
     {
-      "id": "MCQ-ISC-00771.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00771.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is qualified; qualified. Bear has two separate problems, and each reaches a different part of the report: a missing control and an omitted system incident.\n\n**Unmodified; unmodified.** This trusts clean test results. The record count and dollar total check would pass every test, because it does what it was built to do, but testing cannot reveal a control that does not exist. And the description leaves out an incident it is required to disclose.\n\n**Unmodified; qualified.** This gets operating effectiveness right but treats the description as fine because it accurately describes the controls Bear has. Description criterion DC4 also requires the description to disclose system incidents, and paying 300 employees twice is a significant failure to achieve a commitment, caused by a control that was not suitably designed. Leaving it out misstates the description.\n\n**Qualified; unmodified.** This gets the description right but stops the design deficiency at the design opinion. In a Type 2 report, a design deficiency reaches operating effectiveness too: a control that could not meet PI1.2 even when performed perfectly cannot have operated effectively to meet it.\n\n**Qualified; qualified.** This is the answer. Nothing at Bear would catch a second copy of a file, however well the import check runs, so the missing duplicate check is a design deficiency that qualifies the opinions on design and operating effectiveness for PI1.2. The omitted duplicate payments qualify the opinion on the description.\n\nBoth modifications are qualified rather than adverse because the problem is confined to one criterion. The fact that the examination also covers security does not change that; nothing in the stem touches the security criteria.",
+      "text": "The answer is qualified; qualified. Bear has a missing control and an undisclosed system incident.\n\n**Unmodified; unmodified.** The count and total check would pass every test, but testing cannot reveal a missing control, and the description omits an incident.\n\n**Unmodified; qualified.** Description criterion DC4 requires disclosure of system incidents. Paying 300 employees twice is one, so the description is misstated.\n\n**Qualified; unmodified.** A design deficiency also reaches operating effectiveness in a Type 2 report. A control that cannot meet PI1.2 cannot have operated to meet it.\n\n**Qualified; qualified.** This is the answer. Nothing catches a second copy of a file, a design deficiency that qualifies the design and operating effectiveness opinions. The omitted payments qualify the description opinion. The problem is confined to PI1.2, so none is adverse.",
       "followups": [
         "What must the description say about the duplicate payments?",
         "Would the answer change in a Type 1 report?",
         "When would this finding call for an adverse opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00771.mcq-concept.v1",
+      "id": "MCQ-ISC-00771.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how one finding can reach more than one of the opinions in a SOC 2® Type 2 report.\n\nA Type 2 report carries three opinions: whether the description is fairly presented, whether the controls were suitably designed, and whether they operated effectively throughout the period. Each opinion has its own triggers:\n\n| Finding | Opinion it modifies |\n|---|---|\n| A needed control is missing, or would fail even if performed perfectly | Design and, in a Type 2 report, operating effectiveness |\n| Operating deviations that leave a criterion unmet | Operating effectiveness only |\n| A system incident the description does not disclose | The description (DC4) |\n\nEach is qualified when the problem is confined to one or a few criteria and adverse when it is pervasive.\n\nBear's case has two findings. First, nothing detects a file received twice, so no amount of careful performance of the count and total check would have stopped the duplicate. That is a design deficiency for PI1.2, and with no other control addressing the risk, the criterion is not met. Second, the duplicate payments to 300 employees are a system incident: a significant failure to achieve a commitment caused by a control that was not suitably designed. DC4 requires the description to disclose its nature, timing, extent, and disposition, and Bear's description is silent.\n\nSo both opinions the question asks about are qualified. Case 1 in the chapter reaches the same result for Polar Inc.'s missing bank files, where the description had to disclose the two incidents. See [Case 1: Processing Integrity](/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity).",
+      "text": "A Type 2 report has three opinions: fair presentation of the description, suitability of design, and operating effectiveness. One finding can affect more than one.\n\n| Finding | Opinion it modifies |\n|---|---|\n| A needed control is missing, or would fail even if performed perfectly | Design and, in a Type 2 report, operating effectiveness |\n| Operating deviations that leave a criterion unmet | Operating effectiveness only |\n| A system incident the description does not disclose | The description (DC4) |\n\nEach is qualified when the problem is confined to one or a few criteria, and adverse when pervasive.\n\nBear has a design deficiency (no duplicate check) and an undisclosed incident (the double payments).\n\nSee [Case 1: Processing Integrity](/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity).",
       "followups": [
         "What counts as a significant failure to achieve a commitment?",
         "How does a sequence check prevent duplicate files?",
         "Does the opinion on design also get qualified here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00771.mcq-explain-choices": 1,
-    "MCQ-ISC-00771.mcq-concept": 1,
+    "MCQ-ISC-00771.mcq-explain-choices": 2,
+    "MCQ-ISC-00771.mcq-concept": 2,
     "MCQ-ISC-00771.mcq-remember": 1
   }
 }

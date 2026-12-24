@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00715.mcq-concept.v1",
+      "id": "MCQ-REG-00715.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two parts of the chapter: computing ordinary business income on Form 1065, and using a partner's share of it to compute the QBI deduction.\n\nFirst, ordinary business income nets only the items every partner treats the same way. The guaranteed payment is deducted there, as compensation. Charitable contributions are separately stated, because they depend on each partner's AGI, and distributions are never deductible.\n\nSecond, the QBI deduction is computed on each partner's own return. Below the threshold, it is the lesser of 20% of QBI and 20% of taxable income minus net capital gain. A partner's QBI is the share of ordinary business income; separately stated items such as contributions are not QBI, and neither are guaranteed payments.\n\n| Step | Amount |\n|---|---:|\n| Sales | $400,000 |\n| Cost of goods sold | (150,000) |\n| Employee wages | (80,000) |\n| Guaranteed payment to Avery | (40,000) |\n| Regular MACRS depreciation | (30,000) |\n| Ordinary business income | $100,000 |\n| Riley's 30% share, the QBI | $30,000 |\n| 20% of QBI | $6,000 |\n\nThe overall limit is 20% × $120,000 = $24,000, so the deduction is $6,000. That is why it is the answer. See [Qualified business income (QBI) deduction](/reg/taxation-of-entities/general-partnership#qualified-business-income-qbi-deduction).",
+      "text": "Ordinary business income nets only items every partner treats alike. The guaranteed payment is deducted there, contributions are separately stated, and distributions are never deductible.\n\nThe QBI deduction is figured on the partner's return. Below the threshold, it is the lesser of 20% of QBI and 20% of taxable income minus net capital gain. Here QBI is the share of ordinary business income, not the guaranteed payment or the contributions.\n\nIncome is $400,000 - $150,000 - $80,000 - $40,000 - $30,000 = $100,000. Riley's 30% is $30,000, so the deduction is $6,000. See [Qualified business income (QBI) deduction](/reg/taxation-of-entities/general-partnership#qualified-business-income-qbi-deduction).",
       "followups": [
         "Is Riley's share of income self-employment income?",
         "What if Honey also had a $20,000 capital gain?",
         "Why are charitable contributions separately stated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00715.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00715.mcq-explain-choices": 1,
-    "MCQ-REG-00715.mcq-concept": 1,
+    "MCQ-REG-00715.mcq-concept": 2,
     "MCQ-REG-00715.mcq-steps": 1
   }
 }

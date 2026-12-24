@@ -3,33 +3,33 @@
   "hash": "026157b5328f",
   "answers": [
     {
-      "id": "MCQ-AUD-00208.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00208.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is whether the policy is appropriate under the framework. Routine maintenance keeps an asset in working order without extending its life or capacity, so U.S. GAAP requires it to be expensed as incurred. A policy that capitalizes it is not appropriate, however clearly it is disclosed or however consistently it is applied.\n\n**Whether the policy is disclosed adequately.** The notes describe the policy clearly, so disclosure is not the problem. Clear disclosure of an unacceptable policy does not make it acceptable.\n\n**Whether it is applied consistently between periods.** Bear has followed the same policy for five years, so it has been applied consistently. This is the tempting choice, but consistency does not make an unsuitable policy acceptable; it only means the same error has been repeated every year.\n\n**Whether significant estimates rest on supportable assumptions.** Maintenance costs are amounts actually incurred, not estimates, so no assumptions are involved.\n\n**Whether the policy is appropriate under the framework.** This is the answer. Capitalizing routine maintenance adds costs to the trucks that do not create future benefits beyond keeping them running. It overstates the carrying amount of the trucks.\n\nThe fact that maintenance costs were about the same each year does not change the answer. Steady amounts can make the policy look harmless, but each year's maintenance is still added to the trucks instead of being expensed.",
+      "text": "The answer is whether the policy is appropriate under the framework. Routine maintenance does not extend a truck's life or capacity, so U.S. GAAP requires it to be expensed as incurred.\n\n**Whether the policy is disclosed adequately.** The notes describe it clearly. Clear disclosure does not make a wrong policy acceptable.\n\n**Whether it is applied consistently between periods.** Bear has applied it for five years. Consistency only means the same error repeats.\n\n**Whether significant estimates rest on supportable assumptions.** Maintenance costs are amounts Bear actually paid, not estimates, so no assumptions are involved.\n\n**Whether the policy is appropriate under the framework.** This is the answer. Capitalizing maintenance overstates the trucks' carrying amount.",
       "followups": [
         "What maintenance costs may be capitalized under U.S. GAAP?",
         "What frameworks besides U.S. GAAP might apply?",
         "What does the auditor consider about new standards adopted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00208.mcq-concept.v1",
+      "id": "MCQ-AUD-00208.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor evaluates an entity's accounting policies. Part of the understanding of the entity is the applicable financial reporting framework (U.S. GAAP, IFRS, or a special-purpose framework) and how the entity selects and applies its accounting policies, such as revenue recognition, inventory costing, depreciation, and significant estimates.\n\nThe auditor considers four things about the policies:\n\n| Area | Question |\n|---|---|\n| Appropriateness | Are the policies suitable for the entity's transactions and consistent with the framework? |\n| Consistency | Have they been applied consistently from period to period? |\n| Disclosure | Are they adequately disclosed? |\n| Estimates | Are significant estimates based on supportable assumptions? |\n\nEach is a separate test, and passing one says nothing about the others. Appropriateness comes first, because a policy the framework does not permit is wrong no matter how well it does on the rest.\n\nBear capitalizes all routine maintenance on its delivery trucks. Under U.S. GAAP, routine maintenance is expensed as incurred, because it keeps an asset in working order without extending its life or capacity. Bear's policy passes the disclosure test (the notes describe it clearly) and the consistency test (five years, unchanged), and the estimates test does not apply to amounts actually incurred. It fails the first test: it is not appropriate under the framework, and it overstates the carrying amount of the trucks. See [Accounting Policies and the Financial Reporting Framework](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#accounting-policies-and-the-financial-reporting-framework).",
+      "text": "The auditor considers four things about accounting policies:\n\n| Area | Question |\n|---|---|\n| Appropriateness | Are the policies suitable and consistent with the framework? |\n| Consistency | Are they applied consistently between periods? |\n| Disclosure | Are they adequately disclosed? |\n| Estimates | Do significant estimates rest on supportable assumptions? |\n\nPassing one test says nothing about the others. A policy the framework forbids is wrong even if it is clearly disclosed and consistently applied. Bear's capitalizing of routine maintenance fails appropriateness. See [Accounting Policies and the Financial Reporting Framework](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#accounting-policies-and-the-financial-reporting-framework).",
       "followups": [
         "Which accounting policies does the auditor usually examine?",
         "How does a change in accounting policy affect the audit?",
         "Why are significant estimates singled out for attention?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00208.mcq-explain-choices": 1,
-    "MCQ-AUD-00208.mcq-concept": 1,
+    "MCQ-AUD-00208.mcq-explain-choices": 2,
+    "MCQ-AUD-00208.mcq-concept": 2,
     "MCQ-AUD-00208.mcq-remember": 1
   }
 }

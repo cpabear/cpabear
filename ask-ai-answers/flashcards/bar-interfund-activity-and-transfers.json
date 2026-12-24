@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-example.v1",
+          "id": "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-example.v2",
           "preset": "card-example",
-          "text": "In one month, Cub City's General Fund:\n\n- sends the bus fund $50,000, to be paid back in six months: a **loan**;\n- pays the water fund $8,000 for water at City Hall, at the rate every customer pays: **services**;\n- sends the debt service fund $200,000 for bond payments, as the budget provides: a **transfer**;\n- receives $3,000 from the library fund for books it had paid for on the library's behalf: a **reimbursement**.\n\nCash moves in all four. But only the water is an expenditure of the General Fund. The loan leaves it with a receivable, the transfer is an other financing use, and the reimbursement erases an expenditure recorded earlier.",
+          "text": "In one month, Cub City's General Fund:\n\n- sends the bus fund $50,000, due back in six months: a **loan**.\n- pays the water fund $8,000 for water at the normal rate: **services**.\n- sends the debt service fund $200,000 for bond payments, as budgeted: a **transfer**.\n- receives $3,000 from the library fund for books it bought on the library's behalf: a **reimbursement**.\n\nOnly the water is an expenditure.",
           "followups": [
             "How does the water fund record the $8,000?",
             "What would each item look like government-wide?",
@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-matters.v1",
+          "id": "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides whether a fund seems to have earned, spent, borrowed, or been given money. Call a subsidy a loan, and the General Fund shows a receivable that nobody intends to pay, so its fund balance is overstated. Call a loan a transfer, and a utility looks as if it was given cash that it must in fact repay.\n\nIt affects what services seem to cost, too. If a repayment for supplies were booked as revenue, both funds would show the same spending, and the city would appear to have bought the supplies twice. Residents watching the budget would be arguing over money that was never spent.",
+          "text": "The label shows whether a fund earned, spent, lent, or gave money. Calling a subsidy a loan leaves a receivable nobody will pay, overstating fund balance. Calling a loan a transfer hides that a utility must repay it. Booking a reimbursement for supplies as revenue would count the same spending twice.",
           "followups": [
             "What does \"reciprocal\" mean here?",
             "What do the notes disclose about interfund activity?",
@@ -44,8 +44,8 @@
       ],
       "versions": {
         "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-plain": 1,
-        "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-example": 1,
-        "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-matters": 1
+        "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-example": 2,
+        "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-matters": 2
       }
     },
     {
@@ -241,9 +241,9 @@
       "hash": "272ddbceacc6",
       "answers": [
         {
-          "id": "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-plain.v1",
+          "id": "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-plain.v2",
           "preset": "card-plain",
-          "text": "An enterprise fund is run like a business: it charges customers and tries to cover its costs. When the General Fund sends it money, that money did not come from customers. It lets the fund charge less than it otherwise would, and that is what a subsidy is.\n\nSo it is labeled as one and kept below operating income, where it cannot be mistaken for earnings from fares or fees. Money that may be spent only on buildings or equipment does not help with running costs, so it is listed separately.\n\n\"Other financing source\" belongs to the governmental funds. An enterprise fund does not use that section at all.",
+          "text": "An enterprise fund is run like a business. Money from the General Fund does not come from customers, so it is a subsidy and stays below operating income. Money restricted to capital assets is listed among other nonoperating revenues. \"Other financing source\" is used only by governmental funds.",
           "followups": [
             "How does the General Fund report the same transfer?",
             "What if the enterprise fund sends money out?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-plain": 1,
+        "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-plain": 2,
         "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-example": 1,
         "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-matters": 1
       }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00272.mcq-concept.v1",
+      "id": "MCQ-TCP-00272.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the election to allocate a departing member's items ratably.\n\nThe idea: when a member leaves partway through the year, its income must be split between the group's return and its own. Normally that means closing the books on the day it leaves and using actual results for each part. The ratable election is a shortcut: spread the year's items evenly by day, and give each return its days.\n\nThe rules:\n\n- The member and the common parent may make an irrevocable election to allocate the member's items ratably over its original tax year.\n- The election is available only if the member is not required to change its tax year or accounting method because it joined or left.\n- Extraordinary items, such as gains and losses from selling capital assets and §1231 property, are never spread; each goes to the day it occurs.\n\n| | Actual results (no election) | Ratable election |\n|---|---:|---:|\n| Group's return, January 1 to May 31 (151 days) | $36,000 | $30,200 |\n| Kodiak Realty's return, June 1 to December 31 (214 days) | 37,000 | 42,800 |\n| Total | $73,000 | $73,000 |\n\nKodiak Realty keeps the calendar year, so the election is available, and its income is all ordinary. $73,000 / 365 = $200 a day, and the group's 151 days give $30,200. See [Allocating the Year Ratably](/tcp/entity-tax-compliance/consolidated-returns#allocating-the-year-ratably).",
+      "text": "Normally, a departing member's books close the day it leaves, and each return uses actual results. A ratable election spreads the year's items evenly by day instead.\n\n- The member and the common parent make it, and it is irrevocable.\n- It is available only if the member need not change its tax year or accounting method.\n- Extraordinary items, such as gains on capital assets or §1231 property, are not spread. Each goes to the day it happens.\n\nKodiak Realty keeps the calendar year, and its income is all ordinary, so it is all spread. See [Allocating the Year Ratably](/tcp/entity-tax-compliance/consolidated-returns#allocating-the-year-ratably).",
       "followups": [
         "Why would a group choose the ratable election?",
         "Which items count as extraordinary items?",
         "Why can't a fiscal-year member that joins use this election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00272.mcq-steps.v1",
+      "id": "MCQ-TCP-00272.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the day Kodiak Realty leaves.** At the end of the day on May 31, 2026.\n2. **Confirm the election is available.** Kodiak Realty keeps the calendar year, so it does not have to change its tax year. Its income is all ordinary, so there are no extraordinary items to pull out.\n3. **Compute the daily amount.** $73,000 / 365 = $200 a day.\n4. **Count the group's days.** 31 + 28 + 31 + 30 + 31 = 151 days, January through May.\n5. **Multiply.** 151 × $200 = $30,200.\n6. **Check the other side.** 365 - 151 = 214 days, and 214 × $200 = $42,800 on Kodiak Realty's separate return. $30,200 + $42,800 = $73,000.\n\nThe answer is $30,200.\n\nOn the exam, count the days carefully and include the day the member leaves: it is still a member until the end of that day.",
+      "text": "1. **Find the departure day.** End of May 31, 2026.\n2. **Check the election.** Same calendar year, and no extraordinary items.\n3. **Daily amount.** $73,000 / 365 = $200.\n4. **Count days.** 31 + 28 + 31 + 30 + 31 = 151.\n5. **Multiply.** 151 × $200 = $30,200.\n\nThe answer is $30,200.",
       "followups": [
         "How much goes on Kodiak Realty's separate return without the election?",
         "What if Kodiak Realty had to change its tax year?",
         "Does the end-of-day rule work the same when joining?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00272.mcq-explain-choices": 1,
-    "MCQ-TCP-00272.mcq-concept": 1,
-    "MCQ-TCP-00272.mcq-steps": 1
+    "MCQ-TCP-00272.mcq-concept": 2,
+    "MCQ-TCP-00272.mcq-steps": 2
   }
 }

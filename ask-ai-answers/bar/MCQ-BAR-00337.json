@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00337.mcq-concept.v1",
+      "id": "MCQ-BAR-00337.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how COSO's guidance fits ESG risks into the ERM framework. In 2018, COSO and the World Business Council for Sustainable Development (WBCSD) issued guidance whose message is that ESG risks belong in the same ERM process as every other risk, not in a separate silo. A water shortage is handled the way a supplier failure or a currency swing would be.\n\nSo the guidance walks each ESG risk through the same five components:\n\n| Component | What happens to an ESG risk |\n|---|---|\n| Governance and Culture | The board oversees ESG risks and sets the tone |\n| Strategy and Objective-Setting | ESG factors enter the business context, risk appetite, and planning |\n| Performance | ESG risks are identified, assessed, prioritized with other risks, and given responses |\n| Review and Revision | ESG exposures are monitored against targets, and the approach is revised |\n| Information, Communication, and Reporting | ESG risk information is communicated inside the entity and reported to stakeholders |\n\nPolar's team estimates how likely and how costly water shortages are at each plant (assessing severity), ranks water risk against its other risks (prioritizing), and decides which responses to fund first (choosing responses). Those are principles 10-14, so the work belongs to Performance. See [ESG Risk Management](/bar/business-analysis-prospective/risk-management#esg-risk-management).",
+      "text": "COSO's 2018 guidance with the World Business Council for Sustainable Development (WBCSD) puts ESG risks into the same ERM process as other risks.\n\n| Component | What happens to an ESG risk |\n|---|---|\n| Governance and Culture | The board oversees ESG risks and sets the tone |\n| Strategy and Objective-Setting | ESG factors enter the business context, risk appetite, and planning |\n| Performance | ESG risks are identified, assessed, prioritized with other risks, and given responses |\n| Review and Revision | ESG exposures are monitored against targets, and the approach is revised |\n| Information, Communication, and Reporting | ESG risk information is communicated inside the entity and reported to stakeholders |\n\nPolar is assessing, prioritizing, and responding to a specific risk, which is Performance. See [ESG Risk Management](/bar/business-analysis-prospective/risk-management#esg-risk-management).",
       "followups": [
         "What are examples of social and governance risks?",
         "Who issued the guidance on ESG-related risks?",
         "Are the SEC's climate disclosure rules tested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00337.mcq-explain-choices": 1,
-    "MCQ-BAR-00337.mcq-concept": 1,
+    "MCQ-BAR-00337.mcq-concept": 2,
     "MCQ-BAR-00337.mcq-remember": 1
   }
 }

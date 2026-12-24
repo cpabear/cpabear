@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00069",
+  "hash": "1b980f44a2fb",
+  "answers": [
+    {
+      "id": "TBS-ISC-00069.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The system description is management's account of the system. It must match what really exists and happens, and cover what the description criteria ask for.\n\n- **Boundaries.** Include what delivers the services and commitments, and say clearly what is left out.\n- **Subservice organizations.** Inclusive presents their controls, identified as theirs. Carve-out states the services and assumed controls, without testing them.\n- **User controls.** List only customer controls the system's design depends on, not mere contract terms.\n- **Monitoring.** Under either method, describe how the company watches the provider.\n\nLarchwood's draft should be checked against the engagement team's notes and these criteria, passage by passage.\n\nSee [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
+      "followups": [
+        "How does carve-out differ from inclusive?",
+        "What is a complementary user entity control?",
+        "Why does data deletion fall inside the boundaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00069.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The system consists.\"** With confidentiality in scope, the data's whole life counts. Include the Vaultline backups and deletion after subscriptions end.\n2. **\"Larchwood's onboarding team sets up.\"** Management excluded onboarding, so say plainly that it is outside the system.\n3. **\"Sterncliff Cloud provides.\"** It gives the services, assumed controls, and criteria that carve-out requires. Keep the original text.\n4. **\"Because Sterncliff Cloud provides.\"** Larchwood's own team patches the operating systems, so state that as Larchwood's control.\n5. **\"Vaultline Backup stores.\"** Vaultline gave an assertion and is being tested. Use the inclusive method, with its controls identified as its own.\n6. **\"Larchwood's contract.\"** A contract clause is not monitoring. Instead, say that each year, within 30 days after receiving Sterncliff's SOC 2 Type 2 report, the security manager reviews it. The manager evaluates deviations, confirms the listed user controls, and records a memo the CIO approves.\n7. **\"Hadley Voss LLP tested.\"** Carved-out controls are not tested, and auditor tests do not belong in management's description. Delete the text.\n8. **\"Each customer's TenantDesk administrator.\"** Larchwood relies on this control over users. Keep the original text.\n9. **\"Customers pay.\"** Payment terms are not controls the system depends on. Delete the text.",
+      "followups": [
+        "Why can't the description report the auditor's tests?",
+        "Why is patching not a subservice control?",
+        "What must be disclosed about a carved-out provider?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00069.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Understanding of the System.** Check the boundary passages against notes 1, 3, and 4, including what Larchwood commits to delete. Check the Sterncliff passages against notes 2 and 5, asking who does each task. Check the Vaultline passage against note 3, and the user controls against notes 6 and 7. The customer count changes no answer.\n\n**Description Criteria (Excerpt).** Use DC3 for the system's boundaries and DC5 for Larchwood's own controls. DC6 tells you which customer items belong. DC7 says what to include for each provider under each method, including monitoring.",
+      "followups": [
+        "What goes in a SOC 2 system description?",
+        "Who prepares the system description?",
+        "How do the inclusive and carve-out methods differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00069.tbs-concept": 1,
+    "TBS-ISC-00069.tbs-steps": 1,
+    "TBS-ISC-00069.tbs-exhibits": 1
+  }
+}

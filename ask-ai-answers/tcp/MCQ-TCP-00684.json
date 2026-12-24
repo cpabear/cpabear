@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00684.mcq-concept.v2",
+      "id": "MCQ-TCP-00684.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how §1231 items from a partnership or S corporation are handled.\n\nIn plain English, the entity does not finish the §1231 analysis. It hands each owner a share of its §1231 gains and losses, and the owner puts that share in the same pot as his or her own §1231 items. The pot is netted once, at the owner's level.\n\nThe rules:\n\n1. The entity computes recapture on its own sales, which reaches the owners as ordinary income.\n2. It reports each owner's share of its §1231 gains and losses on Schedule K-1 as a **separate item**.\n3. Each owner **nets that share** with his or her own §1231 gains and losses for the year and applies the lookback rule to his or her own history.\n4. A net §1231 loss is ordinary; a net gain is long-term capital gain after the lookback.\n\nAvery's pot:\n\n| Item | Source | In the netting? | Amount |\n|---|---|---|---:|\n| Share of §1231 gain | Kodiak K-1 | Yes | $30,000 |\n| Equipment loss | Own business | Yes | (45,000) |\n| Investment land gain | Own investment | No, capital asset | |\n| Net §1231 loss | | | ($15,000) |\n\nA partnership gain can shrink an owner's ordinary loss, as it does here, or turn it into a capital gain. That is why the answer is $15,000. See [Section 1231 Items from Partnerships and S Corporations](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1231-items-from-partnerships-and-s-corporations).",
+      "text": "A partnership or S corporation does not finish the §1231 analysis. It gives each owner a share of its §1231 gains and losses, and the owner nets that share with their own §1231 items.\n\n- The entity computes recapture on its own sales, which reaches owners as ordinary income.\n- It reports each owner's share of §1231 results separately on Schedule K-1.\n- The owner nets once and applies the lookback to their own history.\n- A net loss is ordinary. A net gain is long-term capital gain after the lookback.\n\nSo Kodiak's $30,000 gain offsets part of Avery's $45,000 equipment loss. The investment land is a capital asset and stays out. See [Section 1231 Items from Partnerships and S Corporations](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1231-items-from-partnerships-and-s-corporations).",
       "followups": [
         "Does a C corporation pass §1231 items to shareholders?",
         "Who computes recapture on the partnership's own sales?",
         "How does an S corporation report §1231 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00684.mcq-steps.v2",
+      "id": "MCQ-TCP-00684.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Gather Avery's §1231 items.** The $30,000 share of net §1231 gain on Kodiak's K-1, and the $45,000 loss on equipment used in the sole proprietorship for four years.\n2. **Check for recapture.** The equipment was sold at a loss, so nothing is recaptured; the whole $45,000 is a §1231 loss.\n3. **Exclude the capital asset.** The investment land is a capital asset, so its $10,000 gain is long-term capital gain and stays out of the netting.\n4. **Net the §1231 items.** $30,000 - $45,000 = a $15,000 net §1231 loss.\n5. **Characterize the result.** A net §1231 loss is ordinary and fully deductible, with no $3,000 limit.\n\nAnswer: $15,000.\n\nTreat a K-1's §1231 line as if the owner had sold the asset personally. It goes into the owner's own netting, not beside it.",
+      "text": "1. **Gather the §1231 items.** The $30,000 K-1 share and the $45,000 equipment loss. A loss has no recapture.\n2. **Exclude the capital asset.** The $10,000 gain on investment land is long-term capital gain, outside the netting.\n3. **Net the items.** $30,000 - $45,000 = a $15,000 loss.\n4. **Characterize it.** A net §1231 loss is ordinary, with no $3,000 limit.\n\nAnswer: **$15,000**.",
       "followups": [
         "What if the equipment loss had been only $20,000?",
         "How would a prior §1231 loss affect this year?",
         "Can the $10,000 capital gain absorb any of the loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00684.mcq-explain-choices": 2,
-    "MCQ-TCP-00684.mcq-concept": 2,
-    "MCQ-TCP-00684.mcq-steps": 2
+    "MCQ-TCP-00684.mcq-concept": 3,
+    "MCQ-TCP-00684.mcq-steps": 3
   }
 }

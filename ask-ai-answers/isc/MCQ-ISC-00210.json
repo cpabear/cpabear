@@ -3,33 +3,33 @@
   "hash": "99e0218630f3",
   "answers": [
     {
-      "id": "MCQ-ISC-00210.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00210.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the rows disprove \"CarrierID determines DriverID.\" Sample rows can disprove a dependency but never prove one: two rows with the same value in one field and different values in another show that the first does not determine the second.\n\n**CarrierID determines CarrierName.** C1 appears three times (shipments 901, 903, and 904), always as Glacier Freight, and C2 once. The rows are consistent with the dependency. They cannot prove it, but they do not disprove it.\n\n**DriverID determines DriverName.** D7 appears twice (901 and 904), both times as Lee, and D8 and D9 appear once each. Again the rows fit the dependency.\n\n**CarrierID determines DriverID.** This is the answer. C1 appears with driver D7 on shipments 901 and 904 and with driver D8 on shipment 903. One carrier, two drivers: CarrierID does not determine DriverID. A single pair of conflicting rows is enough.\n\n**Weight determines CarrierID.** Both 1,200-pound shipments (901 and 903) went by C1, and 800 and 450 pounds appear once each, so the rows happen to fit this pattern. They do not disprove it, though no business rule would make it true. It is a coincidence of four rows.\n\nThe two name dependencies are the ones the business would confirm, through the data dictionary or the data's owner. Once confirmed, they put the table out of third normal form, because CarrierName depends on CarrierID and DriverName on DriverID, both non-key fields.",
+      "text": "The answer is that the rows disprove \"CarrierID determines DriverID\". Two rows with the same first value but different second values show that the first does not determine the second.\n\n**CarrierID determines CarrierName.** C1 is always Glacier Freight, so the rows are consistent with this.\n\n**DriverID determines DriverName.** D7 is always Lee, and the other drivers appear once. The rows fit.\n\n**CarrierID determines DriverID.** This is the answer. Carrier C1 appears with driver D7 and also with driver D8. One conflicting pair is enough.\n\n**Weight determines CarrierID.** Both 1,200-pound shipments went by C1, so the rows do not disprove it. It is likely coincidence, not a business rule.",
       "followups": [
         "How would the auditor confirm CarrierID determines CarrierName?",
         "What tables would fix the Shipments table's 3NF problems?",
         "Could more rows ever prove a dependency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00210.mcq-concept.v1",
+      "id": "MCQ-ISC-00210.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to judge dependencies from sample rows, and the limit on what rows can show.\n\nThe idea: one field determines another when each value of the first goes with exactly one value of the second. The normal forms are tests of these dependencies, so an examiner has to know which ones hold. Often the evidence is a table layout and a few rows, and rows can do only half the job.\n\nThe rule:\n\n- Rows can **disprove** a dependency. If two rows share a value in one field but differ in another, the first does not determine the second.\n- Rows cannot **prove** one. A pattern in a few rows may be coincidence. Whether a dependency holds is a business rule, confirmed in the data dictionary or with the data's owner.\n\nSo the examiner uses the rows to rule dependencies out and the dictionary to rule them in, and only then decides which normal form a table breaks.\n\n| Claimed dependency | Same first value, different second? | Verdict |\n|---|---|---|\n| CarrierID determines CarrierName | No: C1 is always Glacier Freight | Not disproved |\n| DriverID determines DriverName | No: D7 is always Lee | Not disproved |\n| CarrierID determines DriverID | Yes: C1 goes with D7 and with D8 | Disproved |\n| Weight determines CarrierID | No: both 1,200-pound shipments are C1 | Not disproved, but a coincidence |\n\nOnly one pairing fails the test, so the rows disprove \"CarrierID determines DriverID.\" See [Finding Dependencies in Sample Rows](/isc/data-management/normalization-and-database-review#finding-dependencies-in-sample-rows).",
+      "text": "One field **determines** another when each value of the first always goes with exactly one value of the second. The normal forms are tests of these dependencies.\n\nSample rows can do only half the job:\n\n- Rows can **disprove** a dependency: the same first value with two different second values.\n- Rows cannot **prove** one. A pattern in a few rows may be chance, so confirm it in the data dictionary or with the data's owner.\n\nHere only one pairing has a conflict: carrier C1 goes with two drivers. See [Finding Dependencies in Sample Rows](/isc/data-management/normalization-and-database-review#finding-dependencies-in-sample-rows).",
       "followups": [
         "Which normal form do the name fields put at risk?",
         "How did Bear's Trail Tent example show a disproof?",
         "Where should an examiner confirm a dependency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00210.mcq-explain-choices": 1,
-    "MCQ-ISC-00210.mcq-concept": 1,
+    "MCQ-ISC-00210.mcq-explain-choices": 2,
+    "MCQ-ISC-00210.mcq-concept": 2,
     "MCQ-ISC-00210.mcq-remember": 1
   }
 }

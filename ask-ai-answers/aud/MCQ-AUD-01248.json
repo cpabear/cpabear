@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01248.mcq-concept.v1",
+      "id": "MCQ-AUD-01248.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an AU-C 806 report says. A lender often wants comfort that the borrower complied with covenants measured from the financial statements, and AU-C 806 lets the auditor give it as a by-product of the audit, in a separate report or in an other-matter paragraph of the auditor's report. Because compliance is incidental, the report's wording shows the limits of that comfort.\n\nThe report:\n\n- States that **nothing came to the auditor's attention** that caused it to believe the entity failed to comply with the specified terms insofar as they relate to accounting matters\n- Notes that the **audit was not directed primarily toward obtaining knowledge of compliance**\n- **Describes any noncompliance** found\n- Includes an **alert restricting its use** to management, those charged with governance, and the other parties to the agreement or the regulator\n\nIt is available only after an unmodified or qualified opinion, and only for terms that relate to accounting matters subjected to audit procedures.\n\n| Wording in the choices | Fits AU-C 806? |\n|---|---|\n| The audit was not directed primarily toward compliance | Yes |\n| An opinion that Bear complied in all material respects | No: that comes from an AT-C 315 examination |\n| Separate procedures directed at each covenant | No: compliance is incidental |\n| General use by any interested party | No: use is restricted |\n\nSo the report includes the statement that the audit was not directed primarily toward compliance. See [Reports in Connection With an Audit (AU-C 806)](/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806).",
+      "text": "AU-C 806 lets an auditor comment on covenant compliance as a by-product of the audit, in a separate report or an other-matter paragraph. The wording shows the limits of that comfort. The report:\n\n- States that **nothing came to the auditor's attention** indicating noncompliance with the accounting-related terms\n- Notes that the **audit was not directed primarily toward obtaining knowledge of compliance**\n- **Describes any noncompliance** found\n- **Restricts its use** to management, those charged with governance, and the other parties or regulator\n\nIt is available only after an unmodified or qualified opinion. An opinion on compliance, procedures aimed at each covenant, or general use would not fit. See [Reports in Connection With an Audit (AU-C 806)](/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806).",
       "followups": [
         "Which covenants can the report cover?",
         "Is the report available after a qualified opinion?",
         "What if Bear's lender wanted an opinion on compliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01248.mcq-explain-choices": 1,
-    "MCQ-AUD-01248.mcq-concept": 1,
+    "MCQ-AUD-01248.mcq-concept": 2,
     "MCQ-AUD-01248.mcq-remember": 1
   }
 }

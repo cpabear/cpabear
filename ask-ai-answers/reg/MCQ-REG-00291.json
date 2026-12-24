@@ -3,33 +3,33 @@
   "hash": "59b4fed0bae9",
   "answers": [
     {
-      "id": "MCQ-REG-00291.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00291.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a short-term capital loss. Riley's loan is a bona fide debt made outside any trade or business, so it is a nonbusiness bad debt, and the Code treats such a debt that becomes wholly worthless as a short-term capital loss.\n\n**As a long-term capital loss.** This looks at the two years the loan was outstanding, 2024 to 2026, and applies the usual holding period test. For a nonbusiness bad debt, the Code sets the character directly: it is a short-term capital loss however long the loan was held.\n\n**As an ordinary loss.** Ordinary treatment is for business bad debts, such as a business's uncollectible receivables. Riley is not in the business of lending money, and he made this loan outside any trade or business.\n\n**As a nondeductible personal loss.** This would be right if the \"loan\" were really a gift, as when no one expects to be repaid. Riley's loan was documented by a signed note, bore interest, and was expected to be repaid, so it is a bona fide debt. Riley also has basis in it: the $15,000 he actually lent.\n\n**As a short-term capital loss.** This is the answer. The note became wholly worthless in 2026, when the bakery closed and the coworker filed for bankruptcy, so Riley deducts the $15,000 for 2026 as a short-term capital loss. He nets it with his other capital gains and losses for the year, subject to the $3,000 limit on a net capital loss.",
+      "text": "The answer is a short-term capital loss. Riley made a real loan outside any business, so it is a nonbusiness bad debt. When it becomes wholly worthless, the Code treats it as a short-term capital loss.\n\n**As a long-term capital loss.** This applies the usual holding period test to the two years the loan was outstanding. A nonbusiness bad debt is short-term however long it was held.\n\n**As an ordinary loss.** Ordinary treatment is for business bad debts. Riley is not in the business of lending money.\n\n**As a nondeductible personal loss.** This would be right for a gift, where no one expects repayment. Riley's loan had a signed note, interest, and an expectation of repayment.\n\n**As a short-term capital loss.** This is the answer. The note became wholly worthless in 2026, so Riley has a $15,000 short-term capital loss that year.",
       "followups": [
         "What if the note were only partly worthless in 2026?",
         "How much can Riley deduct if he has no capital gains?",
         "Why would a loan to a relative be treated as a gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00291.mcq-concept.v1",
+      "id": "MCQ-REG-00291.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the Code sets the character of a loan that goes bad. Usually character follows the kind of asset and how long it was held, but for bad debts the Code decides directly, based on whether the loan was made in a trade or business.\n\nFirst, there must be a deductible debt at all, which takes two things:\n\n- **A bona fide debt:** a real obligation to repay and a real expectation of repayment. A \"loan\" no one expected to be repaid is a gift, which produces no deductible loss.\n- **Basis in the debt:** the lender must have put money in. Wages or fees a cash-method taxpayer was never paid, and so never included in income, cannot become a bad debt.\n\nThen the character depends on the kind of debt:\n\n| | Business bad debt | Nonbusiness bad debt |\n|---|---|---|\n| Example | A business's uncollectible receivable | A loan to a friend or relative |\n| Character | Ordinary loss | Short-term capital loss, however long it was held |\n| Partly worthless | Deductible | No deduction |\n\nRiley's loan passes both conditions: a signed note with interest, an expectation of repayment, and $15,000 of cash lent. He is not in the lending business, so it is a nonbusiness bad debt. It became wholly worthless in 2026, so he has a $15,000 short-term capital loss for 2026. If he has no other capital gains or losses, he deducts $3,000 and carries $12,000 forward. See [Nonbusiness Bad Debts](/reg/property-transactions/gains-and-losses#nonbusiness-bad-debts).",
+      "text": "Character usually depends on the asset and how long it was held. For bad debts, the Code decides it directly.\n\nThe debt must qualify:\n\n- **A bona fide debt:** a real obligation and expectation of repayment. Otherwise it is a gift.\n- **Basis:** the lender must have put money in, or included the amount in income.\n\nThen the kind of debt sets the character:\n\n| | Business bad debt | Nonbusiness bad debt |\n|---|---|---|\n| Example | A business's uncollectible receivable | A loan to a friend or relative |\n| Character | Ordinary loss | Short-term capital loss, however long it was held |\n| Partly worthless | Deductible | No deduction |\n\nRiley is not in the lending business, so this $15,000 nonbusiness debt is a short-term capital loss in 2026.\n\nSee [Nonbusiness Bad Debts](/reg/property-transactions/gains-and-losses#nonbusiness-bad-debts).",
       "followups": [
         "Can unpaid fees from a client become a bad debt?",
         "Does the carryforward of Riley's loss stay short-term?",
         "What makes a debt a business bad debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00291.mcq-explain-choices": 1,
-    "MCQ-REG-00291.mcq-concept": 1,
+    "MCQ-REG-00291.mcq-explain-choices": 2,
+    "MCQ-REG-00291.mcq-concept": 2,
     "MCQ-REG-00291.mcq-remember": 1
   }
 }

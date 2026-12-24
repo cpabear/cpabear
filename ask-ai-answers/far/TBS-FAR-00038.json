@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00038",
+  "hash": "f73686be7157",
+  "answers": [
+    {
+      "id": "TBS-FAR-00038.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "First decide whether a debt is gone, changed, or neither. Then measure any gain or loss.\n\n- **Extinguishment.** The debtor pays the creditor or is legally released. Setting securities aside in a trust is not enough.\n- **Troubled debt restructuring.** The debtor is in financial difficulty and the creditor grants a concession.\n- **Other amendments.** Compare cash flows, including lender fees, discounted at the original rate. A difference of 10% or more is an extinguishment. Less than 10% is a modification.\n\nAshcombe is healthy and Thistledown is in default, so their changes follow different paths. See [Changing the Terms of Debt](/far/liabilities/long-term-liabilities-and-bonds#changing-the-terms-of-debt).",
+      "followups": [
+        "What makes a restructuring troubled?",
+        "How are lender fees treated in a modification?",
+        "What is in-substance defeasance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00038.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Bond repurchase (B2 in both tables).** Buying bonds back extinguishes them. The issue carries $1,000,000 + $25,000 - $10,000 = $1,015,000, and 40% is $406,000. Paying $388,000 gives an $18,000 gain.\n2. **Calder loan (B3 in both tables).** Ashcombe is not in difficulty. New cash flows with the fee are worth $1,960,145 at the old 8% rate, only 2.0% below $2,000,000, so this is a modification. The $40,000 fee reduces the carrying amount to $1,960,000.\n3. **Ellery loan (B4 in both tables).** At 9%, the new flows are worth $1,335,617, 11.0% below $1,500,000, so it is an extinguishment. The new note, at the market rate, is worth $1,500,000. The $30,000 fee makes a $30,000 loss, entered as -30,000.\n4. **Trust (B5 in the first table).** Ashcombe is still the primary obligor, so the debt stays unchanged.\n5. **Thistledown (B6 in the first table).** Default and concessions make this a troubled debt restructuring.\n6. **Gain (B5 in the second table).** Principal plus interest is $1,296,000, less the equipment's $250,000 fair value, or $1,046,000. New payments total $800,000 + 3 × $24,000 = $872,000, so the gain is $174,000.\n7. **New carrying amount (B6 in the second table).** Carry the note at the $872,000 of future payments, and record no further interest expense.",
+      "followups": [
+        "Why is the equipment loss recorded separately?",
+        "Why isn't Thistledown's note discounted at 10%?",
+        "Why does the fee count in the 10% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00038.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Ashcombe Debt Activity.** Read the facts about Ashcombe's profitability and borrowing, which matter for every Ashcombe loan. For the bond repurchase, use the face, premium, issue costs, and price. For the Series B debentures, note whether the holders released Ashcombe.\n\n**Loan Amendment Summary.** This drives the Calder and Ellery rows. Use the principal, old and new rates, remaining years, and fee. The market rate matters only if an old note is removed and a new one recorded.\n\n**Thistledown Restructuring Agreement.** Use the default facts to classify it. For the gain and new carrying amount, use principal, accrued interest, the equipment's carrying amount and fair value, and the new terms. Decide which of these figures belong.\n\n**Present Value Factors.** Use these for the 10% test on the amended loans. Pick each loan's original rate and the years left.",
+      "followups": [
+        "How is the 10% cash flow test applied?",
+        "How does a debtor measure a restructuring gain?",
+        "When is a liability considered extinguished?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00038.tbs-concept": 1,
+    "TBS-FAR-00038.tbs-steps": 1,
+    "TBS-FAR-00038.tbs-exhibits": 1
+  }
+}

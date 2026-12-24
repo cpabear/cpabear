@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.depreciation-method-change.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.depreciation-method-change.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, a private company, has a press that cost $800,000, with accumulated depreciation of $300,000 under an accelerated method. At the start of Year 4 it changes to straight-line, with five years left and no salvage value.\n\n**Accounting:** Years 1 to 3 stay as they were. The remaining $500,000 ÷ 5 years = $100,000 a year from Year 4 on.\n\n**Consistency:** if the effect is material, the auditor's Year 4 report includes an emphasis-of-matter paragraph, as it would for any change in principle. It refers to the note and says that the opinion is not modified.\n\nA change in the press's life alone would have had the same accounting and no paragraph.",
+          "text": "Panda Industries, a private company, switches a press from accelerated to straight-line depreciation at the start of Year 4. Its remaining book value is $500,000, with five years left and no salvage.\n\nPanda depreciates $500,000 ÷ 5 = $100,000 a year going forward and does not restate Years 1 to 3. If the effect is material, the auditor adds an emphasis-of-matter paragraph about the change, without modifying the opinion.",
           "followups": [
             "When does the paragraph drop out of later reports?",
             "What would an issuer's auditor write?",
@@ -138,7 +138,7 @@
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.depreciation-method-change.card-plain": 1,
-        "aud-comparative-statements-and-consistency.depreciation-method-change.card-example": 1,
+        "aud-comparative-statements-and-consistency.depreciation-method-change.card-example": 2,
         "aud-comparative-statements-and-consistency.depreciation-method-change.card-matters": 1
       }
     },
@@ -335,9 +335,9 @@
       "hash": "c995516501d6",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-plain.v1",
+          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-plain.v2",
           "preset": "card-plain",
-          "text": "Changing methods is allowed. The auditor objects only when the change is done badly, and there are four ways to do that.\n\nYou moved to something that is not permitted. You moved to something fine but made the switch the wrong way, such as adjusting only this year when the past should have been redone. You had a choice and cannot say why the new way is better. Or you did it and did not properly tell the reader.\n\nIn each case the statements themselves fall short of GAAP. If the effect is material, a pointer to a note is not enough, and the opinion has to say so.",
+          "text": "Changing methods is allowed. The auditor objects only when it is done badly: the new method is not acceptable, the switch is accounted for wrongly, a voluntary change cannot be shown to be better, or it is not properly disclosed.\n\nIf the effect is material, the opinion is modified, because a paragraph about the change is not enough.",
           "followups": [
             "What makes a change preferable?",
             "Would the opinion be qualified or adverse?",
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. changes its inventory method this year, with a material effect. Two versions of the story:\n\n**Version 1.** It moves from FIFO to weighted average, explains that this better matches how its bulk goods are stored and sold, adjusts prior years, and discloses everything in Note 5. The auditor agrees. **Unmodified opinion**, with a paragraph about the change.\n\n**Version 2.** All of that is the same, except that when asked why, the CFO says, \"It gets us over last year's profit.\" No other reason is offered. Management has not justified the change as preferable, so the auditor **modifies the opinion**, likely to qualified if the effect is confined to inventory and related accounts.",
+          "text": "Grizzly Inc. changes from FIFO to weighted average, with a material effect. It adjusts prior years and discloses the change.\n\nIf management shows that the new method better matches how goods are sold, the opinion stays unmodified, with a paragraph about the change. If the only reason is \"it beats last year's profit,\" the change is not justified as preferable, so the auditor modifies the opinion.",
           "followups": [
             "Where would the report describe Version 2's problem?",
             "What if the note about the change were missing?",
@@ -372,8 +372,8 @@
         }
       ],
       "versions": {
-        "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-plain": 1,
-        "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-example": 1,
+        "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-plain": 2,
+        "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-example": 2,
         "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-matters": 1
       }
     },
@@ -441,9 +441,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private company, changed auditors after Year 1. It wants both reports in the package for its bank, so **management** asks the old firm to reissue its Year 1 report.\n\nThe old firm reads the Year 2 statements and compares the Year 1 column with the statements it audited. Receivables were $4,200,000 then and are $3,900,000 now. It asks why, and learns that $300,000 of loans to employees was moved to another line, a reclassification that Bear explains in a note.\n\nIt then obtains letters from Bear's management and from the new auditor, whose letter says that its audit revealed nothing that might materially affect Year 1. The old firm reissues its report.",
+          "text": "Bear Co., a private company, changed auditors after Year 1 and asks its old firm to reissue the Year 1 report.\n\nThe old firm compares the Year 1 figures now shown with those it audited. Receivables dropped from $4,200,000 to $3,900,000 because $300,000 of employee loans was reclassified, as a note explains. After getting representation letters from management and the new auditor, it reissues.",
           "followups": [
             "What if the new auditor's letter had mentioned an error?",
             "What happens if the old firm won't reissue?",
@@ -467,7 +467,7 @@
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-plain": 1,
-        "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-example": 1,
+        "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-example": 2,
         "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-matters": 1
       }
     },
@@ -523,9 +523,9 @@
       "hash": "f35f1a848f59",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-plain.v1",
+          "id": "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-plain.v2",
           "preset": "card-plain",
-          "text": "You move into a house and find that the last inspector missed a cracked beam. The right people have to be in the same room: you, the owner, and that inspector.\n\nThe new auditor does not declare last year wrong by itself, because another firm signed that report and may know something it doesn't. It does not go behind the client's back either. It asks management to make the call and bring everyone together.\n\nIf management won't, that is worrying in itself. Why wouldn't they want it sorted out? Then the new auditor has to ask what this means for its own audit, and whether to stay.",
+          "text": "The new auditor doubts a year that another firm audited. It does not declare that year wrong on its own, since the old firm may know something it does not.\n\nInstead, it asks management to tell the old firm and bring all three together. If management refuses, that is a warning sign, and the new auditor considers the effect and whether to stay.",
           "followups": [
             "What does the successor give the predecessor?",
             "Can the successor audit the correction?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-plain": 1,
+        "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-plain": 2,
         "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-example": 1,
         "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-matters": 1
       }

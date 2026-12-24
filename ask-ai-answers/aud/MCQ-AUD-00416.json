@@ -3,33 +3,33 @@
   "hash": "d47c9cff219d",
   "answers": [
     {
-      "id": "MCQ-AUD-00416.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00416.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is verifying addresses independently of the customer master file. Kodiak's clerks can change billing addresses without review, so the master file is not a reliable source for where to send confirmations.\n\n**Verifying addresses independently of the customer master file.** This is the answer. A clerk could give a cooperating customer a stream of small credits and change its billing address so its statements never show them. The same kind of change could redirect a confirmation to a cooperating party. So the auditor checks addresses against independent sources, such as the customer's website or other public records.\n\n**Sending the confirmations to the addresses in Kodiak's customer master file.** The master file is exactly what the clerks can change without review, so its addresses cannot be trusted for this purpose.\n\n**Using negative confirmations, which customers return only when they disagree.** Negative confirmations give less persuasive evidence and suit only low-risk balances. A clerk-altered address would also mean the real customer never sees the request, so silence would prove nothing.\n\n**Having Kodiak's clerks mail the confirmations and collect the customers' replies.** The auditor must keep control of confirmation requests and replies. Letting the clerks handle them would give the people who could conceal a misstatement the chance to intercept them.\n\nAlongside the confirmations, the auditor would analyze credit memos by clerk, customer, and amount.",
+      "text": "The answer is verifying addresses independently of the customer master file. Clerks can change billing addresses without review, so the file cannot be trusted.\n\n**Verifying addresses independently of the customer master file.** This is the answer. A changed address could send a confirmation to a cooperating party. The auditor checks addresses against independent sources, such as public records.\n\n**Sending the confirmations to the addresses in Kodiak's customer master file.** These are the very addresses that clerks can change without anyone noticing.\n\n**Using negative confirmations, which customers return only when they disagree.** These give weak evidence and suit only low-risk balances. Silence proves nothing if the customer never received the request.\n\n**Having Kodiak's clerks mail the confirmations and collect the customers' replies.** The auditor must control requests and replies. The clerks could intercept them.",
       "followups": [
         "What independent sources can verify a customer's address?",
         "How would the auditor analyze the credit memos?",
         "Why must the auditor control requests and replies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00416.mcq-concept.v1",
+      "id": "MCQ-AUD-00416.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a control weakness changes the way the auditor performs a substantive procedure.\n\nWeak controls do more than raise control risk. They can also make the entity's own records unreliable as inputs to the audit. At Kodiak, clerks can change customers' billing addresses and issue credit memos of up to $2,000 without approval, and no one reviews the change log. That combination opens a concealment scheme: a clerk gives a cooperating customer a stream of small credits and changes its billing address so its statements never show them.\n\nThe same weakness reaches the auditor's confirmations. A confirmation is persuasive because it comes from a third party the auditor reached directly. If the address came from a file the clerks can change without review, the request could go to a cooperating party instead of the real customer, and the reply would confirm the very balance that was manipulated.\n\nSo the auditor:\n\n- Verifies confirmation addresses independently of the customer master file, for example from the customer's website or other public records.\n- Keeps control of the requests and the replies.\n- Analyzes credit memos by clerk, customer, and amount.\n\nThe Bear Co. case responds the same way to its control C3: a design gap in customer records makes the master file, which feeds statements, the credit check, and the auditor's confirmations, unreliable as a record of what was authorized. See [Solution](/aud/internal-control/controls-in-business-processes#solution).",
+      "text": "Weak controls can make the entity's own records unreliable for audit procedures.\n\nAt Kodiak, clerks can change billing addresses and grant credits up to $2,000 with no review. A clerk could credit a cooperating customer and change its address, so statements never show the credits. A confirmation sent to a changed address could likewise go to a cooperating party.\n\nSo the auditor verifies addresses independently, keeps control of requests and replies, and analyzes credit memos by clerk, customer, and amount.\n\nSee [Solution](/aud/internal-control/controls-in-business-processes#solution).",
       "followups": [
         "Why did Bear Co.'s C3 count as a design deficiency?",
         "What patterns in credit memo data suggest fraud?",
         "How does C3 also weaken the credit check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00416.mcq-explain-choices": 1,
-    "MCQ-AUD-00416.mcq-concept": 1,
+    "MCQ-AUD-00416.mcq-explain-choices": 2,
+    "MCQ-AUD-00416.mcq-concept": 2,
     "MCQ-AUD-00416.mcq-remember": 1
   }
 }

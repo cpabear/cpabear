@@ -3,33 +3,33 @@
   "hash": "015a2da03070",
   "answers": [
     {
-      "id": "MCQ-ISC-00120.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00120.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that a large query slows the clerks' order entry. The operational database is built for many small transactions at once, and a query that reads 40 million rows competes with the 200 clerks for the same database.\n\n**The operational database cannot hold more than a year of data.** The stem says this database holds all five years of detail, so retention is not the problem. Some operational systems keep only recent detail, which is another reason analysis moves to a warehouse, but it does not apply here.\n\n**Operational databases cannot be queried with SQL at all.** Operational relational databases are queried with SQL every day. The issue is the size of this query and when it would run, not the language.\n\n**The warehouse's data is more current than the operational data.** This reverses the two. A warehouse is loaded in batches, often nightly, so it usually lags the operational database, which changes constantly as transactions occur.\n\n**A large query slows the clerks' order entry.** This is the answer. Operational databases support online transaction processing (OLTP): many users making small, quick inserts and updates. Warehouses support online analytical processing (OLAP): large read-only queries over historical data. Running a 40-million-row analysis during business hours puts OLAP work on an OLTP system, and the clerks entering orders feel it. Loading the data into a warehouse in batches lets the analysts run the query there without touching the ERP database.",
+      "text": "The answer is that a large query slows the clerks' order entry. The operational database is built for many small transactions, and a 40-million-row query competes with 200 clerks for it.\n\n**The operational database cannot hold more than a year of data.** This database holds all five years, so retention is not the problem.\n\n**Operational databases cannot be queried with SQL at all.** They are queried with SQL every day. The problem is the query's size and timing.\n\n**The warehouse's data is more current than the operational data.** It is the reverse. A warehouse is loaded in batches, often nightly, so it usually lags.\n\n**A large query slows the clerks' order entry.** This is the answer. Operational databases handle online transaction processing (OLTP): many small inserts and updates. Warehouses handle online analytical processing (OLAP): large queries over history. Run it in the warehouse instead.",
       "followups": [
         "Why are operational databases normalized but warehouses often not?",
         "How current is a warehouse that loads each night?",
         "What other reasons move analysis off the operational database?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00120.mcq-concept.v1",
+      "id": "MCQ-ISC-00120.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why analysis is moved off the operational database and into a data warehouse.\n\nThe two kinds of database are built for different work. An **operational database**, behind the ERP or CRM system, is built for **online transaction processing (OLTP)**: many users entering and updating small transactions at the same time, such as one sales order, quickly and reliably. A **data warehouse** is built for **online analytical processing (OLAP)**: fewer users running large queries that read and summarize millions of rows, often across years.\n\n| | Operational database (OLTP) | Data warehouse (OLAP) |\n|---|---|---|\n| Typical work | Many small inserts and updates | Large read-only queries |\n| Design | Normalized | Often denormalized, as in a star schema |\n| Data | Mostly current, from one system | Historical, integrated from many systems |\n| Changes | Constantly, as transactions occur | Loaded in batches |\n\nThe chapter gives three reasons to move analysis off the operational database: a large query competes with the people entering transactions and slows their work, the operational system may keep only recent detail, and its data is not combined with the company's other systems.\n\nGrizzly's facts point to the first. The database does hold all five years, so retention is not the issue, but a 40-million-row query run while 200 clerks are entering orders would compete with them for the same database. That is the main reason to run it against a warehouse, loaded from the ERP in batches. See [Operational Databases and Data Warehouses](/isc/data-management/#operational-databases-and-data-warehouses).",
+      "text": "The two kinds of database are built for different work. Analysis moves to a warehouse because large queries slow the people entering transactions.\n\n| | Operational database (OLTP) | Data warehouse (OLAP) |\n|---|---|---|\n| Typical work | Many small inserts and updates | Large read-only queries |\n| Design | Normalized | Often denormalized, as in a star schema |\n| Data | Mostly current, from one system | Historical, integrated from many systems |\n| Changes | Constantly, as transactions occur | Loaded in batches |\n\nTwo other reasons to move: the operational system may keep only recent detail, and its data is not combined with other systems. Grizzly's reason is the first. See [Operational Databases and Data Warehouses](/isc/data-management/#operational-databases-and-data-warehouses).",
       "followups": [
         "What does the chapter's Kodiak Corp. example show?",
         "Why does a warehouse lag the operational data?",
         "What kind of work suits OLAP best?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00120.mcq-explain-choices": 1,
-    "MCQ-ISC-00120.mcq-concept": 1,
+    "MCQ-ISC-00120.mcq-explain-choices": 2,
+    "MCQ-ISC-00120.mcq-concept": 2,
     "MCQ-ISC-00120.mcq-remember": 1
   }
 }

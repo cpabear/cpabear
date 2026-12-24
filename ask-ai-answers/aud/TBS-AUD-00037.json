@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00037",
+  "hash": "19986dcf0462",
+  "answers": [
+    {
+      "id": "TBS-AUD-00037.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The auditor can test an estimate by building an independent range and comparing management's figure with it.\n\n- **The range.** It uses supportable assumptions, and accounts with specific evidence of loss are provided for individually.\n- **Misstatement.** If management's amount falls outside the range, the difference to the nearest end is a judgmental misstatement.\n- **Bias.** An assumption changed in management's favor without better circumstances is an indicator of possible bias.\n- **Later events.** Events before the report date can show what existed at year-end.\n\nPenhallow's allowance is tested against this kind of range. See [When Management's Amount Falls Outside the Range](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-managements-amount-falls-outside-the-range).",
+      "followups": [
+        "What are the three ways to respond to estimate risk?",
+        "What indicates possible management bias?",
+        "Why can later events inform a year-end estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00037.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Low end (B2).** Galloway's $120,000 comes out of the over-90 bucket and is provided in full. Apply three-year average rates to the rest: $19,200 + $27,500 + $33,600 + $36,000 + $52,000 = $168,300. Adding $120,000 gives $288,300.\n2. **High end (B3).** Apply the highest annual rates to the same adjusted aging: $25,600 + $33,000 + $42,000 + $45,000 + $65,000 = $210,600. Adding $120,000 gives $330,600.\n3. **Misstatement (B4).** Management's $162,000 is below the range, so measure to the low end: $288,300 - $162,000 = $126,300.\n4. **Galloway (B2 of the second table).** Its default came before year-end, so the February filing is evidence about an existing condition. Provide for all $120,000.\n5. **Rate change (B3).** Treat it as an indicator of possible management bias, since losses and old balances suggest conditions worsened.\n6. **Type (B4).** It is judgmental, because it comes from an estimate outside the team's range.\n7. **Entry.** Record the shortfall as expense and raise the allowance, not receivables.\n\n```journal\nDr. Credit loss expense[x] 126,300\nCr. Allowance for credit losses[ca] 126,300\n```",
+      "followups": [
+        "Why measure to the low end, not the midpoint?",
+        "Why not credit accounts receivable?",
+        "How does a bias indicator affect the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00037.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Management's Allowance Calculation.** Use the balances in each aging category and management's total, which you compare with the team's range. The note describes a change in rates that you must evaluate.\n\n**Loss History and Audit Plan.** Take the average and highest rates from the table, not the single-year ones. The audit plan sets how to build the two ends of the range. The bullets on older receivables, the local market, and the Year 3 review bear on the rate change.\n\n**Credit File Note.** Use Galloway's amount, age, default date, and filing date to decide how this account enters the range and whether the February filing matters at December 31.",
+      "followups": [
+        "How are aging loss rates applied to receivables?",
+        "What is a retrospective review?",
+        "When does an account need individual provision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00037.tbs-concept": 1,
+    "TBS-AUD-00037.tbs-steps": 1,
+    "TBS-AUD-00037.tbs-exhibits": 1
+  }
+}

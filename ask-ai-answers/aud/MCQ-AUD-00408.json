@@ -3,33 +3,33 @@
   "hash": "0324ab2a237a",
   "answers": [
     {
-      "id": "MCQ-AUD-00408.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00408.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unqualified opinion, because the opinion is as of December 31. The opinion on internal control over financial reporting speaks as of the end of the year, not for the year. A material weakness that is fixed and tested before year-end does not exist at the date the opinion covers.\n\n**An adverse opinion, because the weakness existed for seven months of the year.** A material weakness that exists at year-end leads to an adverse opinion. This one was corrected on August 1, and the replacement control was tested and operated effectively through December 31, so the weakness did not exist at year-end.\n\n**A qualified opinion, limited to the months in which the weakness existed.** AS 2201 does not provide for a qualified opinion because of a material weakness, and the opinion does not cover months anyway: it speaks as of one date.\n\n**An unqualified opinion, because the opinion is as of December 31.** This is the answer. Management put a properly designed replacement in place, and the auditor's tests show it operated effectively long enough to support a conclusion. That supports an unqualified opinion on internal control as of year-end.\n\n**A disclaimer of opinion, because the controls in effect early in the year cannot be tested.** The auditor does not need to test controls that were replaced before year-end to give an opinion as of December 31, so there is no scope limitation.\n\nThe financial statement audit is a separate matter. Control risk for revenue stays at the maximum for January through July, and the auditor designs substantive procedures that cover those months.",
+      "text": "The answer is an unqualified opinion, because the opinion is as of December 31. A weakness fixed and tested before year-end does not exist on that date.\n\n**An adverse opinion, because the weakness existed for seven months of the year.** An adverse opinion applies to a material weakness that exists at year-end. This one did not.\n\n**A qualified opinion, limited to the months in which the weakness existed.** AS 2201 does not provide for a qualified opinion because of a material weakness, and the opinion does not cover months.\n\n**An unqualified opinion, because the opinion is as of December 31.** This is the answer. The replacement control operated effectively long enough to be tested.\n\n**A disclaimer of opinion, because the controls in effect early in the year cannot be tested.** Replaced controls need not be tested for a year-end opinion, so there is no scope limitation.",
       "followups": [
         "What if the fix had come in late December?",
         "How does the weakness affect the financial statement audit?",
         "Does the weakness change the financial statement opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00408.mcq-concept.v2",
+      "id": "MCQ-AUD-00408.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the date an opinion on internal control speaks to, and what that means for a weakness fixed during the year.\n\nIn an integrated audit, the auditor gives two opinions: one on the financial statements for the year, and one on internal control over financial reporting as of year-end. The first covers a period; the second covers a single date. A material weakness that exists at year-end leads to an adverse opinion on internal control. But a control that management fixes before year-end can support an unqualified opinion if the replacement operates long enough to be tested.\n\n| | Opinion on internal control | Financial statement audit |\n|---|---|---|\n| What it covers | Controls as of December 31 | Revenue for January through December |\n| Effect of the January-to-July weakness | None, if the replacement is in place and tested by year-end | Control risk at the maximum for those months; substantive procedures cover them |\n\nAt Polar, the replacement control went in on August 1, and the auditor's tests show it operated effectively through December 31, long enough to support a conclusion. On December 31 the material weakness no longer exists, so the opinion on internal control is unqualified. AS 2201 does not provide for a qualified opinion because of a material weakness, and nothing keeps the auditor from testing the controls in place at year-end, so neither a qualification nor a disclaimer fits. See [When the Answer Is No](/aud/internal-control/controls-in-business-processes#when-the-answer-is-no).",
+      "text": "An integrated audit gives two opinions. The financial statement opinion covers the year's statements. The internal control opinion speaks **as of year-end**, a single date.\n\nA material weakness existing at that date means an adverse opinion. If management fixes it early enough for the new control to be tested and shown effective, the opinion can be unqualified.\n\nPolar's replacement ran from August 1 through December 31. The earlier weakness still affects the financial statement audit: control risk for revenue stays at the maximum for January through July, and substantive procedures cover those months.\n\nSee [When the Answer Is No](/aud/internal-control/controls-in-business-processes#when-the-answer-is-no).",
       "followups": [
         "What if the weakness still existed on December 31?",
         "Why can't the auditor rely on revenue controls for January to July?",
         "What substantive work covers January through July?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00408.mcq-explain-choices": 2,
-    "MCQ-AUD-00408.mcq-concept": 2,
+    "MCQ-AUD-00408.mcq-explain-choices": 3,
+    "MCQ-AUD-00408.mcq-concept": 3,
     "MCQ-AUD-00408.mcq-remember": 1
   }
 }

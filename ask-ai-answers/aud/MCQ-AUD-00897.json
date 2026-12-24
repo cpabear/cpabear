@@ -3,33 +3,33 @@
   "hash": "6914a9a50a1c",
   "answers": [
     {
-      "id": "MCQ-AUD-00897.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00897.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline to accept the engagement as an audit. Under AU-C 210, if management or those charged with governance impose a limitation in the terms of a proposed audit that the auditor believes will result in a disclaimer of opinion on the financial statements as a whole, the auditor should not accept the engagement as an audit, unless law or regulation requires it. No law or regulation requires Panda's audit.\n\n**Decline to accept the engagement as an audit.** This is the answer. The limitation is imposed before acceptance, the auditor expects a disclaimer, and the exception does not apply. Accepting would mean starting an audit the auditor already knows cannot end in an opinion.\n\n**Accept, and plan to disclaim an opinion when the audit is completed.** A disclaimer is how the auditor responds to a limitation that arises during an audit. When the limitation is known at the outset and will result in a disclaimer, AU-C 210 directs the auditor not to accept the audit in the first place.\n\n**Accept, and plan to express a qualified opinion on the statements.** A qualified opinion fits a limitation whose possible effects are not pervasive. Panda's limits reach its outside lawyers and a subsidiary holding 70% of consolidated assets, which is why the auditor expects a disclaimer.\n\n**Accept, and plan to replace the restricted work with other procedures.** The auditor has already concluded that the limitations would result in a disclaimer, a conclusion that takes into account what other procedures could achieve. Planning them does not change the rule against accepting.\n\nHad the auditor expected only a qualified opinion, this rule would not bar acceptance.",
+      "text": "The answer is to decline to accept the engagement as an audit. Under AU-C 210, a limitation imposed beforehand that will result in a disclaimer bars acceptance, unless law or regulation requires the audit.\n\n**Decline to accept the engagement as an audit.** This is the answer. No law requires Panda's audit.\n\n**Accept, and plan to disclaim an opinion when the audit is completed.** This limitation is known at the outset, so the auditor should not accept the audit at all.\n\n**Accept, and plan to express a qualified opinion on the statements.** The limits, including a 70% subsidiary, are expected to force a disclaimer.\n\n**Accept, and plan to replace the restricted work with other procedures.** The disclaimer conclusion already considered what other procedures could achieve.",
       "followups": [
         "What if a law required Panda to have an audit?",
         "What if the limits would cause only a qualified opinion?",
         "What if Panda imposed these limits after the audit began?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00897.mcq-concept.v1",
+      "id": "MCQ-AUD-00897.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between a scope limitation known before the audit and one that arises during it. The idea: an auditor should not start an audit that it already knows cannot end in an opinion.\n\nThe rule under AU-C 210: if management or those charged with governance impose a limitation in the terms of a proposed audit engagement, and the auditor believes it will result in a disclaimer of opinion on the financial statements as a whole, the auditor should not accept the engagement as an audit, unless law or regulation requires it.\n\n| When the limitation appears | What the auditor does |\n|---|---|\n| In the proposed terms, and it would force a disclaimer | Does not accept the engagement as an audit, unless law or regulation requires it |\n| In the proposed terms, but it would lead only to a qualified opinion | This rule does not bar acceptance |\n| After acceptance | Asks management to remove it, tells those charged with governance, tries alternative procedures, then qualifies, disclaims, or, where practicable, withdraws |\n\nPanda's CEO sets the limits before the engagement. They cut off the outside lawyers and a foreign subsidiary holding 70% of consolidated assets, and the auditor concludes they would result in a disclaimer. No law or regulation requires Panda to have an audit, so the exception does not apply, and the auditor declines to accept the engagement as an audit. See [Limitations Known Before Acceptance](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#limitations-known-before-acceptance).",
+      "text": "An auditor should not start an audit that cannot end in an opinion. Under AU-C 210, if management or those charged with governance limit a proposed engagement and the auditor expects a disclaimer, the auditor should not accept it, unless law or regulation requires the audit.\n\nA limitation expected to cause only a qualified opinion does not bar acceptance. One arising after acceptance leads to requesting removal, telling governance, trying alternatives, and then modifying or, where practicable, withdrawing.\n\nSo Panda's auditor declines. See [Limitations Known Before Acceptance](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#limitations-known-before-acceptance).",
       "followups": [
         "Why does a subsidiary with 70% of assets make effects pervasive?",
         "Can the auditor withdraw from an audit already underway?",
         "Who must the auditor tell about a mid-audit limitation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00897.mcq-explain-choices": 1,
-    "MCQ-AUD-00897.mcq-concept": 1,
+    "MCQ-AUD-00897.mcq-explain-choices": 2,
+    "MCQ-AUD-00897.mcq-concept": 2,
     "MCQ-AUD-00897.mcq-remember": 1
   }
 }

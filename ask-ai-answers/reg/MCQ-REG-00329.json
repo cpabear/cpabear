@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00329.mcq-concept.v1",
+      "id": "MCQ-REG-00329.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the passenger automobile caps work for a car used partly for personal purposes.\n\nIn plain English, a passenger automobile's depreciation is limited twice. First, only the business portion of its cost can be depreciated. Second, each year's depreciation cannot exceed a dollar cap, often called the luxury auto limit. The cap is set for a car used 100% for business, so it is cut by the same business-use percentage.\n\nThe rule: the deduction is the **smaller** of the depreciation figured on the business portion of the cost and the cap times the business-use percentage. The first-year cap is higher when bonus depreciation is claimed.\n\n| Measure | Computation | Amount |\n|---|---|---:|\n| Depreciation on the business portion (100% bonus) | $60,000 × 70% | $42,000 |\n| Cap with bonus, reduced for personal use | $20,300 × 70% | 14,210 |\n| Deduction: the smaller | | $14,210 |\n\nDana's business use is more than 50%, so bonus depreciation is available, and she did not elect out, so the $20,300 cap is the one to use. The caps are indexed each year, so the exam gives them; here, $20,300 with bonus and $12,300 without. See [Partial Business Use and Recapture](/reg/property-transactions/cost-recovery-depreciation-and-amortization#partial-business-use-and-recapture).",
+      "text": "A passenger automobile's depreciation is limited twice. Only the business portion of the cost is depreciable. Then each year's deduction cannot exceed a dollar cap, which is cut by the business-use percentage.\n\nSo the deduction is the **smaller** of:\n\n- depreciation on the business portion, and\n- the cap times the business-use percentage.\n\nDana's 70% use allows bonus, and she did not elect out, so the higher $20,300 cap applies. That gives $20,300 × 70% = $14,210, well below $42,000 of depreciation on the business portion. The rest is recovered later, subject to later caps.\n\nSee [Partial Business Use and Recapture](/reg/property-transactions/cost-recovery-depreciation-and-amortization#partial-business-use-and-recapture).",
       "followups": [
         "When does the lower $12,300 cap apply?",
         "How is the rest of the $42,000 recovered?",
         "What happens if business use falls below 50% later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00329.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00329.mcq-explain-choices": 1,
-    "MCQ-REG-00329.mcq-concept": 1,
+    "MCQ-REG-00329.mcq-concept": 2,
     "MCQ-REG-00329.mcq-steps": 1
   }
 }

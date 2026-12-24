@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00394.mcq-concept.v1",
+      "id": "MCQ-REG-00394.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes a dividend \"qualified,\" and therefore taxed at the long-term capital gain rates of 0%, 15%, or 20% instead of ordinary rates.\n\nA dividend must pass two tests:\n\n1. **Source.** It comes from a U.S. corporation or a qualifying foreign corporation, which includes one whose stock trades on an established U.S. securities market.\n2. **Holding period.** The shareholder held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. A shareholder who buys just before a dividend and sells just after does not get the lower rate.\n\nAnd the payment must be a dividend at all. The amounts that a credit union, a cooperative bank, or a savings and loan association credits on a deposit or share account are called dividends, but they are interest.\n\n| Rosa's payment | Source | Holding period | Qualified |\n|---|---|---|---:|\n| Polar, owned 3 years | U.S. corporation | Met | $1,200 |\n| Grizzly, held about 30 days | U.S. corporation | Not met | 0 |\n| Credit union \"dividends\" | Interest, not a dividend | Not relevant | 0 |\n| Foreign corporation on the NYSE, owned 2 years | Qualifying foreign corporation | Met | 300 |\n\nQualified dividends total $1,200 + $300 = $1,500. See [Dividends](/reg/taxation-of-individuals/gross-income#dividends).",
+      "text": "A qualified dividend is taxed at the long-term capital gain rates of 0%, 15%, or 20%. It must pass two tests:\n\n1. **Source.** A U.S. corporation or qualifying foreign corporation, including one whose stock trades on an established U.S. market.\n2. **Holding period.** More than 60 days during the 121-day period that begins 60 days before the ex-dividend date.\n\nIt must also be a dividend. Credit union, cooperative bank, and savings and loan \"dividends\" on share or deposit accounts are interest.\n\nSo Rosa's qualified dividends are Polar's $1,200 and the foreign stock's $300, for $1,500. Grizzly fails the holding period.\n\nSee [Dividends](/reg/taxation-of-individuals/gross-income#dividends).",
       "followups": [
         "What rates apply to qualified dividends?",
         "How long must Rosa hold Grizzly stock to qualify?",
         "Do dividends keep their character through a partnership?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00394.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00394.mcq-explain-choices": 1,
-    "MCQ-REG-00394.mcq-concept": 1,
+    "MCQ-REG-00394.mcq-concept": 2,
     "MCQ-REG-00394.mcq-steps": 1
   }
 }

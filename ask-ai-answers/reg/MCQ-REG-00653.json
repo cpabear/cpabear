@@ -3,33 +3,33 @@
   "hash": "35363b279893",
   "answers": [
     {
-      "id": "MCQ-REG-00653.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00653.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is subtract $160,000. In 2026 Kodiak makes two adjustments for the options: it adds back the $40,000 of 2026 book expense, which is never deductible as such, and subtracts the $200,000 spread, which the return deducts and the books never record. $40,000 - $200,000 = a net subtraction of $160,000.\n\n**Add $40,000.** This treats 2026 like 2024 and 2025, adding back the book expense and nothing more. But 2026 is the year of exercise, and a nonqualified option gives the corporation a deduction that year equal to the spread the officers report as wages: $200,000.\n\n**Subtract $80,000.** This treats the deduction as the total book expense: $40,000 added back less the $120,000 ($40,000 × 3) expensed over three years. The deduction is the $200,000 spread, which depends on the stock price at exercise, not the grant-date value the books expensed.\n\n**Subtract $160,000.** This is the answer: $40,000 added back and $200,000 subtracted.\n\n**Subtract $200,000.** This takes the deduction but forgets the 2026 book expense. The $40,000 expensed in 2026 is no more deductible than the earlier years' expense was, so it is still added back.\n\nOver the three years, Kodiak added back $120,000 and deducted $200,000. The $80,000 added back in 2024 and 2025 reverses in 2026, and the $200,000 - $120,000 = $80,000 by which the deduction exceeds the total book expense never reverses.",
+      "text": "The answer is subtract $160,000. Kodiak adds back the $40,000 of 2026 book expense and subtracts the $200,000 spread it deducts on the return: $40,000 - $200,000 = -$160,000.\n\n**Add $40,000.** This treats 2026 like the earlier years. But in the year of exercise, the corporation also deducts the $200,000 spread the officers report as wages.\n\n**Subtract $80,000.** This treats the deduction as the total book expense of $40,000 × 3 = $120,000. The deduction is the $200,000 spread, which depends on the stock price at exercise.\n\n**Subtract $160,000.** This is the answer: $40,000 added back and $200,000 subtracted.\n\n**Subtract $200,000.** This takes the deduction but forgets to add back the $40,000 of 2026 book expense.",
       "followups": [
         "What if the spread at exercise had been only $90,000?",
         "Why does part of the difference never reverse?",
         "Does the excess deduction create any deferred tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00653.mcq-concept.v1",
+      "id": "MCQ-REG-00653.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the life cycle of a nonqualified stock option on Schedule M-1. The books and the return recognize the cost of the option at different times and in different amounts.\n\nThe books expense the option's grant-date fair value over the vesting period, $40,000 a year here. The return ignores that expense and instead deducts, in the year the employees exercise, the spread they report as wages. So every vesting year has an add-back, and the exercise year also has a subtraction:\n\n| Year | Book expense added back | Deduction subtracted | Net Schedule M-1 |\n|---|---:|---:|---|\n| 2024 | $40,000 | $0 | Add $40,000 |\n| 2025 | 40,000 | 0 | Add $40,000 |\n| 2026 | 40,000 | 200,000 | Subtract $160,000 |\n| Total | $120,000 | $200,000 | Subtract $80,000 |\n\nThe add-backs are temporary differences that reverse at exercise. But the deduction rarely equals the total book expense, because the spread follows the stock price at exercise while the book expense follows the option's value at grant. The part that differs, the $80,000 by which Kodiak's deduction exceeds its $120,000 of book expense, never reverses.\n\nFor 2026, the net adjustment is $40,000 - $200,000, a subtraction of $160,000. See [Stock Options](/reg/taxation-of-entities/book-tax-differences#stock-options).",
+      "text": "For a nonqualified stock option, the books and the return differ in both timing and amount.\n\nThe books expense the grant-date fair value over the vesting period. The return ignores that expense. In the year of exercise, it deducts the spread the employees report as wages. So each vesting year has an add-back, and the exercise year also has a subtraction.\n\nAdd-backs up to the total book expense are temporary and reverse at exercise. The deduction rarely equals that expense, because the spread follows the stock price. Here the extra $80,000 ($200,000 deducted - $120,000 expensed) never reverses.\n\nSee [Stock Options](/reg/taxation-of-entities/book-tax-differences#stock-options).",
       "followups": [
         "What exactly is the spread on a nonqualified option?",
         "How would Schedule M-3 split the 2026 adjustment?",
         "What adjustment did Kodiak make in 2024 and 2025?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00653.mcq-explain-choices": 1,
-    "MCQ-REG-00653.mcq-concept": 1,
+    "MCQ-REG-00653.mcq-explain-choices": 2,
+    "MCQ-REG-00653.mcq-concept": 2,
     "MCQ-REG-00653.mcq-remember": 1
   }
 }

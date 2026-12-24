@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00782.mcq-concept.v2",
+      "id": "MCQ-TCP-00782.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests constructive ownership under §267(c): whose stock a taxpayer is treated as owning when the more-than-50% tests are applied.\n\nIn plain English, the Code looks past the names on the stock certificates to the people a taxpayer is close to. Several rules add shares, and one rule stops the chain.\n\n| Rule | What it does for Casey |\n|---|---|\n| Direct ownership | His own 200 shares |\n| Family: siblings, spouse, ancestors, lineal descendants | Adds his grandfather's 100 shares |\n| Partner: an individual who owns stock other than through family attribution is treated as owning his partners' stock | Adds Reese's 250 shares |\n| No double attribution: stock attributed under the family or partner rule cannot be attributed again under those rules | Stops the 150 shares of Reese's wife at Reese |\n\nTotal: 200 + 100 + 250 = 550 of 1,000 shares, or 55%.\n\nTwo points decide the question. First, §267's family includes all ancestors, so a grandparent counts; the §318 rules used for redemptions would leave the grandfather out. Second, the partner rule applies only because Casey owns Panda stock himself. It gives him Reese's own shares, but not shares Reese is treated as owning through his wife.\n\nAt 55%, Casey owns more than 50%, so he and Panda are related parties. See [Constructive Ownership Under §267(c)](/tcp/property-transactions/related-party-transactions#constructive-ownership-under-267c).",
+      "text": "§267(c) treats you as owning stock held by people close to you.\n\n- **Family:** siblings, spouse, ancestors, and descendants. So Casey's grandfather counts, though he would not under the §318 redemption rules.\n- **Partners:** an individual who owns stock other than through family is treated as owning their partners' stock.\n- **No double attribution:** stock attributed by the family or partner rule cannot be attributed again that way. So Reese's wife's shares stop at Reese.\n\nCasey ends with 200 + 100 + 250 = 550 of 1,000 shares, over 50%, so Casey and Panda are related. See [Constructive Ownership Under §267(c)](/tcp/property-transactions/related-party-transactions#constructive-ownership-under-267c).",
       "followups": [
         "How does entity attribution differ from the partner rule?",
         "Which relatives does §318 leave out that §267 counts?",
         "Can stock attributed from an entity be attributed again?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00782.mcq-steps.v2",
+      "id": "MCQ-TCP-00782.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with Casey's direct shares.** 200.\n2. **Add family attribution.** His grandfather is an ancestor, so add all 100 of his shares: 300.\n3. **Check whether the partner rule applies.** Casey owns Panda stock directly, not only through family, so he is treated as owning the stock his partner owns. Add Reese's 250 shares: 550.\n4. **Stop at the second round.** Reese is treated as owning his wife's 150 shares under the family rule. Stock attributed under the family or partner rule cannot be attributed again under those rules, so those 150 shares do not reach Casey.\n5. **Check entity attribution.** Kodiak Partners owns no Panda stock, so nothing comes through the partnership.\n6. **Convert to a percentage.** 550 ÷ 1,000 = 55%.\n\nAnswer: 55%.\n\nA quick table with a row for each owner, marked in or out with the rule that moves the shares, keeps these questions straight. The trap rows are the ones that need a second hop to reach the taxpayer.",
+      "text": "1. **Direct shares:** 200.\n2. **Add the grandfather's** 100 as family: 300.\n3. **Add Reese's** 250 under the partner rule, since Casey owns stock directly: 550.\n4. **Stop:** Reese's wife's 150 shares cannot move on to Casey.\n5. **Entity attribution:** none, as Kodiak owns no Panda stock.\n6. **Percentage:** 550 ÷ 1,000 = **55%**.",
       "followups": [
         "Is Casey related to Panda for a loss on a sale?",
         "What if Casey owned none of Panda's stock?",
         "Would the grandfather's shares count under the redemption rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00782.mcq-explain-choices": 2,
-    "MCQ-TCP-00782.mcq-concept": 2,
-    "MCQ-TCP-00782.mcq-steps": 2
+    "MCQ-TCP-00782.mcq-concept": 3,
+    "MCQ-TCP-00782.mcq-steps": 3
   }
 }

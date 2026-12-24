@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00785.mcq-concept.v1",
+      "id": "MCQ-BAR-00785.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the base for the 10% revenue test.\n\nThe idea: the revenue test asks whether a segment is big relative to the other segments, using the same revenue figures the CODM sees. Internally, a segment's sales to other segments are real revenue to that segment, so the test counts them, and to keep the comparison consistent, it counts them in the base too.\n\nThe rule: an operating segment is reportable if its revenue, including intersegment sales, is at least 10% of the combined revenue, external and intersegment, of all operating segments. Only operating segments are in the base. Headquarters, which is not an operating segment, stays out.\n\n| Revenue | In the 10% revenue test base? | In consolidated revenue? |\n|---|---|---|\n| Segments' external sales, $8,000,000 | Yes | Yes |\n| Intersegment sales, $1,500,000 | Yes | No |\n| Headquarters' rental revenue, $200,000 | No | Yes |\n| Total | $9,500,000 | $8,200,000 |\n\nSo consolidated revenue, $8,200,000, is not the base: it drops the intersegment sales and adds revenue from outside the segments. Consolidated revenue is the base for the separate 75% test, which compares the reportable segments' external revenue with it.\n\nThe combined revenue of Bear's six operating segments is $9,500,000, and 10% of it is $950,000. That is why the answer is $950,000. See [The Quantitative Tests](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests).",
+      "text": "The revenue test asks whether a segment is big compared with all the segments. A segment's sales to other segments are real revenue to it, so they count, both in the segment's revenue and in the combined total.\n\nA segment is reportable if its revenue, **including intersegment sales**, is at least 10% of the combined revenue, external and intersegment, of all **operating segments**. Headquarters is not one, so its rental revenue stays out.\n\nConsolidated revenue is not the base here. It drops intersegment sales and adds the headquarters' revenue. It is the base for the separate 75% test.\n\nSee [The Quantitative Tests](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests).",
       "followups": [
         "What are the other two 10% tests?",
         "Does a segment selling only to other segments qualify?",
         "How is headquarters revenue shown in the reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00785.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00785.mcq-explain-choices": 1,
-    "MCQ-BAR-00785.mcq-concept": 1,
+    "MCQ-BAR-00785.mcq-concept": 2,
     "MCQ-BAR-00785.mcq-steps": 1
   }
 }

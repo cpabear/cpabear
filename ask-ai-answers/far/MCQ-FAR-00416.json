@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00416.mcq-concept.v1",
+      "id": "MCQ-FAR-00416.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between a **cash rebate** and a **premium offer**, which reach the income statement in different places.\n\n- **Cash rebate.** The customer gets money back, so the rebate refunds part of the price. Under ASC 606 it is variable consideration: at the sale, the company estimates the rebates it expects to pay, recognizes revenue net of them, and records a refund liability.\n- **Premium, under the cost-accrual approach.** The customer gets goods, a bowl. Their cost is premium expense, estimated and accrued in the period of the sale, with an estimated premium liability for those not yet sent.\n\n| | Rebate | Bowl |\n|---|---|---|\n| Expected | 100,000 × 20% = 20,000 rebates | 100,000 × 50% ÷ 5 = 10,000 bowls |\n| Amount | 20,000 × $1 = $20,000 | 10,000 × $2 = $20,000 |\n| Where it goes | Reduces revenue | Premium expense |\n| Year 1 result | $400,000 - $20,000 = $380,000 net sales | $20,000 premium expense |\n\nThe two happen to cost the same $20,000, but one lowers revenue and the other adds expense. The 12,000 rebates paid do not change revenue; they reduce the refund liability, leaving $8,000. So the answer is $380,000; $20,000. See [Cash Rebates](/far/liabilities/commitments-and-warranties#cash-rebates).",
+      "text": "What the customer gets back decides the accounting.\n\n- **Cash rebate:** part of the price is refunded. It is variable consideration, so record revenue net of expected rebates, with a refund liability.\n- **Premium (cost-accrual approach):** the customer gets goods. Accrue their cost as premium expense in the period of the sale.\n\nBoth cost Panda $20,000 here, but the rebate lowers revenue to $380,000 and the bowls add expense.\n\nSee [Cash Rebates](/far/liabilities/commitments-and-warranties#cash-rebates).",
       "followups": [
         "Why is a rebate variable consideration but a bowl isn't?",
         "How would a change in the rebate estimate be recorded?",
         "What if a bowl took 4 box tops?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00416.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00416.mcq-explain-choices": 1,
-    "MCQ-FAR-00416.mcq-concept": 1,
+    "MCQ-FAR-00416.mcq-concept": 2,
     "MCQ-FAR-00416.mcq-steps": 1
   }
 }

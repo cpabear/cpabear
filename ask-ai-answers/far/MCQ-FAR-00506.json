@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00506.mcq-concept.v1",
+      "id": "MCQ-FAR-00506.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question combines two rules: the default for sharing profits and losses, and what happens when a solvent partner has a capital deficiency in liquidation.\n\n**Silent agreement.** If the partnership agreement says nothing about how profits and losses are shared, partners share them equally, regardless of capital balances or time devoted to the business. That rule covers gains and losses on realization too, so Kodiak's $90,000 loss is $30,000 each.\n\n**Deficiency of a solvent partner.** A capital deficiency is a debit balance after losses are allocated, and the partner owes it to the partnership. If the partner can pay, it contributes cash to bring its account to zero, and the other partners keep their full balances. Only when the partner cannot pay do the others absorb the deficiency.\n\n| Partner | Capital before | Loss (equal) | Balance | Panda pays | Cash received |\n|---|---:|---:|---:|---:|---:|\n| Bear | $70,000 | ($30,000) | $40,000 | | $40,000 |\n| Polar | 60,000 | (30,000) | 30,000 | | 30,000 |\n| Panda | 20,000 | (30,000) | (10,000) | $10,000 | 0 |\n| Total | $150,000 | ($90,000) | $60,000 | $10,000 | $70,000 |\n\nCash after the sale and the liabilities is $10,000 + $90,000 - $40,000 = $60,000, and Panda's $10,000 brings it to $70,000, matching the final balances. Polar receives $30,000. See [Capital Deficiencies](/far/equity/partnerships#capital-deficiencies).",
+      "text": "**Silent agreement:** if nothing says how to share profits and losses, partners share them equally. That includes liquidation gains and losses.\n\n**Solvent partner with a deficiency:** a debit capital balance is owed to the partnership. If the partner pays it, the others keep their full balances. They absorb it only if the partner cannot pay.\n\nHere each partner bears one-third of the loss, and Panda, who is solvent, pays in the shortfall.\n\nSee [Capital Deficiencies](/far/equity/partnerships#capital-deficiencies).",
       "followups": [
         "What ratio applies if the agreement covers only profits?",
         "Why don't capital balances set the loss shares here?",
         "What if Panda could not pay anything?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00506.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00506.mcq-explain-choices": 1,
-    "MCQ-FAR-00506.mcq-concept": 1,
+    "MCQ-FAR-00506.mcq-concept": 2,
     "MCQ-FAR-00506.mcq-steps": 1
   }
 }

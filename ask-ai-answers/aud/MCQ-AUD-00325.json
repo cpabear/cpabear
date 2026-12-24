@@ -3,33 +3,33 @@
   "hash": "1610fdee0f4f",
   "answers": [
     {
-      "id": "MCQ-AUD-00325.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00325.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is confirming the terms with the distributors, including any side agreements. A side agreement is kept out of the entity's records on purpose, so the auditor goes to the other party to the sale.\n\n**Asking the CFO whether Bear has made any side agreements.** A side agreement made at management's direction would not be disclosed by management. Inquiry of management alone cannot address a risk that management itself may have created.\n\n**Recalculating the prices and extensions on the sales invoices.** Recalculation tests the arithmetic of the invoices. A side agreement changes the terms of the sale, not its arithmetic, so the invoices would recompute perfectly.\n\n**Vouching the recorded sales to signed sales orders, invoices, and shipping documents.** Vouching shows that the sales are supported by Bear's own documents. But a side agreement is kept out of those documents, which is the point of it. The orders, invoices, and shipping records would all look clean.\n\n**Confirming the terms with the distributors, including any side agreements.** This is the answer. The distributors are the other party to any side agreement. Confirming the relevant terms of the sales directly with them, including the absence of side agreements, tests whether undisclosed terms exist, using evidence from outside Bear.\n\nThe auditor can add other procedures aimed at the same risk: reviewing returns and credit memos issued after year-end, and asking sales staff, who were under pressure to meet the target, about unusual terms.",
+      "text": "The answer is confirming the terms with the distributors, including any side agreements. Side agreements are kept out of Bear's records, so ask the other party.\n\n**Asking the CFO whether Bear has made any side agreements.** Management may have made the agreement, so its answer is not enough.\n\n**Recalculating the prices and extensions on the sales invoices.** This tests only the invoice arithmetic. A side agreement changes the terms of sale, so the invoices would still add up.\n\n**Vouching the recorded sales to signed sales orders, invoices, and shipping documents.** These documents would look clean, since the side terms are left out.\n\n**Confirming the terms with the distributors, including any side agreements.** This is the answer. It gets outside evidence from the party to any agreement.",
       "followups": [
         "Why ask sales staff rather than accounting about unusual terms?",
         "What would large returns in January suggest?",
         "Does confirming terms change the nature of procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00325.mcq-concept.v1",
+      "id": "MCQ-AUD-00325.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests an override technique that the three required procedures do not directly target: concealing or failing to disclose facts that affect the amounts recorded. The chapter's example is a side agreement that lets a customer return goods it cannot resell. Terms like that affect how much revenue Bear should have recorded, but they appear nowhere in Bear's books.\n\nThe rule: each technique calls for a response aimed at it. Side agreements are hard to find in the entity's own records, because keeping them out of the records is the point. So the auditor goes outside the entity:\n\n- confirming the relevant terms of significant sales directly with customers, including the absence of side agreements;\n- asking people outside accounting, such as sales staff, about unusual terms;\n- reviewing returns and credit memos issued after year-end.\n\nBear's facts point straight at this risk: large sales to three distributors in the last week of Year 2, sales staff under pressure to meet an annual target, and a suspected unrecorded right of return. Asking the CFO relies on the people who may have made the agreement. Recalculating and vouching examine Bear's own documents, which would not contain it. Only a confirmation reaches the distributors, who are party to any side agreement and know its true terms. So confirming the terms, including any side agreements, best addresses the risk. See [Other Override Techniques](/aud/internal-control/limitations-of-controls-and-management-override#other-override-techniques).",
+      "text": "A side agreement, such as a right to return unsold goods, affects how much revenue should be recorded. But it is deliberately kept off the books.\n\nSo the auditor looks outside the accounting records:\n\n- confirming the relevant terms of significant sales directly with customers, including the absence of side agreements;\n- asking people outside accounting, such as sales staff, about unusual terms;\n- reviewing returns and credit memos issued after year-end.\n\nBear's year-end sales, sales pressure, and suspected return rights point to this risk. See [Other Override Techniques](/aud/internal-control/limitations-of-controls-and-management-override#other-override-techniques).",
       "followups": [
         "What other techniques does AU-C 240 say management can use?",
         "Why are year-end sales to distributors a fraud risk?",
         "How do post-year-end credit memos reveal side agreements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00325.mcq-explain-choices": 1,
-    "MCQ-AUD-00325.mcq-concept": 1,
+    "MCQ-AUD-00325.mcq-explain-choices": 2,
+    "MCQ-AUD-00325.mcq-concept": 2,
     "MCQ-AUD-00325.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00021",
+  "hash": "ffe73da57e9e",
+  "answers": [
+    {
+      "id": "TBS-BAR-00021.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Judge each deal by comparing what Fairhaven gets with what it gives up, using values measured on the same basis.\n\n- **Enterprise and equity value.** An EBITDA multiple values the whole business before financing. Subtract debt and add cash to get the value of the shares.\n- **Value to a buyer.** Add realistic synergies (the extra value from combining) to standalone value. Paying a premium makes sense only if synergies cover it.\n- **Divesting.** Compare the after-tax proceeds with the value of keeping the division. A level cash flow that lasts indefinitely is worth the cash flow divided by the discount rate.\n\nHere Tidewell's value is compared with the price of its shares, and Outdoor Grills' proceeds with its keep value. See [Valuing an Acquisition Target](/bar/business-analysis-prospective/economic-and-market-influences#valuing-an-acquisition-target).",
+      "followups": [
+        "What is the difference between enterprise value and equity value?",
+        "Why are synergy estimates often too high?",
+        "Why is carrying amount ignored when deciding on a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00021.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Enterprise value (B2).** The multiple in Tidewell's data applies to EBITDA and values the whole business: $6,000,000 × 8.0 = $48,000,000.\n2. **Standalone equity value (B3).** Shareholders' value excludes the debt and includes the cash: $48,000,000 - $9,000,000 + $1,500,000 = $40,500,000.\n3. **Value to Fairhaven (B4).** The CFO wants the corporate development group's synergies, which are net of integration costs: $40,500,000 + $6,000,000 = $46,500,000.\n4. **Excess over asking price (B5).** Compare that value with the sellers' price by subtracting one from the other: $46,500,000 - $42,000,000 = $4,500,000.\n5. **Sale proceeds (B6).** Tax applies to the gain, not the whole price, so the tax is $12,000,000 × 25% = $3,000,000. Fairhaven keeps $30,000,000 - $3,000,000 = $27,000,000.\n6. **Value of keeping (B7).** The division's cash flow continues indefinitely without growth, so divide it by the discount rate: $2,500,000 ÷ 10% = $25,000,000.\n7. **Additional borrowing (B8).** The proceeds cover part of the asking price: $42,000,000 - $27,000,000 = $15,000,000. Tidewell's debt stays with Tidewell and adds no cash need.\n8. **Tidewell conclusion (second table, B2).** Pursue it, because the shares are worth $4,500,000 more to Fairhaven than the price. Adding Tidewell's debt again would count it twice.\n9. **Outdoor Grills conclusion (second table, B3).** Accept it, because the after-tax proceeds beat the keep value: $27,000,000 - $25,000,000 = $2,000,000. The lost cash flows are already inside the keep value.",
+      "followups": [
+        "When would a premium over standalone value be unjustified?",
+        "How would growth change the value of keeping the division?",
+        "Why is tax figured on the gain only?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00021.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from Chief Financial Officer.** It sets the method. Use it to value Tidewell's shares, to pick between the two synergy estimates, and to see that both deals are judged separately before the borrowing is figured.\n\n**Tidewell Cookware Co. Data.** Use EBITDA, the multiple, debt, cash, and one synergy figure for the Tidewell rows. Check whether Tidewell's debt affects the cash Fairhaven must borrow. You can skip revenue and net income.\n\n**Outdoor Grills Division Data.** The cash offer, taxable gain, and tax rate are for the proceeds row. The yearly free cash flow and discount rate are for the value of keeping the division, and note that there is no growth. Decide whether the carrying amount belongs in the comparison. The 410 employees and the division's revenue change no answer.",
+      "followups": [
+        "How does an EBITDA multiple value a business?",
+        "How is a level perpetual cash flow valued?",
+        "Who bears a target's debt when its shares are bought?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00021.tbs-concept": 1,
+    "TBS-BAR-00021.tbs-steps": 1,
+    "TBS-BAR-00021.tbs-exhibits": 1
+  }
+}

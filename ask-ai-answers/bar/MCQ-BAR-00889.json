@@ -3,33 +3,33 @@
   "hash": "d9eedcd937ca",
   "answers": [
     {
-      "id": "MCQ-BAR-00889.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00889.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the parking garage financed by bonds payable solely from its parking fees. An enterprise fund is optional for any activity that charges external users, but it is required when one of three conditions is met, and only the garage meets one.\n\n**A parking garage financed by bonds payable solely from its parking fees.** This is the answer. Debt secured solely by a pledge of the net revenues from the activity's own fees and charges is the first of the three conditions. The bondholders can look only to parking fees for repayment, so Bear City must account for the garage as a business, in an enterprise fund.\n\n**A motor pool that bills city departments.** The motor pool's customers are the city's own departments, billed on a cost-reimbursement basis. That fits an internal service fund, not an enterprise fund, and an internal service fund is never required. Bear City may use one if it wants to bill the cost back to departments.\n\n**A golf course whose fees cover only half of its costs.** The golf course charges external users, so Bear City may use an enterprise fund for it. But \"may\" is not \"must.\" Fees set to recover half the costs do not meet the pricing-policy condition, which requires fees set to recover the activity's costs, including capital costs. Nothing in the facts mentions pledged debt or a legal requirement either.\n\n**A pool financed by general obligation bonds, with fees covering only operating costs.** This fails both conditions it touches. General obligation bonds are backed by the city's full faith and credit, so they are not payable solely from the pool's fees. And fees that recover only operating costs fall short of the pricing condition, which includes capital costs such as depreciation or debt service.",
+      "text": "The answer is the parking garage financed by bonds payable solely from its parking fees. Any activity charging outside users may use an enterprise fund, but only the garage meets a condition that requires one.\n\n**A parking garage financed by bonds payable solely from its parking fees.** This is the answer. Debt secured only by the activity's own net revenues requires an enterprise fund.\n\n**A motor pool that bills city departments.** Its customers are city departments, which fits an internal service fund. An internal service fund is never required.\n\n**A golf course whose fees cover only half of its costs.** It may use an enterprise fund, but need not. Its pricing does not aim to recover costs, including capital costs.\n\n**A pool financed by general obligation bonds, with fees covering only operating costs.** These bonds are backed by the city's full faith and credit, not only fees. And the fees skip capital costs.",
       "followups": [
         "What if full faith and credit also backed the garage bonds?",
         "Could the golf course still be reported in an enterprise fund?",
         "What makes the motor pool an internal service fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00889.mcq-concept.v1",
+      "id": "MCQ-BAR-00889.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between when a government **may** use an enterprise fund and when it **must**.\n\nThe idea: an enterprise fund is for activities run like a business, charging the public for what they use. Any activity that charges fees to external users may be reported in one. GASB makes it mandatory only when the activity is expected to pay its own way, in full, from its fees.\n\nThe rule: an enterprise fund must be used when any one of these is true:\n\n1. The activity is financed with debt secured **solely** by a pledge of the net revenues from its own fees and charges.\n2. Laws or regulations require its costs, including capital costs such as depreciation or debt service, to be recovered through fees rather than taxes.\n3. The government's pricing policies set fees to recover its costs, including capital costs.\n\nApplied to Bear City's four activities:\n\n| Activity | Condition met? |\n|---|---|\n| Parking garage, bonds payable solely from parking fees | Yes, the first: pledged revenue debt |\n| Motor pool billing city departments | No: an internal service activity, never required |\n| Golf course, fees cover half its costs | No: fees do not recover full cost |\n| Pool, general obligation bonds, fees cover operating costs only | No: debt backed by full faith and credit, and capital costs not recovered |\n\nOnly the parking garage must be reported in an enterprise fund. See [Enterprise Funds and Internal Service Funds](/bar/governmental-financial-statements/proprietary-funds-financial-statements#enterprise-funds-and-internal-service-funds).",
+      "text": "An enterprise fund is **allowed** for any activity that charges external users. It is **required** when any one of these is true:\n\n1. Debt is secured **solely** by a pledge of the activity's own net revenues.\n2. Laws or regulations require fees to recover costs, including capital costs such as depreciation or debt service.\n3. The government's pricing policy sets fees to recover costs, including capital costs.\n\nThe garage meets the first. The others meet none. See [Enterprise Funds and Internal Service Funds](/bar/governmental-financial-statements/proprietary-funds-financial-statements#enterprise-funds-and-internal-service-funds).",
       "followups": [
         "Why does \"solely\" matter so much in the debt condition?",
         "Is an internal service fund ever required?",
         "What counts as a capital cost under the pricing condition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00889.mcq-explain-choices": 1,
-    "MCQ-BAR-00889.mcq-concept": 1,
+    "MCQ-BAR-00889.mcq-explain-choices": 2,
+    "MCQ-BAR-00889.mcq-concept": 2,
     "MCQ-BAR-00889.mcq-remember": 1
   }
 }

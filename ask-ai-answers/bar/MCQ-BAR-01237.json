@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01237.mcq-concept.v1",
+      "id": "MCQ-BAR-01237.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what budgetary integration is and which budget it records.\n\nThe idea: in a government, the adopted budget is law, and spending beyond an appropriation can be illegal. To make sure departments stay within their limits, the government writes the budget into its accounting records, so the ledger itself shows how much authority is left at any moment. That only makes sense for a budget that actually sets legal limits on the fund's spending.\n\nThe rule: the budget formally recorded in the ledger is the **legally adopted annual operating budget**, usually for the general fund and special revenue funds. It is recorded through Estimated Revenues, Appropriations, Estimated Other Financing Sources and Uses, and Budgetary Fund Balance. Proprietary funds generally do not record their budgets.\n\n| Budget | Legal authority to spend from the general fund? | Recorded in the general fund ledger? |\n|---|---|---|\n| Adopted annual operating budget | Yes | Yes |\n| Department requests | No, proposals only | No |\n| Five-year capital improvement plan | No, a multiyear plan | No |\n| Water utility's flexible budget | No, an enterprise fund's management tool | No |\n\nOnly the council's adopted annual operating budget meets both tests. See [Types of Budgets](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#types-of-budgets).",
+      "text": "**Budgetary integration** writes the budget into the accounting records, so the ledger shows how much spending authority is left.\n\nIt records the **legally adopted annual operating budget**, usually for the general fund and special revenue funds, through accounts such as Estimated Revenues and Appropriations. Proprietary funds generally do not record their budgets.\n\nOnly the council's adopted budget sets legal limits on the general fund. See [Types of Budgets](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#types-of-budgets).",
       "followups": [
         "What entry records the adopted budget?",
         "Why is a fixed budget used for the general fund?",
         "What is a zero-based budget?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01237.mcq-explain-choices": 1,
-    "MCQ-BAR-01237.mcq-concept": 1,
+    "MCQ-BAR-01237.mcq-concept": 2,
     "MCQ-BAR-01237.mcq-remember": 1
   }
 }

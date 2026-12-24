@@ -3,33 +3,33 @@
   "hash": "c779ad8ce93e",
   "answers": [
     {
-      "id": "MCQ-AUD-00549.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00549.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to investigate the flagged sales and consider the others too. Kodiak is an issuer, and under the PCAOB's amendments the auditor must investigate the items an analysis like this flags and consider whether items it did not flag could still be materially misstated.\n\n**Rely on the matched sales without considering them further.** A match is not the end of the analysis. The amended PCAOB standards require the auditor to consider whether items the analysis did not flag could still be materially misstated, for example a sale matched to the wrong shipment.\n\n**Vouch a random sample of the matched sales as well.** When an analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion. Kodiak's auditor matched all 250,000 sales using data it tested, so a sample on top is not required.\n\n**Investigate the flagged sales and consider the others too.** This is the answer. Each of the 30 flagged sales is investigated, and the auditor also considers whether the matched sales could still be materially misstated. If the analysis served several purposes, the auditor would also have to achieve the objective of each.\n\n**Treat the 30 flagged sales as misstatements and project them.** A flagged item may be a misstatement, an unusual but legitimate transaction, or a data problem, so each is investigated before anything is concluded. And projection is for samples. Here the whole population was tested, so the 30 flagged sales are all the exceptions there are.\n\nWhat the investigation finds decides whether more procedures are needed.",
+      "text": "The answer is to investigate the flagged sales and consider the others too. Kodiak is an issuer, and PCAOB standards require both for an analysis like this.\n\n**Rely on the matched sales without considering them further.** The auditor must also consider whether unflagged items could still be materially misstated, such as a sale matched to the wrong shipment.\n\n**Vouch a random sample of the matched sales as well.** When the analysis covers all sales with reliable data, a separate sample for that assertion may not be needed.\n\n**Investigate the flagged sales and consider the others too.** This is the answer. Each of the 30 is investigated, and the matched sales are considered. If one analysis serves several purposes, each objective must be met.\n\n**Treat the 30 flagged sales as misstatements and project them.** A flag may be an error, an unusual but valid sale, or a data problem. Projection is for samples, and all sales were tested.",
       "followups": [
         "Which assertions does matching sales to shipments test?",
         "When do these PCAOB amendments take effect?",
         "What if one analysis served several audit purposes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00549.mcq-concept.v1",
+      "id": "MCQ-AUD-00549.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an ADA can serve as a test of details, and what PCAOB standards require when it does.\n\nThe idea: an ADA that covers the whole population can provide direct evidence about an assertion, such as matching every recorded sale to shipping records to test occurrence. When the analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion. But full coverage is not full assurance, so the PCAOB's amendments, effective for fiscal years beginning on or after December 15, 2025, add three requirements. The auditor must:\n\n1. Investigate the items the analysis flags\n2. Consider whether the items not flagged could still be materially misstated\n3. If one analysis serves several purposes, achieve the objective of each\n\nInvestigating means working out what each flagged item is: a misstatement, an unusual but legitimate transaction, or a data problem. Considering the unflagged items means asking whether the match could pass something wrong, such as a sale matched to the wrong shipment.\n\nFor Kodiak, an issuer, the auditor matched all 250,000 sales using tested data. A separate sample of matched sales is not needed, and the 30 flagged sales cannot simply be labeled misstatements and projected, because there is no sample to project from. The auditor investigates the 30 and considers the rest. See [Tests of Details](/aud/audit-evidence-and-procedures/audit-data-analytics#tests-of-details).",
+      "text": "An ADA that covers the whole population can give direct evidence, such as matching every sale to shipping records to test occurrence. With reliable data, a separate sample may not be needed. But full coverage is not full assurance.\n\nThe PCAOB amendments, effective for fiscal years beginning on or after December 15, 2025, require the auditor to:\n\n1. Investigate the flagged items\n2. Consider whether unflagged items could still be materially misstated\n3. If one analysis serves several purposes, meet the objective of each\n\nA flag may be a misstatement, an unusual but legitimate transaction, or a data problem. Kodiak's auditor investigates the 30 and considers the rest.\n\nSee [Tests of Details](/aud/audit-evidence-and-procedures/audit-data-analytics#tests-of-details).",
       "followups": [
         "What steps does the auditor follow for each flagged sale?",
         "Why is projection only used with samples?",
         "When can a full-population ADA replace a sample?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00549.mcq-explain-choices": 1,
-    "MCQ-AUD-00549.mcq-concept": 1,
+    "MCQ-AUD-00549.mcq-explain-choices": 2,
+    "MCQ-AUD-00549.mcq-concept": 2,
     "MCQ-AUD-00549.mcq-remember": 1
   }
 }

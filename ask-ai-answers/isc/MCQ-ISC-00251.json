@@ -3,33 +3,33 @@
   "hash": "05c4c275e942",
   "answers": [
     {
-      "id": "MCQ-ISC-00251.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00251.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to move the status test from `WHERE` to `ON`. A condition on the right table in `WHERE` throws away the rows the left join kept for customers with no match; in `ON`, it only decides which invoices match.\n\n**Change `COUNT(i.InvoiceID)` to `COUNT(*)`.** The count is computed after `WHERE` has already discarded Sun Bear Sporting's row, so changing the count cannot bring the row back. And with the row restored, `COUNT(*)` would count the row of NULLs itself and show Sun Bear with 1, not the 0 the analyst wants.\n\n**Move the status test from `WHERE` to `ON`.** This is the answer. With `LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID AND i.Status = 'Open'`, the join matches only open invoices and still keeps every customer. Sun Bear Sporting survives with NULL invoice columns, and `COUNT(i.InvoiceID)` counts 0 for it. The result: Polar Inc. 1, Grizzly Inc. 2, Panda Industries 1, Kodiak Partners 1, and Sun Bear Sporting 0.\n\n**Change the `LEFT JOIN` to a `FULL OUTER JOIN`.** `WHERE i.Status = 'Open'` still discards every row whose status is NULL, so Sun Bear Sporting is still dropped. The full join also brings in orphan invoice 5007, which is open, as a row with no customer name.\n\n**Group by `c.CustomerID` instead of the name.** Grouping decides how the remaining rows are collected, not which rows remain. The same four customers come back.",
+      "text": "The answer is to move the status test from `WHERE` to `ON`. In `WHERE`, the test throws away the row the left join kept for a customer with no invoice. In `ON`, it only decides which invoices match.\n\n**Change `COUNT(i.InvoiceID)` to `COUNT(*)`.** Sun Bear Sporting's row is already gone, so counting differently cannot restore it. And with the row restored, `COUNT(*)` would show 1 instead of 0.\n\n**Move the status test from `WHERE` to `ON`.** This is the answer. Only open invoices are matched, and every customer is kept. Sun Bear gets a row with NULLs, and `COUNT(i.InvoiceID)` counts it as 0.\n\n**Change the `LEFT JOIN` to a `FULL OUTER JOIN`.** `WHERE` still discards the NULL status, so Sun Bear is still dropped. It would also add orphan invoice 5007, which is open, with no customer name.\n\n**Group by `c.CustomerID` instead of the name.** Grouping collects the remaining rows. It cannot bring back a filtered one.",
       "followups": [
         "Why does COUNT(*) give Sun Bear Sporting 1?",
         "What does the full outer join version return exactly?",
         "Would grouping by CustomerID ever change the result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00251.mcq-concept.v1",
+      "id": "MCQ-ISC-00251.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where a condition on the right table belongs in a left join.\n\nA left join keeps every row of the left table. For a customer with no matching invoice, it keeps one row with NULL in every invoice column. A test such as `i.Status = 'Open'` on that row compares NULL with 'Open', which is unknown, and `WHERE` keeps only rows whose condition is true. So the row is discarded, and the left join quietly returns what an inner join would.\n\nThe chapter's rule: a condition in `ON` decides which rows match; a condition in `WHERE` decides which rows survive.\n\n| Status test in | What happens to Sun Bear Sporting | Result |\n|---|---|---|\n| `WHERE` | Its row of NULLs fails the test and is discarded | Four customers, as with an inner join |\n| `ON` | No open invoice matches, so it keeps one row of NULLs | Five customers, Sun Bear with 0 |\n\nThe analyst wants every customer, with only open invoices counted. So the status test is part of the matching, not a filter on the result. Moving it to `ON` keeps Sun Bear Sporting, and `COUNT(i.InvoiceID)`, which skips NULLs, gives it 0. That is why moving the test from `WHERE` to `ON` is the change that works. See [Left Joins and Finding Unmatched Records](/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records).",
+      "text": "A condition in `ON` decides which rows match. A condition in `WHERE` decides which rows survive.\n\nA left join gives a customer with no invoices one row, with NULL in every invoice column. `i.Status = 'Open'` then compares NULL with 'Open', which is unknown. `WHERE` keeps only true, so the row is discarded and the left join acts like an inner join.\n\nThe analyst wants every customer, with only open invoices counted. So the status test belongs in `ON`, and `COUNT(i.InvoiceID)`, which skips NULLs, gives Sun Bear 0. See [Left Joins and Finding Unmatched Records](/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records).",
       "followups": [
         "Does a condition on the left table belong in WHERE?",
         "Why is the comparison with a NULL status unknown?",
         "When would a WHERE test on the right table be correct?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00251.mcq-explain-choices": 1,
-    "MCQ-ISC-00251.mcq-concept": 1,
+    "MCQ-ISC-00251.mcq-explain-choices": 2,
+    "MCQ-ISC-00251.mcq-concept": 2,
     "MCQ-ISC-00251.mcq-remember": 1
   }
 }

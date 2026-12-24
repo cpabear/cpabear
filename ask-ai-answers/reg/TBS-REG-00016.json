@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00016",
+  "hash": "d2a205fa59f3",
+  "answers": [
+    {
+      "id": "TBS-REG-00016.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Contract damages aim to give the injured party what performance would have given, but not losses it could have avoided.\n\n- **Goods.** A buyer who covers gets the extra cost over the contract price. A seller who resells gets the shortfall. Both add incidental damages and subtract expenses saved.\n- **Consequential damages.** Only losses reasonably foreseeable when the contract was made count.\n- **Liquidated damages.** An agreed sum holds if harm was hard to estimate and the sum is reasonable.\n- **Mitigation.** Avoidable losses are not recoverable.\n- **Specific performance.** Courts order it only when money is inadequate, as for land or unique goods, and never to force personal services.\n\nMarlow's contracts each turn on a different one of these. See [Remedies for Breach](/reg/business-law/contracts#remedies-for-breach).",
+      "followups": [
+        "What are incidental damages?",
+        "When is a liquidated damages clause a penalty?",
+        "What makes a loss foreseeable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00016.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The first table, from the Breached Contracts exhibit:\n\n1. **Danforth (B2).** Marlow covered, so ignore the market price. The extra cost is $27,000 - $24,000 = $3,000. Add the $600 freight Danforth would have paid: $3,600.\n2. **Hadley (B3).** Marlow resold, so use the resale price, not market. Take the $40,000 price less the $34,500 resale, add the $900 commission, and subtract the $400 freight saved: $6,000.\n3. **Ostrander (B4).** The Sterling order was foreseeable, so the rental counts: 20 days × $250 = $5,000. The later, unknown Quarry bonus does not.\n4. **Bayview (B5).** The clause was a reasonable estimate, so it applies despite the actual loss: 12 days × $750 = $9,000.\n5. **Kessler (B6).** Marlow had to mitigate with Apex's lower bid: $53,500 - $48,000 = $5,500.\n\nThe second table, from the Memo from General Counsel:\n\n6. **Delgado lot (B2).** Land is unique, so specific performance is available.\n7. **Chandelier (B3).** It is one of a kind, so specific performance is available because the subject matter is unique.\n8. **Calloway (B4).** A court will not force personal services, so it is not available.\n9. **Voss drivers (B5).** Substitutes are readily available, so money damages are adequate.",
+      "followups": [
+        "Why does the market price not matter after cover?",
+        "Would Ostrander owe the Quarry bonus if told of it?",
+        "Does a seller's bad faith allow specific performance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00016.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Breached Contracts.** For each contract, note whether Marlow is buying or selling, and goods or services. For contracts 1 and 2, find the contract price, the replacement or resale figure, who pays freight, and extra costs. For contract 3, check what Ostrander knew on January 20. For contract 4, check whether the daily sum was a reasonable estimate. For contract 5, compare the two bids. The market prices matter only if you decide they set the measure.\n\n**Memo from General Counsel.** Each item is one row of the second table. Ask what is being sold or done, and whether Marlow could get the same thing elsewhere with money. Note which promise is a person's own work.",
+      "followups": [
+        "What is the difference between cover and resale?",
+        "When are consequential damages recoverable?",
+        "When will a court order specific performance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00016.tbs-concept": 1,
+    "TBS-REG-00016.tbs-steps": 1,
+    "TBS-REG-00016.tbs-exhibits": 1
+  }
+}

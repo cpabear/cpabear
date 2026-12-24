@@ -1,4 +1,5 @@
 import React, { useMemo, type ReactNode } from "react";
+import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import { SESSION_PATH } from "@site/src/components/Practice/session";
 import type { HistoryEntry, HistoryKind, PracticeResults } from "./protocol";
@@ -87,7 +88,7 @@ export default function HistoryEntries<E extends HistoryEntry>({
                   <span className={styles.entryMeta}>
                     {who?.(entry)}
                     {entry.exam ? (
-                      <span className={styles.exam}>
+                      <span className={clsx("cpab-code", styles.exam)}>
                         {entry.exam.toUpperCase()}
                       </span>
                     ) : null}

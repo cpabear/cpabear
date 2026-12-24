@@ -3,33 +3,33 @@
   "hash": "397ca880c03d",
   "answers": [
     {
-      "id": "MCQ-AUD-01225.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01225.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to report a deficiency, assess control risk at the maximum, and weigh more testing. When controls over a compliance requirement are likely to be ineffective, the Uniform Guidance does not require the auditor to plan and perform tests of them. Instead, the auditor reports a significant deficiency or material weakness in internal control over compliance, assesses control risk at the maximum, and considers whether more compliance testing is needed.\n\n**Plan and perform tests of the eligibility controls.** This is the normal requirement for each direct and material compliance requirement of a major program, but it has one exception, and this is it. Testing controls the auditor already expects to be ineffective would only confirm what it knows: after March, no one checked eligibility.\n\n**Drop eligibility from the compliance tests.** This gets the direction backward. Eligibility is still a direct and material requirement for the program, and with no controls to rely on, the auditor may need more compliance testing, not less.\n\n**Report a deficiency, assess control risk at the maximum, and weigh more testing.** This is the answer. The unfilled reviewer position is a deficiency the auditor reports as a significant deficiency or material weakness in internal control over compliance. With control risk at the maximum, the auditor considers expanding its direct tests, such as examining more participant files against the program's eligibility rules.\n\n**Disclaim an opinion on the program's compliance.** A control weakness is not a scope limitation. The auditor can still test compliance directly, for example by agreeing participant files to the program's eligibility rules. A disclaimer is for an auditor that cannot obtain sufficient appropriate evidence when the possible effects are material and pervasive to the program.",
+      "text": "The answer is to report a deficiency, assess control risk at the maximum, and weigh more testing. That is what the Uniform Guidance requires when controls over a compliance requirement are likely to be ineffective.\n\n**Plan and perform tests of the eligibility controls.** This is the normal rule for a major program, but not when controls are likely ineffective. Testing them would only confirm what is known.\n\n**Drop eligibility from the compliance tests.** Eligibility is still direct and material. Without controls to rely on, the auditor may need more compliance testing, not less.\n\n**Report a deficiency, assess control risk at the maximum, and weigh more testing.** This is the answer. The deficiency is reported as a significant deficiency or material weakness in internal control over compliance.\n\n**Disclaim an opinion on the program's compliance.** A control weakness is not a scope limitation. The auditor can still test compliance directly, such as by examining participant files.",
       "followups": [
         "How is the deficiency reported in the single audit?",
         "Is the deficiency also a federal award finding?",
         "Why is control testing required in a single audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01225.mcq-concept.v1",
+      "id": "MCQ-AUD-01225.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the Uniform Guidance's requirement for internal control over compliance, and its one exception. In a financial statement audit, testing controls is optional unless the auditor plans to rely on them. A single audit is stricter. For each major program, the auditor must:\n\n1. Obtain an understanding of internal control over compliance for each direct and material compliance requirement\n2. Plan the testing of that control to support a low assessed level of control risk\n3. Perform the tests of controls as planned\n4. Evaluate deficiencies and report significant deficiencies and material weaknesses\n\nThe exception: if the controls over a compliance requirement are **likely to be ineffective**, the auditor does not have to plan and perform those tests, which would only confirm what it already knows. Instead, the auditor:\n\n- Reports the matter as a significant deficiency or material weakness in internal control over compliance\n- Assesses control risk at the maximum\n- Considers whether more compliance testing is needed\n\nAt Grizzly Foundation, no one checked eligibility after the reviewer left in March, and the auditor has concluded the controls are likely ineffective. So it skips the control tests, reports the deficiency, sets control risk at the maximum, and decides whether to examine more participant files. Eligibility stays in scope, and nothing here keeps the auditor from testing compliance directly. See [Internal Control Over Compliance](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#internal-control-over-compliance).",
+      "text": "A single audit requires more control work than a financial statement audit. For each direct and material compliance requirement of a major program, the auditor normally understands internal control, plans tests to support a low control risk, performs them, and reports deficiencies.\n\nThe exception is controls that are **likely to be ineffective**. The auditor need not plan and perform those tests. Instead, the auditor:\n\n- Reports a significant deficiency or material weakness\n- Assesses control risk at the maximum\n- Considers whether more compliance testing is needed\n\nAt Grizzly Foundation, no one checked eligibility after March, so the exception applies. See [Internal Control Over Compliance](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#internal-control-over-compliance).",
       "followups": [
         "Does a control deficiency ever lead to a disclaimer?",
         "Is control over compliance the same as control over financial reporting?",
         "Would the program's compliance opinion be modified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01225.mcq-explain-choices": 1,
-    "MCQ-AUD-01225.mcq-concept": 1,
+    "MCQ-AUD-01225.mcq-explain-choices": 2,
+    "MCQ-AUD-01225.mcq-concept": 2,
     "MCQ-AUD-01225.mcq-remember": 1
   }
 }

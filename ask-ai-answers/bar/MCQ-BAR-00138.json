@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00138.mcq-concept.v1",
+      "id": "MCQ-BAR-00138.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two labor variances: one for the wage paid per hour, one for the number of hours.\n\n- **Labor rate variance** = AH × (AR - SR). It isolates paying more or less than the standard wage, measured on the hours actually worked. Labor cannot be stored, so there is no choice between purchase and use.\n- **Labor efficiency variance** = (AH - SH allowed) × SR. It isolates working more or fewer hours than the actual output should need, priced at standard so the wage rate cannot leak into it.\n\nThree amounts keep the pieces straight:\n\n| Actual hours × actual rate | Actual hours × standard rate | Standard hours allowed × standard rate |\n|---:|---:|---:|\n| 6,300 × $23.50 = $148,050 | 6,300 × $24.00 = $151,200 | 6,000 × $24.00 = $144,000 |\n\nFrom the first amount to the second is the rate variance, $3,150 favorable, because Polar paid less per hour. From the second to the third is the efficiency variance, $7,200 unfavorable, because the crews took 300 hours more than the 8,000 × 0.75 = 6,000 the output allowed.\n\nThe two variances may be linked: a crew paid less per hour is often less experienced and slower, so the savings on the wage were more than used up by the extra hours. See [Direct Labor Variances](/bar/business-analysis-historical/variance-analysis#direct-labor-variances).",
+      "text": "The **labor rate variance**, AH × (AR - SR), shows paying more or less than the standard wage, on the hours actually worked.\n\nThe **labor efficiency variance**, (AH - SH allowed) × SR, shows working more or fewer hours than the output needs. It is priced at the standard rate so wage changes stay out.\n\nThe two can be linked. A lower-paid crew may be less experienced and slower, which fits Polar's lower wage rate but extra hours.\n\nSee [Direct Labor Variances](/bar/business-analysis-historical/variance-analysis#direct-labor-variances).",
       "followups": [
         "What does a favorable rate with unfavorable efficiency suggest?",
         "Why price the extra hours at the standard rate?",
         "How does labor efficiency connect to variable overhead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00138.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00138.mcq-explain-choices": 1,
-    "MCQ-BAR-00138.mcq-concept": 1,
+    "MCQ-BAR-00138.mcq-concept": 2,
     "MCQ-BAR-00138.mcq-steps": 1
   }
 }

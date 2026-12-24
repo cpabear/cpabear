@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00267.mcq-concept.v1",
+      "id": "MCQ-AUD-00267.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two fraud risks presumed in every audit, and the one difference between them.\n\n**Revenue recognition.** The auditor must presume there are risks of fraud in revenue recognition and evaluate which types of revenue, revenue transactions, or assertions give rise to them. Revenue earns the presumption because it is usually the largest line item, often involves judgments about timing and measurement, comes with pressure to meet targets, and is easy to manipulate through fictitious sales, premature recognition, channel stuffing, improper cutoff, bill-and-hold arrangements, and side agreements. The presumption is **rebuttable**, but only when the auditor concludes it does not apply to the engagement, for example a single type of simple rental revenue, and the auditor must document the reasons.\n\n**Management override.** This one exists in every entity, so it is a significant risk that **cannot be rebutted**, and its three procedures (journal entries, estimates, and unusual transactions) are always required.\n\n| Presumed fraud risk | Can it be rebutted? | What a rebuttal requires |\n|---|---|---|\n| Revenue recognition | Yes, when it does not apply to the engagement | Documented reasons |\n| Management override | Never | Not applicable |\n\nBear's revenue fits the chapter's example: one stream of monthly rent under simple, fixed-price leases with no variable payments. The auditor may conclude the presumption does not apply, but it must document the reasons for that conclusion. See [Revenue Recognition: A Presumed Fraud Risk](/aud/audit-planning-and-risk-assessment/fraud-risk#revenue-recognition-a-presumed-fraud-risk).",
+      "text": "Two fraud risks are presumed, with one key difference:\n\n| Presumed risk | Can it be rebutted? |\n|---|---|\n| Revenue recognition | Yes, if it does not apply; document why |\n| Management override | Never |\n\nRevenue is presumed risky because it is usually large, involves judgment, faces target pressure, and is easy to manipulate. Override exists in every entity, so its procedures on journal entries, estimates, and unusual transactions are always required.\n\nBear's one stream of simple fixed rent may justify rebutting the revenue presumption, with documented reasons.\n\nSee [Revenue Recognition: A Presumed Fraud Risk](/aud/audit-planning-and-risk-assessment/fraud-risk#revenue-recognition-a-presumed-fraud-risk).",
       "followups": [
         "Would variable lease payments change the conclusion?",
         "How does the auditor test journal entries for override?",
         "Does SAS 151 keep the revenue presumption?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00267.mcq-explain-choices": 1,
-    "MCQ-AUD-00267.mcq-concept": 1,
+    "MCQ-AUD-00267.mcq-concept": 2,
     "MCQ-AUD-00267.mcq-remember": 1
   }
 }

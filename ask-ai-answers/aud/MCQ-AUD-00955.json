@@ -3,33 +3,33 @@
   "hash": "db79b4b002b2",
   "answers": [
     {
-      "id": "MCQ-AUD-00955.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00955.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is providing unrestricted access to persons from whom evidence is needed. It is one of the responsibilities the engagement letter says management acknowledges and understands, the premise on which the audit is conducted. The other three choices are the auditor's responsibilities.\n\n**Obtaining reasonable assurance that the statements are free of material misstatement.** This is the auditor's objective, set out in the letter's section on the objective and scope of the audit. Management prepares the statements; the auditor obtains reasonable assurance about them.\n\n**Designing audit procedures responsive to the assessed risks of material misstatement.** This is in the list of the auditor's responsibilities: identify and assess the risks of material misstatement, design and perform procedures responsive to those risks, and obtain sufficient appropriate evidence.\n\n**Communicating significant deficiencies in internal control in writing.** The letter says the auditor will communicate significant deficiencies and material weaknesses in writing. Management is responsible for internal control itself, but reporting its deficiencies is the auditor's job.\n\n**Providing unrestricted access to persons from whom evidence is needed.** This is the answer. Management acknowledges responsibility for providing the auditor with access to all relevant information of which it is aware, any additional information the auditor requests, and unrestricted access to persons within Bear from whom the auditor determines it necessary to obtain audit evidence. The other two management responsibilities in the letter are preparing and fairly presenting the statements under the applicable framework, and designing, implementing, and maintaining internal control relevant to their preparation.",
+      "text": "The answer is providing unrestricted access to persons from whom evidence is needed. It is one of management's responsibilities in the engagement letter; the others are the auditor's.\n\n**Obtaining reasonable assurance that the statements are free of material misstatement.** This is the auditor's objective, not something management acknowledges as its job.\n\n**Designing audit procedures responsive to the assessed risks of material misstatement.** This is one of the auditor's responsibilities listed in the engagement letter.\n\n**Communicating significant deficiencies in internal control in writing.** Reporting deficiencies is the auditor's job, though management is responsible for internal control itself.\n\n**Providing unrestricted access to persons from whom evidence is needed.** This is the answer. Management also acknowledges it prepares the statements and maintains internal control over their preparation.",
       "followups": [
         "What happens if management won't confirm these responsibilities later?",
         "Which representation items repeat these responsibilities?",
         "Why is management's responsibility called the \"premise\" of the audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00955.mcq-concept.v1",
+      "id": "MCQ-AUD-00955.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the premise on which an audit is conducted: the responsibilities management acknowledges in the engagement letter.\n\nAn audit only makes sense if management does its part. The auditor cannot form an opinion on statements nobody has taken responsibility for, under controls nobody maintains, with records it cannot see. So AU-C 210 requires the engagement letter to state that the audit is conducted on the basis that management acknowledges and understands three responsibilities:\n\n1. the preparation and fair presentation of the financial statements in accordance with the applicable financial reporting framework;\n2. the design, implementation, and maintenance of internal control relevant to the preparation and fair presentation of financial statements free from material misstatement, whether due to fraud or error; and\n3. providing the auditor with access to all relevant information, additional information the auditor requests, and unrestricted access to persons within the entity from whom the auditor determines it necessary to obtain evidence.\n\nThe same letter lists the auditor's own responsibilities: obtaining reasonable assurance, identifying and assessing risks and designing procedures that respond to them, and communicating significant deficiencies and material weaknesses in writing.\n\nSo the choices sort cleanly. Reasonable assurance, responsive procedures, and written communication of deficiencies belong to the auditor. Unrestricted access to people is part of management's third responsibility, which makes it the answer. Management confirms these responsibilities again at the end of the audit in the representation letter. See [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
+      "text": "An audit only works if management does its part. AU-C 210 requires the engagement letter to state that management acknowledges it is responsible for:\n\n1. Preparing and fairly presenting the statements under the framework.\n2. Designing, implementing, and maintaining relevant internal control.\n3. Providing all relevant information, additional requested information, and unrestricted access to people.\n\nThe auditor's duties, such as reasonable assurance and risk-based procedures, are listed separately. See [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
       "followups": [
         "Must every engagement letter state these responsibilities?",
         "Who signs the acknowledgment on Bear's engagement letter?",
         "Does management also acknowledge responsibility for preventing fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00955.mcq-explain-choices": 1,
-    "MCQ-AUD-00955.mcq-concept": 1,
+    "MCQ-AUD-00955.mcq-explain-choices": 2,
+    "MCQ-AUD-00955.mcq-concept": 2,
     "MCQ-AUD-00955.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "4663a1ed91a0",
   "answers": [
     {
-      "id": "MCQ-AUD-00133.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00133.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is keeping the whole file secure and retrievable until at least March 10, Year 9. For an issuer, AS 1215 requires retention for seven years from the report release date, March 10, Year 2, and throughout that period the file must stay complete, protected from unauthorized change, and retrievable, including after a move to a new system.\n\n**Keep the whole file secure and retrievable until at least March 10, Year 9.** This is the answer. It gets both parts right: the whole file, and seven years from the report release date.\n\n**Keep the whole file secure and retrievable until at least March 10, Year 7.** This applies the five-year minimum that AU-C 230 sets for nonissuers. Polar is an issuer, so seven years applies, and the file must be kept until at least March 10, Year 9.\n\n**Keep only the engagement completion document and the report until March 10, Year 9.** The date is right, but the content is not. Documentation may not be deleted or discarded during the retention period. The engagement completion document summarizes the significant findings and points to the workpapers; keeping only the summary would throw away what it points to.\n\n**Move only the workpapers that support the opinion, and delete the rest.** Nothing may be deleted from the file during the retention period, whatever the reason for the move. A system migration is a moment to make sure the whole file arrives complete and readable, not a chance to trim it.\n\nThe Year 5 move is the detail the question builds on. It falls inside the retention period, so the firm's duties to keep the file whole, protected, and retrievable go with it to the new system.",
+      "text": "The answer is to keep the whole file secure and retrievable until at least March 10, Year 9. AS 1215 requires seven years from the release date, March 10, Year 2.\n\n**Keep the whole file secure and retrievable until at least March 10, Year 9.** This is the answer. It gets both the content and the period right.\n\n**Keep the whole file secure and retrievable until at least March 10, Year 7.** This uses the five-year minimum for nonissuers, but Polar is an issuer.\n\n**Keep only the engagement completion document and the report until March 10, Year 9.** Nothing may be discarded during retention. The summary points to workpapers that must stay.\n\n**Move only the workpapers that support the opinion, and delete the rest.** A system move does not allow any deletion during the retention period.",
       "followups": [
         "How must the firm protect Polar's electronic file?",
         "What if paper workpapers are scanned during the move?",
         "Could the firm keep Polar's file longer than seven years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00133.mcq-concept.v1",
+      "id": "MCQ-AUD-00133.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what retaining audit documentation means. In plain English, keeping a file is not just storing it somewhere: the firm must keep all of it, keep it safe, and make sure someone can still open and read it years later.\n\nThe rules:\n\n- **How long.** For an issuer, AS 1215 requires retention for at least **seven years from the report release date**. For a nonissuer, AU-C 230 requires five years. Firms may keep files longer, and laws or regulators may require them to.\n- **How much.** The auditor must not delete or discard documentation before the end of the retention period. The whole file is retained, not a summary of it.\n- **How well.** Whether the file is on paper or electronic, the firm's quality management policies should keep it confidential, protect it from unauthorized changes, and make sure it can still be retrieved and read. For electronic files that usually means access controls and an audit trail, and scanned copies of paper documents should be complete and legible.\n\nPolar is an issuer, and its report was released March 10, Year 2, so the file must be kept until at least March 10, Year 9. The Year 5 move to a new document management system happens in the middle of that period. The firm must move the entire file, keep it protected from unauthorized change, and confirm that it can still be retrieved and read on the new system. See [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
+      "text": "Retaining a file means keeping all of it, safe and readable.\n\n- **How long.** At least **seven years from the report release date** for an issuer (AS 1215); five for a nonissuer (AU-C 230). Laws or regulators may require longer.\n- **How much.** The whole file. Nothing may be deleted before the period ends.\n- **How well.** Keep it confidential, protected from unauthorized change, and retrievable. For electronic files, that usually means access controls and an audit trail.\n\nSo the Year 5 system move must carry over the entire file, which is kept until at least March 10, Year 9.\n\nSee [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
       "followups": [
         "Why does an audit trail matter for electronic files?",
         "When did Polar's file have to be fully assembled?",
         "Does the retention period start at the report date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00133.mcq-explain-choices": 1,
-    "MCQ-AUD-00133.mcq-concept": 1,
+    "MCQ-AUD-00133.mcq-explain-choices": 2,
+    "MCQ-AUD-00133.mcq-concept": 2,
     "MCQ-AUD-00133.mcq-remember": 1
   }
 }

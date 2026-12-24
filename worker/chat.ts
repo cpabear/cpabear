@@ -314,6 +314,9 @@ async function savedTurns(env: Env, turns: SavedTurn[]): Promise<SavedExchange[]
         question: { id: parsed.question, picked: turn.picked },
         quotes: [],
         view: null,
+        // A saved answer about a simulation was written without the reader's
+        // responses, which come with the question that follows it.
+        withoutPick: question.kind === "simulation",
         ...(question.kind === "flashcard" ? turnedCard(parsed.question) : {}),
       },
     });

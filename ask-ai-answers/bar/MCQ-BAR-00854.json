@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00854.mcq-concept.v1",
+      "id": "MCQ-BAR-00854.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the bridge between the two sets of statements: total fund balances of the governmental funds and total net position of governmental activities.\n\nThe idea: both numbers measure the same funds' resources, but on different bases. Fund balances count only current financial resources. Net position counts everything the government owns and owes. So the bridge starts from fund balances and adds what the funds leave out: long-lived assets in, long-term and accrued liabilities out.\n\n| Item | Amount |\n|---|---:|\n| Total fund balances, governmental funds | $5,000,000 |\n| Add: capital assets, net ($55,000,000 - $15,000,000) | 40,000,000 |\n| Less: general obligation bonds payable | (18,000,000) |\n| Less: accrued interest payable on the bonds | (200,000) |\n| Total net position, governmental activities | $26,800,000 |\n\nEach line follows from the measurement focus. Capital assets are not current financial resources, so the funds leave them out; government-wide they are reported net of depreciation. Long-term debt is not reported in the funds either. Interest accrued on long-term debt is generally not recorded in the funds until it is due, but on the full accrual basis it is a liability now. See [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/government-wide-financial-statements#measurement-focus-and-basis-of-accounting).",
+      "text": "Fund balances count only current financial resources. Net position counts everything the government owns and owes. So the bridge from one to the other adds what the funds leave out:\n\n- Capital assets, net of depreciation, are added.\n- Long-term debt is subtracted.\n- Accrued interest is subtracted. The funds generally do not record it until it is due.\n\nSee [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/government-wide-financial-statements#measurement-focus-and-basis-of-accounting).",
       "followups": [
         "How is beginning net position found from fund balance?",
         "Where does the accrued interest show in the statement of activities?",
         "Why do the funds leave out long-term debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00854.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00854.mcq-explain-choices": 1,
-    "MCQ-BAR-00854.mcq-concept": 1,
+    "MCQ-BAR-00854.mcq-concept": 2,
     "MCQ-BAR-00854.mcq-steps": 1
   }
 }

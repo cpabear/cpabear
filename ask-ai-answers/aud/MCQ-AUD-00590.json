@@ -3,33 +3,33 @@
   "hash": "13507e6f5ec4",
   "answers": [
     {
-      "id": "MCQ-AUD-00590.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00590.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the team directs, supervises, and reviews the work as it would any team member's. IT auditors from the audit firm are members of the engagement team, so their work is handled like everyone else's on the team, and they must meet the firm's independence and quality management requirements.\n\n**Evaluate competence and objectivity as for a management's specialist.** That evaluation applies to a management's specialist, who works for the entity and produces information management uses. Honeycomb's IT auditor works for the audit firm and helps the team test Sloth's systems.\n\n**Direct, supervise, and review the work as for any team member.** This is the answer. The IT auditor tests the IT general controls and automated calculations in Sloth's billing system as part of the team, under the same direction, supervision, and review as the rest of the staff.\n\n**Use the work only after evaluating it under the rules for internal audit.** The rules for using internal audit apply to the entity's internal auditors. Honeycomb's IT auditor is not Sloth's employee and is part of the engagement team.\n\n**Refer to the IT auditor's work in the report.** The report does not refer to members of the engagement team, and the auditor keeps sole responsibility for the opinion.\n\nThe details of the work, IT general controls and automated calculations, describe when IT auditors are typically involved. They do not change how the team treats the work.",
+      "text": "The answer is that the team directs, supervises, and reviews the work as it would any team member's. IT auditors from the audit firm are part of the engagement team.\n\n**Evaluate competence and objectivity as for a management's specialist.** That is for someone working for the company. This IT auditor works for Honeycomb.\n\n**Direct, supervise, and review the work as for any team member.** This is the answer. The IT auditor is on the team and must also meet the firm's independence and quality management rules.\n\n**Use the work only after evaluating it under the rules for internal audit.** Those rules apply to the company's internal auditors, not to Honeycomb's own staff.\n\n**Refer to the IT auditor's work in the report.** The report does not mention team members, and Honeycomb keeps sole responsibility.",
       "followups": [
         "When is an IT auditor typically brought onto an engagement?",
         "Must the firm's IT auditor be independent of Sloth?",
         "Which IT general controls would the IT auditor test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00590.mcq-concept.v1",
+      "id": "MCQ-AUD-00590.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the engagement team treats the work of the firm's own IT auditors.\n\nThe auditor's treatment of others' work depends on whose people did it:\n\n| Whose work | Treatment |\n|---|---|\n| Members of the engagement team, including the firm's IT auditors | Directed, supervised, and reviewed |\n| The entity's internal audit function | Evaluated under AU-C 610 before use |\n| A management's specialist | Competence, capabilities, and objectivity evaluated; the work evaluated as evidence |\n\nIT auditors are professionals with specialized knowledge of information technology who help the team understand and test IT. They are typically involved when systems are complex, when IT general controls (access, program change, IT operations) must be evaluated, when automated application controls are tested, or when data integrity or cybersecurity is a concern. When they come from the audit firm, they are members of the engagement team: their work is directed, supervised, and reviewed like any other team member's, and they must meet the firm's independence and quality management requirements. The report does not mention them, and the auditor keeps sole responsibility for the opinion.\n\nApplied to Sloth: Honeycomb assigned one of its own IT auditors to test the IT general controls and automated calculations in Sloth's billing system. That person is part of the engagement team, so the team directs, supervises, and reviews the work as it would any team member's. See [IT Auditors on the Engagement Team](/aud/audit-evidence-and-procedures/using-the-work-of-others#it-auditors-on-the-engagement-team).",
+      "text": "How the auditor treats others' work depends on whose people did it:\n\n| Whose work | Treatment |\n|---|---|\n| Members of the engagement team, including the firm's IT auditors | Directed, supervised, and reviewed |\n| The entity's internal audit function | Evaluated under AU-C 610 before use |\n| A management's specialist | Competence, capabilities, and objectivity evaluated; the work evaluated as evidence |\n\nIT auditors help the team understand and test IT, especially IT general controls and automated controls. From the audit firm, they are team members, so the report does not mention them. Sloth's IT auditor is one of these. See [IT Auditors on the Engagement Team](/aud/audit-evidence-and-procedures/using-the-work-of-others#it-auditors-on-the-engagement-team).",
       "followups": [
         "Why test automated calculations in Sloth's billing system?",
         "Do IT auditors follow the firm's quality management policies?",
         "How is direct assistance like supervising an IT auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00590.mcq-explain-choices": 1,
-    "MCQ-AUD-00590.mcq-concept": 1,
+    "MCQ-AUD-00590.mcq-explain-choices": 2,
+    "MCQ-AUD-00590.mcq-concept": 2,
     "MCQ-AUD-00590.mcq-remember": 1
   }
 }

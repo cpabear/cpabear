@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00070",
+  "hash": "72ed76354dec",
+  "answers": [
+    {
+      "id": "TBS-REG-00070.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A partnership separates what it deducts in ordinary income from items partners treat themselves, and payments to partners follow their own rules.\n\n- **Guaranteed payments.** Fixed payments for services or capital, regardless of income, are deductible by the partnership. Partner health premiums count as payments for services.\n- **Separately stated.** Portfolio income, capital and Section 1231 items, and contributions.\n- **Self-employment.** General partners include their ordinary income and service payments. A limited partner's share of income is excluded.\n- **Distributions.** They are not deductions.\n\nHere, read the agreement to classify each payment before fixing the draft. See [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
+      "followups": [
+        "What makes a payment guaranteed?",
+        "Why are contributions separately stated?",
+        "How do nondeductible expenses affect partner basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00070.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Ordinary income (B2).** From the General Ledger Summary, deduct wages, the payments for services with Hana's premium, Lorna's capital payment, rent, depreciation, and half the meals: $1,240,000 - $410,000 - $134,000 - $6,000 - $66,000 - $38,000 - $4,000 = $582,000.\n2. **Services payments (B3).** Payments for services that do not depend on income are guaranteed, including Hana's health premium: $72,000 + $48,000 + $14,000 = $134,000.\n3. **Capital payment (B4).** Lorna receives a fixed return on capital whether or not there is income: 6% × $100,000 = $6,000.\n4. **Contributions (B5).** The partnership cannot deduct them, so report the $5,000 here for the partners to use.\n5. **Self-employment (B6).** General partners include their 90% of ordinary income, 90% × $582,000 = $523,800, plus their service payments of $134,000, for $657,800.\n6. **Nondeductible (B7).** Add the disallowed half of meals, $4,000, to the $2,500 fine, giving $6,500.\n7. **Distributions (B8).** Report only the $150,000 of profit distributions, because Lorna's $6,000 is a guaranteed payment.\n8. **Hana's income (B9).** Hana's box 1 is her 45% share of ordinary income: 45% × $582,000 = $261,900.\n9. **Hana's self-employment (B10).** Add her guaranteed payments for services to her share of income: $261,900 + $72,000 + $14,000 = $347,900.",
+      "followups": [
+        "Why is Hana's premium not an employee benefit?",
+        "Why is Lorna's share not self-employment income?",
+        "Why is the truck loss left out of ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00070.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Partnership Agreement Excerpts.** These classify the payments to partners. Note each partner's role and percentage, the services pay, the health premium, Lorna's return, and whether each depends on income. Distributions of profits follow a separate clause.\n\n**General Ledger Summary.** This supplies the amounts. Decide for each account whether it is in ordinary income, separately stated, nondeductible, or a distribution. The employee count and interest expense change no response.\n\n**Draft Form 1065 Summary.** Compare each line with the two other exhibits. The preparer's notes explain the staff accountant's choices about Lorna, and you must test each one. The schedules diagnostic about total receipts changes no response.",
+      "followups": [
+        "What is the difference between a guaranteed payment and distribution?",
+        "How are a limited partner's earnings treated?",
+        "What happens to a Section 1231 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00070.tbs-concept": 1,
+    "TBS-REG-00070.tbs-steps": 1,
+    "TBS-REG-00070.tbs-exhibits": 1
+  }
+}

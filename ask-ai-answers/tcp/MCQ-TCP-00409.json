@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00409.mcq-concept.v1",
+      "id": "MCQ-TCP-00409.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the excess business loss limit of §461(l), the fourth and last of the loss limits.\n\nIn plain English, a noncorporate taxpayer can use business losses to offset other income, such as wages and investment income, only up to a fixed amount each year. Anything above that waits a year as part of a net operating loss.\n\nThe rule:\n\n- It applies after the basis, at-risk, and passive activity limits, to the loss that cleared them.\n- The excess business loss is business deductions minus business income, to the extent the difference exceeds the threshold for the year: $264,000 for a single taxpayer in 2027, as the stem gives it.\n- Business items from all of the taxpayer's businesses are combined. Wages are not business income.\n- The excess joins the next year's net operating loss carryforward.\n\n| Marcus's 2027 | Amount |\n|---|---:|\n| Loss from Cub Entertainment | $400,000 |\n| Less consulting income | (30,000) |\n| Net business loss | $370,000 |\n| Less 2027 threshold | (264,000) |\n| Excess business loss | $106,000 |\n\nThe two traps are the wages and the year. The $100,000 of wages from Cub feels like business income because it comes from the same company, but it is income from being an employee. And the threshold is indexed, so the year the loss arises decides which figure applies.\n\nSo the excess business loss is $106,000. See [The Four Loss Limits](/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-four-loss-limits).",
+      "text": "The excess business loss limit (§461(l)) is the last of the four loss limits. It caps how much business loss a noncorporate taxpayer can use against other income, such as wages, in one year.\n\n- It applies only to losses that cleared the basis, at-risk, and passive limits.\n- Income and deductions from all the taxpayer's businesses are combined. Wages are not business income.\n- The loss beyond the year's threshold joins the net operating loss carried to the next year.\n\nSo Marcus nets the consulting income against the loss, ignores his wages, and uses the 2027 threshold. See [The Four Loss Limits](/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-four-loss-limits).",
       "followups": [
         "Why does §461(l) come after the passive limit?",
         "Is the excess business loss limit permanent?",
         "Which form reports the excess business loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00409.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00409.mcq-explain-choices": 1,
-    "MCQ-TCP-00409.mcq-concept": 1,
+    "MCQ-TCP-00409.mcq-concept": 2,
     "MCQ-TCP-00409.mcq-steps": 1
   }
 }

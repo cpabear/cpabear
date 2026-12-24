@@ -3,33 +3,33 @@
   "hash": "9cd5fcd6e6d5",
   "answers": [
     {
-      "id": "MCQ-AUD-00006.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00006.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Scope and Nature of Services. It is the principle that calls on members in public practice to consider all of the principles when deciding which services to provide to a client.\n\n**Due Care.** Due Care calls for following technical and ethical standards and continually improving competence. It governs how a member performs the work, not which services to offer.\n\n**Objectivity and Independence.** This principle calls for objectivity, freedom from conflicts of interest, and independence when providing attest services. It is plainly relevant to offering consulting to an audit client, which is what makes it tempting, but it is one of the principles to weigh, not the one that tells members to weigh them all.\n\n**The Public Interest.** This principle asks members to act in a way that serves the public, including clients, investors, creditors, employers, and governments. It is a general duty, not a specific instruction about choosing services.\n\n**Scope and Nature of Services.** This is the answer. A member in public practice considers all of the principles (Responsibilities, The Public Interest, Integrity, Objectivity and Independence, and Due Care) when deciding the scope and nature of the services to provide, which is exactly the decision Honeycomb faces with the consulting service for Panda.\n\nThe principles are not enforceable on their own, but they guide the rules that apply to the service, such as the independence requirements for nonattest services.",
+      "text": "The answer is Scope and Nature of Services. This principle tells members in public practice to consider all the principles when deciding which services to provide.\n\n**Due Care.** It covers following standards and improving competence: how work is done, not which services to offer.\n\n**Objectivity and Independence.** It calls for objectivity, no conflicts of interest, and independence for attest services. It matters here, but it is one principle to weigh, not the one that says to weigh them all.\n\n**The Public Interest.** It asks members to serve the public. It is a general duty, not an instruction about choosing services.\n\n**Scope and Nature of Services.** This is the answer. It sends Honeycomb back through all the principles before offering Panda the new service.",
       "followups": [
         "Are the principles enforceable on their own?",
         "How does independence of mind differ from independence in appearance?",
         "What conditions let a firm consult for an audit client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00006.mcq-concept.v1",
+      "id": "MCQ-AUD-00006.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the six principles of the AICPA Code and what each one is for. The principles describe the kind of professional the rules are trying to produce. They are not enforceable on their own, but they guide the rules.\n\n| Principle | What it asks of members |\n|---|---|\n| Responsibilities | Exercise sensitive professional and moral judgment in all activities |\n| The Public Interest | Act in a way that serves the public: clients, investors, creditors, employers, and governments |\n| Integrity | Be honest and candid within the limits of client confidentiality, never putting personal gain ahead of the public trust |\n| Objectivity and Independence | Be objective and free of conflicts of interest and, in public practice, independent when providing attest services |\n| Due Care | Follow technical and ethical standards and keep improving competence |\n| Scope and Nature of Services | In public practice, consider all of the principles when deciding which services to provide |\n\nMost of the principles describe how to act. The last one is different: it is about the decision to take on a service at all, and it works by sending the member back through the other five.\n\nHoneycomb is deciding whether to offer Panda, an audit client, a new IT consulting service. Independence is clearly part of that decision, but the principle that specifically tells Honeycomb to weigh independence, along with everything else, when choosing services is Scope and Nature of Services. See [The Six Principles](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-six-principles).",
+      "text": "The six principles are not enforceable on their own, but they guide the rules.\n\n| Principle | What it asks |\n|---|---|\n| Responsibilities | Professional and moral judgment |\n| The Public Interest | Serve the public |\n| Integrity | Honesty, within confidentiality |\n| Objectivity and Independence | No conflicts; independence for attest work |\n| Due Care | Standards and competence |\n| Scope and Nature of Services | Weigh all principles when choosing services |\n\nOnly the last is about whether to take on a service at all, which is Honeycomb's decision. See [The Six Principles](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-six-principles).",
       "followups": [
         "How do principles differ from rules and interpretations?",
         "What must Panda do for the consulting to be allowed?",
         "Which principle covers honesty within the limits of confidentiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00006.mcq-explain-choices": 1,
-    "MCQ-AUD-00006.mcq-concept": 1,
+    "MCQ-AUD-00006.mcq-explain-choices": 2,
+    "MCQ-AUD-00006.mcq-concept": 2,
     "MCQ-AUD-00006.mcq-remember": 1
   }
 }

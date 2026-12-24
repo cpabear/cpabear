@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01578.mcq-concept.v1",
+      "id": "MCQ-AUD-01578.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how to size a nonstatistical sample for a test of details with the AICPA's audit sampling guide.\n\nThe idea: a nonstatistical sample still needs a size, and it should be about as large as a well-designed statistical sample for the same test. The guide's formula ties the size to the same factors that drive a statistical sample.\n\nThe rule: sample size = population recorded amount ÷ tolerable misstatement × assurance factor. Two details matter. The population amount excludes the items the auditor will test in full, because those are not part of the sample. The assurance factor reflects two judgments: the assessed risk of material misstatement, and the risk that other substantive procedures aimed at the same assertion will fail to detect a material misstatement. It is 3.0 when both are at the maximum and falls to 1.0 when both are low.\n\nApplied to Panda: the population to sample is $4,500,000 - $1,500,000 = $3,000,000. Dividing by tolerable misstatement gives $3,000,000 ÷ $75,000 = 40, and with both risks at the maximum the factor is 3.0, so the sample is 120 balances. The auditor also confirms the 15 balances over $100,000, for 135 confirmations in all. The result is a guide, and the auditor can adjust it with judgment.\n\nSee [Sizing a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#sizing-a-nonstatistical-sample).",
+      "text": "The AICPA guide's formula for a nonstatistical test of details is:\n\nSample size = Population recorded amount ÷ Tolerable misstatement × Assurance factor\n\nItems tested in full are excluded from the population amount. The assurance factor reflects the assessed risk of material misstatement, and the risk that other substantive procedures for the same assertion miss one. It is 3.0 when both are at the maximum and 1.0 when both are low.\n\nFor Panda, the sampled population is $4,500,000 - $1,500,000 = $3,000,000. The sample is $3,000,000 ÷ $75,000 × 3.0 = 120. Add the 15 large balances for 135 confirmations. Judgment can adjust the result. See [Sizing a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#sizing-a-nonstatistical-sample).",
       "followups": [
         "Why should a nonstatistical sample match a statistical one's size?",
         "Why are items tested in full left out of the population?",
         "How are misstatements in the large balances evaluated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01578.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01578.mcq-explain-choices": 1,
-    "MCQ-AUD-01578.mcq-concept": 1,
+    "MCQ-AUD-01578.mcq-concept": 2,
     "MCQ-AUD-01578.mcq-steps": 1
   }
 }

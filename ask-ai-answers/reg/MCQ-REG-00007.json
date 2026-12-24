@@ -3,33 +3,33 @@
   "hash": "e7bcd5659937",
   "answers": [
     {
-      "id": "MCQ-REG-00007.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00007.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to return Bear's records promptly, while holding back the return until it is paid. Under Circular 230 §10.28, a practitioner must return a client's records on request, even during a fee dispute, but the return it prepared and is withholding pending payment is not a client record.\n\n**Keep everything until Bear pays.** This uses the client's own records as leverage for the fee, which is exactly what Circular 230 forbids. A fee dispute does not suspend the duty to return records.\n\n**Return only the documents Bear must attach to its return, and let Bear review the rest.** This is a real rule, but for a different state. The duty narrows to attachments plus reasonable access only where state law lets a practitioner keep a client's records during a fee dispute. Here state law does not, so the full duty applies.\n\n**Return Bear's records promptly, and hold back the return until paid.** This is the answer. The bank statements, Forms 1099, and prior-year returns Bear provided are client records, needed to comply with its federal tax obligations, so the CPA must return them promptly, though it may keep copies. This year's return is the CPA's own work product, prepared but not yet delivered, so it may withhold it until Bear pays the $9,000.\n\n**Return Bear's records and also deliver the completed return.** This treats the CPA's work product as a client record. A return the practitioner prepared and is withholding until it is paid for is not one, so only Bear's own documents must go back.",
+      "text": "The answer is to return Bear's records promptly, while holding back the return until it is paid. A client's own records must go back on request, even during a fee dispute.\n\n**Keep everything until Bear pays.** A fee dispute does not suspend the duty to return a client's records.\n\n**Return only the documents Bear must attach to its return, and let Bear review the rest.** This applies only where state law lets a practitioner keep a client's records during a fee dispute. This state does not.\n\n**Return Bear's records promptly, and hold back the return until paid.** This is the answer. Bear provided the bank statements, Forms 1099, and prior-year returns, so they go back. The CPA may keep copies.\n\n**Return Bear's records and also deliver the completed return.** The undelivered return is the CPA's own work, not a client record, so it may be withheld until the $9,000 is paid.",
       "followups": [
         "Can the CPA keep copies of Bear's bank statements?",
         "Could the CPA be sanctioned for keeping Bear's records?",
         "What if state law let the CPA keep the records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00007.mcq-concept.v1",
+      "id": "MCQ-REG-00007.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the client records rule in Circular 230 §10.28. In plain English, a practitioner may not hold a client's own papers hostage over a fee, because the client needs them to meet its tax obligations. What the practitioner made, and has not been paid for, is a different matter.\n\nThe rule sorts documents into two groups:\n\n| Client records (return on request) | Practitioner's work product (may withhold until paid) |\n|---|---|\n| Documents the client provided, such as bank statements, Forms 1099, and prior-year returns | A return the practitioner prepared but has not delivered and is withholding pending payment |\n\nAt the client's request, the practitioner must promptly return the client's records needed to comply with federal tax obligations, even during a fee dispute, and may keep copies. One variation depends on state law: if state law lets a practitioner keep a client's records during a fee dispute, Circular 230 requires the practitioner to return only the records the client must attach to its return, while giving the client reasonable access to review and copy the rest.\n\nBear's state gives the CPA no such right, so the full rule applies. Bear's bank statements, Forms 1099, and prior-year returns go back promptly. The current-year return, which the CPA prepared and has not delivered, may stay with the CPA until Bear pays the $9,000 fee. See [Fees, Records, and Advertising](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising).",
+      "text": "A practitioner may not hold a client's own papers over a fee, because the client needs them to meet its tax obligations. The practitioner's unpaid work is different.\n\n| Client records (return on request) | Practitioner's work product (may withhold until paid) |\n|---|---|\n| Documents the client provided, such as bank statements, Forms 1099, and prior-year returns | A return the practitioner prepared but has not delivered and is withholding pending payment |\n\nClient records go back promptly on request, though the practitioner may keep copies.\n\nState law can narrow this duty. If it lets a practitioner keep a client's records during a fee dispute, only those the client must attach to its return go back, with reasonable access to review and copy the rest. Bear's state has no such law. See [Fees, Records, and Advertising](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising).",
       "followups": [
         "Can a CPA charge any fee it likes for a return?",
         "Could the firm's managing partner be disciplined for this?",
         "Does the Code also require keeping a copy of returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00007.mcq-explain-choices": 1,
-    "MCQ-REG-00007.mcq-concept": 1,
+    "MCQ-REG-00007.mcq-explain-choices": 2,
+    "MCQ-REG-00007.mcq-concept": 2,
     "MCQ-REG-00007.mcq-remember": 1
   }
 }

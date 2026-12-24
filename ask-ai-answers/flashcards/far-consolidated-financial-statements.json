@@ -453,9 +453,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-consolidated-financial-statements.profit-in-beginning-inventory.card-matters.v1",
+          "id": "far-consolidated-financial-statements.profit-in-beginning-inventory.card-matters.v2",
           "preset": "card-matters",
-          "text": "Forget this step, and the profit is lost for good. Last year's worksheet took it out of income, and this year's never puts it back, so the group sells the goods to a real customer and reports too little for it. Cost of goods sold is too high by the whole amount, in the year the sale was finally made.\n\nThe reason people forget is that worksheets start fresh each year from the two companies' own books, and neither set of books mentions the hold. In a steady business the beginning and ending amounts almost cancel. When inventory is shrinking, income can be well below what it should be.",
+          "text": "Skip this step and last year's deferred profit is lost: it was removed then and never put back, so cost of goods sold is overstated. It is easy to forget because neither company's books show it.",
           "followups": [
             "What is unrealized profit?",
             "Why is the profit deferred in the first place?",
@@ -468,7 +468,7 @@
       "versions": {
         "far-consolidated-financial-statements.profit-in-beginning-inventory.card-plain": 1,
         "far-consolidated-financial-statements.profit-in-beginning-inventory.card-example": 1,
-        "far-consolidated-financial-statements.profit-in-beginning-inventory.card-matters": 1
+        "far-consolidated-financial-statements.profit-in-beginning-inventory.card-matters": 2
       }
     },
     {

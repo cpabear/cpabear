@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00480.mcq-concept.v2",
+      "id": "MCQ-TCP-00480.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the three-part test for unrelated business income, applied line by line within one activity.\n\nThe tax exists for fairness: an exempt organization should not have a tax advantage over a taxable business when it competes in a commercial activity. So income is unrelated business income only if all three elements are present:\n\n1. **Trade or business:** an activity carried on to produce income from selling goods or performing services.\n2. **Regularly carried on:** with frequency and continuity comparable to similar commercial activities.\n3. **Not substantially related:** the activity does not contribute importantly to the exempt purpose. Using the profits for exempt purposes is not enough.\n\nThe museum's shop is a business, and with paid staff open six days a week, it is regularly carried on. So the answer turns on the third element, applied to each line of goods:\n\n| Line | Contributes to education? | Unrelated business income |\n|---|---|---:|\n| Art books about the collection | Yes | $0 |\n| Reproductions of paintings in the collection | Yes | 0 |\n| Souvenir apparel and novelties | No | 60,000 |\n\nThe total is $60,000. That the profits pay for school programs does not change the answer, because relatedness depends on what is sold, not on where the money goes. See [What Makes Income Unrelated](/tcp/entity-tax-compliance/tax-exempt-organizations#what-makes-income-unrelated).",
+      "text": "Income is unrelated business income only if the activity is a **trade or business**, is **regularly carried on**, and is **not substantially related** to the exempt purpose, meaning it does not contribute importantly to it. Using the profits for that purpose is not enough.\n\nThe shop is a business that is regularly carried on, so relatedness decides, line by line. Art books and reproductions of the collection are educational. The $60,000 of souvenirs is not, so only it is unrelated business income. See [What Makes Income Unrelated](/tcp/entity-tax-compliance/tax-exempt-organizations#what-makes-income-unrelated).",
       "followups": [
         "Why doesn't funding school programs make the sales related?",
         "What tax rate applies to the museum's UBTI?",
         "Would selling donated clothing in the shop be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00480.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00480.mcq-explain-choices": 2,
-    "MCQ-TCP-00480.mcq-concept": 2,
+    "MCQ-TCP-00480.mcq-concept": 3,
     "MCQ-TCP-00480.mcq-steps": 2
   }
 }

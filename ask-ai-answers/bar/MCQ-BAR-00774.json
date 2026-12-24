@@ -3,33 +3,33 @@
   "hash": "3e9cd8217097",
   "answers": [
     {
-      "id": "MCQ-BAR-00774.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00774.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The six months ended June 30, Year 2 and Year 1.\" In a Form 10-Q, the statement of cash flows covers the year to date, compared with the same period of the preceding year.\n\n**The three months ended June 30, Year 2 and Year 1.** This gives the statement of cash flows a quarter-only column. Article 10 has none: interim cash flows run from the start of the fiscal year.\n\n**The three and six months ended June 30, Year 2 and Year 1.** These are the income statement's periods, which show both the quarter and the year to date. The statement of cash flows shows the year to date only.\n\n**The six months ended June 30, Year 2 and Year 1.** This is the answer. Grizzly's fiscal year began January 1, so at June 30 the year to date is six months. The comparative column is the same six months a year earlier.\n\n**The six months ended June 30, Year 2, and the year ended December 31, Year 1.** This borrows the balance sheet's comparison with the end of the preceding fiscal year. The statement of cash flows compares like periods: the six months ended June 30, Year 1.\n\nThe 40-day filing deadline is there to distract. It follows from Grizzly's status as an accelerated filer and has no effect on the periods presented.",
+      "text": "The answer is \"The six months ended June 30, Year 2 and Year 1.\" In a Form 10-Q, cash flows cover the year to date, compared with the same period a year earlier.\n\n**The three months ended June 30, Year 2 and Year 1.** This shows only the quarter. Article 10 has no quarter-only cash flow statement.\n\n**The three and six months ended June 30, Year 2 and Year 1.** These are the income statement's periods. Cash flows show the year to date only.\n\n**The six months ended June 30, Year 2 and Year 1.** This is the answer. Grizzly's year began January 1, so the year to date is six months, beside the same six months of Year 1.\n\n**The six months ended June 30, Year 2, and the year ended December 31, Year 1.** A year-end comparison belongs to the balance sheet. Cash flows compare periods of equal length.",
       "followups": [
         "Which balance sheets does Grizzly's second-quarter 10-Q present?",
         "Must the interim statements in a 10-Q be audited?",
         "Why is there no quarter-only cash flow column?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00774.mcq-concept.v1",
+      "id": "MCQ-BAR-00774.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the periods Article 10 of Regulation S-X requires in a quarterly report on Form 10-Q.\n\nInterim statements are lighter than annual ones. They may be condensed to their major captions, their notes may be shortened because readers are presumed to have the latest audited annual statements, and they are reviewed by an independent accountant rather than audited. Each statement also has its own set of periods:\n\n| Statement | Periods presented |\n|---|---|\n| Balance sheet | End of the most recent quarter and end of the preceding fiscal year |\n| Income statement (and comprehensive income) | The quarter and the year to date, each with the same period of the preceding year |\n| Statement of cash flows | The year to date, with the same period of the preceding year |\n\nThe statement of cash flows is the one that drops the quarter-only column. It reports only the cumulative year to date.\n\nFor Grizzly's quarter ended June 30, Year 2, the year to date is January 1 to June 30, six months. So the 10-Q presents cash flows for the six months ended June 30, Year 2, beside the six months ended June 30, Year 1. Grizzly's 40-day deadline, set by its filer status, changes when it files, not what periods it shows. That is why the answer is the six months ended June 30, Year 2 and Year 1. See [Interim Financial Statements (Article 10)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#interim-financial-statements-article-10).",
+      "text": "Article 10 of Regulation S-X sets the periods for each statement in a Form 10-Q:\n\n| Statement | Periods presented |\n|---|---|\n| Balance sheet | End of the most recent quarter and end of the preceding fiscal year |\n| Income statement (and comprehensive income) | The quarter and the year to date, each with the same period of the preceding year |\n| Statement of cash flows | The year to date, with the same period of the preceding year |\n\nSo cash flows have no quarter-only column, only the year to date. For Grizzly, that is January 1 to June 30, six months, in both Year 2 and Year 1. Its filer status sets the filing deadline, not the periods.\n\nSee [Interim Financial Statements (Article 10)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#interim-financial-statements-article-10).",
       "followups": [
         "What periods would the third-quarter 10-Q's income statement show?",
         "When is a balance sheet a year earlier added?",
         "Who reviews the interim statements before Grizzly files?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00774.mcq-explain-choices": 1,
-    "MCQ-BAR-00774.mcq-concept": 1,
+    "MCQ-BAR-00774.mcq-explain-choices": 2,
+    "MCQ-BAR-00774.mcq-concept": 2,
     "MCQ-BAR-00774.mcq-remember": 1
   }
 }

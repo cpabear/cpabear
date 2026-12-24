@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00306.mcq-concept.v1",
+      "id": "MCQ-REG-00306.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what becomes of a loss that §267 disallows. Marcus cannot deduct a loss on selling to his son. The Code gives the family a limited second chance: the loss does not move into Jordan's basis, but Jordan may use it to reduce a gain when he later sells to an unrelated party, though not below zero. It never creates or increases a loss for Jordan.\n\nSo the disallowed loss works only as a shield against the buyer's future gain, and whatever the gain does not use is gone.\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Marcus's disallowed loss | $30,000 - $45,000 | $15,000 |\n| Jordan's basis | His cost | 30,000 |\n| Jordan's realized gain | $38,000 - $30,000 | 8,000 |\n| Disallowed loss used | Limited to the gain | 8,000 |\n| Jordan's recognized gain | $8,000 - $8,000 | 0 |\n| Loss lost permanently | $15,000 - $8,000 | 7,000 |\n\nCompare a wash sale, where the whole disallowed loss is added to the basis of the replacement shares and nothing is lost. Under §267, Jordan's $8,000 gain is the most of Marcus's loss that can ever be used, so the other $7,000 is lost permanently. See [Related Party Losses (§267)](/reg/property-transactions/gains-and-losses#related-party-losses-267).",
+      "text": "A loss on a sale to a son is disallowed under §267. Marcus cannot deduct it, and it is not added to Jordan's basis.\n\nJordan gets a limited second chance. On a later sale to an unrelated buyer, Jordan can use Marcus's loss to reduce a **gain**, but not below zero. It never creates or increases a loss. Whatever the gain does not use is gone.\n\nHere the gain is $8,000, so only that much of the $15,000 is ever used. A wash sale differs: the whole loss goes into the new shares' basis.\n\nSee [Related Party Losses (§267)](/reg/property-transactions/gains-and-losses#related-party-losses-267).",
       "followups": [
         "Who are related parties under §267?",
         "Why doesn't Jordan's basis include his father's loss?",
         "Does §267 apply to a sale to a controlled corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00306.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00306.mcq-explain-choices": 1,
-    "MCQ-REG-00306.mcq-concept": 1,
+    "MCQ-REG-00306.mcq-concept": 2,
     "MCQ-REG-00306.mcq-steps": 1
   }
 }

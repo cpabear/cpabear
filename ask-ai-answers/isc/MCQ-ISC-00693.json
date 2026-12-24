@@ -3,33 +3,33 @@
   "hash": "a109b5b68c39",
   "answers": [
     {
-      "id": "MCQ-ISC-00693.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00693.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the draft is last year's description with new period dates. A rolled-forward description misses exactly what is new in the year, and Kodiak's year brought a new storage vendor and a reorganization, the kinds of things DC7 and DC9 ask about.\n\n**The draft is organized by the components of internal control.** Management may organize the description however it likes, as long as every required disclosure appears. The structure says nothing about whether disclosures are missing.\n\n**The security team drafted the incident section from the incident log.** Drawing the incident disclosures from the incident log and the people who handle incidents is what a sound process does. It lowers the risk of omissions, not raises it.\n\n**Each control owner reviewed the description of the control.** Review by the people who perform the controls makes the control descriptions more likely to be accurate. A sound process includes a review like this by someone outside the drafting team before management signs its assertion.\n\n**The draft is last year's description with new period dates.** This is the answer. Last year's description could not know about the backup vendor Kodiak added or the operations team it reorganized in Year 2. Copied forward, the draft will likely omit the new storage vendor, which DC7 asks about if its controls are needed to meet the commitments, and the significant changes during the period, which DC9 asks about. The service auditor responds by planning more procedures on those disclosures.\n\nThe 300 customers do not affect the answer.",
+      "text": "The answer is that the draft is last year's description with new period dates. A rolled-forward draft misses what is new, and Year 2 brought a new storage vendor and a reorganization.\n\n**The draft is organized by the components of internal control.** Any structure is fine if every required disclosure appears.\n\n**The security team drafted the incident section from the incident log.** That is sound practice and lowers the risk of omissions.\n\n**Each control owner reviewed the description of the control.** Review by the people who perform the controls makes the descriptions more accurate.\n\n**The draft is last year's description with new period dates.** This is the answer. It will likely omit the new vendor (DC7, if its controls are needed to meet commitments) and the significant changes (DC9). The service auditor plans more procedures there.",
       "followups": [
         "What procedures would the service auditor add for DC7 and DC9?",
         "What does a sound description process look like?",
         "Is a new backup vendor always a subservice organization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00693.mcq-concept.v1",
+      "id": "MCQ-ISC-00693.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how management's process for preparing the description affects the risk that it is wrong.\n\nThe idea: the description is management's, and so is the work of getting it right. Management needs a process that gives it a reasonable basis for asserting that the description meets the criteria. The service auditor's understanding of the system includes how that process worked, because a weak process makes misstatements more likely and calls for more corroboration.\n\nThe rule, in two lists:\n\n| Signs of a sound process | Signs of a weak one |\n|---|---|\n| Commitments from the contracts and the legal team | Last year's description rolled forward with only the dates changed |\n| Incidents from the incident log and the security team | A draft written by marketing staff who do not operate the system |\n| Changes from the change records, vendors from procurement and the vendor list | No review by the people who perform the controls |\n| Each control from the people who perform it, then review by someone outside the drafting team | |\n\nA rolled-forward description is especially risky, because what it misses is exactly what is new in the year: the incidents, the vendors, and the significant changes.\n\nKodiak moved its backups to a new storage vendor and reorganized its operations team during Year 2. Its other facts (a new structure, an incident section drawn from the log, review by control owners) are signs of a sound process. The copied draft is the one fact that makes omissions under DC7 and DC9 likely, so it most increases the risk. See [Management's Process for Preparing the Description](/isc/soc-engagements/the-system-description#managements-process-for-preparing-the-description).",
+      "text": "Management needs a process that gives it a reasonable basis for asserting that the description meets the criteria. A weak process makes misstatements more likely and calls for more corroboration.\n\nA sound process draws commitments from contracts, incidents from the incident log, changes from change records, and vendors from the vendor list. Each control comes from the people who perform it, with review by someone outside the drafting team.\n\nWarning signs include a draft rolled forward with only new dates, or one written by people who do not operate the system. A rolled-forward draft misses the year's new incidents, vendors, and changes.\n\nSee [Management's Process for Preparing the Description](/isc/soc-engagements/the-system-description#managements-process-for-preparing-the-description).",
       "followups": [
         "What did Panda Industries' rolled-forward draft likely miss?",
         "Who should review the draft before management signs?",
         "Which records reveal changes the change log missed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00693.mcq-explain-choices": 1,
-    "MCQ-ISC-00693.mcq-concept": 1,
+    "MCQ-ISC-00693.mcq-explain-choices": 2,
+    "MCQ-ISC-00693.mcq-concept": 2,
     "MCQ-ISC-00693.mcq-remember": 1
   }
 }

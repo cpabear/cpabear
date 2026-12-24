@@ -3,16 +3,16 @@
   "hash": "19a44a96ec26",
   "answers": [
     {
-      "id": "MCQ-BAR-00179.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00179.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is purchasing, because its choice of resin caused the rework. Responsibility follows control, and the extra hours trace back to a purchasing decision.\n\n**The molding supervisors, because they direct the crews' hours.** Production usually answers for labor efficiency, and the variance appears in its report. But the extra hours came from reworking parts made with resin that purchasing chose without consulting production. The supervisors did not control the resin, so they could not have avoided the rework.\n\n**The personnel department, because it sets the crews' wage rates.** Wage rates affect the labor rate variance, not the number of hours worked. This variance came from rework, not from pay.\n\n**No one, because the variance offsets the favorable price variance.** The linked variances should be judged together, but that is a reason to charge the whole decision to the manager who made it, not to excuse it. Whether the price saving covers the $8,000 is a separate question, and the cost does not disappear either way.\n\n**Purchasing, because its choice of resin caused the rework.** This is the answer. The cheaper resin cracked more often, and the crews spent extra hours reworking parts. The manager who chose it, and who was rewarded for the favorable price variance, should answer for the efficiency variance it caused.\n\nThis is the classic chain of interrelated variances: a favorable materials price variance followed by unfavorable quantity and labor efficiency variances. A bonus tied only to price variances is what invited the switch.",
+      "text": "The answer is purchasing, because its choice of resin caused the rework. Responsibility follows control.\n\n**The molding supervisors, because they direct the crews' hours.** They usually answer for efficiency, but they did not choose the resin.\n\n**The personnel department, because it sets the crews' wage rates.** Wage rates affect the rate variance, not hours worked.\n\n**No one, because the variance offsets the favorable price variance.** Linked variances are judged together, but that puts the whole decision on whoever made it. The cost does not disappear.\n\n**Purchasing, because its choice of resin caused the rework.** This is the answer. Its cheaper resin cracked more, causing the extra hours.",
       "followups": [
         "Should the purchasing bonus depend on price variances alone?",
         "Who answers for the extra resin scrapped in molding?",
         "How should management judge the switch overall?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00179.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00179.mcq-explain-choices": 1,
+    "MCQ-BAR-00179.mcq-explain-choices": 2,
     "MCQ-BAR-00179.mcq-concept": 1,
     "MCQ-BAR-00179.mcq-remember": 1
   }

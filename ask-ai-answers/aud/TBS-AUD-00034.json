@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00034",
+  "hash": "a5adaa9f927e",
+  "answers": [
+    {
+      "id": "TBS-AUD-00034.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A misstatement can be material because of its nature, even when its amount is below materiality.\n\n- **Types.** Factual means there is no doubt. Judgmental comes from a management estimate the auditor finds unreasonable. Projected is the auditor's estimate for a whole population from a sample.\n- **Accumulation.** The auditor accumulates all misstatements except those that are clearly trivial.\n- **Qualitative factors.** A misstatement that hides a loan covenant breach can be material whatever its size.\n\nFor Larchmont, carry each item to the summary at the right amount, then test both income and the current ratio. See [Qualitative Factors](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors).",
+      "followups": [
+        "What makes a misstatement judgmental rather than factual?",
+        "When is a misstatement clearly trivial?",
+        "What other qualitative factors matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00034.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Roof repair (B2, C2).** The misstatement is factual, because the work was done in December and the invoice fixes the amount. Leaving out the expense overstates Year 2 income by $46,000.\n2. **Inventory (B3, C3).** The misstatement is projected, because it comes from a sample. Carry the $72,000 population estimate, which already includes the $9,000 found, as an overstatement.\n3. **Warranty (B4, C4).** It is judgmental. Management's $180,000 is below the team's range, so measure to the nearest end: $215,000 - $180,000 = $35,000.\n4. **Note payable (B5, C5).** Reporting the $150,000 due in June as long-term is a factual classification error. No revenue or expense changes, so enter 0 for income.\n5. **Supplies (B6, C6).** The $4,000 is below the $13,000 clearly trivial threshold in the Materiality Memo, so it is not accumulated on the summary. Enter 0, even though the item would overstate income.\n6. **Corrected ratio (B2 of the second table).** Current assets are $4,100,000 - $72,000 = $4,028,000. Current liabilities are $3,200,000 plus the $46,000 payable, $35,000 warranty, and $150,000 note: $3,431,000. Dividing gives 1.17. Freight-in is already corrected.\n7. **Conclusion (B3).** The income effect is $46,000 + $72,000 + $35,000 = $153,000, below materiality of $260,000. But the ratio drops under the 1.25 covenant, so the misstatements are material.",
+      "followups": [
+        "Why isn't the freight-in error on the summary?",
+        "Why use the nearest end of the range?",
+        "How does a covenant breach affect materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00034.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Materiality Memo.** Use the year-end figures, not the planning ones, to judge each item and the total. The clearly trivial threshold decides what goes on the summary. The last paragraph shows who relies on the statements.\n\n**Misstatements Identified.** This feeds Part 1. For each of the first five findings, ask how certain the amount is and whether it rests on a sample or an estimate. Then decide whether it touches income. Note management's response to each, including the one item corrected.\n\n**Loan Agreement and Balance Sheet Totals.** Use the current ratio rule and the totals for Part 2. Start from these balances, then adjust them for your summary.",
+      "followups": [
+        "How are projected misstatements carried to the summary?",
+        "Which errors affect the current ratio but not income?",
+        "What makes a misstatement material by its nature?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00034.tbs-concept": 1,
+    "TBS-AUD-00034.tbs-steps": 1,
+    "TBS-AUD-00034.tbs-exhibits": 1
+  }
+}

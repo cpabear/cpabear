@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00487.mcq-concept.v1",
+      "id": "MCQ-REG-00487.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "For 2025 through 2028, an employee may deduct qualified overtime compensation, up to $12,500 ($25,000 MFJ). The deduction does not cover all overtime pay. It covers only the premium the Fair Labor Standards Act requires: in time and a half, the \"half.\"\n\nEach of Leo's overtime hours has two pieces:\n\n| Piece of the $36 overtime rate | Amount | Qualified overtime? |\n|---|---:|---|\n| Regular rate | $24 | No |\n| FLSA premium, half the regular rate | $12 | Yes |\n\nThe regular-rate piece is what Leo earns for any hour, so it is ordinary pay. Overtime paid only because of state law, a union contract, or employer policy does not count, nor does any premium above the FLSA half-time amount, and an employee exempt from the FLSA overtime rules gets no deduction.\n\nThe deduction is reduced by $100 for every $1,000 of MAGI over $150,000 ($300,000 MFJ), and married taxpayers must file jointly. It is subtracted from AGI, in addition to the standard or itemized deduction. The pay itself stays in gross income and is still subject to Social Security and Medicare taxes.\n\nLeo's premium is 300 × $12 = $3,600, under the cap, and his $80,000 of MAGI is below $150,000, so he deducts $3,600. See [Qualified Tips and Qualified Overtime (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-tips-and-qualified-overtime-2025-2028).",
+      "text": "For 2025 through 2028, an employee may deduct qualified overtime, up to $12,500 ($25,000 MFJ). It covers only the premium the FLSA requires: the \"half\" in time and a half. Overtime owed only by state law, contract, or policy does not count.\n\nThe deduction drops $100 per $1,000 of MAGI over $150,000 ($300,000 MFJ), and married couples must file jointly. The pay stays in gross income.\n\nLeo's premium is $12 an hour (half of $24), so 300 × $12 = $3,600. See [Qualified Tips and Qualified Overtime (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-tips-and-qualified-overtime-2025-2028).",
       "followups": [
         "How does the exam treat a stated salary?",
         "Does this deduction reduce Leo's AGI?",
         "What if Leo's employer paid double time?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00487.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00487.mcq-explain-choices": 1,
-    "MCQ-REG-00487.mcq-concept": 1,
+    "MCQ-REG-00487.mcq-concept": 2,
     "MCQ-REG-00487.mcq-steps": 1
   }
 }

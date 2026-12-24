@@ -6,9 +6,9 @@
       "hash": "76a6a996b174",
       "answers": [
         {
-          "id": "bar-net-position-and-components.three-components.card-plain.v1",
+          "id": "bar-net-position-and-components.three-components.card-plain.v2",
           "preset": "card-plain",
-          "text": "Net position is what a government would have left after setting its debts against what it owns. One total hides a lot, because not all of it can be used the same way.\n\nSo it is split by what stands in the way. Some is roads and buildings, net of what is still owed on them, and nobody can pay a salary with a bridge. Some is money that outsiders or the law have reserved for one purpose. The rest is free of both ties.\n\nA household could do the same: equity in the house, the college fund, and everything else, which might well be less than zero once the other debts are counted.",
+          "text": "Net position is what the government owns minus what it owes, split by how freely it can be used. Roads and buildings, net of their debt, cannot pay salaries. Restricted money is limited by outsiders or law to one purpose. Unrestricted is the rest, and it can be negative.",
           "followups": [
             "How does net position differ from fund balance?",
             "Can the unrestricted component be negative?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "bar-net-position-and-components.three-components.card-plain": 1,
+        "bar-net-position-and-components.three-components.card-plain": 2,
         "bar-net-position-and-components.three-components.card-example": 1,
         "bar-net-position-and-components.three-components.card-matters": 1
       }
@@ -53,9 +53,9 @@
       "hash": "db72d9d86cea",
       "answers": [
         {
-          "id": "bar-net-position-and-components.nica-definition.card-plain.v1",
+          "id": "bar-net-position-and-components.nica-definition.card-plain.v2",
           "preset": "card-plain",
-          "text": "It is the government's equity in its roads, buildings, and equipment, like the equity in a house: what the house is carried at, less what you still owe on it.\n\nOnly debt that paid for those assets counts, because the aim is to match each asset with its own loan. A pension bond has nothing to do with the library, so it stays out. So does money borrowed but still sitting in the bank, since it has not become a building yet.\n\nThe deferred items are leftovers tied to the same assets or loans, such as a loss from refinancing the bonds. They travel with the debt they belong to.",
+          "text": "It is the government's equity in roads, buildings, and equipment, like home equity: the asset's carrying amount less what is still owed on it. Only debt used for those assets counts, so pension bonds and unspent bond money are left out. Related deferred items, such as a refunding loss, go with their debt.",
           "followups": [
             "Do lease liabilities count as capital-related debt?",
             "How do premiums and discounts change the debt?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "bar-net-position-and-components.nica-definition.card-plain": 1,
+        "bar-net-position-and-components.nica-definition.card-plain": 2,
         "bar-net-position-and-components.nica-definition.card-example": 1,
         "bar-net-position-and-components.nica-definition.card-matters": 1
       }
@@ -382,9 +382,9 @@
       "hash": "a8587b002284",
       "answers": [
         {
-          "id": "bar-net-position-and-components.components-computation.card-plain.v1",
+          "id": "bar-net-position-and-components.components-computation.card-plain.v2",
           "preset": "card-plain",
-          "text": "Take the whole, remove what is tied up, and see what is left. The government is worth $4,000,000 in total. But its equity in buildings is $6,000,000, and grants reserved for special uses are another $700,000. Those two alone come to more than the whole.\n\nThe only way that works is if everything else is below zero, by $2,700,000. Somewhere there are debts with no building or grant behind them, and pension promises are the usual ones.\n\nIt is not a mistake in the arithmetic, and it does not mean that the cash account is overdrawn. It means that future revenue will have to cover those promises.",
+          "text": "Total net position is $4,000,000. Equity in capital assets is already $6,000,000, and restricted grants are another $700,000. Together they exceed the total, so unrestricted must be negative: $2,700,000 short. It is not an overdrawn bank account. It means future revenue must cover debts such as pensions.",
           "followups": [
             "Does a negative balance mean the government is failing?",
             "Can fund balances be positive at the same time?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "bar-net-position-and-components.components-computation.card-plain": 1,
+        "bar-net-position-and-components.components-computation.card-plain": 2,
         "bar-net-position-and-components.components-computation.card-steps": 1,
         "bar-net-position-and-components.components-computation.card-matters": 1
       }

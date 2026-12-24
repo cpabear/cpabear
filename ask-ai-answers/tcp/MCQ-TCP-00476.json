@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00476.mcq-concept.v2",
+      "id": "MCQ-TCP-00476.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests intermediate sanctions under §4958. Revoking a charity's exemption would punish the people it serves for something an insider did, so for an excess benefit the Code taxes the insiders instead.\n\nAn **excess benefit transaction** occurs when a public charity (or a §501(c)(4) social welfare organization) gives a disqualified person, such as an officer, director, or other insider with substantial influence, an economic benefit worth more than what the organization receives in return. For pay, the excess benefit is the amount above what comparable organizations pay for the same position.\n\n| Tax | On whom | Rate |\n|---|---|---|\n| Initial tax | The disqualified person | 25% of the excess benefit |\n| Additional tax, if not corrected within the taxable period | The disqualified person | 200% of the excess benefit |\n| Manager tax | An organization manager who knowingly approved it | 10% of the excess benefit, up to $20,000 per transaction |\n\nHere the excess benefit is $560,000 - $260,000 = $300,000. The executive director's initial tax is 25% × $300,000 = $75,000. The board chair approved the pay knowing it was an excess benefit transaction, so the chair owes 10% × $300,000 = $30,000, limited to $20,000. The initial taxes total $95,000. The 200% tax comes later, and only if the excess is not corrected. See [Excess Benefit Transactions (§4958)](/tcp/entity-tax-compliance/tax-exempt-organizations#excess-benefit-transactions-4958).",
+      "text": "Revoking a charity's exemption would punish those it serves, so §4958 taxes the insiders instead. An **excess benefit** is what a public charity or §501(c)(4) organization gives a disqualified person (an influential insider) above what it receives. For pay, it is the amount above comparable pay.\n\n| Tax | On whom | Rate |\n|---|---|---|\n| Initial tax | The disqualified person | 25% of the excess benefit |\n| Additional tax, if not corrected within the taxable period | The disqualified person | 200% of the excess benefit |\n| Manager tax | An organization manager who knowingly approved it | 10% of the excess benefit, up to $20,000 per transaction |\n\nThe excess is $560,000 - $260,000 = $300,000. The director owes 25%, or $75,000. The chair's 10% is $30,000, capped at $20,000. The total is $95,000. See [Excess Benefit Transactions (§4958)](/tcp/entity-tax-compliance/tax-exempt-organizations#excess-benefit-transactions-4958).",
       "followups": [
         "Who counts as a disqualified person?",
         "Would Grizzly lose its exemption over this?",
         "How is self-dealing at a private foundation taxed differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00476.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00476.mcq-explain-choices": 2,
-    "MCQ-TCP-00476.mcq-concept": 2,
+    "MCQ-TCP-00476.mcq-concept": 3,
     "MCQ-TCP-00476.mcq-steps": 2
   }
 }

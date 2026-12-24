@@ -3,33 +3,33 @@
   "hash": "705bd8bdd83c",
   "answers": [
     {
-      "id": "MCQ-ISC-00564.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00564.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as personal information, since Kingfisher can link it back. Replacing names with codes protects the data from the analysts, but Kingfisher keeps the link table, so the customers are still identifiable and the data is still personal information.\n\n**As anonymized data, since the link table sits in another system.** Anonymization removes identifying information permanently. Here the link still exists, and Kingfisher holds it; putting it in another system only keeps it from the analysts. Data with a separately kept link back is pseudonymized, not anonymized.\n\n**As confidential business data only, since it names no one.** The data is confidential, but that does not end its privacy status. Privacy turns on whether the people can be identified, not on whether names appear in the file, and Kingfisher can identify every one of them.\n\n**As personal information, since Kingfisher can link it back.** This is the answer. Kingfisher has pseudonymized the data: it replaced identifiers with artificial ones and kept the link separately. Because Kingfisher can reidentify the customers, the data remains personal information, subject to its commitments on use, retention, and disposal, and it is still personal data under the GDPR.\n\n**As tokenized data, which the vault keeps outside privacy rules.** Tokenization, like pseudonymization, can be reversed by whoever controls the link, here a vault. Neither method takes personal data outside privacy rules.\n\nThe size of the data set, three years of purchases by 200,000 customers, is there to distract and does not change the answer.",
+      "text": "The answer is As personal information, since Kingfisher can link it back. Codes protect the data from the analysts, but Kingfisher keeps the link table, so customers are still identifiable.\n\n**As anonymized data, since the link table sits in another system.** Anonymization removes identifying information permanently. Here the link still exists and Kingfisher holds it, so the data is only pseudonymized.\n\n**As confidential business data only, since it names no one.** Privacy turns on whether people can be identified, not on whether names appear. Kingfisher can identify them all.\n\n**As personal information, since Kingfisher can link it back.** This is the answer. The data is pseudonymized, so privacy commitments on use, retention, and disposal still apply, and it is still personal data under the GDPR.\n\n**As tokenized data, which the vault keeps outside privacy rules.** Whoever controls the vault can reverse tokens, so they do not take personal data outside privacy rules.",
       "followups": [
         "What would Kingfisher need to do to anonymize the data?",
         "Is pseudonymization still worth doing, then?",
         "Which privacy commitments still apply to the analysts' data?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00564.mcq-concept.v1",
+      "id": "MCQ-ISC-00564.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between pseudonymization and anonymization, and what each means for privacy obligations.\n\nPrivacy covers personal information: information about identifiable people. The question is not whether names appear in a file but whether anyone can tie the records to the people they describe.\n\n| Method | What it does | Can the people be identified? | Still personal information? |\n|---|---|---|---|\n| Pseudonymization | Replaces identifiers with artificial ones; the link back is kept separately | Yes, by whoever holds the link | Yes, and still personal data under the GDPR |\n| Anonymization | Removes identifying information permanently | No | No |\n\nPseudonymization is a sound protection. People who see only the codes, such as Kingfisher's analysts, cannot tell who the customers are. But the entity that keeps the link can reidentify every record, so the data stays within its privacy commitments on use, retention, and disposal.\n\nKingfisher replaced names and email addresses with random customer codes and kept the link table in a separate system the analysts cannot reach. That is pseudonymization. Kingfisher itself can still link each code to a customer, so the analysts' data is personal information. Only removing the link permanently, which is anonymization, would take it outside privacy rules. See [Protecting Confidential Data in Applications](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications).",
+      "text": "Privacy covers information about identifiable people. The question is whether anyone can tie records to individuals, not whether names appear.\n\n| Method | What it does | Can the people be identified? | Still personal information? |\n|---|---|---|---|\n| Pseudonymization | Replaces identifiers with artificial ones; the link back is kept separately | Yes, by whoever holds the link | Yes, and still personal data under the GDPR |\n| Anonymization | Removes identifying information permanently | No | No |\n\nKingfisher replaced names and email addresses with codes and kept the link table. That is pseudonymization. Kingfisher can still link each code to a customer, so the analysts' data is personal information.\n\nSee [Protecting Confidential Data in Applications](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications).",
       "followups": [
         "How does tokenization compare with pseudonymization?",
         "Can confidential information have nothing to do with privacy?",
         "Which privacy criterion governs how long this data is kept?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00564.mcq-explain-choices": 1,
-    "MCQ-ISC-00564.mcq-concept": 1,
+    "MCQ-ISC-00564.mcq-explain-choices": 2,
+    "MCQ-ISC-00564.mcq-concept": 2,
     "MCQ-ISC-00564.mcq-remember": 1
   }
 }

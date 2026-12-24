@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00304.mcq-concept.v1",
+      "id": "MCQ-FAR-00304.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when the costs of producing advertising are expensed.\n\nThe idea: advertising builds brands and customer relationships, but those are internally developed intangibles, which are never capitalized. So advertising does not create an asset, and the only question is when to expense it. For production costs, U.S. GAAP gives two choices, and neither spreads the cost.\n\nThe rules under ASC 720-35:\n\n| Cost | When expensed |\n|---|---|\n| Producing advertising (filming, designing) | As incurred, or the first time the advertising takes place, by the company's chosen policy |\n| Communicating advertising (airtime, magazine space) | When the advertising runs |\n\nUnder either production policy, the cost is not spread over the months the advertising runs or the years it is expected to raise sales. The company applies its policy consistently to similar advertising.\n\nApplied to Kodiak:\n\n- Kodiak expenses production costs the first time the advertising takes place.\n- The ads first appeared February 1, Year 2.\n- So the $36,000 paid in November, Year 1, is a prepaid asset at December 31, Year 1, and all of it is expensed in Year 2.\n\nHad Kodiak's policy been to expense as incurred, all $36,000 would have been Year 1 expense instead. See [Advertising Costs](/far/assets/intangible-assets#advertising-costs).",
+      "text": "Advertising creates no intangible asset, so the only question is when to expense it. Under ASC 720-35:\n\n| Cost | When expensed |\n|---|---|\n| Producing advertising (filming, designing) | As incurred, or the first time the advertising takes place, by the company's chosen policy |\n| Communicating advertising (airtime, magazine space) | When the advertising runs |\n\nA company applies its production cost policy consistently to similar advertising. Neither choice spreads the cost over the run or over future sales.\n\nKodiak expenses at first showing, so the $36,000 is Year 2 expense.\n\nSee [Advertising Costs](/far/assets/intangible-assets#advertising-costs).",
       "followups": [
         "How would airtime paid in advance be treated?",
         "What if the ads first appeared in December, Year 1?",
         "Why doesn't advertising create a customer list asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00304.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00304.mcq-explain-choices": 1,
-    "MCQ-FAR-00304.mcq-concept": 1,
+    "MCQ-FAR-00304.mcq-concept": 2,
     "MCQ-FAR-00304.mcq-steps": 1
   }
 }

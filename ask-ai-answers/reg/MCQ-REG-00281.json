@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00281.mcq-concept.v1",
+      "id": "MCQ-REG-00281.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the deduction for start-up costs: the costs of investigating or getting ready to operate a business before it opens, such as market research and training employees.\n\nThese costs benefit the business for as long as it runs, so they are not simply deducted when paid. Instead, a small amount is deducted right away and the rest is spread over 15 years. Start-up costs and organizational costs each follow the same three steps, separately:\n\n1. Deduct up to $5,000 in the year the business begins.\n2. Reduce the $5,000 dollar for dollar by the amount by which the category's costs exceed $50,000, so it disappears at $55,000.\n3. Amortize the rest ratably over 180 months, beginning with the month the business begins.\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Immediate deduction | $5,000 - ($53,600 - $50,000) | $1,400 |\n| Amount to amortize | $53,600 - $1,400 | $52,200 |\n| Monthly amortization | $52,200 ÷ 180 | $290 |\n| 2026 amortization | $290 × 4 (September to December) | $1,160 |\n| 2026 deduction | $1,400 + $1,160 | $2,560 |\n\nThe $3,000 of legal fees to organize the LLC are organizational costs, with their own $5,000 deduction, so they do not touch this computation. See [Organizational and Start-Up Costs](/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs).",
+      "text": "Start-up costs are for investigating or preparing a business before it opens, such as market research and training. Organizational costs follow the same rules but are figured separately:\n\n1. Deduct up to $5,000 in the year business begins.\n2. Reduce that $5,000 dollar for dollar by costs above $50,000.\n3. Amortize the rest over 180 months, starting with the month business begins.\n\nHere the excess is $3,600, and business began in September. The $3,000 legal fees are organizational, so they are left out. See [Organizational and Start-Up Costs](/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs).",
       "followups": [
         "What counts as an organizational cost?",
         "What if Cub Bakery had begun business on January 1?",
         "Are costs of selling ownership interests deductible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00281.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00281.mcq-explain-choices": 1,
-    "MCQ-REG-00281.mcq-concept": 1,
+    "MCQ-REG-00281.mcq-concept": 2,
     "MCQ-REG-00281.mcq-steps": 1
   }
 }

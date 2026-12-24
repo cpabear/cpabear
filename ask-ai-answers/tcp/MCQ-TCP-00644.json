@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00644.mcq-concept.v1",
+      "id": "MCQ-TCP-00644.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the identification rules for a deferred exchange.\n\nIn a deferred exchange, the taxpayer gives up its property first, so the law makes it commit to a replacement quickly and to a short list. Otherwise a taxpayer could keep its options open indefinitely while the qualified intermediary holds the cash.\n\nThe rules:\n\n- **Form and timing:** identify the replacement property in writing within 45 days after transferring the relinquished property.\n- **Number and value:** meet either test:\n  - the **three-property rule**: up to 3 properties of any value, or\n  - the **200% rule**: any number of properties whose total FMV does not exceed 200% of the relinquished property's FMV.\n\nFor Ursa, 200% of $900,000 is $1,800,000.\n\n| Identification | Written within 45 days? | 3 or fewer? | $1,800,000 or less? | Valid? |\n|---|---|---|---|---|\n| Five, $1,600,000, day 40 | Yes | No | Yes | Yes |\n| Four, $2,000,000, day 30 | Yes | No | No | No |\n| Three, any value, day 50 | No | Yes | Not needed | No |\n| Two, $1,000,000, by phone, day 20 | No | Yes | Yes | No |\n\nOnly the five-property list passes every test that applies to it. See [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges).",
+      "text": "In a deferred exchange, you give up your property first, so the law makes you commit quickly to a short list of replacements.\n\nThe identification must be in writing, within 45 days after you transfer your property. It must also meet either of these tests:\n\n- **Three-property rule:** up to 3 properties of any value.\n- **200% rule:** any number of properties whose total FMV does not exceed 200% of the FMV of the property given up.\n\nUrsa's 200% limit is 200% × $900,000 = $1,800,000. Five properties worth $1,600,000 on day 40 fail the three-property rule but pass the 200% rule. The other lists are over the limit, late, or not in writing. See [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges).",
       "followups": [
         "Is a list of three $1,000,000 properties valid?",
         "What happens if day 45 passes with no list?",
         "Does the 200% cap use FMV or adjusted basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00644.mcq-explain-choices": 1,
-    "MCQ-TCP-00644.mcq-concept": 1,
+    "MCQ-TCP-00644.mcq-concept": 2,
     "MCQ-TCP-00644.mcq-remember": 1
   }
 }

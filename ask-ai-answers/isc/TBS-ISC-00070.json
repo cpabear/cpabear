@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00070",
+  "hash": "285c5dba7f34",
+  "answers": [
+    {
+      "id": "TBS-ISC-00070.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A service auditor's opinion depends on what kind of problem was found, how far it spreads, and which opinion it touches.\n\n- **Misstatement or failure.** A material one confined to part of the report gives a qualified opinion. A pervasive one gives an adverse opinion.\n- **Missing evidence.** This is a scope limitation: qualified for possible effects, or a disclaimer if pervasive.\n- **Three opinions.** The description, the design, and the operating effectiveness are judged separately.\n- **Deviations.** One does not modify the opinion if the objective was still achieved.\n\nEllingham's matters are each judged alone.\n\nSee [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "followups": [
+        "What makes a matter pervasive?",
+        "How does a disclaimer differ from an adverse opinion?",
+        "Where are deviations reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00070.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **M-1 (first and second tables, B2).** Approvals were skipped on 5 of 40 disbursements, so CO3 failed. It is confined, so choose Qualified: except for the effects, on operating effectiveness.\n2. **M-2 (both tables, B3).** The description claims a control that never existed. It is confined to one control, so choose Qualified: except for the effects, on the description.\n3. **M-3 (first table, B4).** Failed access and change controls are material and pervasive. That gives an adverse opinion.\n4. **M-4 (first table, B5; second table, B4).** Destroyed approvals mean no evidence, but only for CO2. Qualify operating effectiveness for the possible effects.\n5. **M-5 (first table, B6).** One isolated error left CO1 achieved, so the opinion is unmodified.\n6. **M-6 (first table, B7).** Records for most objectives are gone, so the limitation is pervasive. Choose Disclaimer of opinion.\n7. **Explaining M-1 (third table, B2).** A modified opinion needs a paragraph immediately before it describing the reason.\n8. **Second approver (B3).** It started October 19, after the period, and is management's statement. Put it in Section V, which the opinion does not cover.\n9. **M-6 report (B4).** State that no opinion is expressed, do not describe the procedures performed, and identify any deficiencies found.",
+      "followups": [
+        "Why isn't M-2 an operating effectiveness problem?",
+        "Why omit procedures from a disclaimer?",
+        "What can Section V contain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00070.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Summary.** Note the examination period, which matters for when Ellingham added its second approver. Use the control objectives to see what each matter touches. The loan count, balances, and customer count change no answer.\n\n**Matters Under Evaluation.** Each row of the first two tables, and M-1 and M-6 in the third, rest on these. For each, decide whether evidence shows a failure or is missing, how far the effects spread, and whether the description, design, or operation is affected. Judge each matter alone.\n\n**Draft Report Outline.** Use it to decide where Ellingham's extra information would go. Note which sections come from the service auditor and which from Ellingham.",
+      "followups": [
+        "What are the parts of a SOC 1 report?",
+        "What is a scope limitation?",
+        "What does a Type 2 opinion cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00070.tbs-concept": 1,
+    "TBS-ISC-00070.tbs-steps": 1,
+    "TBS-ISC-00070.tbs-exhibits": 1
+  }
+}

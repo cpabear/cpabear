@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00025",
+  "hash": "e47a6ff38fc6",
+  "answers": [
+    {
+      "id": "TBS-ISC-00025.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Controls can be classified two ways: by when they act relative to a security event, and by what they are made of.\n\n- **Preventive** controls stop an event from happening.\n- **Detective** controls find an event after or while it happens.\n- **Corrective** controls limit the damage and restore a clean state.\n- **Administrative** controls are policies, procedures, and actions by people.\n- **Physical** controls protect places and equipment.\n- **Technical** controls are built into technology.\n\nMany controls can serve more than one purpose. Here, classify each by what its matrix description emphasizes. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
+      "followups": [
+        "How does an intrusion prevention system differ from detection?",
+        "Can one control be both preventive and detective?",
+        "Is an access review administrative or technical?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00025.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Intrusion prevention (C-02; B2, C2).** It sits inline and drops bad traffic before it reaches systems, so its primary purpose is Preventive. It is a device built into the network, so its type is Technical.\n2. **Account comparison (C-04; B3, C3).** It finds, after the fact, active accounts that have no matching employee, so it is Detective. The IT security analyst performs it as a procedure, so it is Administrative, although it uses system lists.\n3. **Dock cameras (C-05; B4, C4).** The footage is reviewed after a shortage to find out what happened, so it is Detective. Cameras watch a physical area, so they are Physical.\n4. **Anti-malware response (C-06; B5, C5).** It acts on malware already running, isolating the laptop and quarantining files, so it is Corrective. The software does this itself, so it is Technical.\n5. **Background checks (C-08; B6, C6).** They screen people before they get access, so they are Preventive. They are a personnel procedure, so they are Administrative.",
+      "followups": [
+        "Why is the camera review not classified as preventive?",
+        "What would make a firewall a detective control?",
+        "What are examples of corrective controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00025.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Information Security Control Matrix.** Use the Description of C-02, C-04, C-05, C-06, and C-08. For each, ask when it acts compared with a security event, and whether a person, a physical device, or technology performs it. Owner and Frequency help show who does the work, but timing and method decide. You can skip C-01, C-03, and C-07.\n\n**Email from Internal Audit Director.** It defines the two classifications and tells you to use the purpose each description emphasizes when a control serves several. The count of 31 controls and last year's documentation review change no choice.",
+      "followups": [
+        "What makes a control detective rather than preventive?",
+        "What are technical controls?",
+        "What are administrative controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00025.tbs-concept": 1,
+    "TBS-ISC-00025.tbs-steps": 1,
+    "TBS-ISC-00025.tbs-exhibits": 1
+  }
+}

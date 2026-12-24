@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00063.mcq-concept.v1",
+      "id": "MCQ-BAR-00063.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the high-low method, a quick way to split a mixed cost into its fixed and variable parts.\n\nThe idea: between two months, fixed cost does not change, so any difference in total cost must come from the variable part. Divide the change in cost by the change in activity and you have the variable rate. The rest of either month's cost is fixed.\n\nThe rule:\n\n- Variable rate = (Cost at high activity - Cost at low activity) ÷ (High activity - Low activity)\n- Fixed cost = Total cost at either point - (Variable rate × Activity at that point)\n\nThe two points are the months with the highest and lowest **activity**, not cost. Cub's high is April and its low is February. March has the highest cost, $33,500, but not the most hours.\n\n| | Machine hours | Maintenance cost |\n|---|---:|---:|\n| April (high) | 9,000 | $32,500 |\n| February (low) | 4,000 | 20,000 |\n| Difference | 5,000 | $12,500 |\n\nThe rate is $12,500 ÷ 5,000 = $2.50 an hour. Fixed cost is $32,500 - $22,500 = $10,000, and February gives the same: $20,000 - ($2.50 × 4,000) = $10,000. The cost formula is $10,000 + $2.50 per machine hour, so 7,000 hours should cost $10,000 + $17,500 = $27,500. See [Separating Mixed Costs: The High-Low Method](/bar/business-analysis-historical/managerial-and-cost-accounting#separating-mixed-costs-the-high-low-method).",
+      "text": "The high-low method splits a mixed cost into fixed and variable parts. Fixed cost does not change between two months, so the whole difference in total cost is variable.\n\n- Variable rate = change in cost ÷ change in activity\n- Fixed cost = total cost at either point - (rate × activity at that point)\n\nChoose the months with the highest and lowest **activity**, not cost. Here that is April and February, even though March cost the most.\n\nSee [Separating Mixed Costs: The High-Low Method](/bar/business-analysis-historical/managerial-and-cost-accounting#separating-mixed-costs-the-high-low-method).",
       "followups": [
         "What are the weaknesses of the high-low method?",
         "How do I use high-low when given average costs?",
         "Does the cost formula hold outside the relevant range?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00063.mcq-steps.v1",
+      "id": "MCQ-BAR-00063.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the high and low activity months.** High: April, 9,000 hours and $32,500. Low: February, 4,000 hours and $20,000. Ignore March, even though its $33,500 is the highest cost.\n2. **Find the variable rate.** ($32,500 - $20,000) ÷ (9,000 - 4,000) = $12,500 ÷ 5,000 = $2.50 per machine hour.\n3. **Find the fixed cost.** $32,500 - ($2.50 × 9,000) = $32,500 - $22,500 = $10,000.\n4. **Check it at the low point.** $20,000 - ($2.50 × 4,000) = $20,000 - $10,000 = $10,000.\n5. **Budget 7,000 hours.** $10,000 + ($2.50 × 7,000) = $10,000 + $17,500 = $27,500.\n\nThe answer is $27,500.\n\nOn the exam, find the high and low in the activity column before you look at costs. The check in step 4 takes seconds and catches arithmetic slips.",
+      "text": "1. **Pick the points by hours.** April: 9,000 hours, $32,500. February: 4,000 hours, $20,000.\n2. **Find the variable rate.** ($32,500 - $20,000) ÷ (9,000 - 4,000) = $2.50 an hour.\n3. **Find fixed cost.** $32,500 - ($2.50 × 9,000) = $10,000.\n4. **Check the low point.** $20,000 - ($2.50 × 4,000) = $10,000.\n5. **Budget 7,000 hours.** $10,000 + ($2.50 × 7,000) = **$27,500**.",
       "followups": [
         "What would the budget be for 5,000 hours?",
         "Why might March's cost be so high?",
         "What would the formula predict for January?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00063.mcq-explain-choices": 1,
-    "MCQ-BAR-00063.mcq-concept": 1,
-    "MCQ-BAR-00063.mcq-steps": 1
+    "MCQ-BAR-00063.mcq-concept": 2,
+    "MCQ-BAR-00063.mcq-steps": 2
   }
 }

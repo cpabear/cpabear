@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00798.mcq-concept.v1",
+      "id": "MCQ-AUD-00798.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to recognize a related party with dominant influence, and why it matters.\n\nIn plain English, dominant influence means one person can push through transactions that no one else reviews. That raises the risk of fraud, so AU-C 550 requires the auditor, when it identifies fraud risk factors, including a related party with dominant influence, to consider them in identifying and assessing the risks of material misstatement due to fraud.\n\nOwnership alone does not show dominance; behavior does. The chapter's signs:\n\n- The related party has vetoed significant business decisions made by management or those charged with governance.\n- Significant transactions are referred to it for final approval.\n- Management and the board engage in little or no debate about business proposals it initiates.\n- Transactions involving it, or a close member of its family, are rarely reviewed and approved independently.\n\nKodiak's CEO founded the company and owns 60%, which makes the CEO a principal owner but proves nothing about dominance. The fact that shows it is behavioral: the board routinely approves the CEO's proposals without any debate. The other facts describe an incentive, a related party transaction, and a governance check. See [Related Parties with Dominant Influence](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#related-parties-with-dominant-influence).",
+      "text": "Dominant influence means one person can push through transactions that no one else really reviews. That raises the risk of fraud. When the auditor identifies fraud risk factors, including such a party, AU-C 550 requires considering them in assessing the risks of material misstatement due to fraud.\n\nBehavior shows dominance, not ownership alone. Signs include:\n\n- The party has vetoed significant business decisions of management or those charged with governance.\n- Significant transactions go to the party for final approval.\n- Management and the board barely debate the party's proposals.\n- Transactions with the party or close family are rarely approved independently.\n\nKodiak's 60% CEO is a principal owner, but the telling fact is that the board approves the CEO's proposals without debate.\n\nSee [Related Parties with Dominant Influence](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#related-parties-with-dominant-influence).",
       "followups": [
         "What extra procedures respond to dominant influence?",
         "Are owner-managed companies always higher risk?",
         "Why is an earnings-based bonus a separate risk factor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00798.mcq-explain-choices": 1,
-    "MCQ-AUD-00798.mcq-concept": 1,
+    "MCQ-AUD-00798.mcq-concept": 2,
     "MCQ-AUD-00798.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ebc865d29126",
   "answers": [
     {
-      "id": "MCQ-FAR-00760.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00760.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As an asset kept apart from cash available for current use.\" Cash that a donor has limited to a long-term purpose may not be reported with cash Bruin can spend now.\n\n**Within cash and cash equivalents, with a note describing the endowment.** Combining the two would show $550,000 of cash and cash equivalents when only $350,000 is available for operations. A note does not fix that: the statement itself must keep cash limited to a long-term purpose apart from cash available for current use.\n\n**As investments, because the donor requires the cash to be invested.** The cash has not been invested yet, so it is still cash. Bruin reports it as cash restricted for the endowment until it buys investments with it. Then the investments are reported at fair value and stay with the endowment.\n\n**As a liability to the donor until the cash has been invested.** An unconditional gift is a contribution, not a liability. Bruin owes the donor nothing. The restriction puts the gift in net assets with donor restrictions and limits how the cash is presented, but it does not create an obligation.\n\n**As an asset kept apart from cash available for current use.** This is the answer. Bruin reports $350,000 of cash and cash equivalents and, on a separate line, $200,000 of cash restricted for endowment, as Grizzly did with the Ursa Family Trust's gift.",
+      "text": "The answer is \"As an asset kept apart from cash available for current use.\" A donor limited this cash to a long-term purpose.\n\n**Within cash and cash equivalents, with a note describing the endowment.** This shows $550,000 as cash when only $350,000 can be spent. A note does not fix that.\n\n**As investments, because the donor requires the cash to be invested.** It has not been invested, so it is still cash.\n\n**As a liability to the donor until the cash has been invested.** An unconditional gift is a contribution. Nothing is owed.\n\n**As an asset kept apart from cash available for current use.** This is the answer. Bruin shows it on a separate line.",
       "followups": [
         "What entry separates the endowment cash at year-end?",
         "Is the restricted cash in the liquidity note's available total?",
         "What changes once Bruin invests the cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00760.mcq-concept.v1",
+      "id": "MCQ-FAR-00760.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the statement of financial position shows liquidity for assets a donor has set aside for the long term.\n\nIn plain English, readers use the statement to judge how much money the NFP can spend soon. If endowment cash sat inside \"cash and cash equivalents,\" the NFP would look more liquid than it is.\n\nThe rule: the statement shows how near each asset is to cash, and cash and other assets that donors have limited to long-term purposes, such as an endowment gift, are kept apart from cash available for current use. The gift itself is a contribution with donor restrictions in the year received, however the cash is later invested.\n\nBruin's $200,000 therefore affects both sides of the statement:\n\n- **Net assets.** A $200,000 contribution with donor restrictions, held in perpetuity.\n- **Assets.** A separate line, such as cash restricted for endowment, $200,000, beside $350,000 of cash and cash equivalents.\n\nGrizzly made the same reclassification for its endowment cash:\n\n```journal\nDr. Cash restricted for endowment[a] 200,000\nCr. Cash and cash equivalents[a] 200,000\n```\n\nThe liquidity note follows suit: the endowment cash is a financial asset, but it is subtracted from those available for general expenditures within one year. See [Perpetual Endowment](/far/specialized-reporting/nfp-statement-of-financial-position#6-perpetual-endowment).",
+      "text": "The statement of financial position shows how near assets are to cash. Cash limited by a donor to a long-term purpose is kept apart from cash available now. Otherwise, the NFP looks more liquid than it is.\n\nThe gift is a contribution with donor restrictions when received, however the cash is later invested.\n\nSo Bruin shows $350,000 of cash and a separate $200,000 restricted for endowment.\n\nSee [Perpetual Endowment](/far/specialized-reporting/nfp-statement-of-financial-position#6-perpetual-endowment).",
       "followups": [
         "Why isn't a note disclosure enough here?",
         "How is the gift recorded in the statement of activities?",
         "What happens to the endowment's investment return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00760.mcq-explain-choices": 1,
-    "MCQ-FAR-00760.mcq-concept": 1,
+    "MCQ-FAR-00760.mcq-explain-choices": 2,
+    "MCQ-FAR-00760.mcq-concept": 2,
     "MCQ-FAR-00760.mcq-remember": 1
   }
 }

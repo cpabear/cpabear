@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00424.mcq-concept.v1",
+      "id": "MCQ-ISC-00424.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests COBIT 2019's seven components of a governance system, and how to find the weak one when the others are working.\n\nThe idea: a governance system is built from components of different types that must work together. A policy, a committee, and a process can all be in place, but if the people carrying them out lack the necessary skills, the system still fails.\n\nThe rule: COBIT's seven components are processes; organizational structures; principles, policies, and procedures; information; culture, ethics, and behavior; people, skills, and competencies; and services, infrastructure, and applications. **People, skills, and competencies** are the human capabilities needed to make good decisions and carry them out.\n\n| Component | At Grizzly |\n|---|---|\n| Principles, policies, and procedures | In place: an approved vendor evaluation policy |\n| Organizational structures | In place: a vendor risk committee that meets monthly |\n| Processes and information | In place: a process collects each vendor's security reports before contracting |\n| Culture, ethics, and behavior | No problem indicated |\n| **People, skills, and competencies** | **Weak: analysts untrained to read the reports** |\n\nGrizzly's analysts have the reports in hand but cannot interpret them, and they have approved vendors whose reports describe serious control failures. That is a gap in competence, not in rules, bodies, information, or willingness. The remedy is training the analysts or hiring people with the needed skills. See [Components of a Governance System (Seven)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#components-of-a-governance-system-seven).",
+      "text": "COBIT's seven components must work together: processes; organizational structures; principles, policies, and procedures; information; culture, ethics, and behavior; **people, skills, and competencies**; and services, infrastructure, and applications.\n\nGrizzly has the policy, the committee, and the process that collects reports. But its analysts cannot read those reports and have approved risky vendors. That is a gap in competence, fixed by training or hiring. See [Components of a Governance System (Seven)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#components-of-a-governance-system-seven).",
       "followups": [
         "Which principle says components must work together?",
         "What does the services, infrastructure, and applications component cover?",
         "How is information different from processes as a component?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00424.mcq-explain-choices": 1,
-    "MCQ-ISC-00424.mcq-concept": 1,
+    "MCQ-ISC-00424.mcq-concept": 2,
     "MCQ-ISC-00424.mcq-remember": 1
   }
 }

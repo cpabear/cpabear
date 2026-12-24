@@ -382,9 +382,9 @@
       "hash": "329241a57cdd",
       "answers": [
         {
-          "id": "aud-audit-data-analytics.etl-stages.card-plain.v1",
+          "id": "aud-audit-data-analytics.etl-stages.card-plain.v2",
           "preset": "card-plain",
-          "text": "You are cooking from a garden. First you pick the vegetables. Then you wash and cut them and throw out the bad ones. Then they go into the pot. Pick, prepare, put in: extract, transform, load.\n\nEach stage can lose something in its own way. You may leave a row unpicked. You may cut away good parts with the bad. You may spill some on the way to the pot. The middle takes the most time, because raw data is messy: dates written three ways, blanks, the same name spelled twice. And it is the stage where you change things, so it needs the most care.",
+          "text": "It is like cooking from a garden: pick the vegetables (extract), wash, cut, and discard the bad ones (transform), then put them in the pot (load). Each step can lose something. Transforming takes the most work and care, since it changes the data.",
           "followups": [
             "What is the main risk at each stage?",
             "How does the auditor check the result?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "aud-audit-data-analytics.etl-stages.card-plain": 1,
+        "aud-audit-data-analytics.etl-stages.card-plain": 2,
         "aud-audit-data-analytics.etl-stages.card-example": 1,
         "aud-audit-data-analytics.etl-stages.card-matters": 1
       }
@@ -664,9 +664,9 @@
       "hash": "d5a1d1ae9cc9",
       "answers": [
         {
-          "id": "aud-audit-data-analytics.benford-misfits.card-plain.v1",
+          "id": "aud-audit-data-analytics.benford-misfits.card-plain.v2",
           "preset": "card-plain",
-          "text": "Benford's Law describes numbers that grow out of many different causes, such as quantities times prices, from very small to very large. It says nothing about numbers that somebody **chose**.\n\nCheck numbers are handed out one after another. Meal claims stop at the cap. A gym's fees are $29 or $49 because the owner said so. And with only 60 records, the counts jump around by chance, as six coin tosses rarely come out three and three. In all four cases, the digits look \"wrong\" for a reason you already know. So nothing has been discovered, and the alarm means only that the test did not belong there.",
+          "text": "Benford's Law describes numbers that arise naturally across a wide range, not numbers someone chose. Assigned, capped, or price-set amounts have digits fixed by design, and small sets swing by chance. So an odd pattern there tells you nothing.",
           "followups": [
             "What kind of data does fit the law?",
             "How many records are usually needed?",
@@ -688,9 +688,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-data-analytics.benford-misfits.card-matters.v1",
+          "id": "aud-audit-data-analytics.benford-misfits.card-matters.v2",
           "preset": "card-matters",
-          "text": "A false alarm is not free. Staff at the client get asked about \"suspicious\" fees that come straight off a price list, days go into proving that nothing happened, and the next real warning is taken less seriously. The client pays for the hours.\n\nThere is a more serious side. The auditor may count the exercise as its fraud test and move on. If fees are always $250, a fee charged to a customer who does not exist is $250 too, and the digits look the same as they would if everyone were honest. The test could never have seen it, and the file suggests that somebody looked.",
+          "text": "False alarms waste the client's time and dull attention to real ones. Worse, the auditor may count the exercise as a fraud test. Where fees are always $250, a fake one looks exactly like a real one, so the test could never catch it.",
           "followups": [
             "How would the auditor test fixed fees instead?",
             "When is a departure from the law meaningful?",
@@ -701,9 +701,9 @@
         }
       ],
       "versions": {
-        "aud-audit-data-analytics.benford-misfits.card-plain": 1,
+        "aud-audit-data-analytics.benford-misfits.card-plain": 2,
         "aud-audit-data-analytics.benford-misfits.card-example": 1,
-        "aud-audit-data-analytics.benford-misfits.card-matters": 1
+        "aud-audit-data-analytics.benford-misfits.card-matters": 2
       }
     },
     {
@@ -805,9 +805,9 @@
       "hash": "67f28d80bc01",
       "answers": [
         {
-          "id": "aud-audit-data-analytics.independent-drivers.card-plain.v1",
+          "id": "aud-audit-data-analytics.independent-drivers.card-plain.v2",
           "preset": "card-plain",
-          "text": "You ask a suspect where he was, and his alibi is his brother, who got the story from him. The two agree perfectly, and you have learned nothing.\n\nReceivables are that brother. Every credit sale, true or false, is written into both sales and receivables by the same entry. If you predict one from the other, the invented part is in your prediction already, so nothing looks out of place.\n\nYou need a witness who was not in on it: the turnstile that counts visitors, the scale that weighs trucks. Nobody in accounting writes those numbers, so a false sale leaves them unchanged and the gap shows.",
+          "text": "Every credit sale, true or false, raises both sales and receivables. So predicting sales from receivables builds the fake amount into the estimate, and nothing looks odd. You need a driver that accounting did not write, such as a visitor count.",
           "followups": [
             "What are good drivers for payroll or freight?",
             "Can financial data ever be a driver?",
@@ -842,7 +842,7 @@
         }
       ],
       "versions": {
-        "aud-audit-data-analytics.independent-drivers.card-plain": 1,
+        "aud-audit-data-analytics.independent-drivers.card-plain": 2,
         "aud-audit-data-analytics.independent-drivers.card-example": 1,
         "aud-audit-data-analytics.independent-drivers.card-matters": 1
       }
@@ -899,9 +899,9 @@
       "hash": "40be5174ba70",
       "answers": [
         {
-          "id": "aud-audit-data-analytics.flagged-items-steps.card-plain.v1",
+          "id": "aud-audit-data-analytics.flagged-items-steps.card-plain.v2",
           "preset": "card-plain",
-          "text": "A smoke alarm goes off. You do not call it a fire yet. You find out what set it off: a fire, burnt toast, or a bad battery. If it is a fire, you ask how big it is, what is burning, and whether it could be in the walls as well. Then you decide whether you can handle it or need help.\n\nA flag from an analysis is the alarm. It says \"look here\", not \"this is wrong\". The step that people skip is the fourth. When one flagged item was wrong for a reason, the same reason may have spoiled others that were never flagged.",
+          "text": "A flag is like a smoke alarm: \"look here,\" not \"this is wrong.\" Find the cause, size it, see what it affects, and check whether the same cause hit other items. That fourth step is often skipped. Then decide what more to do.",
           "followups": [
             "What if there are too many flags to check?",
             "What does an analysis with no flags mean?",
@@ -936,7 +936,7 @@
         }
       ],
       "versions": {
-        "aud-audit-data-analytics.flagged-items-steps.card-plain": 1,
+        "aud-audit-data-analytics.flagged-items-steps.card-plain": 2,
         "aud-audit-data-analytics.flagged-items-steps.card-example": 1,
         "aud-audit-data-analytics.flagged-items-steps.card-matters": 1
       }

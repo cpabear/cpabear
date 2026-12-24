@@ -3,33 +3,33 @@
   "hash": "3c00e720a722",
   "answers": [
     {
-      "id": "MCQ-REG-00118.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00118.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Polar is not liable, because constructive notice was enough. Grizzly knew of the agency from Polar's advertisements but had never dealt with Jo, and a published notice ends apparent authority as to third parties like that.\n\n**Polar is liable, because Grizzly never received actual notice.** Actual notice is required only for third parties who dealt with the agent. Grizzly had seen the advertisements but never sold anything to Jo, so it is in the group that constructive notice reaches.\n\n**Polar is not liable, because constructive notice was enough.** This is the answer. When Polar fired Jo, his actual authority ended at once. His apparent authority, created by the advertisements, continued until third parties received the notice the law requires. For Grizzly, that was constructive notice, and Polar published it in the same magazine before Jo placed the order. By then Jo had no authority of any kind.\n\n**Polar is liable, because Grizzly never read the published notice.** Constructive notice works whether or not the third party reads it. That is what makes it constructive: the law treats the publication itself as notice to everyone who only knew of the agency.\n\n**Polar is liable, because Grizzly relied on Polar's earlier advertisements.** The advertisements did create apparent authority as to everyone who saw them. But Polar withdrew it by publishing the notice two weeks before Jo's order, so Grizzly could no longer rely on them.\n\nGrizzly must look to Jo, who ordered $7,000 of supplies in Polar's name without authority and kept them.",
+      "text": "The answer is that Polar is not liable, because constructive notice was enough. Grizzly knew of the agency but had never dealt with Jo, and published notice ends apparent authority for such parties.\n\n**Polar is liable, because Grizzly never received actual notice.** Actual notice is required only for third parties who dealt with the agent.\n\n**Polar is not liable, because constructive notice was enough.** This is the answer. Firing ended Jo's actual authority, and the published notice ended apparent authority before the order.\n\n**Polar is liable, because Grizzly never read the published notice.** Constructive notice works whether or not it is read.\n\n**Polar is liable, because Grizzly relied on Polar's earlier advertisements.** The advertisements created apparent authority, but the notice withdrew it two weeks before the order. Grizzly must look to Jo.",
       "followups": [
         "What if Grizzly had sold to Jo before?",
         "Did the advertisements give Jo actual authority too?",
         "What if Polar had never published any notice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00118.mcq-concept.v1",
+      "id": "MCQ-REG-00118.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a principal cuts off an agent's apparent authority after ending the agency.\n\nApparent authority comes from the principal's conduct, and Polar's advertisements naming Jo as its purchasing agent were exactly that: they told every reader that Jo could buy for Polar. Firing Jo ended his actual authority immediately, but the advertisements' message lingered. The law requires the principal to correct it, and the kind of notice depends on the third party's relationship with the agent:\n\n| Third party | Notice that ends apparent authority |\n|---|---|\n| Dealt with the agent | Actual notice |\n| Knew of the agency but had not dealt with the agent | Constructive notice, such as a published notice |\n\nConstructive notice is effective whether or not the third party reads it. When an agency ends by operation of law, such as on the principal's death, authority ends immediately and no notice is needed at all.\n\nGrizzly saw the advertisements but had never sold to Jo, so it falls in the second row. Polar published a termination notice in the same magazine, and two weeks later Jo placed his order. By then the notice had done its work, whether or not Grizzly's managers read it. Jo had no authority, Polar is not liable, and Grizzly must look to Jo. See [Notice to Third Parties](/reg/business-law/agency#notice-to-third-parties).",
+      "text": "Apparent authority comes from the principal's conduct, here advertisements naming Jo as buyer. Firing Jo ends actual authority at once, but that message lingers until the principal corrects it. How depends on the third party:\n\n| Third party | Notice that ends apparent authority |\n|---|---|\n| Dealt with the agent | Actual notice |\n| Knew of the agency but had not dealt with the agent | Constructive notice, such as a published notice |\n\nConstructive notice works even if unread. Termination by operation of law, such as death, needs no notice.\n\nGrizzly had never sold to Jo, so the published notice was enough.\n\nSee [Notice to Third Parties](/reg/business-law/agency#notice-to-third-parties).",
       "followups": [
         "How did the advertisements create apparent authority?",
         "Is Jo personally liable to Grizzly?",
         "When does an agency end by operation of law?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00118.mcq-explain-choices": 1,
-    "MCQ-REG-00118.mcq-concept": 1,
+    "MCQ-REG-00118.mcq-explain-choices": 2,
+    "MCQ-REG-00118.mcq-concept": 2,
     "MCQ-REG-00118.mcq-remember": 1
   }
 }

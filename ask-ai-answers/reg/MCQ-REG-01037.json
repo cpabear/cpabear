@@ -3,16 +3,16 @@
   "hash": "05431cce4661",
   "answers": [
     {
-      "id": "MCQ-REG-01037.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01037.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,850. Organizational and start-up costs are separate categories, each with its own $5,000 immediate deduction, its own $50,000 phase-out, and 180-month amortization of the rest.\n\n**$3,430.** This lumps the two categories together: $65,000 + $3,600 = $68,600, which is over $55,000, so nothing is deducted at once, and $68,600 ÷ 180 × 9 = $3,430. The categories are never combined, so the small organizational costs keep their full deduction.\n\n**$3,600.** This deducts the organizational costs but treats start-up costs above $55,000 as lost. The phase-out removes only the immediate $5,000 deduction. All $65,000 of start-up costs is still amortized over 180 months.\n\n**$6,850.** This is the answer. Organizational costs of $3,600 are under $5,000 and deducted in full. Start-up costs of $65,000 are $15,000 over $50,000, which wipes out the $5,000 deduction, so all $65,000 is amortized: $65,000 ÷ 180 × 9 = $3,250. Total: $3,600 + $3,250 = $6,850.\n\n**$11,600.** This ignores the phase-out on start-up costs: it deducts $5,000 now, amortizes the other $60,000 for $3,000 in 2026, and adds the $3,600 of organizational costs. Every dollar of start-up costs above $50,000 reduces the $5,000, so at $65,000 nothing is left.\n\n| Category | Total | Deducted at once | Amortized, 9 months | 2026 deduction |\n|---|---:|---:|---:|---:|\n| Organizational | $3,600 | $3,600 | $0 | $3,600 |\n| Start-up | 65,000 | 0 | 3,250 | 3,250 |\n| Total | | | | $6,850 |",
+      "text": "The answer is $6,850. Organizational costs and start-up costs are separate categories. Each has its own $5,000 immediate deduction and $50,000 phase-out, and the rest is spread over 180 months.\n\n**$3,430.** This adds the categories together: $65,000 + $3,600 = $68,600, so nothing is deducted at once, and $68,600 ÷ 180 × 9 = $3,430. The categories are never combined.\n\n**$3,600.** This deducts only the organizational costs. Start-up costs above $55,000 lose the immediate deduction, but all $65,000 is still amortized.\n\n**$6,850.** This is the answer. The $3,600 of organizational costs is under $5,000, so it is deducted in full. The $65,000 of start-up costs is past $55,000, so all of it is amortized: $65,000 ÷ 180 × 9 months = $3,250. Total: $3,600 + $3,250 = $6,850.\n\n**$11,600.** This ignores the phase-out. It deducts $5,000 of start-up costs at once, but every dollar above $50,000 reduces that $5,000, so nothing is left at $65,000.",
       "followups": [
         "What if start-up costs were exactly $52,000?",
         "Are stock underwriting fees organizational costs?",
         "When does amortization begin for these costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01037.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01037.mcq-explain-choices": 1,
+    "MCQ-REG-01037.mcq-explain-choices": 2,
     "MCQ-REG-01037.mcq-concept": 1,
     "MCQ-REG-01037.mcq-steps": 1
   }

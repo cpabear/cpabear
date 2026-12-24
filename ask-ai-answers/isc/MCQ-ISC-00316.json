@@ -3,33 +3,33 @@
   "hash": "d7416a18ef25",
   "answers": [
     {
-      "id": "MCQ-ISC-00316.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00316.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a case ID, an activity, and a timestamp. Those three fields let process mining software group events into transactions, name each step, and put the steps in order.\n\n**A case ID, an activity, and a timestamp.** This is the answer. The case ID ties each event to one transaction, such as one sales order. The activity says what happened: order entered, credit approved, goods shipped, invoice sent. The timestamp puts the events in order and measures the waits between them. With those three, the software can rebuild the process as it actually ran and check each case against the documented process.\n\n**A user ID, an activity, and a document amount.** Without a case ID, the events cannot be grouped into transactions, so the software cannot tell which \"invoice sent\" belongs to which order. Without a timestamp, the events cannot be put in sequence. A user ID and an amount are useful extras, but they cannot replace the two missing fields.\n\n**A case ID, a customer ID, and a document amount.** This identifies the transactions but says nothing about what happened to them or when. With no activity and no timestamp, there are no steps to arrange, so no process can be rebuilt.\n\n**A user ID, a department, and a timestamp.** This records who acted and when, but not on which transaction or what was done. The events cannot be linked into cases, and the steps have no names.\n\nMost logs do carry a user ID, and it adds a lot: it shows who performed each step, which lets conformance checking find, say, an order approved by the same user who entered it. But it enriches the analysis rather than making it possible.",
+      "text": "The answer is a case ID, an activity, and a timestamp. They group events into transactions, name each step, and put the steps in order.\n\n**A case ID, an activity, and a timestamp.** This is the answer. The case ID ties an event to one transaction, the activity says what happened, and the timestamp orders events and measures waits.\n\n**A user ID, an activity, and a document amount.** Without a case ID or timestamp, events cannot be grouped into transactions or sequenced.\n\n**A case ID, a customer ID, and a document amount.** With no activity or timestamp, there are no steps to arrange.\n\n**A user ID, a department, and a timestamp.** This shows who acted and when, but not on which transaction or what was done.",
       "followups": [
         "What does conformance checking do with these three fields?",
         "Why does a user ID help find segregation problems?",
         "What steps would an order-to-cash event log show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00316.mcq-concept.v1",
+      "id": "MCQ-ISC-00316.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what process mining needs from an event log.\n\nThe idea in plain English: an ERP system writes a record each time something happens to a transaction. Process mining software reads those records and reassembles them into the process as it really ran, for every transaction, not just the few a walkthrough traces. To do that, each record has to answer three questions: which transaction, what happened, and when.\n\nThe rule, as the chapter states it: each event needs a **case ID** that ties the event to one transaction, the **activity** performed, and a **timestamp**. Most logs also carry the user ID that performed the activity.\n\n| Field | Job in the analysis |\n|---|---|\n| Case ID | Groups events into one transaction, such as one sales order |\n| Activity | Names each step: order entered, shipped, invoiced, paid |\n| Timestamp | Orders the steps and measures the waits between them |\n| User ID (optional) | Shows who performed each step |\n\nFrom those fields the software **discovers** the process: a map of every path the cases took, how many took each one, and how long they waited. **Conformance checking** then compares each case with the documented process and lists every case that departed from it.\n\nFor Bear Co.'s order-to-cash events, every record therefore needs a case ID, an activity, and a timestamp. Each wrong choice is missing at least one of the three, and the extras it offers, a user ID, a customer ID, an amount, or a department, enrich the analysis but cannot stand in for them. See [Process Mining](/isc/data-management/reconciling-and-improving-processes#process-mining).",
+      "text": "Process mining software reassembles ERP records into the process as it really ran, for every transaction. Each record must say which transaction, what happened, and when.\n\nSo each event needs a **case ID**, an **activity**, and a **timestamp**. Most logs also carry a user ID, which shows who performed each step and adds value, but is not essential.\n\nThe software then **discovers** each path taken and how long cases waited. **Conformance checking** compares each case with the documented process and lists departures.\n\nSee [Process Mining](/isc/data-management/reconciling-and-improving-processes#process-mining).",
       "followups": [
         "What can process mining not see in the order-to-cash process?",
         "How does discovery differ from conformance checking?",
         "Could mining measure how long credit approval takes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00316.mcq-explain-choices": 1,
-    "MCQ-ISC-00316.mcq-concept": 1,
+    "MCQ-ISC-00316.mcq-explain-choices": 2,
+    "MCQ-ISC-00316.mcq-concept": 2,
     "MCQ-ISC-00316.mcq-remember": 1
   }
 }

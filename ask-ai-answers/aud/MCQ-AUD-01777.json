@@ -3,32 +3,32 @@
   "hash": "6f0786e93239",
   "answers": [
     {
-      "id": "MCQ-AUD-01777.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01777.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to describe the relationship in writing, discuss it, and affirm independence in writing. PCAOB Rule 3526 requires all three in the annual communication, along with documentation of the discussion.\n\n**Describe it orally, since only the initial communication must be written.** Rule 3526 does not limit the written description to the first year. The firm describes relationships in writing before accepting an initial engagement and at least annually after that. In its sixth year, the firm's annual description is written too.\n\n**Leave it out, since the firm concluded that it is still independent.** The test is whether a relationship may reasonably be thought to bear on independence, not whether the firm concludes that it impairs independence. This relationship meets the test, so it goes in the description. The audit committee should see it and weigh it for itself.\n\n**Describe it in writing, discuss it, and affirm independence in writing.** This is the answer. The firm describes the relationship in writing, discusses its potential effects on independence with the audit committee, documents the discussion, and, in the annual communication, affirms in writing that it is independent under PCAOB rules.\n\n**Obtain the audit committee's written approval of the relationship.** This reverses the direction of the communication and borrows from pre-approval. The audit committee pre-approves the audit and any permitted non-audit services, but under Rule 3526 the firm describes, discusses, and affirms. The committee does not approve relationships or certify the firm's independence.\n\nThe six-year tenure and the quarterly meetings do not change any of this.",
+      "text": "The answer is to describe the relationship in writing, discuss it, and affirm independence in writing. PCAOB Rule 3526 requires all three each year, along with documenting the discussion.\n\n**Describe it orally, since only the initial communication must be written.** A written description is required at first engagement and every year.\n\n**Leave it out, since the firm concluded that it is still independent.** The test is whether a relationship may reasonably be thought to bear on independence, not whether the firm thinks it impairs independence.\n\n**Describe it in writing, discuss it, and affirm independence in writing.** This is the answer. The firm describes the relationship in writing, discusses its potential effects with the committee, documents the discussion, and affirms in writing that it is independent.\n\n**Obtain the audit committee's written approval of the relationship.** This borrows from pre-approval of audit and non-audit services. Under Rule 3526 the firm describes, discusses, and affirms; the committee does not approve relationships.",
       "followups": [
         "What does Rule 3526 require before an initial engagement?",
         "Must a nonissuer's auditor give a written independence communication?",
         "Which services must the audit committee pre-approve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01777.mcq-concept.v2",
+      "id": "MCQ-AUD-01777.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the annual independence communication that PCAOB rules require of an issuer's auditor.\n\nThe idea: the audit committee oversees the auditor, so it needs to know about anything that might affect the auditor's independence. It cannot judge what it does not see, so the firm lays out the relationships and lets the committee weigh them, even when the firm is satisfied that it is independent.\n\nThe rule: under PCAOB Rule 3526, before accepting an initial engagement and at least annually after that, the firm must:\n\n- Describe in writing all relationships between the firm (and its affiliates) and the company (or persons in financial reporting oversight roles) that may reasonably be thought to bear on independence\n- Discuss with the audit committee the potential effects of those relationships on independence\n- Document the discussion\n\nIn the annual communication, the firm also affirms in writing that it is independent under PCAOB rules. For nonissuers, AU-C 260 has no comparable written requirement.\n\nApplied here: Bear is an issuer, and the firm has found a relationship that may reasonably be thought to bear on its independence. Its own conclusion that it remains independent does not take the relationship out of the description. The firm describes it in writing, discusses it with the committee, documents the discussion, and affirms its independence in writing.\n\nSee [Independence Communications](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#independence-communications).",
+      "text": "The audit committee oversees the auditor, and it cannot judge what it does not see. So the firm lays out relationships and lets the committee weigh them, even if the firm is satisfied it is independent.\n\nUnder PCAOB Rule 3526, before accepting an initial engagement and at least annually after that, the firm must:\n\n- Describe in writing all relationships between the firm (and its affiliates) and the company (or persons in financial reporting oversight roles) that may reasonably be thought to bear on independence\n- Discuss with the audit committee the potential effects of those relationships on independence\n- Document the discussion\n\nIn the annual communication, the firm also affirms in writing that it is independent under PCAOB rules. See [Independence Communications](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#independence-communications).",
       "followups": [
         "Can the independence discussion itself be oral?",
         "What does the audit committee pre-approve?",
         "When must independence matters be communicated for a new client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01777.mcq-explain-choices": 2,
-    "MCQ-AUD-01777.mcq-concept": 2
+    "MCQ-AUD-01777.mcq-explain-choices": 3,
+    "MCQ-AUD-01777.mcq-concept": 3
   }
 }

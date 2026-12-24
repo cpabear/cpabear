@@ -3,33 +3,33 @@
   "hash": "7f2dd118f564",
   "answers": [
     {
-      "id": "MCQ-ISC-00459.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00459.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is business email compromise; calling the supplier at a number on file. The attacker used the supplier's real email account to redirect payments, and only a call to a number Kingfisher already had reaches the real supplier.\n\n**Whaling; calling the supplier at a number on file.** The step is right, but the attack is not whaling. Whaling is phishing aimed at senior executives. The target here is an accounts payable clerk, and the message redirects a vendor's payments, the mark of business email compromise.\n\n**Business email compromise; replying to the email to confirm the change.** The attack is right, but the step is not. The email came from the supplier's real account, which the attacker now controls, so the attacker would read the reply and confirm the change. Checking through the channel that made the request checks nothing.\n\n**Business email compromise; calling the supplier at a number on file.** This is the answer. BEC impersonates an executive or vendor, often from a real account the attacker has taken over, to get staff to send money or change payment details. A call to a number already on file, never one given in the email, reaches the real supplier, who can say it made no such request.\n\n**Pharming; checking the browser for certificate warnings.** Pharming redirects web traffic by corrupting the lookup that turns an address into a server. No website was involved; the request came by email, so certificate warnings are beside the point.\n\nThe real account and the genuine $48,000 invoice are what make this attack work: nothing in the message looks wrong, so inspecting the email will not catch it. The control has to be procedural, applied to every change in bank details.",
+      "text": "The answer is business email compromise; calling the supplier at a number on file. The attacker used the supplier's real account, so only an independent channel reaches the real supplier.\n\n**Whaling; calling the supplier at a number on file.** Whaling is phishing aimed at senior executives. This target is a payables clerk.\n\n**Business email compromise; replying to the email to confirm the change.** The attacker controls the account, so would read the reply and confirm the change.\n\n**Business email compromise; calling the supplier at a number on file.** This is the answer. BEC impersonates an executive or vendor to redirect money. A number already on file reaches the real supplier.\n\n**Pharming; checking the browser for certificate warnings.** Pharming corrupts address lookups to redirect web traffic. This request came by email.",
       "followups": [
         "How do deepfakes make business email compromise harder to catch?",
         "What is the difference between phishing and spear phishing?",
         "Why must the call-back use a number already on file?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00459.mcq-concept.v1",
+      "id": "MCQ-ISC-00459.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests business email compromise and the procedural control that stops it.\n\nBusiness email compromise is social engineering aimed at money. The attacker impersonates an executive or a vendor, by spoofing an address or, more dangerously, by taking over the real account, and tricks staff into sending money or changing payment details. When the account is real, every technical sign of a fake disappears: the sender's address is correct, the history of the conversation is there, and the attacker can quote genuine invoices.\n\nThat is why the chapter says technical controls cannot fully stop social engineering, and pairs security awareness training with a procedure: before changing a vendor's bank details, call the vendor back at a known number. Two rules make the procedure work:\n\n- Use a number already on file, never one given in the request.\n- Never confirm by replying to the request, since a reply goes to whoever controls the account.\n\nThe neighboring attacks differ in target or medium. Whaling is phishing aimed at senior executives. Pharming redirects web traffic by corrupting DNS lookups and involves no email.\n\nAt Kingfisher, the attacker took over a supplier's email account, wrote from it to the accounts payable clerk, quoted an actual open $48,000 invoice, and asked for this and future payments to go to a new account. That is business email compromise. A reply would reach the attacker; a call to the supplier's number on file reaches the real supplier. So the answer is business email compromise; calling the supplier at a number on file. See [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
+      "text": "**Business email compromise** is social engineering for money. The attacker impersonates an executive or vendor, sometimes from the real account, so the address and message history look right and real invoices can be quoted.\n\nTechnical controls cannot fully stop it. The procedure is to call back before changing bank details:\n\n- Use a number already on file, never one in the request.\n- Never confirm by replying to the request.\n\nThe same applies to Kingfisher: a reply would reach the attacker, but a call to the number on file reaches the supplier.\n\nSee [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
       "followups": [
         "How does a deepfake call relate to business email compromise?",
         "What makes spear phishing different from regular phishing?",
         "Why is security awareness training the key control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00459.mcq-explain-choices": 1,
-    "MCQ-ISC-00459.mcq-concept": 1,
+    "MCQ-ISC-00459.mcq-explain-choices": 2,
+    "MCQ-ISC-00459.mcq-concept": 2,
     "MCQ-ISC-00459.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00245.mcq-concept.v1",
+      "id": "MCQ-REG-00245.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a seller measures its damages when the buyer repudiates and the seller resells the goods.\n\nThe goal of every UCC remedy is compensation: put the injured party where it would have been had the contract been performed. For a seller left holding goods, that means making up the gap between what the buyer promised to pay and what the goods are worth, adjusting for costs the breach added or removed.\n\nA seller has two ways to measure that gap:\n\n| Measure | When it is used | Formula |\n|---|---|---|\n| Resale | The seller resells in a commercially reasonable manner | Contract price - resale price + incidental damages - expenses saved |\n| Market price | The seller does not resell | Contract price - market price at the time and place of tender + incidental damages - expenses saved |\n\nIncidental damages are the costs the breach caused, such as storing goods and paying a commission to resell them. Expenses saved are costs the seller would have paid to perform but no longer has to, such as delivery to the buyer.\n\nKodiak notified Bear and promptly resold all 1,000 units in a commercially reasonable private sale, so the resale measure applies, and the $44 market price drops out. Contract price $50,000 minus resale price $42,000 is $8,000. The $1,500 of storage and commission is added, and the $800 of delivery costs saved is subtracted, for $8,700. See [Seller's Remedies](/reg/business-law/sales-article-of-the-ucc#sellers-remedies).",
+      "text": "UCC remedies aim to put the injured party where performance would have. A seller has two measures:\n\n| Measure | When it is used | Formula |\n|---|---|---|\n| Resale | The seller resells in a commercially reasonable manner | Contract price - resale price + incidental damages - expenses saved |\n| Market price | The seller does not resell | Contract price - market price at the time and place of tender + incidental damages - expenses saved |\n\nIncidental damages are costs the breach caused, such as storage. Expenses saved are costs no longer needed to perform. Kodiak resold, so the resale measure applies and the market price drops out. See [Seller's Remedies](/reg/business-law/sales-article-of-the-ucc#sellers-remedies).",
       "followups": [
         "Which costs count as incidental damages?",
         "When may a seller stop goods in transit?",
         "Must the seller always resell after a buyer's breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00245.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00245.mcq-explain-choices": 1,
-    "MCQ-REG-00245.mcq-concept": 1,
+    "MCQ-REG-00245.mcq-concept": 2,
     "MCQ-REG-00245.mcq-steps": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00061",
+  "hash": "785fa622c6dd",
+  "answers": [
+    {
+      "id": "TBS-FAR-00061.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The indirect method starts with net income and removes everything that separates it from operating cash flow. Cash that belongs to investing or financing goes in those sections.\n\n- **Noncash items.** Add back expenses that used no cash, such as depreciation and discount amortization.\n- **Gains and losses.** Subtract a gain and add a loss, because the whole sale proceeds are an investing flow.\n- **Working capital.** Add a decrease in an operating asset or an increase in an operating liability, and do the reverse otherwise.\n- **Noncash exchanges.** Buying an asset with a note or stock is disclosed, not shown as a cash flow.\n\nOllerton's draft needs each line tested for both its section and its sign. See [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
+      "followups": [
+        "Why is depreciation added back to net income?",
+        "How are dividends paid classified?",
+        "How does the direct method differ from the indirect method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00061.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Gain (C2).** The income statement's $22,000 gain is in net income, but all the sale cash is investing. Subtract it: -22,000.\n2. **Discount amortization (C3).** The $4,000 raised interest expense without using cash, so add back 4,000.\n3. **Inventory (C4).** Inventory fell from $745,000 to $702,000, so add the 43,000 decrease.\n4. **Customer deposits (C5).** The liability rose from $15,000 to $27,000, which is cash collected before revenue. Add 12,000.\n5. **Dividends payable (C6).** Dividends go to owners, so this change belongs in financing. Enter 0 in the operating section.\n6. **Operating total (C7).** Each correction is the right amount less the draft's: gain -$44,000, discount $8,000, inventory $86,000, deposits $12,000 and dividends -$10,000. The total is $561,500 + $52,000 = $613,500.\n7. **Sale proceeds (second table, B2).** Selling equipment is an investing event, so the $64,000 of cash is Investing activities.\n8. **Note-financed machine (second table, B3).** No cash changed hands, so it is Disclosed as a noncash investing and financing activity.\n9. **Note principal (second table, B4).** Repaying money borrowed from the seller is Financing activities.\n10. **Land for stock (second table, B5).** No cash moved, so disclose it as a noncash investing and financing activity.\n11. **Interest paid (second table, B6).** U.S. GAAP puts interest paid in Operating activities, although the debt itself is financing.\n12. **Investing total (third table, B2).** Proceeds less the cash paid for forklifts and racking: $64,000 - $310,000 = -246,000.\n13. **Financing total (third table, B3).** Dividends paid are the $120,000 declared less the $10,000 rise in dividends payable, or $110,000. With the bank repayment, Kentmore principal and treasury stock, the outflows are $100,000 + $18,000 + $110,000 + $45,000 = $273,000, so enter -273,000.",
+      "followups": [
+        "Why is a gain subtracted from net income?",
+        "How would a premium on bonds affect operating cash flow?",
+        "How can I check that the statement reconciles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00061.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Comparative Balance Sheets.** Use the year-to-year changes in inventory, customer deposits and dividends payable for the operating lines. Compare the cash balances to check your finished totals.\n\n**Income Statement and Ledger Notes.** Note 2 gives the cost, accumulated depreciation and cash for the shelving sale. Note 3 separates the cash equipment purchase from the Kentmore note. Notes 4 and 7 explain the discount and deposit lines. Note 6 covers the land, and note 8 the financing outflows. You can skip the line of credit in note 9, since nothing was drawn.\n\n**Draft Statement of Cash Flows.** Column B of the first table repeats some of its operating amounts. Check each line's sign and section against the other two exhibits rather than trusting it. The investing and financing lines show where to look for your totals.",
+      "followups": [
+        "What makes an activity investing rather than financing?",
+        "When is a transaction disclosed as noncash?",
+        "Where do interest and dividends go under U.S. GAAP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00061.tbs-concept": 1,
+    "TBS-FAR-00061.tbs-steps": 1,
+    "TBS-FAR-00061.tbs-exhibits": 1
+  }
+}

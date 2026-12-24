@@ -4,6 +4,7 @@ import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import { ArrowRight } from "lucide-react";
+import SectionCode, { withCodes } from "@site/src/components/SectionCode";
 import styles from "./blueprint.module.css";
 
 // The guide to the 2027 blueprints (/blueprint/2027), laid out like the About
@@ -267,7 +268,9 @@ function Sections({ label, kind }: { label: string; kind: Section["kind"] }) {
             <Link to={`/${id}`} className={styles.section}>
               <Bear id={id} size={48} />
               <span>
-                <strong>{code}</strong>
+                <strong>
+                  <SectionCode>{code}</SectionCode>
+                </strong>
                 <span>{name}</span>
               </span>
             </Link>
@@ -316,10 +319,12 @@ function SectionPanel({ section }: { section: Section }) {
         <Bear id={section.id} size={80} />
         <div>
           <h3 className={styles.panelTitle}>
-            {section.name} ({section.code})
+            {section.name} (<SectionCode>{section.code}</SectionCode>)
           </h3>
           <Link to={`/${section.id}`} className={styles.study}>
-            Read the {section.code} textbook
+            <span>
+              Read the <SectionCode>{section.code}</SectionCode> textbook
+            </span>
             <ArrowRight size={15} aria-hidden />
           </Link>
         </div>
@@ -404,7 +409,7 @@ function SectionExplorer() {
             title={name}
             onClick={() => setActive(i)}
           >
-            {code}
+            <SectionCode>{code}</SectionCode>
           </button>
         ))}
       </div>
@@ -450,12 +455,12 @@ export default function Blueprint2027(): React.JSX.Element {
           </p>
           <p>
             <strong>Tax law is the same for you.</strong> The H.R. 1 (One Big Beautiful Bill Act)
-            changes this book teaches have been testable in REG and TCP since July 1, 2026.
+            changes this book teaches have been testable in <SectionCode>REG</SectionCode> and <SectionCode>TCP</SectionCode> since July 1, 2026.
           </p>
           <p>
-            <strong>A few topics differ.</strong> In AUD, QC 1000, SAS 149 (group audits), and SSARS
-            27 are not tested until January 1, 2027, and the 2026 ISC blueprint still includes a task
-            on using COSO to evaluate blockchain risks. The AUD and ISC chapters point out each
+            <strong>A few topics differ.</strong> In <SectionCode>AUD</SectionCode>, QC 1000, SAS 149 (group audits), and SSARS
+            27 are not tested until January 1, 2027, and the 2026 <SectionCode>ISC</SectionCode> blueprint still includes a task
+            on using COSO to evaluate blockchain risks. The <SectionCode>AUD</SectionCode> and <SectionCode>ISC</SectionCode> chapters point out each
             difference.
           </p>
         </Part>
@@ -465,7 +470,7 @@ export default function Blueprint2027(): React.JSX.Element {
             You pass three Core sections and one Discipline of your choice. Each section is four
             hours and five testlets: two of multiple-choice questions (MCQs), then three of
             task-based simulations (TBSs). MCQs and TBSs each count for half of your score, except in
-            ISC, where MCQs count for 60%.
+            <SectionCode>ISC</SectionCode>, where MCQs count for 60%.
           </p>
           <div className={styles.columns}>
             <Sections label="Core: take all three" kind="Core" />
@@ -489,8 +494,10 @@ export default function Blueprint2027(): React.JSX.Element {
           <dl className={styles.items}>
             {SECTIONS.map(({ id, code, change2027 }) => (
               <div key={id}>
-                <dt>{code}</dt>
-                <dd>{change2027}</dd>
+                <dt>
+                  <SectionCode>{code}</SectionCode>
+                </dt>
+                <dd>{withCodes(change2027)}</dd>
               </div>
             ))}
           </dl>
@@ -502,7 +509,7 @@ export default function Blueprint2027(): React.JSX.Element {
               <div key={date}>
                 <dt>{date}</dt>
                 <dd>
-                  <strong>{title}.</strong> {body}
+                  <strong>{title}.</strong> {withCodes(body)}
                 </dd>
               </div>
             ))}
@@ -523,7 +530,7 @@ export default function Blueprint2027(): React.JSX.Element {
             {SKILLS.map(({ key, name, description }) => (
               <div key={key}>
                 <dt>{name}</dt>
-                <dd>{description}</dd>
+                <dd>{withCodes(description)}</dd>
               </div>
             ))}
           </dl>
@@ -548,7 +555,9 @@ export default function Blueprint2027(): React.JSX.Element {
               <tbody>
                 {SECTIONS.map((section) => (
                   <tr key={section.id}>
-                    <th scope="row">{section.code}</th>
+                    <th scope="row">
+                      <SectionCode>{section.code}</SectionCode>
+                    </th>
                     <td>{section.mcqs}</td>
                     <td>{section.tbs}</td>
                     <td>{section.mcqWeight}%</td>

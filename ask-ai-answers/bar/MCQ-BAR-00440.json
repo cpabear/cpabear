@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00440.mcq-concept.v1",
+      "id": "MCQ-BAR-00440.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests Porter's five forces, the framework that explains why some industries are more profitable than others.\n\nThe idea: a company's profits are squeezed from several directions at once: by competitors, by would-be competitors, by the companies it buys from, by the companies it sells to, and by other products that could replace its own. The stronger a force, the less profit is left.\n\nThe five forces and the question each asks:\n\n| Force | Key question |\n|---|---|\n| Threat of new entrants | How easily can new competitors enter? |\n| Bargaining power of suppliers | Can suppliers dictate terms? |\n| Bargaining power of buyers | Can customers force prices down? |\n| Threat of substitutes | Are alternative products available? |\n| Competitive rivalry | How intense is competition among existing firms? |\n\nBuyer power is high when a few customers buy a large share of output and can switch sellers at little cost. Kodiak's facts fit exactly: three national chains take 85% of its output, and each could move its business cheaply. Its suppliers, by contrast, number in the dozens, so they have little power over it. The force that most limits Kodiak's profitability is the bargaining power of buyers.\n\nThe chapter's contrast: industries with high barriers to entry and weak buyer power, such as pharmaceuticals, tend to earn higher margins than industries with low barriers and intense rivalry, such as general retail. See [Porter's Five Forces](/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces).",
+      "text": "**Porter's five forces** squeeze an industry's profits:\n\n| Force | Key question |\n|---|---|\n| Threat of new entrants | How easily can new competitors enter? |\n| Bargaining power of suppliers | Can suppliers dictate terms? |\n| Bargaining power of buyers | Can customers force prices down? |\n| Threat of substitutes | Are alternative products available? |\n| Competitive rivalry | How intense is competition among existing firms? |\n\n**Buyer power** is high when a few customers buy much of the output and can switch cheaply. Kodiak's many suppliers, by contrast, have little power over it. See [Porter's Five Forces](/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces).",
       "followups": [
         "What makes the threat of new entrants high?",
         "Why do pharmaceutical companies earn higher margins?",
         "Which force do Kodiak's many suppliers represent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00440.mcq-explain-choices": 1,
-    "MCQ-BAR-00440.mcq-concept": 1,
+    "MCQ-BAR-00440.mcq-concept": 2,
     "MCQ-BAR-00440.mcq-remember": 1
   }
 }

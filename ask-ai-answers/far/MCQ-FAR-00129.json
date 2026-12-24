@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00129.mcq-concept.v1",
+      "id": "MCQ-FAR-00129.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the statement as a whole. The statement of cash flows reconciles the beginning and ending cash balances: the beginning balance, plus the net cash from operating, investing, and financing activities, equals the ending balance. To find the ending balance, build each section and add them to the beginning balance.\n\nEach item goes to one place:\n\n| Grizzly Inc. | Amount |\n|---|---:|\n| Operating: $200,000 + $40,000 - $15,000 - $25,000 | $200,000 |\n| Investing: $65,000 - $120,000 | (55,000) |\n| Financing: -$50,000 - $30,000 | (80,000) |\n| Net increase in cash and cash equivalents | 65,000 |\n| Cash and cash equivalents, January 1, Year 2 | 70,000 |\n| Cash and cash equivalents, December 31, Year 2 | $135,000 |\n\nThe land sale shows the link between the sections: the full $65,000 of proceeds is an investing inflow, so the $15,000 gain inside net income is subtracted in operating activities. Without that, $15,000 of the proceeds would be counted twice.\n\nThe building acquired for common stock is a significant noncash investing and financing activity. It never touches the statement's totals; Grizzly discloses it in a supplemental schedule or in the notes. See [A Complete Statement](/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement).",
+      "text": "The statement of cash flows ties the beginning cash balance to the ending balance:\n\nBeginning balance + operating + investing + financing = ending balance\n\nPut each item in one section. The full land proceeds are investing, so the gain inside net income is subtracted in operating, or it counts twice. The building bought with stock moved no cash, so it is only disclosed.\n\nSee [A Complete Statement](/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement).",
       "followups": [
         "Why are the equipment purchase and land sale shown separately?",
         "What if Grizzly's cash included restricted cash?",
         "Is interest on the note payable also financing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00129.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00129.mcq-explain-choices": 1,
-    "MCQ-FAR-00129.mcq-concept": 1,
+    "MCQ-FAR-00129.mcq-concept": 2,
     "MCQ-FAR-00129.mcq-steps": 1
   }
 }

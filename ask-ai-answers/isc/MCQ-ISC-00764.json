@@ -3,33 +3,33 @@
   "hash": "2efaeda7947d",
   "answers": [
     {
-      "id": "MCQ-ISC-00764.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00764.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no, since it does not stop a departed user from signing in. Another control can carry CC6.2 only if it addresses the same risk in time, and taking back a laptop leaves a departed employee's access intact.\n\n**Yes, since it is in the description and operated effectively.** Those are two of the three conditions. The third is that the control must address the same risk in time to meet the commitment. The risk behind CC6.2 here is a departed user signing in after leaving, and the laptop collection does nothing about it.\n\n**No, since a physical control cannot back up a logical one.** CC6 covers both logical and physical access, and a physical control can address a logical access risk if it removes something needed to sign in. The problem is not the kind of control but what this particular one takes away.\n\n**No, since it does not stop a departed user from signing in.** This is the answer. Bear's staff sign in from any web browser with a password and an authenticator app on their own phones. A departed employee keeps both, so with the laptop gone they can still sign in from any other computer. Collecting the laptop does not address the same risk as removing the accounts.\n\n**No, since IT rather than the identity team performs it.** Who performs a control does not matter, as long as it is described, tested, effective, and addresses the risk in time.\n\nSo the automated removal's 4 late departures in 25 stand without a backup for CC6.2. A collected hardware token needed for every sign-in would be different, because it would remove a credential.",
+      "text": "The answer is no, since it does not stop a departed user from signing in. Another control counts only if it addresses the same risk in time.\n\n**Yes, since it is in the description and operated effectively.** Those are two of three conditions. It must also address the same risk, and this one does not.\n\n**No, since a physical control cannot back up a logical one.** CC6 covers both. A physical control can count if it removes something needed to sign in.\n\n**No, since it does not stop a departed user from signing in.** This is the answer. Staff sign in from any browser with a password and an app on their own phones, which they keep.\n\n**No, since IT rather than the identity team performs it.** Who performs a control does not decide whether it can be relied on.",
       "followups": [
         "What if Bear's sign-in required a company-issued token?",
         "Is CC6.2 met with no other control in place?",
         "How are the 4 late removals reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00764.mcq-concept.v1",
+      "id": "MCQ-ISC-00764.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the third condition for relying on another control: it must address the same risk, in time.\n\nThe idea: a backup control helps only if it would have stopped the same bad thing the failed control was supposed to stop. The risk behind removing a departing user's access within 24 hours is that the person signs in after leaving. A backup has to take away the ability to sign in, not just something the person used at work.\n\nThe rule: a redundant or compensating control counts only if it\n\n1. is in the description,\n2. was tested and operated effectively, and\n3. addresses the same risk in time to meet the commitment.\n\nCC6 covers both logical and physical access, so a physical control can count, but only if it removes something needed to sign in.\n\nApplied to Bear Co.:\n\n| Condition | Laptop collection |\n|---|---|\n| In the description? | Yes |\n| Tested and operated effectively? | Yes, all year |\n| Addresses the same risk in time? | No: staff sign in from any browser with a password and an authenticator app on their own phones |\n\nThe departed employee walks out without the laptop but with everything needed to sign in. So even a perfectly performed laptop collection would not prevent access after departure.\n\nSo the laptop collection cannot support a conclusion that CC6.2 was met, because it does not stop a departed user from signing in. See [Other Controls That Address the Criterion](/isc/soc-engagements/evaluating-soc-2-controls#other-controls-that-address-the-criterion).",
+      "text": "A backup control helps only if it would stop the same bad thing. The risk behind removing a departing user's access is that a departed person signs in.\n\nA redundant or compensating control counts only if it is in the description, was tested and operated effectively, and addresses the same risk in time. A physical control can count if it removes something needed to sign in.\n\nBear Co.'s laptop collection is described and effective, but the departed employee keeps the password and authenticator app. So it cannot support CC6.2.\n\nSee [Other Controls That Address the Criterion](/isc/soc-engagements/evaluating-soc-2-controls#other-controls-that-address-the-criterion).",
       "followups": [
         "What is the difference between redundant and compensating controls?",
         "Would a quarterly access review meet the third condition?",
         "What risk does CC6.2 address?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00764.mcq-explain-choices": 1,
-    "MCQ-ISC-00764.mcq-concept": 1,
+    "MCQ-ISC-00764.mcq-explain-choices": 2,
+    "MCQ-ISC-00764.mcq-concept": 2,
     "MCQ-ISC-00764.mcq-remember": 1
   }
 }

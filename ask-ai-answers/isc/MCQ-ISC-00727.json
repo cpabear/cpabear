@@ -3,33 +3,33 @@
   "hash": "92a63e563d5f",
   "answers": [
     {
-      "id": "MCQ-ISC-00727.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00727.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the description meets the criteria and one control did not operate effectively. Each of the three opinions speaks for its own subject, so Illini reads each one separately.\n\n**The description meets the criteria; one control did not operate effectively.** This is the answer. The unmodified opinion on the description means the description is presented in accordance with the description criteria. The unmodified opinion on design means the controls were suitably designed. The qualified opinion on operating effectiveness tells Illini that one access control did not operate effectively during the period. Illini can rely on the description and the design opinion, and it should consider how the failed control affects its own use of Polar Ledger.\n\n**The controls all worked, since the opinion on the description is unmodified.** An unmodified opinion on the description says nothing about whether the controls work. It says only that the description tells the system's story in accordance with the criteria. The opinion on operating effectiveness answers whether the controls worked, and it is qualified.\n\n**The description is likely misstated, since the opinions always move together.** The three opinions are separate, and one can be qualified while the others are not. A control that failed in operation does not make the description wrong.\n\n**None of the report can be used, since one modified opinion makes all adverse.** The SOC 2® guide's rule is narrower: if any of the three opinions is adverse, the others should be adverse too. A qualified opinion triggers no such rule, and the rest of the report can be relied on.",
+      "text": "The answer is that the description meets the criteria and one control did not operate effectively. Each of the three opinions speaks only for its own subject.\n\n**The description meets the criteria; one control did not operate effectively.** This is the answer. The description and design opinions are unmodified. The qualified opinion says one access control did not operate effectively during the period, so Illini should consider how that affects its use.\n\n**The controls all worked, since the opinion on the description is unmodified.** That opinion says nothing about whether controls work. The operating effectiveness opinion does, and it is qualified.\n\n**The description is likely misstated, since the opinions always move together.** The opinions are separate. A control that failed does not make the description wrong.\n\n**None of the report can be used, since one modified opinion makes all adverse.** The rule covers only adverse opinions. A qualified opinion does not spread.",
       "followups": [
         "What should Illini do about the failed access control?",
         "When would all three opinions be adverse?",
         "Could the description opinion be qualified while the others are clean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00727.mcq-concept.v1",
+      "id": "MCQ-ISC-00727.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a user reads the three opinions in a SOC 2® Type 2 report.\n\nThe idea: the report answers three different questions about the service organization's system, and each answer stands on its own. Reading one as if it answered another is the mistake this question sets up.\n\n| Opinion | Question it answers | Polar's report |\n|---|---|---|\n| On the description | Is the description presented in accordance with the description criteria? | Unmodified |\n| On suitability of design | Would the controls, as designed, meet the criteria? | Unmodified |\n| On operating effectiveness | Did the controls operate effectively throughout the period? | Qualified for one access control |\n\nThe rule: the opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not. The one link the SOC 2® guide adds is for adverse opinions: if any of the three is adverse, the others should be adverse too. A qualified opinion carries no such link.\n\nApplied to Illini: the description is fairly told, the design is suitable, and one access control did not operate effectively during the period. That is the whole message. Illini can rely on the description and on the design opinion, and it should weigh how the failed access control bears on its own use of Polar Ledger. The chapter's common traps put the same point the other way: an unmodified opinion on the description says nothing about whether controls work. See [Materiality and the Effect on the Report](/isc/soc-engagements/evaluating-the-system-description#materiality-and-the-effect-on-the-report).",
+      "text": "A SOC 2® Type 2 report answers three separate questions, so one opinion can be qualified while the others are not.\n\n| Opinion | Question it answers | Polar's report |\n|---|---|---|\n| On the description | Is the description presented in accordance with the description criteria? | Unmodified |\n| On suitability of design | Would the controls, as designed, meet the criteria? | Unmodified |\n| On operating effectiveness | Did the controls operate effectively throughout the period? | Qualified for one access control |\n\nThe one link the SOC 2® guide adds is for adverse opinions: if any of the three is adverse, the others should be too.\n\nSo Illini can rely on the description and design opinions, and should weigh how the failed access control affects its own use of Polar Ledger.\n\nSee [Materiality and the Effect on the Report](/isc/soc-engagements/evaluating-the-system-description#materiality-and-the-effect-on-the-report).",
       "followups": [
         "Does a qualified operating opinion mean the design failed?",
         "What would an adverse description opinion mean for Illini?",
         "Where in the report would Illini find the failed control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00727.mcq-explain-choices": 1,
-    "MCQ-ISC-00727.mcq-concept": 1,
+    "MCQ-ISC-00727.mcq-explain-choices": 2,
+    "MCQ-ISC-00727.mcq-concept": 2,
     "MCQ-ISC-00727.mcq-remember": 1
   }
 }

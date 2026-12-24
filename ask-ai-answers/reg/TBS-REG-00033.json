@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00033",
+  "hash": "1ffc1f252138",
+  "answers": [
+    {
+      "id": "TBS-REG-00033.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The net investment income tax is 3.8% of the lesser of net investment income or the MAGI above a threshold, $250,000 on a joint return.\n\n- **Net investment income.** It includes interest, dividends, rents, passive business income, and net gains, less related expenses.\n- **Excluded from it.** Wages, IRA and retirement plan distributions, and business income where the taxpayer materially participates stay out.\n- **MAGI.** It is AGI, with an add-back for excluded foreign earned income. Income left out of net investment income can still raise MAGI.\n- **Excluded income.** Amounts left out of gross income, such as tax-exempt interest, are in neither.\n\nSo classify each of the Marchettis' items twice, once for each measure. See [Net Investment Income Tax (NIIT)](/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit).",
+      "followups": [
+        "Are passive S corporation earnings subject to this tax?",
+        "What deductions reduce net investment income?",
+        "How does this tax differ from the Additional Medicare Tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00033.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Tax-exempt interest and excluded home gain (B2, B8 of the first table).** Neither is in gross income, so choose Neither for both.\n2. **Stock gain and condominium rent (B3, B6).** Investment gains and passive rents are net investment income and are also in AGI. Choose both.\n3. **IRA distribution (B4).** It is taxable, so it raises AGI, but retirement distributions are not net investment income. Choose MAGI only.\n4. **S corporation income (B5).** The Notes from Client Meeting show Ines works there full time. That is material participation, so choose MAGI only.\n5. **Taxable home gain (B7).** The gain above the exclusion, $565,000 - $500,000 = $65,000, is in gross income. Choose both.\n6. **Net investment income (B2 of the second table).** Add taxable interest, dividends, stock gain, rent, and home gain: $3,400 + $8,600 + $12,500 + $9,500 + $65,000 = $99,000.\n7. **MAGI (B3).** Add wages, the IRA distribution, and the S corporation income to that total, then deduct the health savings account contribution: $99,000 + $172,000 + $20,000 + $46,000 - $8,000 = $329,000.\n8. **Tax (B4).** MAGI exceeds the threshold by $329,000 - $250,000 = $79,000. That is less than net investment income, so the tax is 3.8% × $79,000 = $3,002.",
+      "followups": [
+        "Why can IRA money still increase this tax?",
+        "What if Ines did not materially participate?",
+        "Is life insurance received at death ever in MAGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00033.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Summary of 2026 Tax Documents.** Take every amount from here except the rent and the home sale. Decide for each item whether it is in gross income, and whether it counts as investment income. The two kinds of interest are listed separately. The health savings account contribution matters for MAGI.\n\n**Notes from Client Meeting.** Use Ines's hours and the kind of business to judge the S corporation income. Use the management facts to judge the condominium rent. For the home, compare the gain with the exclusion. Decide how the life insurance proceeds are treated. The last note tells you about adjustments and foreign income.",
+      "followups": [
+        "What is included in net investment income?",
+        "How is MAGI defined for this tax?",
+        "What makes a taxpayer materially participate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00033.tbs-concept": 1,
+    "TBS-REG-00033.tbs-steps": 1,
+    "TBS-REG-00033.tbs-exhibits": 1
+  }
+}

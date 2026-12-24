@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01455.mcq-concept.v1",
+      "id": "MCQ-BAR-01455.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the difference between nominal and real amounts.\n\nIn plain English, a nominal amount is stated in the dollars of its own year. A real amount removes the effect of inflation, so amounts from different years measure the same purchasing power. If prices in general rose 20% and a company's sales also rose 20%, it is not selling more in real terms; it is just charging higher prices.\n\nThe rule: to state an amount in base-year dollars, divide the nominal amount by the price index, with the base year at 1.00. For rates, the exact Fisher relationship is (1 + nominal rate) = (1 + real rate) × (1 + inflation rate), and the approximation, real rate ≈ nominal rate - inflation rate, works best when rates are small.\n\nApplied to Polar: the CPI was 100 in Year 1, so Year 1 is the base, and Year 3's index of 120 becomes 1.20. Year 3 sales of $5,280,000 are worth $5,280,000 ÷ 1.20 = $4,400,000 in Year 1 dollars. Compared with $4,000,000 in Year 1, real sales grew 10%. Nominal sales grew 32%, but much of that growth reflects the 20% rise in prices; the exact check is 1.32 ÷ 1.20 - 1 = 10%.\n\nSee [Real and Nominal Values](/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values).",
+      "text": "A **nominal** amount is in the dollars of its own year. A **real** amount removes inflation, so years can be compared.\n\nTo state an amount in base-year dollars, divide by the price index, with the base year at 1.00. Then compute growth.\n\nPolar's nominal sales grew 32%, but prices rose 20%, so real growth is 10%. Only the Year 1 and Year 3 index values matter. See [Real and Nominal Values](/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values).",
       "followups": [
         "How does the CPI differ from the GDP deflator?",
         "How do I find an exact real rate of return?",
         "What would real growth be if the index reached 132?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01455.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01455.mcq-explain-choices": 1,
-    "MCQ-BAR-01455.mcq-concept": 1,
+    "MCQ-BAR-01455.mcq-concept": 2,
     "MCQ-BAR-01455.mcq-steps": 1
   }
 }

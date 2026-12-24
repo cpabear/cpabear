@@ -3,33 +3,33 @@
   "hash": "a04e0872fbe8",
   "answers": [
     {
-      "id": "MCQ-FAR-00039.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00039.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Do not recognize a liability, but describe the lawsuit in the notes.\" The obligation fails the recognition criteria because it cannot be measured, but it is material, so full disclosure puts it in the notes.\n\n**Recognize a liability at management's best guess, because a loss is probable.** A probable obligation is recognized only if it can also be measured. No one can reasonably estimate the amount, even as a range, so the item cannot be measured with faithful representation. A guess with no reasonable basis would not depict the obligation faithfully.\n\n**Recognize a liability, because a note cannot substitute for recognition.** The principle is real: disclosure cannot replace recognition for an item that meets the recognition criteria. This item does not meet them, so disclosure is the right treatment, not a substitute.\n\n**Do not recognize a liability, but describe the lawsuit in the notes.** This is the answer. The lawsuit may meet the definition of a liability, but it fails the measurement criteria, so it stays off the balance sheet. Because it is material, the full disclosure principle requires the notes to describe it, and the contingencies guidance requires Kodiak to describe the lawsuit and state that an estimate cannot be made.\n\n**Neither recognize nor disclose it until the amount can be estimated.** An item that is not recognized may still need disclosure. Leaving out a material lawsuit would make the statements misleading.",
+      "text": "The answer is \"Do not recognize a liability, but describe the lawsuit in the notes.\" The amount cannot be estimated, but the lawsuit is material.\n\n**Recognize a liability at management's best guess, because a loss is probable.** A probable loss is recognized only if it can be measured. No reasonable estimate exists.\n\n**Recognize a liability, because a note cannot substitute for recognition.** That is true only for items that meet the recognition criteria. This one does not.\n\n**Do not recognize a liability, but describe the lawsuit in the notes.** This is the answer. The note also says an estimate cannot be made.\n\n**Neither recognize nor disclose it until the amount can be estimated.** A material lawsuit must be disclosed even if not recognized.",
       "followups": [
         "What if the attorneys could reasonably estimate the damages?",
         "How would a gain contingency be treated?",
         "What does the full disclosure principle require?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00039.mcq-concept.v1",
+      "id": "MCQ-FAR-00039.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas from the chapter: the recognition criteria and full disclosure.\n\n**Recognition.** An item is recognized only when it meets all three criteria in Chapter 5: it meets the definition of an element, it is measurable and has a relevant measurement attribute, and it can be depicted and measured with faithful representation. Failing any one keeps it off the face of the statements.\n\n**Full disclosure.** The statements must include all the information needed to keep them from being misleading, whether on the face of the statements, in the notes, or in supplementary schedules. The notes are an integral part of the financial statements.\n\nApplied to Kodiak's lawsuit:\n\n| Test | Kodiak's lawsuit |\n|---|---|\n| Meets the definition of a liability? | It may: Kodiak will probably have to pay damages |\n| Measurable with faithful representation? | No: no reasonable estimate, even as a range |\n| Material? | Yes |\n\nThe lawsuit fails measurement, so no liability is recognized. But it is material, so leaving it out would mislead readers. The notes describe the lawsuit and, under the contingencies guidance, state that an estimate cannot be made. That is why the answer is not to recognize a liability but to describe the lawsuit in the notes. The chapter's tip puts it the same way: an item that fails any recognition test is not recognized, though it may still need disclosure. See [Recognition and Derecognition](/far/introduction-and-conceptual-framework/conceptual-framework#recognition-and-derecognition).",
+      "text": "- **Recognition** needs all three criteria: the definition of an element, measurability with a relevant attribute, and faithful representation. Failing any one keeps an item off the statements.\n- **Full disclosure** requires all information needed to keep the statements from misleading, including in the notes.\n\nKodiak's lawsuit may meet the definition of a liability, but it cannot be measured. So no liability is recorded. Because it is material, the notes describe it and say no estimate can be made.\n\nSee [Recognition and Derecognition](/far/introduction-and-conceptual-framework/conceptual-framework#recognition-and-derecognition).",
       "followups": [
         "What if the lawsuit were immaterial to Kodiak?",
         "When does a loss contingency get accrued?",
         "How does the cost constraint affect recognition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00039.mcq-explain-choices": 1,
-    "MCQ-FAR-00039.mcq-concept": 1,
+    "MCQ-FAR-00039.mcq-explain-choices": 2,
+    "MCQ-FAR-00039.mcq-concept": 2,
     "MCQ-FAR-00039.mcq-remember": 1
   }
 }

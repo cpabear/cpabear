@@ -3,33 +3,33 @@
   "hash": "0c95ad86544e",
   "answers": [
     {
-      "id": "MCQ-AUD-00126.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00126.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is adding a memo on the discussion that shows when, by whom, and why it was added. After the documentation completion date, AU-C 230 forbids deleting or discarding documentation before the end of the retention period, but it permits additions, as long as each one shows when it was made, who made and reviewed it, and the specific reasons for it.\n\n**Replace the reserve workpaper with a revised one that describes the discussion.** Replacing means removing the original schedule, and documentation may not be deleted or discarded after the documentation completion date. The original stays in the file, and anything new goes alongside it.\n\n**Add a memo on the discussion that shows when, by whom, and why it was added.** This is the answer. The work was done, the senior and the partner discussed the reserve and agreed it was reasonable before the report was dated, but it was not clearly documented. A properly identified memo fills that gap without disturbing the original record. This is one of the usual reasons for an addition: an inspection or peer review asks the auditor to explain work that was performed but not clearly documented.\n\n**Leave the file as it is, because nothing may be added after that date.** This gets the lock backward. The file is locked against deletions, not additions. AU-C 230 permits additions after the documentation completion date if they are properly identified.\n\n**Add a memo on the discussion, dated as of the original report release date.** Backdating the memo would misrepresent when it was written. An addition must show the date it was actually made, eight months after the documentation completion date, not a date that makes it look like part of the original file.",
+      "text": "The answer is to add a memo on the discussion that shows when, by whom, and why it was added. After the documentation completion date, nothing may be deleted before retention ends, but properly labeled additions are allowed.\n\n**Replace the reserve workpaper with a revised one that describes the discussion.** Replacing removes the original, and documentation may not be deleted after completion.\n\n**Add a memo on the discussion that shows when, by whom, and why it was added.** This is the answer. The work was done but not clearly documented, a usual reason for an addition.\n\n**Leave the file as it is, because nothing may be added after that date.** This gets the rule backward. Deletions are barred, but labeled additions are allowed.\n\n**Add a memo on the discussion, dated as of the original report release date.** Backdating misrepresents when the memo was written, eight months after the documentation completion date.",
       "followups": [
         "What other events lead to additions after completion?",
         "Who must review an addition to the locked file?",
         "How long must Ursa Security's file be retained?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00126.mcq-concept.v1",
+      "id": "MCQ-AUD-00126.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what may happen to the audit file after the documentation completion date. In plain English, once the file is locked, the firm can add to it but never take anything out, and every addition has to be labeled honestly.\n\nThe rule under AU-C 230:\n\n- The auditor **must not delete or discard** any documentation before the end of the retention period.\n- If the auditor later adds to or modifies the file, the addition must show **when** it was made, **who** made and reviewed it, and the **specific reasons** for it.\n- The original documentation stays in the file.\n\nAdditions typically arise in two ways: the auditor learns of a fact that existed at the report date (a subsequently discovered fact), or an inspection or peer review requires the auditor to explain work that was performed but not clearly documented.\n\nUrsa's case is the second kind. Before the report was dated, the senior and the engagement partner discussed the obsolescence reserve and agreed it was reasonable, but the file holds only the reserve schedule with the senior's sign-off. Eight months after the documentation completion date, the firm's internal inspection asks how the team concluded. The firm cannot replace the schedule or backdate a memo, and it need not leave the gap unexplained. It adds a memo describing the discussion and its conclusion, labeled with its actual date, who wrote and reviewed it, and why it was added. See [Changes After the Documentation Completion Date](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#changes-after-the-documentation-completion-date).",
+      "text": "After the documentation completion date, the file may be added to but nothing taken out. Under AU-C 230:\n\n- Nothing may be **deleted or discarded** before the retention period ends.\n- An addition or change must show **when** it was made, **who** made and reviewed it, and the **specific reasons**.\n- The original documentation stays.\n\nAdditions usually follow a subsequently discovered fact, or an inspection or peer review asking about work that was done but not clearly documented.\n\nUrsa's is the second kind, so the firm adds a memo with its actual date.\n\nSee [Changes After the Documentation Completion Date](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#changes-after-the-documentation-completion-date).",
       "followups": [
         "Would an issuer's file face a presumption here instead?",
         "What happens to the original schedule after the addition?",
         "Can superseded drafts be removed after the completion date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00126.mcq-explain-choices": 1,
-    "MCQ-AUD-00126.mcq-concept": 1,
+    "MCQ-AUD-00126.mcq-explain-choices": 2,
+    "MCQ-AUD-00126.mcq-concept": 2,
     "MCQ-AUD-00126.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00534.mcq-concept.v1",
+      "id": "MCQ-FAR-00534.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "A license gives a customer rights to intellectual property. When the license is distinct, its timing depends on **what kind of property** it covers, because that decides what the customer actually receives:\n\n| Kind | Examples | Customer receives | Revenue recognized |\n|---|---|---|---|\n| **Functional** | Software, patented processes, films, drug formulas | A right to **use** the property as it exists when the license begins | At a point in time, when the customer can first use it |\n| **Symbolic** | Brands, logos, trade names, franchise rights | A right to **access** property the licensor keeps supporting | Over time, across the license period |\n\nFunctional property is useful on its own, so handing it over completes the promise. Symbolic property has value mainly because the licensor keeps up the brand's reputation, so the promise runs for the whole license.\n\nPolar's two licenses split this way:\n\n- **Brand name**, symbolic, with Polar continuing to promote and protect it: $240,000 ÷ 4 = $60,000 in Year 1.\n- **Patented process**, functional, used as it exists on January 1: all $160,000 when the license begins.\n\nYear 1 license revenue is $60,000 + $160,000 = $220,000. See [Licenses of Intellectual Property](/far/special-topics-and-transactions/revenue-recognition#licenses-of-intellectual-property).",
+      "text": "The timing of license revenue depends on the kind of intellectual property:\n\n| Kind | Examples | Customer receives | Revenue recognized |\n|---|---|---|---|\n| **Functional** | Software, patented processes, films, drug formulas | A right to **use** the property as it exists when the license begins | At a point in time, when the customer can first use it |\n| **Symbolic** | Brands, logos, trade names, franchise rights | A right to **access** property the licensor keeps supporting | Over time, across the license period |\n\nFunctional property is useful as it stands. Symbolic property has value mainly because the owner keeps supporting it.\n\nSo Polar spreads the brand fee over four years and recognizes the process fee on January 1. See [Licenses of Intellectual Property](/far/special-topics-and-transactions/revenue-recognition#licenses-of-intellectual-property).",
       "followups": [
         "Is a franchise license recognized over time?",
         "What journal entry records the brand revenue at year-end?",
         "Does it matter when the customer paid the fees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00534.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00534.mcq-explain-choices": 1,
-    "MCQ-FAR-00534.mcq-concept": 1,
+    "MCQ-FAR-00534.mcq-concept": 2,
     "MCQ-FAR-00534.mcq-steps": 1
   }
 }

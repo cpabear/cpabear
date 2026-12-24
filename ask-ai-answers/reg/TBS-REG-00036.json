@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00036",
+  "hash": "4b87cbb42269",
+  "answers": [
+    {
+      "id": "TBS-REG-00036.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Schedule C takes only ordinary and necessary business expenses, and several kinds are limited or barred.\n\n- **Meals and entertainment.** Client meals are 50% deductible, a party for all employees is fully deductible, and entertainment is not.\n- **Gifts.** The limit is $25 per recipient per year, apart from incidental costs.\n- **Car.** The standard mileage rate replaces operating costs, but business parking and tolls add to it.\n- **Personal items.** The owner's health insurance, charity, and income taxes go elsewhere or nowhere.\n- **Bad debts.** A business bad debt needs basis and a business reason.\n\nTest each of Noor's accounts line by line, not by its title. See [Deductible business expenses](/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses).",
+      "followups": [
+        "How does a business bad debt differ from a nonbusiness one?",
+        "Can a sole proprietor deduct their own health insurance?",
+        "What is the simplified home office method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00036.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Meals and entertainment (B2 of the first table).** From the General Ledger Expense Detail, take half the client meals plus the whole staff dinner: 50% × $4,600 + $900 = $3,200. Tickets are entertainment.\n2. **Gifts (B3).** Baskets are capped at $25 for each of 15 clients, $375. Add shipping of $105 and the $400 of cheap imprinted pens: $880.\n3. **Car (B4).** From the notes and rates, business mileage is 5,800 × $0.725 = $4,205. Add parking and tolls: $4,205 + $260 = $4,465. The ticket is a fine.\n4. **Insurance (B5).** Only the business liability premium, $2,100, is a Schedule C expense.\n5. **Taxes and licenses (B6).** Add the employer payroll taxes and the license: $3,825 + $250 = $4,075. Income tax and penalties are not deductible.\n6. **Bad debts (B7).** The unpaid fee was never income to a cash-method taxpayer. Only the $2,000 supplier advance counts.\n7. **Home office (B8).** The simplified method caps space at 300 square feet: 300 × $5 = $1,500.\n8. **Health insurance (B2 of the second table).** Neither spouse had an employer plan, so choose an adjustment to income on Schedule 1.\n9. **Food bank gift (B3).** A charitable gift is personal, not a business cost, so choose itemized deduction on Schedule A.\n10. **Brother-in-law loan (B4).** A worthless personal loan is a short-term capital loss on Schedule D.",
+      "followups": [
+        "Why is the uncollected design fee not deductible?",
+        "What happens to Noor's mortgage interest and property taxes?",
+        "Why is the parking ticket not deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00036.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**General Ledger Expense Detail.** Judge each line under its account on its own, since one account can mix deductible and other items. Note who was present, who received each gift and at what price, and whether a payment or loan was for the business or personal. These drive both tables.\n\n**Notes from Noor Haddad.** The cash method bears on bad debts. Business miles drive car expense, and office size drives the home office. Health plan eligibility and itemizing matter for the second table. Decide what her chosen home office method does with the mortgage interest and real estate taxes.\n\n**2026 Rates and Limits.** Use the mileage rate for car expense and the square-foot rate and cap for the home office.",
+      "followups": [
+        "Which meals are fully deductible?",
+        "What does the standard mileage rate cover?",
+        "How is a gift limit applied?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00036.tbs-concept": 1,
+    "TBS-REG-00036.tbs-steps": 1,
+    "TBS-REG-00036.tbs-exhibits": 1
+  }
+}

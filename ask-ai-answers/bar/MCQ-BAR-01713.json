@@ -3,16 +3,16 @@
   "hash": "6f4c2530c9dd",
   "answers": [
     {
-      "id": "MCQ-BAR-01713.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01713.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $250,000; $250,000. A donated item added to a collection that the government does not capitalize is still recorded at its acquisition value as contribution revenue, with an equal program expense.\n\n**$0; $0.** This leaves the gift out because the collection is not capitalized. Choosing not to capitalize the collection keeps the map out of capital assets, but the donation is still recorded in the government-wide statements.\n\n**$90,000; $90,000.** This gets the treatment right but uses the resident's cost. A donated item is measured at its acquisition value at the date of the gift, not at what the donor paid years earlier.\n\n**$250,000; $0.** This records the revenue and then capitalizes the map, as it would for a capitalized collection. Because Bear City does not capitalize this collection, the map cannot sit among its capital assets, so the city recognizes a program expense equal to the revenue.\n\n**$250,000; $250,000.** This is the answer. The contribution revenue is the $250,000 acquisition value, and the equal $250,000 program expense keeps the map out of capital assets. The net effect on net position is zero.\n\nThe collection qualifies to go uncapitalized because it meets all three conditions: it is held for public exhibition, it is protected, kept unencumbered, and preserved, and sale proceeds must buy other collection items. The notes describe the collection and explain why it is not capitalized.",
+      "text": "The answer is $250,000; $250,000. A gift to a collection that is not capitalized is recorded at acquisition value as revenue, with an equal program expense.\n\n**$0; $0.** This ignores the gift because the collection is off the books. The donation must still be recorded.\n\n**$90,000; $90,000.** This uses what the donor paid. Donated items are measured at acquisition value on the date of the gift.\n\n**$250,000; $0.** This would leave the map as a capital asset. The city does not capitalize the collection, so it records an expense.\n\n**$250,000; $250,000.** This is the answer. Revenue and expense cancel, so net position does not change.",
       "followups": [
         "What three conditions let a collection go uncapitalized?",
         "Are capitalized works of art depreciated?",
         "What if Bear City capitalized its collection instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01713.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01713.mcq-steps.v1",
+      "id": "MCQ-BAR-01713.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the collection.** It is exhibited to the public, protected and kept unencumbered, and sale proceeds must buy other collection items. The city has chosen not to capitalize it.\n2. **Measure the gift.** A donated item is measured at acquisition value at the date of the gift: $250,000. The resident's $90,000 cost does not matter.\n3. **Record the revenue.** Contribution revenue is $250,000.\n4. **Record the matching expense.** Because the map joins a noncapitalized collection, the city recognizes a program expense equal to the revenue, $250,000.\n\n```journal\nDr. Program expense, culture and recreation[x] 250,000\nCr. Contribution revenue[r] 250,000\n```\n\n5. **Check the effect.** $250,000 - $250,000 = $0 change in net position, and nothing is added to capital assets.\n\nThe answer is $250,000; $250,000. On the exam, decide first whether the collection is capitalized, then measure any gift at acquisition value.",
+      "text": "1. **Check the collection.** It is exhibited, preserved, and covered by a sale-proceeds policy, so it may go uncapitalized, as the city chose.\n2. **Measure the gift** at acquisition value on the gift date, $250,000. The donor's $90,000 cost does not matter.\n3. **Record revenue and an equal expense,** so the map never appears among capital assets:\n\n```journal\nDr. Program expense, culture and recreation[x] 250,000\nCr. Contribution revenue[r] 250,000\n```\n\n4. **Check the effect.** $250,000 - $250,000 = $0 change in net position.",
       "followups": [
         "What entry would a capitalized collection require?",
         "Where do the notes mention the map's collection?",
         "Would a purchased map be treated differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01713.mcq-explain-choices": 1,
+    "MCQ-BAR-01713.mcq-explain-choices": 2,
     "MCQ-BAR-01713.mcq-concept": 1,
-    "MCQ-BAR-01713.mcq-steps": 1
+    "MCQ-BAR-01713.mcq-steps": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01756.mcq-concept.v1",
+      "id": "MCQ-BAR-01756.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how **discretely presented component units** are laid out in the government-wide statement of net position, and how they differ from blended and fiduciary component units.\n\nThe idea: a discretely presented component unit belongs to the reporting entity but is not part of the primary government, so it sits in columns to the right of the primary government total, where readers can tell the two apart. Important units get their own columns; the rest are grouped.\n\nThe rule: under GASB 103, each **major** component unit is presented in its own column in the government-wide statements unless that would reduce readability, in which case combining statements follow the fund statements. **Nonmajor** component units are aggregated in a single column. A **blended** component unit is reported as part of the primary government, and a **fiduciary** component unit appears only in the fiduciary fund statements, never in the government-wide statements.\n\nApplied to Grizzly County:\n\n- The Hospital Authority is major, and separate columns would not hurt readability, so its $40,000,000 gets its own column.\n- The Library Foundation ($3,000,000) and the Parking Authority ($2,000,000) are nonmajor, so they share one column: $5,000,000.\n- The Building Authority's $5,000,000 is in the primary government's figures.\n- The Retirement System's $60,000,000 is in the fiduciary fund statements only.\n\nSee [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "text": "Discretely presented component units sit in columns to the right of the primary government total. Under GASB 103:\n\n- Each **major** unit gets its own column, unless that would reduce readability. Then combining statements follow the fund statements.\n- **Nonmajor** units share one column.\n\nOther units do not go in these columns. A **blended** unit is part of the primary government. A **fiduciary** unit appears only in the fiduciary fund statements.\n\nSo only the library foundation and parking authority share the nonmajor column.\n\nSee [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
       "followups": [
         "Do discretely presented units appear in the fund statements?",
         "Are the 10% and 5% tests used for component units?",
         "How does the statement of activities show component units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01756.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01756.mcq-explain-choices": 1,
-    "MCQ-BAR-01756.mcq-concept": 1,
+    "MCQ-BAR-01756.mcq-concept": 2,
     "MCQ-BAR-01756.mcq-steps": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "818ff4371c41",
   "answers": [
     {
-      "id": "MCQ-REG-01051.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01051.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $8,000. Qualified improvement property is 15-year property, but unlike other 15-year property it is depreciated straight-line, and it takes the half-year convention like all property other than 27.5- and 39-year real property.\n\n**$3,333.** This treats the improvements as part of the office building: $240,000 ÷ 39 × 6.5/12 under the mid-month convention. Interior improvements made after a nonresidential building is first placed in service are QIP, a separate 15-year class with its own method and convention.\n\n**$8,000.** This is the answer. Straight-line over 15 years gives $240,000 ÷ 15 = $16,000 for a full year, and the half-year convention allows half of that in 2026.\n\n**$12,000.** This uses 150% declining balance, the method for most 15- and 20-year property: $240,000 × (1.5 ÷ 15) × 1/2. QIP is the exception and uses straight-line.\n\n**$16,000.** This uses 200% declining balance, $240,000 × 2/15 × 1/2, the method for 3-, 5-, 7-, and 10-year property. QIP uses straight-line, which gives $16,000 only for a full year, not for the first half year.\n\n| Treatment | Computation | 2026 |\n|---|---|---:|\n| Straight-line, 15 years (QIP) | $240,000 ÷ 15 × 1/2 | $8,000 |\n| 150% declining balance | $240,000 × 10% × 1/2 | $12,000 |\n| 200% declining balance | $240,000 × 2/15 × 1/2 | $16,000 |\n| 39-year building, mid-month | $240,000 ÷ 39 × 6.5/12 | $3,333 |\n\nPanda's election out of bonus depreciation for 15-year property is what leaves regular MACRS to do the work here. Without it, bonus depreciation would apply to the QIP automatically.",
+      "text": "The answer is $8,000. Qualified improvement property (QIP) is 15-year property depreciated straight-line, with the half-year convention: $240,000 ÷ 15 × 1/2.\n\n**$3,333.** This treats the work as part of the 39-year building. Interior improvements made later to a nonresidential building are QIP, a separate class.\n\n**$8,000.** This is the answer: a full year is $240,000 ÷ 15 = $16,000, and half is $8,000.\n\n**$12,000.** This uses 150% declining balance. Other 15-year property uses that method, but QIP is the exception.\n\n**$16,000.** This uses 200% declining balance, the method for 3- to 10-year property.",
       "followups": [
         "What ADS recovery period applies to QIP?",
         "Does a new roof count as QIP?",
         "Can QIP be expensed under Section 179?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01051.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01051.mcq-explain-choices": 1,
+    "MCQ-REG-01051.mcq-explain-choices": 2,
     "MCQ-REG-01051.mcq-concept": 1,
     "MCQ-REG-01051.mcq-steps": 1
   }

@@ -3,28 +3,28 @@
   "hash": "17bb408ac4a7",
   "answers": [
     {
-      "id": "MCQ-TCP-00310.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00310.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $31,500. The DRD is a consolidated item, so its taxable income limit is measured on the group's CTI before the DRD, $90,000, and Cub Supply's loss makes the limit bind.\n\n**$25,000.** This allows the full 65% × $100,000 = $65,000 DRD: $90,000 - $65,000. That would be right if the limit were tested against Bear Co.'s own $400,000 of income, as on a separate return. On a consolidated return the limit is 65% of the group's CTI before the DRD, 65% × $90,000 = $58,500, and the full DRD does not create an NOL, so the limit applies.\n\n**$31,500.** This is the answer. CTI before the DRD is $300,000 + $100,000 - $310,000 = $90,000. The full $65,000 DRD would leave $25,000 of CTI, so it would not create a consolidated NOL, and the taxable income limit applies: 65% × $90,000 = $58,500. CTI is $90,000 - $58,500 = $31,500.\n\n**$45,000.** This uses the 50% rate and limit for a payer owned less than 20%: $90,000 - 50% × $90,000. Bear Co. owns 25% of Polar, so the rate and the limit are both 65%.\n\n**$90,000.** This allows no DRD, as if the limit were measured on the group's income without the dividend, a $10,000 loss ($300,000 - $310,000). The limit is measured on CTI before the DRD, which includes the dividend.\n\nOn separate returns, Bear Co. would have deducted the full $65,000, but Cub Supply's $310,000 loss would then be its own NOL, carried forward rather than used now.",
+      "text": "The answer is $31,500. The dividends received deduction (DRD) limit is measured on the group's CTI before the DRD, $300,000 + $100,000 - $310,000 = $90,000.\n\n**$25,000.** This allows the full 65% × $100,000 = $65,000 DRD. It is limited to 65% of CTI, and no NOL results to lift the limit.\n\n**$31,500.** This is the answer: $90,000 - 65% × $90,000 = $31,500.\n\n**$45,000.** This uses the 50% rate. Bear Co. owns 25% of Polar, so the rate and the limit are 65%.\n\n**$90,000.** This allows no DRD. The limit is based on CTI including the dividend, not on the loss without it.",
       "followups": [
         "What if Cub Supply's loss were $340,000?",
         "Why is the DRD a consolidated item?",
         "What if Polar were 15% owned?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00310.mcq-concept.v1",
+      "id": "MCQ-TCP-00310.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the DRD's taxable income limit on a consolidated return.\n\nIn plain English, the DRD is normally capped at a percentage of taxable income, so a corporation with little income cannot deduct much. On a consolidated return the cap is measured on the whole group's income, not the income of the member that received the dividend. One member's loss can therefore shrink the cap even when the receiving member earned plenty on its own.\n\nThe rules:\n\n1. The DRD is a consolidated item, computed on group totals.\n2. For a dividend from a corporation owned 20% or more, the DRD is 65% of the dividend, but not more than 65% of CTI before the DRD.\n3. The limit does not apply if the full DRD would create or increase a consolidated NOL.\n\n| Group figures | Amount |\n|---|---:|\n| Bear Co.'s ordinary income | $300,000 |\n| Polar dividend | 100,000 |\n| Cub Supply's loss | (310,000) |\n| CTI before the DRD | $90,000 |\n| Full DRD: 65% × $100,000 | $65,000 |\n| Limit: 65% × $90,000 | $58,500 |\n\nThe full DRD would leave $25,000 of CTI, so no NOL is created and the limit applies. The DRD is $58,500, and CTI is $90,000 - $58,500 = $31,500. See [2026: The Consolidation Worksheet](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2026-the-consolidation-worksheet).",
+      "text": "On a consolidated return, the DRD is computed on group totals, so its income cap uses the whole group's income. One member's loss can shrink it.\n\nFor a payer owned 20% or more, the DRD is 65% of the dividend, but not more than 65% of CTI before the DRD. The limit does not apply if the full DRD would create or increase a consolidated NOL.\n\nHere the full $65,000 would leave $25,000 of CTI, not an NOL. So the limit applies: 65% × $90,000 = $58,500.\n\nSee [2026: The Consolidation Worksheet](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2026-the-consolidation-worksheet).",
       "followups": [
         "When does the NOL exception let the full DRD through?",
         "Would an intercompany dividend change this computation?",
         "How would Cub Supply's loss be used on separate returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00310.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00310.mcq-explain-choices": 1,
-    "MCQ-TCP-00310.mcq-concept": 1,
+    "MCQ-TCP-00310.mcq-explain-choices": 2,
+    "MCQ-TCP-00310.mcq-concept": 2,
     "MCQ-TCP-00310.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01198.mcq-concept.v1",
+      "id": "MCQ-BAR-01198.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what cash received early becomes, which depends on why the revenue cannot be recognized yet.\n\n| Why revenue must wait | Recipient records |\n|---|---|\n| Only a time requirement is unmet, or property taxes arrive before the period for which levied | Deferred inflow of resources |\n| Another eligibility requirement is unmet, such as a reimbursement requirement | Liability (unearned revenue) |\n| Derived taxes arrive before the underlying exchange | Liability |\n\nA deferred inflow means the only thing standing between the cash and revenue is the calendar. When something still has to happen first, such as the city incurring allowable costs or a retailer making the taxed sale, the cash is a liability.\n\nBear City's receipts:\n\n| Receipt | What is missing | Reported as |\n|---|---|---|\n| Grant advance, $200,000 | Allowable costs | Liability |\n| Property taxes for the Year 3 levy, $150,000 | The levy year | Deferred inflow |\n| State aid for Year 3 only, $100,000 | Time | Deferred inflow |\n| Sales tax on January sales, $30,000 | The sale | Liability |\n\nDeferred inflows total $150,000 + $100,000 = $250,000. See [What to Record When Cash Arrives Early](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#what-to-record-when-cash-arrives-early).",
+      "text": "What early cash becomes depends on what is missing:\n\n| Why revenue must wait | Recipient records |\n|---|---|\n| Only a time requirement is unmet, or property taxes arrive before the period for which levied | Deferred inflow of resources |\n| Another eligibility requirement is unmet, such as a reimbursement requirement | Liability (unearned revenue) |\n| Derived taxes arrive before the underlying exchange | Liability |\n\nA deferred inflow means only the calendar stands between cash and revenue. If something must still happen, such as incurring costs or making a taxed sale, it is a liability. So only the property taxes and state aid are deferred.\n\nSee [What to Record When Cash Arrives Early](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#what-to-record-when-cash-arrives-early).",
       "followups": [
         "How does the state record the $100,000 it paid early?",
         "When does the $150,000 become revenue?",
         "Would the general fund report the same deferred inflows?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01198.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01198.mcq-explain-choices": 1,
-    "MCQ-BAR-01198.mcq-concept": 1,
+    "MCQ-BAR-01198.mcq-concept": 2,
     "MCQ-BAR-01198.mcq-steps": 1
   }
 }

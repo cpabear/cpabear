@@ -3,33 +3,33 @@
   "hash": "d646b09dfc91",
   "answers": [
     {
-      "id": "MCQ-FAR-00157.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00157.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The relationship, a description of the lease, and the rent paid and owed.\" The CEO's spouse is a related party, and ASC 850 requires the nature of the relationship, a description of the transactions, their dollar amounts, and the amounts due at the balance sheet date.\n\n**The relationship, a description of the lease, and the rent paid and owed.** This is the answer. Grizzly discloses that it leases its headquarters from the spouse of its chief executive officer, describes the lease, and gives the $90,000 of rent for Year 2 and the $15,000 owed at December 31, Year 2. Those four pieces cover everything ASC 850 asks for.\n\n**Nothing, because the chief executive officer is not a party to the lease.** Related parties include management and the members of their immediate families, and a spouse is immediate family. The lease is a related party transaction even though the officer is not the landlord.\n\n**A statement that the lease terms are equal to those of an arm's-length lease.** A related party transaction may be described as being on terms equivalent to an arm's-length transaction only if that can be supported. Rent of about half the market rate shows the opposite, so the statement would be misleading.\n\n**The rent paid and owed, without identifying the related party relationship.** The amounts alone do not tell readers why the terms may differ from market terms. The point of the disclosure is to flag that this deal may not have been negotiated at arm's length, so the relationship must be named along with the amounts.\n\nThe below-market rent does not change what must be disclosed. It shows why the disclosure matters: Grizzly's rent expense is lower than it would be with an independent landlord.",
+      "text": "The answer is \"The relationship, a description of the lease, and the rent paid and owed.\" The CEO's spouse is a related party.\n\n**The relationship, a description of the lease, and the rent paid and owed.** This is the answer. ASC 850 requires all of these: here, $90,000 of rent paid and $15,000 owed.\n\n**Nothing, because the chief executive officer is not a party to the lease.** Related parties include management's immediate family, and a spouse is immediate family.\n\n**A statement that the lease terms are equal to those of an arm's-length lease.** That claim may be made only if it can be supported. Rent at half the market rate shows otherwise.\n\n**The rent paid and owed, without identifying the related party relationship.** Amounts alone do not warn readers that the deal may not have been negotiated at arm's length.",
       "followups": [
         "Where do related party transactions appear in the notes?",
         "Are the CEO's salary and bonus related party disclosures?",
         "What if Grizzly paid full market rent instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00157.mcq-concept.v1",
+      "id": "MCQ-FAR-00157.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests related party disclosures under ASC 850.\n\nThe idea: when two parties are independent, each bargains for its own interest, so the price they agree on is a fair guide to value. When one party can influence the other, or is close to someone who can, that assumption breaks down. A deal with a CEO's family may be priced to benefit the family or the company, and the reported numbers no longer reflect what an independent party would have charged. Readers need to know so they can judge the numbers.\n\nThe rule:\n\n- **Who is related:** affiliates, principal owners, management, and their immediate families, among others.\n- **What to disclose:** the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date.\n- **The arm's-length claim:** a statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.\n\nApplied to Grizzly, the CEO is management and the spouse is immediate family, so the landlord is a related party. Grizzly discloses the relationship, describes the headquarters lease, and gives the $90,000 of Year 2 rent and the $15,000 owed at year-end. Rent at about half the market rate means Grizzly cannot claim arm's-length terms. The disclosure is what lets a reader see that Grizzly's occupancy cost is unusually low. See [Related Parties](/far/financial-statement-presentation/notes-to-financial-statements#related-parties).",
+      "text": "When one party can influence the other, the price may not be a market price. Related party disclosure warns readers of that.\n\n- **Related parties** include affiliates, principal owners, management, and their immediate families.\n- **Disclose** the relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties.\n- **Claim arm's-length terms** only if you can support it.\n\nThe CEO's spouse is immediate family, so Grizzly discloses all of this. Its below-market rent makes its occupancy cost look unusually low. See [Related Parties](/far/financial-statement-presentation/notes-to-financial-statements#related-parties).",
       "followups": [
         "Do intercompany sales need related party disclosure?",
         "Is a major supplier automatically a related party?",
         "Can a related party exist without any transactions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00157.mcq-explain-choices": 1,
-    "MCQ-FAR-00157.mcq-concept": 1,
+    "MCQ-FAR-00157.mcq-explain-choices": 2,
+    "MCQ-FAR-00157.mcq-concept": 2,
     "MCQ-FAR-00157.mcq-remember": 1
   }
 }

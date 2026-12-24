@@ -3,33 +3,33 @@
   "hash": "721120195455",
   "answers": [
     {
-      "id": "MCQ-AUD-01223.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01223.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the entity whose GAGAS report listed a significant deficiency in each year. Low-risk auditee status requires, among other things, that no material weaknesses in internal control were reported under GAGAS in either of the two preceding audit periods, and a significant deficiency is less severe than a material weakness.\n\n**Qualified in-relation-to opinion on the prior-year SEFA.** The opinions on the financial statements and the in-relation-to opinion on the SEFA must have been unmodified in each of the two preceding periods. A qualified opinion is a modified opinion, so the entity fails.\n\n**Going concern doubt in the earlier of the two periods.** The conditions cover each of the two preceding periods, not only the most recent one. Substantial doubt about the ability to continue as a going concern, reported in either period, disqualifies the entity.\n\n**Last year's reporting package four months late.** Single audits must have been performed annually and submitted on time in each of the two preceding periods. A package four months late fails that condition.\n\n**Significant deficiency in each year.** This is the answer. The condition bars material weaknesses reported under GAGAS, and a significant deficiency falls short of that. Since the entity met every other condition in both periods, it qualifies as a low-risk auditee, and its major programs need to cover only 20% of total federal awards expended.",
+      "text": "The answer is the entity whose GAGAS report listed a significant deficiency in each year. Low-risk status bars material weaknesses reported under GAGAS in the two preceding periods, and a significant deficiency is less severe.\n\n**Qualified in-relation-to opinion on the prior-year SEFA.** The opinions on the financial statements and SEFA must be unmodified in both periods. A qualified opinion is modified.\n\n**Going concern doubt in the earlier of the two periods.** The conditions apply to each of the two periods, so doubt in either one disqualifies.\n\n**Last year's reporting package four months late.** Single audits must have been submitted on time in both periods.\n\n**Significant deficiency in each year.** This is the answer. It fails no condition, and the entity met all the others, so it qualifies. Its major programs need cover only 20% of federal awards expended.",
       "followups": [
         "What does low-risk auditee status change in the audit?",
         "Do Type A program results affect low-risk auditee status?",
         "When is the reporting package due?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01223.mcq-concept.v1",
+      "id": "MCQ-AUD-01223.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the conditions for low-risk auditee status. A low-risk auditee needs major programs covering only 20% of total federal awards expended instead of 40%, so the Uniform Guidance reserves the status for entities with a clean record in **each of the two preceding audit periods**.\n\nThe conditions, all of which must be met in both periods:\n\n- Single audits were performed annually and submitted on time.\n- The auditor's opinions on the financial statements and the in-relation-to opinion on the SEFA were unmodified.\n- No material weaknesses in internal control were reported under GAGAS.\n- The auditor did not report substantial doubt about the auditee's ability to continue as a going concern.\n- No Type A program had a material weakness in internal control over compliance, a modified compliance opinion, or known or likely questioned costs exceeding 5% of its expenditures.\n\nApplied to the four entities, the qualified SEFA opinion fails the second condition, the going concern doubt fails the fourth (it counts even though it came in the earlier period), and the late reporting package fails the first. The significant deficiencies fail nothing, because the GAGAS condition bars only material weaknesses.\n\nSo the entity whose GAGAS report listed a significant deficiency in each year qualifies. See [Low-Risk Auditees](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#low-risk-auditees).",
+      "text": "A low-risk auditee needs only 20% coverage instead of 40%, so it must have a clean record in **each of the two preceding audit periods**:\n\n- Single audits performed annually and submitted on time\n- Unmodified opinions on the financial statements and the in-relation-to opinion on the SEFA\n- No material weaknesses reported under GAGAS\n- No substantial doubt about going concern\n- No Type A program with a material weakness over compliance, a modified compliance opinion, or known or likely questioned costs over 5% of its expenditures\n\nA significant deficiency under GAGAS fails none of these. See [Low-Risk Auditees](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#low-risk-auditees).",
       "followups": [
         "How is a low-risk auditee different from a low-risk Type A program?",
         "What if the significant deficiency had been a material weakness?",
         "How much coverage does an auditee need if not low risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01223.mcq-explain-choices": 1,
-    "MCQ-AUD-01223.mcq-concept": 1,
+    "MCQ-AUD-01223.mcq-explain-choices": 2,
+    "MCQ-AUD-01223.mcq-concept": 2,
     "MCQ-AUD-01223.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "ee89a1778237",
   "answers": [
     {
-      "id": "MCQ-BAR-01068.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01068.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $830,000. Restricted net position is the restricted assets reduced by the liabilities and deferred inflows of resources related to them: ($700,000 - $120,000) + ($300,000 - $50,000) + ($400,000 - $400,000) = $830,000.\n\n**$830,000.** This is the answer. The road grant contributes $700,000 - $120,000 = $580,000, because the accounts payable will be paid from it. The debt service cash contributes $300,000 - $50,000 = $250,000, because the accrued interest will be paid from it. The library grant cash is restricted, but it came with an equal deferred inflow, so it contributes nothing.\n\n**$880,000.** This leaves the $50,000 of accrued interest in: $580,000 + $300,000 = $880,000. A liability that will be paid with restricted assets reduces restricted net position, whether it is a payable on a grant program or interest payable from a debt service reserve.\n\n**$1,230,000.** This counts the library grant cash without its deferred inflow: $830,000 + $400,000 = $1,230,000. The grant may be spent only in Year 3, so its time requirement is not met at December 31, Year 2. The city reports a $400,000 deferred inflow of resources instead of revenue, and that deferred inflow offsets the restricted cash.\n\n**$1,400,000.** This is the total of the restricted assets: $700,000 + $400,000 + $300,000 = $1,400,000. Restricted net position is not simply the restricted assets. It is those assets less the liabilities and deferred inflows related to them.",
+      "text": "The answer is $830,000. Restricted assets are reduced by related liabilities and deferred inflows: ($700,000 - $120,000) + ($300,000 - $50,000) + ($400,000 - $400,000) = $830,000.\n\n**$830,000.** This is the answer. The road grant adds $580,000 and the debt service cash adds $250,000. The library cash has an equal deferred inflow, so it adds nothing.\n\n**$880,000.** This ignores the $50,000 of accrued interest. It will be paid from the restricted cash, so it reduces the amount.\n\n**$1,230,000.** This counts the $400,000 library cash without its deferred inflow. The grant may be spent only in Year 3, so the city defers it rather than recognizing revenue.\n\n**$1,400,000.** This is just the total restricted assets: $700,000 + $400,000 + $300,000. Related liabilities and deferred inflows must come off.",
       "followups": [
         "When does the library grant start adding to restricted net position?",
         "Why is the library cash restricted if it is not revenue yet?",
         "What if the road grant had unmet eligibility requirements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01068.mcq-concept.v1",
+      "id": "MCQ-BAR-01068.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how restricted net position is measured under GASB 63: not as the total of restricted assets, but net of what offsets them.\n\nThe idea: restricted net position should show how much the government actually has left to spend for the restricted purposes. A restricted asset that will be used to pay a bill, or that arrived before the government could recognize it, does not add that much.\n\nThe rule: restricted net position is restricted assets reduced by the **liabilities and deferred inflows of resources related to those assets**. A liability relates to restricted assets if the assets came from incurring it, as unspent bond proceeds do, or if it will be paid with them, as accounts payable on a grant program will. A deferred inflow relates to restricted assets when the same inflow of resources produced both.\n\nThe library grant shows the deferred inflow case. The grantor's purpose restriction makes the cash a restricted asset, but the time requirement is not met until Year 3:\n\n```journal\nDecember, Year 2\nDr. Cash[a] 400,000\nCr. Deferred Inflow of Resources (Library Grant)[di] 400,000\n```\n\nThe two offset, so the grant adds nothing to restricted net position, or to total net position, at the end of Year 2. In Year 3, the deferred inflow becomes revenue, and restricted net position rises by $400,000 until the city spends it. Adding the netted amounts: $580,000 for the road grant plus $250,000 for the debt service cash = $830,000. See [Liabilities and Deferred Inflows Related to Restricted Assets](/bar/governmental-transactions-and-items/net-position-and-components#liabilities-and-deferred-inflows-related-to-restricted-assets).",
+      "text": "Restricted net position is not the total of restricted assets. It is those assets less the **liabilities and deferred inflows of resources related to them**.\n\n- A liability is related if it produced the assets (unspent bond proceeds) or will be paid with them (payables on a grant program).\n- A deferred inflow is related if the same inflow of resources produced it and the asset.\n\nThe library grant is the second case. Its time requirement is not met until Year 3, so the city records a deferred inflow, which offsets the cash. See [Liabilities and Deferred Inflows Related to Restricted Assets](/bar/governmental-transactions-and-items/net-position-and-components#liabilities-and-deferred-inflows-related-to-restricted-assets).",
       "followups": [
         "How do unspent bond proceeds fit this same rule?",
         "What entry moves the deferred inflow to revenue in Year 3?",
         "Does the deferred inflow reduce total net position too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01068.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01068.mcq-explain-choices": 1,
-    "MCQ-BAR-01068.mcq-concept": 1,
+    "MCQ-BAR-01068.mcq-explain-choices": 2,
+    "MCQ-BAR-01068.mcq-concept": 2,
     "MCQ-BAR-01068.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f686ee2723eb",
   "answers": [
     {
-      "id": "MCQ-ISC-00074.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00074.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is two backups, on a disk appliance at headquarters and on tape off site. It is the only design with three copies, on two types of storage, with one off site.\n\nThe production data on Grizzly's disks counts as the first copy, so each design needs two backups to reach three.\n\n**Two backups, on a disk appliance and on tape, both kept at headquarters.** Three copies, on two types of storage, but all at one site. A fire or flood at headquarters would destroy the database and both backups. It fails the \"1.\"\n\n**One backup, on tape stored in an off-site vault.** The tape is a different type of storage and is off site, but with the production data it makes only two copies. If the tape cannot be read, nothing is left. It fails the \"3.\"\n\n**Two backups, on disk appliances at headquarters and at a second site.** Three copies with one off site, but all on disk, the same type of storage as production. A failure common to one type of storage could reach every copy. It fails the \"2.\"\n\n**Two backups, on a disk appliance at headquarters and on tape off site.** This is the answer. The production data and two backups make three copies, disk and tape are two types of storage, and the tape is off site. The disk appliance also gives a fast restore for everyday problems, and a tape in a vault is offline, out of reach of ransomware on the network.\n\nEach wrong design misses exactly one number of the rule.",
+      "text": "The answer is two backups, on a disk appliance at headquarters and on tape off site. The 3-2-1 rule calls for three copies, on two types of storage, with one off site.\n\n**Two backups, on a disk appliance and on tape, both kept at headquarters.** Nothing is off site. One fire could destroy the database and both backups.\n\n**One backup, on tape stored in an off-site vault.** With the live data, that makes only two copies, not three.\n\n**Two backups, on disk appliances at headquarters and at a second site.** All three copies are on disk, the same type of storage. One type of failure could affect them all.\n\n**Two backups, on a disk appliance at headquarters and on tape off site.** This is the answer. The live data plus two backups make three copies, disk and tape are two types, and the tape is off site.",
       "followups": [
         "Why does the production data count as a copy?",
         "How long should Grizzly keep each backup?",
         "Why does ransomware go after backups?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00074.mcq-concept.v1",
+      "id": "MCQ-ISC-00074.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the 3-2-1 rule for backups.\n\nThe rule of thumb calls for at least **three** copies of important data (the production data and two backups), on at least **two** different types of storage, with at least **one** copy off site. Each number guards against a different failure:\n\n| Number | Guards against |\n|---|---|\n| 3 copies | Any single backup turning out to be unusable |\n| 2 types of storage | One type of storage failing in the same way everywhere it is used |\n| 1 copy off site | The loss of one building |\n\nMany organizations also keep one copy offline or immutable, meaning it cannot be changed or deleted for a set period, because ransomware looks for backups it can reach and encrypts them too.\n\nChecking Grizzly's four designs:\n\n| Design | 3 copies? | 2 types? | 1 off site? |\n|---|---|---|---|\n| Disk and tape, both at headquarters | Yes | Yes | No |\n| One tape in an off-site vault | No | Yes | Yes |\n| Disk at headquarters and disk at a second site | Yes | No | Yes |\n| Disk at headquarters and tape off site | Yes | Yes | Yes |\n\nOnly the last design passes all three tests. See [Backup Retention and the 3-2-1 Rule](/isc/information-systems/availability#backup-retention-and-the-3-2-1-rule).",
+      "text": "The 3-2-1 rule calls for at least **three** copies of important data (the live data and two backups), on at least **two** types of storage, with at least **one** copy off site.\n\n| Number | Guards against |\n|---|---|\n| 3 copies | Any single backup turning out to be unusable |\n| 2 types of storage | One type of storage failing in the same way everywhere it is used |\n| 1 copy off site | The loss of one building |\n\nMany organizations also keep one copy offline or **immutable**, meaning it cannot be changed or deleted for a set period. Ransomware looks for backups it can reach.\n\nIn Grizzly's case, count the live database as one copy, then test each design against all three numbers.\n\nSee [Backup Retention and the 3-2-1 Rule](/isc/information-systems/availability#backup-retention-and-the-3-2-1-rule).",
       "followups": [
         "How does retention differ from the 3-2-1 rule?",
         "What does immutable storage mean?",
         "Does the off-site tape protect against ransomware?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00074.mcq-explain-choices": 1,
-    "MCQ-ISC-00074.mcq-concept": 1,
+    "MCQ-ISC-00074.mcq-explain-choices": 2,
+    "MCQ-ISC-00074.mcq-concept": 2,
     "MCQ-ISC-00074.mcq-remember": 1
   }
 }

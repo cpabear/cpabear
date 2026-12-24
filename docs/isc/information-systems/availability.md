@@ -185,7 +185,7 @@ Mirroring can also happen inside a single server. A **redundant array of indepen
 
 **Example:** **Kodiak Corp.** builds an array from five 4 TB disks. As RAID 5 it holds (5 - 1) × 4 TB = 16 TB and keeps running if any one disk fails. As RAID 6 it holds (5 - 2) × 4 TB = 12 TB and survives any two failures. As RAID 0 it would hold all 20 TB and survive none.
 
-Two cautions follow. While a failed disk is being replaced and rebuilt, a RAID 5 array has no protection left, so a second failure before the rebuild finishes loses the data; this is one reason large arrays often use RAID 6. And RAID is a form of mirroring, so it is not a backup either: a deleted table or an encrypted file is deleted or encrypted on every disk of the array at once.
+Two cautions follow. While a failed disk is being replaced and rebuilt, a RAID 5 array has no protection left, so a second failure before the rebuild finishes loses the data; this is one reason large arrays often use RAID 6. And RAID, like mirroring, is not a backup: a deleted table or an encrypted file is deleted or encrypted on every disk of the array at once.
 
 <MultipleChoice id="MCQ-ISC-00064">
 

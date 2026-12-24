@@ -3,28 +3,28 @@
   "hash": "e8d7912f1dca",
   "answers": [
     {
-      "id": "MCQ-FAR-01141.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01141.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $8,000. The allowance for credit losses on an available-for-sale bond is remeasured each year, and when expected credit losses fall, the allowance is reduced and the recovery goes to net income.\n\n**$0.** This treats the Year 1 credit loss as permanent, as if the bonds had been written down. Polar recorded an allowance, not a write-down, and an allowance moves both ways: when the outlook improves, the reduction is a reversal of credit loss expense in net income.\n\n**$8,000.** This is the answer. The allowance falls from $12,000 to the $4,000 Polar now expects to lose, a reduction of $8,000. The new allowance is also within its limit, the $8,000 by which fair value ($492,000) is below amortized cost ($500,000).\n\n**$12,000.** This reverses the whole allowance because fair value rose. A rise in fair value does not erase credit losses: Polar still expects to lose $4,000, so $4,000 of the allowance stays.\n\n**$22,000.** This is the whole rise in fair value, from $470,000 to $492,000, sent to net income as for a trading security. For an available-for-sale bond, only the change in the allowance reaches net income. The other $14,000 is a noncredit change and goes to OCI.\n\n| Part of the $22,000 rise | Amount | Where it goes |\n|---|---:|---|\n| Lower allowance ($12,000 to $4,000) | $8,000 | Net income |\n| Smaller noncredit loss ($18,000 to $4,000) | 14,000 | OCI |\n| Total | $22,000 | |",
+      "text": "The answer is $8,000. When expected credit losses fall, the allowance is reduced and the recovery goes to net income.\n\n**$0.** This treats the Year 1 loss as permanent. Unlike a write-down, an allowance can be reversed.\n\n**$8,000.** This is the answer: the old $12,000 allowance - the new $4,000 = $8,000. The new amount is within the limit, $500,000 - $492,000.\n\n**$12,000.** This reverses the whole allowance. Polar still expects to lose $4,000, so that much stays.\n\n**$22,000.** This sends the whole rise in fair value to net income. Only the allowance change goes there; the other $14,000 goes to OCI.",
       "followups": [
         "What if the credit loss estimate had risen instead?",
         "Why is the allowance limited to fair value's shortfall?",
         "What happens if Polar decides to sell the bonds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01141.mcq-concept.v1",
+      "id": "MCQ-FAR-01141.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how an allowance for credit losses on available-for-sale bonds moves after it is first recorded. The idea: an allowance is an estimate, not a final write-off. When the outlook for collecting the bonds improves, the estimate comes down, and part of the earlier expense is reversed.\n\nThe rule: an available-for-sale debt security is reported at fair value. The part of a decline caused by credit losses goes to net income through an allowance, limited to the amount by which fair value is below amortized cost; the rest goes to OCI. If the credit outlook later improves, the allowance is reduced and the recovery goes to net income.\n\nApplied to Polar: at the end of Year 1, the $30,000 shortfall below the $500,000 amortized cost was split into a $12,000 allowance and an $18,000 loss in OCI. At the end of Year 2, the shortfall is $8,000 ($500,000 - $492,000), and Polar expects to lose $4,000. So:\n\n- The allowance falls to $4,000, an $8,000 reversal of credit loss expense in net income.\n- The noncredit loss in AOCI falls from $18,000 to $4,000, a $14,000 gain in OCI.\n\nThe bonds are reported at their $492,000 fair value. The chapter's section on [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities) sets out the allowance and its limit.",
+      "text": "On an available-for-sale bond, the allowance is an estimate that is remeasured, not a final write-off.\n\n- The credit part of a decline goes to net income through the allowance, limited to amortized cost minus fair value.\n- The rest goes to OCI.\n- If expected credit losses fall, the allowance falls and the recovery goes to net income.\n\nHere it drops from $12,000 to $4,000. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
       "followups": [
         "How is the allowance limit computed?",
         "What if Polar intended to sell the bonds?",
         "How do held-to-maturity bonds record credit losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01141.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01141.mcq-explain-choices": 1,
-    "MCQ-FAR-01141.mcq-concept": 1,
+    "MCQ-FAR-01141.mcq-explain-choices": 2,
+    "MCQ-FAR-01141.mcq-concept": 2,
     "MCQ-FAR-01141.mcq-steps": 1
   }
 }

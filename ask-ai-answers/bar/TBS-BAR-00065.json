@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00065",
+  "hash": "b6bae47fa211",
+  "answers": [
+    {
+      "id": "TBS-BAR-00065.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Impairment tests run in an order, and each loss is measured against a fair value.\n\n- **Indefinite-lived intangible.** It is not amortized. Compare its fair value with its own carrying amount, and test it before goodwill.\n- **Goodwill.** Test each reporting unit separately. The loss is the excess of the unit's carrying amount over its fair value, limited to the unit's goodwill.\n- **No reversal.** A recognized goodwill impairment loss is not restored later.\n\nHere the trade name sits inside one reporting unit, so its test changes that unit's carrying amount before goodwill is tested. See [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill).",
+      "followups": [
+        "When can a company skip the qualitative assessment?",
+        "How is market capitalization used in goodwill testing?",
+        "Why is goodwill not amortized by public companies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00065.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Trade name (B2, entry 1).** The Valuation Report gives fair value of $3,500,000 against $4,800,000 carried, so the loss is $1,300,000. Debit Impairment loss and credit Trade name.\n2. **Publishing goodwill (B3, entry 2).** After the trade name loss, the unit carries $44,000,000 - $1,300,000 = $42,700,000. That exceeds its $40,600,000 fair value by $2,100,000, which is under its $9,000,000 of goodwill. Debit Impairment loss and credit Goodwill for $2,100,000.\n3. **Events goodwill (B4).** The carrying amount of $21,000,000 exceeds fair value of $15,900,000 by $5,100,000. The loss stops at the unit's goodwill, $3,600,000.\n4. **Digital goodwill (entry 3).** Fair value of $33,800,000 is above the $30,700,000 carrying amount, so choose No entry required.\n5. **Total losses (B5).** Add the trade name loss to the two goodwill losses, since all reduce net income: $1,300,000 + $2,100,000 + $3,600,000 = $7,000,000.\n6. **Goodwill at year-end (B6).** Start with $18,800,000 and subtract only the goodwill losses: $18,800,000 - $2,100,000 - $3,600,000 = $13,100,000.",
+      "followups": [
+        "Why is the Events loss capped at its goodwill?",
+        "Why can't Digital's excess offset another unit's loss?",
+        "What would happen if goodwill were tested first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00065.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Reporting Unit Carrying Amounts.** Each unit's carrying amount and goodwill drive the goodwill tests, and the trade name figure drives its own test. The trade name sits in one unit, so note which. The note on long-lived assets tells you whether other assets need a write-down.\n\n**Valuation Report Summary.** Use the fair value of each reporting unit and of the trade name. Decide what the market capitalization paragraph is for: it speaks to the reasonableness of the fair values.\n\n**Controller's Memo.** It confirms the company is public with no private company alternative, so goodwill is tested, not amortized. It also says the trade name is indefinite-lived, and that no tax effects apply.",
+      "followups": [
+        "What order are impairment tests performed in?",
+        "What is a reporting unit?",
+        "How is a trade name tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00065.tbs-concept": 1,
+    "TBS-BAR-00065.tbs-steps": 1,
+    "TBS-BAR-00065.tbs-exhibits": 1
+  }
+}

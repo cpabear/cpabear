@@ -3,33 +3,33 @@
   "hash": "7afe1a080bce",
   "answers": [
     {
-      "id": "MCQ-ISC-00295.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00295.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a level 0 data flow diagram of payroll. It opens payroll into its main processes and shows each data store they read from and write to, along with the external entities, which is exactly the model the auditor describes.\n\n**A context diagram of payroll.** This is the right notation at the wrong level. A context diagram shows payroll as a single process, numbered 0, with the entities around it. It marks the boundary but shows no data stores, so it is too coarse to show which processes reach which data.\n\n**A level 0 data flow diagram of payroll.** This is the answer. A DFD shows what data each process reads and writes and where that data is kept. At level 0, the auditor can see each payroll process and each store, and so decide which data stores, and which programs and users that reach them, to test.\n\n**A document flowchart of payroll.** A document flowchart follows documents between departments. It shows where forms go and where they are filed, but it does not map each process to the data stores it uses.\n\n**A BPMN diagram with a lane for each payroll role.** BPMN lanes show who performs each activity and in what order. That helps with segregation of duties, and the auditor will want it later to see where the controls fall. But her first need is the data each process uses, which is a DFD's job.",
+      "text": "The answer is a level 0 data flow diagram of payroll. It shows the main processes, their data stores, and the external entities.\n\n**A context diagram of payroll.** It shows payroll as one process with no data stores, too coarse for her purpose.\n\n**A level 0 data flow diagram of payroll.** This is the answer. It shows what each process reads and writes, so she can decide what to test.\n\n**A document flowchart of payroll.** It follows documents between departments, not data stores used by each process.\n\n**A BPMN diagram with a lane for each payroll role.** Lanes show who does what and in what order. She may want that later.",
       "followups": [
         "What would the context diagram add for this auditor?",
         "Why can't a DFD show approvals before pay is calculated?",
         "When would she turn to the BPMN diagram?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00295.mcq-concept.v1",
+      "id": "MCQ-ISC-00295.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests matching a model to the question it answers best.\n\nThe idea: each notation is built to answer its own question, and a review often uses more than one. The chapter pairs them:\n\n| Question | Best notation |\n|---|---|\n| In what order do the steps happen, and where are the decisions? | Flowchart or BPMN |\n| Who performs each step, and are incompatible duties separated? | BPMN lanes, or a flowchart in department columns |\n| Which documents are created, and where do they go? | Document flowchart |\n| What data does each process read and write, and where is it kept? | DFD |\n| What crosses the boundary between the company and outsiders? | DFD context diagram, or BPMN message flows |\n\nApplied to Polar's IT auditor: she is planning tests of who can read and change payroll data, and she wants each process, the data stores it reads and writes, and the external entities. That is the DFD row. But the level matters too. The context diagram is the top of the same notation, with payroll as one process and no stores, so it cannot show which process touches which data. A level 0 diagram opens payroll into its main processes and adds the data stores, which makes it the starting point for planning tests of who can reach the data.\n\nFlowcharts and BPMN diagrams come later in the same review, to show where the approvals and checks fall in the sequence. See [Which Notation Answers Which Question](/isc/data-management/business-process-models#which-notation-answers-which-question).",
+      "text": "Each notation answers its own question:\n\n| Question | Best notation |\n|---|---|\n| In what order do the steps happen, and where are the decisions? | Flowchart or BPMN |\n| Who performs each step, and are incompatible duties separated? | BPMN lanes, or a flowchart in department columns |\n| Which documents are created, and where do they go? | Document flowchart |\n| What data does each process read and write, and where is it kept? | DFD |\n| What crosses the boundary between the company and outsiders? | DFD context diagram, or BPMN message flows |\n\nThe auditor wants processes, their data stores, and external entities, which is the DFD row. A context diagram shows payroll as one process with no stores, so she needs **level 0**. Flowcharts and BPMN come later, to show where approvals fall. See [Which Notation Answers Which Question](/isc/data-management/business-process-models#which-notation-answers-which-question).",
       "followups": [
         "Which model shows what crosses payroll's boundary?",
         "What does a narrative add that no diagram shows?",
         "Which model traces each copy of a form?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00295.mcq-explain-choices": 1,
-    "MCQ-ISC-00295.mcq-concept": 1,
+    "MCQ-ISC-00295.mcq-explain-choices": 2,
+    "MCQ-ISC-00295.mcq-concept": 2,
     "MCQ-ISC-00295.mcq-remember": 1
   }
 }

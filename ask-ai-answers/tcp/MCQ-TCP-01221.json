@@ -3,28 +3,28 @@
   "hash": "23d91f671de4",
   "answers": [
     {
-      "id": "MCQ-TCP-01221.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01221.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,500. Both de minimis rules for gift loans between individuals test the total of all loans outstanding between the two people, and Pat's loans to Casey total $110,000, too much for either rule.\n\n**$0.** This lets the annual gift tax exclusion erase the imputed interest. The exclusion matters for the gift side of the loan: Pat is treated as giving Casey the forgone interest, and because she makes no other gifts to him, that gift is not taxable. The income tax side is separate. Casey is treated as paying the forgone interest back to Pat, and Pat reports it as interest income.\n\n**$1,400.** This applies the net investment income cap by testing each loan against the $100,000 limit on its own. Each loan is $100,000 or less, but the cap looks at the total outstanding loans between the two individuals: $70,000 + $40,000 = $110,000. With the cap, imputed interest would be limited to Casey's $1,400 of net investment income; without it, the full forgone interest is imputed.\n\n**$5,500.** This is the answer. Neither the $10,000 exception nor the $100,000 cap applies, so the imputed interest is the full forgone interest at the short-term AFR: $110,000 × 5% = $5,500.\n\n**$6,600.** This uses the 6% mid-term AFR: $110,000 × 6%. A demand loan has no fixed term and always uses the short-term AFR.\n\n| De minimis rule | Limit on total loans | Pat's total | Applies? |\n|---|---|---|---|\n| No imputed interest | $10,000 or less | $110,000 | No |\n| Capped at net investment income | $100,000 or less | $110,000 | No |",
+      "text": "The answer is $5,500. The de minimis limits test the **total** of loans between two people, here $110,000, which is over both limits.\n\n**$0.** This lets the annual gift tax exclusion erase the imputed interest. The exclusion covers only the deemed gift, not Pat's interest income.\n\n**$1,400.** This applies Casey's net investment income cap loan by loan. The test looks at both loans together, $70,000 + $40,000 = $110,000, which is over $100,000, so no cap applies.\n\n**$5,500.** This is the answer: $110,000 × 5% short-term AFR.\n\n**$6,600.** This uses the 6% mid-term rate. Demand loans use short-term.",
       "followups": [
         "What if Pat had lent Casey $90,000 in total?",
         "What is Pat's gift to Casey from the loans?",
         "Can Casey deduct the interest he is treated as paying?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01221.mcq-concept.v1",
+      "id": "MCQ-TCP-01221.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the de minimis exceptions for gift loans between individuals, and in particular how they are measured.\n\nThe idea: Congress did not want every small family loan to produce imputed interest, so §7872 has two relief rules for gift loans between individuals. A parent could defeat a dollar limit by splitting one large loan into several small ones, so the limits apply to the total outstanding loans between the two people, not to each loan.\n\nThe rules:\n\n- **$10,000 or less in total:** no imputed interest, unless the loan is used to buy or carry income-producing assets.\n- **$100,000 or less in total:** for income tax, imputed interest is limited to the borrower's net investment income for the year, and treated as $0 if that income is $1,000 or less. The gift is still the full forgone interest, and the cap is not available if tax avoidance is a principal purpose.\n- **More than $100,000 in total:** neither rule applies.\n\nApplied here: Pat's two loans to Casey total $110,000. That is over both limits, so the full forgone interest is imputed at the short-term AFR: $110,000 × 5% = $5,500, and Pat reports $5,500 of interest income. Had the loans totaled $100,000 or less, Casey's $1,400 of net investment income would have capped it at $1,400. The annual exclusion shelters the $5,500 gift from gift tax but does not affect the income tax.\n\nSee [De Minimis Exceptions](/tcp/property-transactions/related-party-transactions#de-minimis-exceptions).",
+      "text": "§7872 gives gift loans between individuals two breaks, measured on the total outstanding, so splitting a loan does not help.\n\n- **$10,000 or less:** no imputed interest, unless used to buy or carry income-producing assets.\n- **$100,000 or less:** for income tax, imputed interest is limited to the borrower's net investment income, $0 if $1,000 or less; not if tax avoidance is a principal purpose.\n- **Over $100,000:** neither applies.\n\nPat's $110,000 total gets full forgone interest. The annual exclusion shelters the gift, not the income. See [De Minimis Exceptions](/tcp/property-transactions/related-party-transactions#de-minimis-exceptions).",
       "followups": [
         "What if Casey's net investment income were $800?",
         "Does the $10,000 rule cover loans to employees too?",
         "What if Casey used one loan to buy stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01221.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01221.mcq-explain-choices": 1,
-    "MCQ-TCP-01221.mcq-concept": 1,
+    "MCQ-TCP-01221.mcq-explain-choices": 2,
+    "MCQ-TCP-01221.mcq-concept": 2,
     "MCQ-TCP-01221.mcq-steps": 1
   }
 }

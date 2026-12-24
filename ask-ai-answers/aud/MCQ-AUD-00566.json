@@ -3,16 +3,16 @@
   "hash": "14bfaaab788b",
   "answers": [
     {
-      "id": "MCQ-AUD-00566.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00566.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is only together with other substantive procedures for the same accounts. Polar is an issuer, so PCAOB AS 2310 applies, and it never lets negative confirmations be the only substantive procedure.\n\n**As the only substantive procedure, because all four conditions are met.** The facts do meet the four AICPA conditions: a low assessed risk with controls tested and found effective, a large number of small, similar balances, very few expected exceptions, and no reason to expect customers to ignore the requests. But those conditions come from the AICPA standards for nonissuers. AS 2310 has no such exception.\n\n**Only together with other substantive procedures.** This is the answer. AS 2310 permits negative requests for an issuer but treats them as weak evidence, because silence does not show that anyone checked the balance. The auditor combines them with other substantive procedures for the same accounts, such as examining cash received after year-end.\n\n**Not at all, because a positive request to every customer is required.** AS 2310 does not forbid negative requests or require a positive request to every customer. It limits how much the auditor can rely on negative requests.\n\n**Only after telling the audit committee.** The audit committee communication in AS 2310 concerns a significant risk involving cash or receivables that the auditor addressed without confirmation or direct access. It has nothing to do with choosing negative requests.\n\nThe detail in the stem is there to make the AICPA conditions look satisfied. The word that decides the question is \"issuer.\"",
+      "text": "The answer is only together with other substantive procedures for the same accounts. Polar is an issuer, and PCAOB AS 2310 never lets negative confirmations be the only substantive procedure.\n\n**As the only substantive procedure, because all four conditions are met.** The facts do meet four conditions, but those come from the AICPA standards for nonissuers. AS 2310 has no such exception.\n\n**Only together with other substantive procedures.** This is the answer. Silence is weak evidence, since it does not show anyone checked the balance. So the auditor adds other procedures, such as examining later cash receipts.\n\n**Not at all, because a positive request to every customer is required.** AS 2310 does not forbid negative requests. It limits how far the auditor can rely on them.\n\n**Only after telling the audit committee.** That communication applies when a significant risk involving cash or receivables is addressed without confirmation or direct access. It is not about negative requests.",
       "followups": [
         "Why is silence weak evidence in a negative confirmation?",
         "What other procedures pair well with negative requests?",
         "Would the answer change if Polar were a nonissuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00566.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00566.mcq-explain-choices": 1,
+    "MCQ-AUD-00566.mcq-explain-choices": 2,
     "MCQ-AUD-00566.mcq-concept": 1,
     "MCQ-AUD-00566.mcq-remember": 1
   }

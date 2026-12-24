@@ -3,33 +3,33 @@
   "hash": "9695cb40c184",
   "answers": [
     {
-      "id": "MCQ-AUD-00057.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00057.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is preparing Polar's federal and state corporate income tax returns. Tax compliance is not one of the services SOX prohibits for issuer audit clients, so the auditor may provide it once the audit committee preapproves it and it stays outside the PCAOB's specific tax restrictions.\n\n**Designing and implementing Polar's new general ledger system.** Financial information systems design and implementation is a prohibited service. The auditor would later evaluate a system it built, which is auditing its own work.\n\n**Preparing Polar's federal and state corporate income tax returns.** This is the answer. Tax compliance and tax planning are the best-known services left off the prohibited list. Before the committee preapproves a tax service, the firm describes its scope and fee structure in writing, discusses the effects on independence with the committee, and documents the discussion, as PCAOB Rule 3524 requires.\n\n**Valuing the intangible assets Polar acquired in a business combination.** Appraisal or valuation services are prohibited, because the auditor would then audit its own valuations when it tests the purchase price allocation.\n\n**Performing Polar's internal audit function under an outsourcing contract.** Internal audit outsourcing is prohibited for an issuer audit client, because the auditor would rely on its own internal audit work. For a nonissuer, the AICPA allows some internal audit services if management keeps responsibility for the function, but no safeguard makes outsourcing acceptable for an issuer.\n\nThe audit committee's willingness to preapprove anything the rules allow is there to make one point: preapproval cannot rescue a prohibited service, so the only question is which service is not prohibited.",
+      "text": "The answer is preparing Polar's federal and state corporate income tax returns. Tax compliance is not on SOX's list of prohibited services. It needs audit committee preapproval and must stay within PCAOB tax restrictions.\n\n**Designing and implementing Polar's new general ledger system.** This is prohibited. The auditor would later evaluate a system it built.\n\n**Preparing Polar's federal and state corporate income tax returns.** This is the answer. Under PCAOB Rule 3524, the firm first describes the scope and fee structure in writing, discusses independence effects with the committee, and documents that discussion.\n\n**Valuing the intangible assets Polar acquired in a business combination.** Valuation services are prohibited, because the auditor would audit its own valuations.\n\n**Performing Polar's internal audit function under an outsourcing contract.** This is prohibited for issuers, because the auditor would rely on its own work. Preapproval cannot fix any prohibited service.",
       "followups": [
         "Which PCAOB rules restrict tax services for issuers?",
         "Can the auditor prepare the CFO's personal tax return?",
         "What must the firm tell the audit committee before preapproval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00057.mcq-concept.v1",
+      "id": "MCQ-AUD-00057.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the list of nonaudit services an issuer's auditor may not provide, and what falls outside it.\n\nThe idea: for the most serious threats, the SEC does not ask whether safeguards can reduce them to an acceptable level, as the AICPA does. It simply prohibits the service. Section 201 of SOX, implemented by the SEC's rules, lists nine categories:\n\n1. Bookkeeping or other services related to the accounting records or financial statements\n2. Financial information systems design and implementation\n3. Appraisal or valuation services, fairness opinions, or contribution-in-kind reports\n4. Actuarial services\n5. Internal audit outsourcing\n6. Management functions or human resources\n7. Broker-dealer, investment adviser, or investment banking services\n8. Legal services and expert services unrelated to the audit\n9. Any other service the PCAOB determines by regulation is impermissible\n\nMost of them would have the auditor audit its own work, act as management, or act as the client's advocate. No safeguard cures them, and the audit committee cannot approve them.\n\nServices not on the list, most notably tax compliance and tax planning, remain permitted if the audit committee preapproves them and they stay outside the PCAOB's tax rules (no confidential or aggressive tax position transactions, and no tax services for people in financial reporting oversight roles).\n\nPolar's four choices: a general ledger system is systems design, valuing acquired intangibles is a valuation service, and running internal audit is outsourcing. Preparing the corporate income tax returns is tax compliance, so it is the service the auditor may provide. See [Services an Issuer's Auditor May Not Provide](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide).",
+      "text": "For issuers, the SEC does not weigh safeguards for certain services. It prohibits them. Section 201 of SOX lists nine:\n\n1. Bookkeeping or other services related to the accounting records or financial statements\n2. Financial information systems design and implementation\n3. Appraisal or valuation services, fairness opinions, or contribution-in-kind reports\n4. Actuarial services\n5. Internal audit outsourcing\n6. Management functions or human resources\n7. Broker-dealer, investment adviser, or investment banking services\n8. Legal services and expert services unrelated to the audit\n9. Any other service the PCAOB determines by regulation is impermissible\n\nMost would have the auditor audit its own work, act as management, or act as advocate. The audit committee cannot approve them.\n\nOther services, notably tax compliance and tax planning, are allowed if preapproved and within PCAOB tax rules (no confidential or aggressive tax position transactions, and no tax services for people in financial reporting oversight roles).\n\nSee [Services an Issuer's Auditor May Not Provide](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide).",
       "followups": [
         "Why are actuarial services prohibited for issuer audit clients?",
         "Can a nonissuer's auditor provide internal audit services?",
         "Is tax planning also permitted for an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00057.mcq-explain-choices": 1,
-    "MCQ-AUD-00057.mcq-concept": 1,
+    "MCQ-AUD-00057.mcq-explain-choices": 2,
+    "MCQ-AUD-00057.mcq-concept": 2,
     "MCQ-AUD-00057.mcq-remember": 1
   }
 }

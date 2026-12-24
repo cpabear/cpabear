@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00680.mcq-concept.v1",
+      "id": "MCQ-FAR-00680.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one nonrecognized subsequent event that still changes a number in the statements: a stock dividend or split.\n\nBoth of Panda's Year 2 events are nonrecognized (Type II). Neither tells Panda anything about its condition at December 31, Year 1, so neither is recorded in the Year 1 balance sheet or income statement, and both are disclosed.\n\nEPS is the exception. A stock dividend changes the number of shares without changing the company's resources: each shareholder owns the same share of the same company, cut into more pieces. To keep EPS comparable, the new share count is used for every period presented, including Year 1, as if the dividend had happened at the start of the year. That holds when the dividend comes after year-end but before the statements are issued.\n\nA sale of shares for cash is different. It brings in resources that Panda did not have in Year 1, so it does not restate Year 1's share count.\n\n| Year 2 event | Brings in resources? | Restates Year 1 EPS? |\n|---|---|---|\n| 10% stock dividend, January 20 | No | Yes |\n| Sale of 30,000 shares, February 15 | Yes | No |\n\nYear 1 basic EPS is $660,000 ÷ (200,000 × 1.10) = $660,000 ÷ 220,000 = $3.00. See [Classifying Events in Practice](/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice).",
+      "text": "Both Year 2 events are nonrecognized, so neither changes the Year 1 balance sheet or income statement. EPS is the exception for stock dividends and splits.\n\nA stock dividend adds shares without adding resources. So if it occurs before the statements are issued, the new share count is used for every period shown.\n\nA share sale for cash brings in resources Panda did not have in Year 1, so it does not restate Year 1 EPS. Both events are disclosed. See [Classifying Events in Practice](/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice).",
       "followups": [
         "What would Year 1 EPS be after a 2-for-1 split?",
         "Is the stock dividend recorded in Year 1 retained earnings?",
         "Does a cash dividend after year-end restate EPS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00680.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00680.mcq-explain-choices": 1,
-    "MCQ-FAR-00680.mcq-concept": 1,
+    "MCQ-FAR-00680.mcq-concept": 2,
     "MCQ-FAR-00680.mcq-steps": 1
   }
 }

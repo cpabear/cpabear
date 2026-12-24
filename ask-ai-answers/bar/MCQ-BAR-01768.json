@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01768.mcq-concept.v1",
+      "id": "MCQ-BAR-01768.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the reconciliation of the net change in fund balances to the change in net position of governmental activities. It converts a modified accrual result into an accrual result, one difference at a time.\n\nThe rule, from the chapter's exam tip: ask of each item whether it moved fund balance or net position more. If the funds recorded a decrease that is not an expense (capital outlay, debt principal), add it back. If the government-wide statements have an expense or liability increase the funds did not record (depreciation, compensated absences), subtract it. An increase in revenue the funds deferred as unavailable is added. The internal service fund's results belong to governmental activities: net revenue is added and a net loss subtracted. Transfers between governmental funds net to zero and are left out.\n\nApplied to Bear City:\n\n| Item | Amount |\n|---|--:|\n| Net change in fund balances | $900,000 |\n| Capital outlay | 2,400,000 |\n| Depreciation expense | (1,500,000) |\n| Principal repaid | 600,000 |\n| Increase in compensated absences | (70,000) |\n| Increase in revenues earned but not available | 130,000 |\n| Net loss of the internal service fund | (50,000) |\n| Change in net position | $2,410,000 |\n\nSee [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
+      "text": "| Item | Reconciliation |\n|---|---|\n| Capital outlay, debt principal repaid | Add |\n| Depreciation, increase in compensated absences | Subtract |\n| Increase in unavailable revenue | Add |\n| Internal service fund net revenue / net loss | Add / subtract |\n| Transfers between governmental funds | Leave out (they net to zero) |\n\nAsk whether the funds recorded a decrease that is not an expense (add it back) or missed an expense (subtract it).\n\nSee [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
       "followups": [
         "How does the look-back adjustment relate to the fund's loss?",
         "How would accrued interest on the notes be handled?",
         "Why is principal repaid added back?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01768.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01768.mcq-explain-choices": 1,
-    "MCQ-BAR-01768.mcq-concept": 1,
+    "MCQ-BAR-01768.mcq-concept": 2,
     "MCQ-BAR-01768.mcq-steps": 1
   }
 }

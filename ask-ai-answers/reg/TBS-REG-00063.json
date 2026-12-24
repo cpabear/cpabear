@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00063",
+  "hash": "144468ee7539",
+  "answers": [
+    {
+      "id": "TBS-REG-00063.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Under Article 9, first ask when an interest attached, then how it was perfected, and only then who has priority.\n\n- **Attachment.** It needs value, the debtor's rights in the collateral, and a signed security agreement or the secured party's possession.\n- **Perfection.** It usually takes filing, but possession can work, and a purchase money interest (PMSI) in consumer goods is automatic.\n- **Priority.** The first to file or perfect usually wins. A PMSI can jump ahead if it meets timing rules, which for inventory also require notice.\n- **Buyers.** A buyer in the ordinary course takes free of the seller's security interest.\n\nHere, sort each item of collateral by how Lowmoor or the buyer uses it. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
+      "followups": [
+        "What makes a security interest a PMSI?",
+        "Why does filing early matter?",
+        "Who is a buyer in the ordinary course?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00063.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Attachment (first table, B2).** In the Secured Financing Record, Lowmoor signed on March 9, but Westerly gave value only on March 16, 2026. Attachment waits for that date.\n2. **Perfection (B3).** Westerly filed on January 8, but perfection cannot precede attachment. It was perfected on March 16, 2026.\n3. **Note (second table, B2).** Cove Point holds the negotiable note, so it is perfected by possession of the collateral.\n4. **Kayak (B3).** It is a family purchase financed by the seller, a PMSI in consumer goods: automatic on attachment.\n5. **Diagnostic system (B4).** It is equipment, so automatic perfection does not apply. Norrland perfected by filing a financing statement.\n6. **Lifts and forklift (third table, B2).** Westerly Bank wins, because it filed January 8, before Yamada filed and perfected on January 20.\n7. **Fitch boats (B3).** Westerly Bank wins. Inventory PMSI priority needs notice before delivery, but Westerly got it April 10, after the April 1 delivery.\n8. **Diagnostic system priority (B4).** Norrland Instruments wins, because an equipment PMSI filed within 20 days of delivery takes priority. Norrland filed 17 days after May 4.\n9. **Dr. Basu's boat (B5).** Dr. Basu, the buyer, takes free as a buyer in the ordinary course, even knowing Westerly financed the inventory.",
+      "followups": [
+        "What if Westerly had received Fitch's notice before April 1?",
+        "What happens to the $52,000 check Dr. Basu paid?",
+        "Why is no notice needed for equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00063.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Secured Financing Record.** This drives the dates, perfection methods, and priority. For Westerly's equipment interest, look for when it filed, signed, and gave value. For Fitch, compare delivery with when Westerly got notice. For Norrland, compare delivery with filing. For Cove Point, note what it holds.\n\n**Notes from Collateral Review.** These say how Lowmoor uses each item, which decides inventory versus equipment. Look at Dr. Basu's purchase from the showroom and what she knew. For the kayak, note who bought it, why, and whether Inglenook filed. You can skip Lowmoor's 2025 sales and the line's balance.",
+      "followups": [
+        "How does the collateral's use classify it?",
+        "What gives value for attachment?",
+        "How does a financing statement differ from a security agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00063.tbs-concept": 1,
+    "TBS-REG-00063.tbs-steps": 1,
+    "TBS-REG-00063.tbs-exhibits": 1
+  }
+}

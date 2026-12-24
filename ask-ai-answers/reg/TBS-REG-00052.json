@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00052",
+  "hash": "f64379a01914",
+  "answers": [
+    {
+      "id": "TBS-REG-00052.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A deduction survives only if the taxpayer can substantiate it, and the IRS can assess tax only within a limited time.\n\n- **Proof.** A car needs adequate records or sufficient evidence, not an estimate. A single gift of $250 or more needs the charity's written acknowledgment. Noncash gifts over $5,000, except publicly traded securities, need a qualified appraisal.\n- **Penalty.** The 20% accuracy penalty can rest on negligence or a substantial understatement. Disclosure on Form 8275 does not protect unsubstantiated items.\n- **Time.** The usual period is 3 years from filing, or from the due date if filed early. It is 6 years for omitting over 25% of gross income, and unlimited if no return is filed or the return is fraudulent.\n\nOdile's items and years are each tested on their own facts. See [Statute of Limitations](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations).",
+      "followups": [
+        "What is reasonable cause for a penalty?",
+        "What makes a written acknowledgment contemporaneous?",
+        "When does the 6-year period apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00052.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Car expenses (first table, B2).** A car needs adequate records or sufficient evidence, and an estimate is neither. The whole deduction is disallowed with a 20% penalty. Form 8275 cannot cure missing records.\n2. **St. Anselm (B3).** Each $150 check is a separate gift under $250, so canceled checks are enough. Allow it in full.\n3. **Food bank (B4).** This single $2,000 gift needs a written acknowledgment. Disallow it, with the penalty.\n4. **Armoire (B5).** A noncash gift over $5,000 needs a qualified appraisal, and Odile's estimate is not one. Disallow all of it, with the penalty.\n5. **Settlement (B6).** Odile concedes it. It was disclosed, has a reasonable basis, and involved no negligence. Disallow it with no penalty.\n6. **Penalty (second table, B2).** Add the tax effects of the car, food bank, and armoire: $2,765 + $480 + $1,630 = $4,875. Then take 20%: $4,875 × 20% = $975.\n7. **2021 (third table, B2).** With no return filed, the period never starts, so there is no limit.\n8. **2023 (B3).** The retainer was disclosed, so it is not counted as omitted, and 3 years applies. The early return counts as filed April 15, 2024, so choose April 15, 2027.\n9. **2024 (B4).** Disallowed deductions are not omitted income. The period runs 3 years from the October 6, 2025 filing: October 6, 2028.\n10. **2025 (B5).** A late return starts 3 years when filed, June 11, 2026: June 11, 2029.",
+      "followups": [
+        "Why is the church gift treated differently from the food bank?",
+        "How does a substitute return affect the assessment period?",
+        "How long can the IRS collect assessed tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00052.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Revenue Agent's Proposed Adjustments.** The amounts and agent's notes drive the first table: what proof exists for each item, and whether Form 8275 was attached. The tax effect column is for the penalty, so decide which items carry it before adding. The paragraph below the table says what the agent found about negligence on item 5.\n\n**Return Filing History.** This drives the third table. For each year, compare the due date with the date filed. For 2023, weigh the retainer against the income reported, and note the attached statement. The line below the table covers fraud and extension agreements.\n\n**Email from Odile Marchetti.** It confirms the monthly pattern of the church checks and that Odile is not contesting the settlement. Treat the preparer's claim about Form 8275 and the armoire value as points you must test. The LLC plan changes no answer.",
+      "followups": [
+        "What records substantiate business use of a car?",
+        "When does a gift need a qualified appraisal?",
+        "What does adequate disclosure on Form 8275 do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00052.tbs-concept": 1,
+    "TBS-REG-00052.tbs-steps": 1,
+    "TBS-REG-00052.tbs-exhibits": 1
+  }
+}

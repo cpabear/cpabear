@@ -3,33 +3,33 @@
   "hash": "1d1377964a8c",
   "answers": [
     {
-      "id": "MCQ-AUD-00300.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00300.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is risk assessment. Management is identifying and analyzing risks to reliable reporting before a significant change, the new app, takes effect, and assessing how that change could affect its existing controls. That is Principle 7 (identifying and analyzing risks) and Principle 9 (identifying and assessing changes that could significantly affect internal control).\n\n**Risk assessment.** This is the answer. Risk assessment is the entity's process for identifying and analyzing risks to achieving its objectives, as a basis for deciding how to manage them. A new sales channel is the kind of change Principle 9 points to.\n\n**Control activities.** Control activities are the policies and procedures that respond to risks. The meeting identifies and analyzes the risks; any controls Panda later designs for the app's billing would be control activities.\n\n**Monitoring activities.** Monitoring evaluates whether existing components are present and functioning, through ongoing or separate evaluations. Here management is looking ahead to a change that has not happened yet, not checking how current controls have performed.\n\n**Information and communication.** This component covers the systems that capture and report transactions and the way information and responsibilities are shared. The app's billing will feed that component once it is live, but analyzing the risks it brings is risk assessment.\n\nThe stem's question of whether the existing revenue controls will still work can sound like monitoring. The words \"will\" and \"once the app is live\" show that it looks to the future.",
+      "text": "The answer is risk assessment. Management is analyzing risks from a coming change and whether current controls will still work.\n\n**Risk assessment.** This is the answer. It covers identifying and analyzing risks (Principle 7) and assessing significant changes (Principle 9).\n\n**Control activities.** These are the responses to risks, such as controls Panda later designs for app billing.\n\n**Monitoring activities.** Monitoring checks whether existing controls are working. Here management looks ahead to a change that has not happened.\n\n**Information and communication.** This covers systems that record and report transactions and share information. Analyzing risks is not that.",
       "followups": [
         "What controls might Panda add after this analysis?",
         "How does management decide which risks need a response?",
         "What are the four risk assessment principles?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00300.mcq-concept.v1",
+      "id": "MCQ-AUD-00300.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the risk assessment component and how it differs from the components on either side of it.\n\nRisk assessment is the entity's process for identifying and analyzing risks to achieving its objectives, as a basis for deciding how to manage them. Because conditions change, the process must be ongoing. Its four principles:\n\n| # | Principle |\n|---|---|\n| 6 | Specify objectives clearly enough to identify and assess related risks |\n| 7 | Identify and analyze risks to achieving objectives |\n| 8 | Consider the potential for fraud |\n| 9 | Identify and assess changes that could significantly affect internal control |\n\nRisk assessment comes before the response. It asks what could go wrong and how much it would matter. Control activities are what management then puts in place for the risks it decides to reduce, and monitoring later checks that those controls work.\n\nPanda Records is about to launch a new way of selling subscriptions. Before launch, management asks how the app's billing could misstate revenue (Principle 7) and whether its existing revenue controls will still work once the app is live (Principle 9). It has not designed new controls yet, and it is not evaluating how current controls have performed. It is identifying and analyzing risks from a coming change, much as Polar Inc. does in the chapter's billing system example.\n\nSo the activity represents risk assessment. See [Risk Assessment](/aud/internal-control/coso-framework#risk-assessment).",
+      "text": "Risk assessment identifies and analyzes risks to objectives, to decide how to manage them. It is ongoing because conditions change. Its principles:\n\n| # | Principle |\n|---|---|\n| 6 | Specify objectives clearly enough to identify and assess related risks |\n| 7 | Identify and analyze risks to achieving objectives |\n| 8 | Consider the potential for fraud |\n| 9 | Identify and assess changes that could significantly affect internal control |\n\nIt comes before the response: control activities address the risks, and monitoring later checks the controls. Panda is at the first step, looking at a coming change. See [Risk Assessment](/aud/internal-control/coso-framework#risk-assessment).",
       "followups": [
         "How is Principle 8 on fraud different from Principle 7?",
         "Why must risk assessment be an ongoing process?",
         "What does specifying objectives have to do with risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00300.mcq-explain-choices": 1,
-    "MCQ-AUD-00300.mcq-concept": 1,
+    "MCQ-AUD-00300.mcq-explain-choices": 2,
+    "MCQ-AUD-00300.mcq-concept": 2,
     "MCQ-AUD-00300.mcq-remember": 1
   }
 }

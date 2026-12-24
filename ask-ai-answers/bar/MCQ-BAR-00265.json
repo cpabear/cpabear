@@ -3,33 +3,33 @@
   "hash": "20d724c85923",
   "answers": [
     {
-      "id": "MCQ-BAR-00265.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00265.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it predicts sales for a territory unlike any in the data. The intercept, 150, is the predicted value when every driver is zero: a territory with no dealers and no advertising. Every territory in the data has 5 to 18 dealers and $10,000 to $50,000 of advertising, so that prediction lies far outside the range of the data and has no business meaning on its own.\n\n**It predicts sales for a territory unlike any in the data.** This is the answer. Setting Dealers and Advertising to zero leaves Units = 150, but no territory looks like that. The intercept matters only as part of the equation, which predicts territories inside the data's range.\n\n**It is a base level of sales that every territory earns.** This reads 150 as units every territory sells before its dealers or advertising do anything. The data cannot support that: no territory has zero dealers or zero advertising, so the model has no evidence about what such a territory would sell. A line fitted between 5 and 18 dealers says nothing reliable about zero.\n\n**It is the typical size of the model's prediction misses.** That is the standard error of the estimate, 25 units. Roughly 95% of actual results fall within two standard errors, about 50 units, of a prediction. The intercept is part of the prediction itself.\n\n**It shows 150 units of sales that the drivers cannot explain.** The share of the variation in sales that the model leaves unexplained is 1 - R Square = 1 - 0.85 = 15%. That is a percentage of variation, not a number of units, and the intercept is not a measure of what the model misses.\n\nThat both drivers are significant and R Square is 0.85 says the model fits well. Neither fact changes what the intercept means.",
+      "text": "The answer is that it predicts sales for a territory unlike any in the data. The intercept is the prediction when dealers and advertising are both zero, and no territory is like that.\n\n**It predicts sales for a territory unlike any in the data.** This is the answer. Every territory has 5 to 18 dealers and $10,000 to $50,000 of advertising. The intercept matters only as part of the equation.\n\n**It is a base level of sales that every territory earns.** The data have no territory with zero dealers or advertising, so they cannot show what one would sell.\n\n**It is the typical size of the model's prediction misses.** That is the standard error of the estimate, 25 units.\n\n**It shows 150 units of sales that the drivers cannot explain.** The unexplained share is 1 - R Square = 15%. It is a share of the variation, not a number of units.",
       "followups": [
         "What does the dealers coefficient of 30 mean?",
         "How do I tell whether a driver is statistically significant?",
         "Why is predicting a 25-dealer territory risky?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00265.mcq-concept.v2",
+      "id": "MCQ-BAR-00265.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how to read the intercept of a regression, and why it often has no meaning of its own.\n\nThe idea: a regression equation predicts an outcome from its drivers. Each coefficient says how much the prediction changes for a one-unit change in its driver, holding the others constant. The intercept is what is left when every driver is set to zero. Whether that number means anything depends on whether zero is a realistic value for the drivers, and on whether the data include anything like it.\n\nThe rule: the intercept is the prediction for a case with every driver at zero. When no case in the data comes close, as with a territory that has no dealers and no advertising, the intercept has no business meaning on its own. A model is reliable only within the range of its data, and reading a prediction at zero dealers is an extrapolation far outside it.\n\nEach number in Moon Bear's output has its own job:\n\n| Number | What it measures |\n|---|---|\n| Intercept, 150 | The prediction when dealers and advertising are both zero |\n| Coefficients, 30 and 4 | Added units per dealer and per $1,000 of advertising |\n| R Square, 0.85 | The share of the variation in sales the model explains, 85% |\n| Standard error of the estimate, 25 | The typical size of a prediction miss, in units |\n\nThe intercept still does its work inside the equation. A territory with 10 dealers and $30,000 of advertising is predicted to sell 150 + 30 × 10 + 4 × 30 = 150 + 300 + 120 = 570 units, give or take about 50 (two standard errors). So the best description is that the intercept predicts sales for a territory unlike any in the data. See [Reading Regression Output](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output).",
+      "text": "The intercept is the predicted value when every driver is zero. Whether it means anything on its own depends on whether the data include anything near zero.\n\nA regression is reliable only within the range of its data. Moon Bear's territories all have 5 to 18 dealers and at least $10,000 of advertising. A prediction at zero is far outside that range, so 150 has no business meaning by itself.\n\nThe intercept is still needed in the equation to predict territories inside the range. See [Reading Regression Output](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output).",
       "followups": [
         "What range should a 10-dealer, $30,000 territory fall in?",
         "How is adjusted R Square different from R Square?",
         "Does a large coefficient mean the driver causes sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00265.mcq-explain-choices": 2,
-    "MCQ-BAR-00265.mcq-concept": 2,
+    "MCQ-BAR-00265.mcq-explain-choices": 3,
+    "MCQ-BAR-00265.mcq-concept": 3,
     "MCQ-BAR-00265.mcq-remember": 2
   }
 }

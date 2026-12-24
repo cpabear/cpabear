@@ -3,33 +3,33 @@
   "hash": "c559cba3976d",
   "answers": [
     {
-      "id": "MCQ-ISC-00784.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00784.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is unmodified; exception reported. The quarterly restore test did not operate effectively, but A1.3 is still met through the annual exercise, and the missed test is reported anyway.\n\n**Unmodified; exception reported.** This is the answer. One miss in a sample of 2 quarters means the quarterly control did not operate effectively. But the opinion turns on the criterion as a whole. The annual disaster recovery exercise restored all production systems from backup in the very quarter the restore test was skipped, it is in the description, and it was tested and operated effectively. A broader test of recovery took place that quarter, so A1.3 is met and the opinion is unmodified. The results still report the missed quarterly test, with the number of quarters tested.\n\n**Unmodified; no exception reported.** The opinion is right, but every deviation is reported in the results, even when another control means the criterion is met. Whether a deviation changes the opinion and whether it is disclosed are separate questions, and a deviation that does not change the opinion may still matter to a particular user.\n\n**Qualified; exception reported.** The results are right, but this treats a failed control as a failed criterion. The opinion is modified only when, considering all the controls that address it, a criterion is not met. Here the annual exercise covered the gap.\n\n**Qualified; no exception reported.** This reverses both. The criterion is met, so the opinion is not qualified, and the missed test is reported in the results whatever the opinion.\n\nCase 2 has these facts at Polar Inc.: the April to June restore test was skipped during a move to a new backup tool, the May 17 exercise restored all six production databases, the opinion was unmodified, and the result read \"Exception noted.\"",
+      "text": "The answer is unmodified; exception reported. The quarterly restore test did not operate effectively, but A1.3 is still met through the annual exercise.\n\n**Unmodified; exception reported.** This is the answer. One miss in a sample of 2 quarters means the quarterly control failed. But the annual disaster recovery exercise, in the description and tested as effective, restored all production systems that same quarter. So A1.3 is met. The missed test is still reported, with the number of quarters tested.\n\n**Unmodified; no exception reported.** The opinion is right, but every deviation is reported in the results, even when another control meets the criterion.\n\n**Qualified; exception reported.** The results are right, but a failed control is not a failed criterion. The opinion is modified only if the criterion is not met after considering all controls that address it.\n\n**Qualified; no exception reported.** This reverses both. The criterion is met, and the missed test is reported.",
       "followups": [
         "What conditions must the annual exercise meet to count?",
         "Where would management's explanation of the miss go?",
         "What words should the results entry avoid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00784.mcq-concept.v1",
+      "id": "MCQ-ISC-00784.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two separate decisions that follow a deviation: what goes in the results, and what happens to the opinion.\n\nThe idea: the results describe what testing found, control by control, so a reader can see every failure. The opinion says whether each criterion was met, criterion by criterion, considering every control that addresses it. One control can fail while its criterion is still met, because another control did the same job.\n\nThe rules:\n\n- **Results:** every deviation is reported, with the number of items tested, the number and nature of the deviations, and the cause where known, even if the criterion was still met.\n- **Opinion:** modified only when a criterion is not met. Another control counts toward meeting it only if it is in the description, was tested and operated effectively, and addresses the risk in time.\n\n| | Quarterly restore test | Annual disaster recovery exercise |\n|---|---|---|\n| In the description? | Yes | Yes |\n| Operated effectively? | No: skipped in one of 2 quarters | Yes, tested |\n| Covered the skipped quarter? | No | Yes, restored all production systems that quarter |\n\nThe quarterly test failed, so the results report the exception. The annual exercise met every condition for counting, so A1.3 is met and the opinion on operating effectiveness is unmodified. Case 2 works through the same facts and shows the results entry written out. See [Case 2: Availability](/isc/soc-engagements/soc-2-control-cases#case-2-availability).",
+      "text": "Results describe what testing found, control by control. The opinion says whether each criterion was met, considering every control that addresses it.\n\n- **Results:** every deviation is reported, with the number tested, its nature, and the cause where known.\n- **Opinion:** modified only when a criterion is not met. Another control counts only if it is in the description, was tested and operated effectively, and addresses the risk in time.\n\nGrizzly's quarterly test was skipped, so it is reported. The annual exercise met all the conditions to count, so A1.3 is met and the opinion is unmodified.\n\nSee [Case 2: Availability](/isc/soc-engagements/soc-2-control-cases#case-2-availability).",
       "followups": [
         "Why wasn't the quarterly miss treated as isolated and extended?",
         "Can the results say the annual exercise made up for it?",
         "How would the answer change without the annual exercise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00784.mcq-explain-choices": 1,
-    "MCQ-ISC-00784.mcq-concept": 1,
+    "MCQ-ISC-00784.mcq-explain-choices": 2,
+    "MCQ-ISC-00784.mcq-concept": 2,
     "MCQ-ISC-00784.mcq-remember": 1
   }
 }

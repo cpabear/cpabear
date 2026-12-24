@@ -3,16 +3,16 @@
   "hash": "6d05c75c0b6b",
   "answers": [
     {
-      "id": "MCQ-BAR-01361.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01361.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $67,468. The flip value of an assumption is the value at which the NPV is exactly zero, holding everything else at base. For a cost like the service contract, it is the highest price the project can bear.\n\n**$27,468.** This is the room above the quote, not the price itself. The NPV of $78,095 spread over five years is $78,095 ÷ 3.790787 = $20,601 a year after tax, or $27,468 before tax. The contract could rise by that much, to $40,000 + $27,468 = $67,468.\n\n**$34,135.** This forgets the depreciation tax shield. It asks the after-tax savings net of the contract to cover the whole $131,899 needed each year: ($210,000 - contract) × 75% = $131,899 gives a contract of $34,135. Depreciation of $100,000 saves $25,000 of tax a year and covers part of that.\n\n**$60,601.** This finds the $20,601 of after-tax room a year and adds it to the quote as if it were a pre-tax amount. The contract is deductible, so each extra dollar of it costs only $0.75 after tax, and $20,601 of after-tax room allows $27,468 more of contract.\n\n**$67,468.** The machine must return $500,000 ÷ 3.790787 = $131,899 a year after tax. Subtract the $25,000 tax shield: the savings net of the contract must be $106,899 after tax, or $106,899 ÷ 0.75 = $142,532 before tax. With $210,000 of savings (7,000 × $30), the contract can cost $210,000 - $142,532 = $67,468.\n\nThe contract could rise about 69% above the quote before the decision flips, so for this machine the contract price is a minor risk.",
+      "text": "The answer is $67,468. It is the highest contract price at which NPV is still zero, with everything else at base. Total labor savings are 7,000 × $30 = $210,000.\n\n**$27,468.** This is only the room above the quote. The highest price is $40,000 + $27,468 = $67,468.\n\n**$34,135.** This forgets the $25,000 depreciation tax shield: ($210,000 - contract) × 75% = $131,899.\n\n**$60,601.** This adds $20,601 of after-tax room to the quote. The contract is deductible, so that room allows $20,601 ÷ 75% = $27,468 more.\n\n**$67,468.** This is the answer. The after-tax cash flow needed is $500,000 ÷ 3.790787 = $131,899. Savings net of the contract must be ($131,899 - $25,000) ÷ 0.75 = $142,532. So the contract can cost $210,000 - $142,532 = $67,468.",
       "followups": [
         "What volume would make Panda's NPV zero?",
         "Is the flip value for the discount rate the IRR?",
         "Why gross up after-tax amounts by dividing by 0.75?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01361.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01361.mcq-explain-choices": 1,
+    "MCQ-BAR-01361.mcq-explain-choices": 2,
     "MCQ-BAR-01361.mcq-concept": 1,
     "MCQ-BAR-01361.mcq-steps": 1
   }

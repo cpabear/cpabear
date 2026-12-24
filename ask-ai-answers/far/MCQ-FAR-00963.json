@@ -3,33 +3,33 @@
   "hash": "415b3c178190",
   "answers": [
     {
-      "id": "MCQ-FAR-00963.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00963.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Add the film to the year-end count as goods in transit.\" A correction found in one reconciliation can change another. Recording the invoice puts the film into Grizzly's inventory records, so the count has to include it too before the two are compared.\n\n**Accrue the film as goods received but not invoiced.** The invoice is now in accounts payable, so accruing the film as well would count the same $7,800 liability twice. And goods received not invoiced is for goods received without an invoice; this film was not received until January 4, and its invoice is in hand.\n\n**Record the invoice again when the film arrives in January.** The purchase is recorded once, when Grizzly took title on December 29 under FOB shipping point terms. Recording it again on arrival would count it twice.\n\n**Disclose the purchase in the notes as a subsequent event.** The purchase is a Year 2 transaction, recognized in the Year 2 financial statements. It is not an event after the balance sheet date, so there is nothing to disclose as one.\n\n**Add the film to the year-end count as goods in transit.** This is the answer. The film was Grizzly's at year-end but was on a truck, not in the warehouse, so the count missed it. With the invoice recorded, the perpetual records include $7,800 of film that the count does not. Unless the film is added to the count, comparing the two would show $7,800 of shrinkage that never happened.",
+      "text": "The answer is \"Add the film to the year-end count as goods in transit.\" Recording the invoice put the film in the inventory records, but the count missed it.\n\n**Accrue the film as goods received but not invoiced.** The invoice is already in payables, and the film had not yet been received.\n\n**Record the invoice again when the film arrives in January.** The purchase is recorded once, when title passed on December 29.\n\n**Disclose the purchase in the notes as a subsequent event.** The purchase is a Year 2 transaction, recognized in the statements themselves.\n\n**Add the film to the year-end count as goods in transit.** This is the answer. Otherwise the $7,800 gap would look like shrinkage.",
       "followups": [
         "What if the film had shipped FOB destination?",
         "How would false shrinkage affect cost of goods sold?",
         "Does a sales cutoff error affect the count the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00963.mcq-concept.v1",
+      "id": "MCQ-FAR-00963.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the downstream effects of a correction: a fix in one account often reaches another.\n\n**Ownership.** Under FOB shipping point terms, title passes when the goods ship. The film shipped December 29, so Grizzly owned it, and owed for it, at December 31, even though it arrived January 4. The invoice belongs in Year 2 payables, and the film belongs in Year 2 inventory.\n\n**The downstream effect.** Grizzly's payables review found the unrecorded invoice and recorded it, debiting inventory. That fixes payables and the inventory records. But the inventory reconciliation compares those records with the physical count, and the count only captured goods in the warehouse. The film was on a truck. So the count must be adjusted for it as goods in transit:\n\n| | Inventory records | Count |\n|---|---:|---:|\n| Before the payables fix | Without film | Without film |\n| After recording the invoice | +7,800 | Without film |\n| After adding goods in transit | +7,800 | +7,800 |\n\nWithout the last step, the $7,800 gap would look like missing goods and could be written off as shrinkage, overstating cost of goods sold.\n\nThe chapter's review checklist lists this under downstream effects: the inventory count is updated for purchases found in payables. The same item appears in the exercises as the Sun Bear Packaging film. See [Review Checklist](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
+      "text": "A fix in one account often reaches another. Under FOB shipping point, Grizzly owned the film from December 29, so the invoice and the film are both Year 2.\n\nRecording the invoice fixes payables and the inventory records. But the count only covered the warehouse, so it must add the film in transit. Otherwise the $7,800 gap looks like missing goods and could be written off.\n\nSee [Review Checklist](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
       "followups": [
         "What other downstream effects does the checklist list?",
         "How are goods in transit added to the count?",
         "What if the film arrived December 31 and was counted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00963.mcq-explain-choices": 1,
-    "MCQ-FAR-00963.mcq-concept": 1,
+    "MCQ-FAR-00963.mcq-explain-choices": 2,
+    "MCQ-FAR-00963.mcq-concept": 2,
     "MCQ-FAR-00963.mcq-remember": 1
   }
 }

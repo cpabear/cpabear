@@ -3,33 +3,33 @@
   "hash": "d4a153d33799",
   "answers": [
     {
-      "id": "MCQ-AUD-00902.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00902.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion. Cub's statements omit a disclosure that U.S. GAAP requires, which is a departure from the framework. The omission is material but not pervasive, so the opinion is qualified.\n\n**An unmodified opinion with no added paragraph.** Not accruing the loss is correct, because the loss is reasonably possible, not probable. But a reasonably possible loss still requires disclosure of the nature of the contingency and an estimate of the possible loss or range, here $2,000,000 to $3,000,000. Leaving it out is a departure from the framework.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph can refer only to a matter that is appropriately presented or disclosed in the financial statements. It points readers to a disclosure; it cannot stand in for one that is missing.\n\n**A qualified opinion.** This is the answer. The problem is a misstatement, an omitted required disclosure, and its effect is material but not pervasive. The Basis for Qualified Opinion section describes the nature of the omitted information and, when practicable and the auditor has sufficient appropriate evidence about it, includes the information itself.\n\n**A disclaimer of opinion.** A disclaimer is for an evidence problem. The auditor has the evidence it needs; the problem is that the statements leave out a required disclosure.\n\nThe uncertainty itself, a lawsuit with an unknown outcome, never decides the opinion. What decides it is whether the statements account for and disclose the uncertainty as the framework requires. Had Cub disclosed the lawsuit properly, the opinion would be unmodified, perhaps with an emphasis-of-matter paragraph pointing to the note.",
+      "text": "The answer is a qualified opinion. Omitting this required GAAP disclosure is a departure, and here it is material but not pervasive.\n\n**An unmodified opinion with no added paragraph.** Not accruing is right, since the loss is only reasonably possible. But the lawsuit and the $2,000,000 to $3,000,000 range must be disclosed.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** That paragraph can only point to a properly disclosed matter, not replace a missing one.\n\n**A qualified opinion.** This is the answer. The basis section describes the omitted information, and includes it when practicable and supported by evidence.\n\n**A disclaimer of opinion.** That is for a lack of evidence. The auditor has it.",
       "followups": [
         "What if the omitted disclosure were pervasive?",
         "What would the basis section say about the lawsuit?",
         "When would the auditor add an emphasis-of-matter paragraph?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00902.mcq-concept.v1",
+      "id": "MCQ-AUD-00902.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an uncertainty such as pending litigation affects the opinion. An uncertain outcome is not, by itself, a reason to modify the opinion. The auditor asks only whether the statements handle the uncertainty as the framework requires.\n\n| How the uncertainty is handled | Opinion |\n|---|---|\n| Accounted for and disclosed in accordance with the framework | Unmodified; the auditor may add an emphasis-of-matter paragraph pointing to the disclosure |\n| Accounting or disclosure departs from the framework, material but not pervasive | Qualified |\n| Accounting or disclosure departs from the framework, material and pervasive | Adverse |\n\nFor a loss contingency, the framework's rules are in ASC 450. A probable, reasonably estimable loss is accrued. A reasonably possible loss is not accrued, but the statements disclose the nature of the contingency and an estimate of the possible loss or range.\n\nCub's loss is reasonably possible, with a possible range of $2,000,000 to $3,000,000. Not accruing it is right. Refusing to disclose it is not: the omission departs from U.S. GAAP. That makes it a misstatement, not an evidence problem, and because it is material but not pervasive, the opinion is qualified. An emphasis-of-matter paragraph cannot help, because it can point only to a matter that is appropriately disclosed. See [Uncertainties](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#uncertainties).",
+      "text": "Uncertainty alone does not modify an opinion. What matters is whether it is accounted for and disclosed properly:\n\n| Handling | Opinion |\n|---|---|\n| Follows the framework | Unmodified, perhaps with emphasis-of-matter |\n| Departs, material but not pervasive | Qualified |\n| Departs, material and pervasive | Adverse |\n\nUnder ASC 450, a probable, estimable loss is accrued. A reasonably possible one is not, but must be disclosed with an estimate or range. Cub omits that disclosure, so the opinion is qualified. See [Uncertainties](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#uncertainties).",
       "followups": [
         "What if the loss were probable and reasonably estimable?",
         "Does an issuer's auditor use an emphasis paragraph too?",
         "Can an uncertainty ever lead to a disclaimer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00902.mcq-explain-choices": 1,
-    "MCQ-AUD-00902.mcq-concept": 1,
+    "MCQ-AUD-00902.mcq-explain-choices": 2,
+    "MCQ-AUD-00902.mcq-concept": 2,
     "MCQ-AUD-00902.mcq-remember": 1
   }
 }

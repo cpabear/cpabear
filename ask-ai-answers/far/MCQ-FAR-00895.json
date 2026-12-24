@@ -3,16 +3,16 @@
   "hash": "80e6c81c8757",
   "answers": [
     {
-      "id": "MCQ-FAR-00895.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00895.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Understated; overstated.\" Polar credited the whole $18,000 to service revenue, but only two of the six months were earned by December 31. The $18,000 × 4/6 = $12,000 for services not yet performed should be unearned revenue, a liability, so without the adjustment liabilities are $12,000 too low and net income $12,000 too high.\n\n**No effect; overstated.** This sees that revenue is too high but misses the other side of the entry. The $12,000 for services not yet performed is an obligation to the customer, so it belongs in unearned revenue. Leaving it in revenue understates liabilities.\n\n**Overstated; understated.** This is the effect of a missed adjustment under the usual recording, a credit to unearned revenue: the liability would stay too high, and the $6,000 earned would never reach revenue. Polar credited revenue instead, so its missed adjustment runs the other way.\n\n**Understated; no effect.** This sees the missing liability but misses where the credit went. The $12,000 that should be a liability was recorded as revenue, so net income is overstated by the same amount.\n\n**Understated; overstated.** This is the answer. Polar has earned $18,000 × 2/6 = $6,000. The other $12,000 should have been moved from revenue to unearned revenue at December 31:\n\n```journal\nDec 31, Year 1\nDr. Service revenue[r] 12,000\nCr. Unearned revenue[l] 12,000\n```\n\nWithout that entry, liabilities are understated and net income overstated by $12,000. Left uncorrected, the error reverses in Year 2, when Polar earns the $12,000 without recording it as revenue.",
+      "text": "The answer is \"Understated; overstated.\" Only two of six months are earned, so $18,000 × 4/6 = $12,000 should be a liability, not revenue.\n\n**No effect; overstated.** The $12,000 is owed to the customer, so liabilities are affected too.\n\n**Overstated; understated.** This would be right if Polar had credited unearned revenue. It credited service revenue.\n\n**Understated; no effect.** The $12,000 went to revenue, so net income is overstated.\n\n**Understated; overstated.** This is the answer. Without the adjustment, liabilities are $12,000 too low and net income $12,000 too high.",
       "followups": [
         "What happens to Year 2 net income if this isn't corrected?",
         "Does the omission affect Polar's total assets?",
         "How much revenue should Polar report for Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00895.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00895.mcq-explain-choices": 1,
+    "MCQ-FAR-00895.mcq-explain-choices": 2,
     "MCQ-FAR-00895.mcq-concept": 1,
     "MCQ-FAR-00895.mcq-remember": 1
   }

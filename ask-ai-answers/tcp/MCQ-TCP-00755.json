@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00755.mcq-concept.v2",
+      "id": "MCQ-TCP-00755.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the look-through rule for selling a partnership interest.\n\nA partnership interest is a capital asset, but selling it is, in substance, selling a share of the partnership's assets. Section 751 keeps the hot asset part of that from becoming capital gain. It carves out the part of the price attributable to the partnership's hot assets, its unrealized receivables and inventory, and makes it ordinary income.\n\nUnrealized receivables are more than uncollected bills: they include the §1245 recapture the partnership would have if it sold its depreciable property at FMV. The selling partner's ordinary income is her share of the ordinary income the partnership would recognize on those assets in a sale of everything at FMV.\n\n| Finley's sale | Amount |\n|---|---:|\n| Amount realized (no partnership liabilities) | $150,000 |\n| Outside basis | (60,000) |\n| Total gain | $90,000 |\n| Ordinary: share of §1245 recapture | (32,000) |\n| Ordinary: share of inventory gain | (8,000) |\n| Long-term capital gain | $50,000 |\n\nThe partnership supplies the figures. The $40,000 ordinary part goes on Form 4797, Part II, and only the $50,000 capital part goes on Form 8949. S corporation stock is the contrast: it has no such look-through.\n\nThe answer is $50,000. See [Selling a Partnership Interest or S Corporation Stock](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-partnership-interest-or-s-corporation-stock).",
+      "text": "A partnership interest is a capital asset, but **§751** looks through to the partnership's hot assets: unrealized receivables and inventory. The seller's share of the income on those is ordinary. Unrealized receivables include the §1245 recapture the partnership would have if it sold its property at fair market value.\n\n| Finley's sale | Amount |\n|---|---:|\n| Amount realized (no partnership liabilities) | $150,000 |\n| Outside basis | (60,000) |\n| Total gain | $90,000 |\n| Ordinary: share of §1245 recapture | (32,000) |\n| Ordinary: share of inventory gain | (8,000) |\n| Long-term capital gain | $50,000 |\n\nThe $40,000 ordinary part goes on Form 4797, Part II, and the $50,000 capital part on Form 8949. S corporation stock has no such look-through. See [Selling a Partnership Interest or S Corporation Stock](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-partnership-interest-or-s-corporation-stock).",
       "followups": [
         "Are a cash-method partnership's receivables hot assets too?",
         "What if Kodiak's assets had no built-in gain?",
         "Why is §1245 recapture treated as a receivable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00755.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00755.mcq-explain-choices": 2,
-    "MCQ-TCP-00755.mcq-concept": 2,
+    "MCQ-TCP-00755.mcq-concept": 3,
     "MCQ-TCP-00755.mcq-steps": 2
   }
 }

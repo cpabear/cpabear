@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01106.mcq-concept.v1",
+      "id": "MCQ-BAR-01106.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what goes into the historical cost of a capital asset a government builds.\n\nThe idea: an asset's cost is everything it takes to put the asset where it is needed and make it ready for use. Costs of using the asset afterward, or of financing it, are not part of that.\n\nThe rules: capital assets are recorded at **historical cost**, including the charges needed to place the asset into its intended location and condition, such as freight, site preparation, and professional fees. Under **GASB 89**, interest incurred during construction is not capitalized. It is an expense in the government-wide and proprietary fund statements, unlike FASB, where it is capitalized.\n\n| Cost | Treatment | Amount in cost |\n|---|---|--:|\n| Payments to the contractor | Capitalized | $3,600,000 |\n| Architect and engineering fees | Capitalized: professional fees to build it | 180,000 |\n| Building permits | Capitalized: needed to build it | 20,000 |\n| Interest during construction | Expensed under GASB 89 | 0 |\n| Insurance after it entered service | Operating cost, expensed over the policy period | 0 |\n| Cost of the garage | | $3,800,000 |\n\nSo the garage is recorded at $3,800,000 in the government-wide statements and depreciated from November 1, Year 2, when it was placed in service. See [Initial Measurement](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#initial-measurement).",
+      "text": "A capital asset is recorded at **historical cost**. That includes every charge needed to get it into its intended location and condition, such as professional fees, permits, freight, and site preparation.\n\nCosts of using or financing the asset are left out. Under **GASB 89**, interest during construction is an expense. FASB, by contrast, capitalizes it.\n\nSo the garage's cost is the contract, fees, and permits. Those costs are then depreciated over the asset's life, starting when it is placed in service. See [Initial Measurement](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#initial-measurement).",
       "followups": [
         "Was the garage in construction in progress before November 1?",
         "How would the governmental fund report the interest?",
         "How would the garage be recorded if donated instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01106.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01106.mcq-explain-choices": 1,
-    "MCQ-BAR-01106.mcq-concept": 1,
+    "MCQ-BAR-01106.mcq-concept": 2,
     "MCQ-BAR-01106.mcq-steps": 1
   }
 }

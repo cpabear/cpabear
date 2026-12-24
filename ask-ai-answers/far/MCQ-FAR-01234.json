@@ -3,16 +3,16 @@
   "hash": "cd2da1c41449",
   "answers": [
     {
-      "id": "MCQ-FAR-01234.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01234.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $40,000. Common stock subscribed carries the par value of shares that have been subscribed but not yet issued. When a subscriber pays in full and the shares are issued, their par moves from common stock subscribed to common stock.\n\n**$40,000.** This is the answer: 4,000 unissued shares × $10 par. Of the 6,000 shares subscribed, 2,000 were paid in full and issued in December, so only 4,000 remain subscribed.\n\n**$60,000.** This is the par of all 6,000 shares subscribed, the balance on October 1. It misses the December entry: when Polar issued the 2,000 fully paid shares, it debited common stock subscribed and credited common stock for $20,000.\n\n**$80,000.** This is the balance of stock subscriptions receivable: the $100,000 price of the 4,000 unissued shares less the 20% already paid on them. The receivable tracks what subscribers still owe; common stock subscribed tracks par.\n\n**$100,000.** This is the full subscription price of the 4,000 unissued shares (4,000 × $25). The $15 per share above par went to APIC when the subscriptions were received.\n\n| Account at December 31, Year 2 | Balance |\n|---|---:|\n| Common stock subscribed (4,000 × $10) | $40,000 |\n| Common stock, from the subscriptions (2,000 × $10) | 20,000 |\n| APIC (6,000 × $15) | 90,000 |\n| Stock subscriptions receivable | 80,000 |\n\nThe $28 year-end market price is not used.",
+      "text": "The answer is $40,000. Common stock subscribed holds the par of shares subscribed but not yet issued. Of the 6,000 shares, 2,000 were paid for and issued, so 4,000 remain, at $10 par.\n\n**$40,000.** This is the answer.\n\n**$60,000.** This is the par of all 6,000 shares. Issuing 2,000 of them moved $20,000 to common stock.\n\n**$80,000.** This is the amount subscribers still owe, which is the receivable.\n\n**$100,000.** This is the full price of the 4,000 unissued shares at $25. The amount above par went to APIC.\n\nThe $28 market price is not used.",
       "followups": [
         "How is stock subscriptions receivable reported on the balance sheet?",
         "What entry records the final payment and issuance?",
         "How much did the subscriptions increase total equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01234.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01234.mcq-explain-choices": 1,
+    "MCQ-FAR-01234.mcq-explain-choices": 2,
     "MCQ-FAR-01234.mcq-concept": 1,
     "MCQ-FAR-01234.mcq-steps": 1
   }

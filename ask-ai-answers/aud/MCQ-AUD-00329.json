@@ -3,33 +3,33 @@
   "hash": "442242e5e310",
   "answers": [
     {
-      "id": "MCQ-AUD-00329.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00329.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to identify whether management's estimates show a pattern of bias. Comparing the December 31, Year 1, warranty liability with the claims actually paid in Year 2 is a retrospective review, part of the required procedure of reviewing accounting estimates for bias.\n\n**To identify whether management's estimates show a pattern of bias.** This is the answer. The review shows how management's past estimates turned out. Estimates that turn out consistently too low, or consistently too high, suggest a tendency that may carry into the current estimates, so the auditor applies more skepticism and seeks more evidence about them.\n\n**To decide whether the Year 1 financial statements must be restated.** An estimate made with the information available at the time can turn out differently without having been wrong. The review is not meant to question judgments made with the information available then, so a difference does not by itself mean the Year 1 statements were misstated.\n\n**To test the operating effectiveness of controls over the estimate.** Comparing an estimate with its outcome does not show whether a control operated throughout the period. Tests of controls examine how the control itself was performed.\n\n**To replace substantive testing of the Year 2 warranty liability.** The review informs the auditor's assessment of risk and its response, but the Year 2 estimate still needs its own substantive procedures.",
+      "text": "The answer is to identify whether management's estimates show a pattern of bias. This comparison is a retrospective review.\n\n**To identify whether management's estimates show a pattern of bias.** This is the answer. Estimates that keep missing one way suggest current ones may lean too.\n\n**To decide whether the Year 1 financial statements must be restated.** An estimate can turn out differently without having been wrong.\n\n**To test the operating effectiveness of controls over the estimate.** Comparing an estimate with its outcome does not show how a control operated.\n\n**To replace substantive testing of the Year 2 warranty liability.** The Year 2 estimate still needs its own procedures.",
       "followups": [
         "What if claims exceeded the estimate every year?",
         "Which estimates does the retrospective review cover?",
         "How does the auditor respond to a pattern of understatement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00329.mcq-concept.v1",
+      "id": "MCQ-AUD-00329.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the retrospective review, part of the second procedure required on every audit: reviewing accounting estimates for bias.\n\nThe idea: it is hard to tell whether this year's estimate is biased, because its outcome has not happened yet. But last year's estimates have outcomes now. If management's past estimates keep missing in the same direction, its current estimates probably lean that way too.\n\nThe rule from the chapter: the auditor evaluates whether management's judgments in developing significant estimates indicate possible bias, and it performs a retrospective review, comparing the judgments and assumptions behind significant estimates in the prior year's financial statements with how things actually turned out. Two limits shape it:\n\n- It is not a second look at last year's audit. An estimate made with the information available at the time can turn out differently without having been wrong, so a single difference does not mean the prior-year statements were misstated.\n- What it looks for is a pattern, such as estimates that consistently turn out too low, that suggests management is shading its current estimates as well.\n\nPolar's auditor compares the Year 1 warranty liability with the claims paid in Year 2 to see whether management's estimates tend to run low or high. The answer tells the auditor how much skepticism and evidence the Year 2 estimate needs. The review does not decide whether Year 1 is restated, test controls, or replace substantive work on Year 2. Its main purpose is to identify whether the estimates show a pattern of bias. See [2. Review Accounting Estimates for Bias](/aud/internal-control/limitations-of-controls-and-management-override#2-review-accounting-estimates-for-bias).",
+      "text": "This year's estimate has no outcome yet, but last year's do. If past estimates keep missing in one direction, current ones probably lean that way too.\n\nSo the auditor performs a **retrospective review**: compare the judgments behind prior-year estimates with actual results. It is not a re-audit, and one difference does not prove a misstatement. It looks for a pattern, which shapes how much evidence and skepticism this year's estimate needs. See [2. Review Accounting Estimates for Bias](/aud/internal-control/limitations-of-controls-and-management-override#2-review-accounting-estimates-for-bias).",
       "followups": [
         "Is the retrospective review required on every audit?",
         "Why doesn't a single miss suggest bias?",
         "How does bias relate to the risk of management override?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00329.mcq-explain-choices": 1,
-    "MCQ-AUD-00329.mcq-concept": 1,
+    "MCQ-AUD-00329.mcq-explain-choices": 2,
+    "MCQ-AUD-00329.mcq-concept": 2,
     "MCQ-AUD-00329.mcq-remember": 1
   }
 }

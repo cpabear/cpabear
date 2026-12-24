@@ -3,33 +3,33 @@
   "hash": "479fbb971db4",
   "answers": [
     {
-      "id": "MCQ-ISC-00317.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00317.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is how many orders this year were issued before approval. Process mining reads every case in the ERP's event log, so it can count a departure from the documented sequence across the whole year, which a walkthrough of one order per path cannot.\n\n**Why buyers phone some urgent orders to vendors before entering them.** The reason for a practice comes from asking the people involved. An event log records what happened in the system, and when, but never why. The walkthrough, with its questions to each person, is how Kodiak learns the cause.\n\n**Whether a buyer keeps a personal spreadsheet of open orders.** A spreadsheet outside the ERP system leaves no event in its log. Only a walkthrough, by observing the buyer and asking what she does, would find it.\n\n**How the purchasing manager approves orders while traveling.** If the manager approves by email or phone, the log shows only what someone entered in the system later, not how the approval was actually given. Seeing that takes the walkthrough.\n\n**How many orders this year were issued before approval.** This is the answer. Each order's events carry a case ID, an activity, and a timestamp, so conformance checking can compare every order's sequence with the documented process and list each one where the \"issued\" event comes before the \"approved\" event. That gives a count for the whole population, and with user IDs, who issued each one.\n\nThe pattern is that the wrong choices are all things outside the system: reasons, side spreadsheets, and approvals given off-system. Those are the walkthrough's territory.",
+      "text": "The answer is how many orders this year were issued before approval. Process mining reads every case in the ERP log, so it can count departures across the whole year.\n\n**Why buyers phone some urgent orders to vendors before entering them.** A log records what happened and when, never why. Only asking the people finds that.\n\n**Whether a buyer keeps a personal spreadsheet of open orders.** A spreadsheet outside the ERP leaves no event in the log. Observation and inquiry would find it.\n\n**How the purchasing manager approves orders while traveling.** An email or phone approval appears only as later system entries, so the walkthrough must reveal it.\n\n**How many orders this year were issued before approval.** This is the answer. Conformance checking compares each order's event sequence with the documented process and lists every order issued before approval.",
       "followups": [
         "What fields does the event log need for this count?",
         "Would mining show approvals given by email?",
         "How do the walkthrough and mining work together here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00317.mcq-concept.v1",
+      "id": "MCQ-ISC-00317.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how process mining and a walkthrough divide the work.\n\nThe idea: a walkthrough traces one transaction down each path. It sees people at work, asks them what they do and why, and inspects the evidence, so it finds things the system never records. But it sees only a handful of transactions. Process mining is the reverse. It reads the system's event log for every transaction, so it can say how often each path occurs, but it sees only what the system records.\n\n| | Walkthrough | Process mining |\n|---|---|---|\n| Coverage | One transaction per path | Every transaction in the log |\n| Sees | People, paper, email, side spreadsheets, reasons | Only events the system records |\n| Best at | How people work and why | How often each path occurs |\n\nThe rule from the chapter: process mining discovers the process from the event log, and conformance checking compares each case with the documented process and lists every case that departed from it, such as payments released before approval. Because an approval given by email, a spreadsheet kept on the side, or a step done on paper leaves no event, mining complements the walkthrough rather than replacing it.\n\nApplied to Kodiak Corp.: counting orders issued before approval across a year is a question about the whole population and about the order of recorded events, exactly what conformance checking does. The other three choices, the reason for phoned orders, a personal spreadsheet, and how approvals are given while traveling, are things only observation and inquiry can find. See [Process Mining](/isc/data-management/reconciling-and-improving-processes#process-mining).",
+      "text": "A walkthrough and process mining do different jobs:\n\n| | Walkthrough | Process mining |\n|---|---|---|\n| Coverage | One transaction per path | Every transaction in the log |\n| Sees | People, paper, email, side spreadsheets, reasons | Only events the system records |\n| Best at | How people work and why | How often each path occurs |\n\nMining discovers the process from the event log, and conformance checking lists every case that departed from the documented process. Anything done by email, side spreadsheet, or paper leaves no event, so mining complements the walkthrough.\n\nCounting orders issued before approval needs every order and the order of its events, which mining gives.\n\nSee [Process Mining](/isc/data-management/reconciling-and-improving-processes#process-mining).",
       "followups": [
         "What does discovery show before conformance checking runs?",
         "Can mining show who issued each unapproved order?",
         "What would the walkthrough add after the mining results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00317.mcq-explain-choices": 1,
-    "MCQ-ISC-00317.mcq-concept": 1,
+    "MCQ-ISC-00317.mcq-explain-choices": 2,
+    "MCQ-ISC-00317.mcq-concept": 2,
     "MCQ-ISC-00317.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "bdb9384e2329",
   "answers": [
     {
-      "id": "MCQ-BAR-00378.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00378.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"No effect; decrease.\" Buying inventory on credit adds $400,000 to current assets and $400,000 to current liabilities, so working capital does not change. But inventory is not a quick asset, so only the quick ratio's denominator grows, and the ratio falls.\n\n**No effect; decrease.** This is the answer. Working capital is $4,000,000 - $2,000,000 = $2,000,000 before and $4,400,000 - $2,400,000 = $2,000,000 after. Quick assets stay at $500,000 + $1,000,000 = $1,500,000, while current liabilities rise to $2,400,000, so the quick ratio falls from $1,500,000 ÷ $2,000,000 = 0.75 to $1,500,000 ÷ $2,400,000 = 0.625.\n\n**No effect; no effect.** This sees that inventory is not a quick asset but forgets the $400,000 account payable. The payable is a current liability, so it raises the quick ratio's denominator.\n\n**No effect; increase.** This applies the rule that adding equal amounts to a ratio's numerator and denominator raises a ratio below 1.0. That rule needs both sides to grow, and here the numerator does not, because inventory is not a quick asset.\n\n**Increase; no effect.** This leaves out the account payable on both measures. Without it, working capital would rise by $400,000 and the quick ratio would not change. Buying on credit adds a current liability equal to the inventory.\n\nThe current ratio falls too, from $4,000,000 ÷ $2,000,000 = 2.00 to $4,400,000 ÷ $2,400,000 = 1.83. The $3,000,000 of long-term debt is there to distract; it enters none of these measures.",
+      "text": "The answer is \"No effect; decrease.\" The purchase adds $400,000 to current assets and current liabilities. Inventory is not a quick asset, so only the quick ratio's denominator grows. Quick assets stay at $500,000 + $1,000,000 = $1,500,000, while current liabilities rise to $2,000,000 + $400,000 = $2,400,000.\n\n**No effect; decrease.** This is the answer. Working capital stays at $2,000,000. The quick ratio falls from $1,500,000 ÷ $2,000,000 = 0.75 to $1,500,000 ÷ $2,400,000 = 0.625.\n\n**No effect; no effect.** This forgets the new account payable, which raises the quick ratio's denominator.\n\n**No effect; increase.** The quick ratio could rise only if its numerator grew too. It does not.\n\n**Increase; no effect.** This leaves out the payable, which offsets the added inventory.",
       "followups": [
         "How would buying the inventory with cash differ?",
         "Why does the current ratio fall from 2.00 to 1.83?",
         "What if Kodiak bought short-term investments on credit instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00378.mcq-concept.v1",
+      "id": "MCQ-BAR-00378.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how one transaction moves working capital and the liquidity ratios, and why the quick ratio reacts differently from the current ratio.\n\nWorking capital is a difference, so a transaction that adds the same amount to current assets and current liabilities leaves it unchanged. Ratios are different: what happens depends on which side of the ratio each half of the transaction lands.\n\nA purchase of inventory on credit adds inventory, a current asset, and accounts payable, a current liability. Inventory is not a quick asset, because it must be sold before it provides cash. So the purchase reaches both sides of the current ratio but only the denominator of the quick ratio.\n\n| Measure | Before | After buying $400,000 on credit | Effect |\n|---|---|---|---|\n| Working capital | $2,000,000 | $4,400,000 - $2,400,000 = $2,000,000 | No effect |\n| Current ratio | $4,000,000 ÷ $2,000,000 = 2.00 | $4,400,000 ÷ $2,400,000 = 1.83 | Decrease |\n| Quick ratio | $1,500,000 ÷ $2,000,000 = 0.75 | $1,500,000 ÷ $2,400,000 = 0.625 | Decrease |\n\nThe current ratio falls toward 1.0, as any ratio above 1.0 does when equal amounts are added to both sides. The quick ratio falls for a simpler reason: its denominator grows and its numerator does not. The long-term debt is outside all three measures. That is why the answer is \"No effect; decrease.\" See [Working Capital and How It Is Measured](/bar/business-analysis-prospective/working-capital-management#working-capital-and-how-it-is-measured).",
+      "text": "Working capital is a difference, so equal additions to current assets and current liabilities cancel. A ratio changes according to which parts of it move.\n\nInventory bought on credit adds a current asset and a current liability. Inventory is not a quick asset, so the current ratio gets both, falling from 2.00 to 1.83. The quick ratio gets only the liability, so it falls too. See [Working Capital and How It Is Measured](/bar/business-analysis-prospective/working-capital-management#working-capital-and-how-it-is-measured).",
       "followups": [
         "What if Kodiak paid $400,000 of payables with cash instead?",
         "Does collecting a receivable change any of these measures?",
         "What does a quick ratio below 1.0 signal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00378.mcq-explain-choices": 1,
-    "MCQ-BAR-00378.mcq-concept": 1,
+    "MCQ-BAR-00378.mcq-explain-choices": 2,
+    "MCQ-BAR-00378.mcq-concept": 2,
     "MCQ-BAR-00378.mcq-remember": 1
   }
 }

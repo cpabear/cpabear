@@ -3,33 +3,33 @@
   "hash": "d98fb4d62409",
   "answers": [
     {
-      "id": "MCQ-AUD-00749.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00749.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is confirming the shares issued and outstanding with the transfer agent. Kodiak's shareholder records are kept by an independent registrar and transfer agent, so the most persuasive evidence comes directly from that agent.\n\n**Confirming the shares issued and outstanding with the transfer agent.** This is the answer. The transfer agent keeps the shareholder records independently of Kodiak and replies directly to the auditor. Evidence from a knowledgeable independent party, received directly by the auditor, is more persuasive than the company's own records, and the confirmation reflects both the year's issuance and the repurchase.\n\n**Inspecting Kodiak's stock certificate book for issued and canceled certificates.** A stock certificate book is what the auditor would inspect if a company kept its own stock records. Kodiak's records are kept by the transfer agent, and internal records are less persuasive than an independent confirmation in any case.\n\n**Reading the board minutes for authorizations of the issuance and repurchase.** The minutes are the primary evidence that equity transactions were authorized. But authorization is not the same as the result: the minutes do not show how many shares were actually issued and outstanding at year-end.\n\n**Tracing the cash received for the new shares to the bank statement.** Tracing the proceeds supports the amount recorded for the issuance. It says nothing about the total number of shares outstanding, which also reflects every earlier issuance and the repurchase.\n\nThe auditor still vouches the year's issuance and repurchase to board authorizations and to the cash received or paid; those procedures support different assertions.",
+      "text": "The answer is confirming the shares issued and outstanding with the transfer agent. The agent keeps Kodiak's shareholder records independently.\n\n**Confirming the shares issued and outstanding with the transfer agent.** This is the answer. An independent party replies directly to the auditor, and its records reflect the issuance and repurchase.\n\n**Inspecting Kodiak's stock certificate book for issued and canceled certificates.** That applies when a company keeps its own stock records. Kodiak's are kept by the agent, and internal records are weaker.\n\n**Reading the board minutes for authorizations of the issuance and repurchase.** Minutes show authorization, not how many shares are actually outstanding.\n\n**Tracing the cash received for the new shares to the bank statement.** This supports the proceeds, not the total share count, which includes earlier issuances and the repurchase.",
       "followups": [
         "What else does the transfer agent confirm besides shares outstanding?",
         "What do the articles of incorporation tell the auditor?",
         "How are treasury stock purchases vouched?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00749.mcq-concept.v1",
+      "id": "MCQ-AUD-00749.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where the strongest evidence of shares outstanding comes from.\n\nEquity transactions are few, large, and governed by documents, so the auditor relies on a small set of sources, each suited to a different question:\n\n| Source | What it shows |\n|---|---|\n| Board minutes | That issuances, repurchases, dividends, and splits were authorized |\n| Articles of incorporation | Classes of stock, shares authorized, par or stated value, and rights |\n| Cash receipts and payments | The amounts received for issuances and paid for repurchases |\n| Transfer agent and registrar | Shares authorized, issued, and outstanding, and dividends paid |\n\nWhen a company uses an independent transfer agent and registrar, the auditor confirms the shares authorized, issued, and outstanding (and dividends paid) directly with the agent. That confirmation is strong evidence from an independent party, and it largely replaces detailed testing of the company's own stock records. It follows the general rule about persuasiveness: evidence from a knowledgeable independent source, received directly by the auditor, is stronger than evidence the client produces.\n\nKodiak issued shares and bought back treasury shares during the year, so the count at December 31 depends on all of the year's activity. The transfer agent's records capture the issuances and the repurchase, so confirming with the agent is the most persuasive evidence of shares issued and outstanding. See [Authorization and Documents](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#authorization-and-documents).",
+      "text": "Different sources answer different questions about equity. Board minutes show authorization. The articles of incorporation show share classes, authorized shares, and par value. Cash records show amounts received and paid. A transfer agent and registrar show shares authorized, issued, and outstanding.\n\nWhen a company uses an independent agent, the auditor confirms those share figures, and dividends paid, directly with it. This is strong evidence, because an independent, knowledgeable source sends it straight to the auditor, and it largely replaces testing the company's own stock records. That is why it is the best evidence of Kodiak's year-end share count. See [Authorization and Documents](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#authorization-and-documents).",
       "followups": [
         "Why are board minutes so important in the equity audit?",
         "How does the auditor check enough shares were authorized?",
         "Does the confirmation replace testing the year's transactions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00749.mcq-explain-choices": 1,
-    "MCQ-AUD-00749.mcq-concept": 1,
+    "MCQ-AUD-00749.mcq-explain-choices": 2,
+    "MCQ-AUD-00749.mcq-concept": 2,
     "MCQ-AUD-00749.mcq-remember": 1
   }
 }

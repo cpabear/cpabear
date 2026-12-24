@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00045",
+  "hash": "2d4b7c6d138b",
+  "answers": [
+    {
+      "id": "TBS-TCP-00045.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A like-kind exchange of real property defers gain, except to the extent the owner receives boot, such as cash or debt relief.\n\n- **Qualifying property.** Both properties must be real property held for business use or investment.\n- **Realized gain.** It is the value received, less exchange expenses and the old basis.\n- **Boot.** Net debt relief and cash are boot. A debt assumed never offsets cash received. Exchange expenses reduce boot.\n- **Recognized gain.** It is the lesser of boot or realized gain.\n- **Basis and holding period.** Deferred gain lowers the new property's basis, and the old holding period carries over.\n\nHere both sides carry mortgages, so net them before finding the boot. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
+      "followups": [
+        "Why does a mortgage assumed not offset cash received?",
+        "Which properties count as like-kind?",
+        "What happens if the exchange produces a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00045.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The exchange qualifies.\"** Keep it. Both are real property held for business or investment, and the parties are unrelated.\n2. **\"Harlan's realized gain.\"** Replace with $468,000. He received $900,000 in building, cash, and net debt relief. Less $12,000 expenses and $420,000 basis, that is $468,000.\n3. **\"Because the mortgage.\"** Replace with boot of $138,000. Cash of $30,000 plus net debt relief of $120,000, less $12,000 expenses.\n4. **\"He recognizes.\"** Keep it, since $138,000 is less than the realized gain.\n5. **\"The other $330,000.\"** Keep it, because the realized gain that is not recognized is deferred: $468,000 - $138,000 = $330,000.\n6. **\"Harlan's basis.\"** Replace with $420,000: the $750,000 value less the $330,000 deferred gain.\n7. **\"The office building's holding period.\"** Replace it. The warehouse period carries over, starting in 2011.\n8. **\"Harlan can still avoid.\"** Delete it, because nothing defers boot already received in a completed exchange.\n9. **\"The exchange is reported.\"** Keep it, since Form 8824 reports every like-kind exchange.",
+      "followups": [
+        "How else can the new basis be checked?",
+        "When does the 180-day period matter?",
+        "What if the parties had been related?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00045.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Exchange Agreement Summary.** Check the passage on qualifying against how each property is held and whether the parties are related. Use the two values, both mortgages, and the cash for the gain and boot passages, and the closing date and purchase year for the holding period passage.\n\n**Settlement Statement.** Its three costs and cash figures matter for the realized gain, boot, and reinvestment passages. Decide how the costs are treated, and check whether the net cash line is really the boot.\n\n**Depreciation Record.** Use the total adjusted basis, not the original cost, for the gain and basis passages. The separate building and land rows are not needed for any passage.",
+      "followups": [
+        "How are exchange expenses treated?",
+        "What counts as boot?",
+        "How is the holding period of exchanged property found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00045.tbs-concept": 1,
+    "TBS-TCP-00045.tbs-steps": 1,
+    "TBS-TCP-00045.tbs-exhibits": 1
+  }
+}

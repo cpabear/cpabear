@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00276.mcq-concept.v2",
+      "id": "MCQ-TCP-00276.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the first step of the consolidated computation: separate taxable income.\n\nThe idea: CTI is built in layers. First add up the members, then clean out what happened inside the group, then compute the items with group-wide limits once, on the totals. So the first layer leaves out every item that group netting or a group limit will handle later, and nothing is limited member by member.\n\nThe four steps:\n\n1. Compute each member's separate taxable income under the normal corporate rules, but without capital gains and losses, §1231 gains and losses, charitable contributions, the DRD, and NOL deductions.\n2. Adjust for intercompany transactions.\n3. Compute the consolidated items on group totals.\n4. Apply the 21% rate to CTI and claim credits.\n\n| Cub Supply's item | Amount | In step 1? |\n|---|---:|---|\n| Operating income | $300,000 | In |\n| Dividend from Polar | 40,000 | In: it is gross income |\n| §1231 gain on land | 15,000 | Out: netted in step 3 |\n| Charitable contributions | 12,000 | Out: deducted in step 3 |\n| 65% DRD on the Polar dividend | 26,000 | Out: claimed in step 3 |\n\nSeparate taxable income is $300,000 + $40,000 = $340,000. The point to hold onto is that the dividend and its DRD part company: the dividend is income in step 1, and the deduction for it waits for step 3. See [The Order of the Computation](/tcp/entity-tax-compliance/consolidated-returns#the-order-of-the-computation).",
+      "text": "Consolidated taxable income is built in four steps:\n\n1. Compute each member's separate taxable income under the normal corporate rules, but without capital gains and losses, §1231 gains and losses, charitable contributions, the DRD, and NOL deductions.\n2. Adjust for intercompany transactions.\n3. Compute the consolidated items on group totals.\n4. Apply the 21% rate to CTI and claim credits.\n\nThe point of step 1 is to leave out anything with a group-wide limit or netting. Here the §1231 gain, the gifts, and the DRD wait for step 3. The dividend itself is income now. So the total is $300,000 + $40,000. See [The Order of the Computation](/tcp/entity-tax-compliance/consolidated-returns#the-order-of-the-computation).",
       "followups": [
         "Why does the group compute these items only once?",
         "What happens in step 2 of the computation?",
         "How is the DRD's taxable income limit measured for a group?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00276.mcq-steps.v2",
+      "id": "MCQ-TCP-00276.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **List Cub Supply's items.** Operating income $300,000; Polar dividend $40,000; §1231 gain $15,000; charitable contributions $12,000.\n2. **Remove the consolidated items.** The §1231 gain and the contributions wait for step 3. So does the DRD.\n3. **Keep the dividend.** The $40,000 is ordinary gross income, so it stays in separate taxable income even though its DRD waits.\n4. **Add what remains.** $300,000 + $40,000 = $340,000.\n5. **Note what comes later.** In step 3, the group nets the $15,000 with the other members' §1231 items, adds the $12,000 to the group's contributions, and claims the 65% DRD on the Polar dividend, 65% × $40,000 = $26,000, with its taxable income limit measured on CTI.\n\nThe answer is $340,000.\n\nOn the exam, learn the step 3 list cold: capital, §1231, charitable, DRD, NOL. Everything else goes in step 1.",
+      "text": "1. **List the items.** Operating income $300,000, dividend $40,000, §1231 gain $15,000, gifts $12,000.\n2. **Remove the group items.** The §1231 gain, gifts, and DRD wait for step 3.\n3. **Keep the dividend.** It is gross income.\n4. **Add.** $300,000 + $40,000 = $340,000.\n\nThe answer is $340,000.",
       "followups": [
         "How does step 3 treat the $12,000 of contributions?",
         "What rate applies to CTI in step 4?",
         "What if the dividend came from Bear Co. instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00276.mcq-explain-choices": 2,
-    "MCQ-TCP-00276.mcq-concept": 2,
-    "MCQ-TCP-00276.mcq-steps": 2
+    "MCQ-TCP-00276.mcq-concept": 3,
+    "MCQ-TCP-00276.mcq-steps": 3
   }
 }

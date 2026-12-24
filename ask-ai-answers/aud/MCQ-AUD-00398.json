@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00398.mcq-concept.v1",
+      "id": "MCQ-AUD-00398.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests precision in choosing a key control.\n\nA control's precision is how small a misstatement it would reliably catch. A control that acts on each transaction, at the level where the error happens, is precise. A review of totals, such as margin or sales against budget, is imprecise: it notices only errors large enough, or patterned enough, to move the total. The chapter's habits for choosing key controls put this first: prefer a control that addresses the risk directly and precisely over one that touches it only broadly. Efficiency counts too: an automated control backed by effective general IT controls may need only one test, while a manual control needs a sample across the period.\n\nRank Honey's four controls by how directly they reach a wrong price:\n\n| Control | Reaches each price? |\n|---|---|\n| ERP pricing from the price master | Yes: every order, at the exact price |\n| Quarterly gross margin review | Only if errors move a product line's margin |\n| Monthly sales against budget | Only if errors move total sales |\n| Subledger-to-ledger reconciliation | No: a wrong price is in both records |\n\nThe automated pricing control wins on both counts: it is the most precise, and it is the most efficient to test. Its reliability depends on the general IT controls that protect the price master and the configuration, so the auditor tests those as well. See [Choosing the Controls to Test](/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test).",
+      "text": "A control's **precision** is how small a misstatement it would reliably catch. A control on each transaction, where the error happens, is more precise than a review of totals. So prefer the precise control as the key control.\n\nEfficiency matters too. An automated control backed by effective general IT controls may need only one test. A manual control needs a sample across the period.\n\nHoney's automated pricing is both precise and efficient. The auditor also tests the general IT controls protecting the price master and configuration.\n\nSee [Choosing the Controls to Test](/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test).",
       "followups": [
         "How would the auditor test access to the price master?",
         "Can a margin review ever be a useful control?",
         "Why does a reconciliation miss a wrong price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00398.mcq-explain-choices": 1,
-    "MCQ-AUD-00398.mcq-concept": 1,
+    "MCQ-AUD-00398.mcq-concept": 2,
     "MCQ-AUD-00398.mcq-remember": 1
   }
 }

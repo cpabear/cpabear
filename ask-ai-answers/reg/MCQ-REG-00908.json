@@ -3,28 +3,28 @@
   "hash": "30093512b491",
   "answers": [
     {
-      "id": "MCQ-REG-00908.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00908.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4,000. Section 6701 penalizes anyone who helps prepare a document knowing it will be used to understate tax, at $1,000 per document, or $10,000 if the document relates to a corporation's tax.\n\n**$1,000.** This charges a single penalty for all four appraisals. The penalty applies to each document, and each appraisal supports a different donor's deduction. The mistake is treating the four appraisals as one act.\n\n**$4,000.** This is the answer. Each appraisal is a document Lee knew would be used to understate an individual's tax: 4 × $1,000 = $4,000.\n\n**$5,000.** This is the minimum §6694(b) penalty for a preparer's willful conduct. Lee is not a tax return preparer, so §6694 does not reach Lee. Section 6701 does, because it applies to anyone, not only preparers.\n\n**$40,000.** This uses the $10,000 amount for each appraisal: 4 × $10,000. That amount applies only when a document relates to a corporation's tax. The donors are individuals, so the amount is $1,000 per document.\n\n| Penalty | Who it reaches | Amount |\n|---|---|---|\n| §6701 | Anyone | $1,000 per document; $10,000 for a corporation's tax |\n| §6694(b) | Tax return preparers only | Greater of $5,000 or 75% of income from the return |\n\nLee's $2,500 fee per appraisal does not enter the computation. The §6701 penalty is a fixed amount per document, not a share of the fee.",
+      "text": "The answer is $4,000. Section 6701 penalizes anyone who helps prepare a document knowing it will be used to understate tax. The penalty is $1,000 per document, or $10,000 if it relates to a corporation's tax.\n\n**$1,000.** This charges one penalty for all four appraisals. The penalty applies to each document.\n\n**$4,000.** This is the answer. Four appraisals for four individuals: 4 × $1,000 = $4,000.\n\n**$5,000.** This is the minimum §6694(b) penalty for a preparer's willful conduct. Lee is not a tax return preparer.\n\n**$40,000.** This is 4 × $10,000, the amount for documents that relate to a corporation's tax. The donors are individuals.",
       "followups": [
         "Would the penalty differ if the donors were corporations?",
         "What is the penalty for disclosing return information?",
         "Could Lee also face prosecution under §7206(2)?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00908.mcq-concept.v2",
+      "id": "MCQ-REG-00908.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the §6701 penalty for aiding and abetting an understatement.\n\nThe idea: the preparer penalties reach only tax return preparers, but many other people can help a taxpayer understate tax, such as appraisers, bookkeepers, and promoters. Section 6701 reaches anyone who knowingly helps.\n\nThe rule: anyone, not only a preparer, who helps prepare a return or other document knowing it will be used to understate tax owes $1,000 per document, or $10,000 if the document relates to a corporation's tax. The amount is fixed; it does not depend on the fee or on the size of the understatement.\n\nApplied here, Lee is not a tax return preparer, so §6694 does not apply. But Lee prepared four appraisals, each a document Lee knew would be used to claim inflated charitable deductions, and each donor's tax was understated. Each donor is an individual, so the amount is $1,000 per appraisal: 4 × $1,000 = $4,000. Lee's $2,500 fees play no part.\n\nThe same rule reaches people who are excluded from the preparer definition. A salaried bookkeeper who prepares her employer's corporate return is not a preparer, yet faces $10,000 under §6701 for knowingly helping understate the corporation's tax.\n\nSee [Other Penalties](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#other-penalties).",
+      "text": "The preparer penalties reach only tax return preparers. Section 6701 reaches anyone who helps prepare a return or other document knowing it will be used to understate tax, such as an appraiser or a bookkeeper.\n\nThe penalty is $1,000 per document, or $10,000 if the document relates to a corporation's tax. It does not depend on the person's fee or the size of the understatement.\n\nLee knew the appraisals would support inflated deductions, and each donor is an individual. So each of the four appraisals costs $1,000. See [Other Penalties](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#other-penalties).",
       "followups": [
         "Who is excluded from the definition of a tax return preparer?",
         "What is the civil penalty for disclosing return information?",
         "Does §6701 apply if Lee did not know?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00908.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00908.mcq-explain-choices": 2,
-    "MCQ-REG-00908.mcq-concept": 2,
+    "MCQ-REG-00908.mcq-explain-choices": 3,
+    "MCQ-REG-00908.mcq-concept": 3,
     "MCQ-REG-00908.mcq-steps": 2
   }
 }

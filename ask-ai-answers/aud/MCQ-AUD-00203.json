@@ -3,33 +3,33 @@
   "hash": "34eb90a42a4f",
   "answers": [
     {
-      "id": "MCQ-AUD-00203.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00203.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an allowance for credit losses that is too low. Offering 120-day payment terms to new customers with limited credit histories raises the chance that some receivables will not be collected, so the allowance may be understated and receivables overstated.\n\n**Accounts payable overstated for new suppliers.** Grizzly's suppliers have not changed. The strategy concerns customers and the payment terms Grizzly offers them, not what Grizzly owes.\n\n**Obsolete inventory carried above its realizable value.** Inventory that turns over every 30 days is moving quickly and is unlikely to be obsolete. And the strategy concerns sales terms, not inventory.\n\n**An allowance for credit losses that is too low.** This is the answer. The strategy combines two collection risks: longer terms, which leave more time for a customer's finances to deteriorate before it pays, and customers with little credit history, whose ability to pay is hard to judge. An allowance built on Grizzly's past loss experience may not capture that higher risk, so it may be too low for the new receivables. The risk sits in the valuation of receivables.\n\n**Receivables due in 120 days classified as noncurrent.** Receivables due in 120 days are due within a year, so they are current assets, and nothing in the strategy points to misclassifying them. The risk lies in whether they will be collected, not where they appear.\n\nThe facts about unchanged suppliers and 30-day inventory turnover are there to rule out the payables and inventory choices. They point the question back to the strategy's real effect: receivables.",
+      "text": "The answer is an allowance for credit losses that is too low. Longer terms for customers with little credit history raise the chance of nonpayment.\n\n**Accounts payable overstated for new suppliers.** Grizzly's suppliers have not changed. The new terms concern what customers owe Grizzly, not what Grizzly owes.\n\n**Obsolete inventory carried above its realizable value.** Inventory turns every 30 days, so obsolescence is unlikely.\n\n**An allowance for credit losses that is too low.** This is the answer. Customers have more time to get into trouble, and their ability to pay is hard to judge. An allowance based on past experience may miss this.\n\n**Receivables due in 120 days classified as noncurrent.** Amounts due in 120 days are current. The issue is whether they will be collected.",
       "followups": [
         "Why does rapid sales growth itself raise audit risk?",
         "Which assertion does the allowance for credit losses relate to?",
         "How would the auditor test the allowance's adequacy?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00203.mcq-concept.v1",
+      "id": "MCQ-AUD-00203.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an entity's objectives and strategies lead to risks of material misstatement. Among the internal factors the auditor considers are the entity's objectives and strategies, and the business risks that come with them, such as rapid expansion or a new product line.\n\nBusiness risks are conditions, events, or actions that could keep the entity from achieving its objectives or carrying out its strategies. The auditor is not responsible for every business risk, only for the ones that could lead to a material misstatement. So the auditor follows each strategy to the accounts it touches and asks what could go wrong there.\n\nGrizzly's strategy is to grow sales by 40% by offering 120-day payment terms to new customers with limited credit histories. Following it through:\n\n- **What it changes:** more sales on credit, longer collection periods, and customers whose ability to pay is less known.\n- **Account it touches:** accounts receivable.\n- **What could go wrong:** customers may not pay, and an allowance based on past experience may not capture the higher risk.\n- **Risk of material misstatement:** the allowance for credit losses is too low, overstating receivables.\n\nThe other choices point to accounts the strategy does not touch. Grizzly's suppliers have not changed, its inventory turns every 30 days, and receivables due in 120 days are current. So the strategy most directly raises the risk that the allowance for credit losses is too low. See [Internal Factors](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-factors).",
+      "text": "Objectives and strategies, such as rapid expansion, carry business risks: things that could keep the entity from achieving its goals. The auditor cares only about those that could cause a material misstatement, so follows each strategy to the accounts it touches.\n\nGrizzly's plan means more credit sales, longer collection periods, and less-known customers. It touches accounts receivable. Customers may not pay, and the allowance may be too low. See [Internal Factors](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-factors).",
       "followups": [
         "Do all business risks become risks of material misstatement?",
         "How do performance measures add pressure to a growth strategy?",
         "What other internal factors does the auditor consider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00203.mcq-explain-choices": 1,
-    "MCQ-AUD-00203.mcq-concept": 1,
+    "MCQ-AUD-00203.mcq-explain-choices": 2,
+    "MCQ-AUD-00203.mcq-concept": 2,
     "MCQ-AUD-00203.mcq-remember": 1
   }
 }

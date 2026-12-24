@@ -3,33 +3,33 @@
   "hash": "f526721503cf",
   "answers": [
     {
-      "id": "MCQ-AUD-00377.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00377.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"No; possibly.\" Under AICPA standards, a walkthrough of a manual control cannot by itself show operating effectiveness. Under PCAOB standards, a walkthrough might be enough for a lower-risk control, depending on the procedures performed and their results.\n\n**No; no.** The first half is right, but the second is too strict. AS 2201 allows that a walkthrough might provide sufficient evidence of operating effectiveness for a lower-risk control, and the review of vendor statement reconciliations is described as one.\n\n**No; possibly.** This is the answer. Under AU-C 315, design and implementation procedures can double as a test of operating effectiveness only for an automated control, when they meet the requirements of a test of controls and general IT controls provide for its consistent operation. The supervisor's review is manual, so the exception does not apply, and seeing one month's review says nothing about the other eleven. Under the PCAOB's standards, the control's lower risk opens the door, but only \"possibly,\" because the answer depends on the procedures performed and their results.\n\n**Yes; no.** This reverses the two frameworks. AICPA standards allow the walkthrough to serve as the test only for automated controls, while the PCAOB allows a walkthrough to be enough for some lower-risk controls.\n\n**Yes; possibly.** The second half is right, but the first is not. Under AICPA standards, seeing a manual control performed once says nothing about the other months. The auditor would test a sample of months.",
+      "text": "The answer is No; possibly. Under AICPA standards, a walkthrough cannot alone show that a manual control operated effectively. Under PCAOB standards, it might for a lower-risk control.\n\n**No; no.** The first half is right. The second is too strict, since AS 2201 allows that a walkthrough might suffice for a lower-risk control.\n\n**No; possibly.** This is the answer. The AICPA exception covers only automated controls. The PCAOB result depends on the procedures performed and their results.\n\n**Yes; no.** This reverses the two. Seeing one month's manual review says nothing about the other eleven under AICPA standards.\n\n**Yes; possibly.** The second half is right, but a manual control does not qualify under AICPA standards.",
       "followups": [
         "How would the auditor test this review under AICPA standards?",
         "Why does an automated control get different treatment?",
         "What can a walkthrough show about a manual control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00377.mcq-concept.v1",
+      "id": "MCQ-AUD-00377.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between design and implementation and operating effectiveness, and how the AICPA and the PCAOB draw it.\n\nA walkthrough can confirm the auditor's understanding, show what could go wrong, and support conclusions that controls are designed effectively and implemented. It cannot, on its own, show that a control operated effectively throughout the period: seeing a manual review done once says nothing about the months the auditor did not see. The two sets of standards make different exceptions:\n\n| Point | AICPA (AU-C 315) | PCAOB (AS 2110, AS 2201) |\n|---|---|---|\n| Walkthrough as evidence of operating effectiveness | Only for an automated control, if the procedures meet the requirements of a test of controls and general IT controls provide for its consistent operation | Might be enough for a lower-risk control, depending on the procedures performed and their results |\n\nNow apply each to the review of vendor statement reconciliations, a manual, lower-risk control observed once:\n\n- **AICPA:** the exception is for automated controls only. A manual control does not qualify, so the answer is no. The auditor would test a sample of months.\n- **PCAOB:** the exception turns on risk, and this control is lower-risk. The walkthrough might be enough, depending on what was done and found, so the answer is possibly.\n\nThat gives \"No; possibly.\" See [What a Walkthrough Can and Cannot Show](/aud/internal-control/business-processes-and-walkthroughs#what-a-walkthrough-can-and-cannot-show).",
+      "text": "A walkthrough can support conclusions about design and implementation. It does not, by itself, usually show that a control operated all period, since one observed review says nothing about the other months. The exceptions differ:\n\n- **AICPA (AU-C 315):** only for an automated control, if the procedures meet the requirements of a test of controls and general IT controls keep it operating consistently.\n- **PCAOB (AS 2201):** might be enough for a lower-risk control, depending on the procedures and results.\n\nThe reconciliation review is manual and lower-risk, so the answers are no and possibly. See [What a Walkthrough Can and Cannot Show](/aud/internal-control/business-processes-and-walkthroughs#what-a-walkthrough-can-and-cannot-show).",
       "followups": [
         "Are walkthroughs required in an integrated audit?",
         "What makes general IT controls necessary for the AICPA exception?",
         "Which controls does AS 2201 have the auditor evaluate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00377.mcq-explain-choices": 1,
-    "MCQ-AUD-00377.mcq-concept": 1,
+    "MCQ-AUD-00377.mcq-explain-choices": 2,
+    "MCQ-AUD-00377.mcq-concept": 2,
     "MCQ-AUD-00377.mcq-remember": 1
   }
 }

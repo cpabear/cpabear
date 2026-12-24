@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00003.mcq-concept.v1",
+      "id": "MCQ-BAR-00003.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines the chapter's two basic methods. Horizontal analysis tracks one item across periods; vertical analysis expresses each item within one period as a percentage of a base.\n\nOn the income statement, the base for vertical analysis is net revenue, so every line becomes a percentage of that year's revenue. That makes margins comparable across years and across companies of different sizes. The rule: Common-size % = Line item ÷ Base amount × 100, with the base taken from the same period.\n\nThe question gives growth rates, which are horizontal facts, and asks for a margin, which is vertical. So the work goes in that order:\n\n| Item | Year 1 | Growth | Year 2 | % of Year 2 revenue |\n|---|---:|---:|---:|---:|\n| Net revenue | $800,000 | 25% | $1,000,000 | 100.0% |\n| Cost of goods sold | 480,000 | 20% | 576,000 | 57.6% |\n| Gross profit | $320,000 | | $424,000 | 42.4% |\n\nThe gross margin is 42.4%, the answer, up from 40.0% in Year 1. It rose because revenue grew faster than cost of goods sold, but the size of the rise cannot be read from the growth rates; it comes only from the amounts. Operating expenses are below gross profit, so their growth does not touch this figure.",
+      "text": "The question mixes two methods. Horizontal analysis follows one item across years, which gives the growth rates. Vertical analysis states each item as a percentage of a base within one year, which gives the margin.\n\n**Common-size % = Line item ÷ Base amount × 100**\n\nOn the income statement, the base is net revenue for the same year. So turn the growth rates into Year 2 dollar amounts first, then compute the margin. Operating expenses come after gross profit, so their 10% growth does not affect the gross margin.",
       "followups": [
         "How do common-size statements help compare two companies?",
         "What does it mean when COGS grows faster than revenue?",
         "What was the growth rate of gross profit itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00003.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00003.mcq-explain-choices": 1,
-    "MCQ-BAR-00003.mcq-concept": 1,
+    "MCQ-BAR-00003.mcq-concept": 2,
     "MCQ-BAR-00003.mcq-steps": 1
   }
 }

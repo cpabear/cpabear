@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00034",
+  "hash": "9b70cd9b77bd",
+  "answers": [
+    {
+      "id": "TBS-TCP-00034.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Education benefits are tested student by student, and only expenses not already covered by tax-free help count.\n\n- **American opportunity tax credit.** For a student at least half-time in the first four years of college, for at most four tax years. Up to $2,500, 40% refundable.\n- **Lifetime learning credit.** 20% of up to $10,000 of expenses per return, with no limit on years.\n- **Student loan interest.** Up to $2,500, including interest on a parent's loan for a dependent.\n- **Phase-outs.** Each benefit shrinks as modified AGI rises through its range.\n\nFor the Okafors, each family member needs a separate test. See [Coordinating 529 Plans with Education Credits](/tcp/personal-financial-planning/#coordinating-529-plans-with-education-credits).",
+      "followups": [
+        "Can one student's expenses support both credits?",
+        "Which expenses count only for the American opportunity credit?",
+        "Can prepaying next term's tuition raise this year's credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00034.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Ada (B2).** The Client Information Sheet shows a full-time sophomore with one earlier claim, so take the American opportunity credit.\n2. **Kwame (B3).** The credit was claimed for 2022 through 2025, which uses all four years. That leaves the lifetime learning credit.\n3. **Ngozi (B4).** Education Costs for 2026 shows Ridgeline paid all $2,400 tax-free, so neither credit applies.\n4. **Loan interest (second table, B2).** Modified AGI before this deduction is the two wages, $96,000 + $74,500 = $170,500. That is below $175,000, so deduct the $2,500 maximum.\n5. **Ada's expenses (B3).** Add $9,400 tuition and $800 books, then subtract the $3,000 scholarship: $7,200. Room and board never counts.\n6. **Ada's credit (B4).** The full credit is $2,500. Modified AGI is now $170,500 - $2,500 = $168,000. That is 40% through the $20,000 range in Amounts for 2026, so the credit is $2,500 × 60% = $1,500.\n7. **Refundable part (B5).** The refundable share is 40% of the credit allowed after the phase-out: 40% × $1,500 = $600.\n8. **Lifetime learning credit (B6).** Only Kwame's $7,500 of expenses counts. Take 20%, then keep the 60% left after the phase-out: 20% × $7,500 × 60% = $900.\n9. **Prepayment (B7).** The Loan Statement and Tuition Bill shows a term starting January 2027. Paying its bill in 2026 raises expenses to $11,300, capped at $10,000. The credit becomes 20% × $10,000 × 60% = $1,200, an increase of $300.",
+      "followups": [
+        "Why is modified AGI lower for the credits than interest?",
+        "Why does the cap limit the benefit of prepaying?",
+        "Why can't Kwame use the American opportunity credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00034.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Client Information Sheet.** Use each person's year in school, enrollment, and earlier claims to pick a credit. The two wages give modified AGI.\n\n**Education Costs for 2026.** It gives each student's expenses. Decide which items count, and weigh who paid and any tax-free help, which matters for Ada and Ngozi.\n\n**Loan Statement and Tuition Bill.** Check who borrowed and for whom, and the interest received. The spring 2027 bill's dates and amount are for the last row of the second table.\n\n**Amounts for 2026.** Take the interest limit and both phase-out ranges from here. Each benefit has its own range, so match the range to the benefit you are figuring.",
+      "followups": [
+        "Which education expenses qualify for each credit?",
+        "How does a phase-out reduce a credit?",
+        "Can parents deduct interest on a loan for a child?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00034.tbs-concept": 1,
+    "TBS-TCP-00034.tbs-steps": 1,
+    "TBS-TCP-00034.tbs-exhibits": 1
+  }
+}

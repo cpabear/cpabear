@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.pps-sampling-unit.card-matters.v1",
+          "id": "aud-sampling-for-substantive-tests.pps-sampling-unit.card-matters.v2",
           "preset": "card-matters",
-          "text": "If someone has overstated receivables by a material amount, the extra dollars have to sit somewhere, and PPS looks where the dollars are. An inflated balance even raises its own odds: puff up a $5,000 account to $50,000, and it becomes ten times as likely to be picked.\n\nA sample of customers chosen with equal chances might spend most of its effort on tiny accounts that could never matter. The other side of the design is a blind spot. A balance recorded too low has too few tickets, so an auditor who worries about missing amounts, and still uses PPS, will probably overlook what a lender most needs to know.",
+          "text": "Overstatements live in recorded dollars, and PPS looks there: a $5,000 account inflated to $50,000 is ten times as likely to be picked. But understated balances have fewer dollars to select, so PPS is weak at finding missing amounts. An auditor worried about those needs other tests.",
           "followups": [
             "Why is PPS weak at finding understatements?",
             "How are credit balances handled?",
@@ -186,7 +186,7 @@
       "versions": {
         "aud-sampling-for-substantive-tests.pps-sampling-unit.card-plain": 1,
         "aud-sampling-for-substantive-tests.pps-sampling-unit.card-steps": 1,
-        "aud-sampling-for-substantive-tests.pps-sampling-unit.card-matters": 1
+        "aud-sampling-for-substantive-tests.pps-sampling-unit.card-matters": 2
       }
     },
     {
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.certain-selection.card-matters.v1",
+          "id": "aud-sampling-for-substantive-tests.certain-selection.card-matters.v2",
           "preset": "card-matters",
-          "text": "The largest balances are where a single error could be material by itself. A plain random sample of customers could skip a $180,000 account and spend its time on fifty accounts of $300, and the auditor would only find out by looking at who was left out.\n\nPPS closes that gap by its design. It also explains a rule that comes later: since every dollar of these large items was effectively tested, an error in one is counted at face value. An auditor who misses that connection may multiply a percentage by the interval and turn a $9,000 error in the $180,000 account into 5% × $50,000 = $2,500, losing most of an error that was in plain sight.",
+          "text": "The largest balances could each hold a material error. A simple random sample might skip a $180,000 account and test many tiny ones. PPS always picks items at or above the interval. That is also why errors in them count at face value instead of being projected.",
           "followups": [
             "Why isn't a large item's misstatement projected?",
             "How do classical methods make sure large items are tested?",
@@ -280,7 +280,7 @@
       "versions": {
         "aud-sampling-for-substantive-tests.certain-selection.card-plain": 1,
         "aud-sampling-for-substantive-tests.certain-selection.card-example": 1,
-        "aud-sampling-for-substantive-tests.certain-selection.card-matters": 1
+        "aud-sampling-for-substantive-tests.certain-selection.card-matters": 2
       }
     },
     {
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.pps-selection.card-steps.v1",
+          "id": "aud-sampling-for-substantive-tests.pps-selection.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Build a running total.** A: $2,500. B: $2,500 + $6,000 = $8,500. C: $8,500 + $4,000 = $12,500. D: $12,500 + $5,000 = $17,500.\n2. **List the selected dollars.** The start is $3,000. Add the interval: $3,000 + $10,000 = $13,000. The next, $23,000, is past the end of the list.\n3. **Match each to a range.** $3,000 lies between $2,501 and $8,500, so it falls in **B**. $13,000 lies between $12,501 and $17,500, so it falls in **D**.\n4. **Test the whole balance** of each: $6,000 for B and $5,000 for D.\n\nThe slip is to compare the interval with single balances. No balance here reaches $10,000, yet two are selected, because the running total is what counts.",
+          "text": "1. **Running totals:** A $2,500; B $8,500; C $12,500; D $17,500.\n2. **Selected dollars:** start at $3,000, then add the interval: $13,000. The next, $23,000, is past the end.\n3. **Locate them:** $3,000 falls in **B**, and $13,000 falls in **D**.\n\nCompare the hits with running totals, not single balances. No balance reaches $10,000, yet two are selected.",
           "followups": [
             "What would a balance of $12,000 have done?",
             "How is the random start chosen?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.pps-selection.card-plain": 1,
-        "aud-sampling-for-substantive-tests.pps-selection.card-steps": 1,
+        "aud-sampling-for-substantive-tests.pps-selection.card-steps": 2,
         "aud-sampling-for-substantive-tests.pps-selection.card-matters": 1
       }
     },
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.projection-rule.card-matters.v1",
+          "id": "aud-sampling-for-substantive-tests.projection-rule.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two mistakes are possible, and both make the account look better than it is. An auditor who counts a $600 error in a $6,000 balance at face value tells the client that the problem is trivial, when the best estimate may be several times that, and overstated receivables stay on a balance sheet that a bank is lending against.\n\nUsing the tainting method on a large item makes a known error shrink. Take a $500,000 balance overstated by $20,000, or 4%. With a $30,000 interval, 4% × $30,000 = $1,200, so $18,800 of error that the auditor has seen with its own eyes drops out of the estimate. Taking large items as found keeps every known dollar in the total.",
+          "text": "Using the wrong method hides error. Counting a small item's $600 error at face value ignores untested dollars, so the estimate is too low. Tainting a large item shrinks an error already found: a $500,000 balance overstated by $20,000 would project to just $1,200 with a $30,000 interval.",
           "followups": [
             "Must the client correct projected amounts?",
             "Where does the projected misstatement get recorded?",
@@ -421,7 +421,7 @@
       "versions": {
         "aud-sampling-for-substantive-tests.projection-rule.card-plain": 1,
         "aud-sampling-for-substantive-tests.projection-rule.card-example": 1,
-        "aud-sampling-for-substantive-tests.projection-rule.card-matters": 1
+        "aud-sampling-for-substantive-tests.projection-rule.card-matters": 2
       }
     },
     {
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.choosing-variables-method.card-example.v1",
+          "id": "aud-sampling-for-substantive-tests.choosing-variables-method.card-example.v2",
           "preset": "card-example",
-          "text": "An audit firm has four clients to plan for:\n\n- **Polar Inc.** applied an old exchange rate, so every foreign invoice is about 4% too high. Errors grow with the invoice: **ratio estimation**.\n- **Cub Co.** left a $15 handling credit off most invoices, large and small: **difference estimation**.\n- **Panda Industries** lost its perpetual records in a flood. It can count its items but has no reliable amounts for them: **mean-per-unit**.\n- **Koala Co.** has had clean receivables for years, and the worry is overstatement: **PPS**.\n\nIf Koala's auditor used ratio estimation and found no errors, the ratio would be 1.00, and the method would say very little about what might be hidden.",
+          "text": "Polar Inc.'s errors grow with invoice size, so use **ratio estimation**. Cub Co. omitted a similar $15 credit on most invoices, so use **difference estimation**.\n\nPanda Industries lost its detailed records but can count items, so use **mean-per-unit**. Koala Co. rarely has errors and worries about overstatement, so use **PPS**.",
           "followups": [
             "Could Panda's auditor use PPS instead?",
             "What if Koala's sample turned up many errors?",
@@ -890,7 +890,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.choosing-variables-method.card-plain": 1,
-        "aud-sampling-for-substantive-tests.choosing-variables-method.card-example": 1,
+        "aud-sampling-for-substantive-tests.choosing-variables-method.card-example": 2,
         "aud-sampling-for-substantive-tests.choosing-variables-method.card-matters": 1
       }
     },
@@ -1064,9 +1064,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.projected-vs-tolerable.card-matters.v1",
+          "id": "aud-sampling-for-substantive-tests.projected-vs-tolerable.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Under the limit\" is a comfortable phrase, and near a deadline everyone would like it to be enough. But with an estimate of $74,000 against $80,000, the chance that the true error is over the limit may be close to a coin toss.\n\nAn auditor who signs on that basis is letting readers take a gamble that they do not know about. If receivables are later written down, the lender whose loan depended on them asks what the auditor knew, and the file shows a projection within $6,000 of the line and no follow-up. A few more days of testing would have replaced the guess with an answer.",
+          "text": "A projection just under the limit leaves a real chance that the true error is over it. A projection of $74,000 against $80,000 tolerable is one example. Signing anyway gambles with users' money, and a later write-down raises questions about why the auditor did no follow-up.",
           "followups": [
             "Why can't a nonstatistical sample measure sampling risk?",
             "Which sampling risk is the danger here?",
@@ -1079,7 +1079,7 @@
       "versions": {
         "aud-sampling-for-substantive-tests.projected-vs-tolerable.card-plain": 1,
         "aud-sampling-for-substantive-tests.projected-vs-tolerable.card-example": 1,
-        "aud-sampling-for-substantive-tests.projected-vs-tolerable.card-matters": 1
+        "aud-sampling-for-substantive-tests.projected-vs-tolerable.card-matters": 2
       }
     },
     {

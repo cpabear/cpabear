@@ -3,16 +3,16 @@
   "hash": "65aa9ace9098",
   "answers": [
     {
-      "id": "MCQ-FAR-01378.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01378.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $50,000; $6,000. A special event payment is part exchange and part contribution: the fair value of the benefit is exchange revenue, and the rest is a contribution. The cost of the benefit is a cost of direct benefits to donors, while the cost of promoting the event is fundraising.\n\n**$30,000; $6,000.** This reports the exchange part, 200 × $150 = $30,000, as the contribution. That amount is special event revenue: what the players bought. The contribution is what they paid above it.\n\n**$50,000; $6,000.** This is the answer. Each player paid $400 for benefits worth $150, so $250 is a contribution: 200 × $250 = $50,000. Only the $6,000 of flyers and mailings promoting the tournament is fundraising expense.\n\n**$50,000; $28,000.** The contribution is right, but this adds the $22,000 cost of the golf and lunch (200 × $110) to fundraising. That cost buys what the donors received, so it is reported as costs of direct benefits to donors, not as a cost of raising contributions.\n\n**$58,000; $6,000.** This subtracts Grizzly's $110 cost instead of the $150 fair value: 200 × ($400 - $110) = $58,000. The split depends on the value of what the donor receives, not on what it cost Grizzly.\n\n| Amount | Reported as |\n|---|---|\n| $30,000 (200 × $150) | Special event revenue |\n| $50,000 (200 × $250) | Contribution revenue |\n| $22,000 (200 × $110) | Costs of direct benefits to donors |\n| $6,000 | Fundraising expense |",
+      "text": "The answer is $50,000; $6,000. Payment above the benefit's fair value is a contribution. Promotion costs are fundraising.\n\n**$30,000; $6,000.** This reports the exchange part, 200 × $150 = $30,000, as the contribution. That is special event revenue.\n\n**$50,000; $6,000.** This is the answer. 200 × ($400 - $150) = $50,000, and the flyers and mailings are $6,000.\n\n**$50,000; $28,000.** This adds the $22,000 cost of golf and lunch to fundraising. It is a cost of direct benefits to donors.\n\n**$58,000; $6,000.** This uses Grizzly's cost: 200 × ($400 - $110) = $58,000. Use fair value.",
       "followups": [
         "What journal entry records one player's $400?",
         "Are gala invitations fundraising or direct benefit costs?",
         "Is the $22,000 netted against special event revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01378.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01378.mcq-explain-choices": 1,
+    "MCQ-FAR-01378.mcq-explain-choices": 2,
     "MCQ-FAR-01378.mcq-concept": 1,
     "MCQ-FAR-01378.mcq-steps": 1
   }

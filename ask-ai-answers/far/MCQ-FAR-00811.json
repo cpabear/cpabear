@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00811.mcq-concept.v1",
+      "id": "MCQ-FAR-00811.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests one of the timing rules where tax law departs from GAAP: rent received in advance.\n\nUnder GAAP, rent is revenue as it is earned, over the period it covers. Cash received ahead of time is unearned rent, a liability. Tax law taxes advance rent when it is received, whatever accounting method the taxpayer uses and whatever period the rent covers. Income tax basis statements follow the return, so they report the whole receipt as revenue in the year collected, with no liability.\n\nFor Panda's $60,000 received October 1, Year 2:\n\n| | GAAP | Income tax basis |\n|---|---:|---:|\n| Year 2 rent revenue | $15,000 (3 months) | $60,000 |\n| Year 3 rent revenue | $45,000 (9 months) | $0 |\n| Unearned rent at December 31, Year 2 | $45,000 | None |\n\nThe Year 2 adjustment is the $45,000 GAAP defers: $300,000 + $45,000 = $345,000. The municipal bond interest stays in, because income tax basis statements report every transaction, including revenue that is never taxed.\n\nThe difference reverses in Year 3, when GAAP reports $45,000 of rent that the income tax basis has already reported. The companion rule for lawsuit losses runs the other way: the income tax basis reports the loss later than GAAP. See [Advance Rent and Lawsuit Losses](/far/specialized-reporting/modified-cash-basis#advance-rent-and-lawsuit-losses).",
+      "text": "GAAP records rent as it is earned. Rent received early is a liability, called unearned rent.\n\nTax law taxes advance rent when received, whatever the accounting method or the period covered. Income tax basis statements follow the return, so they report the whole receipt as revenue that year, with no liability.\n\nSo Panda reports all $60,000 in Year 2 and none in Year 3. Tax-exempt municipal interest stays in, because these statements report every transaction. See [Advance Rent and Lawsuit Losses](/far/specialized-reporting/modified-cash-basis#advance-rent-and-lawsuit-losses).",
       "followups": [
         "How are lawsuit losses treated on the income tax basis?",
         "Does this difference create deferred taxes on this basis?",
         "What if the tenant had paid in January, Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00811.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00811.mcq-explain-choices": 1,
-    "MCQ-FAR-00811.mcq-concept": 1,
+    "MCQ-FAR-00811.mcq-concept": 2,
     "MCQ-FAR-00811.mcq-steps": 1
   }
 }

@@ -220,7 +220,7 @@ export const simulations: TbsQuestion[] = [
               "We must withdraw from representing either of them, because a conflict of interest between two clients can never be cured by their consent.",
             ],
             "We may represent both if we reasonably believe we can represent each competently and diligently, no law prohibits it, and each gives informed consent, confirmed in writing within 30 days.",
-            "Under §10.29, a practitioner may represent clients with a conflict of interest if the practitioner reasonably believes it can represent each competently and diligently, the representation is not prohibited by law, and each affected client waives the conflict by informed consent, confirmed in writing within a reasonable time and no later than 30 days after the consent. Oral consent noted in the file is not enough, and OPR plays no part in approving it.",
+            "Under §10.29, each affected client must waive the conflict of interest by informed consent, confirmed in writing. The confirmation must come within a reasonable time, and no later than 30 days after the consent. The practitioner must also reasonably believe it can represent each client competently and diligently, and the law must not prohibit the representation. Oral consent noted in the file is not enough.",
           ),
           " ",
           segment(
@@ -415,7 +415,7 @@ export const simulations: TbsQuestion[] = [
           cell("Failure-to-pay penalty"),
           num(
             1260,
-            "The failure-to-pay penalty is 0.5% a month, or part of a month, on the $36,000 unpaid, for all 7 months until he paid with the return: 0.5% × 7 × $36,000 = $1,260. It is figured on the unpaid tax, not the $54,000 shown. With the failure-to-file penalty, the total is $9,360: a combined 5% a month for the first 5 months, then 0.5%.",
+            "The failure-to-pay penalty is 0.5% a month, or part of a month, on the $36,000 unpaid. It runs for all 7 months until he paid with the return: 0.5% × 7 × $36,000 = $1,260. It is figured on the unpaid tax, not the $54,000 shown.",
           ),
         ],
       ]),

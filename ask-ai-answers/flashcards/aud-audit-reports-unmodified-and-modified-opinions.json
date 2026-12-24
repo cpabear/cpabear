@@ -488,9 +488,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example.v2",
           "preset": "card-example",
-          "text": "The first draft for Polar Inc., a public company, says: \"Critical audit matter: warranty liability. This is a complex estimate. See Note 7.\"\n\nIt identifies the matter and refers to the note. It hardly says why, and it says nothing about how. The revision adds:\n\n- **Why:** a new product has only eight months of claims, so management's estimate of future repairs rests on little history and called for especially subjective judgment.\n- **How:** the auditor tested the claims data, compared the product with similar older ones, and made its own estimate of a reasonable range.\n\nNow an investor can see that the uncertainty is about one new product, not all of Polar's warranties.",
+          "text": "Polar Inc.'s first draft says only that warranty liability is a complex estimate, see Note 7. It barely says why and never how. The revision adds:\n\n- **Why:** a new product has only eight months of claims, so the estimate is especially subjective.\n- **How:** the auditor tested claims data, compared older products, and built its own range.",
           "followups": [
             "Why was the short draft not good enough?",
             "Would \"complex estimate\" count as a principal consideration?",
@@ -514,7 +514,7 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example": 1,
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-matters": 1
       }
     },
@@ -582,9 +582,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is public, and its auditor had planned to report goodwill as a critical audit matter.\n\n**Case 1.** Polar refuses to record a material lease liability, and the opinion is qualified. The report explains the lease as the basis for the qualified opinion and still describes goodwill as a CAM.\n\n**Case 2.** Polar also leaves out a major subsidiary and overstates revenue across the company, and the opinion is adverse. The CAM requirements no longer apply, and goodwill is not discussed.\n\nIf Polar were private and had engaged its auditor to report key audit matters, both cases would come out the same way, unless a law required the matters to be reported.",
+          "text": "Polar Inc., a public company, has goodwill planned as a CAM.\n\n- A missing lease liability leads to a **qualified** opinion. The report explains it and still includes the goodwill CAM.\n- Pervasive errors lead to an **adverse** opinion. CAM requirements no longer apply.\n\nA private company with KAMs would follow the same pattern, unless law required them.",
           "followups": [
             "Could the lease itself be described as a CAM?",
             "What does the KAM section say about a qualification?",
@@ -608,7 +608,7 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example": 1,
+        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-matters": 1
       }
     },
@@ -723,9 +723,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-example.v2",
           "preset": "card-example",
-          "text": "Three more private companies, three answers:\n\n- **Grizzly Inc.** will not record a $400,000 warranty liability. It is wrong, but confined to the liability and its expense: **qualified**.\n- **Panda Industries** has a small branch abroad, 8% of its assets, whose records could not be reached. The auditor does not know whether they are wrong, and the gap is contained: **qualified**.\n- **Cub Co.** carries its buildings, inventory, and equipment at the owner's guess of their selling prices and records sales when customers ask for a quote. The auditor knows that nearly everything is misstated: **adverse**.\n\nLack of evidence could never have led to the answer for Cub. An adverse opinion needs known misstatements.",
+          "text": "Three private companies:\n\n- **Grizzly Inc.** omits a $400,000 warranty liability, an error confined to the liability and its expense: **qualified**.\n- **Panda Industries** has a branch with 8% of its assets whose records cannot be reached, a contained gap: **qualified**.\n- **Cub Co.** carries most assets at the owner's guess and records sales when customers only ask for a quote: **adverse**, since it is known to be misstated.",
           "followups": [
             "What if Panda's branch held 80% of its assets?",
             "Would Grizzly's opinion change if it recorded the liability?",
@@ -749,7 +749,7 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-example": 1,
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-matters": 1
       }
     },
@@ -817,9 +817,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. is private. Its CEO tells the auditor not to send a confirmation to one customer that owes $800,000, because \"we're in delicate talks with them.\"\n\n1. The auditor explains why the request matters and asks the CEO to reconsider. The answer is no.\n2. It tells the board.\n3. It looks at other evidence: the signed delivery papers, the customer's purchase order, and a bank statement showing that the customer paid the full $800,000 in January.\n\nThe payment and the documents are strong evidence that the receivable was real, so the auditor has what it needs, and the opinion need not be modified for this. The auditor still wonders why the CEO objected.",
+          "text": "Bear Co.'s CEO bars a confirmation to a customer owing $800,000. The auditor asks again, is refused, and tells the board.\n\nThen it finds signed delivery papers, the purchase order, and a bank statement showing full payment in January. That is enough evidence, so the opinion is not modified, though the auditor still wonders why the CEO objected.",
           "followups": [
             "What if the customer had not paid in January?",
             "What if management barred all confirmations?",
@@ -843,7 +843,7 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-example": 1,
+        "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.management-imposed-limitation.card-matters": 1
       }
     },
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-example.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-example.v2",
           "preset": "card-example",
-          "text": "Suppose that three different things had happened in the audit of Koala Co., a private company.\n\n- It will not write down $300,000 of spoiled goods: \"In our opinion, **except for** the effects of the matter described in the Basis for Qualified Opinion section, the financial statements **present fairly**...\"\n- It leaves its two biggest subsidiaries out of its consolidated statements: \"...the financial statements **do not present fairly**...\"\n- It loses most of its records: \"We were engaged to audit... we **do not express an opinion**...\"\n\nA draft that says \"the statements are fair, but readers should note the spoiled goods\" would be sent back. It sounds like a clean opinion with a comment attached.",
+          "text": "Private Koala Co.:\n\n- Will not write down $300,000 of spoiled goods: \"**except for**\" the matter, they **present fairly**.\n- Omits its two biggest subsidiaries: they **do not present fairly**.\n- Loses most records: \"we **do not express an opinion**.\"\n\n\"Fair, but note the spoiled goods\" would not do, since it sounds like a clean opinion.",
           "followups": [
             "What would the basis section say about the spoiled goods?",
             "How do a public company's reports word these?",
@@ -890,7 +890,7 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-example": 1,
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-matters": 1
       }
     },
@@ -911,9 +911,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-steps.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the expense that is missing.** Writing inventory down by $200,000 charges that amount to cost of sales, so cost of sales would increase by **$200,000**, and income before tax would fall by the same amount.\n2. **Find the tax saved.** Lower income before tax means less tax expense: $200,000 × 25% = **$50,000**.\n3. **Find what is left.** Net income would decrease by $200,000 - $50,000 = **$150,000**. Net income flows into retained earnings, so equity would decrease by $150,000 too.\n\nThe usual slip is to stop at step 1 and say that net income is overstated by $200,000. Only inventory is overstated by the full amount. Income and equity are overstated by $150,000, and the $50,000 of tax is the difference.",
+          "text": "1. **Missing expense:** cost of sales rises by **$200,000**.\n2. **Tax effect:** $200,000 × 25% = **$50,000** less tax expense.\n3. **Net effect:** $200,000 - $50,000 = **$150,000** less net income, and equity too.\n\nDo not say net income is overstated by $200,000. Only inventory is.",
           "followups": [
             "What would the answer be with a 30% tax rate?",
             "Which journal entry would correct the statements?",
@@ -937,7 +937,7 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-steps": 1,
+        "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-steps": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.quantifying-write-down.card-matters": 1
       }
     },

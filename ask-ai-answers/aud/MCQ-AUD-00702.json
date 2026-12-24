@@ -3,33 +3,33 @@
   "hash": "f97cb169fd23",
   "answers": [
     {
-      "id": "MCQ-AUD-00702.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00702.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to perform added procedures, such as observing a count at the warehouse. The confirmation came from a custodian controlled by Panda's CEO, and the goods are 35% of total assets, so the reply alone is not enough.\n\n**Accept the confirmation as sufficient evidence.** Confirmation is strongest when the custodian is independent and reputable. This custodian is controlled by Panda's own CEO, so its reply is not independent of the entity, and the goods are too large a share of total assets to rest on that one reply.\n\n**Perform added procedures, such as observing a count at the warehouse.** This is the answer. When the custodian is related to the entity, or the inventory is a large part of total assets, the auditor goes beyond the confirmation, and here both conditions hold. Attending a count at the warehouse gives the auditor direct evidence of the goods' existence and condition; examining evidence of the goods' later sale is another option.\n\n**Obtain a written representation from the CEO.** The CEO controls the custodian, so a representation from the CEO is no more independent than the confirmation. Written representations support other evidence but never replace procedures the auditor can perform.\n\n**Modify the opinion because a related party holds the inventory.** A related custodian is not a scope limitation. Nothing prevents the auditor from performing more procedures, so the relationship calls for more evidence, not a modified opinion. A modification would come up only if the auditor could not obtain sufficient appropriate evidence.",
+      "text": "The answer is to perform added procedures, such as observing a count. The warehouse is controlled by Panda's CEO, and the goods are 35% of total assets.\n\n**Accept the confirmation as sufficient evidence.** A custodian controlled by Panda's CEO is not independent.\n\n**Perform added procedures, such as observing a count at the warehouse.** This is the answer. A related custodian or a large share of assets calls for more than confirmation. Examining later sales is another option.\n\n**Obtain a written representation from the CEO.** The CEO controls the custodian, so this is no more independent.\n\n**Modify the opinion because a related party holds the inventory.** Nothing stops further procedures, so this is not a scope limitation.",
       "followups": [
         "What if the warehouse were independent and reputable?",
         "What if the warehouse refused to let the auditor in?",
         "How would later sales of the goods show they existed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00702.mcq-concept.v1",
+      "id": "MCQ-AUD-00702.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor gets evidence about inventory that someone else holds. When inventory held by a third party is material, the auditor obtains evidence about its existence and condition by one or both of these:\n\n- **Requesting confirmation** from the custodian of the quantities and condition of the goods held for the entity.\n- **Performing inspection or other procedures**, such as attending the custodian's count, reviewing a SOC 1 report or another auditor's report on the warehouse's controls, or examining warehouse receipts.\n\nHow much the auditor can rest on the confirmation depends on the custodian. Confirmation is strongest when the custodian is independent and reputable. If the custodian is related to the entity, or the inventory is a large part of total assets, the auditor usually adds procedures beyond the confirmation.\n\nPanda shows both warning signs: its CEO controls the warehouse, and the goods are 35% of total assets. A reply that agrees with Panda's records comes, in effect, from Panda's own side, so it adds little independent evidence. The auditor therefore adds procedures, such as observing a count at the warehouse or examining evidence of the goods' later sale.\n\nNothing stops the auditor from doing that, so this is not a scope limitation, and the relationship does not by itself affect the opinion. Only if the added procedures could not provide sufficient appropriate evidence would the auditor face a scope limitation. See [Inventory Held by Others](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others).",
+      "text": "For material inventory held by others, the auditor confirms quantities and condition with the custodian, inspects or performs other procedures (such as attending its count or reviewing a SOC 1 report), or both.\n\nConfirmation is strongest when the custodian is independent and reputable. If it is related, or the inventory is a large part of total assets, the auditor usually adds procedures.\n\nPanda shows both signs, so a matching reply adds little independent evidence. The auditor might observe a count. This is not a scope limitation unless added procedures cannot provide enough evidence. See [Inventory Held by Others](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others).",
       "followups": [
         "What does a SOC 1 report add for a public warehouse?",
         "When would the auditor also confirm with Panda's lender?",
         "Do goods shipped out on consignment count as held by others?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00702.mcq-explain-choices": 1,
-    "MCQ-AUD-00702.mcq-concept": 1,
+    "MCQ-AUD-00702.mcq-explain-choices": 2,
+    "MCQ-AUD-00702.mcq-concept": 2,
     "MCQ-AUD-00702.mcq-remember": 1
   }
 }

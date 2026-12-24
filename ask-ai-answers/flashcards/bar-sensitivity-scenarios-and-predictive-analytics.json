@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Say what \"flips\" means.** The decision changes when NPV reaches zero, which happens when the present value of the cash flows equals the investment, $379,079.\n2. **Solve for the yearly amount:** $379,079 ÷ 3.790787 = **$100,000**.\n3. **Compare with the estimate.** The cushion is $125,000 - $100,000 = $25,000, and $25,000 ÷ $125,000 = **20%**.\n\nA check: at $125,000 a year, NPV is $125,000 × 3.790787 - $379,079, or about $94,769, which is positive, as it should be above the flip point.\n\nThe usual slip is to divide the cushion by $100,000, which gives 25%. The drop is measured from the **estimate**. Another is to divide the investment by 5 years, which ignores the required return.",
+          "text": "1. **Flip point:** NPV is zero when the present value of the cash flows equals the $379,079 investment.\n2. **Solve:** $379,079 ÷ 3.790787 = **$100,000** a year.\n3. **Drop from the estimate:** $125,000 - $100,000 = $25,000, and $25,000 ÷ $125,000 = **20%**.\n\nDo not divide by $100,000, which gives 25%: the drop is measured from the estimate.",
           "followups": [
             "What is the flip value for the investment cost?",
             "How would a higher discount rate move this point?",
@@ -138,7 +138,7 @@
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-plain": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps": 2,
         "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-matters": 1
       }
     },
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-matters.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-matters.v2",
           "preset": "card-matters",
-          "text": "Shown only \"$20,000 expected\", a board may approve a project it would have refused had it seen the whole table. For a large company with many projects, a $100,000 loss is a bad quarter in one division, and the good outcomes elsewhere make up for it. For a small one, it may mean missing payroll or losing the building pledged to the bank.\n\nThe same average also makes very different projects look alike. A certain $20,000 has the same expected value as this gamble. Whoever presents the number owes the decision makers the odds and the worst case, so that they choose the risk instead of discovering it.",
+          "text": "An average of $20,000 hides a 30% chance of losing $100,000. A large company may absorb that, but a small one could miss payroll. A certain $20,000 has the same average as this gamble. Decision makers need the odds and worst case so they choose the risk knowingly.",
           "followups": [
             "How does the coefficient of variation help here?",
             "What if the probabilities are only guesses?",
@@ -233,7 +233,7 @@
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-steps": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-matters": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-matters": 2
       }
     },
     {
@@ -453,9 +453,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-matters.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"There is an 18% chance this loses value\" gives a board something to decide about. \"The worst case is negative\" does not, because nobody knows whether to expect it once in five tries or once in five hundred.\n\nThe danger is trusting the output too much. The result comes from thousands of trials and looks scientific, but it repeats whatever the analyst assumed. Leave out the link between low volume and low prices in a recession, and the simulation will report far less risk than there is. Investors and lenders have lost real money on models that were precise about the wrong inputs, so ask about the inputs first.",
+          "text": "A stated chance of loss, such as 18%, gives a board something to decide on, unlike \"the worst case is negative\". But the output only repeats the assumptions. Miss the link between low volume and low prices in a recession, and risk looks far smaller than it is. Check the inputs.",
           "followups": [
             "When are three scenarios good enough?",
             "How should management use the probability of loss?",
@@ -468,7 +468,7 @@
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-example": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-matters": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-matters": 2
       }
     },
     {
@@ -617,9 +617,9 @@
       "hash": "e0193452b997",
       "answers": [
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-plain.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-plain.v2",
           "preset": "card-plain",
-          "text": "Give a student enough excuses and they can explain any grade. Give a regression enough variables and it can \"explain\" any data, even if one of them is the manager's shoe size, because by pure chance everything lines up a little with something.\n\nPlain R Square rewards that: each new variable leaves it the same or raises it. Adjusted R Square charges a fee for each one. A variable that earns more than its fee pushes the figure up. One that brings only noise pushes it down. So when two models have different numbers of variables, the adjusted figure is the fair way to compare them.",
+          "text": "Add enough variables and a regression can \"explain\" anything, even with the manager's shoe size, since chance lines things up a little. Plain R Square never falls when you add one. Adjusted R Square charges a fee for each, so useless variables lower it. Use it to compare models.",
           "followups": [
             "What does R Square measure in plain terms?",
             "Can adjusted R Square be higher than R Square?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-plain": 2,
         "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-example": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-matters": 1
       }
@@ -770,9 +770,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-example.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries has 15 months of sales data. It sets the last three aside and builds two models on the first 12.\n\n| | Model A | Model B |\n|---|---:|---:|\n| Variables | 9 | 2 |\n| R Square on the 12 months | 0.93 | 0.82 |\n| Average miss on the 3 months set aside | 30% | 6% |\n\nModel A looks brilliant on the months it was built from and falls apart on the ones it never saw. With nine variables and 12 months, it had nearly one explanation for each month. Panda should use **Model B**. Without those three months, it would have found out only after planning a year around Model A.",
+          "text": "Panda Industries has 15 months of sales, holds back the last three, and builds two models on the first 12.\n\n| | Model A | Model B |\n|---|---:|---:|\n| Variables | 9 | 2 |\n| R Square on the 12 months | 0.93 | 0.82 |\n| Average miss on the 3 months set aside | 30% | 6% |\n\nModel A has nine variables for 12 months, so it fits noise and fails on new data. Panda should use **Model B**.",
           "followups": [
             "What would adjusted R Square show for Model A?",
             "Would more months of data rescue Model A?",
@@ -796,7 +796,7 @@
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-plain": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-example": 2,
         "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-matters": 1
       }
     },

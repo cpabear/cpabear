@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01231.mcq-concept.v1",
+      "id": "MCQ-BAR-01231.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a construction contract moves from encumbrance to expenditure, and why retainage does not change the expenditure.\n\nThe idea: when the county signs the contract, it encumbers the full price to hold that much authority for the project. As the contractor finishes work and bills for it, the county owes for that work, so that part moves from \"promised\" to \"spent.\" Retainage is just a payment the county holds back until the library is accepted, to protect itself if the contractor fails to finish or fix defects. The county still owes it, so it is a liability, not a saving.\n\nThe rule: each progress billing reverses the encumbrance for the amount billed and is recorded as an expenditure for the full amount. The amount withheld stays a liability, Contracts Payable (Retained Percentage), until the project is accepted.\n\nFor Grizzly's billings, with retainage of 5% × $1,800,000 = $90,000:\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 1,800,000\nCr. Encumbrances[bud] 1,800,000\n```\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 1,800,000\nCr. Contracts Payable[l] 1,800,000\n```\n\n```journal\nDr. Contracts Payable[l] 1,800,000\nCr. Cash[a] 1,710,000\nCr. Contracts Payable (Retained Percentage)[l] 90,000\n```\n\nExpenditures are $1,800,000, and outstanding encumbrances are $4,500,000 - $1,800,000 = $2,700,000. See [Encumbrances on Construction Contracts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#encumbrances-on-construction-contracts).",
+      "text": "A signed contract is encumbered at its full price. Each progress billing reverses that much of the encumbrance and becomes an expenditure for the **full** amount billed.\n\n**Retainage** is money withheld until the project is accepted. The county still owes it, so it is a liability, Contracts Payable (Retained Percentage). It does not reduce the expenditure.\n\nSee [Encumbrances on Construction Contracts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#encumbrances-on-construction-contracts).",
       "followups": [
         "Why is the full contract encumbered when it is signed?",
         "What entry pays the retainage after acceptance?",
         "How is the $2,700,000 reported in fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01231.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01231.mcq-explain-choices": 1,
-    "MCQ-BAR-01231.mcq-concept": 1,
+    "MCQ-BAR-01231.mcq-concept": 2,
     "MCQ-BAR-01231.mcq-steps": 1
   }
 }

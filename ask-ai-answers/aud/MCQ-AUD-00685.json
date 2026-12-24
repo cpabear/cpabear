@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00685.mcq-concept.v1",
+      "id": "MCQ-AUD-00685.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the direction of a test decides which assertion it addresses.\n\n- **Vouching** starts with a recorded entry and works back to the source documents. Selecting sales from the sales journal and examining the related customer orders and shipping documents tests **occurrence**: did the recorded sale really happen?\n- **Tracing** starts with source documents and works forward to the records. Selecting bills of lading from the shipping file and tracing them to the sales journal tests **completeness**: was every shipment recorded?\n\nThe logic is about what a sample can possibly contain. A sample drawn from the journal holds only recorded items, so it can show that they are valid but can never turn up one that is missing. A sample drawn from documents outside the records can include a shipment that never reached the journal, so it can find omissions, but it cannot find a recorded sale with no shipment behind it.\n\n| Sample drawn from | Direction | Assertion |\n|---|---|---|\n| Sales journal | Back to orders and bills of lading | Occurrence |\n| Shipping file (bills of lading) | Forward to invoices and the sales journal | Completeness |\n\nThe auditor of Panda Industries draws bills of lading from the shipping file and traces each to the invoice and the sales journal, so the procedure tests completeness. See [Testing in Both Directions](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#testing-in-both-directions).",
+      "text": "The direction of a test decides which assertion it addresses.\n\n**Vouching** starts with a recorded entry and works back to the documents. It tests **occurrence**: did the recorded sale happen?\n\n**Tracing** starts with source documents and works forward to the records. It tests **completeness**: was everything recorded?\n\nThe reason lies in what the sample can contain. A sample from the journal holds only recorded sales, so it cannot reveal a missing one. A sample from shipping documents can include a shipment never recorded.\n\nPanda's auditor starts with bills of lading and traces them to invoices and the sales journal, so this tests completeness. See [Testing in Both Directions](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#testing-in-both-directions).",
       "followups": [
         "Which direction responds to a risk of fictitious sales?",
         "Does tracing shipments also help with cutoff?",
         "What source documents support a recorded sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00685.mcq-explain-choices": 1,
-    "MCQ-AUD-00685.mcq-concept": 1,
+    "MCQ-AUD-00685.mcq-concept": 2,
     "MCQ-AUD-00685.mcq-remember": 1
   }
 }

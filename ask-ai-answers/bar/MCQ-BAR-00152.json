@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00152.mcq-concept.v1",
+      "id": "MCQ-BAR-00152.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the core idea of the variance framework: the benchmark decides what a variance means.\n\nA **static budget** is set for the volume planned at the start of the period. When volume changes, variable costs should change with it, so comparing actual costs with the static budget blends two things: the cost of the extra or missing units, and how well the plant spent for the units it made. A **flexible budget** restates the budget for the volume actually achieved, using the budgeted cost behavior, and pulls the two apart:\n\n| Comparison | Sun Bear | Measures |\n|---|---|---|\n| Actual - flexible budget | $341,000 - $330,000 = $11,000 U | Spending and efficiency |\n| Flexible budget - static budget | $330,000 - $300,000 = $30,000 U | Volume |\n| Actual - static budget | $341,000 - $300,000 = $41,000 U | Both together |\n\nThe plant manager controls what each unit costs, not how many units customers buy. So cost control is judged against the flexible budget, 22,000 units × $15 = $330,000. The $11,000 overrun is the plant's to explain, and the materials, labor, and variable overhead variances would show where it came from. See [The Variance Framework](/bar/business-analysis-historical/variance-analysis#the-variance-framework).",
+      "text": "A **static budget** is set for the planned volume. A **flexible budget** restates it for the actual volume, using the same cost per unit.\n\nWhen volume changes, variable costs should change too. So a comparison with the static budget mixes the cost of extra units with how well the plant spent. The plant manager controls the cost of each unit, not how many units customers buy.\n\nSee [The Variance Framework](/bar/business-analysis-historical/variance-analysis#the-variance-framework).",
       "followups": [
         "How does a flexible budget treat fixed costs?",
         "What would make the flexible budget variance favorable?",
         "Why is last year's cost a poor benchmark?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00152.mcq-explain-choices": 1,
-    "MCQ-BAR-00152.mcq-concept": 1,
+    "MCQ-BAR-00152.mcq-concept": 2,
     "MCQ-BAR-00152.mcq-remember": 1
   }
 }

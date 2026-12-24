@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00190.mcq-concept.v1",
+      "id": "MCQ-TCP-00190.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the tax-equivalent yield, the tool for comparing a tax-exempt bond with a taxable one.\n\nIn plain English, a municipal bond's stated yield is already an after-tax yield, because its interest is generally exempt from federal income tax. A corporate bond's stated yield is before tax. The tax-equivalent yield restates the municipal bond's yield as the pretax yield a taxable bond would need to match it.\n\nThe formula from the chapter:\n\n$$\\text{Tax-Equivalent Yield} = \\frac{\\text{Tax-Exempt Yield}}{1 - \\text{Marginal Tax Rate}}$$\n\nThe rate to use is every tax that taxable interest would bear and the tax-exempt interest escapes. High-income investors may owe the 3.8% net investment income tax on taxable interest, and it does not apply to tax-exempt interest, so it belongs in the rate. With state taxes ignored, Morgan's rate is 35% + 3.8% = 38.8%.\n\n| Measure | Result |\n|---|---:|\n| Municipal bond's tax-equivalent yield: 4% ÷ 0.612 | 6.54% |\n| Corporate bond's pretax yield | 6.00% |\n| Municipal bond's after-tax yield | 4.00% |\n| Corporate bond's after-tax yield: 6% × 0.612 | 3.67% |\n\nBoth ways of comparing give the same verdict: the municipal bond wins. The answer is 6.54%. See [Return on Investment Net of Tax](/tcp/personal-financial-planning/#return-on-investment-net-of-tax).",
+      "text": "A municipal bond's interest is generally exempt from federal tax, so its stated yield is already an after-tax yield. A corporate bond's yield is before tax.\n\nThe **tax-equivalent yield** is the pretax yield a taxable bond would need to match the municipal bond:\n\n$$\\text{Tax-Equivalent Yield} = \\frac{\\text{Tax-Exempt Yield}}{1 - \\text{Marginal Tax Rate}}$$\n\nThe rate includes every tax that taxable interest bears and tax-exempt interest escapes. The 3.8% net investment income tax is one, so Morgan's rate is 35% + 3.8% = 38.8%.\n\nIf the result beats the corporate bond's yield, the municipal bond wins.\n\nSee [Return on Investment Net of Tax](/tcp/personal-financial-planning/#return-on-investment-net-of-tax).",
       "followups": [
         "When would the corporate bond be the better choice?",
         "What income level brings in the net investment income tax?",
         "Why is the NIIT part of the rate here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00190.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00190.mcq-explain-choices": 1,
-    "MCQ-TCP-00190.mcq-concept": 1,
+    "MCQ-TCP-00190.mcq-concept": 2,
     "MCQ-TCP-00190.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00044.mcq-concept.v1",
+      "id": "MCQ-TCP-00044.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how gifts to a private nonoperating foundation are deducted, and the exception for qualified appreciated stock.\n\nThe idea: many wealthy clients give through a family foundation, and the law treats those gifts less favorably than gifts to a public charity in two ways. The AGI limits are lower, 30% for cash and 20% for capital gain property. And appreciated long-term property is generally deductible only at basis, so the appreciation is never deducted.\n\nThe exception is **qualified appreciated stock**: long-term capital gain stock with market quotations readily available on an established securities market. It keeps the FMV deduction, as long as the donor and family have not given private foundations more than 10% of the company's stock. Land, closely held stock, and art get no such exception.\n\n| Taylor's gifts | Qualified appreciated stock? | Deduction |\n|---|---|---:|\n| Polar Inc. stock, exchange-traded, held 6 years | Yes, at FMV | $45,000 |\n| Land, held 10 years | No, at basis | 25,000 |\n| Total, within the 20% limit of $100,000 | | $70,000 |\n| 0.5% floor: 0.5% × $500,000 | | (2,500) |\n| Deduction | | $67,500 |\n\nThe planning rule follows: fund a family foundation with publicly traded stock, and give other appreciated property, such as this land, to public charities, where it is deductible at FMV. See [Gifts to Private Foundations](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#gifts-to-private-foundations).",
+      "text": "Gifts to a private nonoperating foundation get less favorable treatment than gifts to public charities. The AGI limits are 30% for cash and 20% for capital gain property. Appreciated long-term property is generally deducted only at basis.\n\nThe exception is **qualified appreciated stock**: long-term stock with readily available market quotations. It keeps the value deduction, unless the donor and family have given foundations more than 10% of the company's stock. Land gets no exception.\n\nSee [Gifts to Private Foundations](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#gifts-to-private-foundations).",
       "followups": [
         "What AGI limit applies to cash given to the foundation?",
         "How long can an excess foundation gift carry forward?",
         "Does art given to a foundation get the stock exception?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00044.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00044.mcq-explain-choices": 1,
-    "MCQ-TCP-00044.mcq-concept": 1,
+    "MCQ-TCP-00044.mcq-concept": 2,
     "MCQ-TCP-00044.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00391.mcq-concept.v1",
+      "id": "MCQ-BAR-00391.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why DSO can mislead when sales are seasonal.\n\nDSO divides receivables at one point in time by average daily sales for the whole year. But the receivables come from the most recent sales, not from an average day. If the year ends at a seasonal peak, the balance is large relative to an average day, and DSO overstates how long customers take. If the year ends in the slow season, DSO flatters collections.\n\nSun Bear's figures show the gap:\n\n| Measure | Daily sales used | Result |\n|---|---|---|\n| DSO on annual sales | $7,300,000 ÷ 365 = $20,000 | $1,200,000 ÷ $20,000 = 60 days |\n| Receivables against the sales that produced them | $1,200,000 ÷ 30 = $40,000 | $1,200,000 ÷ $40,000 = 30 days |\n\nCustomers pay in 30 days and none is late, so the year-end balance is exactly the last 30 days' sales. Because those sales ran at twice the annual rate, DSO reads 60 days, twice the real collection period. The question asks for DSO on annual sales, so the answer is 60 days, but nothing is wrong with collections. In a seasonal business, judge collections by comparing receivables with the recent sales that produced them. See [Monitoring Receivables: Aging Schedules and Seasonal Sales](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#monitoring-receivables-aging-schedules-and-seasonal-sales).",
+      "text": "DSO divides receivables at one moment by average daily sales for the year. But receivables come from recent sales. At a seasonal peak, DSO overstates how long customers take; in a slow season, it understates it.\n\nHere customers pay in 30 days and none is late, yet DSO reads 60 because recent sales ran at twice the yearly average. Compare receivables with the recent sales that produced them. See [Monitoring Receivables: Aging Schedules and Seasonal Sales](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#monitoring-receivables-aging-schedules-and-seasonal-sales).",
       "followups": [
         "What would DSO be using last-quarter sales?",
         "Why does the balance equal the last 30 days' sales?",
         "How does a slow-season year-end flatter DSO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00391.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00391.mcq-explain-choices": 1,
-    "MCQ-BAR-00391.mcq-concept": 1,
+    "MCQ-BAR-00391.mcq-concept": 2,
     "MCQ-BAR-00391.mcq-steps": 1
   }
 }

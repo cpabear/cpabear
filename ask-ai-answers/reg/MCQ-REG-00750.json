@@ -3,16 +3,16 @@
   "hash": "b7c317d48df1",
   "answers": [
     {
-      "id": "MCQ-REG-00750.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00750.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000; short-term. Polar must carry its $45,000 net capital loss back 3 years, to the earliest year first, where it absorbs $10,000 + $5,000 + $20,000 = $35,000 of capital gains. The remaining $10,000 carries forward, and a corporation's capital loss carryover is always short-term.\n\n**$10,000; long-term.** The amount is right, but the character is not. The stock was held three years, so the loss started as long-term, but a corporation's capital loss is always treated as short-term when it is carried back or forward.\n\n**$10,000; short-term.** This is the answer. The loss offsets the 2023, 2024, and 2025 capital gains, producing refunds for those years, and the $45,000 - $35,000 = $10,000 left carries forward as a short-term capital loss, available against capital gains through 2031.\n\n**$25,000; short-term.** This carries the loss back only to 2025: $45,000 - $20,000 = $25,000. A corporation carries a net capital loss back to each of the 3 prior years, starting with the earliest.\n\n**$45,000; long-term.** This treats Polar like an individual, who carries a net capital loss forward only and keeps its character. A corporation must carry the loss back 3 years first, and any carryover is short-term.\n\nThe ordinary taxable income Polar had in 2023 through 2025 is not available to the loss. A corporation's capital loss offsets only capital gains, so the carryback reaches only the $35,000 of gains in those years.",
+      "text": "The answer is $10,000; short-term. A corporation carries a net capital loss back 3 years, earliest first. It absorbs $10,000 + $5,000 + $20,000 = $35,000 of gains. The rest carries forward as short-term.\n\n**$10,000; long-term.** The amount is right, but a corporation's capital loss carryover is always short-term, even from stock held three years.\n\n**$10,000; short-term.** This is the answer. $45,000 - $35,000 = $10,000, usable against capital gains through 2031.\n\n**$25,000; short-term.** This carries back only to 2025: $45,000 - $20,000 = $25,000. All 3 prior years are available.\n\n**$45,000; long-term.** This treats Polar like an individual, who only carries forward. A corporation must carry back first.",
       "followups": [
         "Can Polar elect to skip the carryback?",
         "What if the loss is still unused after 2031?",
         "Can the carryforward offset Polar's ordinary income in 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00750.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00750.mcq-explain-choices": 1,
+    "MCQ-REG-00750.mcq-explain-choices": 2,
     "MCQ-REG-00750.mcq-concept": 1,
     "MCQ-REG-00750.mcq-steps": 1
   }

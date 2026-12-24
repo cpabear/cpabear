@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00055",
+  "hash": "9f301c19501d",
+  "answers": [
+    {
+      "id": "TBS-FAR-00055.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An available-for-sale debt security is carried at fair value, but its interest income is still based on amortized cost.\n\n- **Unrealized changes.** Holding gains and losses normally go to other comprehensive income (OCI), and build up in accumulated OCI.\n- **Credit losses.** A decline from credit goes to net income through an allowance. It cannot exceed the amount by which fair value is below amortized cost.\n- **Recoveries.** If the credit estimate improves, the allowance is reduced through net income.\n- **Sales.** The realized gain goes to net income, and the related accumulated OCI is reclassified out.\n\nCorrigan's two bonds need separate work: one for amortization and sale, the other for credit losses. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
+      "followups": [
+        "How does the effective interest method amortize a discount?",
+        "Why is the credit loss allowance capped?",
+        "How do trading securities differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00055.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Brookhurst interest (B2).** Interest income is the bond's amortized cost times the effective rate, not the coupon paid: $382,682 × 5% = $19,134.\n2. **Holding gain (B3).** The $16,000 coupon leaves $3,134 of amortization, so amortized cost is $385,816. Fair value of $391,000 less that is $5,184.\n3. **Credit loss (B4, entry 1).** Cash flows indicate $800,000 - $730,000 = $70,000, but the cap is $800,000 - $742,000 = $58,000. Debit Credit loss expense and credit Allowance for credit losses for $58,000.\n4. **Sale (entry 2).** Remove the $391,000 carrying amount and reclassify the $5,184 from OCI. The gain is proceeds less amortized cost: $393,500 - $385,816 = $7,684.\n\n```journal\nDr. Cash[a] 393,500\nDr. Unrealized holding gain or loss (OCI)[oci] 5,184\nCr. Available-for-sale debt securities[a] 391,000\nCr. Gain on sale of investments[g] 7,684\n```\n\n5. **Year 2 remeasurement (entry 3).** The new credit estimate is $800,000 - $775,000 = $25,000, within the $40,000 decline. So the allowance falls by $33,000, and the other $15,000 of the decline goes to OCI.\n\n```journal\nDr. Allowance for credit losses[ca] 33,000\nDr. Unrealized holding gain or loss (OCI)[oci] 15,000\nCr. Credit loss expense[x] 33,000\nCr. Available-for-sale debt securities[a] 15,000\n```\n\n6. **Year 2 OCI (second table, B2).** The reclassified $5,184 gain and the $15,000 noncredit decline both reduce OCI. They total $20,184, so enter -20,184.\n7. **Accumulated OCI (B3).** The $5,184 gain left with the sale, so only the Tasman bonds' noncredit loss of $15,000 remains. It is a debit balance, so enter -15,000.",
+      "followups": [
+        "Why is the realized gain measured from amortized cost?",
+        "What if Corrigan intended to sell the Tasman bonds?",
+        "Why does the recovery not go to OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00055.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Investment Register.** Use it for both bonds: face, cost, rates, and year-end fair values. Brookhurst's cost and rates drive the interest and holding gain. Tasman's face, cost, and fair values matter for both of its remeasurements. Note how both bonds are classified.\n\n**Credit Review Results.** This is for the Tasman entries and credit loss row. Compare each present value with face, and compare that with the decline in fair value. The notes on intent and required sale decide which model applies. The rating history and market rates explain the causes.\n\n**Broker Trade Confirmation.** Use the price, proceeds, and accrued interest for the Brookhurst sale. The Treasury bill purchase affects none of the answers.",
+      "followups": [
+        "What is amortized cost?",
+        "When does a decline count as a credit loss?",
+        "What does reclassification out of accumulated OCI mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00055.tbs-concept": 1,
+    "TBS-FAR-00055.tbs-steps": 1,
+    "TBS-FAR-00055.tbs-exhibits": 1
+  }
+}

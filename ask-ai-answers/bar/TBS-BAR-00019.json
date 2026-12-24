@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00019",
+  "hash": "bc2c3e955b65",
+  "answers": [
+    {
+      "id": "TBS-BAR-00019.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Elasticity measures how strongly quantity reacts to a change in price, and it tells you what happens to revenue.\n\n- **Price elasticity.** Above 1 in absolute value, demand is elastic, so a price increase lowers revenue. Profit can still rise, because unsold units also save variable cost.\n- **Cross-price elasticity.** Positive means substitutes, and negative means complements.\n- **Shifts.** A supply decrease and a demand increase both raise price, but they move quantity in opposite directions.\n- **Opportunity cost.** It is the benefit of the best alternative given up, not the sum of all. Carrying amounts are sunk.\n\nMarlow's price test, rival history, and bay options each use one of these ideas. See [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
+      "followups": [
+        "Why can profit rise when revenue falls?",
+        "How does the midpoint method work?",
+        "What shifts a demand curve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00019.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Price elasticity (B2).** From Pricing Test Results, quantity changes -5,000 on an average 19,500, or -25.64%. Price changes $10 on an average $50, or 20%. The ratio is 1.28 in absolute value.\n2. **Revenue (B3).** Monthly revenue was 22,000 × $45 = $990,000 and is now 17,000 × $55 = $935,000, so the change is -$55,000.\n3. **Contribution margin (B4).** Each kettle's margin rose from $20 to $30 over the $25 variable cost. The monthly total rose from 22,000 × $20 = $440,000 to 17,000 × $30 = $510,000, an increase of $70,000.\n4. **Cross-price elasticity (B5).** Marlow's quantity fell 6% when the rival's price fell 20%, so divide -6% by -20% to get 0.30.\n5. **Travel kettle line (B6).** It adds $150,000 - $50,000 = $100,000. The best alternative is the $84,000 lease, so the advantage is $16,000.\n6. **Demand (second table, B2).** It is elastic, because the elasticity of 1.28 is above 1.\n7. **Relationship (B3).** The goods are substitutes, because a positive cross-price elasticity means buyers switched.\n8. **Next year (B4).** Tariffs cut supply and the cooking program raises demand. Price rises, but quantity cannot be determined without the size of each shift.\n9. **Opportunity cost (B5).** Choose the $84,000 of rent, the benefit of the best use not chosen.",
+      "followups": [
+        "Why isn't the opportunity cost the sum of both uses?",
+        "What if demand had been inelastic?",
+        "Why does a positive cross-price elasticity mean substitutes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00019.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Pricing Test Results.** Use both prices, both monthly unit sales, and the variable cost for the elasticity, revenue, and margin rows. The note that nothing else changed lets you treat the change in sales as due to price.\n\n**Market Notes.** The rival price cut is for cross-price elasticity, measured from starting values. The next-year note is for the equilibrium question: decide whether each event moves supply or demand. You can skip the income forecast.\n\n**Assembly Bay Options.** Use the annual effects for the travel kettle line and the opportunity cost. Decide whether the bay's carrying amount is relevant, and remember it can have only one use.",
+      "followups": [
+        "How do I tell a supply shift from a demand shift?",
+        "Which amounts are sunk in a use decision?",
+        "When should I use average values for elasticity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00019.tbs-concept": 1,
+    "TBS-BAR-00019.tbs-steps": 1,
+    "TBS-BAR-00019.tbs-exhibits": 1
+  }
+}

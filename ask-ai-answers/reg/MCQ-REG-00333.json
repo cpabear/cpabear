@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00333.mcq-concept.v1",
+      "id": "MCQ-REG-00333.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from different parts of the chapter: the recovery period for property with no assigned class, and the method that goes with it.\n\n**Recovery period.** MACRS assigns each asset a recovery period by its class. When an asset has no class life and is not assigned to any other class, it falls into a catch-all: **7-year property**, the same class as office furniture and agricultural machinery.\n\n**Method.** The method follows the recovery period:\n\n| Property | Method |\n|---|---|\n| 3-, 5-, 7-, and 10-year | 200% declining balance |\n| 15- and 20-year (other than QIP) | 150% declining balance |\n| QIP, 27.5- and 39-year | Straight-line |\n\nSo the equipment uses 200% declining balance, an annual rate of 2 ÷ 7.\n\n**Convention.** The equipment is Bear's only property for the year and went into service in June, so the mid-quarter test is not met and the half-year convention applies: the first year gets half the annual rate.\n\nPutting it together: $84,000 × 2/7 × 1/2 = $12,000. That matches the IRS table's first-year rate of 14.29% for 7-year property, apart from rounding. Bear elected out of bonus depreciation and made no Section 179 election, so nothing comes off the cost first. See [Recovery Periods](/reg/property-transactions/cost-recovery-depreciation-and-amortization#recovery-periods).",
+      "text": "An asset with **no class life** and no other assigned class is **7-year property**, a catch-all class. The method follows the class:\n\n| Property | Method |\n|---|---|\n| 3-, 5-, 7-, and 10-year | 200% declining balance |\n| 15- and 20-year (other than QIP) | 150% declining balance |\n| QIP, 27.5- and 39-year | Straight-line |\n\nSo this equipment uses 200% declining balance at 2/7 a year. It is Bear's only 2026 property and went into service in June, so the half-year convention applies. With no bonus or Section 179, that is $84,000 × 2/7 × 1/2 = $12,000.\n\nSee [Recovery Periods](/reg/property-transactions/cost-recovery-depreciation-and-amortization#recovery-periods).",
       "followups": [
         "How many tax years does 7-year property take?",
         "What is the ADS recovery period for office furniture?",
         "Is 7-year property eligible for bonus depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00333.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00333.mcq-explain-choices": 1,
-    "MCQ-REG-00333.mcq-concept": 1,
+    "MCQ-REG-00333.mcq-concept": 2,
     "MCQ-REG-00333.mcq-steps": 1
   }
 }

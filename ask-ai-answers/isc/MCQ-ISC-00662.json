@@ -3,33 +3,33 @@
   "hash": "57c1dc85c73b",
   "answers": [
     {
-      "id": "MCQ-ISC-00662.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00662.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is system incidents that occurred during the period. DC4 requires a SOC 2® description to disclose them, and the minimum SOC 1® criteria in AT-C 320.15 have no such element.\n\n**The complementary user entity controls the system's design assumes.** Both descriptions list CUECs. In SOC 1®, AT-C 320.15 includes them with the control objectives and the controls designed to achieve them (item 7). In SOC 2®, DC6 asks for them. Bear Co. discloses its CUECs in both descriptions.\n\n**The subservice organizations used and the method used to present them.** Both sets of criteria ask for this too. AT-C 320.15 asks for the services a subservice organization performs and whether the carve-out or inclusive method is used (item 6), and DC7 does the same for SOC 2®.\n\n**System incidents that occurred during the period.** This is the answer. DC4 asks for incidents that resulted from controls that were not suitably designed or operating effectively, or that otherwise caused a significant failure to achieve a commitment or requirement, with each one's nature, timing, and extent (or effect) and disposition. A system incident is defined by its effect on the service commitments and system requirements. SOC 1® criteria are built around control objectives management specifies, not commitments, so they have no counterpart.\n\n**Relevant details of significant changes to the system during the period.** A Type 2 description must include changes during the period under both frameworks: AT-C 320 for SOC 1® and DC9 for SOC 2®. Since both of Bear Co.'s examinations are Type 2, both descriptions need them.\n\nThat the two descriptions cover the same payroll system and period does not matter. The criteria, not the system, decide what each must disclose.",
+      "text": "The answer is system incidents that occurred during the period. DC4 requires a SOC 2® description to disclose them, and the minimum SOC 1® criteria in AT-C 320.15 have no such element.\n\n**The complementary user entity controls the system's design assumes.** Both require CUECs: AT-C 320.15 for SOC 1® and DC6 for SOC 2®.\n\n**The subservice organizations used and the method used to present them.** Both require this too, including the carve-out or inclusive method (DC7 in SOC 2®).\n\n**System incidents that occurred during the period.** This is the answer. DC4 covers incidents from controls not suitably designed or operating effectively, or that otherwise caused a significant failure to meet a commitment or requirement. Each one's nature, timing, extent (or effect), and disposition are disclosed.\n\n**Relevant details of significant changes to the system during the period.** Both frameworks require this in a Type 2 description (DC9 in SOC 2®).",
       "followups": [
         "Which other disclosures does only a SOC 2® description require?",
         "What must a DC4 incident disclosure include?",
         "Does a Type 1 description disclose changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00662.mcq-concept.v1",
+      "id": "MCQ-ISC-00662.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where the SOC 1® and SOC 2® description criteria overlap and where they part ways.\n\nThe idea: both descriptions explain the same kind of thing, a system and the controls over it, so much of the content is shared. But each is built around a different yardstick. A SOC 1® description is built around control objectives that management specifies, aimed at user entities' financial reporting. A SOC 2® description is built around the service organization's service commitments and system requirements, measured with the Trust Services Criteria. The content only one of them requires follows from that difference:\n\n| Content | SOC 1® (AT-C 320.15) | SOC 2® (DC 200) |\n|---|---|---|\n| Services, procedures, controls | Yes | Yes |\n| CUECs | Yes | Yes (DC6) |\n| Subservice organizations and the method | Yes | Yes (DC7) |\n| Changes during the period (Type 2) | Yes | Yes (DC9) |\n| Classes of transactions, records, reports for user entities | Yes | No |\n| Principal commitments, five components, incidents, criteria not relevant | No | Yes (DC2, DC3, DC4, DC8) |\n\nA system incident is an event that required management action to prevent or reduce a failure to achieve the commitments or requirements. Without commitments at the center, the minimum SOC 1® criteria have nothing to measure an incident against. So Bear Co.'s SOC 2® description must disclose its incidents under DC4, while the SOC 1® description need not. See [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
+      "text": "The two descriptions share much content, but each is built around a different yardstick. SOC 1® uses control objectives that management specifies, aimed at users' financial reporting. SOC 2® uses service commitments and system requirements.\n\n| Content | SOC 1® (AT-C 320.15) | SOC 2® (DC 200) |\n|---|---|---|\n| Services, procedures, controls | Yes | Yes |\n| CUECs | Yes | Yes (DC6) |\n| Subservice organizations and the method | Yes | Yes (DC7) |\n| Changes during the period (Type 2) | Yes | Yes (DC9) |\n| Classes of transactions, records, reports for user entities | Yes | No |\n| Principal commitments, five components, incidents, criteria not relevant | No | Yes (DC2, DC3, DC4, DC8) |\n\nA system incident is an event that required management action to prevent or reduce a failure to meet commitments or requirements. SOC 1® minimum criteria are not built around commitments, so they do not call for incidents. See [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
       "followups": [
         "Why does a SOC 1® description cover classes of transactions?",
         "What makes a service commitment principal under DC2?",
         "Who sets the criteria for a SOC 1® description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00662.mcq-explain-choices": 1,
-    "MCQ-ISC-00662.mcq-concept": 1,
+    "MCQ-ISC-00662.mcq-explain-choices": 2,
+    "MCQ-ISC-00662.mcq-concept": 2,
     "MCQ-ISC-00662.mcq-remember": 1
   }
 }

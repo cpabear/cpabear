@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00295.mcq-concept.v1",
+      "id": "MCQ-BAR-00295.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines the classification rule for callable debt with the current ratio.\n\nA liability is current if the creditor can demand payment within a year. A covenant violation that makes a loan callable gives the lender that right over the whole balance, whatever the original repayment schedule says.\n\nThe rule: if a covenant violation at the balance sheet date makes long-term debt callable, the debt is current unless, before the statements are issued, the lender waives or loses the right to demand repayment for more than one year from the balance sheet date, or a grace period will probably cure the violation.\n\nMoon Bear's waiver lasts nine months, which is not more than one year, so the exception does not apply:\n\n| | Without the reclassification | As reported |\n|---|--:|--:|\n| Current assets | $3,000,000 | $3,000,000 |\n| Current liabilities | $1,000,000 | $1,000,000 + $2,000,000 = $3,000,000 |\n| Current ratio | 3.00 | 1.00 |\n\nOnly $2,000,000 moves, because the $400,000 current portion is already in the $1,000,000. The current ratio falls from 3.00 to 1.00, which shows how sharply a covenant breach can cut a borrower's reported liquidity. A waiver of more than one year would have kept the ratio at 3.00. See [Loan Covenants](/bar/business-analysis-prospective/capital-structure#loan-covenants).",
+      "text": "A covenant violation at the balance sheet date that makes a loan callable lets the lender demand the whole balance. That debt is current unless, before the statements are issued, the lender waives or loses that right for more than one year from the balance sheet date, or a grace period will probably cure the violation.\n\nMoon Bear's waiver is only nine months. So the other $2,000,000 moves to current, and the current ratio falls from 3.00 to 1.00. See [Loan Covenants](/bar/business-analysis-prospective/capital-structure#loan-covenants).",
       "followups": [
         "Why does the original repayment schedule not matter here?",
         "What else can a lender do after a technical default?",
         "How could Moon Bear have avoided the breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00295.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00295.mcq-explain-choices": 1,
-    "MCQ-BAR-00295.mcq-concept": 1,
+    "MCQ-BAR-00295.mcq-concept": 2,
     "MCQ-BAR-00295.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00686.mcq-concept.v2",
+      "id": "MCQ-TCP-00686.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests §1245 depreciation recapture and what counts as \"depreciation\" for it.\n\nIn plain English, every dollar of depreciation reduced Panda's ordinary income while it used the machine. When the machine sells at a gain, that gain exists largely because depreciation drove the basis down, so §1245 taxes it back as ordinary income. Only appreciation above the original cost escapes recapture.\n\nThe rule: §1245 ordinary income is the **lesser of the gain or the total depreciation taken**. \"Total depreciation\" means **all** of it, whatever the method: regular MACRS, bonus depreciation, and §179 expensing. Any gain above total depreciation is §1231 gain and joins the year's §1231 netting.\n\nPanda's numbers:\n\n| Item | Amount |\n|---|---:|\n| §179 deduction | $50,000 |\n| Bonus depreciation | 60,000 |\n| Regular MACRS | 15,000 |\n| Total depreciation | $125,000 |\n| Gain ($165,000 - $25,000) | $140,000 |\n| §1245 recapture (lesser of the two) | $125,000 |\n| §1231 gain | $15,000 |\n\nWith 100% bonus depreciation now permanent for property acquired after January 19, 2025, this comes up often: a fully expensed machine has a zero basis, so its gain is ordinary up to its cost. That is why the answer is $15,000. See [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule).",
+      "text": "Depreciation reduced Panda's ordinary income while it used the machine, and it lowered the basis. So when the machine sells at a gain, §1245 taxes that much back as ordinary income.\n\n§1245 ordinary income is the lesser of the gain or the total depreciation taken. Total means all of it: regular MACRS, bonus depreciation, and §179. Only gain above that, which is appreciation above original cost, is §1231 gain.\n\nPanda's total is $125,000 against a $140,000 gain, so $15,000 is §1231 gain. See [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule).",
       "followups": [
         "Which intangibles are §1245 property?",
         "How does §1250 recapture differ from §1245 recapture?",
         "What if the machine had been fully expensed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00686.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00686.mcq-explain-choices": 2,
-    "MCQ-TCP-00686.mcq-concept": 2,
+    "MCQ-TCP-00686.mcq-concept": 3,
     "MCQ-TCP-00686.mcq-steps": 2
   }
 }

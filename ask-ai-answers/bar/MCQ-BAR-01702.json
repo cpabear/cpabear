@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01702.mcq-concept.v1",
+      "id": "MCQ-BAR-01702.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how the statement of fiduciary net position is prepared from a trial balance. The idea: the statement is a snapshot at year-end of what the plan owns, what it owes now, and the difference, which is held for its members.\n\nThe rule: sort the trial balance. Asset and liability accounts go to the statement of fiduciary net position, and addition and deduction accounts go to the statement of changes. Net position restricted for pensions is total assets less total liabilities, with investments generally at fair value and receivables included under the accrual basis. In a trial balance prepared before closing, the net position account is the beginning balance; the statement of changes adds the net increase to it, and the result must equal net position on the statement of fiduciary net position.\n\nApplied here: assets are cash of $1,200,000, investments at fair value of $34,000,000, and contributions receivable of $600,000, for $35,800,000. Liabilities are $150,000 + $250,000 = $400,000. Net position restricted for pensions is $35,400,000. The check: beginning net position of $31,000,000 plus additions of $7,300,000 less deductions of $2,900,000 is also $35,400,000. The investments' $30,500,000 cost plays no part.\n\nThe chapter works through the same steps in [Statement of Fiduciary Net Position](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#statement-of-fiduciary-net-position).",
+      "text": "The statement of fiduciary net position is a year-end snapshot: what the plan owns, less what it owes now.\n\n- Asset and liability accounts go to this statement.\n- Addition and deduction accounts go to the statement of changes.\n- Investments are generally at fair value, and receivables are included (accrual basis).\n\nA pre-closing trial balance shows **beginning** net position. Adding the net increase to it must give the same year-end figure. Here, $31,000,000 + $7,300,000 - $2,900,000 = $35,400,000.\n\nSee [Statement of Fiduciary Net Position](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#statement-of-fiduciary-net-position).",
       "followups": [
         "What is net position called in an OPEB trust fund?",
         "Does the plan report its net pension liability here?",
         "Can fiduciary funds report deferred outflows of resources?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01702.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01702.mcq-explain-choices": 1,
-    "MCQ-BAR-01702.mcq-concept": 1,
+    "MCQ-BAR-01702.mcq-concept": 2,
     "MCQ-BAR-01702.mcq-steps": 1
   }
 }

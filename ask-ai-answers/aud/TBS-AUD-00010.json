@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00010",
+  "hash": "f6443dcb140a",
+  "answers": [
+    {
+      "id": "TBS-AUD-00010.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Preliminary analytical procedures compare recorded results with expectations, to show where a material misstatement may lie.\n\n- **Expectation.** Build it from prior-year figures, industry data, economic facts and what you learn from management.\n- **Ratios.** An unexpected change, or no change when one was expected, points to an account and an assertion, such as valuation or completeness.\n- **Explanations.** Management's explanation needs corroboration. Choose the procedure that tests the specific risk.\n\nQuillon's ratios are read against falling demand, price cuts, higher material costs and a higher prime rate. See [Analytical Procedures in Risk Assessment](/aud/audit-evidence-and-procedures/analytical-procedures#analytical-procedures-in-risk-assessment).",
+      "followups": [
+        "Which ratios point to revenue overstatement?",
+        "How precise must a preliminary expectation be?",
+        "Why must management's explanations be corroborated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00010.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Gross margin (C2, D2).** Subtract cost of goods sold from net sales, then divide by net sales: ($41,975,000 - $26,024,500) ÷ $41,975,000 = 38.0%. The margin rose although competitors cut prices and materials cost more. Factory depreciation was moved out of product cost, so examine how manufacturing costs are classified.\n2. **Days' sales outstanding (C3, D3).** Divide year-end receivables by daily sales: $6,555,000 ÷ ($41,975,000 ÷ 365) = 57.0 days. Large December sales to new distributors, weak demand and a bonus target raise doubts about real, timely sales. Confirm balances and terms, and examine late-December shipping documents.\n3. **Allowance (C4, D4).** Divide the allowance by gross receivables: $196,650 ÷ $6,555,000 = 3.0%. It fell although more balances are old and the economy weakened. Test the aging and compare balances over 90 days with later cash collected.\n4. **Days' inventory (C5, D5).** Divide inventory by daily cost of goods sold: $7,130,000 ÷ ($26,024,500 ÷ 365) = 100.0 days. Stock includes a discontinued line, so compare cost with expected selling prices less costs to sell.\n5. **Interest rate (C6, D6).** Divide interest expense by average debt: $504,000 ÷ $12,000,000 = 4.2%. The loan charged 8% (prime of 7% plus 1%), so interest looks understated. Recompute it from the loan terms and test accrued interest.",
+      "followups": [
+        "What interest expense should Quillon have expected?",
+        "What would gross margin be with the depreciation restored?",
+        "Why doesn't confirming the loan principal help here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00010.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Financial Data and Ratio Definitions.** Use the Year 3 column and each ratio's definition, with gross receivables and a 365-day year. Note that two ratios divide balances by daily amounts, and the interest rate uses average debt. Year 2 figures are already computed in the table.\n\n**Industry and Economic Information.** These set your expectations. Weigh demand, price cuts and material costs against margin. Weigh unemployment and bankruptcies against collections, and the prime rate against interest. The industry medians show what is typical.\n\n**Notes from Discussion with the CFO.** Match each note to a ratio: depreciation to margin, December sales and the bonus to receivables, past-due balances to the allowance, cast iron to inventory, and borrowing to interest. Note the loan's rate formula and the July borrowing. Test whether each explanation holds.",
+      "followups": [
+        "How is days' sales outstanding computed?",
+        "What does a change in gross margin suggest?",
+        "How do auditors form an expectation for interest expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00010.tbs-concept": 1,
+    "TBS-AUD-00010.tbs-steps": 1,
+    "TBS-AUD-00010.tbs-exhibits": 1
+  }
+}

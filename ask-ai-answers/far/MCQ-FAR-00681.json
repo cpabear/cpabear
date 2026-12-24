@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00681.mcq-concept.v1",
+      "id": "MCQ-FAR-00681.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one-sided limit on recognized subsequent events: a lawsuit settled after year-end adjusts the statements only when the company is the defendant.\n\n**Defendant: a loss contingency.** Bear's customer sued over a product failure in November, Year 1, so the obligation existed at the balance sheet date. The February court order is better evidence of its amount, a recognized (Type I) event. Bear raises its $50,000 accrual by $25,000:\n\n```journal\nDec 31, Year 1\nDr. Loss from litigation[lo] 25,000\nCr. Estimated liability[l] 25,000\n```\n\n**Plaintiff: a gain contingency.** Bear's patent suit also existed at year-end, but gain contingencies are not recognized until they are realized. A settlement reached after year-end is realized after year-end, so Bear records no receivable and no gain in Year 1. It discloses the settlement and recognizes the $200,000 gain in Year 2.\n\nThe asymmetry comes from ASC 450: reflecting a gain contingency in the statements might recognize income before it is realized, while a loss that existed at year-end belongs in the year-end statements once its amount is known. That is why counsel's view at year-end that a win was probable does not change the answer.\n\nYear 1 shows a $75,000 litigation loss and no litigation gain. See [Gain Contingencies Resolved After Year-End](/far/special-topics-and-transactions/subsequent-events#gain-contingencies-resolved-after-year-end).",
+      "text": "A settlement after year-end is treated differently depending on which side the company is on.\n\n- **Defendant (loss contingency):** the court order is better evidence of an obligation that existed at year-end. Adjust Year 1.\n- **Plaintiff (gain contingency):** a gain is not recognized until realized, even if winning seemed probable. A settlement after year-end belongs to the next year; disclose it.\n\nSee [Gain Contingencies Resolved After Year-End](/far/special-topics-and-transactions/subsequent-events#gain-contingencies-resolved-after-year-end).",
       "followups": [
         "What if the competitor had agreed to pay in December, Year 1?",
         "What litigation liability does Bear report at year-end?",
         "What will Bear's Year 2 income statement show for the suits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00681.mcq-steps.v1",
+      "id": "MCQ-FAR-00681.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the customer's suit.** Bear is the defendant, and the product failure happened in November, Year 1. It is a loss contingency that existed at year-end, so the February court order is a recognized event.\n2. **Compute the Year 1 loss.** The court ordered $75,000, and the draft accrued $50,000, so Bear adds $75,000 - $50,000 = $25,000. The Year 1 litigation loss is $75,000.\n3. **Classify the patent suit.** Bear is the plaintiff, so it is a gain contingency, recognized only when realized.\n4. **Find when it was realized.** The competitor agreed to pay in February, Year 2, so the gain belongs to Year 2. The Year 1 litigation gain is $0, and counsel's $150,000 estimate does not change that.\n5. **Answer in the order asked.** Loss, then gain: $75,000; $0.\n\nOn the exam, first ask which side of each suit the company is on. Defendant: adjust. Plaintiff: disclose and wait.",
+      "text": "1. **Customer suit.** Bear is the defendant and the failure happened in Year 1, so the court order is recognized.\n2. **Year 1 loss.** The court ordered $75,000, so add $75,000 - $50,000 = $25,000 to the accrual. The loss is **$75,000**.\n3. **Patent suit.** Bear is the plaintiff: a gain contingency.\n4. **Year 1 gain.** Realized in February, Year 2, so **$0**. The $150,000 estimate does not matter.",
       "followups": [
         "When does Bear record the $200,000 gain?",
         "What if the court had ordered Bear to pay only $40,000?",
         "How would a suit over a January accident be treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00681.mcq-explain-choices": 1,
-    "MCQ-FAR-00681.mcq-concept": 1,
-    "MCQ-FAR-00681.mcq-steps": 1
+    "MCQ-FAR-00681.mcq-concept": 2,
+    "MCQ-FAR-00681.mcq-steps": 2
   }
 }

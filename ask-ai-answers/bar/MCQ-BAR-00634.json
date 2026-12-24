@@ -3,33 +3,33 @@
   "hash": "40329ab1eebb",
   "answers": [
     {
-      "id": "MCQ-BAR-00634.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00634.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Panda Industries, in which Bear owns 55% of the voting shares. Under the voting interest model, a parent consolidates an entity in which it owns more than 50% of the outstanding voting shares, as long as control actually rests with it.\n\n**Grizzly Inc., in which Bear owns 50% of the voting shares.** Exactly 50% is not more than 50%. Half the votes is not a majority, since the other owners hold just as many, so Bear does not control Grizzly through its votes. A 50-50 joint venture is usually accounted for by the equity method.\n\n**Panda Industries, in which Bear owns 55% of the voting shares.** This is the answer. 55% is a majority of the outstanding voting shares, which gives Bear a controlling financial interest. Panda is not a VIE, Bear has no other arrangements with it, and nothing suggests control rests elsewhere, so Bear consolidates Panda.\n\n**Polar Inc., in which Bear owns 45% and has significant influence.** Significant influence is the test for the equity method, not for consolidation. Between 20% and 50%, the usual guide is significant influence, so Bear applies the equity method to Polar.\n\n**Kodiak Corp., in which Bear owns 70% but which is in bankruptcy.** 70% would normally be enough, but a majority owner does not consolidate when control does not actually rest with it. When a subsidiary is in legal reorganization or bankruptcy, control does not rest with the majority owner, so even 70% of the votes does not lead to consolidation.",
+      "text": "The answer is Panda Industries, in which Bear owns 55% of the voting shares. A parent consolidates when it owns more than 50% of the votes and control actually rests with it.\n\n**Grizzly Inc., in which Bear owns 50% of the voting shares.** 50% is not more than half. A 50% stake is usually accounted for by the equity method.\n\n**Panda Industries, in which Bear owns 55% of the voting shares.** This is the answer. It is a majority, not a VIE, and nothing moves control elsewhere.\n\n**Polar Inc., in which Bear owns 45% and has significant influence.** Significant influence calls for the equity method, not consolidation.\n\n**Kodiak Corp., in which Bear owns 70% but which is in bankruptcy.** In bankruptcy, control does not rest with the majority owner.",
       "followups": [
         "What if Bear owned 51% of Grizzly?",
         "What method applies below 20% ownership?",
         "Can participating rights block consolidation of Panda?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00634.mcq-concept.v1",
+      "id": "MCQ-BAR-00634.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the threshold of the voting interest model and its main exception.\n\nFor an entity that is not a VIE, control comes through votes. The rule: a parent consolidates an entity in which it owns **more than 50%** of the outstanding voting shares, unless control does not actually rest with it, for example when the entity is in legal reorganization or bankruptcy. Below that line, the percentages guide the choice between the other methods:\n\n| Voting shares | Usual treatment |\n|---|---|\n| More than 50%, with control | Consolidate |\n| 20% to 50% | Equity method (significant influence) |\n| Less than 20% | Fair value |\n\nThe facts can rebut either of the lower presumptions, but they never turn a 50% stake into a majority.\n\nApplied to Bear's four holdings:\n\n- **Grizzly, 50%:** not more than 50%, so no consolidation; usually the equity method.\n- **Panda, 55%:** more than 50%, and nothing suggests control rests elsewhere. Consolidate.\n- **Polar, 45%:** significant influence, so the equity method.\n- **Kodiak, 70%:** a majority, but Kodiak is in bankruptcy, so control does not rest with Bear.\n\nOnly Panda passes both parts of the test, a majority of the votes and control that actually rests with Bear, so Bear consolidates Panda. See [The Voting Interest Model](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-voting-interest-model).",
+      "text": "For an entity that is not a VIE, control comes through votes. A parent consolidates if it owns **more than 50%** of the outstanding voting shares, unless control does not rest with it (for example, bankruptcy or legal reorganization).\n\n| Voting shares | Usual treatment |\n|---|---|\n| More than 50%, with control | Consolidate |\n| 20% to 50% | Equity method (significant influence) |\n| Less than 20% | Fair value |\n\nFacts can rebut the lower presumptions, but never make 50% a majority. Only Panda passes.\n\nSee [The Voting Interest Model](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-voting-interest-model).",
       "followups": [
         "Can a 45% owner ever be required to consolidate?",
         "How is a 50-50 joint venture usually accounted for?",
         "What does consolidating Panda involve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00634.mcq-explain-choices": 1,
-    "MCQ-BAR-00634.mcq-concept": 1,
+    "MCQ-BAR-00634.mcq-explain-choices": 2,
+    "MCQ-BAR-00634.mcq-concept": 2,
     "MCQ-BAR-00634.mcq-remember": 1
   }
 }

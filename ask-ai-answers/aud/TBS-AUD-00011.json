@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00011",
+  "hash": "4d58b92f0aa4",
+  "answers": [
+    {
+      "id": "TBS-AUD-00011.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A risk and control matrix pairs each thing that could go wrong with the control that stops or catches it, and with the assertion at risk.\n\n- **Match directly.** Pick the control that acts on that error itself. A reconciliation of two records cannot see an error that both records share, or that neither records.\n- **Gaps count.** If no control addresses a risk, record that. The gap is itself a finding.\n- **Assertions.** Occurrence means a recorded transaction happened. Completeness means everything that happened was recorded. Accuracy concerns the amount, and cutoff the period. Valuation concerns the amount at which a balance is carried.\n\nFernhallow's narrative covers order entry through month-end close, so trace each risk to the step where it would arise. See [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).",
+      "followups": [
+        "How does occurrence differ from existence?",
+        "What does cutoff mean for shipments?",
+        "Why can't a reconciliation catch every revenue error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00011.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The facts below come from the Revenue Process Narrative.\n\n1. **Wrong prices (B2, C2).** Choose RC-1 Price master, because every order line is priced from it and clerks cannot override a price. The sale happened but at the wrong amount, so the assertion is Accuracy.\n2. **Over-limit shipments (B3, C3).** Choose RC-2 Credit limit hold, which stops the order until the credit manager releases it. The concern is whether receivables will be collected, so the assertion is Accuracy, valuation and allocation.\n3. **Sales never shipped (B4, C4).** Choose RC-3 Invoicing from shipment confirmation, because an invoice can be created only when a shipment is confirmed. A sale with no shipment did not happen, so the assertion is Occurrence.\n4. **Shipments not recorded (B5, C5).** Choose RC-4 Unbilled shipments review, which follows up bills of lading that have no invoice. A missing sale is a Completeness problem.\n5. **January shipments in Year 2 (B6, C6).** Choose RC-3 Invoicing from shipment confirmation, since each invoice carries the shipment date. A real sale in the wrong period is Cutoff.\n6. **Credits without returns (B7, C7).** Choose No control in the narrative addresses this risk. Credit memos post as soon as a clerk saves them, with no approval or comparison with the dock's return log. A return that never happened is Occurrence.",
+      "followups": [
+        "Why doesn't the receivables reconciliation catch wrong prices?",
+        "What control could address unsupported credit memos?",
+        "Why does FOB shipping point matter for cutoff?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00011.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Revenue Process Narrative.** This supplies every control choice. For each risk, find the step where the error would happen. Then check what the control compares, who can override it, and whether it acts before or after recording. Read every step, including those with no RC number.\n\n**Planning Notes.** The FOB shipping point term helps you judge which period a sale belongs to. The significant assertions and the presumed fraud risk give you the vocabulary for column C. The customer count, revenue forecast, materiality, ERP testing plan, and new product line change no answer.",
+      "followups": [
+        "Which assertions apply to revenue transactions?",
+        "What makes a control preventive or detective?",
+        "How do general IT controls support automated controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00011.tbs-concept": 1,
+    "TBS-AUD-00011.tbs-steps": 1,
+    "TBS-AUD-00011.tbs-exhibits": 1
+  }
+}

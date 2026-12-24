@@ -3,28 +3,28 @@
   "hash": "8383f300d8ea",
   "answers": [
     {
-      "id": "MCQ-BAR-01148.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01148.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $656,000. The liability covers the unused vacation and sick leave expected to be used, measured at the $32 rate as of the statement date, plus the leave used in December but not yet paid: (15,000 + 5,000) × $32 + 500 × $32 = $656,000.\n\n**$496,000.** This leaves out the sick leave: (15,000 + 500) × $32. That follows the old GASB 16 rule, which accrued sick leave only if it would be paid at termination. Under GASB 101, sick leave that is more likely than not to be used as time off is a liability too.\n\n**$616,000.** This measures the 20,000 unused hours at the $30 rate at which most of the leave was earned: 20,000 × $30 + $16,000. Unused leave is measured at the pay rate as of the statement date, $32, not the historical rate.\n\n**$640,000.** This leaves out the 500 hours of vacation used in the last week of December: 20,000 × $32. Leave that has been used but not yet paid is a liability, measured at the amount to be paid, 500 × $32 = $16,000.\n\n**$656,000.** This is the answer: $640,000 + $16,000 = $656,000.\n\nThe $33.60 rate that takes effect January 1, Year 3, is there to distract. A raise after the statement date does not change the measurement, and none of the choices uses it.",
+      "text": "The answer is $656,000. Price unused vacation and sick leave at the $32 year-end rate, then add leave used but unpaid.\n\n**$496,000.** This leaves out sick leave: (15,000 + 500) × $32. Under GASB 101, sick leave likely to be used as time off counts.\n\n**$616,000.** This prices the 20,000 unused hours at the old $30 rate: 20,000 × $30, plus the $16,000 of used, unpaid leave.\n\n**$640,000.** This omits the 500 hours used in December but unpaid, 500 × $32 = $16,000. That leave is still owed.\n\n**$656,000.** This is the answer: (15,000 + 5,000) × $32 = $640,000, plus $16,000.",
       "followups": [
         "Would salary-related payments add to this liability?",
         "How much of this would a governmental fund report?",
         "What if sick leave were also paid at termination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01148.mcq-concept.v1",
+      "id": "MCQ-BAR-01148.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how GASB 101 measures a compensated absences liability.\n\nThe idea: the liability is what the government expects to pay for leave already earned, so it uses the best current price of that leave, not what the leave cost when it was earned or what it may cost after a future raise.\n\nThe rules:\n\n- **Unused leave** is measured at each employee's **pay rate as of the statement date**.\n- **Leave used but not yet paid** is measured at the **amount to be paid**.\n- Both include **salary-related payments** directly and incrementally tied to paying the leave, such as the employer's share of Social Security and Medicare taxes (ignored in this question).\n\nGASB 101 also changed what counts. Under the old rules, sick leave was accrued only if it would be paid at termination. Now sick leave expected to be used as time off is a liability too.\n\n| Part | Hours | Rate | Amount |\n|---|--:|--:|--:|\n| Unused vacation expected to be used | 15,000 | $32 | $480,000 |\n| Unused sick leave expected to be used as time off | 5,000 | 32 | 160,000 |\n| Vacation used in December, not yet paid | 500 | 32 | 16,000 |\n| **Compensated absences liability** | | | **$656,000** |\n\nThe $30 historical rate and the $33.60 future rate both fall outside the rule. See [Measurement](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement-1).",
+      "text": "The liability is what the government expects to pay for leave already earned, at the current price.\n\n- **Unused leave** uses each employee's pay rate at the statement date.\n- **Leave used but not paid** uses the amount to be paid.\n- Both include salary-related payments directly and incrementally tied to the leave, such as the employer's Social Security and Medicare taxes.\n\nSick leave more likely than not to be used as time off counts, even if not paid at termination.\n\nSo the $30 past rate and the $33.60 future rate play no part.\n\nSee [Measurement](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement-1).",
       "followups": [
         "Which kinds of leave wait until they begin?",
         "What if some sick leave would become pension credit?",
         "Why does GASB 101 include sick leave not paid at termination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01148.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01148.mcq-explain-choices": 1,
-    "MCQ-BAR-01148.mcq-concept": 1,
+    "MCQ-BAR-01148.mcq-explain-choices": 2,
+    "MCQ-BAR-01148.mcq-concept": 2,
     "MCQ-BAR-01148.mcq-steps": 1
   }
 }

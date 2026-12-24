@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00060",
+  "hash": "827d7afe55b9",
+  "answers": [
+    {
+      "id": "TBS-BAR-00060.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Governmental fund balance is split by how tightly each amount is constrained.\n\n- **Nonspendable.** Not in spendable form, such as inventory, prepaids, and long-term receivables.\n- **Restricted.** Limited by outside parties or by another government's law.\n- **Committed.** Formal action by the highest decision-making level, taken before year-end.\n- **Assigned.** Intended for a purpose by the council or a delegate. In other governmental funds, a positive remainder is assigned.\n- **Unassigned.** The General Fund's residual. A stabilization amount that fails the committed test stays here.\n\nHere, each amount of both funds is sorted into one of these. See [The Five Classifications](/bar/governmental-transactions-and-items/fund-balances-and-components#the-five-classifications).",
+      "followups": [
+        "What is the difference between committed and assigned?",
+        "Why is a minimum fund balance policy not a classification?",
+        "Where do encumbrances show up in fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00060.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Nonspendable (B2, C2).** These are assets not in spendable form. In the General Fund, supplies of $180,000, prepaid insurance of $45,000, and the long-term advance of $400,000 total $625,000. In the Street Maintenance Fund, the road salt is $140,000.\n2. **Restricted (B3, C3).** In the General Fund, the grantor limits the $620,000 of grant cash to health clinics. In the street fund, state law restricts the $1,710,000 of unspent fuel tax to road maintenance.\n3. **Committed (B4, C4).** Only the November 12 fire station ordinance, $1,500,000, was formal action before year-end. The street fund has none, so enter 0.\n4. **Assigned, General Fund (B5).** Add the finance director's $350,000, the $90,000 office supplies encumbrance, and the $800,000 used to balance the Year 3 budget: $1,240,000.\n5. **Assigned, Street fund (C5).** The unrestricted, uncommitted $450,000 from transfers is assigned, because the fund is used for street maintenance.\n6. **Unassigned (B6, C6).** Subtract the other four classes from the General Fund's total of $9,000,000: $9,000,000 - $625,000 - $620,000 - $1,500,000 - $1,240,000 = $5,015,000. The street fund enters 0, because it has no deficit.\n7. **Fire station (entry 1).** The council's ordinance moves $1,500,000 out of unassigned fund balance into committed.\n\n```journal\nDr. Fund Balance (Unassigned)[e] 1,500,000\nCr. Fund Balance (Committed)[e] 1,500,000\n```\n\n8. **Stabilization (entry 2).** Check No Entry Required. A budget shortfall can happen any year, so the amount fails the committed test. It also cannot be assigned, so it stays unassigned.",
+      "followups": [
+        "Why is the clinic encumbrance not added to restricted?",
+        "Why does the library roof ordinance not count?",
+        "When would a stabilization amount be committed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00060.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**General Fund Balance Sheet.** Use total fund balance, and look for assets that are not spendable, as well as the restricted grant cash. The notes on inventory and the advance matter for the first row.\n\n**City Council Actions.** For each action, note the date, the type of action, and the purpose. Decide whether it is formal commitment, delegation, or a policy, and whether it happened before year-end. The actions of March 3 and November 12 also drive the two entries.\n\n**Memo from Finance Director.** Use the assignment, the encumbrances and their funding sources, and the grant's terms. The Street Maintenance Fund section gives the facts for column C: inventory, state fuel tax, and transfers.",
+      "followups": [
+        "What are the five fund balance classifications?",
+        "How do encumbrances affect fund balance classification?",
+        "Who can assign fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00060.tbs-concept": 1,
+    "TBS-BAR-00060.tbs-steps": 1,
+    "TBS-BAR-00060.tbs-exhibits": 1
+  }
+}

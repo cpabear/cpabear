@@ -3,33 +3,33 @@
   "hash": "99df7d5a6961",
   "answers": [
     {
-      "id": "MCQ-AUD-01054.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01054.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The opinion can be unmodified, though the error indicates a material weakness.\" The corrected statements are fairly presented, so the opinion can be unmodified. But Bear's controls missed a misstatement larger than materiality, and a material misstatement found by the auditor that the entity's controls would not have caught is an indicator of a material weakness.\n\n**The opinion must be modified, because the revenue misstatement exceeded materiality.** Management recorded the auditor's correcting entry, so the statements as issued are no longer misstated by the $700,000. The opinion depends on the uncorrected misstatements, and the stem says they are immaterial.\n\n**The misstatement drops out of the audit, because management corrected it.** The auditor keeps a record of corrected misstatements as well as uncorrected ones. A pattern of corrected misstatements can reveal a control deficiency, and a material one that the controls would not have caught says something serious about those controls, even after it is corrected.\n\n**The control failure is only a deficiency, because the corrected statements are fair.** Correcting the statements does not fix the control. The cutoff controls failed to catch a $700,000 error against $400,000 of materiality, which is an indicator of a material weakness, not a sign of a minor deficiency.\n\n**The opinion can be unmodified, though the error indicates a material weakness.** This is the answer. Two separate questions get two separate answers: the statements are fair after correction, and the control failure is evaluated for severity on its own. The auditor communicates a material weakness in writing to those charged with governance and to management.",
+      "text": "The answer is \"The opinion can be unmodified, though the error indicates a material weakness.\" The corrected statements are fair, but Bear's controls missed a misstatement larger than materiality.\n\n**The opinion must be modified, because the revenue misstatement exceeded materiality.** Management corrected it, so only immaterial uncorrected errors remain.\n\n**The misstatement drops out of the audit, because management corrected it.** The auditor keeps a record of corrected misstatements, which can reveal control problems.\n\n**The control failure is only a deficiency, because the corrected statements are fair.** Correcting the statements does not fix the control. A $700,000 miss against $400,000 materiality indicates a material weakness.\n\n**The opinion can be unmodified, though the error indicates a material weakness.** This is the answer. The statements and the control failure are judged separately. The weakness is communicated in writing.",
       "followups": [
         "What are the other indicators of a material weakness?",
         "When must the material weakness be communicated in writing?",
         "Would an issuer's auditor issue an adverse opinion on controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01054.mcq-concept.v1",
+      "id": "MCQ-AUD-01054.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how one misstatement can lead to two different conclusions: one about the financial statements and one about internal control.\n\n**The statements.** The opinion depends on whether the statements as issued are materially misstated. Once management records the correction, the $700,000 cutoff error no longer affects them. Bear's remaining uncorrected misstatements are immaterial, so the opinion can be unmodified.\n\n**The controls.** The auditor keeps a record of corrected misstatements too, for three reasons: a pattern of corrected misstatements can reveal a control deficiency; a material misstatement found by the auditor that the entity's controls would not have caught is an indicator of a material weakness, even after it is corrected; and the nature and number of misstatements may show the audit plan needs revising. The second reason fits Bear exactly. Its cutoff controls did not detect an error of $700,000 against $400,000 of materiality.\n\n| Question | What decides it | Bear's answer |\n|---|---|---|\n| Opinion on the statements | Uncorrected misstatements | Immaterial, so unmodified |\n| Severity of the control deficiency | What the controls failed to catch | Indicator of a material weakness |\n\nSo the auditor evaluates the severity of the cutoff deficiency and, as a material weakness, communicates it in writing to those charged with governance and to management. The chapter's Grizzly example makes the same point: management corrected all 14 revenue misstatements, but because the controls missed them, the auditor still evaluated whether the deficiencies amount to a material weakness. See [Accumulating Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#accumulating-misstatements).",
+      "text": "One misstatement leads to two separate conclusions.\n\n**The statements.** The opinion depends on whether the statements as issued are materially misstated. Once the error is corrected, it no longer affects them, and Bear's other misstatements are immaterial. So the opinion can be unmodified.\n\n**The controls.** A material misstatement found by the auditor that the entity's controls would not have caught indicates a material weakness, even after it is corrected. Bear's cutoff controls missed $700,000 against $400,000 materiality.\n\nSo the auditor evaluates the deficiency's severity and communicates the material weakness in writing to those charged with governance and management. See [Accumulating Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#accumulating-misstatements).",
       "followups": [
         "Can a restatement also indicate a material weakness?",
         "Does the material weakness change the audit's remaining procedures?",
         "Why keep corrected misstatements in the working papers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01054.mcq-explain-choices": 1,
-    "MCQ-AUD-01054.mcq-concept": 1,
+    "MCQ-AUD-01054.mcq-explain-choices": 2,
+    "MCQ-AUD-01054.mcq-concept": 2,
     "MCQ-AUD-01054.mcq-remember": 1
   }
 }

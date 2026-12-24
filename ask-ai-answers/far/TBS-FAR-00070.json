@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00070",
+  "hash": "fc872180f24c",
+  "answers": [
+    {
+      "id": "TBS-FAR-00070.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A subsequent event adjusts the year-end statements only if it gives evidence about a condition that existed at the balance sheet date.\n\n- **Recognized.** A condition that existed at year-end changes the amounts.\n- **Nonrecognized.** A condition that arose afterward is disclosed, not recorded.\n- **Stock splits.** Shares and per-share amounts are restated, even though the split is later.\n- **Period.** An SEC filer evaluates through the date of issuance.\n- **Reissue.** Later events are not recognized unless GAAP or a regulator requires it.\n\nVossberg's events each need their dates and causes checked. See [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period).",
+      "followups": [
+        "What makes an event recognized or nonrecognized?",
+        "When are statements available to be issued?",
+        "Why is a stock split applied retroactively?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00070.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Evaluation date (B2).** As an SEC filer, Vossberg uses March 2, Year 3, when the statements are issued in the Form 10-K.\n2. **Date disclosure (B3).** SEC filers are exempt, so it need not disclose the date through which it evaluated subsequent events.\n3. **Court ruling in S-3 (B4).** It came after issuance, so it is Not recognized; disclosed if needed to keep the statements from being misleading.\n4. **VS-7 and rebate (second table, B2, B3).** Both reflect year-end conditions, so choose Recognized: adjust Year 2 amounts.\n5. **Notes and Brennock (second table, B4, B6).** Borrowing and the flood arose later: Nonrecognized: disclose without adjusting Year 2 amounts.\n6. **Split and Sedgefield (second table, B5, B7).** For the split, restate share and per-share amounts retroactively, and disclose. Sedgefield came after March 2, so it is Neither recognized nor disclosed in the Year 2 statements.\n7. **Write-down (third table, B2; entry 1).** Net realizable value is $780 - $30 = $750, and 2,000 units are $150 below cost, or $300,000. Debit Cost of goods sold and credit Inventory for $300,000.\n8. **Rebates (third table, B3; entry 2).** The report fixes $162,000, so add $22,000 to the $140,000. Debit Sales revenue and credit Accrued customer rebates for $22,000.\n9. **EPS (third table, B4).** After tax, the adjustments are $322,000 × 75% = $241,500. Income is $8,641,500 - $241,500 = $8,400,000. Divided by 6,000,000 split-adjusted shares, EPS is $1.40.\n10. **Brennock entry (entry 3).** The flood came after year-end, so the answer is No entry required.",
+      "followups": [
+        "How would the answer differ for a private company?",
+        "Why does the rebate reduce revenue?",
+        "Why is the Brennock loss disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00070.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Reporting Calendar.** Use it to choose the evaluation date and what Vossberg discloses about that date. The May filing matters for how the court ruling is treated in the reissued statements.\n\n**Controller's Log of Events.** For each event, ask whether its cause existed on December 31, Year 2, and whether it came before the statements went out. The January sale and rebate items also supply numbers for the inventory and rebate amounts. The Brennock entry supplies the facts for entry 3, and the split affects EPS.\n\n**Year 2 Ledger Data.** Use the units, FIFO cost, accrued rebate, net income, shares and tax rate for the amounts and entries. The year-end stock price is not needed.",
+      "followups": [
+        "How long must an SEC filer evaluate events?",
+        "What is net realizable value?",
+        "How is basic EPS computed after a split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00070.tbs-concept": 1,
+    "TBS-FAR-00070.tbs-steps": 1,
+    "TBS-FAR-00070.tbs-exhibits": 1
+  }
+}

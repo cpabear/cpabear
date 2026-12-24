@@ -3,33 +3,33 @@
   "hash": "6082b2a6ed92",
   "answers": [
     {
-      "id": "MCQ-ISC-00406.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00406.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Build, Acquire and Implement (BAI). Selecting, buying, configuring, and installing the new ERP system, running the project, and controlling the changes as it goes live are management's work of acquiring a solution and putting it in place.\n\n**Evaluate, Direct and Monitor (EDM).** EDM is the governance domain. The board's decision to replace the aging accounting system belongs here, which is why the stem mentions it. But the question asks about the IT team, and selecting, buying, and installing a system is management's work.\n\n**Align, Plan and Organize (APO).** APO is where management plans and organizes I&T in line with the board's direction, for example through strategy, architecture, and budgets. A plan to replace the system would start here. The IT team has moved past planning to acquiring and implementing a solution.\n\n**Build, Acquire and Implement (BAI).** This is the answer. BAI is the management domain for building or acquiring solutions and putting them in place, including running the project and controlling the changes it brings. All of the IT team's activities, from selection through go-live, fit.\n\n**Deliver, Service and Support (DSS).** DSS covers delivering and operating I&T services, such as the service desk's support after go-live. That support is in the stem as a contrast. The question asks about acquiring and implementing the system, not running it afterward.",
+      "text": "The answer is Build, Acquire and Implement (BAI). Selecting, buying, installing, and switching over to a new system is acquiring and implementing a solution.\n\n**Evaluate, Direct and Monitor (EDM).** This is governance. The board's decision to replace the system belongs here, not the IT team's work.\n\n**Align, Plan and Organize (APO).** This covers planning, such as strategy and architecture. The team has moved past planning.\n\n**Build, Acquire and Implement (BAI).** This is the answer. It includes running the project and controlling changes through go-live.\n\n**Deliver, Service and Support (DSS).** This runs services, such as the service desk after go-live.",
       "followups": [
         "Which domain would the service desk's work fall in?",
         "What does the MEA domain cover?",
         "Is the board's replacement decision EDM or APO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00406.mcq-concept.v1",
+      "id": "MCQ-ISC-00406.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests COBIT 2019's five domains, and especially how the four management domains divide the life of a technology solution.\n\nThe idea: COBIT sorts its 40 governance and management objectives by who does the work and what kind of work it is. Governance, usually the board, evaluates, directs, and monitors. Management then works through a cycle for each solution: plan it, build it, run it, and monitor it.\n\n| Kind of work | Domain | At Bear Co. |\n|---|---|---|\n| Govern: evaluate, direct, monitor | Evaluate, Direct and Monitor (EDM) | The board directs management to replace the system |\n| Plan | Align, Plan and Organize (APO) | Planning and organizing I&T in line with the direction |\n| Build | **Build, Acquire and Implement (BAI)** | Select, buy, configure, and install the ERP system; run the project; control changes |\n| Run | Deliver, Service and Support (DSS) | The service desk supports users after go-live |\n| Monitor | Monitor, Evaluate and Assess (MEA) | Management checks performance and compliance |\n\nThe stem places the board's decision before the IT team's work and the service desk's support after it, so the IT team's activities sit in the middle of the cycle. Selecting and buying a system is acquiring, configuring and installing it is implementing, and running the project and controlling changes as it goes live are part of the same domain. The answer is Build, Acquire and Implement. See [COBIT 2019](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019).",
+      "text": "COBIT sorts work by type. The board governs: it evaluates, directs, and monitors. Management then plans, builds, runs, and monitors, each in its own domain.\n\n| Work | Domain |\n|---|---|\n| Govern | EDM |\n| Plan | APO |\n| **Build** | **BAI** |\n| Run | DSS |\n| Monitor | MEA |\n\nThe IT team's selecting, buying, configuring, and installing the ERP system, and controlling changes at go-live, are building and implementing. See [COBIT 2019](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019).",
       "followups": [
         "What separates governance from management in COBIT?",
         "Where would a data center continuity plan fall?",
         "Why do both EDM and MEA include monitoring?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00406.mcq-explain-choices": 1,
-    "MCQ-ISC-00406.mcq-concept": 1,
+    "MCQ-ISC-00406.mcq-explain-choices": 2,
+    "MCQ-ISC-00406.mcq-concept": 2,
     "MCQ-ISC-00406.mcq-remember": 1
   }
 }

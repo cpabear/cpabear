@@ -3,33 +3,33 @@
   "hash": "10449053b2e9",
   "answers": [
     {
-      "id": "MCQ-AUD-00168.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00168.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is investigate the root cause of the deficiency. Once a firm concludes that monitoring findings indicate a deficiency, SQMS 1 has it assess the deficiency's severity and pervasiveness, investigate its root cause, and design and implement remedial actions, then check that they worked.\n\n**Investigate the root cause of the deficiency.** This is the answer. Root-cause analysis matters because the right fix depends on why the problem arose. Missing going concern documentation on several files could come from a lack of training, a poor template, or time pressure, and each calls for a different response.\n\n**Conclude that its system does not provide reasonable assurance.** A deficiency does not by itself mean the system has failed. The firm assesses the deficiency's severity and pervasiveness, and the annual evaluation weighs them. Depending on how severe and pervasive the deficiency is, and whether it has been remediated, the system may still provide reasonable assurance, or provide it except for matters related to the deficiency.\n\n**Report the deficiency to the PCAOB on Form QC.** Form QC is the annual report that the PCAOB's QC 1000 requires of registered firms. This firm is not registered with the PCAOB, so it follows SQMS 1, which has no such filing.\n\n**Reissue its audit reports on the engagements with the deficient files.** SQMS 1 does not call for reissuing reports. If a firm finds that a necessary procedure was omitted, it assesses whether the omission affects its ability to support the opinion that was issued.",
+      "text": "The answer is investigate the root cause of the deficiency. SQMS 1 requires this once a firm concludes it has a deficiency, along with judging its severity and pervasiveness and fixing it.\n\n**Investigate the root cause of the deficiency.** This is the answer. The right fix depends on why it happened: poor training, a weak template, or time pressure.\n\n**Conclude that its system does not provide reasonable assurance.** One deficiency does not mean the system failed. The firm first assesses how severe and pervasive it is, and whether it was fixed.\n\n**Report the deficiency to the PCAOB on Form QC.** Form QC belongs to the PCAOB's QC 1000. This firm is not registered with the PCAOB.\n\n**Reissue its audit reports on the engagements with the deficient files.** SQMS 1 does not call for reissuing reports. If a procedure was omitted, the firm assesses whether its opinion is still supported.",
       "followups": [
         "What are the four steps after monitoring finds something?",
         "How does a firm judge whether a deficiency is pervasive?",
         "How does the firm know its remediation worked?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00168.mcq-concept.v1",
+      "id": "MCQ-AUD-00168.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what SQMS 1 requires once monitoring turns up a problem.\n\nThe idea: monitoring is only useful if the firm acts on it, and acting well means fixing the cause, not the symptom. A firm that simply tells everyone to document going concern evaluations more carefully will see the same gap next year if the real cause was a poor template.\n\nWhen monitoring identifies findings, the firm:\n\n1. evaluates whether the findings indicate a **deficiency** in the system;\n2. assesses the **severity and pervasiveness** of each deficiency;\n3. investigates its **root cause**; and\n4. designs and implements **remedial actions**, then checks whether they worked.\n\nSeverity and pervasiveness then feed the annual evaluation, where the individual with ultimate responsibility reaches one of three conclusions about the system. A single deficiency does not decide that conclusion on its own.\n\nApplied here, the firm has finished the first step: it concluded that the missing going concern documentation is a deficiency. Investigating the root cause is a required step. Concluding that the system does not provide reasonable assurance skips the assessment of severity and pervasiveness. Form QC belongs to QC 1000, which does not reach a firm that is not registered with the PCAOB. Reissuing reports is not part of the remediation process.\n\nThe chapter's Ursa Security example shows the payoff: root-cause analysis found that staff had not been trained on new risk assessment templates, so the firm required training, updated its templates, and checked the next round of inspected files. See [Monitoring and Remediation](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#monitoring-and-remediation).",
+      "text": "Monitoring is useful only if the firm fixes the cause, not the symptom. When monitoring produces findings, the firm:\n\n1. decides whether they indicate a **deficiency** in its quality management system;\n2. assesses the deficiency's **severity and pervasiveness**;\n3. investigates its **root cause**; and\n4. designs **remedial actions** and checks that they worked.\n\nSeverity and pervasiveness feed the annual evaluation. One deficiency does not decide it alone. Here the firm has found a deficiency, so root-cause investigation comes next. See [Monitoring and Remediation](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#monitoring-and-remediation).",
       "followups": [
         "What makes a finding a deficiency in the first place?",
         "Do peer reviews feed the same remediation process?",
         "How are engagements chosen for the firm's inspections?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00168.mcq-explain-choices": 1,
-    "MCQ-AUD-00168.mcq-concept": 1,
+    "MCQ-AUD-00168.mcq-explain-choices": 2,
+    "MCQ-AUD-00168.mcq-concept": 2,
     "MCQ-AUD-00168.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00273.mcq-concept.v1",
+      "id": "MCQ-REG-00273.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the alternative valuation date for inherited property.\n\nInherited property normally takes a basis equal to its fair market value at the date of death. The estate tax is figured on the same values, so an estate whose assets fall in value soon after death would pay tax on value the heirs never receive. The alternative valuation date lets the executor value the estate later instead. The rules:\n\n- The executor may elect it only if it reduces both the value of the gross estate and the estate tax.\n- The election applies to all of the estate's property, not asset by asset.\n- Each asset is valued at the earlier of 6 months after death or the date it is distributed or sold.\n\nThe heir's basis follows the value the estate uses. For Jamie's stock:\n\n| Date | Value |\n|---|---:|\n| Date of death | $100,000 |\n| Distributed to Jamie, 4 months after death | 92,000 |\n| 6 months after death | 85,000 |\n\nThe stock left the estate at 4 months, earlier than the 6-month date, so it is valued at $92,000, and that is Jamie's basis. The $85,000 value would apply only to property still in the estate at 6 months. See [Alternative Valuation Date](/reg/property-transactions/determination-of-basis#alternative-valuation-date).",
+      "text": "Heirs normally take value at death. The executor may instead elect the alternative valuation date, if it reduces both the gross estate and the estate tax. It covers all estate property.\n\nEach asset is then valued at the earlier of 6 months after death or the date it is distributed or sold. The heir's basis follows the estate's value. Jamie's stock left at 4 months, so the $85,000 value at 6 months does not apply. See [Alternative Valuation Date](/reg/property-transactions/determination-of-basis#alternative-valuation-date).",
       "followups": [
         "Why must the election lower both the estate and the tax?",
         "What if the estate had sold the stock at 3 months?",
         "Does the election change Jamie's holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00273.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00273.mcq-explain-choices": 1,
-    "MCQ-REG-00273.mcq-concept": 1,
+    "MCQ-REG-00273.mcq-concept": 2,
     "MCQ-REG-00273.mcq-steps": 1
   }
 }

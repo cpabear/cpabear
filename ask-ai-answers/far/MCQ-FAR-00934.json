@@ -3,33 +3,33 @@
   "hash": "13f3566d3221",
   "answers": [
     {
-      "id": "MCQ-FAR-00934.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00934.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Understated; overstated.\" A recovery takes two entries: reinstate the account (debit receivables, credit the allowance), then record the collection (debit cash, credit receivables). Skipping the first leaves receivables and the allowance each $1,400 too low, and adjusting the allowance at year-end then charges $1,400 too much to expense.\n\n**No effect; no effect.** Cash is right, but the $1,400 credit went to receivables instead of the allowance. Both of those accounts are affected, and so is the expense that adjusts the allowance.\n\n**Understated; no effect.** This sees the receivables effect but misses the allowance. Reinstatement would have credited the allowance $1,400. Without it, the year-end adjustment needs $1,400 more expense to reach the required balance.\n\n**Understated; overstated.** This is the answer. Receivables are $1,400 too low because the collection reduced them without the reinstatement that should have raised them first. The allowance lacks the $1,400 credit, and since the required balance comes from an aging the error does not affect, the year-end adjustment overstates expense by $1,400.\n\n**Understated; understated.** This runs the expense effect the wrong way. The allowance is missing the $1,400 credit that reinstatement would have given it, so the adjustment needs more expense, not less.\n\nThe credit balance in Sloth Bear's subledger account is the clue. The correction is the missing reinstatement:\n\n```journal\nDec 31, Year 2\nDr. Accounts receivable[a] 1,400\nCr. Allowance for credit losses[ca] 1,400\n```",
+      "text": "The answer is \"Understated; overstated.\" Polar skipped the reinstatement, so receivables and the allowance are each $1,400 too low. The year-end adjustment then charges too much expense.\n\n**No effect; no effect.** Cash is right, but the $1,400 credit went to receivables instead of the allowance, so both are affected.\n\n**Understated; no effect.** This misses the allowance. It is short $1,400, so reaching the required balance takes $1,400 more expense.\n\n**Understated; overstated.** This is the answer. Receivables are $1,400 too low, and credit loss expense is $1,400 too high.\n\n**Understated; understated.** A missing credit to the allowance raises the expense needed. It does not lower it.",
       "followups": [
         "What if the error were found before the year-end adjustment?",
         "How does this error affect net income for Year 2?",
         "Why does a customer credit balance signal a problem?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00934.mcq-concept.v1",
+      "id": "MCQ-FAR-00934.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "A recovery is a written-off account that the customer pays after all. The chapter records it in two steps, and the order matters. First, reinstate the account, undoing the write-off:\n\n```journal\nYear 2\nDr. Accounts receivable[a] 1,400\nCr. Allowance for credit losses[ca] 1,400\n```\n\nThen record the collection:\n\n```journal\nYear 2\nDr. Cash[a] 1,400\nCr. Accounts receivable[a] 1,400\n```\n\nNet, cash rises and the allowance rises, while receivables end where they started.\n\nPolar recorded only the second entry. Cash is right, but Sloth Bear's account had been written off to zero, so crediting it leaves a $1,400 credit balance, and gross receivables are $1,400 too low. The allowance never got its $1,400 credit.\n\nThe year-end adjustment carries the error into expense. Polar adjusts the allowance to a required balance from its aging of customers' debit balances, which the error does not touch. Starting $1,400 lower, the allowance needs $1,400 more expense to get there. So gross receivables are understated and credit loss expense is overstated, each by $1,400.\n\nThe same logic is why the chapter's receivables rollforward needs a line for recoveries reinstated: reinstatement debits receivables before the collection credits them, and leaving it out makes the rollforward wrong. See [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
+      "text": "A recovery takes two entries. First reinstate the account:\n\n```journal\nYear 2\nDr. Accounts receivable[a] 1,400\nCr. Allowance for credit losses[ca] 1,400\n```\n\nThen record the collection:\n\n```journal\nYear 2\nDr. Cash[a] 1,400\nCr. Accounts receivable[a] 1,400\n```\n\nPolar made only the second. Sloth Bear's account shows a $1,400 credit, gross receivables are $1,400 too low, and the allowance never got its $1,400.\n\nThe year-end adjustment then needs $1,400 more expense to reach the required balance, which the error does not affect.\n\nSee [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
       "followups": [
         "Why is a recovery an increase line in the allowance rollforward?",
         "What happens to net receivables after this error?",
         "How does a write-off affect the allowance and receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00934.mcq-explain-choices": 1,
-    "MCQ-FAR-00934.mcq-concept": 1,
+    "MCQ-FAR-00934.mcq-explain-choices": 2,
+    "MCQ-FAR-00934.mcq-concept": 2,
     "MCQ-FAR-00934.mcq-remember": 1
   }
 }

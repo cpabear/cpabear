@@ -3,33 +3,33 @@
   "hash": "6962b977d753",
   "answers": [
     {
-      "id": "MCQ-AUD-00484.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00484.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Incompleteness, because the year-end adjustments are left out.\" A filter on posting date from January 1 through December 31, Year 2, stops at December 31. Kodiak's year-end adjusting entries are posted in mid-January, Year 3, with an effective date of December 31, Year 2, so they belong to Year 2 but fall outside the filter.\n\n**Inaccuracy, because January postings will show the wrong amounts.** Nothing suggests the amounts are wrong. The problem is which entries the filter includes, not how the included entries are stated.\n\n**Inauthenticity, because entries posted after year-end are not genuine.** Posting adjusting entries after year-end with a year-end effective date is a normal part of closing. The entries are genuine; they are simply missing from the extract.\n\n**Incompleteness, because the year-end adjustments are left out.** This is the answer. The population for journal entry testing should include every entry that affects Year 2, and the posting-date filter drops the period-end adjustments. Those entries, made outside routine processing, are among the most at risk of management override, so the gap goes to the heart of the test. The auditor has the extract rerun on effective date and reconciles the entries to the change in the trial balance for the year.\n\n**Management bias, because Kodiak's staff chose the date filter.** Nothing suggests the filter was chosen to shape the results. A routine date filter that misses entries posted after year-end makes the population incomplete, whoever set it.",
+      "text": "The answer is \"Incompleteness, because the year-end adjustments are left out.\" The filter keeps entries posted in Year 2, but these are posted in mid-January, Year 3.\n\n**Inaccuracy, because January postings will show the wrong amounts.** No amount is wrong. The issue is which entries are included.\n\n**Inauthenticity, because entries posted after year-end are not genuine.** Posting adjustments after year-end is normal closing work, so these entries are genuine but missing.\n\n**Incompleteness, because the year-end adjustments are left out.** This is the answer. They affect Year 2 and carry a high override risk. The auditor reruns the extract on effective date.\n\n**Management bias, because Kodiak's staff chose the date filter.** Nothing suggests the filter was chosen to shape results.",
       "followups": [
         "How does reconciling to the trial balance confirm completeness?",
         "Why are year-end adjusting entries high risk?",
         "What other boundary conditions could cut off entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00484.mcq-concept.v1",
+      "id": "MCQ-AUD-00484.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines **validating query criteria** with the four attributes of reliable data.\n\nThe idea in plain English: a date filter is a boundary, and boundaries are where populations leak. When data come from a query, the auditor tests boundary conditions, such as date ranges and account codes, to make sure the filter captures the full population.\n\nJournal entries carry two dates:\n\n| Date | Meaning | For Kodiak's year-end adjustments |\n|---|---|---|\n| Posting date | When the entry was entered in the system | Mid-January, Year 3 |\n| Effective date | The period the entry affects | December 31, Year 2 |\n\nA filter on posting date from January 1 through December 31, Year 2, catches entries entered during Year 2. Year-end adjustments entered in January, Year 3, affect Year 2 but fall outside the filter. The extract is therefore incomplete for its purpose, and the missing entries are among the most important ones for journal entry testing: period-end entries made outside routine processing, where management override is most likely.\n\nAgainst the four attributes, this is completeness. The amounts are not wrong (accuracy), the entries are genuine (authenticity), and nothing suggests the filter was chosen to shape results (bias). The fix is to rerun the extract on effective date and reconcile the entries to the change in the trial balance for the year.\n\nSee [Validating Search or Query Criteria](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#validating-search-or-query-criteria).",
+      "text": "When data come from a query, the auditor tests its boundaries, such as date ranges and account codes, to make sure it captures the whole population.\n\nA journal entry has two dates. The **posting date** is when it was entered. The **effective date** is the date that places it in a period.\n\nKodiak's year-end adjustments are effective December 31, Year 2, but posted in mid-January, Year 3. A filter on Year 2 posting dates drops them, so the extract is incomplete. These are important entries to lose, because management override is most likely in period-end entries made outside routine processing. The fix is to extract by effective date and reconcile to the change in the trial balance.\n\nSee [Validating Search or Query Criteria](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#validating-search-or-query-criteria).",
       "followups": [
         "What does reperforming the extraction involve?",
         "Which attribute would a wrong amount threaten instead?",
         "How did Bear Co.'s query miss adjusting entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00484.mcq-explain-choices": 1,
-    "MCQ-AUD-00484.mcq-concept": 1,
+    "MCQ-AUD-00484.mcq-explain-choices": 2,
+    "MCQ-AUD-00484.mcq-concept": 2,
     "MCQ-AUD-00484.mcq-remember": 1
   }
 }

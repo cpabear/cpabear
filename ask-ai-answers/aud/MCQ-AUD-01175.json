@@ -3,33 +3,33 @@
   "hash": "730b4d967c1d",
   "answers": [
     {
-      "id": "MCQ-AUD-01175.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01175.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to add a paragraph describing the departure and its $120,000 effect. A compilation report keeps its standard wording and discloses a known departure from GAAP in a separate paragraph, with its effects when management has determined them.\n\n**Express a qualified conclusion that describes the departure.** A compilation report gives no opinion or conclusion, so there is nothing to qualify. A qualified conclusion belongs to a review, which gives limited assurance.\n\n**Add a paragraph describing the departure and its $120,000 effect.** This is the answer. Measuring inventory at selling price less 10% instead of at the lower of cost and net realizable value is a material departure from GAAP, and management will not revise it. Birch & Burrow concluded that a paragraph can communicate the problem, so the paragraph states what GAAP requires, what Panda did, and that following GAAP would decrease inventory and stockholders' equity by $120,000.\n\n**Add a paragraph describing the departure but omitting its effect.** The paragraph must give the effects when management has determined them or the accountant knows them from the compilation work. Panda's management calculated the $120,000, so leaving it out would withhold the figure users most need. The accountant may stop at \"the effects have not been determined\" only when that is true.\n\n**Withdraw from the engagement, since the report cannot describe a departure.** A compilation report can describe a departure; that is what the separate paragraph is for. Withdrawal is required only when a paragraph would not adequately communicate the deficiencies in the statements taken as a whole, and Birch & Burrow concluded that one would.",
+      "text": "The answer is to add a paragraph describing the departure and its $120,000 effect. A compilation report keeps its standard wording and discloses a known departure from GAAP in a separate paragraph.\n\n**Express a qualified conclusion that describes the departure.** A compilation has no conclusion to qualify. That belongs to a review.\n\n**Add a paragraph describing the departure and its $120,000 effect.** This is the answer. Management calculated the effect, so the paragraph says what GAAP requires, what Panda did, and that GAAP would decrease inventory and equity by $120,000.\n\n**Add a paragraph describing the departure but omitting its effect.** Effects must be given when management has determined them or the accountant knows them from the work.\n\n**Withdraw from the engagement, since the report cannot describe a departure.** It can. Withdrawal is required only when a paragraph would not adequately communicate the deficiencies.",
       "followups": [
         "What if management had not calculated the overstatement?",
         "When would a paragraph not be enough, forcing withdrawal?",
         "How would a review report handle this same departure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01175.mcq-concept.v1",
+      "id": "MCQ-AUD-01175.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a compilation report handles statements the accountant knows are wrong. A compilation gives no assurance, but the accountant still cannot let its name sit beside statements it knows depart materially from the framework without telling readers. Since there is no opinion or conclusion to modify, the report adds a paragraph instead.\n\nThe rule under AR-C 80 runs in steps:\n\n1. The accountant asks management to correct the departure.\n2. If management declines, the accountant considers whether modifying the report is enough to disclose it.\n3. If it is, the report keeps its standard wording and adds a separate paragraph describing the departure, with its effects if management has determined them or the accountant knows them from the compilation work. The accountant is not required to determine the effects; if no one has, the paragraph says they have not been determined.\n4. If a paragraph cannot adequately communicate the deficiencies, the accountant withdraws.\n\nThe chapter's sample shows the shape: \"Accounting principles generally accepted in the United States of America require that land be stated at cost. Management has informed us that Panda Industries has stated its land at appraised value and that, if accounting principles generally accepted in the United States of America had been followed, the land account and stockholders' equity would have been decreased by $250,000.\"\n\nPanda's inventory follows the same path. Management declined to revise, Birch & Burrow judged a paragraph adequate, and management calculated the overstatement, so the paragraph describes the departure and its $120,000 effect. See [Known Departures in a Compilation Report](/aud/attestation-and-review-engagements/sample-accountant-reports#known-departures-in-a-compilation-report).",
+      "text": "A compilation gives no assurance, but the accountant cannot let its name sit beside statements it knows depart materially from the framework. With no conclusion to modify, the report adds a paragraph.\n\n1. The accountant asks management to correct the departure.\n2. If management declines, the accountant considers whether modifying the report is enough.\n3. If it is, a separate paragraph describes the departure, with its effects if management has determined them or the accountant knows them from the compilation work. Otherwise it says they were not determined.\n4. If a paragraph cannot adequately communicate the deficiencies, the accountant withdraws.\n\nPanda's case is step 3, with a known $120,000 effect. See [Known Departures in a Compilation Report](/aud/attestation-and-review-engagements/sample-accountant-reports#known-departures-in-a-compilation-report).",
       "followups": [
         "Does the departure paragraph change the report's first paragraph?",
         "Is inadequate disclosure handled the same way?",
         "Must the accountant verify management's $120,000 calculation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01175.mcq-explain-choices": 1,
-    "MCQ-AUD-01175.mcq-concept": 1,
+    "MCQ-AUD-01175.mcq-explain-choices": 2,
+    "MCQ-AUD-01175.mcq-concept": 2,
     "MCQ-AUD-01175.mcq-remember": 1
   }
 }

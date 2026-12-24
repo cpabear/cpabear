@@ -3,33 +3,33 @@
   "hash": "9250f9d80b82",
   "answers": [
     {
-      "id": "MCQ-BAR-00167.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00167.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is production, because its late scheduling forced the rush. Responsibility follows control: a variance belongs to the manager who could have influenced it, which is not always the department whose report shows it.\n\n**Purchasing, because it placed the order and paid the price.** Purchasing usually answers for the materials price variance, and the variance appears in its report. But here it had no choice. A request the day before the fabric was due left only the local supplier at express prices, so purchasing could not have avoided the cost.\n\n**Production, because its late scheduling forced the rush.** This is the answer. The $6,000 came from production's late request, not from any buying decision. Had production finished its schedule on time, purchasing could have ordered on normal lead time at the standard price. The manager who could have prevented the cost is the production scheduler.\n\n**Sales, because customer demand set the production schedule.** Nothing in the facts suggests that demand changed unexpectedly. The rush came from production finishing its own schedule late, which sales did not control.\n\n**No one, because the supplier's price was uncontrollable.** The express price was avoidable. The fabric met specifications and the market price did not change, so ordering on time would have cost the standard price. A lasting, market-wide price increase would be a different story, pointing to an update of the standard, but the facts rule it out.\n\nCharging the variance to purchasing would penalize a manager for a cost it could not avoid and would hide the scheduling problem that caused it.",
+      "text": "The answer is production, because its late scheduling forced the rush. A variance belongs to whoever could have controlled its cause.\n\n**Purchasing, because it placed the order and paid the price.** Purchasing usually answers for price variances, but the late request left it no choice.\n\n**Production, because its late scheduling forced the rush.** This is the answer. An on-time schedule would have allowed a normal order at the standard price.\n\n**Sales, because customer demand set the production schedule.** Nothing shows that demand changed. Production finished its own schedule late.\n\n**No one, because the supplier's price was uncontrollable.** The express price was avoidable. The market price did not change.",
       "followups": [
         "When does a price variance belong to purchasing?",
         "What if the market price of fabric had risen?",
         "Who usually answers for the materials quantity variance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00167.mcq-concept.v1",
+      "id": "MCQ-BAR-00167.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to assign responsibility for a variance.\n\nThe principle is that responsibility follows control. A variance is useful only if it reaches the manager who can act on it, so it is charged to whoever could have influenced its cause. Usually that is the department where it appears: purchasing for materials price, production for materials quantity and labor efficiency, sales and marketing for the sales variances. But a cause in one department can produce a variance in another's report, and then the variance follows the cause.\n\n| Question | Black Bear's facts |\n|---|---|\n| Where does the variance appear? | Purchasing's report, as a $6,000 unfavorable materials price variance |\n| What caused it? | Production asked for fabric the day before it was needed |\n| Could purchasing have avoided it? | No: only the express supplier could deliver in time |\n| Could production have avoided it? | Yes: an on-time schedule allows a normal order at the standard price |\n\nThe facts also rule out the other usual causes of a price variance. The fabric met specifications, so it was not a change in quality grade, and the market price did not change, so it was not a supplier increase. What remains is a rush order caused by production's scheduling, which is why the answer is production, because its late scheduling forced the rush. See [Who Is Responsible](/bar/business-analysis-historical/mix-yield-and-sales-variances#who-is-responsible).",
+      "text": "Responsibility follows control. A variance is charged to the manager who could have influenced its cause.\n\nUsually that is the department where it appears, such as purchasing for materials price. But one department's action can create a variance in another's report. Then the variance follows the cause.\n\nHere it shows up in purchasing's report, but production's late request caused it. Quality and market price did not change, which rules out other common causes.\n\nSee [Who Is Responsible](/bar/business-analysis-historical/mix-yield-and-sales-variances#who-is-responsible).",
       "followups": [
         "Who answers for a production volume variance?",
         "What are common causes of a materials price variance?",
         "Would the answer change if purchasing had ordered late?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00167.mcq-explain-choices": 1,
-    "MCQ-BAR-00167.mcq-concept": 1,
+    "MCQ-BAR-00167.mcq-explain-choices": 2,
+    "MCQ-BAR-00167.mcq-concept": 2,
     "MCQ-BAR-00167.mcq-remember": 1
   }
 }

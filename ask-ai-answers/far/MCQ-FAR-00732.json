@@ -3,33 +3,33 @@
   "hash": "20522c5a7b75",
   "answers": [
     {
-      "id": "MCQ-FAR-00732.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00732.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a change in its interest in the foundation's net assets.\" Polar appoints the foundation's board and has an ongoing economic interest in its net assets, so the two are financially interrelated, and the beneficiary of an interrelated recipient reports an interest in the recipient's net assets.\n\n**As a receivable from the foundation and contribution revenue.** This is how a specified beneficiary reports a gift held by a recipient it is not financially interrelated with. Polar and the foundation are interrelated, so Polar uses its interest in the foundation's net assets instead.\n\n**Not at all until the foundation transfers the cash to it.** A beneficiary recognizes nothing only when the donor explicitly gave the recipient variance power. Kodiak did not give the foundation the power to redirect the gift, so Polar recognizes its right to it now.\n\n**As a conditional promise to give, disclosed in the notes.** The gift has no barrier and no right of return or release. It is an unconditional gift that the foundation holds for Polar, so there is nothing conditional to disclose.\n\n**As a change in its interest in the foundation's net assets.** This is the answer. Both tests for a financial interrelationship are met: Polar can influence the foundation's operating and financial decisions by appointing its board, and it has an ongoing economic interest in the foundation's net assets. The foundation records the $150,000 as its own contribution revenue, which raises its net assets, and Polar increases its interest in those net assets by $150,000.",
+      "text": "The answer is \"As a change in its interest in the foundation's net assets.\" Polar appoints the foundation's board and has an ongoing economic interest in its net assets, so they are financially interrelated.\n\n**As a receivable from the foundation and contribution revenue.** A beneficiary uses this when it is not interrelated with the recipient.\n\n**Not at all until the foundation transfers the cash to it.** That applies when the donor gave the recipient variance power. Kodiak did not.\n\n**As a conditional promise to give, disclosed in the notes.** The gift has no barrier and no right of return, so it is not conditional.\n\n**As a change in its interest in the foundation's net assets.** This is the answer. The foundation records $150,000 of contribution revenue, and Polar's interest rises by $150,000.",
       "followups": [
         "What does the foundation record for the $150,000?",
         "What if the university did not appoint the foundation's board?",
         "When is Polar's interest in the foundation reduced?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00732.mcq-concept.v1",
+      "id": "MCQ-FAR-00732.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a specified beneficiary reports a gift held for it by a recipient, and why a financial interrelationship changes the method.\n\nTwo entities are **financially interrelated** when both are true: one can influence the other's operating and financial decisions, and one has an ongoing economic interest in the other's net assets. A university and the foundation that exists to raise money for it are the standard example. Polar appoints the foundation's board (influence) and has an ongoing economic interest in its net assets (economic interest).\n\nWhen the recipient and beneficiary are interrelated, the foundation records gifts as its own contribution revenue, and the university reports an **interest in the foundation's net assets**, adjusted for its share of the change in them. It works much like the equity method: the beneficiary's asset tracks the other entity's net assets.\n\n| Relationship | Recipient (foundation) | Specified beneficiary (Polar) |\n|---|---|---|\n| Financially interrelated | Contribution revenue | Increase in its interest in the foundation's net assets |\n| Not interrelated, no variance power | Liability to the beneficiary | Receivable and contribution revenue |\n| Not interrelated, recipient has variance power | Contribution revenue | Nothing until distributed or promised |\n\nHere the foundation's net assets rise by $150,000 when it records the gift, and Polar's interest rises by the same amount. See [Transfers Through Intermediaries](/far/specialized-reporting/not-for-profit-accounting#transfers-through-intermediaries).",
+      "text": "Two entities are **financially interrelated** when one can influence the other's operating and financial decisions, and one has an ongoing economic interest in the other's net assets. A university and its fundraising foundation are the standard example.\n\nThen the foundation records gifts as its own contribution revenue. The university records its **interest in the foundation's net assets** and adjusts it as those net assets change, much like the equity method. Here both rise by $150,000.\n\nSee [Transfers Through Intermediaries](/far/specialized-reporting/not-for-profit-accounting#transfers-through-intermediaries).",
       "followups": [
         "What does Polar record when the foundation pays it?",
         "What if Polar had no economic interest in the foundation?",
         "Why is this similar to the equity method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00732.mcq-explain-choices": 1,
-    "MCQ-FAR-00732.mcq-concept": 1,
+    "MCQ-FAR-00732.mcq-explain-choices": 2,
+    "MCQ-FAR-00732.mcq-concept": 2,
     "MCQ-FAR-00732.mcq-remember": 1
   }
 }

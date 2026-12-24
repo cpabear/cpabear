@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00907.mcq-concept.v1",
+      "id": "MCQ-FAR-00907.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The rule here is a refinement of how differences are classified. Normally a subledger error is fixed in the subledger, with no ledger entry. But for fixed assets and other accounts where the ledger takes amounts from the subledger, an error in the subledger can flow into the ledger. The chapter's instruction: correct the subledger first, then check what the ledger took from it.\n\nGrizzly's ledger recorded the machine's cost correctly at $120,000, including the $30,000 of installation. The register, which computes depreciation and posts it to the ledger, recorded only the $90,000 invoice price. So two things are true at once:\n\n| Record | Cost | Year 2 depreciation |\n|---|---:|---:|\n| Register, as recorded | $90,000 | $4,500 |\n| Correct | $120,000 | $6,000 |\n\nThe ledger's cost needs nothing, but its depreciation came from the register and is $1,500 too low. Fixing the register (adding the $30,000) is not enough on its own: the depreciation already posted for Year 2 stays short unless the ledger is corrected too.\n\nThe amount is six months of depreciation on the missing cost, $30,000 ÷ 10 × 6/12 = $1,500, recorded as a debit to depreciation expense and a credit to accumulated depreciation. That is why the answer is $1,500, not $0, and not a full year or the whole asset's depreciation. See [Classifying a Difference](/far/accounting-basics/reconciliations-and-rollforwards#classifying-a-difference).",
+      "text": "A subledger error is usually fixed in the subledger alone. But when the ledger takes amounts from the subledger, the error can flow into the ledger. Correct the subledger, then check what the ledger took from it.\n\nGrizzly's ledger cost is right at $120,000. Its depreciation came from the register, which used $90,000: $4,500 instead of $6,000. So add $1,500 to depreciation expense and accumulated depreciation.\n\nSee [Classifying a Difference](/far/accounting-basics/reconciliations-and-rollforwards#classifying-a-difference).",
       "followups": [
         "How would a fixed asset rollforward reveal this error?",
         "When is a subledger error fixed with no ledger entry?",
         "What if the register had overstated the cost instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00907.mcq-steps.v1",
+      "id": "MCQ-FAR-00907.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the correct cost.** The machine cost $120,000, including the $30,000 of installation.\n2. **Compute correct Year 2 depreciation.** Straight-line over 10 years, starting July 1, so six months: $120,000 ÷ 10 × 6/12 = $6,000.\n3. **Compute what the register posted.** It depreciated only the $90,000 invoice price: $90,000 ÷ 10 × 6/12 = $4,500. That is the amount in the ledger.\n4. **Take the difference.** $6,000 - $4,500 = $1,500. The shortcut gives the same: $30,000 ÷ 10 × 6/12 = $1,500.\n5. **Record it.** Debit depreciation expense $1,500 and credit accumulated depreciation $1,500, after correcting the register's cost.\n\nThe $40,000 materiality figure plays no part in the computation.\n\nOn the exam, when a subledger feeds the ledger, ask what the ledger took from it. The ledger's own cost can be right while its depreciation is wrong.",
+      "text": "1. **Find correct depreciation.** $120,000 ÷ 10 × 6/12 = $6,000.\n2. **Find what was posted.** The register used $90,000: $90,000 ÷ 10 × 6/12 = $4,500.\n3. **Take the difference.** $6,000 - $4,500 = **$1,500**.\n4. **Record it.** Debit depreciation expense and credit accumulated depreciation.",
       "followups": [
         "What would Year 3 depreciation on the machine be?",
         "Why does depreciation start in July here?",
         "What if installation had been expensed in the ledger too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00907.mcq-explain-choices": 1,
-    "MCQ-FAR-00907.mcq-concept": 1,
-    "MCQ-FAR-00907.mcq-steps": 1
+    "MCQ-FAR-00907.mcq-concept": 2,
+    "MCQ-FAR-00907.mcq-steps": 2
   }
 }

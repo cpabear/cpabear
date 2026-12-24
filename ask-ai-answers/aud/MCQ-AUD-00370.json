@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00370.mcq-concept.v1",
+      "id": "MCQ-AUD-00370.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three inputs to an accounting estimate that the auditor must understand.\n\nSome significant accounts come from an estimate rather than a stream of transactions, and an estimate has a process like any other. AU-C 540 (as revised by SAS 143) requires the auditor to understand how management identifies the need for estimates; how it selects the methods, assumptions, and data it uses; how it addresses estimation uncertainty; the controls over the process; and how it reviews the outcomes of past estimates. PCAOB AS 2501 has a similar requirement for issuers.\n\nThe three inputs are different in kind:\n\n| Input | What it is | At Panda |\n|---|---|---|\n| Method | The measurement technique | The spreadsheet that applies a rate to each category |\n| Data | The facts the method works on | The balances and the invoice dates that age them |\n| Assumptions | Management's judgments about uncertain matters | The adjustment for the economic forecast |\n\nThe difference matters because each fails in its own way: a method can be the wrong technique or contain a broken formula, data can be incomplete or inaccurate, and assumptions can be unreasonable or biased. Judgments are where bias enters, so controls over assumptions, such as review by someone with the authority and expertise to challenge them, deserve particular attention.\n\nThe forecast adjustment is the only choice that requires management to judge an uncertain future, so it is the assumption. See [Processes Behind Accounting Estimates](/aud/internal-control/business-processes-and-walkthroughs#processes-behind-accounting-estimates).",
+      "text": "An estimate has three inputs:\n\n| Input | What it is | At Panda |\n|---|---|---|\n| Method | The measurement technique | The spreadsheet that applies a rate to each category |\n| Data | The facts the method works on | The balances and the invoice dates that age them |\n| Assumptions | Management's judgments about uncertain matters | The adjustment for the economic forecast |\n\nEach fails differently: a method can be wrong or broken, data incomplete or inaccurate, and assumptions unreasonable or biased. Bias enters through judgment, so assumptions need review by someone able to challenge them.\n\nAU-C 540, as revised by SAS 143, requires the auditor to understand these and the controls over them. Panda's forecast adjustment is the assumption. See [Processes Behind Accounting Estimates](/aud/internal-control/business-processes-and-walkthroughs#processes-behind-accounting-estimates).",
       "followups": [
         "Why are assumptions the input most open to bias?",
         "What controls fit the method and the data?",
         "Does AS 2501 require the same understanding for issuers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00370.mcq-explain-choices": 1,
-    "MCQ-AUD-00370.mcq-concept": 1,
+    "MCQ-AUD-00370.mcq-concept": 2,
     "MCQ-AUD-00370.mcq-remember": 1
   }
 }

@@ -758,9 +758,9 @@
       "hash": "7b5a0f13cce8",
       "answers": [
         {
-          "id": "reg-general-partnership.base-mnemonic.card-plain.v1",
+          "id": "reg-general-partnership.base-mnemonic.card-plain.v2",
           "preset": "card-plain",
-          "text": "Outside basis works much like the balance in a bank account. You begin with what was there, add what comes in, subtract what goes out, and see what is left.\n\nWhat comes in is anything that makes your stake larger: money you put in, profit you were taxed on, and even tax-free income. What goes out is money you take and losses you share. Debt is the odd one. Your share of what the partnership owes counts as if you had put that money in yourself, because you may have to pay it. And, as with an account with no overdraft, the balance stops at zero.",
+          "text": "Outside basis works like a bank balance. Money you put in and profits, even tax-free income, raise it. Money you take and your share of losses lower it. Your share of partnership debt counts as money you put in, since you may have to pay it. It cannot go below zero.",
           "followups": [
             "Why is tax-exempt income added?",
             "What happens when a subtraction would go below zero?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "reg-general-partnership.base-mnemonic.card-plain": 1,
+        "reg-general-partnership.base-mnemonic.card-plain": 2,
         "reg-general-partnership.base-mnemonic.card-example": 1,
         "reg-general-partnership.base-mnemonic.card-matters": 1
       }

@@ -3,33 +3,33 @@
   "hash": "5159111fc325",
   "answers": [
     {
-      "id": "MCQ-AUD-00048.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00048.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is alertness to conditions that may indicate misstatement due to error or fraud. Professional skepticism is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. Alertness is one of its three named parts.\n\n**Alertness to conditions that may indicate misstatement due to error or fraud.** This is the answer. It describes the auditor's state of mind, watching for signs that something is wrong, which is what skepticism is.\n\n**Applying training, knowledge, and experience to make informed decisions.** This is the definition of professional judgment: the application of relevant training, knowledge, and experience, within the context of auditing, accounting, and ethical standards, in making informed decisions about the appropriate course of action.\n\n**An assumption that management may be dishonest until shown otherwise.** This belongs to neither definition. A skeptical auditor does not assume management is dishonest, any more than it assumes management is unquestionably honest. This choice is the standard way exam questions overstate skepticism.\n\n**Choosing the nature, timing, and extent of procedures in light of the assessed risks.** Deciding which procedures to perform, when, and how much is one of the main areas of professional judgment, alongside materiality, risk assessment, accounting estimates, evaluating evidence, and forming the opinion.\n\nThe pattern to see: two choices describe decisions, which is judgment; one describes a bias the definition rejects; and only one describes an attitude.",
+      "text": "The answer is alertness to conditions that may indicate misstatement due to error or fraud. It is one of the three parts of skepticism's definition, with a questioning mind and a critical assessment of evidence.\n\n**Alertness to conditions that may indicate misstatement due to error or fraud.** This is the answer. It describes the auditor's attitude.\n\n**Applying training, knowledge, and experience to make informed decisions.** This is the definition of professional judgment, which is about making decisions.\n\n**An assumption that management may be dishonest until shown otherwise.** This is in neither definition. Skepticism assumes neither dishonesty nor unquestioned honesty.\n\n**Choosing the nature, timing, and extent of procedures in light of the assessed risks.** Deciding which procedures to perform, when, and how much is an area of professional judgment.",
       "followups": [
         "What are the three parts of professional skepticism?",
         "Which areas call for the most professional judgment?",
         "How do skepticism and judgment work together on an engagement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00048.mcq-concept.v1",
+      "id": "MCQ-AUD-00048.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between the two definitions, which is the line between an attitude and a decision.\n\n**Professional skepticism** is an attitude that includes:\n\n1. a questioning mind;\n2. alertness to conditions that may indicate misstatement due to error or fraud; and\n3. a critical assessment of audit evidence.\n\nIt is neutral: the auditor assumes neither that management is dishonest nor that it is unquestionably honest.\n\n**Professional judgment** is the application of relevant training, knowledge, and experience, within the context of auditing, accounting, and ethical standards, in making informed decisions about the appropriate course of action in the circumstances of the engagement. Its main areas include setting materiality, assessing risks, choosing the nature, timing, and extent of procedures, evaluating estimates and evidence, and forming the opinion.\n\n| Choice | Which definition? |\n|---|---|\n| Alertness to conditions that may indicate misstatement | Skepticism |\n| Applying training, knowledge, and experience to make decisions | Judgment |\n| Assuming management may be dishonest | Neither |\n| Choosing the nature, timing, and extent of procedures | Judgment |\n\nThe chapter's summary puts it in one line: skepticism is the attitude that raises issues, and judgment is the decision-making that resolves them. Alertness to possible misstatement raises issues, so it is the part of skepticism's definition the question asks for. See [How Skepticism and Judgment Work Together](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-skepticism-and-judgment-work-together).",
+      "text": "Skepticism is an attitude. Judgment is decision-making.\n\n**Professional skepticism** includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. It assumes neither that management is dishonest nor that it is unquestionably honest.\n\n**Professional judgment** applies relevant training, knowledge, and experience, within auditing, accounting, and ethical standards, to decide on the appropriate action. Examples are setting materiality, assessing risks, choosing procedures, and forming the opinion.\n\nSkepticism raises issues, and judgment resolves them. Alertness raises issues, so it belongs to skepticism. See [How Skepticism and Judgment Work Together](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-skepticism-and-judgment-work-together).",
       "followups": [
         "Why doesn't skepticism assume management is dishonest?",
         "Which standard requires skepticism in a nonissuer audit?",
         "What does a critical assessment of evidence involve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00048.mcq-explain-choices": 1,
-    "MCQ-AUD-00048.mcq-concept": 1,
+    "MCQ-AUD-00048.mcq-explain-choices": 2,
+    "MCQ-AUD-00048.mcq-concept": 2,
     "MCQ-AUD-00048.mcq-remember": 1
   }
 }

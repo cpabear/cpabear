@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00071.mcq-steps.v1",
+      "id": "MCQ-FAR-00071.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Grizzly's share of Kodiak's net income.** 25% × $400,000 = $100,000. This is equity in earnings, in Grizzly's net income.\n2. **Grizzly's share of Kodiak's OCI.** 25% × $80,000 = $20,000. The translation gain keeps its character, so this goes to Grizzly's OCI.\n3. **Set the dividends aside.** Grizzly receives 25% × $100,000 = $25,000. It reduces the investment account and is not income, so it changes neither answer.\n4. **Ignore the fair value.** The $1,500,000 fair value is not used under the equity method.\n5. **Answer in the order asked.** Net income first, then OCI: $100,000; $20,000.\n\nAs a check, the investment account rises by $100,000 + $20,000 - $25,000 = $95,000 for Year 2.\n\nOn the exam, give each investee amount a home before you compute: net income to net income, OCI to OCI, and dividends to the investment account.",
+      "text": "1. **Share of net income.** Kodiak earned $400,000, and Grizzly owns 25%, so its net income includes $100,000.\n2. **Share of OCI.** The translation gain is $80,000, so Grizzly's OCI includes 25% of it, or $20,000.\n3. **Leave out dividends and fair value.** Its $25,000 of dividends only reduces the investment account. The equity method does not use fair value.\n4. **Answer in the order asked.** Net income, then OCI: **$100,000; $20,000**.",
       "followups": [
         "What if Grizzly owned 40% of Kodiak instead?",
         "How would Grizzly record the $25,000 dividend?",
         "Does Grizzly's share of OCI go into retained earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00071.mcq-explain-choices": 1,
     "MCQ-FAR-00071.mcq-concept": 1,
-    "MCQ-FAR-00071.mcq-steps": 1
+    "MCQ-FAR-00071.mcq-steps": 2
   }
 }

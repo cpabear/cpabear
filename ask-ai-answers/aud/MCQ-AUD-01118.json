@@ -3,33 +3,33 @@
   "hash": "ed95bd453d15",
   "answers": [
     {
-      "id": "MCQ-AUD-01118.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01118.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is disclosure of its terms and maturities, similar to GAAP. Long-term debt is an item similar to one in GAAP statements, so the statements include informative disclosures about it similar to those GAAP would require.\n\n**No disclosure about the loan beyond the description in Note 1.** Note 1 describes the basis and how it differs from GAAP, but that is a separate requirement. For items that are the same as or similar to items in GAAP statements, special-purpose statements still need informative disclosures similar to those GAAP would require.\n\n**Accrual of unpaid interest on the loan, as GAAP would require.** The informative-disclosure requirement is about disclosure, not measurement. Panda's modified cash basis records the loan, but it does not have to adopt GAAP's accruals.\n\n**A note quantifying how the loan would be measured under GAAP.** The statements describe how the basis differs from GAAP, but the effects of the differences do not need to be quantified.\n\n**Disclosure of its terms and maturities, similar to GAAP.** This is the answer. A $2,000,000 term loan at 7%, repayable in equal installments over five years and carrying financial covenants, is long-term debt, an item GAAP statements would disclose. The auditor expects disclosure of its terms, maturities, and covenants, with no change to how the modified cash basis measures the loan.\n\nThe rate, the repayment schedule, and the covenants are not distractions here: they are the kind of information the disclosure should give.",
+      "text": "The answer is disclosure of its terms and maturities, similar to GAAP. Long-term debt is like an item in GAAP statements, so it needs similar informative disclosures.\n\n**No disclosure about the loan beyond the description in Note 1.** Describing the basis is a separate requirement from disclosing items.\n\n**Accrual of unpaid interest on the loan, as GAAP would require.** The requirement concerns disclosure, not measurement. The modified cash basis need not adopt GAAP accruals.\n\n**A note quantifying how the loan would be measured under GAAP.** The statements describe how the basis differs from GAAP, but do not have to quantify the effects.\n\n**Disclosure of its terms and maturities, similar to GAAP.** This is the answer. The rate, repayment schedule, and covenants are what the note should cover.",
       "followups": [
         "Which other items need GAAP-like disclosures?",
         "Does recording debt keep the basis modified cash?",
         "What if the statements left out the covenant disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01118.mcq-concept.v1",
+      "id": "MCQ-AUD-01118.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the informative-disclosure requirement for special-purpose statements, and how it differs from measurement.\n\nThe idea: special-purpose statements measure items under their own basis, but readers still need the kind of information GAAP statements give about similar items. So in forming the opinion, the auditor evaluates whether, for items that are the same as or similar to items in GAAP statements, the statements include informative disclosures similar to those GAAP would require, plus any additional disclosures needed for fair presentation.\n\nKeep three requirements apart:\n\n| Requirement | What it asks |\n|---|---|\n| Describe the basis | Note 1 explains the framework and how it differs from GAAP, without quantifying the effects |\n| Informative disclosures | GAAP-like disclosures for GAAP-like items |\n| Measurement | Stays under the special-purpose framework; GAAP's accruals are not brought in |\n\nPanda's modified cash basis records its $2,000,000 bank term loan as a liability, so the loan is an item similar to long-term debt in GAAP statements. The auditor therefore expects disclosure of its terms and maturities, and here its covenants, similar to what GAAP requires. That is disclosure only: the basis does not have to accrue unpaid interest, and nothing needs to show what the loan would be under GAAP. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
+      "text": "Special-purpose statements measure items under their own basis, but readers still need GAAP-like information about similar items.\n\n| Requirement | What it asks |\n|---|---|\n| Describe the basis | Explain the framework and its differences from GAAP, without quantifying |\n| Informative disclosures | GAAP-like disclosures for GAAP-like items |\n| Measurement | Stays under the special-purpose framework |\n\nPanda's $2,000,000 loan resembles long-term debt, so disclose terms, maturities, and covenants. It need not accrue interest or show GAAP amounts. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
       "followups": [
         "What titles should Panda's statements use?",
         "Is depreciating equipment another acceptable modification?",
         "Must the summary of policies describe the loan's treatment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01118.mcq-explain-choices": 1,
-    "MCQ-AUD-01118.mcq-concept": 1,
+    "MCQ-AUD-01118.mcq-explain-choices": 2,
+    "MCQ-AUD-01118.mcq-concept": 2,
     "MCQ-AUD-01118.mcq-remember": 1
   }
 }

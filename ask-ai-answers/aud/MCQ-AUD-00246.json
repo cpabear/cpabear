@@ -3,33 +3,33 @@
   "hash": "c90cf7e7064a",
   "answers": [
     {
-      "id": "MCQ-AUD-00246.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00246.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is tests of details that respond specifically to the risk. Under AICPA standards, when the auditor responds to a significant risk with substantive procedures only, those procedures must include tests of details.\n\n**Tests of details that respond specifically to the risk.** This is the answer. A significant risk calls for substantive procedures that respond specifically to it. Panda's auditor will not rely on controls over the valuation, so its response is substantive procedures only, and that brings in the requirement for tests of details.\n\n**Substantive analytical procedures as the only substantive test.** Substantive analytical procedures alone are not enough when a significant risk is addressed only with substantive procedures. Tests of details are required.\n\n**Tests of the operating effectiveness of controls in the current period.** Controls over a significant risk must be tested in the current period only if the auditor plans to rely on them. Here the auditor will not, so no tests of operating effectiveness are required.\n\n**An evaluation of the controls' design, but not of their implementation.** For a significant risk, the auditor evaluates both the design and the implementation of the related controls, even when it does not plan to rely on them. Stopping at design leaves half the requirement undone.\n\nIn an issuer audit the answer would be the same, for a broader reason: AS 2301 requires tests of details for every significant risk, even when the auditor also tests controls.",
+      "text": "The answer is tests of details that respond specifically to the risk. Under AICPA standards, a substantive-only response to a significant risk must include tests of details.\n\n**Tests of details that respond specifically to the risk.** This is the answer. Panda's auditor will not rely on controls, so this requirement applies.\n\n**Substantive analytical procedures as the only substantive test.** Analytics alone are not enough here. Tests of details are required.\n\n**Tests of the operating effectiveness of controls in the current period.** These are required only if the auditor plans to rely on the controls. It does not.\n\n**An evaluation of the controls' design, but not of their implementation.** For a significant risk, the auditor evaluates both, even without planned reliance.",
       "followups": [
         "What makes a risk significant in the first place?",
         "What if the auditor planned to rely on the valuation controls?",
         "Can substantive analytics be part of the response at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00246.mcq-concept.v1",
+      "id": "MCQ-AUD-00246.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the extra requirements that come with a significant risk. A significant risk is an identified risk of material misstatement whose assessed inherent risk is close to the upper end of the spectrum, or one that another standard says must be treated as significant. Because these are the riskiest areas, three requirements are added to the usual response:\n\n1. **Controls:** the auditor evaluates the design and implementation of the controls that address the risk.\n2. **Substantive procedures:** they must respond specifically to the risk. If the response is substantive procedures only, it must include tests of details.\n3. **Reliance:** if the auditor relies on controls over the risk, it must test them in the current period.\n\nThe tests of details rule differs between the two sets of standards:\n\n| Standards | Tests of details required |\n|---|---|\n| AICPA (nonissuers) | When the response is substantive procedures only |\n| PCAOB, AS 2301 (issuers) | For every significant risk, even when controls are tested |\n\nPanda is a nonissuer, and its auditor will respond to the Level 3 valuation risk with substantive procedures only. That triggers the AICPA rule, so the response must include tests of details that respond specifically to the risk. It must also include an evaluation of the design and implementation of the valuation controls, but no tests of their operating effectiveness. See [Significant Risks](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks).",
+      "text": "A significant risk has inherent risk close to the upper end of the spectrum, or must be treated as significant under another standard. It brings three requirements:\n\n1. Evaluate the design and implementation of the related controls.\n2. Perform substantive procedures that respond specifically to the risk.\n3. If relying on controls, test them in the current period.\n\nOn tests of details, the standards differ:\n\n| Standards | Tests of details required |\n|---|---|\n| AICPA (nonissuers) | When the response is substantive procedures only |\n| PCAOB, AS 2301 (issuers) | For every significant risk, even when controls are tested |\n\nPanda is a nonissuer using only substantive procedures, so tests of details are required.\n\nSee [Significant Risks](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks).",
       "followups": [
         "Which risks are always treated as significant?",
         "Why aren't substantive analytical procedures enough here?",
         "Which inherent risk factors make Level 3 valuations risky?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00246.mcq-explain-choices": 1,
-    "MCQ-AUD-00246.mcq-concept": 1,
+    "MCQ-AUD-00246.mcq-explain-choices": 2,
+    "MCQ-AUD-00246.mcq-concept": 2,
     "MCQ-AUD-00246.mcq-remember": 1
   }
 }

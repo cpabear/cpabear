@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00719.mcq-concept.v1",
+      "id": "MCQ-AUD-00719.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor finds disposals nobody recorded. When assets are sold, scrapped, or retired, their cost and accumulated depreciation must come off the books and any gain or loss must be measured. Recorded disposals are straightforward to test: the auditor reviews the schedule of disposals and the authorization for each, recalculates the gain or loss, and checks that depreciation was recorded up to the date of disposal.\n\nThe harder problem is the disposal that never reached the records. Assets that were scrapped, abandoned, or idled may still be on the register, overstating PP&E, which is an existence problem. Since nothing in the PP&E accounts points to them, the auditor looks for traces elsewhere:\n\n- **Inquiries** of plant and operations personnel about retirements\n- **Proceeds from scrap sales** in miscellaneous income\n- **New assets that clearly replaced old ones** still listed in the register\n\nA test that starts from the recorded assets, selecting items from the register and looking for them on the premises, also works, because it starts with the assets that may no longer exist.\n\nGrizzly replaced several production machines during the year, which is exactly when old machines get scrapped and forgotten. Reviewing miscellaneous income for scrap proceeds follows the money from a disposal that never reached the books. Vouching additions, recalculating depreciation, and tracing from the floor to the register all start in the wrong place. See [Reviewing Disposals](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#reviewing-disposals).",
+      "text": "Recorded disposals are easy to test: check authorization, recalculate gain or loss, and confirm depreciation to the disposal date.\n\nThe harder problem is the disposal never recorded, which overstates PP&E. The auditor looks for traces elsewhere:\n\n- **Inquiries** of plant and operations staff\n- **Proceeds from scrap sales** in miscellaneous income\n- **New assets that replaced old ones** still listed in the register\n\nSelecting register items and looking for them also works. Since Grizzly replaced machines, scrap proceeds in miscellaneous income are a likely clue. Vouching, recalculating, and floor-to-register tracing start in the wrong place. See [Reviewing Disposals](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#reviewing-disposals).",
       "followups": [
         "How does the auditor test disposals that were recorded?",
         "What if depreciation stopped short of the disposal date?",
         "Why is an unrecorded disposal an existence problem?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00719.mcq-explain-choices": 1,
-    "MCQ-AUD-00719.mcq-concept": 1,
+    "MCQ-AUD-00719.mcq-concept": 2,
     "MCQ-AUD-00719.mcq-remember": 1
   }
 }

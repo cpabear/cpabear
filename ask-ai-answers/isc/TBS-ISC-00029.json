@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00029",
+  "hash": "eb61262bf680",
+  "answers": [
+    {
+      "id": "TBS-ISC-00029.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A sound network design layers controls so that a failure in one does not expose everything.\n\n- **Placement.** Public servers sit in a perimeter network (DMZ). Weak or untrusted devices get separate segments.\n- **Zero trust.** Every request is verified, wherever it comes from, and segmentation still matters.\n- **Matching tools.** A web application firewall reads application requests. An intrusion prevention system sits inline and blocks. An intrusion detection system only alerts.\n- **Default deny.** Firewalls and allowlists permit only what is approved.\n\nEach passage in Bramblewood's draft should carry out one of the partners' decisions. See [Layered Security and Defense in Depth](/isc/security/mitigation#layered-security-and-defense-in-depth).",
+      "followups": [
+        "What is a DMZ?",
+        "How does zero trust differ from perimeter security?",
+        "How does allowlisting differ from antivirus software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00029.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"on the internal network, beside\".** A public server needs separation. Choose \"in a perimeter network (DMZ), separated by firewalls from the internet and from the internal network\".\n2. **\"the stateful inspection firewall\".** It does not read request contents. Choose the web application firewall, which blocks SQL injection.\n3. **\"Users in the office are inside\".** Zero trust rejects trust based on location. Choose the sentence that authenticates and authorizes every request by identity and device health.\n4. **\"Because the firm is adopting\".** Zero trust relies on segmentation, so choose Delete the text.\n5. **\"on a network segment of their own\".** The draft already isolates the devices that cannot be patched, so keep the original text.\n6. **\"a separate network with its own\".** Visitors have no route inside, so keep the original text.\n7. **\"An intrusion detection system\".** Only a prevention system blocks automatically. Choose An intrusion prevention system.\n8. **\"allows any traffic not denied\".** The firm wants default deny. Choose \"denies any traffic not allowed by an earlier rule\".\n9. **\"run anti-malware software\".** A list of known bad programs misses new ones. Choose running only IT-approved programs and blocking the rest.",
+      "followups": [
+        "Why can't a stateful firewall stop SQL injection?",
+        "Why keep segmentation under zero trust?",
+        "Why are MAC filters weak protection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00029.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Network Zones.** Check each passage about placement against what the zone holds and who connects. Note that the portal is open to anyone signed in, the database holds wire instructions, the cameras and readers get no more updates, and visitors use guest Wi-Fi. This also shows which staff work from home.\n\n**Email from Managing Partner.** Each bullet is a decision the standard must carry out. Match every marked passage to one bullet. Look at how each bullet limits access, what should be stopped automatically, and what may run or pass by default. The annual review sentence is not marked.",
+      "followups": [
+        "What is the purpose of network segmentation?",
+        "What does a web application firewall inspect?",
+        "What does default deny mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00029.tbs-concept": 1,
+    "TBS-ISC-00029.tbs-steps": 1,
+    "TBS-ISC-00029.tbs-exhibits": 1
+  }
+}

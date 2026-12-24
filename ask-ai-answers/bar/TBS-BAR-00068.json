@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00068",
+  "hash": "8ba09ea26a45",
+  "answers": [
+    {
+      "id": "TBS-BAR-00068.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Research and development (R&D) costs are generally expensed, but what a cost buys and when it is used decide the treatment.\n\n- **Alternative future use.** Equipment and materials with other uses are assets, expensed as used. Those built or bought for one project only are expensed.\n- **Advances.** A nonrefundable payment for later R&D services stays an asset until the work is done.\n- **Asset purchase.** Acquired in-process R&D with no other use is expensed, after allocating cost by relative fair value.\n- **Exclusions.** Market testing, early production follow-through, and patent legal work are not R&D.\n- **Funding.** Presumed repayment creates a liability.\n\nSolvane's costs and agreements each fall under one of these. See [Costs Included in R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-included-in-rd).",
+      "followups": [
+        "What counts as an alternative future use?",
+        "How does a business combination treat in-process R&D?",
+        "When is repayment of R&D funding presumed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00068.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Growth chambers and test rig (first table, B2, B3).** The chambers have future uses, so capitalize and depreciate them as R&D expense. The rig serves one project, so it is R&D expense in Year 2.\n2. **Ulverston advance (B4).** It is an asset, with R&D expense as the work is performed.\n3. **Ostlin research (B5).** It was bought outside a business combination and has no other use, so it is R&D expense in Year 2.\n4. **Zennor funding (B6).** The CEO controls Zennor, so repayment is presumed. It is a liability, and the costs remain R&D expense.\n5. **Market testing (B7).** Choose expense, but not as research and development.\n6. **Ostlin amounts (second table, B2, B3).** Total cost is $1,150,000 + $50,000 = $1,200,000. The research takes $1,200,000 × $1,200,000 ÷ $1,500,000 = $960,000, the equipment $240,000. Less six months of depreciation, $30,000, the equipment carries at $210,000.\n7. **Advance asset (B4).** Take the $480,000 paid less the $160,000 of trials performed: $320,000.\n8. **Total R&D (B5).** Add salaries $1,180,000, chamber depreciation for nine months $90,000, rig $210,000, materials used $255,000, building costs $150,000, trials $160,000, research $960,000, and Ostlin depreciation $30,000: $3,035,000. Leave out overhead, follow-through, market testing, and patent fees. Zennor's funding does not reduce it.",
+      "followups": [
+        "Why is only the used material expensed?",
+        "Why allocate the Ostlin price by relative fair value?",
+        "How would an unrelated funder change the accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00068.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Seed Coating Program Costs.** Each line must be sorted as R&D, an asset, or another expense. The notes below say how much material was used, when the growth chambers were bought, and their future use. These matter for the Year 2 total.\n\n**Agreements.** For Ulverston, compare the advance with the work performed. For Ostlin, use the purchase price, the legal fees, the fair values, the equipment's life, and the date it was bought. For Zennor, note the repayment terms and who controls the funder. Decide what each does to the expense and the balance sheet.",
+      "followups": [
+        "Which costs does R&D include?",
+        "How are nonrefundable advances for research accounted for?",
+        "What is the difference between research and market testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00068.tbs-concept": 1,
+    "TBS-BAR-00068.tbs-steps": 1,
+    "TBS-BAR-00068.tbs-exhibits": 1
+  }
+}

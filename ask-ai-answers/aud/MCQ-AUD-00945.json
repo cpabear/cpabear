@@ -3,33 +3,33 @@
   "hash": "51fc29f8385d",
   "answers": [
     {
-      "id": "MCQ-AUD-00945.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00945.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to treat them as normal limits that do not restrict the audit's scope. A lawyer may limit the response to matters to which it has devoted substantive attention and to amounts above a materiality threshold stated in the letter, and Thicket & Den did nothing more than that.\n\n**As normal limits that do not restrict the audit's scope.** This is the answer. Bear's own letter asked about matters \"to which you have devoted substantive attention\" and set the $250,000 threshold, so the lawyer's limits simply track the request. The lawyer also agreed with management's description of the *Ridgeway* lawsuit and confirmed the understanding about unasserted claims, so the auditor has the corroboration it sought.\n\n**As a scope limitation that calls for a qualified opinion.** A qualified opinion fits when the lawyer refuses to respond and alternative procedures cannot provide the evidence. Thicket & Den responded in full on the matters it handles, so nothing is missing.\n\n**As a scope limitation that calls for a disclaimer of opinion.** A disclaimer, or withdrawal when practicable, is where AU-C 501 points when management refuses to send the letter or to let the auditor talk to the lawyer, a limitation imposed by management. Bear sent the letter and the lawyer answered it.\n\n**As a reason to send the inquiry to another law firm instead.** The letter goes to the lawyers who actually handle Bear's matters and have devoted substantive attention to them. A reply with standard limits gives no reason to look elsewhere.\n\nThe response's February 24 effective date, about ten days before the expected March 6 report date, is close enough to the report date and is not the issue here.",
+      "text": "The answer is to treat them as normal limits that do not restrict the audit's scope. A lawyer may limit a response to matters given substantive attention and amounts above the letter's threshold.\n\n**As normal limits that do not restrict the audit's scope.** This is the answer. Bear's own letter asked about matters given substantive attention above $250,000.\n\n**As a scope limitation that calls for a qualified opinion.** That fits a lawyer who refuses to respond, with no alternative evidence. Thicket & Den answered fully.\n\n**As a scope limitation that calls for a disclaimer of opinion.** That fits management refusing to send the letter. Bear sent it.\n\n**As a reason to send the inquiry to another law firm instead.** The letter goes to the lawyers who handle Bear's matters.",
       "followups": [
         "What if the lawyer refused to comment on Ridgeway?",
         "Why does Bear's letter set a $250,000 threshold?",
         "When would the auditor need an updated response?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00945.mcq-concept.v1",
+      "id": "MCQ-AUD-00945.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between normal limits on a lawyer's response and a real limitation on the scope of the audit.\n\nThe audit inquiry letter is the auditor's primary means of corroborating management's information about litigation, claims, and assessments. A lawyer can only speak to matters it actually worked on, and both sides need a sense of what is too small to matter. So the letter itself builds in two limits: it asks about matters to which the lawyer has devoted substantive attention, and it states a materiality threshold, $250,000 individually or in the aggregate in Bear's letter.\n\nThe chapter sorts responses this way:\n\n| What happens | Effect on the audit |\n|---|---|\n| The lawyer limits the response to matters given substantive attention or above the agreed threshold | Normal; not a scope limitation |\n| The lawyer refuses to respond, and other procedures cannot supply the evidence | Scope limitation: qualified opinion or disclaimer |\n| Management refuses to send the letter or to let the auditor talk to the lawyer | Limitation imposed by management: disclaimer or, when practicable, withdrawal |\n\nThicket & Den agreed with management's description of the *Ridgeway* lawsuit, confirmed the understanding about unasserted claims, and limited its response only in the two standard ways. Its February 24 effective date is close to the March 6 report date. Nothing the auditor needs is missing, so the limits are normal and do not restrict the audit's scope. See [Audit Inquiry Letter to Legal Counsel](/aud/completing-the-audit-and-reporting/sample-audit-letters#audit-inquiry-letter-to-legal-counsel).",
+      "text": "The audit inquiry letter is the auditor's main way to corroborate management's information about litigation and claims. A lawyer may limit the response to matters it worked on and to those above a materiality level stated in the letter.\n\n| What happens | Effect |\n|---|---|\n| Response limited to substantive attention or threshold | Normal, no scope limitation |\n| Lawyer refuses, no other evidence | Qualified or disclaimer |\n| Management refuses the letter | Disclaimer or withdrawal |\n\nHere the two limits are standard. See [Audit Inquiry Letter to Legal Counsel](/aud/completing-the-audit-and-reporting/sample-audit-letters#audit-inquiry-letter-to-legal-counsel).",
       "followups": [
         "How does the auditor evaluate the lawyer's reply afterward?",
         "Why does a management refusal point to a disclaimer?",
         "What does \"substantive attention\" mean in the letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00945.mcq-explain-choices": 1,
-    "MCQ-AUD-00945.mcq-concept": 1,
+    "MCQ-AUD-00945.mcq-explain-choices": 2,
+    "MCQ-AUD-00945.mcq-concept": 2,
     "MCQ-AUD-00945.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00109.mcq-concept.v1",
+      "id": "MCQ-TCP-00109.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the scope of the wash sale rule, which disallows a loss when the taxpayer, the taxpayer's spouse, or the taxpayer's IRA buys substantially identical securities within 30 days before or after the sale. Two limits on the rule decide this question.\n\nFirst, it applies only to losses. A sale at a gain followed by a quick repurchase is still a sale: the gain is recognized, and the new shares take a basis equal to what Finley paid for them, higher than before. That is gain harvesting, which the chapter recommends for a low-income year, when the gain fits in the 0% band.\n\nSecond, it applies only to substantially identical securities. Replacing a fund with one that tracks a different index keeps the client invested and keeps the loss.\n\n| Trade | Does the wash sale rule apply? | Result |\n|---|---|---:|\n| Fund A sold at a gain, bought back the next day | No: gains are outside the rule | $8,000 gain |\n| Fund B sold at a loss, Fund C bought the same day | No: Fund C is not substantially identical | ($5,000) loss |\n| Net long-term capital gain | | $3,000 |\n\nSo Finley's trades produce a $3,000 net long-term capital gain. See [Exam Tips and Common Traps](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#exam-tips-and-common-traps).",
+      "text": "The wash sale rule disallows a loss when the taxpayer, their spouse, or their IRA buys substantially identical securities within 30 days before or after the sale.\n\nIt has two limits that matter here:\n\n- It applies only to losses. A gain stays recognized even if the shares are bought back the next day. The new shares get a higher basis.\n- It applies only to substantially identical securities. A fund that tracks a different index is not one.\n\nSo Fund A's $8,000 gain counts and Fund B's $5,000 loss is allowed. See [Exam Tips and Common Traps](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#exam-tips-and-common-traps).",
       "followups": [
         "What if Finley had bought Fund B back within 30 days?",
         "How long must Finley wait to rebuy Fund B?",
         "Does a spouse's purchase trigger a wash sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00109.mcq-explain-choices": 1,
-    "MCQ-TCP-00109.mcq-concept": 1,
+    "MCQ-TCP-00109.mcq-concept": 2,
     "MCQ-TCP-00109.mcq-remember": 1
   }
 }

@@ -3,6 +3,7 @@ import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 import type { FlashcardCatalog } from "@site/plugins/flashcards";
 import { chaptersOf, plural } from "@site/src/components/ChapterPicker/picks";
+import SectionCode from "@site/src/components/SectionCode";
 import { examSection } from "@site/src/components/sections";
 import SampleCard from "./SampleCard";
 import { countCards } from "./session";
@@ -31,7 +32,10 @@ export default function IndexPage({ catalog }: { catalog: FlashcardCatalog }): R
               <li key={section.id}>
                 {section.sample ? <SampleCard section={section.id} card={section.sample} /> : null}
                 <Link to={flashcards} className={styles.section}>
-                  <strong>{code}</strong> <span>{name}</span>
+                  <strong>
+                    <SectionCode>{code}</SectionCode>
+                  </strong>{" "}
+                  <span>{name}</span>
                   <span className={styles.detail}>{plural(countCards(chaptersOf(section)), "card")}</span>
                 </Link>
               </li>

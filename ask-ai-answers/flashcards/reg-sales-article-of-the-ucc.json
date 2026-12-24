@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters.v1",
+          "id": "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "Which law applies can decide the case. Suppose equipment is delivered and installed with one small flaw. Under Article 2 the buyer may reject goods that fail in any respect. Under the common law, substantial performance is enough, and the buyer has to pay, less an allowance for the flaw.\n\nWarranties turn on it too. A buyer of goods from a merchant can rely on an implied promise that they work. A buyer of services usually has to show that the work was done carelessly, which is harder. A business that signs a mixed contract without thinking about this may learn which rules it chose only once something breaks.",
+          "text": "Which law applies can decide the case. Under Article 2, a buyer may reject equipment that fails in any respect. Under common law, substantial performance is enough, and the buyer pays the price less an allowance for the flaw. Warranties differ too: a services buyer must usually prove careless work.",
           "followups": [
             "What is the perfect tender rule?",
             "Can the parties choose which law applies?",
@@ -45,7 +45,7 @@
       "versions": {
         "reg-sales-article-of-the-ucc.predominant-purpose-test.card-plain": 1,
         "reg-sales-article-of-the-ucc.predominant-purpose-test.card-example": 1,
-        "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters": 1
+        "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters": 2
       }
     },
     {
@@ -359,9 +359,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters.v1",
+          "id": "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters.v2",
           "preset": "card-matters",
-          "text": "Both halves catch people. A supplier who agrees to a lower price to keep a customer cannot take it back later by saying \"you gave me nothing for it\". A buyer who agreed to pay more is held to that as well.\n\nThe missing signature is the more common loss. A seller who is told \"fine, $650\" over the phone, and ships, may be able to collect only the original $400. A one-line message signed by the buyer would have protected the $250. The requirement of good faith guards the other side, since a party cannot squeeze a better price out of a customer who has no time to go elsewhere.",
+          "text": "A good-faith price change binds without new consideration, so neither side can undo it for lack of it. But at $500 or more, it needs a signed writing. A seller told \"$650\" by phone may collect only $400. Good faith stops a party squeezing a customer with no time to go elsewhere.",
           "followups": [
             "Which contracts need a writing under the UCC?",
             "What are the exceptions to the writing requirement?",
@@ -374,7 +374,7 @@
       "versions": {
         "reg-sales-article-of-the-ucc.modification-without-consideration.card-plain": 1,
         "reg-sales-article-of-the-ucc.modification-without-consideration.card-example": 1,
-        "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters": 1
+        "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters": 2
       }
     },
     {
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.swap-exceptions.card-matters.v1",
+          "id": "reg-sales-article-of-the-ucc.swap-exceptions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without the exceptions, a rule meant to stop invented contracts would let real ones be broken. A buyer could phone in a custom order, let the seller make it, and then refuse to pay because \"nothing was signed\". The seller would be left with goods that no one else will buy.\n\nThe exceptions have edges, though. Suppose a phone order for 500 units of ordinary stock, of which the buyer accepts 100 and refuses the rest. The seller can collect for the 100 and nothing more, even when everyone knows what was said. A signed confirmation, sent to a merchant buyer on the day of the call, would have covered all 500 unless the buyer objected in time.",
+          "text": "Without these exceptions, a rule meant to stop invented contracts would let real ones be broken. A buyer could phone in a custom order, let the seller make it, then refuse to pay because nothing was signed. The seller would be stuck with goods no one else will buy.",
           "followups": [
             "Does the $500 test use the total price?",
             "How quickly must a merchant object to a confirmation?",
@@ -421,7 +421,7 @@
       "versions": {
         "reg-sales-article-of-the-ucc.swap-exceptions.card-plain": 1,
         "reg-sales-article-of-the-ucc.swap-exceptions.card-example": 1,
-        "reg-sales-article-of-the-ucc.swap-exceptions.card-matters": 1
+        "reg-sales-article-of-the-ucc.swap-exceptions.card-matters": 2
       }
     },
     {
@@ -641,9 +641,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.shipment-vs-destination.card-matters.v1",
+          "id": "reg-sales-article-of-the-ucc.shipment-vs-destination.card-matters.v2",
           "preset": "card-matters",
-          "text": "Three letters and a city name settle who absorbs the loss when a truck burns or a ship sinks. A buyer who reads \"CIF\" and thinks \"the seller is taking care of everything\" may be shocked to owe the full price for goods at the bottom of the sea. It then has to collect from the insurer.\n\nThe same term helps decide when the seller has made a sale and when the buyer owns the inventory, so it reaches both sets of books near year-end. A buyer who wants the seller to carry the risk of the trip has to ask for a destination term, because silence gives the opposite.",
+          "text": "These terms decide who bears the loss if goods are destroyed in transit. A CIF buyer may owe full price for goods at the bottom of the sea and must claim from the insurer. They also affect when the sale and inventory are recorded. A buyer who wants the seller to bear the transit risk should ask for FOB destination.",
           "followups": [
             "Which party should insure the goods in transit?",
             "Can the parties agree on some other rule?",
@@ -656,7 +656,7 @@
       "versions": {
         "reg-sales-article-of-the-ucc.shipment-vs-destination.card-plain": 1,
         "reg-sales-article-of-the-ucc.shipment-vs-destination.card-example": 1,
-        "reg-sales-article-of-the-ucc.shipment-vs-destination.card-matters": 1
+        "reg-sales-article-of-the-ucc.shipment-vs-destination.card-matters": 2
       }
     },
     {
@@ -1064,9 +1064,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.buyer-cover-damages.card-matters.v1",
+          "id": "reg-sales-article-of-the-ucc.buyer-cover-damages.card-matters.v2",
           "preset": "card-matters",
-          "text": "Cover lets a buyer keep its business running. It does not have to stop the production line, prove what the market price was, or wait for a court. It buys what it needs now and sends the seller the bill for the difference.\n\nIt has to act sensibly, though. A buyer who waits three months while prices climb, or replaces basic goods with luxury ones, may have to bear the extra itself. So the record matters: the date the seller failed, the quotes the buyer collected, the invoice it paid. Sellers should see the other side of this, that a missed delivery can cost more than the profit on the sale.",
+          "text": "Cover lets a buyer keep running without waiting for a court: buy now and charge the seller the difference. But the buyer must act reasonably, or bear the extra cost. So keep the failure date, quotes, and invoice. For sellers, a missed delivery can cost more than the profit.",
           "followups": [
             "How soon must a buyer cover?",
             "When can a buyer demand the goods themselves?",
@@ -1079,7 +1079,7 @@
       "versions": {
         "reg-sales-article-of-the-ucc.buyer-cover-damages.card-plain": 1,
         "reg-sales-article-of-the-ucc.buyer-cover-damages.card-steps": 1,
-        "reg-sales-article-of-the-ucc.buyer-cover-damages.card-matters": 1
+        "reg-sales-article-of-the-ucc.buyer-cover-damages.card-matters": 2
       }
     },
     {
@@ -1134,9 +1134,9 @@
       "hash": "7b4ddf53e296",
       "answers": [
         {
-          "id": "reg-sales-article-of-the-ucc.entrusting.card-plain.v1",
+          "id": "reg-sales-article-of-the-ucc.entrusting.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two innocent people, one watch. The owner trusted the shop with it, and the customer bought it from a shop that sells watches every day. One of them has to lose, and the law picks the owner, who was the one who chose the shop.\n\nA customer in a store has no way to know which watches in the case really belong to the store. So the sale stands. The owner does not lose the money, only the watch: the dealer who sold it has to pay. The rule needs a shop that sells such things, because only then does a buyer have reason to trust it.",
+          "text": "The owner and the buyer are both innocent, and the law sides with the buyer, since the owner chose the shop. A customer can't tell which watches the shop really owns. The owner loses the watch but can claim against the dealer. A repair-only shop gives no such power.",
           "followups": [
             "What if the customer knew the watch was there for repair?",
             "How is this different from theft?",
@@ -1171,7 +1171,7 @@
         }
       ],
       "versions": {
-        "reg-sales-article-of-the-ucc.entrusting.card-plain": 1,
+        "reg-sales-article-of-the-ucc.entrusting.card-plain": 2,
         "reg-sales-article-of-the-ucc.entrusting.card-example": 1,
         "reg-sales-article-of-the-ucc.entrusting.card-matters": 1
       }
@@ -1205,9 +1205,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-matters.v1",
+          "id": "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-matters.v2",
           "preset": "card-matters",
-          "text": "The buyer of a stolen item loses both the item and the money, unless the thief can be found and can pay. Honesty and a fair price do not help, so a deal that looks too good deserves questions about where the goods came from.\n\nA seller who hands over goods for a personal check takes a different risk. If the check bounces and the goods have been resold, they are gone for good, and all that remains is a claim against someone who has already shown that they do not pay. Waiting for the check to clear, or asking for a cashier's check, avoids most of it.",
+          "text": "A buyer from a thief loses both item and money unless the thief pays, however honest the deal. A seller who takes a bad check risks losing goods for good once resold, leaving only a claim against someone who did not pay. Wait for checks to clear, or ask for a cashier's check.",
           "followups": [
             "Does the same rule apply to goods bought by fraud?",
             "What does giving value mean?",
@@ -1220,7 +1220,7 @@
       "versions": {
         "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-plain": 1,
         "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-example": 1,
-        "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-matters": 1
+        "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-matters": 2
       }
     }
   ]

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00881.mcq-concept.v1",
+      "id": "MCQ-BAR-00881.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests sales tax recognition under modified accrual, which takes two tests applied in order.\n\n**Test 1: which period?** A sales or income tax belongs to the period when the underlying sale or income occurs. The tax on January, Year 3, sales is Year 3 revenue, no matter when it arrives.\n\n**Test 2: available?** For the period's taxes, modified accrual also requires availability: collected during the period or soon enough after it to pay the period's liabilities. Grizzly County uses 60 days.\n\n| Item | Year 2 sales? | Available? | General fund |\n|---|---|---|---|\n| January through November tax, received in Year 2 | Yes | Yes | Year 2 revenue, $5,500,000 |\n| December tax, received January 31, Year 3 | Yes | Yes, within 60 days | Year 2 revenue, $500,000 |\n| Audit assessments, expected September, Year 3 | Yes | No | Deferred inflow, $100,000 |\n| January, Year 3, tax, received February 28 | No | Not tested | Year 3 revenue, $450,000 |\n\nYear 2 revenue is $5,500,000 + $500,000 = $6,000,000. The government-wide statements, on full accrual, drop the availability test and report $6,100,000, every dollar tied to Year 2 sales. See [Revenue Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#revenue-recognition).",
+      "text": "Under modified accrual, sales tax revenue must pass two tests:\n\n1. **Period:** it belongs to the period when the sale happens.\n2. **Availability:** it is collected during that period, or soon enough after to pay that period's bills. Grizzly County uses 60 days.\n\nJanuary, Year 3, sales fail the first test. The audit assessments are Year 2 sales but arrive too late, so they are a deferred inflow. The government-wide statements use full accrual, which drops the availability test and includes them. See [Revenue Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#revenue-recognition).",
       "followups": [
         "Why does the state's one-month lag matter here?",
         "How are property taxes timed differently?",
         "When do the audit assessments become revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00881.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00881.mcq-explain-choices": 1,
-    "MCQ-BAR-00881.mcq-concept": 1,
+    "MCQ-BAR-00881.mcq-concept": 2,
     "MCQ-BAR-00881.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00238.mcq-concept.v1",
+      "id": "MCQ-FAR-00238.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two limits on capitalized interest: interest is capitalized only on money actually spent on the asset, and interest earned on the unspent proceeds does not reduce it.\n\n**Avoidable interest.** The amount capitalized is the interest Polar would not have incurred without the construction, measured on weighted-average accumulated expenditures (WAAE), not on the loan's face amount. Polar borrowed $3,000,000 up front, but WAAE for Year 2 was only $1,500,000, so avoidable interest is $1,500,000 × 8% = $120,000. That is under the $240,000 of interest actually incurred, the cap, so all of it is capitalized and the other $120,000 is expensed.\n\n**Interest earned.** A company often invests the unspent proceeds of a construction loan until it needs the cash. Under U.S. GAAP, the interest it earns is generally **not** subtracted from the interest capitalized; it is reported as investment income. So the $45,000 is income, and the building still carries $120,000 of interest.\n\n| Item | Treatment | Amount |\n|---|---|---:|\n| Avoidable interest | Capitalized in the building | $120,000 |\n| Rest of the interest incurred | Interest expense | $120,000 |\n| Interest earned on unspent proceeds | Investment income | $45,000 |\n\nSo Polar capitalizes $120,000. See [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
+      "text": "Only **avoidable interest** is capitalized. It is measured on weighted-average accumulated expenditures, not the loan's face amount, and cannot exceed interest incurred. The rest is expensed.\n\nInterest earned on unspent construction loan proceeds is generally not netted against it. It is investment income.\n\nSo Polar capitalizes $120,000, expenses $120,000, and reports $45,000 of income. See [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
       "followups": [
         "How is WAAE computed from the expenditure dates?",
         "Why is capitalized interest capped at interest incurred?",
         "What journal entry records Polar's Year 2 interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00238.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00238.mcq-explain-choices": 1,
-    "MCQ-FAR-00238.mcq-concept": 1,
+    "MCQ-FAR-00238.mcq-concept": 2,
     "MCQ-FAR-00238.mcq-steps": 1
   }
 }

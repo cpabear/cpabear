@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00813.mcq-concept.v2",
+      "id": "MCQ-TCP-00813.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how §1239 measures control: with the §267(c) attribution rules, minus only the partner rule.\n\nIn plain English, §1239 keeps an owner from selling a depreciable asset to her own company at capital gain rates while the company depreciates the higher basis against ordinary income. To decide whether the buyer is her company, it counts the shares she owns directly, through family, and through entities, but not the shares her business partners own.\n\n| Attribution rule | Counts for §1239? | Sasha |\n|---|---|---:|\n| Direct | Yes | 30% |\n| Entity to owner, in proportion | Yes | 50% × 50% = 25% |\n| Partner rule | No | Not counted |\n| Total | | 55% |\n\nThe trap is to read \"no partner rule\" as \"nothing through a partnership.\" Entity attribution is a separate rule: Kodiak's Grizzly stock is treated as owned by its partners in proportion. Only the step that would hand Sasha her partners' shares is left out. (For §267, that step would add the other 25% her partners own through Kodiak, for 80%.)\n\nAt 55%, Grizzly is Sasha's controlled entity, and it will depreciate the building, so all $100,000 of her gain is ordinary income and none is §1231 gain. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239).",
+      "text": "§1239 counts stock owned directly, through family, and through entities, but not through the partner rule.\n\n| Rule | Counts? | Sasha |\n|---|---|---:|\n| Direct | Yes | 30% |\n| Entity to owner | Yes | 50% × 50% = 25% |\n| Partner rule | No | 0 |\n| Total | | 55% |\n\nDropping the partner rule does not drop partnership stock: Kodiak's shares still pass to Sasha in proportion. At 55%, Grizzly is controlled, and it will depreciate the building, so the whole $100,000 is ordinary. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239).",
       "followups": [
         "What if Kodiak were a corporation Sasha half owned?",
         "Would a sale of land to Grizzly be covered?",
         "Does family attribution count for §1239 control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00813.mcq-steps.v2",
+      "id": "MCQ-TCP-00813.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with Sasha's direct stake.** 30%.\n2. **Add entity attribution.** Kodiak Partners owns 50% of Grizzly, and Sasha has a 50% interest in Kodiak: 50% × 50% = 25%.\n3. **Leave out the partner rule.** For §1239, the §267(c) rules apply without the partner rule, so her partners' share of Kodiak's stock does not count.\n4. **Total and test.** 30% + 25% = 55%, more than 50%, so Grizzly is her controlled entity.\n5. **Check the property.** Grizzly will depreciate the building, so it is depreciable in the buyer's hands.\n6. **Apply §1239.** All $100,000 of the gain is ordinary income; §1231 gain is $0.\n\nAnswer: $100,000; $0.\n\nMultiply through the chain for entity attribution even under §1239. The only rule §1239 drops is the one that adds a partner's shares.",
+      "text": "1. **Direct stake:** 30%.\n2. **Entity attribution:** 50% × 50% = 25% through Kodiak.\n3. **Skip the partner rule.**\n4. **Total:** 55%, so Grizzly is controlled.\n5. **Property:** Grizzly will depreciate it.\n6. **Apply §1239:** **$100,000; $0**.",
       "followups": [
         "How would the gain be taxed without §1239?",
         "Would a loss on the building have been disallowed?",
         "Does the depreciation method matter once §1239 applies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00813.mcq-explain-choices": 2,
-    "MCQ-TCP-00813.mcq-concept": 2,
-    "MCQ-TCP-00813.mcq-steps": 2
+    "MCQ-TCP-00813.mcq-concept": 3,
+    "MCQ-TCP-00813.mcq-steps": 3
   }
 }

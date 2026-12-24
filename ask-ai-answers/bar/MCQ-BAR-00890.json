@@ -3,33 +3,33 @@
   "hash": "dce475e7f41d",
   "answers": [
     {
-      "id": "MCQ-BAR-00890.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00890.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As major, because its assets pass both the 10% and the 5% tests.\" An enterprise fund is major when a single element passes both tests: at least 10% of the enterprise fund total and at least 5% of the combined governmental and enterprise total.\n\n**As major, because its revenues exceed 10% of enterprise fund revenues.** Revenues do pass the first test: $1,300,000 / $10,000,000 = 13%. But the same element must also pass the second test, and $1,300,000 / $60,000,000 ≈ 2.2%, well under 5%. Passing one test on its own makes nothing major.\n\n**As major, because its assets pass both the 10% and the 5% tests.** This is the answer. Assets and deferred outflows are $6,000,000 / $50,000,000 = 12% of the enterprise total and $6,000,000 / $110,000,000 ≈ 5.5% of the combined total. One element clears both thresholds, so the parking fund is major and gets its own column.\n\n**As nonmajor, because its revenues are under 5% of the combined total.** The revenue figures are right, but the conclusion is not. Failing on one element settles nothing, because the test is run element by element and the fund is major if any one element passes both parts. Expenses (12.2% and 1.9%) and liabilities (4.5% and 2.0%) fail too, but assets pass.\n\n**As nonmajor, because enterprise funds share one combined column.** This confuses enterprise funds with internal service funds. Each major enterprise fund is reported in its own column, and only nonmajor enterprise funds are combined. Internal service funds are the ones always combined in a single column, and they are never major.\n\nThe statement that management has not chosen to report the fund as major rules out the discretionary route, so the answer must come from the tests.",
+      "text": "The answer is \"As major, because its assets pass both the 10% and the 5% tests.\" One element must be at least 10% of all enterprise funds and at least 5% of the governmental and enterprise total.\n\n**As major, because its revenues exceed 10% of enterprise fund revenues.** $1,300,000 / $10,000,000 = 13% passes, but $1,300,000 / $60,000,000 ≈ 2.2% fails the 5% test. One test is not enough.\n\n**As major, because its assets pass both the 10% and the 5% tests.** This is the answer. $6,000,000 / $50,000,000 = 12% and $6,000,000 / $110,000,000 ≈ 5.5%.\n\n**As nonmajor, because its revenues are under 5% of the combined total.** Failing on one element settles nothing. Any one element can make the fund major.\n\n**As nonmajor, because enterprise funds share one combined column.** Each major enterprise fund gets its own column. It is internal service funds that are combined and never major.",
       "followups": [
         "Why must both tests use the same element?",
         "Can an internal service fund ever be a major fund?",
         "How are nonmajor enterprise funds presented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00890.mcq-concept.v1",
+      "id": "MCQ-BAR-00890.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the major fund test for enterprise funds.\n\nThe idea: the proprietary fund statements give each important enterprise fund its own column and lump the rest together. \"Important\" means big within its own fund type and also big enough to matter to the government as a whole. A fund must be large on the same measure in both comparisons.\n\nThe rule: an enterprise fund is major if any one element (assets plus deferred outflows, liabilities plus deferred inflows, revenues, or expenses) is at least 10% of the total for all enterprise funds **and** at least 5% of the combined total for all governmental and enterprise funds. A government may also report any fund it considers particularly important as major.\n\nThe parking fund, element by element:\n\n| Element | % of enterprise total | % of combined total | Both met? |\n|---|--:|--:|---|\n| Revenues | 13.0% | 2.2% | No |\n| Expenses | 12.2% | 1.9% | No |\n| Assets and deferred outflows | 12.0% | 5.5% | Yes |\n| Liabilities and deferred inflows | 4.5% | 2.0% | No |\n\nOne row is enough. Assets of $6,000,000 are 12% of $50,000,000 and about 5.5% of $110,000,000, so the parking fund is major and gets its own column in the proprietary fund statements.",
+      "text": "An enterprise fund is major if any **one element** (assets and deferred outflows, liabilities and deferred inflows, revenues, or expenses) passes both tests:\n\n- at least 10% of the total for all enterprise funds, and\n- at least 5% of the combined total for all governmental and enterprise funds.\n\nA government may also report any fund it considers particularly important as major. Major funds get their own columns. Here only assets pass both: 12% and about 5.5%. That is enough.",
       "followups": [
         "What if the assets were only 4.5% of the combined total?",
         "Do deferred outflows really count with assets in the test?",
         "Why are internal service funds never major?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00890.mcq-explain-choices": 1,
-    "MCQ-BAR-00890.mcq-concept": 1,
+    "MCQ-BAR-00890.mcq-explain-choices": 2,
+    "MCQ-BAR-00890.mcq-concept": 2,
     "MCQ-BAR-00890.mcq-remember": 1
   }
 }

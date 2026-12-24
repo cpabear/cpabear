@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00468.mcq-concept.v1",
+      "id": "MCQ-BAR-00468.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where a goodwill impairment loss is presented.\n\nAn impairment loss recognizes that an asset is worth less than its carrying amount. That happens in the current period, so the loss runs through the income statement like any other expense, not through equity or other comprehensive income. Goodwill impairment gets a line of its own, so readers can see it apart from other expenses.\n\n| Item | Presentation |\n|---|---|\n| Goodwill | A separate line item on the balance sheet |\n| Goodwill impairment losses | A separate line item in the income statement, within continuing operations (unless associated with a discontinued operation) |\n| Notes | Changes in goodwill during the year by reportable segment; the facts and amounts of any impairment |\n\nGrizzly's unit will keep operating and is not part of a discontinued operation, so the $2,000,000 loss is a separate line within continuing operations.\n\nEach wrong choice uses a place reserved for something else: extraordinary items no longer exist in U.S. GAAP, other comprehensive income holds a short list of items such as unrealized gains and losses on available-for-sale debt securities, and direct charges to retained earnings are for items such as error corrections. See [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure).",
+      "text": "A goodwill impairment is a loss in value this period, so it goes in the income statement. It gets its own line so readers can see it.\n\n- **Balance sheet:** goodwill is a separate line.\n- **Income statement:** impairment losses are a separate line in continuing operations, unless tied to a discontinued operation.\n- **Notes:** changes in goodwill by reportable segment, and the facts and amounts of any impairment.\n\nGrizzly keeps the unit, so the $2,000,000 stays in continuing operations. See [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure).",
       "followups": [
         "Where is an impairment of a trade name reported?",
         "How are indefinite-lived intangibles disclosed in the notes?",
         "Is a goodwill impairment loss ever reversed later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00468.mcq-explain-choices": 1,
-    "MCQ-BAR-00468.mcq-concept": 1,
+    "MCQ-BAR-00468.mcq-concept": 2,
     "MCQ-BAR-00468.mcq-remember": 1
   }
 }

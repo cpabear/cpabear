@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00251.mcq-concept.v1",
+      "id": "MCQ-REG-00251.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the limits the UCC puts on clauses that restrict a buyer's remedies.\n\nThe parties to a sale of goods have broad freedom to shape their remedies in advance. They may set liquidated damages, make a limited remedy such as repair the buyer's only remedy, and exclude consequential damages. Each has a boundary:\n\n| Clause | Enforceable when | Unenforceable when |\n|---|---|---|\n| Liquidated damages | The amount is reasonable in light of the anticipated or actual harm | The amount is unreasonably large, which makes it a penalty |\n| Exclusive repair remedy | The repairs work | The remedy fails of its essential purpose |\n| Exclusion of consequential damages | It is not unconscionable; excluding commercial loss, such as lost profits, is not presumed to be | It is unconscionable; excluding injury to the person from consumer goods is presumed to be |\n\nThe personal injury rule reflects who is on each side. Two businesses can weigh a lost-profits risk and price it into the deal. A consumer buying a blender cannot meaningfully bargain away the right to be compensated for being hurt by it, so the law presumes such a clause is unconscionable.\n\nOf the four clauses, three fall on the enforceable side: the lost-profits exclusion between businesses, the working repair remedy, and the reasonable liquidated damages. The blender clause falls on the other side, so it is the one a court would most likely refuse to enforce. See [Limiting Remedies by Agreement](/reg/business-law/sales-article-of-the-ucc#limiting-remedies-by-agreement).",
+      "text": "Parties to a sale of goods may shape their remedies in advance, within limits.\n\n| Clause | Enforceable when | Unenforceable when |\n|---|---|---|\n| Liquidated damages | The amount is reasonable in light of the anticipated or actual harm | The amount is unreasonably large, which makes it a penalty |\n| Exclusive repair remedy | The repairs work | The remedy fails of its essential purpose |\n| Exclusion of consequential damages | It is not unconscionable; excluding commercial loss, such as lost profits, is not presumed to be | It is unconscionable; excluding injury to the person from consumer goods is presumed to be |\n\nA business can price a lost-profit risk into a deal. A consumer cannot meaningfully bargain away payment for being hurt. So a court would most likely strike the blender clause. See [Limiting Remedies by Agreement](/reg/business-law/sales-article-of-the-ucc#limiting-remedies-by-agreement).",
       "followups": [
         "What makes a contract clause unconscionable?",
         "Is a limited remedy exclusive by default?",
         "Are punitive damages ever available for breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00251.mcq-explain-choices": 1,
-    "MCQ-REG-00251.mcq-concept": 1,
+    "MCQ-REG-00251.mcq-concept": 2,
     "MCQ-REG-00251.mcq-remember": 1
   }
 }

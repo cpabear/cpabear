@@ -3,33 +3,33 @@
   "hash": "f848583c9f07",
   "answers": [
     {
-      "id": "MCQ-ISC-00551.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00551.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is notifying the customers and paying for credit monitoring. Encryption with a safely kept key changes what a breach costs mainly by removing the notification duties that attach to readable data.\n\n**Investigating what the laptop held and how it was lost.** Polar must still investigate in the second incident, if only to confirm what was on the drive and that the key was not taken with the laptop. The relief from notification depends on that confirmation, so the investigation is not avoided.\n\n**Replacing the laptop and restoring the employee's files.** The laptop is gone either way. Encryption protects the data on the drive, not the hardware or the employee's lost working time.\n\n**Disabling the laptop's accounts and reviewing its access logs.** Polar should still disable the device's credentials and check them for misuse. That cleanup follows any lost device, and encryption does not remove it.\n\n**Notifying the customers and paying for credit monitoring.** This is the answer. Notification duties generally attach to data an outsider can read. Most state laws exempt encrypted personal information unless the key was taken too, HIPAA requires notice only for unsecured health information, and the GDPR does not require telling individuals about a breach of data that was unintelligible to anyone without the key. Here the key sits only in Polar's key management system, apart from the laptop, so Polar may owe no notices to the 20,000 customers. The costs that grow with every person affected, such as notification, credit monitoring, and a call center, fall away.",
+      "text": "The answer is Notifying the customers and paying for credit monitoring. Encryption with a safely kept key mainly removes the notification duties that attach to readable data.\n\n**Investigating what the laptop held and how it was lost.** Polar must still confirm what was on the drive and that the key was not taken. Relief from notice depends on it.\n\n**Replacing the laptop and restoring the employee's files.** Encryption protects the data, not the hardware or the employee's lost time.\n\n**Disabling the laptop's accounts and reviewing its access logs.** Polar still has to do this cleanup after any lost device, encrypted or not.\n\n**Notifying the customers and paying for credit monitoring.** This is the answer. Most state laws exempt encrypted personal information unless the key was taken too. HIPAA requires notice only for unsecured health information. The GDPR does not require telling individuals if the data was unintelligible without the key. So Polar may owe the 20,000 customers no notices.",
       "followups": [
         "Why does it matter where the encryption key was kept?",
         "Which breach costs grow with the number of people affected?",
         "Would encryption also reduce the reputational cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00551.mcq-concept.v1",
+      "id": "MCQ-ISC-00551.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how encryption changes the cost of a data breach.\n\nA breach costs far more than the cleanup. The chapter sorts the costs into five categories:\n\n| Category | Examples |\n|---|---|\n| Direct financial | Forensic investigation, legal counsel, notifying affected people, credit monitoring, call centers |\n| Regulatory and legal | Fines, lawsuits, settlements, mandated audits |\n| Operational | Systems offline, disrupted operations, staff pulled from regular work |\n| Reputational | Lost customers, negative press, a falling stock price |\n| Insurance | Higher premiums, deductibles, coverage disputes |\n\nEncryption matters because notification duties generally attach to data an outsider can read. Most state laws exempt encrypted personal information unless the key was taken too; HIPAA requires notice only for unsecured health information; and the GDPR does not require telling individuals about a breach of data that was unintelligible to anyone without the key. If a stolen drive was encrypted and its key kept elsewhere, the organization still investigates and documents the loss, but it may owe no notices.\n\nIn Polar's second incident, the drive uses full-disk encryption and the key is held only in Polar's key management system, so the thief has unreadable data. Polar still investigates, replaces the laptop, and secures its accounts, but it likely avoids notifying 20,000 customers and paying for credit monitoring, the costs that grow with every person affected, and with them much of the regulatory and reputational fallout. See [Financial and Operational Implications of a Data Breach](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#financial-and-operational-implications-of-a-data-breach).",
+      "text": "Notification duties generally attach to data an outsider can read. Encrypted data with the key safe is usually unreadable:\n\n- Most state laws exempt encrypted personal information unless the key was taken too.\n- HIPAA requires notice only for unsecured health information.\n- The GDPR does not require telling individuals about a breach of data unintelligible without the key.\n\nPolar's key was not on the laptop, so in the second incident it may owe no notices and likely avoids paying for credit monitoring. It still investigates, replaces the laptop, and secures its accounts.\n\nSee [Financial and Operational Implications of a Data Breach](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#financial-and-operational-implications-of-a-data-breach).",
       "followups": [
         "What if the key had been stored on the laptop?",
         "What is the GDPR's maximum fine?",
         "Why do organizations with tested response plans lose less?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00551.mcq-explain-choices": 1,
-    "MCQ-ISC-00551.mcq-concept": 1,
+    "MCQ-ISC-00551.mcq-explain-choices": 2,
+    "MCQ-ISC-00551.mcq-concept": 2,
     "MCQ-ISC-00551.mcq-remember": 1
   }
 }

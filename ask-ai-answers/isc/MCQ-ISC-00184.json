@@ -3,33 +3,33 @@
   "hash": "c9e13081898c",
   "answers": [
     {
-      "id": "MCQ-ISC-00184.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00184.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the `CHECK` was not applied when the Void rows were saved. The dictionary and the schema agree, the data breaks both, and a value the constraint forbids can be in the table only if the rule was not enforced when the row went in.\n\n**The dictionary is passive and has drifted from the schema.** Drift would show as a disagreement between the dictionary and the schema. Here they agree: both allow exactly Open, Paid, and Disputed. The disagreement is between the schema and the data.\n\n**The Void rows have a NULL status, which the `CHECK` lets pass.** A `CHECK` does let NULL pass, because the condition is unknown rather than false. But a NULL would appear in the `SELECT DISTINCT` result as NULL, not as the text Void. These rows hold a real value that the condition rejects.\n\n**Void is a valid status that the schema should be changed to allow.** Nothing yet shows that Void is valid: neither the dictionary nor the schema lists it. Whether it should be allowed is a question for the dictionary's owner, not a conclusion the evidence supports.\n\n**The `CHECK` was not applied when the Void rows were saved.** This is the answer. A constraint that the data still breaks was disabled, was added without checking the rows already in the table, or was never enforced.\n\nThe next steps are to find out how and when the Void rows were saved, to ask the controller whether Void is a legitimate status (if it is, add it to the dictionary and the `CHECK` through change management; if not, correct the rows), and to confirm that the constraint is now enforced.",
+      "text": "The answer is that the `CHECK` was not applied when the Void rows were saved. The dictionary and schema agree, but the data breaks both.\n\n**The dictionary is passive and has drifted from the schema.** Drift means the two disagree. Both allow exactly Open, Paid, and Disputed.\n\n**The Void rows have a NULL status, which the `CHECK` lets pass.** A NULL would appear as NULL, not as the text Void.\n\n**Void is a valid status that the schema should be changed to allow.** Nothing shows Void is legitimate. That is for the data's owner to decide.\n\n**The `CHECK` was not applied when the Void rows were saved.** This is the answer. It was disabled, added without checking old rows, or never enforced.",
       "followups": [
         "How can a CHECK be added without checking old rows?",
         "What would the result show if some statuses were NULL?",
         "Who decides whether Void becomes a valid status?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00184.mcq-concept.v1",
+      "id": "MCQ-ISC-00184.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the examiner's three comparisons: dictionary against schema, dictionary against data, and schema against data. Each finds a different kind of problem.\n\nThe dictionary says what should be true, the schema says what the database was told to enforce, and the data shows what actually happened:\n\n| Comparison | What a mismatch means | Panda |\n|---|---|---|\n| Dictionary against schema | A rule nobody enforces, or a field nobody documented | Agree: both allow Open, Paid, Disputed |\n| Dictionary against data | Values the rules forbid | Void is forbidden |\n| Schema against data | A constraint disabled, added without checking old rows, or never enforced | Void breaks the `CHECK` |\n\nWhen the first two agree and the data breaks both, the problem is not the design. It is that the design was not applied when those rows were saved.\n\n`SELECT DISTINCT Status` is the chapter's test for a coded field: compare the values in the data with the allowed list. Panda's returns Void, a value the `CHECK` would refuse. A NULL would show as NULL, not as Void, and nothing in the evidence says Void is legitimate. So the best-supported conclusion is that the `CHECK` was not applied when the Void rows were saved. See [How an Examiner Uses the Dictionary](/isc/data-management/relational-databases#how-an-examiner-uses-the-dictionary).",
+      "text": "An examiner compares the dictionary with the schema, the dictionary with the data, and the schema with the data. The dictionary says what should be true, the schema what is enforced, and the data what happened.\n\nWhen dictionary and schema agree but the data breaks both, the design is fine but was not applied. Constraints can be disabled, added without checking old rows, or never enforced. Panda's Void rows break its `CHECK`. See [How an Examiner Uses the Dictionary](/isc/data-management/relational-databases#how-an-examiner-uses-the-dictionary).",
       "followups": [
         "Which comparison finds an undocumented field?",
         "What query tests the dictionary's rule on Amount?",
         "Should the Void rows be corrected or kept?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00184.mcq-explain-choices": 1,
-    "MCQ-ISC-00184.mcq-concept": 1,
+    "MCQ-ISC-00184.mcq-explain-choices": 2,
+    "MCQ-ISC-00184.mcq-concept": 2,
     "MCQ-ISC-00184.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01193.mcq-concept.v1",
+      "id": "MCQ-BAR-01193.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests on-behalf payments: money that goes around the government rather than through it.\n\nWhen a state pays health insurance premiums or salary supplements directly to third parties for a district's employees, the district never touches the cash, but its workforce still costs that much. GASB 24 has the employer government report the payments so its statements show the full cost.\n\nThe rule: the employer recognizes revenue equal to the amounts the third parties received and the amounts receivable at year-end for the current year. If it is not legally responsible for the payments, it recognizes an equal amount of expenditures or expenses, so its fund balance and net position do not change.\n\n| Item | Amount | Treatment |\n|---|--:|---|\n| Premiums the state paid during the year | $900,000 | Revenue and expense |\n| June premium due at year-end, paid in July | 100,000 | Revenue and expense |\n| Premiums the district paid itself | 300,000 | Expense only |\n\nRevenue is $900,000 + $100,000 = $1,000,000. The June premium counts because it is for the current year and was receivable at June 30, even though the state paid it in July. Contributions another government makes to a pension or OPEB plan for the district's employees follow the pension and OPEB standards instead. See [Pass-Through Grants and On-Behalf Payments](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#pass-through-grants-and-on-behalf-payments).",
+      "text": "When a state pays a district's health premiums directly, GASB 24 has the district report them, so its statements show the full cost of its workforce.\n\nRevenue equals what the third party received during the year plus what is receivable at year-end for the current year. If the district is not legally responsible, it records equal expense, so net position is unchanged.\n\nThe June premium counts, though paid in July.\n\nSee [Pass-Through Grants and On-Behalf Payments](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#pass-through-grants-and-on-behalf-payments).",
       "followups": [
         "What if the state paid salary supplements instead?",
         "How do these payments affect fund balance?",
         "Why isn't the July payment revenue of fiscal Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01193.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01193.mcq-explain-choices": 1,
-    "MCQ-BAR-01193.mcq-concept": 1,
+    "MCQ-BAR-01193.mcq-concept": 2,
     "MCQ-BAR-01193.mcq-steps": 1
   }
 }

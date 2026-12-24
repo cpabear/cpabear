@@ -3,33 +3,33 @@
   "hash": "b7c3730b55a6",
   "answers": [
     {
-      "id": "MCQ-AUD-01026.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01026.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is both alternatives, their ramifications, and the treatment the auditor prefers. Under Rule 2-07 of the SEC's Regulation S-X, which AS 1301 builds on, the auditor of an issuer tells the audit committee about alternative treatments within GAAP for material items that it discussed with management, the ramifications of using each, and the treatment it prefers.\n\n**Both alternatives, their ramifications, and the treatment the auditor prefers.** This is the answer. Grizzly's engagement team and CFO discussed two acceptable methods for a material item, Grizzly adopted the CFO's choice, and the team preferred the other. The committee hears all three parts: what was on the table, what each method would mean for the statements, and where the auditor came down.\n\n**Only the method Grizzly adopted, since the other was not used.** The communication is about the choice itself. Telling the committee only what was adopted hides the very thing it needs to oversee: that another method was considered, and that the auditor preferred it.\n\n**Nothing, because both methods are acceptable and the statements are fairly presented.** Acceptability does not end the requirement. The communication applies precisely because GAAP allowed more than one treatment and management chose between them. Fair presentation is why the opinion is unaffected, not a reason to stay quiet.\n\n**The alternatives discussed, but only if the auditor's report will be modified.** The communication does not depend on the opinion. It covers alternatives discussed with management whether or not anything is wrong with the statements, and here the auditor expects an unqualified opinion.",
+      "text": "The answer is both alternatives, their ramifications, and the treatment the auditor prefers. SEC Rule 2-07, which AS 1301 builds on, requires this when alternative GAAP treatments for material items were discussed with management.\n\n**Both alternatives, their ramifications, and the treatment the auditor prefers.** This is the answer. The committee hears the options, what each would mean for the statements, and which the auditor preferred.\n\n**Only the method Grizzly adopted, since the other was not used.** This hides that another method was considered and preferred.\n\n**Nothing, because both methods are acceptable and the statements are fairly presented.** The requirement applies precisely because GAAP allowed a choice and management made it. Fair presentation affects only the opinion.\n\n**The alternatives discussed, but only if the auditor's report will be modified.** This confuses the communication with a report modification. It is required whatever the opinion, which here is expected to be unqualified.",
       "followups": [
         "What other written communications with management go to the committee?",
         "Does the auditor's preference ever force management to switch?",
         "How is this different from the nonissuer \"most appropriate\" communication?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01026.mcq-concept.v1",
+      "id": "MCQ-AUD-01026.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests an issuer-only communication about accounting choices: alternative treatments within GAAP.\n\nThe idea is to let the audit committee see a conversation it would otherwise miss. Management chooses the accounting treatment, but the audit committee oversees that choice, and it can oversee it only if it knows which alternatives were considered and where the auditor stood. Nothing has to be wrong for this communication to apply; the statements can be fairly presented under the method management chose.\n\nThe rule, from Rule 2-07 of Regulation S-X and AS 1301: when the auditor and management have discussed alternative treatments that GAAP permits for policies and practices related to material items, the auditor tells the audit committee:\n\n1. the alternative treatments discussed;\n2. the ramifications of using each of them; and\n3. the treatment the auditor prefers.\n\nThe auditor also passes along other material written communications with management, such as a management letter or the schedule of unadjusted differences.\n\nFor Grizzly, both methods are acceptable, the statements are fairly presented, and the opinion will be unqualified. None of that removes the requirement. The committee learns that the CFO's method was chosen over the one the engagement team preferred, and what difference the choice makes. See [Alternative Accounting Treatments](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#alternative-accounting-treatments).",
+      "text": "Management chooses accounting treatments, and the audit committee oversees those choices. It can do so only if it knows which alternatives were considered and where the auditor stood.\n\nUnder SEC Regulation S-X Rule 2-07 and AS 1301, when the auditor and management have discussed alternative GAAP treatments for material items, the auditor tells the committee:\n\n1. the alternative treatments discussed;\n2. the ramifications of using each of them; and\n3. the treatment the auditor prefers.\n\nNothing has to be wrong. The statements can be fairly presented and the opinion unqualified, and the communication is still required. See [Alternative Accounting Treatments](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#alternative-accounting-treatments).",
       "followups": [
         "What does \"ramifications\" mean in this communication?",
         "Does this requirement apply when the auditor agrees with management?",
         "Can this communication be oral?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01026.mcq-explain-choices": 1,
-    "MCQ-AUD-01026.mcq-concept": 1,
+    "MCQ-AUD-01026.mcq-explain-choices": 2,
+    "MCQ-AUD-01026.mcq-concept": 2,
     "MCQ-AUD-01026.mcq-remember": 1
   }
 }

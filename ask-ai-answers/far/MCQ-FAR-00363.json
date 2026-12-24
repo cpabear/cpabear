@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00363.mcq-concept.v1",
+      "id": "MCQ-FAR-00363.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "Accruing a probable loss does not end the reporting. If it is reasonably possible that the loss will exceed the amount accrued, the notes must say so, because a reader who saw only the accrual would not know how much worse the outcome could be.\n\nFor an accrued loss, the note gives:\n\n- The nature of the accrual and, when needed to keep the statements from being misleading, the amount accrued.\n- If the loss could exceed the accrual, the nature of the contingency and an estimate of the additional loss or range, or a statement that no estimate can be made.\n\nThe accrual should carry a descriptive name, such as \"estimated litigation liability,\" not \"reserve.\"\n\nThe additional loss is always measured from the accrual to the top of counsel's range:\n\n| Item | Kodiak |\n|---|---|\n| Top of counsel's range | $600,000 |\n| Less: amount accrued (best estimate) | (250,000) |\n| Reasonably possible additional loss | $350,000 |\n\nThe minimum of the range does not enter the calculation here, because Kodiak accrued the best estimate, not the minimum. The plaintiff's $900,000 demand does not enter either. So Kodiak discloses up to $350,000 of additional loss. See [What the Notes Disclose](/far/liabilities/contingencies-and-commitments#what-the-notes-disclose).",
+      "text": "If it is reasonably possible that a loss will exceed the accrual, the notes must say so. They give the nature of the matter and an estimate or range of the additional loss, or say none can be made.\n\nThe additional loss runs from the **amount accrued** to the **top of counsel's range**. The accrual needs a descriptive name, such as \"estimated litigation liability,\" not \"reserve.\"\n\nKodiak's range tops out at $600,000, and it accrued $250,000. See [What the Notes Disclose](/far/liabilities/contingencies-and-commitments#what-the-notes-disclose).",
       "followups": [
         "Why is the plaintiff's demand ignored?",
         "Does a reasonably possible loss with no accrual get the same note?",
         "What if counsel could not estimate the possible excess?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00363.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00363.mcq-explain-choices": 1,
-    "MCQ-FAR-00363.mcq-concept": 1,
+    "MCQ-FAR-00363.mcq-concept": 2,
     "MCQ-FAR-00363.mcq-steps": 1
   }
 }

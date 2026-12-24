@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00035",
+  "hash": "e378d4a73b3c",
+  "answers": [
+    {
+      "id": "TBS-REG-00035.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A cash-method taxpayer's final return includes only what was actually or constructively received by the date of death. Amounts earned but still unpaid then are income in respect of a decedent.\n\n- **Who reports it.** Whoever receives that income, such as the estate, includes it, with the same character.\n- **Joint return.** It covers the decedent through death and the surviving spouse for the whole year.\n- **Alimony.** The decree's date controls. Before 2019, it is deductible and taxable. After 2018, it is neither, and a modification changes old treatment only if it says so.\n- **Exclusions.** Life insurance paid at death and child support are not income.\n\nHere, date each receipt and each decree. See [Income in the Year of Death](/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death).",
+      "followups": [
+        "What is constructive receipt?",
+        "Who pays tax on income in respect of a decedent?",
+        "Can a surviving spouse still file jointly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00035.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Salary before death (B2 of the first table).** Harold received it while alive, so choose gross income on the joint return.\n2. **Final paycheck and interest (B3, B4).** Receipts and Payments in 2026 shows both reached the estate after he died, though earned or accrued before. Choose income of the estate in respect of a decedent.\n3. **Life insurance (B5).** Proceeds paid because of death are excluded, so choose not income or a deduction.\n4. **Alimony to Joan (B6).** The 2015 decree predates 2019, and the 2022 change to the amount did not adopt the new rules. Choose a deduction for AGI.\n5. **Child support and Lise's alimony (B7, B8).** Child support is never income or deductible. Lise's 2021 decree falls under the new rules. Choose neither for both.\n6. **Gross income (B2 of the second table).** Add Harold's salary and dividends to Lise's wages: $96,000 + $3,100 + $58,000 = $157,100.\n7. **AGI (B3).** Subtract Harold's deductible alimony from the joint gross income: $157,100 - $20,000 = $137,100.\n8. **Estate's income (B4).** The estate's income in respect of a decedent is the final paycheck plus the interest: $7,400 + $900 = $8,300.",
+      "followups": [
+        "Would a modification ever change the old alimony rules?",
+        "Why are the dividends on the joint return?",
+        "Does the estate report life insurance paid to Lise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00035.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Estate Information.** Use the date of death and the cash method to decide which return gets each receipt. The joint filing note tells you whose income the Form 1040 covers.\n\n**Receipts and Payments in 2026.** Every amount you need is here. For each item, check the date, who received it, and when it was earned or accrued. The dividends have no row in the first table but affect your totals.\n\n**Divorce Decrees.** These decide the two alimony rows and the child support row. For each decree, check when it was entered, what it requires, and when payments end. For Harold's, also read what the 2022 modification changed and whether it mentions tax treatment.",
+      "followups": [
+        "What is income in respect of a decedent?",
+        "How does a decree's date affect alimony?",
+        "What does a final individual return cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00035.tbs-concept": 1,
+    "TBS-REG-00035.tbs-steps": 1,
+    "TBS-REG-00035.tbs-exhibits": 1
+  }
+}

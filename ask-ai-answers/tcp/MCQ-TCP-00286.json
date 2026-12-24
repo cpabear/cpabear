@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00286.mcq-concept.v1",
+      "id": "MCQ-TCP-00286.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how ownership is combined, and what cannot be combined, in building an affiliated group.\n\nThe idea: membership is decided link by link. A corporation joins only if members already in the group own 80% of it. Once in, its own stock holdings count toward the next link. A corporation that is not a member is a dead end: what it owns does not count.\n\nThe rules:\n\n1. The common parent directly owns at least 80% of the vote and value of at least one includible corporation.\n2. Every other member is owned at the same level by one or more members, directly. Members' stakes are added together.\n3. Stock held by anyone outside the group, whether an individual or a corporation that is not a member, never counts.\n\nWork it from the top down:\n\n| Corporation | Stock held by members | Member? |\n|---|---|---|\n| Cub Supply | Bear Co. 100% | Yes |\n| Honey Supply | Cub Supply 65% + Bear Co. 15% = 80% | Yes |\n| Polar | Bear Co. 50% | No |\n| Den Builders | Bear Co. 15% (Polar's 70% does not count) | No |\n\nDen Builders looks 85% owned within the family of corporations, but 70% of it sits with Polar, which is not a member. The group is Bear Co., Cub Supply, and Honey Supply. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
+      "text": "Membership is decided link by link:\n\n1. The common parent directly owns at least 80% of vote and value of at least one includible corporation.\n2. Every other member is owned at 80% by members directly. Members' stakes add.\n3. Stock held by non-members, whether individuals or corporations, never counts.\n\nSo Polar, at 50%, is not a member, and its 70% of Den Builders is useless. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
       "followups": [
         "Must the parent directly own at least one subsidiary?",
         "Could Polar and Den Builders form their own group?",
         "What if Cub Supply owned only 60% of Honey Supply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00286.mcq-explain-choices": 1,
-    "MCQ-TCP-00286.mcq-concept": 1,
+    "MCQ-TCP-00286.mcq-concept": 2,
     "MCQ-TCP-00286.mcq-remember": 1
   }
 }

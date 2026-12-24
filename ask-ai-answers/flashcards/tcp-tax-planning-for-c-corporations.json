@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-steps.v1",
+          "id": "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the limit.** A post-2017 NOL can offset at most 80% of taxable income before the NOL: 80% × $500,000 = $400,000.\n2. **Compare it with the loss.** The corporation has $900,000, more than the limit, so it deducts $400,000.\n3. **Turn the deduction into tax.** 21% × $400,000 = **$84,000** saved. The remaining $100,000 of income still costs 21% × $100,000 = $21,000.\n4. **Carry the rest.** $900,000 - $400,000 = $500,000 goes to next year.\n\nThe usual slip is to let the loss cover the whole $500,000 of income, which shows a saving of $105,000 and a tax bill of zero. Taking 80% of the loss instead of the income is the other one.",
+          "text": "1. **Find the limit:** a post-2017 NOL offsets at most 80% × $500,000 = $400,000.\n2. **Deduct it,** since the $900,000 carryforward is larger.\n3. **Find the saving:** 21% × $400,000 = **$84,000**.\n4. **Carry the rest:** $900,000 - $400,000 = $500,000.\n\nThe 80% applies to income, not to the loss. Do not let the NOL wipe out all $500,000 of income.",
           "followups": [
             "What income would use up the remaining loss next year?",
             "What if the income had been $1,200,000?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-steps": 1,
+        "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-steps": 2,
         "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-matters": 1
       }
     },
@@ -147,9 +147,9 @@
       "hash": "027646af284e",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-c-corporations.absorbing-an-expiring-capital-loss.card-plain.v1",
+          "id": "tcp-tax-planning-for-c-corporations.absorbing-an-expiring-capital-loss.card-plain.v2",
           "preset": "card-plain",
-          "text": "A corporation that loses money on an investment cannot use that loss against its business profits. It can only set it against gains on other investments, and it has a limited time to find some: three years back, then five years forward.\n\nIf the last year is here and there are no gains, the corporation can make one. It may own something that has gone up in value, and selling it turns the paper gain into a real one that the old loss absorbs. Property used in the business can work too, because a net gain on it is taxed as if it were an investment gain.",
+          "text": "A corporation's capital loss can offset only capital gains, back three years or forward five. In the last year, it can create a gain by selling something that has risen in value. Business property works too, since a net Section 1231 gain counts as capital gain.",
           "followups": [
             "Why must the loss be carried back first?",
             "What is the 5-year lookback for Section 1231 losses?",
@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.absorbing-an-expiring-capital-loss.card-example.v1",
+          "id": "tcp-tax-planning-for-c-corporations.absorbing-an-expiring-capital-loss.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a C corporation, has $60,000 left of a Year 1 capital loss. Year 6 is the last year to use it, and Grizzly has no investments to sell. It does own a parcel of land used in its business for ten years, with a basis of $100,000 and a value of $170,000.\n\nIt sells the land in December of Year 6. The $70,000 net Section 1231 gain counts as long-term capital gain, and the old loss offsets $60,000 of it, saving 21% × $60,000 = **$12,600**.\n\nIf Grizzly had deducted a $25,000 net Section 1231 loss in Year 4, $25,000 of the gain would be ordinary income. Only $45,000 could then absorb the loss.",
+          "text": "Grizzly Inc. has $60,000 of a Year 1 capital loss left in Year 6, its last year. It sells business land, held ten years, basis $100,000, for $170,000.\n\nThe $70,000 Section 1231 gain absorbs $60,000, saving **$12,600**. Had Grizzly deducted a $25,000 net Section 1231 loss in Year 4, only $45,000 could be used.",
           "followups": [
             "How is the $10,000 of gain left over taxed?",
             "What if Grizzly sold the land in Year 7?",
@@ -184,8 +184,8 @@
         }
       ],
       "versions": {
-        "tcp-tax-planning-for-c-corporations.absorbing-an-expiring-capital-loss.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.absorbing-an-expiring-capital-loss.card-example": 1,
+        "tcp-tax-planning-for-c-corporations.absorbing-an-expiring-capital-loss.card-plain": 2,
+        "tcp-tax-planning-for-c-corporations.absorbing-an-expiring-capital-loss.card-example": 2,
         "tcp-tax-planning-for-c-corporations.absorbing-an-expiring-capital-loss.card-matters": 1
       }
     },
@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-steps.v1",
+          "id": "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **See what expires.** The carryforward is $90,000, and this is its last year.\n2. **See what gain is available.** The stock holds $150,000 of unrealized gain, more than enough.\n3. **Match the two.** Recognize $90,000 of gain, by selling $90,000 ÷ $150,000 = 60% of the stock if every share has the same basis. Net capital gain is $90,000 - $90,000 = $0, so the sale costs no tax.\n4. **Measure the saving.** The same gain in a later year would cost 21% × $90,000 = **$18,900**.\n\nThe slip is to use the whole $150,000 and claim 21% × $150,000 = $31,500. The loss covers only $90,000, and selling everything would put $60,000 of gain on this year's bill.",
+          "text": "1. **See what expires:** the $90,000 carryforward, in its last year.\n2. **Find gain:** the stock has $150,000 unrealized.\n3. **Match them:** recognize $90,000, or 60% of the stock if all shares share one basis. No tax is due.\n4. **Measure the saving:** 21% × $90,000 = **$18,900**.\n\nSelling all the stock would put $60,000 of gain on this year's bill.",
           "followups": [
             "What tax would selling all the stock cost now?",
             "What if the gain available were only $50,000?",
@@ -232,7 +232,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-steps": 1,
+        "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-steps": 2,
         "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-matters": 1
       }
     },
@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-steps.v1",
+          "id": "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Three factors.** Add State A's shares and average them: (20% + 70% + 60%) ÷ 3 = 150% ÷ 3 = **50%**.\n2. **Single sales factor.** Ignore payroll and property, which leaves the sales share: **20%**.\n3. **See what it means in dollars.** On, say, $1,000,000 of apportionable income, State A taxes $500,000 under the first formula and $200,000 under the second.\n\nA move changes only the first result. Shifting 30 points of payroll out of State A gives (20% + 40% + 60%) ÷ 3 = 40%, while the single-factor share stays at 20%.\n\nThe slip is to forget to divide by 3, or to expect a payroll move to help in a single sales factor state.",
+          "text": "1. **Three factors:** (20% + 70% + 60%) ÷ 3 = **50%**.\n2. **Single sales factor:** only sales count, so **20%**.\n3. **In dollars:** on $1,000,000 of income, State A taxes $500,000 versus $200,000.\n\nMoving payroll out lowers only the three-factor share. With 40% payroll, it is 40%.",
           "followups": [
             "What if State A double-weighted the sales factor?",
             "What would moving property out of State A do?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-steps": 1,
+        "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-steps": 2,
         "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-matters": 1
       }
     },
@@ -359,9 +359,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.sourcing-service-revenue.card-matters.v1",
+          "id": "tcp-tax-planning-for-c-corporations.sourcing-service-revenue.card-matters.v2",
           "preset": "card-matters",
-          "text": "A service firm's state tax can change tenfold on this one rule, so it affects where the firm puts its people. In a cost-of-performance state, a large staff pulls all the revenue home. In a market-based state, the same office adds nothing to the sales factor.\n\nThe mix of rules causes trouble too. If the home state looks at the work and a client's state looks at the customer, both claim the same fee, and the firm pays twice on it. If the two states' rules are the other way around, neither claims it. A firm that assumes every state follows its home rule misses returns it had to file.",
+          "text": "Sourcing rules can swing a service firm's state tax and its choice of where to put staff. When states use different rules, two may tax the same fee, or neither. A firm that assumes every state follows its home rule may miss required returns.",
           "followups": [
             "How does the single sales factor make this matter more?",
             "What is economic nexus?",
@@ -374,7 +374,7 @@
       "versions": {
         "tcp-tax-planning-for-c-corporations.sourcing-service-revenue.card-plain": 1,
         "tcp-tax-planning-for-c-corporations.sourcing-service-revenue.card-example": 1,
-        "tcp-tax-planning-for-c-corporations.sourcing-service-revenue.card-matters": 1
+        "tcp-tax-planning-for-c-corporations.sourcing-service-revenue.card-matters": 2
       }
     },
     {
@@ -523,9 +523,9 @@
       "hash": "590ee6b7868b",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-plain.v1",
+          "id": "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-plain.v2",
           "preset": "card-plain",
-          "text": "When a buyer pays over several years, the tax law normally lets the seller pay tax the same way, a piece at a time as the money comes in. That is a kindness, since waiting to pay tax is usually good.\n\nIt stops being one when tax is about to get more expensive. Each later piece would be taxed at the new, higher rate. So the seller can say no thanks and pay tax on the whole gain now, at today's rate, even though most of the money has not arrived. Here that is worth 4 cents on each of the 400,000 dollars that would have waited.",
+          "text": "Installment reporting taxes gain as cash arrives, usually a benefit. But if rates are rising, later pieces are taxed higher. So the seller can elect out and pay on the whole gain now at today's rate. Here that saves 4 cents on each of the $400,000 that would have waited.",
           "followups": [
             "How does a corporation elect out?",
             "Which sales cannot use the installment method?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-plain": 1,
+        "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-plain": 2,
         "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-steps": 1,
         "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-matters": 1
       }
@@ -852,9 +852,9 @@
       "hash": "8dc64f719b2b",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-plain.v1",
+          "id": "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-plain.v2",
           "preset": "card-plain",
-          "text": "A business that earns most of its money late in the year should not have to pay in April for profits it may see in November. This method lets it look only at what it has earned so far, pretend the whole year will go that way, and pay a share of the tax on that.\n\nThe odd part is the second payment. It is due in mid-June, before the second quarter has ended, so the company is not asked to count a quarter it has not finished. It uses the same first three months again. September can look at six months, and December at nine.",
+          "text": "A business that earns most of its money late should not pay early on profits it has not made. So each installment uses income earned so far, scaled to a full year. The second is due before the second quarter ends, so it reuses the first 3 months. Then 6 and 9.",
           "followups": [
             "Can a corporation choose different periods?",
             "How do you annualize three months of income?",
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-example.v1",
+          "id": "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a garden supply company, has taxable income of $50,000 for the first 3 months and $300,000 for the first 6.\n\n- **First installment:** $50,000 × 4 = $200,000 a year, and tax at 21% is $42,000. 25% of that is **$10,500**.\n- **Second installment:** the same 3 months give $42,000 again. 50% is $21,000, less the $10,500 paid, or **$10,500**.\n\nApril and May were busy, but they do not count yet. They enter with the third installment, when $300,000 × 2 = $600,000 and tax is $126,000. 75% of that is $94,500, less the $21,000 already paid. Grizzly then pays the smaller of that and its catch-up to the regular schedule.",
+          "text": "Grizzly Inc. has taxable income of $50,000 in the first 3 months and $300,000 in the first 6.\n\n- **First:** $50,000 × 4 = $200,000, tax $42,000, 25% is **$10,500**.\n- **Second:** same 3 months, 50% is $21,000, less $10,500, is **$10,500**.\n\nThe busy April and May count only in the third installment.",
           "followups": [
             "What is the catch-up to the regular schedule?",
             "What would the fourth installment use?",
@@ -876,9 +876,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-matters.v1",
+          "id": "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-matters.v2",
           "preset": "card-matters",
-          "text": "A toy company that makes nearly all its profit in the fall could otherwise have to borrow in the spring to pay tax on sales that have not happened. This method lets it pay as it earns.\n\nThe periods have to be right for it to work. A company that assumes 3, 6, 9, and 12 months counts April through June in its June payment and hands over cash too early. One that keeps using 3 months in September pays too little and owes a penalty. The relief is also only a delay: once the income arrives, the later installments make up what the early ones left out.",
+          "text": "A toy company earning in the fall could otherwise borrow in spring to pay tax. But the periods must be right: counting June in the June payment overpays, and reusing 3 months in September underpays and draws a penalty. Later installments make up what early ones left out.",
           "followups": [
             "When is this better than using last year's tax?",
             "How are the skipped amounts made up later?",
@@ -889,9 +889,9 @@
         }
       ],
       "versions": {
-        "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-example": 1,
-        "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-matters": 1
+        "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-plain": 2,
+        "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-example": 2,
+        "tcp-tax-planning-for-c-corporations.annualized-installment-periods.card-matters": 2
       }
     },
     {
@@ -946,9 +946,9 @@
       "hash": "e2606b9660b0",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-c-corporations.deducting-a-shareholders-built-in-loss.card-plain.v1",
+          "id": "tcp-tax-planning-for-c-corporations.deducting-a-shareholders-built-in-loss.card-plain.v2",
           "preset": "card-plain",
-          "text": "The owner has land that has lost value and wants two things: to deduct that loss, and to put the land's worth into the company.\n\nMoving the land from one pocket to another does not make a loss real. If the owner gives it to the company, the law treats the investment as continuing, so no loss yet. If the owner sells it to a company they control, the law does not believe the sale. Only a sale to an outsider ends the owner's stake for certain. After that, the owner has a deductible loss and cash, and cash can go into the company with no tax questions at all.",
+          "text": "To deduct a loss, the owner must really give up the land. Contributing it just continues the investment, and selling it to your own company does not count. So sell to an outsider, deduct the loss, then give the company the cash, which has no tax issues.",
           "followups": [
             "What if the shareholder owned exactly 50%?",
             "What if the company needs that particular land?",
@@ -970,9 +970,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.deducting-a-shareholders-built-in-loss.card-matters.v1",
+          "id": "tcp-tax-planning-for-c-corporations.deducting-a-shareholders-built-in-loss.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two of the three routes look just as good on the day, and both cost the owner the deduction. A $40,000 loss worth $8,000 at a 20% rate is either put off until the stock is sold or refused outright.\n\nThe sale to the owner's own company is the worse of the two, because it feels like a real sale. A price was paid and a deed was signed, so the loss goes on the return, and the IRS takes it off again, with interest. The order of events is what decides it, and once the land is in the corporation's name, the owner cannot go back and choose the outside buyer.",
+          "text": "The other two routes cost the deduction. A $40,000 loss worth $8,000 at 20% is deferred by contributing, or lost by selling to your own company. The latter looks like a real sale, so people deduct it and later owe tax and interest.",
           "followups": [
             "How can an election move the loss to the corporation?",
             "Who holds the loss if the land is contributed?",
@@ -983,9 +983,9 @@
         }
       ],
       "versions": {
-        "tcp-tax-planning-for-c-corporations.deducting-a-shareholders-built-in-loss.card-plain": 1,
+        "tcp-tax-planning-for-c-corporations.deducting-a-shareholders-built-in-loss.card-plain": 2,
         "tcp-tax-planning-for-c-corporations.deducting-a-shareholders-built-in-loss.card-example": 1,
-        "tcp-tax-planning-for-c-corporations.deducting-a-shareholders-built-in-loss.card-matters": 1
+        "tcp-tax-planning-for-c-corporations.deducting-a-shareholders-built-in-loss.card-matters": 2
       }
     },
     {
@@ -1299,9 +1299,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.buy-sell-life-insurance.card-matters.v1",
+          "id": "tcp-tax-planning-for-c-corporations.buy-sell-life-insurance.card-matters.v2",
           "preset": "card-matters",
-          "text": "The estate can owe tax on money it never sees. The agreement fixes what it is paid for the shares, while the tax is based on what the shares are worth with the insurance inside the company. The family makes up the difference out of whatever else was left to them.\n\nMany agreements were signed long before the Court ruled in 2024, on the belief that the promise to redeem canceled out the insurance. Those are worth pulling out of the drawer now. A cross-purchase agreement avoids the problem but asks more of the owners: each pays premiums on the others, and with four owners that means twelve policies.",
+          "text": "The estate can owe tax on value it never receives, because insurance raises the shares' value above the agreed price. Review agreements signed before the 2024 *Connelly* ruling. A cross-purchase avoids it, but with four owners means twelve policies.",
           "followups": [
             "What did the Supreme Court decide in Connelly?",
             "What is the 1% excise tax on stock repurchases?",
@@ -1314,7 +1314,7 @@
       "versions": {
         "tcp-tax-planning-for-c-corporations.buy-sell-life-insurance.card-plain": 1,
         "tcp-tax-planning-for-c-corporations.buy-sell-life-insurance.card-example": 1,
-        "tcp-tax-planning-for-c-corporations.buy-sell-life-insurance.card-matters": 1
+        "tcp-tax-planning-for-c-corporations.buy-sell-life-insurance.card-matters": 2
       }
     },
     {
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.partial-liquidation.card-matters.v1",
+          "id": "tcp-tax-planning-for-c-corporations.partial-liquidation.card-matters.v2",
           "preset": "card-matters",
-          "text": "For an individual owner, the difference is getting basis back. On $240,000 for shares with a basis of $90,000, a capital gain is taxed on $150,000, or $30,000 at 20%. A dividend is taxed on the whole $240,000, or $48,000.\n\nThe company can lose this for its owners by being careless about form. It needs a plan, a distribution in the year the plan is adopted or the next, and a business that really shrinks. If a company sells a division and just pays out the cash as an ordinary dividend, with no plan, its individual owners pay tax on their own basis, which here costs this one $18,000.",
+          "text": "Exchange treatment lets an individual recover basis. On $240,000 for shares with $90,000 basis, capital gain tax at 20% is $30,000, against $48,000 as a dividend. The company needs a plan, a distribution that year or next, and a real contraction.",
           "followups": [
             "Does the distribution have to be pro rata?",
             "What are the other redemption tests?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "tcp-tax-planning-for-c-corporations.partial-liquidation.card-plain": 1,
         "tcp-tax-planning-for-c-corporations.partial-liquidation.card-example": 1,
-        "tcp-tax-planning-for-c-corporations.partial-liquidation.card-matters": 1
+        "tcp-tax-planning-for-c-corporations.partial-liquidation.card-matters": 2
       }
     }
   ]

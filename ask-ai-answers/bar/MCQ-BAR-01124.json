@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01124.mcq-concept.v1",
+      "id": "MCQ-BAR-01124.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the capital asset note rolls forward a class of assets.\n\nThe idea: the note follows each major class from its beginning balance through increases and decreases to its ending balance, with cost and accumulated depreciation on separate lines. Cost changes only when an asset joins or leaves the class; depreciation never touches the cost line.\n\nThe rules that apply:\n\n- When a project is **placed in service**, its cost moves from construction in progress to the proper class. That is an increase in buildings and a decrease in construction in progress.\n- A project still **under construction** stays in construction in progress.\n- A **disposal** removes the asset's full cost from the cost line and its accumulated depreciation from the accumulated depreciation line.\n\n| Buildings, at cost | Amount |\n|---|--:|\n| Balance, January 1, Year 2 | $20,000,000 |\n| Increase: library reclassified from construction in progress | 6,000,000 |\n| Decrease: building sold | (1,500,000) |\n| Balance, December 31, Year 2 | $24,500,000 |\n\nOn the accumulated depreciation line, buildings increase by the $800,000 of depreciation and decrease by the sold building's $1,000,000. The fire station's $4,200,000 is an increase in construction in progress. See [Note Disclosures](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#note-disclosures).",
+      "text": "The capital asset note rolls each class from its beginning to its ending balance. Cost and accumulated depreciation are on separate lines.\n\n- A project **placed in service** moves from construction in progress into its class.\n- A project still **under construction** stays in construction in progress.\n- A **disposal** removes the full cost from cost, and its accumulated depreciation from the accumulated depreciation line.\n\nSo depreciation and the sale price never touch the cost line.\n\nSee [Note Disclosures](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#note-disclosures).",
       "followups": [
         "What else must the capital asset note show separately?",
         "What entry records the sale of the building?",
         "How is depreciation in the note charged to functions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01124.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01124.mcq-explain-choices": 1,
-    "MCQ-BAR-01124.mcq-concept": 1,
+    "MCQ-BAR-01124.mcq-concept": 2,
     "MCQ-BAR-01124.mcq-steps": 1
   }
 }

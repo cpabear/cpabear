@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00038",
+  "hash": "feba37eae51e",
+  "answers": [
+    {
+      "id": "TBS-TCP-00038.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An LLC can become an S corporation just by filing an election, but the tax law then treats it as incorporating.\n\n- **Election.** A timely Form 2553, signed by every shareholder, also elects corporate status.\n- **Deemed formation.** The partnership is treated as contributing assets and debts for stock, then distributing the stock. It is tax-free if debts do not exceed basis.\n- **Eligibility.** One class of stock, ignoring voting differences, and only eligible shareholders. Partnerships are not eligible.\n- **Built-in gains tax.** It reaches only appreciation tied to C corporation history.\n\nJuniper Ridge's memo is checked against each of these. See [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
+      "followups": [
+        "What if the debts exceeded the assets' basis?",
+        "Who can own stock in an S corporation?",
+        "What is reasonable compensation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00038.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The LLC must file Form 2553\".** Filing at any time in 2026, or by March 15, 2027, is timely.\n2. **\"Because Juniper Ridge is an LLC\".** Delete it. A timely Form 2553 also makes the choice to be taxed as a corporation.\n3. **\"As the holder of\".** Every shareholder must consent, so both members sign.\n4. **\"The change will be treated\".** It is a contribution for stock, then a distribution of the stock. The Projected Balance Sheet shows $180,000 of debt below $360,000 of basis, so there is no gain.\n5. **\"Tomas's basis in his stock\".** The corporation takes over the debt. Subtract Tomas's $108,000 share from the $216,000 outside basis, leaving $108,000.\n6. **\"Because the equipment is worth\".** The company was never a C corporation, so no built-in gains tax applies.\n7. **\"Because you both work\".** Keep it. Both work full time, so the corporation must pay each a reasonable salary, with payroll taxes, before distributions.\n8. **\"Tomas's plan to give\".** The Email from Tomas Herrera gives equal economic rights. Voting differences alone do not create a second class.\n9. **\"Ava's planned sale\".** A partnership cannot hold S corporation stock, so the election ends on the sale date.\n10. **\"Juniper Ridge must keep\".** Keep it. The calendar year is a permitted year.",
+      "followups": [
+        "Why is Form 8832 not needed?",
+        "Why does the debt reduce Tomas's stock basis?",
+        "Why don't Larkspur's individual partners help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00038.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Client Background.** Check the passages on filing, consent, and salary against the members, their work, and the LLC's filing history. The filing history also matters for the built-in gains tax passage.\n\n**Projected Balance Sheet.** Use the tax basis of the assets, the liabilities, and Tomas's capital for the tax effect passages. The line below the table gives Tomas's outside basis.\n\n**Email from Tomas Herrera.** Test the gift plan against the stock class rules, and the Larkspur sale against who may own shares. The ages, citizenship, and share rights given there matter, and so does who Larkspur's partners are and how much Ava plans to sell.",
+      "followups": [
+        "How is an S election made?",
+        "What happens when a partnership incorporates?",
+        "What rules limit S corporation shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00038.tbs-concept": 1,
+    "TBS-TCP-00038.tbs-steps": 1,
+    "TBS-TCP-00038.tbs-exhibits": 1
+  }
+}

@@ -3,33 +3,33 @@
   "hash": "ff332b6194bc",
   "answers": [
     {
-      "id": "MCQ-AUD-00976.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00976.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it assumes no responsibility for the Year 1 statements. When no CPA audited, reviewed, or compiled the prior period, the other-matter paragraph states that the auditor has not audited, reviewed, or compiled those statements and assumes no responsibility for them.\n\n**That a review is substantially less in scope than an audit.** That is the wording for a prior period that was reviewed. It describes a service someone performed. No one reviewed Sloth's Year 1 statements, so there is no review to describe.\n\n**That the accountant did not provide any assurance on Year 1.** That is the wording for a prior period that was compiled. No accountant compiled Sloth's Year 1 statements; its controller prepared them.\n\n**That the auditor disclaims an opinion on the Year 1 statements.** A disclaimer is the auditor's response when it cannot obtain sufficient appropriate evidence in an audit it was engaged to perform. Honeycomb & Hollow was engaged to audit Year 2 only, so there is no Year 1 audit to disclaim.\n\n**That it assumes no responsibility for the Year 1 statements.** This is the answer. With no service to describe, the paragraph makes clear that the auditor's work does not reach Year 1. Sloth's marking of the Year 1 statements as unaudited is the other half of the rule, so readers do not assume the auditor's work covers them.\n\nThe detail that the controller prepared Year 1 from the general ledger is there to sound like reliable support. It changes nothing: who prepared the statements inside the company does not matter when no CPA performed a service on them.",
+      "text": "The answer is that it assumes no responsibility for the Year 1 statements. No CPA audited, reviewed, or compiled them, so the paragraph says exactly that and disclaims responsibility.\n\n**That a review is substantially less in scope than an audit.** This wording is for a reviewed prior period. No one reviewed Year 1.\n\n**That the accountant did not provide any assurance on Year 1.** This wording is for a compiled prior period. No accountant compiled Year 1; Sloth's controller prepared it.\n\n**That the auditor disclaims an opinion on the Year 1 statements.** A disclaimer arises when the auditor cannot get enough evidence in an audit it was engaged to perform. The firm was engaged to audit Year 2 only.\n\n**That it assumes no responsibility for the Year 1 statements.** This is the answer. The statements are also marked unaudited, so readers do not assume the auditor's work covers them.",
       "followups": [
         "How must Sloth label the Year 1 statements?",
         "What if a CPA had compiled Year 1?",
         "What if a predecessor firm had audited Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00976.mcq-concept.v1",
+      "id": "MCQ-AUD-00976.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor's report says about comparative prior-period statements on which no CPA performed any service. The idea: the auditor's opinion covers only the period it audited, and the report has to make that clear for any other period shown beside it.\n\nWhen the prior period was not audited, reviewed, or compiled, two things follow. The prior-period statements are clearly marked to show their status, for example as \"unaudited.\" And the auditor's report includes an other-matter paragraph stating that the auditor has not audited, reviewed, or compiled them and assumes no responsibility for them.\n\nThe wording depends on what was done to the prior period:\n\n| Prior period | The other-matter paragraph states |\n|---|---|\n| Reviewed | That a review is substantially less in scope than an audit |\n| Compiled | That the accountant did not provide any assurance |\n| Not audited, reviewed, or compiled | That the auditor has not audited, reviewed, or compiled the statements and assumes no responsibility for them |\n\nThe first two describe a service someone performed. Sloth's Year 1 statements had none, so there is nothing to describe, and the paragraph instead says plainly that the auditor assumes no responsibility for them. Honeycomb & Hollow's opinion covers only Year 2. See [Prior Periods That Were Not Audited, Reviewed, or Compiled](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#prior-periods-that-were-not-audited-reviewed-or-compiled).",
+      "text": "The auditor's opinion covers only the period it audited, and the report must make that clear for any other period shown beside it.\n\nIf the prior period was not audited, reviewed, or compiled, the statements are marked to show their status, such as \"unaudited,\" and an other-matter paragraph is added. Its wording depends on what was done:\n\n| Prior period | The other-matter paragraph states |\n|---|---|\n| Reviewed | That a review is substantially less in scope than an audit |\n| Compiled | That the accountant did not provide any assurance |\n| Not audited, reviewed, or compiled | That the auditor has not audited, reviewed, or compiled the statements and assumes no responsibility for them |\n\nSloth's Year 1 statements had no service performed, so the third row applies. See [Prior Periods That Were Not Audited, Reviewed, or Compiled](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#prior-periods-that-were-not-audited-reviewed-or-compiled).",
       "followups": [
         "What else does the paragraph say for a reviewed prior year?",
         "Why is this an other-matter rather than emphasis paragraph?",
         "Must the auditor discuss this paragraph with governance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00976.mcq-explain-choices": 1,
-    "MCQ-AUD-00976.mcq-concept": 1,
+    "MCQ-AUD-00976.mcq-explain-choices": 2,
+    "MCQ-AUD-00976.mcq-concept": 2,
     "MCQ-AUD-00976.mcq-remember": 1
   }
 }

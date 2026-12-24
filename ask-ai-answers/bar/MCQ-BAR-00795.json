@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00795.mcq-concept.v1",
+      "id": "MCQ-BAR-00795.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the reconciliation of segment profit to consolidated income.\n\nThe idea: segment profit is measured the way the CODM sees it, and the CODM's measure often leaves things out, such as interest and corporate overhead, or includes things consolidation removes, such as profit on sales between segments. The reconciliation walks from the segments' total to the consolidated figure, one labeled item at a time.\n\nThe rule: the company reconciles the reportable segments' total profit or loss to consolidated income before income taxes and discontinued operations, identifying and describing each significant reconciling item. The all other category appears on its own line, separate from the other reconciling items.\n\n| Reconciliation of segment profit | Amount |\n|---|---:|\n| Total profit of reportable segments | $2,400,000 |\n| All other | 150,000 |\n| Interest expense | (300,000) |\n| Unallocated corporate expenses | (500,000) |\n| Elimination of intersegment profit in inventory | (100,000) |\n| Consolidated income before income taxes | $1,650,000 |\n\nTwo amounts in the stem are not on this table. Depreciation of $600,000 is already inside segment operating profit. Income tax expense of $420,000 falls below the line the reconciliation ends on.\n\nThe table lands at $1,650,000, which is why that is the answer. See [Measuring and Reconciling Segment Amounts](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#measuring-and-reconciling-segment-amounts).",
+      "text": "The CODM's measure may leave out items, such as interest and corporate overhead, or include profit on sales between segments that consolidation removes. So the company reconciles total reportable segment profit to **consolidated income before income taxes and discontinued operations**, describing each significant item. \"All other\" goes on its own line.\n\nGrizzly's $600,000 of depreciation is already inside segment profit, and income tax falls after the reconciliation's end point, so neither is a reconciling item.\n\nSee [Measuring and Reconciling Segment Amounts](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#measuring-and-reconciling-segment-amounts).",
       "followups": [
         "Would depreciation be reconciling if the CODM's measure excluded it?",
         "Must Grizzly describe each reconciling item?",
         "What other amounts are reconciled to consolidated totals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00795.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00795.mcq-explain-choices": 1,
-    "MCQ-BAR-00795.mcq-concept": 1,
+    "MCQ-BAR-00795.mcq-concept": 2,
     "MCQ-BAR-00795.mcq-steps": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00070",
+  "hash": "fe870244263b",
+  "answers": [
+    {
+      "id": "TBS-TCP-00070.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Some transactions let you defer or exclude gain, and each has its own limits.\n\n- **Like-kind exchange (§1031).** Only real property qualifies. Gain is recognized up to the boot received, including net debt relief, and the new basis preserves the deferred gain.\n- **Involuntary conversion (§1033).** Gain can be deferred to the extent proceeds are reinvested on time in qualifying property.\n- **Home sale.** A single filer may exclude up to $250,000 after meeting the ownership and use tests, but not gain from nonqualified use.\n\nHere, check each memo sentence against the rule for its own transaction. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
+      "followups": [
+        "What counts as boot in a like-kind exchange?",
+        "How long is the section 1033 replacement period?",
+        "What is nonqualified use of a home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00070.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"You realized a gain.\"** Keep it: value, cash, van, and net debt relief total $640,000, less $310,000 basis, giving $330,000.\n2. **\"and must recognize.\"** Choose $80,000: $10,000 cash, the $20,000 van, and $50,000 net debt relief.\n3. **\"That gain is ordinary.\"** Choose unrecaptured §1250 gain, at no more than 25%, since straight-line depreciation gives no ordinary recapture.\n4. **\"Your basis in the retail building.\"** Choose $310,000. Take the building's $560,000 value and subtract the $250,000 of gain you deferred.\n5. **\"Because Craddock is unrelated.\"** Delete the text. The two-year rule applies only to related parties.\n6. **\"Because you reinvested.\"** Keep it. The full $450,000 went into the $520,000 warehouse, so none of the $270,000 gain is recognized.\n7. **\"Your basis in the new warehouse.\"** Choose $250,000. Reduce the $520,000 cost by the $270,000 of unrecognized gain.\n8. **\"To qualify, the replacement.\"** Choose similar or related use, bought by December 31, 2028, two years after the end of the gain year.\n9. **\"Because you owned the house.\"** Choose the $200,000 exclusion, $200,000 taxable: five of ten years were nonqualified vacation use, so $400,000 × 5 ÷ 10 = $200,000 is taxable.\n10. **\"We will also report.\"** Delete the text. The vacation home was never depreciated.",
+      "followups": [
+        "Why is net debt relief treated as boot?",
+        "Why is the van boot?",
+        "Why is the warehouse deadline not three years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00070.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Exchange Closing Summary.** Check every exchange sentence against it: values, both mortgages, cash, and the van. Note whether the parties are related, for the holding-period sentence. The original cost and depreciation also matter for the character sentence. Cost and depreciation matter for the character of the gain. The building's rental use supports qualification, and the bakery rent amount affects nothing.\n\n**Warehouse Fire File.** Use the basis, insurance payment, replacement cost, and dates for the fire sentences. The fire was not a condemnation, which matters for the deadline and property standard.\n\n**House Sale Notes.** Use the use periods and gain for the exclusion sentence. Check whether the vacation years had depreciation, for the recapture sentence.",
+      "followups": [
+        "How is basis figured after a like-kind exchange?",
+        "What property qualifies to replace destroyed property?",
+        "What are the home sale ownership and use tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00070.tbs-concept": 1,
+    "TBS-TCP-00070.tbs-steps": 1,
+    "TBS-TCP-00070.tbs-exhibits": 1
+  }
+}

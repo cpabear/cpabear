@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00010",
+  "hash": "4a59a45dab98",
+  "answers": [
+    {
+      "id": "TBS-TCP-00010.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A joint return moves from total income to adjusted gross income to taxable income, and each item belongs at one of those steps.\n\n- **Exclusions.** Municipal interest, gifts, child support, and a refund that gave no tax benefit never enter income.\n- **For AGI.** Items such as your own HSA contribution and student loan interest come off before AGI.\n- **From AGI.** Take the larger of standard or itemized deductions. Some deductions, such as qualified overtime and a limited cash charitable gift, come on top.\n- **Capital losses.** A net loss offsets up to $3,000 of other income.\n\nThe Delgado-Prices' items each fit one of these steps. See [Building the Projection](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection).",
+      "followups": [
+        "When is a state tax refund taxable?",
+        "How is the overtime deduction limited?",
+        "Can a nonitemizer deduct charitable gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00010.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **City bond interest (first table, B2).** The organizer shows city general obligation bond interest, which is state and local interest, so exclude it.\n2. **State refund (B3).** Exclude the $900, because they took the standard deduction for 2025 and so got no tax benefit from the state tax.\n3. **Alimony (B4).** Include it in income, since the 2017 decree predates 2019 and was never modified.\n4. **HSA and overtime (B5, B6).** Malik's own HSA payment, made outside payroll, is deducted for AGI. The overtime premium stays in wages and is deducted from AGI.\n5. **Total income (second table, B2).** Add wages $96,400 and $41,000, unemployment $4,200, interest $1,150, dividends $3,400, alimony $6,000 and jury pay $300. Subtract the $3,000 net capital loss: $149,450.\n6. **AGI (B3).** Take off the $4,000 HSA contribution and $2,100 of student loan interest: $149,450 - $4,000 - $2,100 = $143,350.\n7. **Deductions (B4).** Itemizing gives only about $25,583, under the $32,200 standard deduction. Take that, then add $7,200 for overtime and $2,000 of cash gifts, for $41,400.\n8. **Taxable income (B5).** Taxable income is what remains after taking the deductions from AGI: $143,350 - $41,400 = $101,950.",
+      "followups": [
+        "Why is the employer's HSA contribution ignored here?",
+        "Why can't the car loss be deducted?",
+        "What if they had itemized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00010.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Client Organizer Summary.** For each line, decide whether it is included, excluded, or netted, and check what the note beside it says. Note the decree date for alimony, the 2025 standard deduction for the refund, and the capital loss carryover for netting.\n\n**Payments and Statements.** Use these to find the deductions for and from AGI. Separate items paid by the employer from those paid by the couple, and itemized items from the rest. The overtime figure is already in box 1.\n\n**2026 Amounts.** Compare the standard deduction with itemizing, and use the limits and phase-outs to test each deduction. Check the charitable rules for both choices.",
+      "followups": [
+        "Which payments count toward itemized deductions?",
+        "How does the capital loss limit work?",
+        "What is modified AGI for student loan interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00010.tbs-concept": 1,
+    "TBS-TCP-00010.tbs-steps": 1,
+    "TBS-TCP-00010.tbs-exhibits": 1
+  }
+}

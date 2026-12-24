@@ -3,33 +3,33 @@
   "hash": "11830c0d482b",
   "answers": [
     {
-      "id": "MCQ-AUD-01186.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01186.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Unit costs for items 4410 and 5122 exceeded invoice prices by $1.20 and $0.85.\" An agreed-upon procedures report presents findings, not assurance, and each finding must be a fact that another practitioner performing the same procedure would reach.\n\n**\"Nothing came to our attention indicating that the inventory unit costs are misstated.\"** This is negative assurance, the language of a review. It implies a conclusion about the unit costs that the engagement does not support, and it hides the two exceptions the procedure found.\n\n**\"In our opinion, the unit costs are fairly stated, except for the two items noted.\"** An opinion belongs to an examination, which gives reasonable assurance. An agreed-upon procedures engagement gives no assurance, and its report expresses no opinion or conclusion, qualified or otherwise.\n\n**\"Unit costs for items 4410 and 5122 exceeded invoice prices by $1.20 and $0.85.\"** This is the answer. It names each exception and its size, exactly as the chapter's sample report does for the two misaged invoices. Another CPA comparing the same unit costs with the same invoices would reach the same finding, and First Den Bank can draw its own conclusions from it.\n\n**\"We noted that the unit costs appeared reasonable, apart from two small differences.\"** \"Appeared reasonable\" is a vague, subjective judgment, and calling the differences \"small\" implies a conclusion about whether they matter. Findings must be factual and specific, and judging significance is the user's job.",
+      "text": "The answer is \"Unit costs for items 4410 and 5122 exceeded invoice prices by $1.20 and $0.85.\" Agreed-upon procedures findings are facts, with no assurance, that another practitioner would also reach.\n\n**\"Nothing came to our attention indicating that the inventory unit costs are misstated.\"** This is a review's negative assurance, and it hides the two exceptions.\n\n**\"In our opinion, the unit costs are fairly stated, except for the two items noted.\"** An opinion belongs to an examination. This engagement gives none.\n\n**\"Unit costs for items 4410 and 5122 exceeded invoice prices by $1.20 and $0.85.\"** This is the answer. It names each exception and its size, so First Den Bank can draw its own conclusions.\n\n**\"We noted that the unit costs appeared reasonable, apart from two small differences.\"** \"Appeared reasonable\" and \"small\" are judgments. Significance is the user's call.",
       "followups": [
         "Must the report list exceptions however small they are?",
         "Who is responsible for deciding if the procedures are sufficient?",
         "What does the report say when there are no exceptions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01186.mcq-concept.v1",
+      "id": "MCQ-AUD-01186.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how findings are written in an agreed-upon procedures report. In this engagement, the practitioner performs procedures that the engaging party agreed to and reports what it found. It gives no assurance: the users, here First Den Bank, decide what the findings mean. So the wording must leave every judgment to them.\n\nThe rule under AT-C 215, as the chapter presents it: each finding is stated so that another practitioner applying the same procedure would reach the same result. Exceptions are described specifically. The report never says the subject matter is \"fairly stated\" or \"accurate,\" and it avoids vague wording such as \"nothing came to our attention\" or \"we noted the amounts were reasonable,\" because those imply assurance the engagement does not give.\n\n| Wording | What it implies | Allowed in findings? |\n|---|---|---|\n| \"Nothing came to our attention ...\" | Negative assurance (a review) | No |\n| \"In our opinion ... fairly stated\" | An opinion (an examination) | No |\n| \"Appeared reasonable,\" \"small differences\" | A subjective judgment | No |\n| \"Exceeded invoice prices by $1.20 and $0.85\" | A fact anyone could check | Yes |\n\nThe procedure here was to compare each unit cost with the latest vendor invoice, and two items exceeded their invoices. The only acceptable finding names the items and the differences. See [Agreed-Upon Procedures Report](/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report).",
+      "text": "In agreed-upon procedures, the practitioner reports findings and gives no assurance. Users decide what they mean, so the wording leaves every judgment to them.\n\nUnder AT-C 215, each finding is stated so that another practitioner applying the same procedure would reach the same result, with exceptions described specifically. Phrases such as \"fairly stated,\" \"nothing came to our attention,\" or \"appeared reasonable\" imply assurance or judgment, so they are not used.\n\nHere the two items and their differences are the finding. See [Agreed-Upon Procedures Report](/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report).",
       "followups": [
         "How are the sample report's misaged invoices described?",
         "Can the bank and the firm agree not to report small differences?",
         "Who is the responsible party in this engagement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01186.mcq-explain-choices": 1,
-    "MCQ-AUD-01186.mcq-concept": 1,
+    "MCQ-AUD-01186.mcq-explain-choices": 2,
+    "MCQ-AUD-01186.mcq-concept": 2,
     "MCQ-AUD-01186.mcq-remember": 1
   }
 }

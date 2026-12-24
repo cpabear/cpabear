@@ -27,7 +27,7 @@ function useItems(): Item[] {
     },
     {
       q: "Do I need an account?",
-      a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to a question's suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters you read and how your practice went for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
+      a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to its suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters you read and how your practice went for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
     },
     {
       q: "What do you do with my study data?",
@@ -55,7 +55,7 @@ function useItems(): Item[] {
     },
     {
       q: "What does Ask AI do?",
-      a: `It reads the section, question, or flashcard on your screen and answers questions about it: why a choice is wrong, a hint, a step-by-step solution, or the idea behind a table. Without an account, you can read its answers to a practice question's suggested questions, up to ${LIMITS.guestAnswers} a day. A free account lets you ask your own, up to 10 a day.`,
+      a: `It reads the section, question, or flashcard on your screen and answers questions about it: why a choice is wrong, a hint, a step-by-step solution, or the idea behind a table. Without an account, you can read its answers to the suggested questions about a practice question, a simulation, or a flashcard, up to ${LIMITS.guestAnswers} a day. A free account lets you ask your own, up to 10 a day.`,
     },
     {
       q: "Are there task-based simulations?",

@@ -3,33 +3,33 @@
   "hash": "be8645b46146",
   "answers": [
     {
-      "id": "MCQ-AUD-00198.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00198.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is proposed environmental rules for Polar's industry. Regulation, including pending rule changes and environmental laws, is a condition outside the entity that can affect its operations and the inherent risk of misstatement. For an oil and gas producer, new environmental rules bear directly on cleanup liabilities.\n\n**Proposed environmental rules for Polar's industry.** This is the answer. The rules come from regulators, outside Polar, and Polar does not decide whether they are adopted. That is what makes them an external factor.\n\n**Polar's plan to finance an acquisition with new debt.** Investment and financing plans, such as acquisitions and debt or equity financing, are internal factors. They are Polar's own decisions and help define the nature of the entity.\n\n**The composition of Polar's board and audit committee.** Ownership and governance structure, including who sits on the board and audit committee, is an internal factor.\n\n**Polar's use of an AI model to estimate its reserves.** The entity's own adoption and use of technology, including AI, is an internal factor. Technological change in the wider world is an external one, which is what makes this choice tempting. But Polar chose to use the model, and the risks it creates, around the model's data, logic, and controls, sit inside Polar.\n\nA useful test for all four: did Polar decide it, or is it happening to Polar? Only the proposed rules are happening to Polar.",
+      "text": "The answer is proposed environmental rules for Polar's industry. Regulation, including pending rule changes, is a condition outside the entity.\n\n**Proposed environmental rules for Polar's industry.** This is the answer. Regulators set the rules, and Polar does not decide them.\n\n**Polar's plan to finance an acquisition with new debt.** Investment and financing plans are internal factors. They are Polar's own decisions.\n\n**The composition of Polar's board and audit committee.** Who sits on these bodies is part of Polar's own ownership and governance structure, so it is an internal factor.\n\n**Polar's use of an AI model to estimate its reserves.** The entity's own use of technology is internal. Technological change in the wider world would be external.",
       "followups": [
         "How would new environmental rules affect Polar's statements?",
         "What risks does an AI reserve model create?",
         "Which economic conditions count as external factors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00198.mcq-concept.v1",
+      "id": "MCQ-AUD-00198.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between external and internal factors in the auditor's understanding of the entity. The chapter works from the outside in.\n\n**External factors** are conditions outside the entity that could affect its operations or the inherent risk of misstatement. The blueprint lists economic, environmental, financial reporting framework, government policy, industry, regulatory, supply chain, and technology factors. In practice they include industry conditions, regulation (the regulators with authority over the entity, pending rule changes, and laws such as tax and environmental rules), economic conditions, and other factors such as technological change, supply chain disruption, tariffs, and environmental events.\n\n**Internal factors** define the nature of the entity itself: its operations, ownership and governance structure, investment and financing plans, selection of accounting policies, objectives and strategies, and adoption and use of technologies, including AI.\n\n| Matter at Polar | Factor | Why |\n|---|---|---|\n| Proposed environmental rules | External: regulation | Set by regulators, outside Polar |\n| Plan to finance an acquisition with debt | Internal: investments and financing | Polar's own decision |\n| Board and audit committee composition | Internal: ownership and governance | Polar's own structure |\n| AI model to estimate reserves | Internal: technology, including AI | Polar's own use of technology |\n\nThe chapter's own Polar example names environmental regulation as an external factor that affects cleanup liabilities, alongside the commodity price environment. See [External Factors](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#external-factors).",
+      "text": "**External factors** are conditions outside the entity that could affect its operations or the inherent risk of misstatement. They include economic, environmental, financial reporting framework, government policy, industry, regulatory, supply chain, and technology factors.\n\n**Internal factors** describe the entity itself: operations, ownership and governance, investment and financing plans, accounting policies, objectives and strategies, and its use of technology, including AI.\n\nAsk whether Polar decides it or it happens to Polar. Only the proposed rules happen to Polar. See [External Factors](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#external-factors).",
       "followups": [
         "Why does a fall in oil prices point to impairment risk?",
         "Is the financial reporting framework an external factor?",
         "How does technological change differ from the entity's own technology?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00198.mcq-explain-choices": 1,
-    "MCQ-AUD-00198.mcq-concept": 1,
+    "MCQ-AUD-00198.mcq-explain-choices": 2,
+    "MCQ-AUD-00198.mcq-concept": 2,
     "MCQ-AUD-00198.mcq-remember": 1
   }
 }

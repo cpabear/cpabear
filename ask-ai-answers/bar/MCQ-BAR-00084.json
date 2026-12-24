@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00084.mcq-concept.v1",
+      "id": "MCQ-BAR-00084.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a material over- or underapplied overhead balance is prorated, and which way the adjustment runs.\n\nUnder normal costing, a predetermined rate charges jobs with an estimate, so at year-end Manufacturing Overhead holds a balance. When it is immaterial, it is closed to cost of goods sold. When it is material, it is prorated among work in process, finished goods, and cost of goods sold, because all three hold jobs that were mis-costed. The most accurate basis is the applied overhead in each account's ending balance, since that is the cost the rate put there.\n\nPanda applied $600,000 and incurred $570,000, so overhead is overapplied by $30,000, a credit balance. Jobs were charged too much, and the adjustment takes cost out of all three accounts:\n\n| Account | Applied overhead | Share | Reduction |\n|---|---:|---:|---:|\n| Work in process | $120,000 | 20% | $6,000 |\n| Finished goods | 60,000 | 10% | 3,000 |\n| Cost of goods sold | 420,000 | 70% | 21,000 |\n| **Total** | **$600,000** | **100%** | **$30,000** |\n\n```journal\nDec 31, Year 2\nDr. Manufacturing Overhead[clr] 30,000\nCr. Work in Process[a] 6,000\nCr. Finished Goods[a] 3,000\nCr. Cost of Goods Sold[x] 21,000\n```\n\nCost of goods sold becomes $1,600,000 - $21,000 = $1,579,000. Some questions prorate on total ending balances instead, which here would give cost of goods sold 80% of the adjustment, but Panda names applied overhead. See [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead).",
+      "text": "An immaterial overhead balance is closed to cost of goods sold. A **material** one is prorated among work in process, finished goods, and cost of goods sold, since all three hold mis-costed jobs.\n\nA good basis is the applied overhead in each ending balance. Some questions use total ending balances instead.\n\nDirection: applied more than actual means **overapplied**, so the adjustment reduces the accounts. Here that is $600,000 - $570,000 = $30,000, split 20%, 10%, and 70%.\n\nSee [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead).",
       "followups": [
         "What if Panda's balance had been immaterial?",
         "Would underapplied overhead flip the journal entry?",
         "Why do inventory accounts share in the adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00084.mcq-steps.v1",
+      "id": "MCQ-BAR-00084.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the balance and its direction.** Applied $600,000 - actual $570,000 = $30,000. Applied exceeds actual, so overhead is overapplied, and the adjustment reduces the accounts.\n2. **Choose the basis.** Panda prorates on the applied overhead in each balance: $120,000 + $60,000 + $420,000 = $600,000.\n3. **Compute cost of goods sold's share.** $420,000 ÷ $600,000 = 70%, and 70% × $30,000 = $21,000.\n4. **Adjust cost of goods sold.** $1,600,000 - $21,000 = $1,579,000.\n5. **Check the rest.** Work in process falls by 20% × $30,000 = $6,000 and finished goods by 10% × $30,000 = $3,000, and $6,000 + $3,000 + $21,000 = $30,000.\n\nThe answer is $1,579,000.\n\nOn the exam, the table often gives two columns that could serve as a basis. Use the one the question names; here, the applied overhead in each account.",
+      "text": "1. **Find the overhead balance.** Applied less actual: $600,000 - $570,000 = $30,000 overapplied.\n2. **Find the share for cost of goods sold.** Use applied overhead: $420,000 ÷ $600,000 = 70%.\n3. **Find its adjustment.** 70% × $30,000 = $21,000.\n4. **Subtract, since overhead was overapplied.** $1,600,000 - $21,000 = **$1,579,000**.",
       "followups": [
         "What would cost of goods sold be if closed entirely?",
         "How would prorating on total balances change work in process?",
         "What if actual overhead had been $630,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00084.mcq-explain-choices": 1,
-    "MCQ-BAR-00084.mcq-concept": 1,
-    "MCQ-BAR-00084.mcq-steps": 1
+    "MCQ-BAR-00084.mcq-concept": 2,
+    "MCQ-BAR-00084.mcq-steps": 2
   }
 }

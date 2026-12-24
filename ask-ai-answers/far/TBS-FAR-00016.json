@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00016",
+  "hash": "aa29a634e170",
+  "answers": [
+    {
+      "id": "TBS-FAR-00016.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The right fund depends on where the money comes from, what limits its use, and who benefits.\n\n- **Governmental funds.** Special revenue funds hold revenues restricted to purposes other than debt or capital projects. Capital projects funds build general facilities, debt service funds pay debt, and permanent funds keep principal and spend earnings on government programs.\n- **Proprietary funds.** Enterprise funds charge the public, and are required when fees must recover capital costs. Internal service funds serve mainly the government's own departments.\n- **Fiduciary funds.** Investment trust funds hold outside governments' pool shares in a qualifying trust. Custodial funds hold other money for others.\n\nHere, each ordinance, will, or agreement supplies the deciding limit. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
+      "followups": [
+        "When must an activity use an enterprise fund?",
+        "How does a permanent fund differ from a trust fund?",
+        "What makes a fund fiduciary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00016.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Motor fuel tax (B2).** Excerpt 1 restricts it to street work, and it is most of that program's money: Special revenue fund.\n2. **Library construction (B3).** Bonds and a grant for a general building go to the Capital projects fund.\n3. **Golf course (B4).** Ordinance 22-41 sets fees to recover costs, depreciation, and debt service: Enterprise fund.\n4. **Garage (B5).** It bills city departments at cost, and the city stays the main customer at about 75%: Internal service fund.\n5. **Marsh bequest (B6).** The will keeps the principal and spends income on the city's own garden: Permanent fund.\n6. **Bond tax (B7).** Ordinance 22-37 reserves it for paying the library bonds: Debt service fund.\n7. **Linden assessments (B8).** The city owes nothing on this debt and only passes money along: Custodial fund.\n8. **Investment pool (B9).** The districts' shares are other governments' money in a qualifying trust: Investment trust fund.",
+      "followups": [
+        "What if the city were obligated on the Linden bonds?",
+        "What if the pool had no trust agreement?",
+        "Where will the finished library be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00016.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Finance Director.** Each bullet names an activity to place. Note who pays, who uses the service, and how the money arrives. For the garage, weigh the outside towns' share of the work. For the investment pool, read the trust terms closely. You can skip the $48,000,000 operating budget, since it is not one of the activities to place.\n\n**Document Excerpts.** Each item gives the legal limit for one activity. Excerpt 1 is for the motor fuel tax, 2 for the golf course, 3 for the Marsh bequest, 4 for the bond tax, and 5 for Linden Avenue. Ask what each money may be used for, and whether the city is obligated for any debt.",
+      "followups": [
+        "What limits can restrict a government's revenue?",
+        "Which funds are governmental funds?",
+        "What is a custodial fund used for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00016.tbs-concept": 1,
+    "TBS-FAR-00016.tbs-steps": 1,
+    "TBS-FAR-00016.tbs-exhibits": 1
+  }
+}

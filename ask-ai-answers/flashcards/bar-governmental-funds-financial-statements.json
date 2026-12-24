@@ -100,9 +100,9 @@
       "hash": "bac370db2d81",
       "answers": [
         {
-          "id": "bar-governmental-funds-financial-statements.measurable-and-available.card-plain.v1",
+          "id": "bar-governmental-funds-financial-statements.measurable-and-available.card-plain.v2",
           "preset": "card-plain",
-          "text": "A governmental fund answers one question: did this year's money cover this year's bills? Money that will not arrive until next autumn cannot pay last June's bills, however certain it is to come.\n\nSo the fund counts revenue only when two things are true. You can put a reasonable figure on it, and it comes in soon enough to pay the year's bills. For property taxes, \"soon enough\" stretches to 60 days after year-end.\n\nIf the money is owed but will come too late, the fund still lists the amount as owed to it. It just waits, as a deferred inflow, instead of counting as revenue.",
+          "text": "A governmental fund asks whether this period's money covers this period's bills. So revenue counts only if you can estimate it and it arrives soon enough to pay them, which for property taxes means within 60 days. Money owed but arriving later is still a receivable, with a deferred inflow instead of revenue.",
           "followups": [
             "How does the government-wide statement treat the same taxes?",
             "What about taxes paid early, before their year begins?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "bar-governmental-funds-financial-statements.measurable-and-available.card-plain": 1,
+        "bar-governmental-funds-financial-statements.measurable-and-available.card-plain": 2,
         "bar-governmental-funds-financial-statements.measurable-and-available.card-example": 1,
         "bar-governmental-funds-financial-statements.measurable-and-available.card-matters": 1
       }
@@ -147,9 +147,9 @@
       "hash": "bdf598555dc8",
       "answers": [
         {
-          "id": "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-plain.v1",
+          "id": "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-plain.v2",
           "preset": "card-plain",
-          "text": "A city's bills come every month, but its property taxes arrive once or twice a year. To get through the lean months, it borrows a little and pays it back when the taxes come in. It is like borrowing from a friend until payday.\n\nYou would not call that loan extra income. You have the cash now, and you owe it back out of the next paycheck. The fund treats it the same way, as cash with a debt beside it, so it is no better off than before.\n\nLong-term bonds are different, because the fund will not be paying them back out of this year's money.",
+          "text": "City bills arrive monthly but property taxes only once or twice a year, so it borrows to bridge the gap, like borrowing until payday. The cash is not income, since it must be paid back soon, so the fund shows cash and a matching liability. Long-term bonds work differently.",
           "followups": [
             "What entry repays the notes with interest?",
             "How are bond anticipation notes treated?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-plain": 1,
+        "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-plain": 2,
         "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-example": 1,
         "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-matters": 1
       }
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-matters.v1",
+          "id": "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-matters.v2",
           "preset": "card-matters",
-          "text": "A fund balance sheet can look calm while the city is in deep trouble. Unpaid pension promises have pushed real cities toward bankruptcy, and a reader who looked only at the funds would have seen no sign of them.\n\nLeaving these items out is still right for what the statement does. If $70 million of roads were on it, a council might think that there was $70 million to spend. The danger is in reading it as the whole picture. The required reconciliation to net position lists the missing items one by one, so a lender or a voter can see what was left out and how large it is.",
+          "text": "A fund balance sheet can look calm while pension promises and bonds pile up. It also leaves out roads and other capital assets, which fits its purpose, since they are not money to spend. The danger is reading it as the whole picture. The reconciliation to net position lists what is missing and how large it is.",
           "followups": [
             "What does the reconciliation add and subtract?",
             "Why are unmatured bonds not a fund liability?",
@@ -280,7 +280,7 @@
       "versions": {
         "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-plain": 1,
         "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-example": 1,
-        "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-matters": 1
+        "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-matters": 2
       }
     },
     {
@@ -582,9 +582,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps.v1",
+          "id": "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Test it against its own category.** $900,000 ÷ $8,000,000 = 11.25%. That is at least 10%, so it passes.\n2. **Test the same element against the combined total.** $900,000 ÷ $20,000,000 = 4.5%. That is less than 5%, so it fails.\n3. **Look for another element that might pass both.** None of the others reaches 10%, so none can.\n4. **Conclude: not major**, unless management chooses to report it so.\n\nA shortcut is to turn the percentages into dollars. The fund would need at least 10% × $8,000,000 = $800,000 and 5% × $20,000,000 = $1,000,000. It has $900,000, so it clears the first bar and misses the second.\n\nThe slip is to stop after step 1.",
+          "text": "1. **Own category:** $900,000 ÷ $8,000,000 = 11.25%, at least 10%, so it passes.\n2. **Combined total, same element:** $900,000 ÷ $20,000,000 = 4.5%, under 5%, so it fails.\n3. **Other elements:** none reaches 10%.\n4. **Not major**, unless management chooses to report it as major.\n\nThe slip is stopping after the first test.",
           "followups": [
             "What if its revenues were 10% and 5% as well?",
             "Can assets pass one test and expenditures the other?",
@@ -608,7 +608,7 @@
       ],
       "versions": {
         "bar-governmental-funds-financial-statements.major-fund-scenario.card-plain": 1,
-        "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps": 1,
+        "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps": 2,
         "bar-governmental-funds-financial-statements.major-fund-scenario.card-matters": 1
       }
     }

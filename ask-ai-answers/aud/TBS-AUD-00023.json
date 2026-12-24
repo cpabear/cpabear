@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00023",
+  "hash": "120bc4274a93",
+  "answers": [
+    {
+      "id": "TBS-AUD-00023.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Audit evidence must be both appropriate, meaning relevant and reliable, and sufficient, meaning enough of it.\n\n- **Source.** Evidence from an independent outside party, obtained directly by the auditor, usually beats internal evidence or evidence that passed through the entity.\n- **Form and controls.** Originals beat copies, documents beat oral statements, and internal data is more reliable when its controls are effective.\n- **Relevance.** A procedure supports only the assertion it addresses. Existence evidence does not prove valuation.\n- **Coverage and conflicts.** Testing selected large items says nothing about the rest, and contradictory evidence must be resolved.\n\nJudge each of Fenwick's conclusions against these points. See [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability).",
+      "followups": [
+        "Why is inquiry alone usually not enough?",
+        "How does an assertion affect which evidence is relevant?",
+        "What makes evidence from an outside party more reliable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00023.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Kegs at Ironside (first table, B2).** Choose the confirmation Ironside returns directly to the team. It is outside, written evidence that never passes through Fenwick.\n2. **Bottling line cost (B3).** Choose Velmar's original invoice and signed contract. An outsider prepared them, and they are originals.\n3. **December hours (B4).** Choose the timekeeping system records, because the team found its IT general controls effective.\n4. **Lease terms (B5).** Choose the signed contracts. They are the original source, and the AI tool has not been evaluated.\n5. **E-1 (second table, B2).** Direct confirmations and January cash support existence: Sufficient appropriate evidence: no further work needed.\n6. **E-2 (B3).** A customer can confirm a debt it cannot pay, so the work is Not relevant: the procedure does not address the assertion of valuation.\n7. **E-3 (B4).** Vouching listed balances tests existence, not completeness: Not relevant: the procedure does not address the assertion.\n8. **E-4 (B5).** The CFO's oral statement and Fenwick's own ledger are Not reliable enough: obtain more reliable evidence, such as a bank confirmation.\n9. **E-5 (B6).** The tour notes say the trucks were traded in, despite the titles. Contradicted by other evidence: resolve the inconsistency.\n10. **E-6 (B7).** The untested eight items total $1,690,000 - $1,280,000 = $410,000, above $90,000 performance materiality. Not enough coverage: obtain evidence about the items not tested.",
+      "followups": [
+        "How would you test payables for completeness?",
+        "What evidence shows receivables are collectible?",
+        "How should the auditor resolve conflicting truck evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00023.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Background.** Use these facts to judge reliability in the first table: who Ironside is, the AI tool's evaluation status, and which time records have tested controls. Note too that Velmar sold Fenwick the line, and that supervisors keep their own spreadsheet of hours. Performance materiality helps you judge the untested equipment additions in E-6.\n\n**Evidence Summary (Draft).** For each row, compare the work performed with the assertion named in the first column. Then check where the evidence came from, whether it is written or oral, and how much of the balance it covers.\n\n**Notes from Brewery Tour.** Compare each observation with the draft conclusions, especially what was said and seen about trucks. Then decide whether it changes your evaluation.",
+      "followups": [
+        "What is the difference between sufficiency and appropriateness?",
+        "How do controls affect the reliability of internal data?",
+        "What should an auditor do with contradictory evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00023.tbs-concept": 1,
+    "TBS-AUD-00023.tbs-steps": 1,
+    "TBS-AUD-00023.tbs-exhibits": 1
+  }
+}

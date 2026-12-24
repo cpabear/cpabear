@@ -3,33 +3,33 @@
   "hash": "31b4c1e4b340",
   "answers": [
     {
-      "id": "MCQ-AUD-00379.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00379.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to understand the old process and its controls for January through May. The auditor's understanding has to cover each version of the process that handled significant transactions during the period, not just the one running on the day of the walkthrough.\n\n**Nothing more, because the walkthrough shows the process now in use.** The October walkthrough shows how purchases have been processed since June 1. Purchases from January through May went through the old system, and they are in the year's financial statements too, so a walkthrough of the new system alone leaves five months of the year unexplained.\n\n**Understand the old process and its controls for January through May.** This is the answer. The auditor extends its understanding to the old purchasing and payables system and evaluates the design and implementation of the identified controls in it, just as it did for the new one. It also looks at the changeover on June 1, because data moved from the old system to the new one can be lost, duplicated, or changed in the move.\n\n**Test the operating effectiveness of the old controls for January through May.** Tests of operating effectiveness are needed only if the auditor plans to rely on controls or substantive procedures alone are not enough. The auditor plans a substantive approach to purchases, so the work on the old controls is the same as on the new ones: design and implementation, not tests of operating effectiveness.\n\n**Treat January through May as a scope limitation, since the old system is retired.** The records of the old system, and the people who used it, are still available. Retiring a system does not by itself prevent the auditor from obtaining evidence, so there is nothing here that limits the scope.",
+      "text": "The answer is to understand the old process and its controls for January through May. The understanding must cover every process version that handled significant transactions.\n\n**Nothing more, because the walkthrough shows the process now in use.** It covers only June onward. January through May purchases are also in the year's statements.\n\n**Understand the old process and its controls for January through May.** This is the answer. The auditor evaluates the old controls' design and implementation and looks at the June 1 conversion.\n\n**Test the operating effectiveness of the old controls for January through May.** Not needed for a substantive approach, unless substantive procedures alone are not enough.\n\n**Treat January through May as a scope limitation, since the old system is retired.** Records and users remain available, so evidence can still be obtained.",
       "followups": [
         "How can the auditor understand a system that is retired?",
         "Which conversion controls should Kodiak have had on June 1?",
         "Why is a new IT system a risk indicator?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00379.mcq-concept.v1",
+      "id": "MCQ-AUD-00379.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens to the auditor's understanding when a process changes partway through the year.\n\nA walkthrough of one current transaction shows the process as it runs today. If the entity replaced a system or redesigned a process during the year, today's process is not the one that recorded the earlier months. Transactions processed under both versions end up in the financial statements, so:\n\n- The auditor's understanding covers **each version** that processed a significant class of transactions during the period.\n- The evaluation of design and implementation applies to the identified controls **in each version**.\n- The **changeover** is a step of its own, because data moved from the old system to the new one can be lost, duplicated, or changed.\n\nThe auditing standards also list the installation of significant new IT systems related to financial reporting among the events and conditions that may indicate risks of material misstatement, so a mid-year change deserves attention in its own right.\n\nKodiak's year breaks into three pieces: January through May in the old system, the conversion on June 1, and June through December in the new system. The October walkthrough covers only the last piece. The chapter's example shows how to cover the rest: for the old system, update the understanding by inquiry and by inspecting an earlier transaction and the evidence of its controls, and for the conversion, inspect the reconciliation of the data moved. See [When the Process Changes During the Year](/aud/internal-control/business-processes-and-walkthroughs#when-the-process-changes-during-the-year).",
+      "text": "A walkthrough shows the process as it runs today. If a system changed during the year, the auditor covers **each version** that processed significant transactions, evaluating the design and implementation of its identified controls.\n\nThe **changeover** is its own step, because data can be lost, duplicated, or changed in the move. A significant new IT system is also an event that may signal risk. Kodiak's year has three pieces: old system, June 1 conversion, and new system. See [When the Process Changes During the Year](/aud/internal-control/business-processes-and-walkthroughs#when-the-process-changes-during-the-year).",
       "followups": [
         "What data are usually moved in a system conversion?",
         "Who should approve the conversion results?",
         "Does a substantive approach change the work on the old system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00379.mcq-explain-choices": 1,
-    "MCQ-AUD-00379.mcq-concept": 1,
+    "MCQ-AUD-00379.mcq-explain-choices": 2,
+    "MCQ-AUD-00379.mcq-concept": 2,
     "MCQ-AUD-00379.mcq-remember": 1
   }
 }

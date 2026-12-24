@@ -3,33 +3,33 @@
   "hash": "0e163d536356",
   "answers": [
     {
-      "id": "MCQ-REG-00113.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00113.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear is bound, because only the principal needs capacity to make the contract. The contract Sam signed is Bear's, not Sam's, and a minor can serve as an agent.\n\n**Bear is bound, because only the principal needs capacity to make the contract.** This is the answer. The principal must have capacity to enter the contracts the agent makes, but the agent need not. Bear, a corporation with full capacity, gave Sam express written authority to sell at its listed prices, and Sam sold 40 snowboards to Polar at those prices for $12,000. The contract binds Bear and Polar.\n\n**Bear may avoid the contract, because Sam may disaffirm contracts he makes as a minor.** A minor's right to disaffirm protects the minor in his own contracts. Sam did not contract for himself; he signed for Bear. Since the contract is Bear's, and Bear has full capacity, it is not voidable.\n\n**Bear may avoid the contract, because a minor lacks capacity to serve as an agent.** An agent needs no particular capacity. What matters is the principal's capacity, and Bear's is not in doubt.\n\n**Bear is bound only if it ratifies the contract after Sam reaches 18.** This borrows the rule that a minor may ratify his own contract after reaching majority. Here, Sam had express authority, so the contract bound Bear when it was signed, and there is nothing for Bear to ratify.\n\nThe sharp rise in the market price explains why Bear wants out, but it is not a legal ground for escaping the contract.",
+      "text": "The answer is that Bear is bound, because only the principal needs capacity to make the contract. The contract is Bear's, not Sam's, and a minor can serve as an agent.\n\n**Bear is bound, because only the principal needs capacity to make the contract.** This is the answer. Sam had written authority and sold at the listed prices.\n\n**Bear may avoid the contract, because Sam may disaffirm contracts he makes as a minor.** That right protects a minor in his own contracts. This one is not Sam's.\n\n**Bear may avoid the contract, because a minor lacks capacity to serve as an agent.** An agent needs no contractual capacity, so Sam's age is no obstacle.\n\n**Bear is bound only if it ratifies the contract after Sam reaches 18.** A minor may ratify his own contract at majority. Here Sam had authority, so Bear was bound at signing and has nothing to ratify.",
       "followups": [
         "What if Sam had sold below Bear's listed prices?",
         "Is Polar bound to Bear as well?",
         "Is Sam personally liable to Polar on the contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00113.mcq-concept.v1",
+      "id": "MCQ-REG-00113.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who needs legal capacity in an agency, combining the formation rules with the idea of whose contract the agent signs.\n\nWhen an agent signs with authority, the contract is the principal's: the principal is the party bound, and the agent is just the hand that signs. So the capacity that matters is the principal's. The chapter puts it directly: the principal must have legal capacity to enter the contracts the agent will make, but the agent need not, and a minor can serve as an agent.\n\n| Who | Capacity needed? | Here |\n|---|---|---|\n| Principal (Bear) | Yes, to enter the contracts the agent makes | Bear is a corporation with full capacity |\n| Agent (Sam) | No | Sam's age does not matter |\n\nSam had express actual authority: a written agreement to sell Bear's snowboards to retail stores at listed prices. He sold to Polar at those prices, so he acted within it, and the contract bound Bear from the moment he signed. Bear's argument borrows the minor's right to disaffirm, but that right protects a minor in his own contracts, and this contract was never Sam's. The rise in market prices only explains why Bear wants out. See [Formation of an Agency](/reg/business-law/agency#formation-of-an-agency).",
+      "text": "When an agent signs with authority, the contract is the principal's, and the agent is just the hand that signs. So the principal must have capacity to make the contract, but the agent need not. A minor can be an agent.\n\nSam had express authority to sell at listed prices and did, so Bear, which has capacity, was bound at once. The minor's right to disaffirm protects only his own contracts. Rising prices give Bear no legal way out.\n\nSee [Formation of an Agency](/reg/business-law/agency#formation-of-an-agency).",
       "followups": [
         "Does an agency agreement need consideration?",
         "What makes Sam's authority express rather than implied?",
         "What other ways can an agency be created?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00113.mcq-explain-choices": 1,
-    "MCQ-REG-00113.mcq-concept": 1,
+    "MCQ-REG-00113.mcq-explain-choices": 2,
+    "MCQ-REG-00113.mcq-concept": 2,
     "MCQ-REG-00113.mcq-remember": 1
   }
 }

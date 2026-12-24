@@ -3,33 +3,33 @@
   "hash": "8e773c99f5cb",
   "answers": [
     {
-      "id": "MCQ-AUD-00534.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00534.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to revise the risk assessment and perform additional audit procedures. When the overall review near the end of the audit reveals a previously unrecognized risk of material misstatement, the auditor revises the risk assessment and performs additional procedures before issuing the report.\n\n**Revise the risk assessment and perform additional audit procedures.** This is the answer. December revenue at 30% of the year, three times its usual share of about 10%, while year-end receivables nearly doubled, is a classic sign of improper revenue recognition, and no audit work addressed it. The auditor also considers whether the pattern points to a risk of fraud, and responds, for example, by testing December sales for cutoff and occurrence.\n\n**Document the pattern, since the overall review provides no substantive evidence.** The premise is true: the overall review is not a substantive test. The conclusion is not. The auditor cannot ignore what the review reveals, and a pattern that no audit work addressed calls for more procedures, not just a note in the file.\n\n**Report the pattern to the audit committee as a significant deficiency.** A spike in sales is not itself a control deficiency. Before deciding anything about controls or communications, the auditor needs evidence about whether December revenue is misstated.\n\n**Issue the report and plan to address December sales in next year's audit.** The risk concerns the current year's financial statements, so it must be resolved before the report is issued. The five-day deadline to the bank is pressure, not a reason; it does not change what the auditor must do.",
+      "text": "The answer is to revise the risk assessment and perform additional audit procedures. A newly revealed risk must be addressed before the report is issued.\n\n**Revise the risk assessment and perform additional audit procedures.** This is the answer. December at 30% of revenue, against about 10% before, with receivables nearly doubled and no work covering it, suggests improper revenue recognition. The auditor considers fraud and tests December sales for cutoff and occurrence.\n\n**Document the pattern, since the overall review provides no substantive evidence.** The review is not a substantive test, but the auditor cannot ignore what it shows.\n\n**Report the pattern to the audit committee as a significant deficiency.** A sales spike is not itself a control deficiency. Evidence comes first.\n\n**Issue the report and plan to address December sales in next year's audit.** This year's statements are affected. The deadline changes nothing.",
       "followups": [
         "Why does a December revenue spike suggest possible fraud?",
         "How would the auditor test December sales for cutoff?",
         "How does the overall review differ from planning analytics?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00534.mcq-concept.v1",
+      "id": "MCQ-AUD-00534.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when the final analytical review turns something up. The idea: near the end of the audit, the auditor steps back and reads the financial statements as a whole, asking whether the amounts and relationships make sense given everything learned about the entity, its industry, and the economy. The review often uses the same comparisons as planning, but with audited figures.\n\nThe rule has two parts:\n\n- If the review reveals a previously unrecognized risk of material misstatement, such as an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report.\n- Under AU-C 240, the auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement due to fraud. The chapter's example is revenue that rose sharply in the last month of the year while cash collections did not.\n\nGrizzly's pattern fits that example closely. December revenue was 30% of the year, against about 10% in each of the prior three years, and receivables nearly doubled, which suggests the extra December sales had not turned into cash. None of the procedures performed touched December sales.\n\nSo the review has done its job by finding the risk, and the audit is not finished until additional procedures address it, such as tests of December sales for cutoff and occurrence. The bank's deadline does not change that. See [The Overall Review Near the End of the Audit](/aud/audit-evidence-and-procedures/analytical-procedures#the-overall-review-near-the-end-of-the-audit).",
+      "text": "Near the end of the audit, the auditor reads the financial statements as a whole and asks whether the amounts and relationships make sense. The review often repeats planning comparisons, using audited figures.\n\nIf it reveals a previously unrecognized risk of material misstatement, such as an unexplained jump no audit work addressed, the auditor revises the risk assessment and performs more procedures before issuing the report. Under AU-C 240, the auditor also asks whether the results point to a new fraud risk. A typical warning is revenue that rose sharply in the last month while cash collections did not.\n\nGrizzly fits: December sales tripled their usual share, receivables nearly doubled, and no work had covered December.\n\nSee [The Overall Review Near the End of the Audit](/aud/audit-evidence-and-procedures/analytical-procedures#the-overall-review-near-the-end-of-the-audit).",
       "followups": [
         "Is the overall review required in every audit?",
         "Which comparisons does the overall review usually use?",
         "What revenue analytics should have caught this during planning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00534.mcq-explain-choices": 1,
-    "MCQ-AUD-00534.mcq-concept": 1,
+    "MCQ-AUD-00534.mcq-explain-choices": 2,
+    "MCQ-AUD-00534.mcq-concept": 2,
     "MCQ-AUD-00534.mcq-remember": 1
   }
 }

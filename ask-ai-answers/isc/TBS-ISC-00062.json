@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00062",
+  "hash": "05614f06b3a5",
+  "answers": [
+    {
+      "id": "TBS-ISC-00062.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A software bot suits only stable, high-volume, rule-based work, and it needs controls like any other system. Outsourcing moves a process but not the responsibility for it.\n\n- **Fit for a bot.** A bot cannot use judgment, needs consistent electronic inputs, and breaks when screens change. A feature the existing system already has beats a bot.\n- **Bot controls.** Give it its own least-privilege account, protect its password, manage changes to it, and assign its exceptions to an owner.\n- **Provider reports.** For processing that affects financial statements, a SOC 1 Type 2 report tests controls over a period. Check what it carves out and which months it misses.\n\nAlderwick's standard adds its own tests, such as a minimum yearly volume.\n\nSee [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
+      "followups": [
+        "Why does a bot need its own account?",
+        "What is the carve-out method?",
+        "How does a Type 2 report differ from Type 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00062.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **T-1 (first table, B2).** The work follows fixed rules, uses unchanged CSV files, runs about 4,000 times a year, and links systems that cannot connect. Choose Suitable for a bot.\n2. **T-2 and T-6 (B3, B7).** The manager decides damage charges, and the chief engineer estimates utility costs. Both call for judgment, so volume does not help.\n3. **T-3 (B4).** Paper invoices in 300 layouts are not a consistent electronic format, so choose that reason.\n4. **T-4 (B5).** The licensed ERP already has a three-way match, and section 2 of the standard says to configure it instead.\n5. **T-5 (B6).** Every hotel gets new property management screens in October, within the 12 months the standard sets. Choose that the screens are about to change.\n6. **Shared sign-in (second table, B2).** Give the bot its own service account with only posting rights, so logs separate its work.\n7. **Password in script (B3).** Keep it in the enterprise vault, and change it because developers have already seen it.\n8. **Production change (B4).** Test changes outside production, have the process owner approve them, and have IT move them.\n9. **Unmonitored mailbox (B5).** Send unmatched statements to a named team's queue with a deadline, so someone owns them.\n10. **Report for section 4 (third table, B2).** Choose the SOC 1 Type 2 report, which covers operating effectiveness of billing controls that feed receivables.\n11. **Cressing (B3).** The carve-out method leaves Cressing's controls out, so obtain and review Cressing's own service auditor's report.\n12. **Final months (B4).** Calderon's report ends September 30. Obtain a bridge letter from its management, which is not examined, and decide whether Alderwick needs its own procedures.",
+      "followups": [
+        "Why is a SOC 3 report not enough?",
+        "What does a bridge letter tell the user entity?",
+        "Why not have the bot retry unmatched statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00062.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Finance Automation Standard.** Section 2 gives the tests for each candidate in the first table, including the volume minimum, the 12-month window, and existing system features. Section 4 says which kind of report a provider must give.\n\n**Automation Candidates.** For each process, decide whether it follows written rules, how its inputs arrive, how often it runs, whether its screens or files will change, and whether a licensed system can already do it.\n\n**Pilot Review Notes.** Notes 1 to 4 each need one control in the second table. Note what access the account and developers have, and who watches exceptions. Note 5 is background.\n\n**Outsourcing Proposal.** For the third table, note which reports exist, their periods, how Cressing is presented, and Alderwick's year-end. The $46 million of billings changes no answer.",
+      "followups": [
+        "What work suits robotic process automation?",
+        "What controls does a bot need?",
+        "What should a company check in a SOC report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00062.tbs-concept": 1,
+    "TBS-ISC-00062.tbs-steps": 1,
+    "TBS-ISC-00062.tbs-exhibits": 1
+  }
+}

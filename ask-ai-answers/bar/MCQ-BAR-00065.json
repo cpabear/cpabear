@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00065.mcq-concept.v1",
+      "id": "MCQ-BAR-00065.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the breakeven point in sales dollars, and what counts as a variable cost in finding it.\n\nThe idea: each sale brings in a contribution margin, what is left of the price after every cost the sale itself causes. The contribution margin goes first to cover fixed costs, and once they are covered, the business breaks even. The CM ratio says how many cents of each sales dollar are available for that.\n\nThe rule:\n\n- CM ratio = CM per unit ÷ Selling price\n- Breakeven (dollars) = Total fixed costs ÷ CM ratio\n\nEvery cost that varies with sales goes into the contribution margin, whether it is a manufacturing cost or not. Grizzly's 10% commission is a selling cost, but it is paid on each stove, so it is variable: 10% × $50 = $5.\n\n| Per stove | Amount |\n|---|---:|\n| Selling price | $50 |\n| Variable manufacturing cost | (15) |\n| Sales commission | (5) |\n| Contribution margin | $30 |\n\nThe CM ratio is $30 ÷ $50 = 60%, so breakeven sales are $420,000 ÷ 0.60 = $700,000. In units, $420,000 ÷ $30 = 14,000 stoves, and 14,000 × $50 = $700,000. The $60,000 target plays no part, because breakeven is the point where operating income is zero. See [Cost-Volume-Profit (CVP) Analysis](/bar/business-analysis-historical/managerial-and-cost-accounting#cost-volume-profit-cvp-analysis).",
+      "text": "Contribution margin is what is left of the price after all variable costs. It pays fixed costs first. The CM ratio is the share of each sales dollar that is left.\n\n- CM ratio = CM per unit ÷ selling price\n- Breakeven sales dollars = fixed costs ÷ CM ratio\n\n**Every** cost that varies with sales is variable, including selling costs. Grizzly's 10% commission is paid on each stove, so it counts. The target income does not, because breakeven income is zero.\n\nSee [Cost-Volume-Profit (CVP) Analysis](/bar/business-analysis-historical/managerial-and-cost-accounting#cost-volume-profit-cvp-analysis).",
       "followups": [
         "When should I use the CM ratio instead of CM per unit?",
         "How do the CM ratio and variable cost ratio relate?",
         "What does the margin of safety measure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00065.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00065.mcq-explain-choices": 1,
-    "MCQ-BAR-00065.mcq-concept": 1,
+    "MCQ-BAR-00065.mcq-concept": 2,
     "MCQ-BAR-00065.mcq-steps": 1
   }
 }

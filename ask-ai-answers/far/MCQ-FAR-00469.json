@@ -3,33 +3,33 @@
   "hash": "13fb32d8f67a",
   "answers": [
     {
-      "id": "MCQ-FAR-00469.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00469.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Declaring a cash dividend payable next month.\" Total stockholders' equity falls only when the corporation gives up assets or takes on a liability to its owners, or reports a loss. Of the four, only the cash dividend does that.\n\n**Declaring a cash dividend payable next month.** This is the answer. Declaration debits retained earnings and credits Dividends Payable, a liability. Equity falls on the declaration date, not when the cash is paid next month; payment only swaps the liability for less cash.\n\n**Declaring a 15% stock dividend on common stock.** A small stock dividend debits retained earnings for the fair value of the new shares and credits Common Stock Dividend Distributable and APIC. Every account involved is in equity, no assets leave, and no liability arises, so the total is unchanged.\n\n**Declaring a 2-for-1 split that halves par value.** A split doubles the shares and halves the par value per share, so total par is the same. It needs only a memo entry and moves nothing between accounts.\n\n**Reissuing treasury stock at a price below its cost.** Reissuing treasury shares brings in cash and removes part of the treasury stock deduction, so equity rises by the proceeds. The shortfall below cost is charged to APIC (Treasury Stock) or retained earnings, which only shifts amounts within equity. It is not a loss.\n\nThe facts that the stock trades well above par and that Grizzly uses the cost method do not change any of these conclusions.",
+      "text": "The answer is \"Declaring a cash dividend payable next month.\" Total equity falls when a company gives up assets or takes on a debt to its owners, or has a loss. Only the cash dividend does that here.\n\n**Declaring a cash dividend payable next month.** This is the answer. Declaration creates a liability and reduces retained earnings at once.\n\n**Declaring a 15% stock dividend on common stock.** This only moves amounts from retained earnings to other equity accounts.\n\n**Declaring a 2-for-1 split that halves par value.** Total par is unchanged, and only a memo entry is made.\n\n**Reissuing treasury stock at a price below its cost.** Cash comes in, so equity rises. The shortfall is not a loss.",
       "followups": [
         "Does paying the dividend next month change total equity?",
         "How much does equity rise from the treasury stock reissuance?",
         "Which equity accounts does a small stock dividend change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00469.mcq-concept.v1",
+      "id": "MCQ-FAR-00469.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which equity transactions change the total and which only rearrange it.\n\nIn plain English, equity is assets minus liabilities. A transaction can lower total equity only by lowering assets or raising liabilities without an offsetting change, such as paying owners or promising to pay them, or through a loss. Moving amounts between equity accounts leaves the total alone.\n\n| Transaction | Assets leave or liability arises? | Total equity |\n|---|---|---|\n| Declare a cash dividend | Yes: Dividends Payable | Decreases |\n| Declare a stock dividend | No: retained earnings to paid-in capital | No change |\n| Stock split | No: memo entry only | No change |\n| Reissue treasury stock, any price | No: cash comes in | Increases by the proceeds |\n\nThe book's tip puts the dividend rules together: a small stock dividend transfers fair value from retained earnings to paid-in capital, a large one transfers par, and a split transfers nothing. In all three cases, total equity is unchanged.\n\nThe cash dividend is the only one that reduces Grizzly's equity, and it does so on the declaration date, because that is when the liability arises. A treasury stock shortfall below cost can reduce retained earnings, but the cash received still raises total equity. See [Stock Splits](/far/equity/stockholders-equity#stock-splits).",
+      "text": "Equity is assets minus liabilities. Moving amounts between equity accounts leaves the total alone.\n\n| Transaction | Assets leave or liability arises? | Total equity |\n|---|---|---|\n| Declare a cash dividend | Yes: Dividends Payable | Decreases |\n| Declare a stock dividend | No: retained earnings to paid-in capital | No change |\n| Stock split | No: memo entry only | No change |\n| Reissue treasury stock, any price | No: cash comes in | Increases by the proceeds |\n\nOnly the cash dividend reduces Grizzly's equity, on the declaration date. A treasury shortfall may reduce retained earnings, but the cash received still raises total equity. See [Stock Splits](/far/equity/stockholders-equity#stock-splits).",
       "followups": [
         "How does a property dividend affect total equity?",
         "What is a stock split effected in the form of a dividend?",
         "Does buying treasury stock decrease total equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00469.mcq-explain-choices": 1,
-    "MCQ-FAR-00469.mcq-concept": 1,
+    "MCQ-FAR-00469.mcq-explain-choices": 2,
+    "MCQ-FAR-00469.mcq-concept": 2,
     "MCQ-FAR-00469.mcq-remember": 1
   }
 }

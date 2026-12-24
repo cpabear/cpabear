@@ -3,33 +3,33 @@
   "hash": "49e3f7584010",
   "answers": [
     {
-      "id": "MCQ-AUD-00089.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00089.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an issuer that is an accelerated filer. SOX Section 404(b) requires accelerated and large accelerated filers to obtain an auditor's opinion on internal control over financial reporting, performed together with the financial statement audit under PCAOB AS 2201.\n\n**A nonissuer whose bank loan agreement requires audited financial statements.** A lender's requirement for audited statements calls for a financial statement audit, nothing more. A nonissuer has an audit of internal control under AU-C 940 only when it engages its auditor to perform one; no law requires it.\n\n**An issuer that is a non-accelerated filer.** This is the closest trap. A non-accelerated filer's management assesses internal control under SOX Section 404(a), so the company does report on internal control. But the auditor's opinion under Section 404(b) is required only of accelerated and large accelerated filers.\n\n**An issuer that is an accelerated filer.** This is the answer. Section 404(b) applies, so the company must obtain an integrated audit: the financial statement audit combined with an opinion on the effectiveness of internal control over financial reporting, performed under AS 2201.\n\n**A nongovernmental, not-for-profit entity that expends $1,500,000 of federal awards.** Expending $1,000,000 or more of federal awards calls for a single audit under the Uniform Guidance, which covers the financial statements and compliance for major federal programs. That is a required audit with added scope, but it is not an integrated audit of internal control over financial reporting.",
+      "text": "The answer is an issuer that is an accelerated filer. SOX Section 404(b) requires accelerated and large accelerated filers to get an auditor's opinion on internal control, performed under AS 2201.\n\n**A nonissuer whose bank loan agreement requires audited financial statements.** This needs only a financial statement audit. No law requires an internal control audit of a nonissuer.\n\n**An issuer that is a non-accelerated filer.** Management assesses internal control under 404(a), but no auditor opinion is required.\n\n**An issuer that is an accelerated filer.** This is the answer. It gets an integrated audit.\n\n**A nongovernmental, not-for-profit entity that expends $1,500,000 of federal awards.** Spending $1,000,000 or more calls for a single audit, not an integrated audit.",
       "followups": [
         "What does management report under Section 404(a)?",
         "Can a nonissuer choose to have an integrated audit?",
         "What does a single audit cover besides the financial statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00089.mcq-concept.v1",
+      "id": "MCQ-AUD-00089.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between the kinds of audits the blueprint asks you to tell apart. They share the same foundation, but each adds a different objective, and each has its own trigger.\n\n| Audit | What it adds to the financial statement opinion | When it is required |\n|---|---|---|\n| Integrated audit | An opinion on the effectiveness of internal control over financial reporting | Accelerated and large accelerated filers, under SOX Section 404(b) and AS 2201 |\n| Single audit | Compliance for major federal programs, under the Uniform Guidance | A nonfederal entity that expends $1,000,000 or more of federal awards in a fiscal year beginning on or after October 1, 2024 |\n| Compliance audit | An opinion on compliance with laws, regulations, or grant agreements, under AU-C 935 | When a law, regulation, or award requires it |\n\nThe integrated audit's trigger is narrow. An issuer's management assesses internal control under Section 404(a), but only accelerated and large accelerated filers must also have the auditor's opinion under Section 404(b). A nonissuer can have an integrated audit under AU-C 940, but only by engaging its auditor for one.\n\nRunning the four entities through that rule: the nonissuer with a loan covenant needs only a financial statement audit; the non-accelerated filer gets management's assessment without an auditor's opinion; the not-for-profit with $1,500,000 of federal awards needs a single audit. Only the accelerated filer is required by law to obtain an integrated audit. See [Types of Audit Engagements](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#types-of-audit-engagements).",
+      "text": "Each kind of audit adds something to the financial statement opinion and has its own trigger.\n\n| Audit | What it adds to the financial statement opinion | When it is required |\n|---|---|---|\n| Integrated audit | An opinion on the effectiveness of internal control over financial reporting | Accelerated and large accelerated filers, under SOX Section 404(b) and AS 2201 |\n| Single audit | Compliance for major federal programs, under the Uniform Guidance | A nonfederal entity that expends $1,000,000 or more of federal awards in a fiscal year beginning on or after October 1, 2024 |\n| Compliance audit | An opinion on compliance with laws, regulations, or grant agreements, under AU-C 935 | When a law, regulation, or award requires it |\n\nA nonissuer gets an integrated audit only by engaging its auditor under AU-C 940.\n\nSee [Types of Audit Engagements](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#types-of-audit-engagements).",
       "followups": [
         "Which standard governs a nonissuer's audit of internal control?",
         "Do large accelerated filers also need Section 404(b)?",
         "How does a compliance audit differ from a single audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00089.mcq-explain-choices": 1,
-    "MCQ-AUD-00089.mcq-concept": 1,
+    "MCQ-AUD-00089.mcq-explain-choices": 2,
+    "MCQ-AUD-00089.mcq-concept": 2,
     "MCQ-AUD-00089.mcq-remember": 1
   }
 }

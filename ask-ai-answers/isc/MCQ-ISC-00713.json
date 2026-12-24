@@ -3,33 +3,33 @@
   "hash": "7bac5cbe8020",
   "answers": [
     {
-      "id": "MCQ-ISC-00713.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00713.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is physical controls over a site storing encrypted backups. Because the backups are encrypted, someone who reached them could not read customer data, so leaving out those physical controls is unlikely to influence users' judgments.\n\n**The CSOCs for a carved-out vendor that runs Polar's customer support.** When a carved-out vendor performs an important function, users need the CSOCs to know what Polar assumes the vendor does, so they can see what their own reliance depends on. The SOC 2® guide treats omitting the CSOCs for a carved-out vendor that runs a key function as material.\n\n**A breach in which an attacker read 2,000 customers' records.** A breach that exposed customer records is a system incident that DC4 requires the description to disclose. In a report that covers security, users would weigh it heavily; leaving it out would distort the picture of how well the system protected their data.\n\n**The replacement of its change approval board by a pipeline in July.** Changing how changes are approved for much of the year is a significant change under DC9. Users would want to know how approval worked before and after July, and the service auditor tests both, so omitting it is material.\n\n**Physical controls over a site storing encrypted backups.** This is the answer. Materiality for the description is mostly qualitative: would the omission, alone or with others, influence the judgments of the report's users? The encryption protects the data even if someone gets to the backup site, so the physical controls there matter little to a reader judging security. This is the SOC 2® guide's own example of an immaterial omission.",
+      "text": "The answer is physical controls over a site storing encrypted backups. Intruders could not read the data, so the omission is unlikely to influence users.\n\n**The CSOCs for a carved-out vendor that runs Polar's customer support.** CSOCs (complementary subservice organization controls) show users what Polar assumes the vendor does. The SOC 2® guide treats omitting them for a vendor running a key function as material.\n\n**A breach in which an attacker read 2,000 customers' records.** DC4 requires this system incident to be disclosed, and users of a security report would weigh it heavily.\n\n**The replacement of its change approval board by a pipeline in July.** This is a significant change under DC9. Users would want to know how approval worked before and after July.\n\n**Physical controls over a site storing encrypted backups.** This is the answer. The encryption protects the data even if someone gets into the site. This is the SOC 2® guide's own example of an immaterial omission.",
       "followups": [
         "What if the backups at that site were not encrypted?",
         "What makes a carved-out vendor's CSOCs so important to users?",
         "How do the CSOCs for a carved-out vendor appear in the description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00713.mcq-concept.v1",
+      "id": "MCQ-ISC-00713.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how materiality is judged for a system description.\n\nThe idea: a description is mostly narrative, so there is rarely a number to measure a misstatement against. Instead the service auditor asks whether leaving something out would change what a reasonable reader of the report concludes about the system.\n\nThe rule: a misstatement is material if there is a substantial likelihood that, alone or with others, it would influence the judgments of the report's users. The factors are qualitative: the importance of the disclosure, whether the wording omits or distorts, whether deficiencies found in the controls contradict the description, whether laws are involved, and whether the misstatement was intentional.\n\n| Omission | Would it change users' judgments? |\n|---|---|\n| CSOCs for a carved-out vendor running customer support | Yes: users cannot see what Polar assumes the vendor does |\n| A breach exposing 2,000 customers' records | Yes: a DC4 incident users of a security report weigh heavily |\n| Replacing the change approval board with a pipeline in July | Yes: a significant DC9 change in how changes were approved |\n| Physical controls over a site storing encrypted backups | Unlikely: the encryption protects the data |\n\nThe SOC 2® guide's examples set the two poles: omitting the CSOCs for a carved-out vendor that runs a key function is material, while omitting physical controls over a site storing encrypted backup tapes is not, because the encryption protects the data. So the omission most likely judged immaterial is the physical controls over the encrypted backup site. See [Materiality and the Effect on the Report](/isc/soc-engagements/evaluating-the-system-description#materiality-and-the-effect-on-the-report).",
+      "text": "A description is mostly narrative, so there is rarely a number to measure a misstatement against. Materiality is mostly qualitative: is there a substantial likelihood that the misstatement, alone or with others, would influence users' judgments?\n\nFactors include the importance of the disclosure, whether the wording omits or distorts, whether control deficiencies contradict the description, whether laws are involved, and whether it was intentional.\n\nOmitting a key carved-out vendor's CSOCs, a breach, or a major process change would affect users' view. Omitting physical controls at a site holding encrypted backups likely would not.\n\nSee [Materiality and the Effect on the Report](/isc/soc-engagements/evaluating-the-system-description#materiality-and-the-effect-on-the-report).",
       "followups": [
         "Why is description materiality mostly qualitative?",
         "Can several immaterial omissions add up to a material one?",
         "Does intent change whether an omission is material?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00713.mcq-explain-choices": 1,
-    "MCQ-ISC-00713.mcq-concept": 1,
+    "MCQ-ISC-00713.mcq-explain-choices": 2,
+    "MCQ-ISC-00713.mcq-concept": 2,
     "MCQ-ISC-00713.mcq-remember": 1
   }
 }

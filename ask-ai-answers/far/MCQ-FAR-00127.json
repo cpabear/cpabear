@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00127.mcq-concept.v1",
+      "id": "MCQ-FAR-00127.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the indirect method's adjustments for deferred items and prepaids. The chapter's CLAD memory aid lists them: **C**urrent asset and liability changes, **L**osses added back and gains subtracted, **A**mortization and depreciation added back, and **D**eferred items, such as deferred taxes and unearned revenue, adjusted for their change.\n\nDeferred items work just like current assets and liabilities. A growing liability means income included an expense not yet paid, or cash came in before it was earned, so it is added. A shrinking liability, or a growing asset, means more cash went out or less came in than income shows, so it is subtracted.\n\n| Kodiak's item | Why | Adjustment |\n|---|---|---:|\n| Depreciation | Noncash expense | 30,000 |\n| Unearned revenue decreased | Revenue earned from cash collected earlier | (12,000) |\n| Deferred tax liability increased | Tax expense not yet paid | 8,000 |\n| Prepaid insurance increased | Cash paid ahead of the expense | (4,000) |\n\n$150,000 + $30,000 - $12,000 + $8,000 - $4,000 = $172,000.\n\nThe $20,000 dividend stays out. Dividends are financing, and this one, declared in December and payable in January, used no cash in Year 2 at all. See [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
+      "text": "Deferred items and prepaids adjust like current assets and liabilities. The CLAD memory aid covers the adjustments: **C**urrent asset and liability changes, **L**osses added back and gains subtracted, **A**mortization and depreciation added back, and **D**eferred items adjusted for their change.\n\n- A growing liability is added.\n- A shrinking liability, or a growing asset, is subtracted.\n\nSo the deferred tax increase is added, and the unearned revenue decrease and prepaid increase are subtracted. Dividends are financing.\n\nSee [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
       "followups": [
         "Why does a growing deferred tax liability add to cash?",
         "Is unearned revenue treated like a current liability here?",
         "How would a decrease in prepaid insurance be adjusted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00127.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00127.mcq-explain-choices": 1,
-    "MCQ-FAR-00127.mcq-concept": 1,
+    "MCQ-FAR-00127.mcq-concept": 2,
     "MCQ-FAR-00127.mcq-steps": 1
   }
 }

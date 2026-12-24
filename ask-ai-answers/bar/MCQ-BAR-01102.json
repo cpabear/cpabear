@@ -3,33 +3,33 @@
   "hash": "194777d6003c",
   "answers": [
     {
-      "id": "MCQ-BAR-01102.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01102.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear City is encouraged, but not required, to capitalize it. Works of art and historical treasures are generally capitalized, but a collection that meets three conditions may be left uncapitalized, and Bear's photographs meet all three.\n\n**It must capitalize the collection and depreciate it.** This makes two mistakes. Capitalization is optional for a collection that meets all three conditions. And the photographs will last indefinitely with proper care, so they are inexhaustible: even if Bear capitalizes them, it does not depreciate them.\n\n**It must capitalize the collection but not depreciate it.** The depreciation half is right for a capitalized inexhaustible item, but \"must\" applies the general rule for works of art. Because this collection meets all three conditions, capitalizing it is a choice, not a requirement.\n\n**It must expense the collection's cost when bought.** This turns the exception into a prohibition. Bear may leave the collection uncapitalized, in which case the $80,000 is an expense of the function that holds it, but it is not required to: capitalizing is encouraged.\n\n**It is encouraged, but not required, to capitalize it.** This is the answer. The collection is held for public exhibition rather than financial gain, it is protected and preserved, and a policy requires the proceeds from any sale to buy other collection items. A collection meeting all three conditions need not be capitalized, though capitalizing it is encouraged.\n\nWhichever Bear chooses, the photographs are never depreciated: if capitalized, they are inexhaustible, and if not, there is no asset to depreciate.",
+      "text": "The answer is that Bear City is encouraged, but not required, to capitalize it. The photographs meet all three conditions that let a collection stay off the statement of net position.\n\n**It must capitalize the collection and depreciate it.** Capitalizing is optional here. The photographs also last indefinitely, so even a capitalized collection would not be depreciated.\n\n**It must capitalize the collection but not depreciate it.** Not depreciating is right for a capitalized inexhaustible item. But \"must\" ignores the exception for qualifying collections.\n\n**It must expense the collection's cost when bought.** Expensing is allowed, not required. If the city does not capitalize, the $80,000 is an expense.\n\n**It is encouraged, but not required, to capitalize it.** This is the answer. The collection is held for public exhibition, protected and preserved, and sale proceeds must buy other collection items.",
       "followups": [
         "How would Bear record the $80,000 if it doesn't capitalize?",
         "What if the city could spend sale proceeds on anything?",
         "Is a famous painting ever depreciated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01102.mcq-concept.v1",
+      "id": "MCQ-BAR-01102.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the exception for collections of works of art and historical treasures.\n\nThe idea: a museum collection is not a resource the government means to use up or turn into cash. It is held for the public, cared for, and kept whole. When a collection is managed that way, GASB lets the government leave it off the statement of net position.\n\nThe rule: works of art and historical treasures are capital assets and are generally capitalized. A collection that meets **all three** conditions may be left uncapitalized, though capitalizing it is encouraged:\n\n| Condition | Bear City's photographs |\n|---|---|\n| Held for public exhibition or research rather than financial gain | Held for public exhibition |\n| Protected and preserved | Protected and preserved |\n| Subject to a policy that sale proceeds buy other collection items | Policy in place |\n\nA separate question is depreciation. Capitalized items that are inexhaustible, such as a famous painting, are not depreciated. The photographs will last indefinitely, so if Bear capitalizes them, they stay at $80,000 with no depreciation. If it does not, the $80,000 is an expense of the function that holds the collection, usually culture and recreation.\n\nBecause all three conditions are met, Bear is encouraged, but not required, to capitalize the collection. See [What Counts as a Capital Asset](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#what-counts-as-a-capital-asset).",
+      "text": "Works of art and historical treasures are capital assets and are generally capitalized. A collection may be left uncapitalized if it meets **all three** conditions, though capitalizing it is still encouraged:\n\n1. It is held for public exhibition or research rather than financial gain.\n2. It is protected and preserved.\n3. A policy requires sale proceeds to be used to buy other collection items.\n\nDepreciation is a separate question. Inexhaustible items, such as these photographs, are not depreciated. Bear City meets all three conditions, so capitalizing is its choice. See [What Counts as a Capital Asset](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#what-counts-as-a-capital-asset).",
       "followups": [
         "How are donated items for a noncapitalized collection recorded?",
         "What if one of the three conditions were not met?",
         "Which function is charged for a noncapitalized collection?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01102.mcq-explain-choices": 1,
-    "MCQ-BAR-01102.mcq-concept": 1,
+    "MCQ-BAR-01102.mcq-explain-choices": 2,
+    "MCQ-BAR-01102.mcq-concept": 2,
     "MCQ-BAR-01102.mcq-remember": 1
   }
 }

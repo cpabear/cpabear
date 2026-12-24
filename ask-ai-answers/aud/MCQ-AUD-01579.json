@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01579.mcq-concept.v1",
+      "id": "MCQ-AUD-01579.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how the PPS sampling interval is set when no misstatements are expected.\n\nThe idea: PPS treats each recorded dollar as a sampling unit and picks dollars at even spacing. The interval is that spacing. A narrower interval means more selections and more assurance.\n\nThe rule: sample size = recorded balance × reliability factor ÷ tolerable misstatement, and sampling interval = recorded balance ÷ sample size, which simplifies to tolerable misstatement ÷ reliability factor. The reliability factor comes from a table and depends on the confidence level, which is 1 minus the risk of incorrect acceptance: 3.00 at 95%, 2.31 at 90%, 1.90 at 85%, and 1.61 at 80%.\n\nApplied to Bear: a 5% risk of incorrect acceptance means 95% confidence and a factor of 3.00. The interval is $120,000 ÷ 3.00 = $40,000, and the sample is $4,800,000 ÷ $40,000 = 120 items. The auditor picks a random starting dollar between 1 and 40,000 and selects every 40,000th dollar after it, so any customer balance of $40,000 or more is certain to be tested. The 10% risk of incorrect rejection and the number of accounts do not change the answer.\n\nThe chapter's [Sample Size and Sampling Interval](/aud/audit-sampling/sampling-for-substantive-tests#sample-size-and-sampling-interval) section has the factor table and a worked example.",
+      "text": "PPS treats each recorded dollar as a sampling unit and picks dollars at even spacing. That spacing is the interval. A narrower interval means more selections.\n\nWith no misstatements expected, sampling interval = tolerable misstatement ÷ reliability factor. The factor depends on confidence, which is 100% minus the risk of incorrect acceptance: 3.00 at 95%, 2.31 at 90%, 1.90 at 85%, 1.61 at 80%.\n\nBear's 5% risk gives a factor of 3.00, so the interval is $120,000 ÷ 3.00 = $40,000. The risk of incorrect rejection and the number of accounts play no part. See [Sample Size and Sampling Interval](/aud/audit-sampling/sampling-for-substantive-tests#sample-size-and-sampling-interval).",
       "followups": [
         "Why does PPS borrow the mathematics of attribute sampling?",
         "What does a $40,000 interval mean for a $45,000 balance?",
         "Why doesn't the number of accounts affect the interval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01579.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01579.mcq-explain-choices": 1,
-    "MCQ-AUD-01579.mcq-concept": 1,
+    "MCQ-AUD-01579.mcq-concept": 2,
     "MCQ-AUD-01579.mcq-steps": 1
   }
 }

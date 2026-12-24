@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00834.mcq-concept.v1",
+      "id": "MCQ-BAR-00834.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests net investment in capital assets, the first of the three components of net position.\n\nThe idea: this component shows how much of net position is tied up in capital assets, which the government uses to provide services rather than spends. It is the capital assets the government owns, less what it still owes on them. Debt counts here only once its proceeds have actually become capital assets.\n\nThe rule: capital assets net of accumulated depreciation, less the outstanding debt used to acquire, build, or improve them, excluding debt whose proceeds are still unspent, and adjusted for related deferred outflows and inflows. The chapter writes it as:\n\n$$\\text{Net Investment in Capital Assets} = \\text{Capital Assets (net)} - \\text{Capital-Related Debt} + \\text{Unspent Debt Proceeds}$$\n\nFor Grizzly County:\n\n| Item | Amount | Where it goes |\n|---|---:|---|\n| Capital assets, net ($50,000,000 - $18,000,000) | $32,000,000 | Net investment in capital assets |\n| Bonds whose proceeds were spent | 16,000,000 | Subtracted in net investment in capital assets |\n| Bonds attributable to unspent proceeds | 4,000,000 | The same component as the unspent proceeds |\n| Compensated absences | 1,500,000 | Unrestricted |\n| Net pension liability | 9,000,000 | Unrestricted |\n\nSo Grizzly County reports $32,000,000 - $16,000,000 = $16,000,000. See [Components of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#components-of-net-position).",
+      "text": "Net investment in capital assets is the part of net position tied up in capital assets: what the government has, less what it still owes on them.\n\nIt is capital assets net of depreciation, less outstanding debt used to acquire, build, or improve them. Exclude debt whose proceeds are unspent, and adjust for related deferred outflows and inflows.\n\n$$\\text{Net Investment in Capital Assets} = \\text{Capital Assets (net)} - \\text{Capital-Related Debt} + \\text{Unspent Debt Proceeds}$$\n\nSo only debt already turned into capital assets counts. See [Components of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#components-of-net-position).",
       "followups": [
         "What counts as restricted net position?",
         "How would a deferred loss on refunding change this?",
         "What happens to the component as the $4,000,000 is spent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00834.mcq-steps.v1",
+      "id": "MCQ-BAR-00834.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net the capital assets.** $50,000,000 - $18,000,000 = $32,000,000.\n2. **Find the debt whose proceeds were spent.** $20,000,000 of bonds - $4,000,000 of unspent proceeds = $16,000,000.\n3. **Subtract.** $32,000,000 - $16,000,000 = $16,000,000.\n4. **Set aside the other liabilities.** The compensated absences ($1,500,000) and the net pension liability ($9,000,000) did not finance capital assets, so they reduce unrestricted net position, not this component.\n\nThe answer is $16,000,000.\n\nCheck with the chapter's formula: $32,000,000 - $20,000,000 of capital-related debt + $4,000,000 of unspent proceeds = $16,000,000. Use one method or the other, not a mix: subtracting only the spent debt and also adding back the unspent proceeds gives $20,000,000, one of the wrong choices.\n\nOn the exam, cross out every liability that did not pay for a capital asset before you start. Here that removes $10,500,000 of distractors.",
+      "text": "1. **Net the capital assets.** Cost less accumulated depreciation: $50,000,000 - $18,000,000 = $32,000,000.\n2. **Find the debt that was spent.** Bonds less unspent proceeds: $20,000,000 - $4,000,000 = $16,000,000.\n3. **Subtract.** $32,000,000 - $16,000,000 = **$16,000,000**.\n4. **Exclude other liabilities.** Compensated absences and the pension liability reduce unrestricted net position.\n\nDo not subtract only the spent debt and also add back unspent proceeds. That counts them twice.",
       "followups": [
         "What if all the bond proceeds had been spent?",
         "Where do the unspent proceeds appear in net position?",
         "How is unrestricted net position computed from here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00834.mcq-explain-choices": 1,
-    "MCQ-BAR-00834.mcq-concept": 1,
-    "MCQ-BAR-00834.mcq-steps": 1
+    "MCQ-BAR-00834.mcq-concept": 2,
+    "MCQ-BAR-00834.mcq-steps": 2
   }
 }

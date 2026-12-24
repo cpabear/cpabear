@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00756.mcq-concept.v2",
+      "id": "MCQ-TCP-00756.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between selling a partnership interest and selling S corporation stock.\n\nBoth kinds of entity pass their income through to their owners, but the interests are treated differently on a sale:\n\n| Interest sold | Look-through? | Character of the gain |\n|---|---|---|\n| Partnership interest | Yes, §751 | Share of hot asset income (unrealized receivables, including §1245 recapture, and inventory) is ordinary; the rest is capital |\n| S corporation stock | No | All capital gain, however much recapture or inventory appreciation the corporation holds |\n\nS corporation stock is a capital asset like other stock. Recapture inside the corporation is taxed only when the corporation sells the assets and passes the ordinary income through to its owners.\n\nHayden's gain is $300,000 - $120,000 = $180,000. The $70,000 of potential recapture and the $10,000 of inventory gain would matter for a partner selling a partnership interest, but not for a shareholder selling S corporation stock. All $180,000 is long-term capital gain on Form 8949.\n\nA draft that applies §751 to S corporation stock, or misses it on a partnership interest, gets the character wrong. The answer is $180,000. See [Selling a Partnership Interest or S Corporation Stock](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-partnership-interest-or-s-corporation-stock).",
+      "text": "Partnerships and S corporations both pass income through, but their interests are treated differently on a sale. A partnership interest is looked through under §751, so the share of hot asset income is ordinary. S corporation stock is a capital asset like other stock: all the gain is capital. Recapture inside the corporation is taxed only when the corporation sells the assets.\n\nSo Hayden's $70,000 of potential recapture and $10,000 of inventory gain do not matter. The gain of $300,000 - $120,000 = $180,000 is all long-term capital gain on Form 8949. See [Selling a Partnership Interest or S Corporation Stock](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-partnership-interest-or-s-corporation-stock).",
       "followups": [
         "What if Hayden had held the stock eight months?",
         "How does §751 define unrealized receivables?",
         "Would a C corporation's stock be treated the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00756.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00756.mcq-explain-choices": 2,
-    "MCQ-TCP-00756.mcq-concept": 2,
+    "MCQ-TCP-00756.mcq-concept": 3,
     "MCQ-TCP-00756.mcq-steps": 2
   }
 }

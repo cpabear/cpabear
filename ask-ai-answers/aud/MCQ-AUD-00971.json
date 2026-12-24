@@ -3,33 +3,33 @@
   "hash": "0b571b110e80",
   "answers": [
     {
-      "id": "MCQ-AUD-00971.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00971.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Polar Inc., which prepares its statements on the income tax basis. Of the four situations, only a special-purpose framework is on the list of matters for which an AU-C section requires an emphasis-of-matter paragraph.\n\n**Bear Co., whose disclosed losses raise substantial doubt about going concern.** This was the classic required emphasis paragraph under older standards, which is why it tempts. Under the current AU-C 570, substantial doubt is reported in a separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern,\" not in an emphasis-of-matter paragraph. The stem's \"under current AICPA standards\" points to this change.\n\n**Kodiak Corp., whose prior-year statements were reviewed rather than audited.** A reviewed prior period does call for a required paragraph, but it is an other-matter paragraph. The matter concerns the service performed on the prior year, not something disclosed in the statements. The paragraph gives the level of service, the date of that report, and states that a review is substantially less in scope than an audit.\n\n**Panda Industries, which discloses a major lawsuit whose outcome is uncertain.** A properly disclosed uncertainty about unusually important litigation is a matter the auditor may emphasize. It is the auditor's choice; no AU-C section requires the paragraph.\n\n**Polar Inc., which prepares its statements on the income tax basis.** This is the answer. AU-C 800 requires an emphasis-of-matter paragraph for statements prepared under a special-purpose framework, such as the cash or tax basis. The paragraph refers to the note that describes the framework, so readers know the statements are not prepared under GAAP.",
+      "text": "The answer is Polar Inc., which prepares its statements on the income tax basis. Of the four, only a special-purpose framework requires an emphasis-of-matter paragraph.\n\n**Bear Co., whose disclosed losses raise substantial doubt about going concern.** Older standards required an emphasis paragraph. Under current AU-C 570, substantial doubt goes in a separate section with its own heading.\n\n**Kodiak Corp., whose prior-year statements were reviewed rather than audited.** This calls for a required other-matter paragraph, because it concerns the service performed, not something disclosed in the statements.\n\n**Panda Industries, which discloses a major lawsuit whose outcome is uncertain.** The auditor may emphasize it, but no AU-C section requires that.\n\n**Polar Inc., which prepares its statements on the income tax basis.** This is the answer. AU-C 800 requires the paragraph for a special-purpose framework, such as the cash or tax basis, referring to the note that describes it.",
       "followups": [
         "What does the other-matter paragraph on a reviewed year say?",
         "Would Panda's lawsuit ever need a modified opinion?",
         "Does a cash-basis report need the same paragraph?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00971.mcq-concept.v1",
+      "id": "MCQ-AUD-00971.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between emphasis-of-matter paragraphs the standards require and those the auditor adds by choice.\n\nAn emphasis-of-matter paragraph always points to something appropriately disclosed in the statements and states that the opinion is not modified. Usually, adding one is the auditor's judgment. A few AU-C sections make it mandatory:\n\n| Situation | Source |\n|---|---|\n| A change in accounting principle with a material effect | AU-C 708 |\n| The correction of a material misstatement in previously issued statements | AU-C 708 |\n| Statements prepared under a special-purpose framework, such as the cash or tax basis | AU-C 800 |\n\nGoing concern is no longer on this list. Under the current AU-C 570, substantial doubt goes in its own section, with its own heading.\n\nSorting the four clients:\n\n- Polar's tax-basis statements fall under AU-C 800, so the paragraph is required.\n- Bear's substantial doubt gets the separate going concern section.\n- Kodiak's reviewed prior year gets an other-matter paragraph, because the matter is a service performed, not a disclosure.\n- Panda's lawsuit is an uncertainty the auditor may emphasize if it considers it fundamental, but nothing requires that.\n\nSo Polar Inc. is the client whose report must include an emphasis-of-matter paragraph. See [When an Emphasis-of-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-emphasis-of-matter-paragraph-is-required).",
+      "text": "An emphasis-of-matter paragraph points to something appropriately disclosed and states that the opinion is not modified. Usually adding one is the auditor's judgment. A few AU-C sections make it mandatory:\n\n| Situation | Source |\n|---|---|\n| A change in accounting principle with a material effect | AU-C 708 |\n| The correction of a material misstatement in previously issued statements | AU-C 708 |\n| Statements prepared under a special-purpose framework, such as the cash or tax basis | AU-C 800 |\n\nSubstantial doubt about going concern is no longer on this list. Under current AU-C 570 it goes in its own section. Polar's tax-basis statements fall under AU-C 800, so its report must include the paragraph.\n\nSee [When an Emphasis-of-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-emphasis-of-matter-paragraph-is-required).",
       "followups": [
         "Does every change in accounting principle require emphasis?",
         "How would an issuer's report handle Bear's going concern doubt?",
         "What other matters may the auditor choose to emphasize?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00971.mcq-explain-choices": 1,
-    "MCQ-AUD-00971.mcq-concept": 1,
+    "MCQ-AUD-00971.mcq-explain-choices": 2,
+    "MCQ-AUD-00971.mcq-concept": 2,
     "MCQ-AUD-00971.mcq-remember": 1
   }
 }

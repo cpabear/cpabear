@@ -3,33 +3,33 @@
   "hash": "f8a7bd15587b",
   "answers": [
     {
-      "id": "MCQ-AUD-00510.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00510.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is consider whether the items not selected could contain a material misstatement. Under the PCAOB's amendments to AS 1105 and AS 2301, when a test of details covers only the items an analysis flagged, the auditor must consider whether the rest of the population could still be materially misstated and, if so, perform substantive procedures on it.\n\n**Consider whether the items not selected could contain a material misstatement.** This is the answer. The auditor examined 85 transactions. The other 59,915 passed through the analytic but were never examined. The amendments close exactly this gap: the auditor considers whether those unselected items could still hold a material misstatement and, if they could, tests them.\n\n**Nothing more, because the analytic compared every transaction.** Running every transaction through an analysis is not the same as testing every one. The analytic checks only what it was designed to compare, here agreement with shipping records and customer contracts. A misstatement the comparison was not built to catch could sit in an unflagged transaction.\n\n**Project the results of the 85 flagged items to the rest of the population.** Projection works for a representative sample. These 85 were selected because they looked unusual, so their results say nothing about the typical unflagged transaction and cannot be projected to it.\n\n**Communicate the 85 flagged items to the audit committee as control deficiencies.** The auditor must investigate flagged items and determine whether they indicate misstatements or control deficiencies, and it did: each was properly supported. Being flagged is not a deficiency, so there is nothing to communicate.",
+      "text": "The answer is \"Consider whether the items not selected could contain a material misstatement.\" When only flagged items are tested, PCAOB standards require considering the rest, and testing it if it could be materially misstated.\n\n**Consider whether the items not selected could contain a material misstatement.** This is the answer. Of 60,000 sales, the other 59,915 were screened but never examined.\n\n**Nothing more, because the analytic compared every transaction.** The analytic checks only what it was built to compare. That is not testing each sale.\n\n**Project the results of the 85 flagged items to the rest of the population.** These were picked for looking unusual, so they do not represent the others.\n\n**Communicate the 85 flagged items to the audit committee as control deficiencies.** All 85 were properly supported. A flag is not a deficiency.",
       "followups": [
         "What makes a technology-assisted procedure a test of details?",
         "When do these PCAOB amendments take effect?",
         "What if some of the 85 had been unsupported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00510.mcq-concept.v1",
+      "id": "MCQ-AUD-00510.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the PCAOB's rules for technology-assisted tests of details.\n\nTechnology lets an auditor run every transaction in an account through an analysis and flag the odd ones for follow-up. That looks partly like an analytical procedure and partly like a test of details, and it creates a temptation: because every item was \"looked at,\" it is easy to think every item was tested. The PCAOB's amendments to AS 1105 and AS 2301, effective for fiscal years beginning on or after December 15, 2025, address this. They:\n\n- clarify what makes a procedure a test of details;\n- require the auditor to investigate the items the test identifies for follow-up and determine whether they indicate misstatements or control deficiencies;\n- require the auditor, when one procedure serves more than one purpose, to achieve the objective of each; and\n- close a gap: when the auditor tests only the flagged items, it must consider whether the **items not selected** could still contain a material misstatement and, if so, perform substantive procedures on them.\n\nAt Polar, the analytic compared 60,000 sales with shipping records and contracts and flagged 85. The auditor examined all 85 and found each supported, which satisfies the follow-up requirement. What remains is the last point: the 59,915 unflagged transactions were screened only for what the analytic compared, so the auditor considers whether they could still be materially misstated. The 85 cannot be projected, since they were chosen for looking unusual, and properly supported items are not deficiencies. See [Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#tests-of-details).",
+      "text": "Technology can run every transaction through an analysis and flag odd ones. That does not mean every item was tested.\n\nUnder the PCAOB's amendments to AS 1105 and AS 2301, effective for fiscal years beginning on or after December 15, 2025, the auditor investigates flagged items for misstatements or control deficiencies. A procedure serving several purposes must achieve each objective. And if only flagged items are tested, the auditor considers whether the **unselected items** could still be materially misstated, and if so, tests them.\n\nPolar's auditor has followed up all 85, so that last point remains.\n\nSee [Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#tests-of-details).",
       "followups": [
         "How could an unflagged sale still be misstated?",
         "What procedures might cover the items not selected?",
         "What if the analytic had flagged no transactions at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00510.mcq-explain-choices": 1,
-    "MCQ-AUD-00510.mcq-concept": 1,
+    "MCQ-AUD-00510.mcq-explain-choices": 2,
+    "MCQ-AUD-00510.mcq-concept": 2,
     "MCQ-AUD-00510.mcq-remember": 1
   }
 }

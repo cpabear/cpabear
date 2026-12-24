@@ -3,33 +3,33 @@
   "hash": "b85d6db01c4f",
   "answers": [
     {
-      "id": "MCQ-ISC-00206.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00206.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is LineTotal, because Quantity and UnitPrice determine it. It is a calculated field, a second copy of a fact the row already holds, and because clerks can edit any field, it can drift from the values it came from.\n\n**LineTotal, because Quantity and UnitPrice determine it.** This is the answer. LineTotal depends on two non-key fields rather than on the key, the kind of dependency third normal form removes. The billing program sets it when a line is saved, and clerks can edit any field afterward, so a later change to a quantity or a price can leave the total wrong and the row disagreeing with itself. Panda can drop the field and calculate `Quantity * UnitPrice` in queries, make LineTotal a computed column that the database maintains, or keep it and reconcile it.\n\n**InvoiceID, because it repeats on every line of an invoice.** InvoiceID is part of the key and a foreign key to Invoices. It repeats by design: it is what links each line to its invoice.\n\n**ProductID, because Products already lists every product.** ProductID is a foreign key. It points to the product rather than copying its details, which is how tables are linked. Copying the product's name onto each line would be redundant; storing its ID is not.\n\n**UnitPrice, because Products already holds each list price.** UnitPrice is the price charged on this line, which can differ from the list price and must not change when the list price does. It is a fact about the line.\n\nEach wrong choice only looks redundant: a foreign key repeats by design, and the price charged records history. Only LineTotal can be worked out from the row itself.",
+      "text": "The answer is LineTotal, because Quantity and UnitPrice determine it. It can be worked out from the same row, and a clerk's edit can leave it wrong.\n\n**LineTotal, because Quantity and UnitPrice determine it.** This is the answer. It depends on two non-key fields. If a clerk later changes a quantity but not the total, the row disagrees with itself.\n\n**InvoiceID, because it repeats on every line of an invoice.** InvoiceID is part of the key. It repeats by design, because it links each line to its invoice.\n\n**ProductID, because Products already lists every product.** ProductID is a foreign key that points to the product. It does not copy the product's details.\n\n**UnitPrice, because Products already holds each list price.** UnitPrice is the price charged on this line. It can differ from the list price and must not change when that price does.",
       "followups": [
         "What is a computed column, and why can't it drift?",
         "Is a stored days-outstanding field the same kind of problem?",
         "When is keeping a stored total acceptable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00206.mcq-concept.v1",
+      "id": "MCQ-ISC-00206.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests calculated fields, and how to tell real redundancy from values that only look repeated.\n\nThe idea: a calculated (or derived) field holds a value that can be worked out from other stored data. Storing it means storing a fact twice, once in the inputs and once in the result. If the inputs change and the result does not, the database gives two answers.\n\nThe rule: a field calculated from other fields in the same row depends on those non-key fields rather than on the key, the kind of dependency third normal form removes. The cure is to calculate when reading. A query can work out `Quantity * UnitPrice` every time it runs, or the table can use a computed (generated) column, which the database maintains itself, so it cannot drift. A calculated value stored any other way is deliberate redundancy, acceptable only when it is documented and reconciled.\n\nPanda's design shows the risk. The billing program sets LineTotal when a line is saved, but clerks can edit any field afterward. A clerk who corrects a quantity without touching LineTotal leaves the old total in place, and the row disagrees with itself.\n\n| Field | Why it looks repeated | Redundant? |\n|---|---|---|\n| InvoiceID | It appears on every line of an invoice | No: part of the key and a foreign key |\n| ProductID | Products lists every product | No: a foreign key |\n| UnitPrice | It may match the list price | No: the price charged on this line |\n| LineTotal | It equals Quantity × UnitPrice | Yes: a calculated field |\n\nSo the field stored redundantly is LineTotal, because Quantity and UnitPrice determine it. See [Calculated Fields](/isc/data-management/normalization-and-database-review#calculated-fields).",
+      "text": "A **calculated field** holds a value that can be worked out from other stored data. Storing it saves the same fact twice. If the inputs change and the result does not, the database gives two answers.\n\nHere LineTotal depends on Quantity and UnitPrice, not on the key, the kind of dependency third normal form removes. The fix is to calculate `Quantity * UnitPrice` in queries, or use a computed column that the database keeps current. A stored copy is acceptable only if it is deliberate, documented, and reconciled.\n\nValues that merely repeat, such as foreign keys, are not redundant. See [Calculated Fields](/isc/data-management/normalization-and-database-review#calculated-fields).",
       "followups": [
         "What are the two kinds of calculated fields?",
         "How would an examiner test stored line totals?",
         "Why is a foreign key not considered redundant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00206.mcq-explain-choices": 1,
-    "MCQ-ISC-00206.mcq-concept": 1,
+    "MCQ-ISC-00206.mcq-explain-choices": 2,
+    "MCQ-ISC-00206.mcq-concept": 2,
     "MCQ-ISC-00206.mcq-remember": 1
   }
 }

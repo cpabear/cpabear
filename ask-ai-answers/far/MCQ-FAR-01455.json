@@ -3,28 +3,28 @@
   "hash": "26439aa124dd",
   "answers": [
     {
-      "id": "MCQ-FAR-01455.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01455.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $13,000. A missed accrual counterbalances in the next year, but a missed depreciation entry stays in retained earnings until it is corrected or the asset is retired.\n\n**$0.** This treats both errors as counterbalancing. The wage error does reverse, because the January payment was charged to Year 2 expense. But nothing in Year 2's routine entries records the Year 1 depreciation, so that error remains.\n\n**$5,000.** This has the errors backward, keeping the wages and dropping the depreciation. The wages reached expense in Year 2 when they were paid, which undid Year 1's overstatement. The depreciation has no such second chance.\n\n**$8,000.** This is $13,000 - $5,000. It counts Year 2's $5,000 understatement of income from the wages but forgets that Year 1 income was overstated by the same $5,000. Over the two years the wage effects cancel, so the wages do not change retained earnings at all.\n\n**$13,000.** This is the answer. Retained earnings at December 31, Year 2, add up both years' income. The wage error adds $5,000 in Year 1 and takes it away in Year 2. The depreciation error adds $13,000 in Year 1, and nothing takes it away, because Year 2 depreciation was recorded correctly.\n\n| | Year 1 income | Year 2 income | Retained earnings, end of Year 2 |\n|---|---|---|---|\n| Missed wages | Overstated $5,000 | Understated $5,000 | Correct |\n| Missed depreciation | Overstated $13,000 | No effect | Overstated $13,000 |",
+      "text": "The answer is $13,000. The missed wages reverse in Year 2, but the missed depreciation does not.\n\n**$0.** This treats both errors as reversing. Nothing in Year 2 records the Year 1 depreciation, so that error stays.\n\n**$5,000.** This has them backward. The wages were expensed in Year 2 when paid, which cancels the Year 1 error.\n\n**$8,000.** This is $13,000 - $5,000. It subtracts Year 2's $5,000 wage effect but forgets that Year 1 income was overstated by the same $5,000.\n\n**$13,000.** This is the answer. The depreciation error overstated Year 1 income by $13,000, and nothing offsets it.",
       "followups": [
         "What is the effect on Grizzly's Year 2 net income?",
         "How is accumulated depreciation misstated at December 31, Year 2?",
         "What if Grizzly had sold the machine during Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01455.mcq-concept.v1",
+      "id": "MCQ-FAR-01455.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests counterbalancing errors, and the kind of error that does not counterbalance.\n\nThe idea: when a company misses an accrual or a deferral, the item still reaches the accounts in the next year, through the routine cash entry or the expiration of a prepayment. So the misstatement of one year's income reverses in the next, and by the end of the second year retained earnings are right again. Depreciation works differently. Nothing in the next year's routine entries records the depreciation that was skipped, so the error stays in accumulated depreciation and retained earnings until it is corrected or the asset is retired.\n\nThe rule:\n\n- A missed accrual or deferral misstates Year 1 income and misstates Year 2 income by the same amount in the other direction. Retained earnings at the end of Year 2 are correct.\n- A missed depreciation entry overstates Year 1 income and leaves retained earnings overstated in every later year.\n\nApplied to Grizzly: the $5,000 of wages were missed in Year 1 and charged to expense in Year 2, so the two years cancel. The $13,000 of Year 1 depreciation was never recorded, and Year 2's correct depreciation does not make it up. Retained earnings at December 31, Year 2, are overstated by $13,000.\n\nSee [Counterbalancing Errors](/far/accounting-basics/adjusting-journal-entries#counterbalancing-errors) for the chapter's wage example.",
+      "text": "A missed accrual or deferral usually reaches the books the next year, through the cash entry or a prepayment expiring. Year 1 income is misstated, Year 2 reverses it, and retained earnings end up right.\n\nMissed depreciation does not reverse. It stays in accumulated depreciation and retained earnings until corrected or the asset is retired. So only the $13,000 remains.\n\nSee [Counterbalancing Errors](/far/accounting-basics/adjusting-journal-entries#counterbalancing-errors).",
       "followups": [
         "Is the wage error visible in the Year 2 balance sheet?",
         "Does a missed deferred revenue adjustment counterbalance too?",
         "Why doesn't Year 2 depreciation fix the Year 1 omission?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01455.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01455.mcq-explain-choices": 1,
-    "MCQ-FAR-01455.mcq-concept": 1,
+    "MCQ-FAR-01455.mcq-explain-choices": 2,
+    "MCQ-FAR-01455.mcq-concept": 2,
     "MCQ-FAR-01455.mcq-steps": 1
   }
 }

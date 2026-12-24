@@ -3,33 +3,33 @@
   "hash": "be5b5c53640b",
   "answers": [
     {
-      "id": "MCQ-AUD-00589.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00589.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to agree with the firm on further work, or perform additional procedures itself. AU-C 620 requires the auditor to evaluate whether its specialist's work is adequate, including whether significant source data is relevant, complete, and accurate and whether the findings are consistent with other evidence. When the work falls short, the auditor takes one of those two steps.\n\n**Agree with the firm on further work, or perform additional procedures.** This is the answer. The estimate for one property rests on rental income from a lease that, according to the lease documents Honeycomb examined, ended before year-end. That source data is inconsistent with other evidence, so the work is not adequate as it stands. Honeycomb might ask the firm to revalue the property without that lease, or perform procedures itself.\n\n**Accept the estimate because competence and objectivity are satisfactory.** A capable, objective specialist can still use flawed data. Evaluating the specialist and evaluating the specialist's work are separate steps, and the work has not passed the second.\n\n**Refer to the valuation firm in the report to share responsibility.** A reference to a specialist never shares responsibility, and none appears in an unmodified report. The problem is the evidence, and a reference does not fix it.\n\n**Express a qualified opinion because the estimate is not reliable.** A modified opinion comes only if the matter cannot be resolved through further work or additional procedures and the auditor lacks sufficient appropriate evidence. Honeycomb has not tried those yet.\n\nThe satisfactory evaluation of the firm's competence, capabilities, and objectivity is in the stem to tempt acceptance.",
+      "text": "The answer is to agree with the firm on further work, or perform additional procedures itself. AU-C 620 requires checking that the specialist's work is adequate, including its source data. When it falls short, those are the two steps.\n\n**Agree with the firm on further work, or perform additional procedures.** This is the answer. The estimate relies on rent from a lease that ended before year-end, so the data conflicts with other evidence.\n\n**Accept the estimate because competence and objectivity are satisfactory.** A capable, objective specialist can still use bad data. The work itself must also pass.\n\n**Refer to the valuation firm in the report to share responsibility.** A reference never shares responsibility, and it does not fix the evidence.\n\n**Express a qualified opinion because the estimate is not reliable.** That comes only if further work cannot resolve the problem. Honeycomb has not tried yet.",
       "followups": [
         "What else does the auditor evaluate in a specialist's work?",
         "When could a reference to the specialist appear in the report?",
         "What if the firm declines to update its valuation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00589.mcq-concept.v1",
+      "id": "MCQ-AUD-00589.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor evaluates an auditor's specialist's work, and what happens when the work falls short.\n\nChecking the specialist's credentials is only the start. A qualified, objective appraiser can still produce a poor estimate if it uses the wrong data or an unreasonable assumption. So AU-C 620 has the auditor evaluate whether the work itself is adequate for the audit:\n\n- Are the findings relevant and reasonable, and consistent with other evidence?\n- Are the significant assumptions and methods relevant and reasonable?\n- Is the significant source data relevant, complete, and accurate?\n\nIf the work is not adequate, the response comes in steps:\n\n1. Agree with the specialist on further work, or perform additional procedures.\n2. Only if the matter still cannot be resolved does the auditor face a scope limitation, which may call for a modified opinion.\n\nAt no step does a reference to the specialist help. The auditor does not refer to its specialist in an unmodified report, and a reference in a modified report must say that it does not reduce the auditor's responsibility.\n\nApplied to Honeycomb: the valuation firm's estimate for one property uses rental income from a lease that, according to lease documents Honeycomb examined, was terminated before year-end. The source data is inconsistent with other evidence, so the work is not adequate. Honeycomb agrees with the firm on further work, such as revaluing the property without that lease, or performs additional procedures itself. See [Working With an Auditor's Specialist](/aud/audit-evidence-and-procedures/using-the-work-of-others#working-with-an-auditors-specialist).",
+      "text": "Good credentials are not enough, since a qualified expert can still use wrong data. So AU-C 620 has the auditor check the work itself:\n\n- Are the findings relevant and reasonable, and consistent with other evidence?\n- Are the significant assumptions and methods relevant and reasonable?\n- Is the significant source data relevant, complete, and accurate?\n\nIf it is not adequate, the auditor first agrees further work with the specialist or does more procedures. Only if that fails is there a scope limitation, which may call for a modified opinion.\n\nHoneycomb found a terminated lease behind the rental income, so it starts with the first step. See [Working With an Auditor's Specialist](/aud/audit-evidence-and-procedures/using-the-work-of-others#working-with-an-auditors-specialist).",
       "followups": [
         "What makes an assumption relevant and reasonable?",
         "When does a scope limitation lead to a modified opinion?",
         "How did the chapter's office building example play out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00589.mcq-explain-choices": 1,
-    "MCQ-AUD-00589.mcq-concept": 1,
+    "MCQ-AUD-00589.mcq-explain-choices": 2,
+    "MCQ-AUD-00589.mcq-concept": 2,
     "MCQ-AUD-00589.mcq-remember": 1
   }
 }

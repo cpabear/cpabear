@@ -3,33 +3,33 @@
   "hash": "185591f3090f",
   "answers": [
     {
-      "id": "MCQ-ISC-00473.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00473.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a web application firewall in front of the portal. The attack is SQL injection typed into the search box, and it arrives as ordinary web traffic through a port the portal must keep open. Only a firewall that reads the content of each web request can recognize and block it.\n\n**A packet-filtering firewall in front of the existing firewall.** A packet-filtering firewall examines only each packet's header: source and destination address, port, and protocol. The attack's headers look exactly like any legitimate web request to the portal, so it passes. A packet filter also examines less than the stateful firewall Polar already has.\n\n**Stricter port rules on the existing stateful firewall.** The portal must accept web traffic from customers, so the web port has to stay open, and the attack comes through that port. Stateful inspection tracks the state of each connection, but it does not read the content of the requests.\n\n**A host-based firewall on the portal's server.** A host-based firewall controls the traffic into and out of one device by rule. Like the network firewall, it must let web requests reach the portal, and it does not inspect what they contain. Moving the same kind of check closer to the server does not change what it can see.\n\n**A web application firewall in front of the portal.** This is the answer. A WAF examines the web requests sent to a particular application and blocks attacks such as SQL injection and cross-site scripting that a network firewall lets through.\n\nA WAF supplements, rather than replaces, input validation in the portal's own code, which is where the flaw lies.",
+      "text": "The answer is a web application firewall in front of the portal. The attack is SQL injection, arriving as ordinary web traffic through a port that must stay open.\n\n**A packet-filtering firewall in front of the existing firewall.** It reads only packet headers, and this attack's headers look legitimate.\n\n**Stricter port rules on the existing stateful firewall.** The web port must stay open, and stateful inspection does not read request content.\n\n**A host-based firewall on the portal's server.** It filters by rule, but must still let web requests in without reading them.\n\n**A web application firewall in front of the portal.** This is the answer. A WAF reads requests to the application and blocks attacks such as SQL injection.",
       "followups": [
         "Why doesn't a WAF replace input validation?",
         "Would a next-generation firewall catch this attack?",
         "What are the limits of stateful inspection?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00473.mcq-concept.v1",
+      "id": "MCQ-ISC-00473.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how firewall types differ in how much of the traffic they examine, and why that matters for attacks hidden in content.\n\nEvery firewall allows or blocks traffic according to rules. The difference is what the rules can look at:\n\n| Type | What it examines |\n|---|---|\n| Packet-filtering | Each packet's header (address, port, protocol), one packet at a time |\n| Stateful inspection | Headers plus the state of each connection |\n| Application-level (proxy) | The content of traffic for specific applications, relayed on the user's behalf |\n| Next-generation (NGFW) | Stateful inspection plus awareness of applications and users, usually with intrusion prevention |\n| Web application firewall (WAF) | The web requests sent to a particular application |\n\nA public portal has to accept web traffic from anyone, so its web port stays open. An attacker who types database commands into a search box sends a request that, from the outside, looks like any other: right address, right port, part of a valid connection. Packet filters, stateful firewalls, and host-based firewalls all decide on those facts, so they let it through. The attack is in the content of the request, and only a firewall that reads content can see it.\n\nThe chapter's example is the same situation at Bear Co.: its network firewall leaves the web port open, and a WAF, which reads each request, blocks the database commands typed into the order form. For Polar, a web application firewall in front of the portal is the control that best blocks the attack. See [Firewall Types](/isc/security/mitigation#firewall-types).",
+      "text": "Firewalls differ in how much traffic they examine:\n\n| Type | What it examines |\n|---|---|\n| Packet-filtering | Each packet's header (address, port, protocol), one packet at a time |\n| Stateful inspection | Headers plus the state of each connection |\n| Application-level (proxy) | The content of traffic for specific applications, relayed on the user's behalf |\n| Next-generation (NGFW) | Stateful inspection plus awareness of applications and users, usually with intrusion prevention |\n| Web application firewall (WAF) | The web requests sent to a particular application |\n\nDatabase commands typed into a search box arrive on the right port in a valid connection, so only a firewall that reads content can stop them.\n\nA WAF supplements, not replaces, input validation in the portal's code.\n\nSee [Firewall Types](/isc/security/mitigation#firewall-types).",
       "followups": [
         "Where does a WAF sit in the defense-in-depth layers?",
         "Why is a proxy firewall slower than a stateful one?",
         "What does a default-deny firewall rule set mean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00473.mcq-explain-choices": 1,
-    "MCQ-ISC-00473.mcq-concept": 1,
+    "MCQ-ISC-00473.mcq-explain-choices": 2,
+    "MCQ-ISC-00473.mcq-concept": 2,
     "MCQ-ISC-00473.mcq-remember": 1
   }
 }

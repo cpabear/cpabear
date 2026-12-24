@@ -3,33 +3,33 @@
   "hash": "639716d54abf",
   "answers": [
     {
-      "id": "MCQ-AUD-00023.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00023.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to obtain an understanding of the matter, including the applicable law. Under the NOCLAR interpretations, a member in public practice who becomes aware of actual or suspected noncompliance that is not clearly inconsequential first obtains an understanding of the matter, then discusses and communicates it, and only then decides on further action.\n\n**Obtain an understanding of the matter, including the applicable law.** This is the answer. Before deciding whom to tell or what else to do, the member needs to understand the nature of the act, the circumstances, the laws involved, and the potential consequences.\n\n**Report the payments to the appropriate government authority.** Disclosure to an authority comes, if at all, at the last step, when law or regulation requires it. It also needs a legal basis or Ursa's consent, because the NOCLAR interpretations do not override the Confidential Client Information Rule.\n\n**Withdraw from the engagement and inform Ursa of the reason.** Withdrawal is one possible further action, also at the last step, after the member has understood the matter and raised it within the client. It is not where the response starts.\n\n**Discuss the matter with Ursa's board of directors without telling management.** The second step is to discuss the matter with the appropriate level of management and communicate it, as appropriate, to those charged with governance. Going around management is not that step, and in any case discussion comes after understanding.\n\nThe payments to a foreign government official, and the fact that they are not clearly inconsequential, bring the matter within NOCLAR. They do not change the first step.",
+      "text": "The answer is to obtain an understanding of the matter, including the applicable law. Under NOCLAR, a member first understands the matter, then discusses and communicates it, and only then decides on further action.\n\n**Obtain an understanding of the matter, including the applicable law.** This is the answer. It covers the act, the circumstances, the laws involved, and the possible consequences.\n\n**Report the payments to the appropriate government authority.** This comes last, if at all, when law or regulation requires it. It also needs a legal basis or Ursa's consent because of client confidentiality.\n\n**Withdraw from the engagement and inform Ursa of the reason.** Withdrawal is a possible further action at the last step.\n\n**Discuss the matter with Ursa's board of directors without telling management.** The second step is to discuss it with the appropriate level of management and communicate, as appropriate, with those charged with governance, after understanding it.",
       "followups": [
         "Which matters fall outside the NOCLAR interpretations?",
         "When may the member disclose the payments to an authority?",
         "How do NOCLAR and the confidentiality rule fit together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00023.mcq-concept.v1",
+      "id": "MCQ-AUD-00023.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the NOCLAR interpretations of the Integrity and Objectivity Rule, which took effect June 30, 2023. They tell a member in public practice what to do on becoming aware of actual or suspected noncompliance with laws and regulations while providing professional services. Clearly inconsequential matters are excluded.\n\nThe response runs in a fixed order:\n\n1. **Understand.** Obtain an understanding of the matter: the nature of the act, the circumstances, the laws involved, and the potential consequences.\n2. **Discuss and communicate.** Discuss it with the appropriate level of management and communicate it, as appropriate, to those charged with governance.\n3. **Decide on further action.** Consider whether more is needed, such as disclosing the matter to an appropriate authority when law or regulation requires it, or withdrawing from the engagement.\n\nThe interpretations do not override the Confidential Client Information Rule, so any disclosure outside the client still needs a legal basis or the client's consent.\n\nThe order is practical: a member cannot sensibly decide whom to tell, or whether to resign, before knowing what the payments were and which law they might break.\n\nFor Ursa Security, the possible bribe of a foreign official is not clearly inconsequential, so NOCLAR applies. Reporting to an authority and withdrawing are third-step actions, and raising the matter with management and the board is the second step. The first step is to obtain an understanding of the matter, including the applicable law. See [Integrity and Objectivity: Responding to Noncompliance With Laws and Regulations](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations).",
+      "text": "The NOCLAR interpretations cover actual or suspected noncompliance with laws that a member in public practice learns of while providing services. Clearly inconsequential matters are excluded. The steps come in order:\n\n1. **Understand** the act, circumstances, laws, and possible consequences.\n2. **Discuss** it with the appropriate level of management and communicate it, as appropriate, to those charged with governance.\n3. **Decide on further action**, such as disclosure to an authority when law or regulation requires it, or withdrawal.\n\nDisclosure outside the client still needs a legal basis or consent. A possible foreign bribe is not inconsequential, so the member starts at step 1. See [Integrity and Objectivity: Responding to Noncompliance With Laws and Regulations](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations).",
       "followups": [
         "What if Ursa's management refuses to address the payments?",
         "Does NOCLAR apply to clearly inconsequential matters?",
         "Can the member report to authorities without Ursa's consent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00023.mcq-explain-choices": 1,
-    "MCQ-AUD-00023.mcq-concept": 1,
+    "MCQ-AUD-00023.mcq-explain-choices": 2,
+    "MCQ-AUD-00023.mcq-concept": 2,
     "MCQ-AUD-00023.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "a4cd8a1f0d95",
   "answers": [
     {
-      "id": "MCQ-FAR-01086.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01086.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,017,000. Current assets are cash and the assets a company expects to collect or use up within a year, and receivables count at their net amount.\n\n**$992,000.** This leaves out the $25,000 of prepaid expenses. Prepaid expenses will not be turned into cash, but they will be used up in operations within the year, so they are current assets. Bear's balance sheet lists its prepaid expenses with its current assets for the same reason.\n\n**$1,017,000.** This is the answer: cash of $210,000, accounts receivable of $322,000 net of the allowance ($340,000 - $18,000), inventories of $460,000, and prepaid expenses of $25,000.\n\n**$1,035,000.** This reports accounts receivable at its gross $340,000. The allowance for credit losses is a contra account, so the balance sheet shows receivables net, with the allowance in the caption, as Bear does.\n\n**$1,167,000.** This adds the $150,000 of available-for-sale debt securities. Grizzly holds them as a long-term investment and does not expect to sell them in the coming year, so they are noncurrent, like Bear's.\n\n| Item | Current? | Amount |\n|---|---|---:|\n| Cash | Yes | $210,000 |\n| Accounts receivable, net | Yes | 322,000 |\n| Inventories | Yes | 460,000 |\n| Prepaid expenses | Yes | 25,000 |\n| AFS securities held long-term | No | - |\n| Patent | No | - |\n\nThe patent's amount and the securities' amortized cost are not needed for the total.",
+      "text": "The answer is $1,017,000. Current assets are cash and assets expected to be collected or used up within a year. Receivables are shown net of the allowance, so they count as $322,000.\n\n**$992,000.** This leaves out the $25,000 of prepaid expenses. They will be used up within the year, so they are current.\n\n**$1,017,000.** This is the answer: cash of $210,000, net receivables of $322,000, inventories of $460,000, and prepaids of $25,000.\n\n**$1,035,000.** This reports receivables at the gross $340,000. The $18,000 allowance for credit losses must be subtracted.\n\n**$1,167,000.** This adds the $150,000 of available-for-sale securities. Grizzly holds them as a long-term investment, so they are noncurrent. The patent is noncurrent too.",
       "followups": [
         "When would the AFS securities be current assets?",
         "Why is the allowance shown in the receivables caption?",
         "How is the current portion of long-term debt classified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01086.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01086.mcq-explain-choices": 1,
+    "MCQ-FAR-01086.mcq-explain-choices": 2,
     "MCQ-FAR-01086.mcq-concept": 1,
     "MCQ-FAR-01086.mcq-steps": 1
   }

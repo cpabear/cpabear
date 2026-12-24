@@ -3,33 +3,33 @@
   "hash": "e03a123de23e",
   "answers": [
     {
-      "id": "MCQ-FAR-00920.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00920.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Make no entry, and rerun the aging as of December 31.\" The $7,000 is a report-date difference: the ledger is as of December 31, and the aging as of January 4. Both records are right as of their own dates.\n\n**Write the $7,000 off to credit loss expense as unreconciled.** The difference is explained: the report was run four days late. Writing it off would charge credit loss expense for balances that customers paid days after year-end.\n\n**Record the payments as collections in December, Year 2.** The customers paid in January. Recording the payments in Year 2 would understate receivables and overstate cash at December 31, a cutoff error.\n\n**Reverse the payments in the subledger to agree with the ledger.** The payments are real and were applied correctly. Reversing them would make the customers' accounts wrong. The report needs to change, not the subledger.\n\n**Make no entry, and rerun the aging as of December 31.** This is the answer. Neither record needs an entry. Rerun as of December 31, the aging should total $318,000 and agree with the ledger, which completes the reconciliation. It also matters for the allowance: the $7,000 of balances open at year-end return to their aging buckets, where the allowance for credit losses is computed on them.\n\nThe general rule: when both records are right and only the report dates differ, fix the report, not the books.",
+      "text": "The answer is \"Make no entry, and rerun the aging as of December 31.\" The ledger is dated December 31 but the aging January 4, so both are right for their own dates.\n\n**Write the $7,000 off to credit loss expense as unreconciled.** The difference is explained: the report was run late. Customers paid these balances, so they are not losses.\n\n**Record the payments as collections in December, Year 2.** Customers paid in January. Recording them in Year 2 would understate receivables and overstate cash at year-end.\n\n**Reverse the payments in the subledger to agree with the ledger.** The payments are real and correctly applied. The report is what needs changing.\n\n**Make no entry, and rerun the aging as of December 31.** This is the answer. The rerun should total $318,000. It also restores the $7,000 to the aging used for the credit loss allowance.",
       "followups": [
         "How would the late aging affect the allowance?",
         "What if the aging still differed after rerunning it?",
         "How is this different from a cutoff error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00920.mcq-concept.v1",
+      "id": "MCQ-FAR-00920.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "When a reconciliation shows a difference, the first job is to trace it and classify it, because the kind of difference decides the response. One of the short list of causes the chapter names is two reports run as of different dates. That is a timing difference with the cutoff right: both records are correct as of their own dates, so neither gets an entry.\n\nPolar's ledger is as of December 31, Year 2. The aging was run on January 4, Year 3, with no as-of date, so it already reflects $7,000 of payments customers made on January 4. Those receivables were open at year-end, and the ledger rightly includes them. The aging, as run, simply describes a later day.\n\nThe response has two parts:\n\n- **No entry.** The ledger is right, the subledger is right, and the customers paid in January, so nothing is recorded in Year 2.\n- **Rerun the aging as of December 31.** The rerun should total $318,000 and agree with the ledger. That matters beyond tidiness, because Polar computes its allowance for credit losses from the aging. Run late, the aging leaves out $7,000 of year-end balances, so the allowance would be computed on the wrong population.\n\nThe tempting responses all treat an explained difference as if it were an error: writing it off charges expense for balances collected four days later, and reversing or backdating the payments makes correct records wrong. See [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
+      "text": "Classify a reconciling difference before responding. When two reports are run as of different dates and the cutoff is right, neither record needs an entry.\n\nPolar's $7,000 was open at December 31 and paid on January 4. The aging, run that day, had already removed it.\n\nSo make no entry and rerun the aging as of December 31. It should then total $318,000. This matters because the allowance for credit losses is computed from the aging, which currently omits $7,000 of year-end balances.\n\nSee [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
       "followups": [
         "What other causes of subledger differences does the chapter list?",
         "Why must the allowance use the December 31 aging?",
         "When does a timing difference need an entry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00920.mcq-explain-choices": 1,
-    "MCQ-FAR-00920.mcq-concept": 1,
+    "MCQ-FAR-00920.mcq-explain-choices": 2,
+    "MCQ-FAR-00920.mcq-concept": 2,
     "MCQ-FAR-00920.mcq-remember": 1
   }
 }

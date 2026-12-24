@@ -241,9 +241,9 @@
       "hash": "ccc17ef6e8ba",
       "answers": [
         {
-          "id": "bar-investment-alternatives.npv-of-zero.card-plain.v1",
+          "id": "bar-investment-alternatives.npv-of-zero.card-plain.v2",
           "preset": "card-plain",
-          "text": "Zero sounds like failure, as if the project earned nothing. It earned exactly enough. The return that investors require was already charged against the project when its cash flows were discounted, and what came in covered the cost, that return, and not a dollar more.\n\nIt is like a job that pays precisely the lowest wage you would accept: you are paid in full, but you are no better off for having taken it over the next best offer.\n\nThe other two measures say the same in their own units. The rate earned equals the rate required, and each dollar invested returns exactly one dollar of present value.",
+          "text": "Zero does not mean the project earned nothing. Discounting already charged the return investors require, so the cash covers the cost plus exactly that return. The owners are no richer than with the next best use of the money. So the rate earned equals the required rate, and each dollar returns one dollar of present value.",
           "followups": [
             "Should a company accept a project with zero NPV?",
             "What does an index below 1.0 say about NPV?",
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.npv-of-zero.card-matters.v1",
+          "id": "bar-investment-alternatives.npv-of-zero.card-matters.v2",
           "preset": "card-matters",
-          "text": "Zero is the line between projects that make owners richer and ones that make them poorer, so knowing what sits on it keeps two mistakes away. One is to throw out a project as worthless though it pays lenders and shareholders everything they ask. The other is to celebrate it as a profit, when it leaves no cushion at all: any slip in sales or cost pushes it below what investors require.\n\nIt also makes a good cross-check. If an analyst reports a zero NPV and an IRR above the required return for the same ordinary project, one of the numbers is wrong, and the decision should wait.",
+          "text": "Zero is the line between making owners richer and poorer. A zero project is not worthless, since investors get all they require, but it has no cushion: any slip in sales or cost turns it negative. An IRR above the required return with zero NPV, for an ordinary project, signals an error.",
           "followups": [
             "How much can inflows fall before NPV turns negative?",
             "Why do NPV and IRR agree on a single project?",
@@ -278,9 +278,9 @@
         }
       ],
       "versions": {
-        "bar-investment-alternatives.npv-of-zero.card-plain": 1,
+        "bar-investment-alternatives.npv-of-zero.card-plain": 2,
         "bar-investment-alternatives.npv-of-zero.card-example": 1,
-        "bar-investment-alternatives.npv-of-zero.card-matters": 1
+        "bar-investment-alternatives.npv-of-zero.card-matters": 2
       }
     },
     {
@@ -476,9 +476,9 @@
       "hash": "2684c10af674",
       "answers": [
         {
-          "id": "bar-investment-alternatives.terminal-cash-flow.card-plain.v1",
+          "id": "bar-investment-alternatives.terminal-cash-flow.card-plain.v2",
           "preset": "card-plain",
-          "text": "When a project ends, two kinds of money come back, and the tax system treats them differently.\n\nSelling the machine is a gain. Its whole cost has already been deducted through depreciation, so its tax basis is zero and every dollar of the price is profit to be taxed. The company keeps 75 cents of each.\n\nThe working capital is the company's own money coming home. It was put into inventory and receivables at the start, and it was never deducted. As stock is sold off and customers pay, it turns back into cash. Getting your own money back is not income, so all of it is kept.",
+          "text": "The machine's cost has been fully deducted, so its tax basis is zero and the whole $20,000 sale price is taxable gain. The company keeps 75%. The $15,000 of working capital is its own money coming back, as inventory sells and customers pay. It was never deducted, so it is not taxed.",
           "followups": [
             "What if some receivables were never collected?",
             "What if the machine still had some tax basis?",
@@ -513,7 +513,7 @@
         }
       ],
       "versions": {
-        "bar-investment-alternatives.terminal-cash-flow.card-plain": 1,
+        "bar-investment-alternatives.terminal-cash-flow.card-plain": 2,
         "bar-investment-alternatives.terminal-cash-flow.card-steps": 1,
         "bar-investment-alternatives.terminal-cash-flow.card-matters": 1
       }
@@ -664,9 +664,9 @@
       "hash": "8d3ee3408627",
       "answers": [
         {
-          "id": "bar-investment-alternatives.irr-weaknesses.card-plain.v1",
+          "id": "bar-investment-alternatives.irr-weaknesses.card-plain.v2",
           "preset": "card-plain",
-          "text": "A percentage leaves things out. Earning 50% on $10 is a great rate and a poor day's work, so IRR on its own cannot tell you how much richer a project makes you.\n\nIt also makes a hopeful assumption. If a project earns 40% and sends cash back in Year 1, IRR treats that cash as if it could go straight into something else at 40%. Such chances are rare.\n\nLast, the math can break. With an ordinary project, money goes out once and then comes in. If a project also needs a big payment later, such as cleaning up a site, two different rates can both give a zero NPV, and neither one is \"the\" return.",
+          "text": "A percentage hides size: 50% on $10 is a great rate but little money. IRR also assumes cash coming back early can be reinvested at that same high rate, which is rarely true. And if a project needs a big payment later, such as site cleanup, two different rates can both give zero NPV.",
           "followups": [
             "What reinvestment rate does NPV assume?",
             "Which projects have cash flows that change sign twice?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "bar-investment-alternatives.irr-weaknesses.card-plain": 1,
+        "bar-investment-alternatives.irr-weaknesses.card-plain": 2,
         "bar-investment-alternatives.irr-weaknesses.card-example": 1,
         "bar-investment-alternatives.irr-weaknesses.card-matters": 1
       }
@@ -876,9 +876,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-investment-alternatives.accounting-rate-of-return.card-matters.v1",
+          "id": "bar-investment-alternatives.accounting-rate-of-return.card-matters.v2",
           "preset": "card-matters",
-          "text": "Managers like this rate because it matches the reports they are graded on. That comfort hides two problems. Profit that arrives in Year 8 counts the same as profit in Year 1, so a slow project can show a fine 12% and still earn less than its money costs once time is considered.\n\nIt also moves with accounting choices. A different depreciation method or salvage estimate changes yearly income or average book value, and the rate with it, while the cash stays the same. A company that ranks machines this way may buy the one whose bookkeeping looks best rather than the one that returns the most cash.",
+          "text": "This rate ignores timing: income in Year 8 counts the same as income in Year 1, so a slow project can show 12% yet earn less than its money costs. It also shifts with depreciation and salvage estimates while cash stays the same. Managers may pick the machine that looks best on the books.",
           "followups": [
             "Can a high accounting return hide a negative NPV?",
             "How does this rate differ from IRR?",
@@ -891,7 +891,7 @@
       "versions": {
         "bar-investment-alternatives.accounting-rate-of-return.card-plain": 1,
         "bar-investment-alternatives.accounting-rate-of-return.card-steps": 1,
-        "bar-investment-alternatives.accounting-rate-of-return.card-matters": 1
+        "bar-investment-alternatives.accounting-rate-of-return.card-matters": 2
       }
     },
     {
@@ -1134,9 +1134,9 @@
       "hash": "01c7f83e05fb",
       "answers": [
         {
-          "id": "bar-investment-alternatives.which-capital-budgeting-method.card-plain.v1",
+          "id": "bar-investment-alternatives.which-capital-budgeting-method.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each tool answers a different question, so start with what you are really asking.\n\n- \"Which one makes us richer?\" **NPV**, because it counts dollars of value.\n- \"We cannot afford them all; which uses scarce money best?\" The **profitability index**, because it counts value per dollar spent.\n- \"How soon do we get our cash back?\" **Payback**, because it counts time.\n- \"Is the business we already run earning its keep?\" **Economic value added**, because it looks at one year's results and charges for the capital in use.\n\nOnly the last looks at results already earned. The others look ahead to a project not yet begun.",
+          "text": "Start with the question. To pick the option that adds the most value, use **NPV**. To ration scarce money, use the **profitability index**, value per dollar spent. To see how fast cash returns, use **payback**. To judge the business you already run, use **economic value added**, which charges for the capital in use.",
           "followups": [
             "Where does IRR fit in?",
             "Which methods ignore the time value of money?",
@@ -1171,7 +1171,7 @@
         }
       ],
       "versions": {
-        "bar-investment-alternatives.which-capital-budgeting-method.card-plain": 1,
+        "bar-investment-alternatives.which-capital-budgeting-method.card-plain": 2,
         "bar-investment-alternatives.which-capital-budgeting-method.card-example": 1,
         "bar-investment-alternatives.which-capital-budgeting-method.card-matters": 1
       }

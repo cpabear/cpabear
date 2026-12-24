@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00020",
+  "hash": "335fdd63b59e",
+  "answers": [
+    {
+      "id": "TBS-REG-00020.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The business's form and the person's role decide who can bind it and who must pay its debts.\n\n- **Partner authority.** Ordinary-course acts bind a partnership unless the third party knew of a limit. Other acts need the partners' authorization.\n- **Partner liability.** General partners are personally liable. A limited partner can be, if the partner takes control and the third party reasonably believes the partner is general.\n- **Promoters.** A promoter stays liable until a novation.\n- **Conflicts.** Approval by disinterested directors after full disclosure protects the deal.\n- **Winding up.** Creditors, including partner lenders, come before capital.\n\nThe families' questions apply one rule each. See [Comparison of Business Structures](/reg/business-law/business-structures#comparison-of-business-structures).",
+      "followups": [
+        "How does an LLC differ from an S corporation?",
+        "When does a court pierce the corporate veil?",
+        "What happens when a partner dissociates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00020.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The first table, from the Memo from Engagement Partner:\n\n1. **Kesley (B2).** Yes, it is bound: the order was apparently in the ordinary course of business, and Kesley had no notice of the limit.\n2. **Guarantee (B3).** A brother's car loan is outside the business and was not authorized, so it does not bind.\n3. **Reyes (B4).** General partners are jointly and severally liable, and partnership assets are gone. She owes up to the full $90,000.\n4. **Holt (B5).** She took control, and Granite reasonably believed she was a general partner. She is liable to Granite.\n5. **Showroom (B6).** Adoption binds Lund Kitchens without releasing Varga, so both Lund Kitchens and Varga are liable.\n6. **Warehouse (B7).** No, the lease stands, because a majority of the qualified directors approved it after Ferrante disclosed his interest and the material facts.\n7. **Restaurant (B8).** Only the limited liability company gives limited liability, pass-through taxes, and a corporate owner.\n\nThe second table:\n\n8. **Holt's profit (B2).** The agreement is silent, so profit is shared by contributions received. Holt's part of the profit is $54,000 × $90,000 ÷ $180,000 = $27,000.\n9. **Perez (B3).** Selling $180,000 of assets for $110,000 loses $70,000. His 30% share, $21,000, leaves capital of $19,000. Add his $15,000 loan: $34,000.\n10. **Quist (B4).** Her 20% share of the loss is $14,000, against capital of $10,000. She must contribute the $4,000 deficit.",
+      "followups": [
+        "Can Reyes recover anything from the other partners?",
+        "Would Holt be liable to creditors who never saw her act?",
+        "How would a novation change Varga's liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00020.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Engagement Partner.** This drives the first table. For each question, note who acted, what the third party knew or believed, and who approved. For the restaurant, list the three goals and test each structure against all of them. The first paragraph names the governing acts.\n\n**Partnership Agreement Excerpt.** Section 6.2 matters for Lund's order: ask whether Kesley knew of it. Section 4.1 sets how partners share among themselves. You can skip 6.3.\n\n**Cedar Ridge Capital Records.** This is for Holt's profit share. Note that the agreement is silent, and separate what each partner promised from what was received.\n\n**Birch Lane Liquidation.** Use it for Perez and Quist. Note the sale price of the other assets, the profit-sharing percentages, Perez's loan, and each capital balance.",
+      "followups": [
+        "When is a partner's act in the ordinary course?",
+        "How are losses shared when a partnership winds up?",
+        "When can a limited partner become personally liable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00020.tbs-concept": 1,
+    "TBS-REG-00020.tbs-steps": 1,
+    "TBS-REG-00020.tbs-exhibits": 1
+  }
+}

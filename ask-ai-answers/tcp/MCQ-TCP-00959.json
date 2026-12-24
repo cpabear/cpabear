@@ -3,16 +3,16 @@
   "hash": "5e8e4eb3070f",
   "answers": [
     {
-      "id": "MCQ-TCP-00959.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00959.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $200,000. Bonus depreciation is 100% for property acquired after January 19, 2025, new or used, but used property bought from another member of the same controlled group does not qualify.\n\n**$40,000.** This applies 20% to the qualifying $200,000, the rate the pre-OBBBA phase-down set for 2026. OBBBA made 100% bonus depreciation permanent for property acquired after January 19, 2025. The 20% rate now applies only to property acquired earlier, such as under a binding contract signed before January 20, 2025, and placed in service in 2026. These contracts were signed in 2026.\n\n**$120,000.** This allows only the new equipment. Used property qualifies too, as long as the taxpayer had not used it before and did not acquire it from a related party. The $80,000 of used equipment from the unrelated dealer meets both tests.\n\n**$200,000.** This is the answer: $120,000 of new equipment plus $80,000 of used equipment from the unrelated dealer, each at 100%.\n\n**$500,000.** This includes the $300,000 of used equipment bought from Bear Co. Property acquired from a member of the same controlled group does not qualify, and a parent and its wholly owned subsidiary are in the same controlled group. Filing a consolidated return does not change that.\n\n| Equipment | Cost | Qualifies? | Bonus depreciation |\n|---|---|---|---|\n| New, from manufacturer | $120,000 | Yes | $120,000 |\n| Used, from Bear Co. | $300,000 | No, related party | $0 |\n| Used, from unrelated dealer | $80,000 | Yes | $80,000 |\n| Total | $500,000 | | $200,000 |",
+      "text": "The answer is $200,000. Bonus depreciation is 100% for new or used property acquired after January 19, 2025. Used property bought within the same controlled group does not qualify.\n\n**$40,000.** This applies 20%, the old phase-down rate for 2026. That rate now applies only to property acquired before January 20, 2025. These contracts were signed in 2026.\n\n**$120,000.** This counts only the new equipment. The $80,000 of used equipment also qualifies: it came from an unrelated dealer, and Cub Supply had never used it.\n\n**$200,000.** This is the answer: $120,000 new plus $80,000 used from the dealer.\n\n**$500,000.** This includes the $300,000 bought from Bear Co. A parent and its wholly owned subsidiary are in the same controlled group, even when they file one return.",
       "followups": [
         "What happens to Bear Co.'s gain on the equipment sale?",
         "Does ATI add back this bonus depreciation?",
         "Would new equipment bought from Bear Co. qualify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00959.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00959.mcq-explain-choices": 1,
+    "MCQ-TCP-00959.mcq-explain-choices": 2,
     "MCQ-TCP-00959.mcq-concept": 1,
     "MCQ-TCP-00959.mcq-steps": 1
   }

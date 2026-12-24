@@ -3,16 +3,16 @@
   "hash": "e43e7967dbae",
   "answers": [
     {
-      "id": "MCQ-BAR-00852.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00852.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is on its own line, after general revenues. Contributions to term and permanent endowments and to permanent fund principal are reported in the same manner as general revenues but separately from them, on their own line below them.\n\n**As a general revenue, with property taxes.** The gift is reported in the same manner as general revenues, below the functions, but not among them. It gets a line of its own: unlike taxes, its principal can never be spent to cover the functions' net expense.\n\n**As a capital grant of culture and recreation.** A capital grant is restricted to the capital purposes of a function, such as building a library. This principal must be kept intact and cannot be spent on anything, so it is not a grant for any function's capital purposes.\n\n**As an operating grant of culture and recreation.** The principal is not available to the library program at all. Only the endowment's future earnings, restricted to buying library books, will be program revenue of culture and recreation.\n\n**On its own line, after general revenues.** This is the answer. Below the general revenues, the statement of activities reports, in order, contributions to term and permanent endowments and to permanent fund principal, transfers, and unusual or infrequent items. Bear City's $1,000,000 gift goes on the first of those lines.",
+      "text": "The answer is on its own line, after general revenues. Contributions to permanent endowments are reported like general revenues but separately, below them.\n\n**As a general revenue, with property taxes.** The gift gets its own line, since its principal cannot be spent to cover net expense.\n\n**As a capital grant of culture and recreation.** The principal cannot be spent, so it funds no capital purpose.\n\n**As an operating grant of culture and recreation.** The principal is not available to the library. Only future earnings will be program revenue.\n\n**On its own line, after general revenues.** This is the answer.",
       "followups": [
         "Where will the endowment's earnings be reported?",
         "What comes after transfers on the statement?",
         "Is a permanent fund a governmental fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00852.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00852.mcq-explain-choices": 1,
+    "MCQ-BAR-00852.mcq-explain-choices": 2,
     "MCQ-BAR-00852.mcq-concept": 1,
     "MCQ-BAR-00852.mcq-remember": 1
   }

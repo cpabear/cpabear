@@ -3,33 +3,33 @@
   "hash": "1dfe277a6420",
   "answers": [
     {
-      "id": "MCQ-AUD-00385.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00385.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a process diagram with a lane for each department and system. Each activity sits in the lane of whoever performs it, so every hand-off shows up where the flow crosses from one lane to another.\n\n**A process diagram with a lane for each department and system.** This is the answer. Ursa's purchase-to-pay process crosses four departments and three IT systems, which is exactly the kind of process a lane diagram suits. With purchasing, receiving, accounts payable, treasury, and the three systems each in a lane, the auditor can see at a glance every point where data passes from one to another, and those hand-offs are where transactions get lost, duplicated, or changed.\n\n**A narrative that describes each step in the order it occurs.** A narrative is easy to write but hard to scan, and a hand-off can hide in the middle of a paragraph. It suits simple processes and judgment-heavy steps better than one that crosses four departments and three systems.\n\n**A list of the general ledger accounts the process affects.** A list of accounts shows where the process ends up, not how transactions move or who handles them along the way. It shows no hand-offs at all.\n\n**The policy manual's description of the purchasing approvals.** A policy manual describes how the process is supposed to work, and here only one part of it, the approvals. The auditor's documentation should show the process as it actually operates, from initiation to the statements.",
+      "text": "The answer is a process diagram with a lane for each department and system. A hand-off shows wherever the flow crosses lanes.\n\n**A process diagram with a lane for each department and system.** This is the answer. Each activity sits in its performer's lane, so all hand-offs show at a glance.\n\n**A narrative that describes each step in the order it occurs.** A narrative is hard to scan, and hand-offs can hide in paragraphs.\n\n**A list of the general ledger accounts the process affects.** This shows where the process ends, not how transactions move.\n\n**The policy manual's description of the purchasing approvals.** It describes intended approvals only, not the actual process or its hand-offs.",
       "followups": [
         "When is a flowchart the better choice?",
         "What should every form of process documentation show?",
         "Why are hand-offs so important to map?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00385.mcq-concept.v1",
+      "id": "MCQ-AUD-00385.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to choose a form of documentation for a business process.\n\nThe chapter describes three forms, each with its own strength:\n\n| Form | What it is | Best for |\n|---|---|---|\n| Narrative | A written description of each step: who does it, with what document or system, and what control applies | Simple processes, judgment-heavy steps, small entities |\n| Flowchart | Symbols linked by arrows for documents, steps, decisions, and files | Seeing sequence, decisions, and who does what at a glance |\n| Process diagram | Activities and hand-offs, often in a lane for each department or system | Processes that cross several departments and systems |\n\nWhatever the form, the documentation should run from initiation to the statements and show the IT applications, the interfaces, and the points where controls operate.\n\nUrsa's purchase-to-pay process runs through purchasing, receiving, accounts payable, and treasury, and through three separate IT systems, and the auditor wants to see where each hand-off occurs. A process diagram with a lane for each department and system puts every activity in its owner's lane, so each hand-off appears as the flow crosses a lane boundary. A narrative would bury those crossings in paragraphs, and a list of accounts or a policy manual would not show the flow at all. See [Documenting a Process](/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
+      "text": "A narrative suits simple processes and judgment-heavy steps, a flowchart shows sequence and decisions, and a process diagram, often with lanes, suits processes that cross departments and systems.\n\nWhatever the form, it should run from initiation to the financial statements and show the IT applications, interfaces, and control points. Ursa's process crosses four departments and three systems, so lanes show its hand-offs best. See [Documenting a Process](/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
       "followups": [
         "What standard symbols does a flowchart use?",
         "Why do hand-offs carry more risk than other steps?",
         "Should the documentation show the IT interfaces too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00385.mcq-explain-choices": 1,
-    "MCQ-AUD-00385.mcq-concept": 1,
+    "MCQ-AUD-00385.mcq-explain-choices": 2,
+    "MCQ-AUD-00385.mcq-concept": 2,
     "MCQ-AUD-00385.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "62ab7fedcd02",
   "answers": [
     {
-      "id": "MCQ-BAR-01215.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01215.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is depreciation of police vehicles. A governmental fund charges the full cost of a capital asset as capital outlay when it is acquired and never records depreciation, while the government-wide statements spread that cost over the asset's life as depreciation expense.\n\n**Interest paid on general obligation bonds.** Interest appears on both bases. The fund reports it as a debt service expenditure when due, and the government-wide statements report interest expense as it accrues. The amounts can differ in timing, but it is both an expenditure and an expense.\n\n**Principal repaid on general obligation bonds.** This is the mirror image of the answer. Principal is a debt service expenditure in the fund when due, but government-wide it only reduces the bonds payable and is never an expense. It is an expenditure but never an expense, the reverse of what the question asks.\n\n**Depreciation of police vehicles.** This is the answer. Depreciation uses no current financial resources, so the fund never records it; the vehicles' cost was a capital outlay expenditure when they were bought. Government-wide, the vehicles are capital assets, and depreciation is how their cost becomes expense.\n\n**Vacation pay owed to employees who have retired.** Matured leave is both. It is due and payable, so the fund reports it as an expenditure, and the government-wide statements expense leave as employees earn it.",
+      "text": "The answer is depreciation of police vehicles. A governmental fund records a capital asset's full cost when bought and never records depreciation.\n\n**Interest paid on general obligation bonds.** This appears on both bases: a fund expenditure when due, and government-wide expense as it accrues.\n\n**Principal repaid on general obligation bonds.** This is the reverse: a fund expenditure when due, but never an expense. Government-wide, it reduces the bonds payable.\n\n**Depreciation of police vehicles.** This is the answer. It uses no current financial resources. Government-wide, it spreads the vehicles' cost over their lives.\n\n**Vacation pay owed to employees who have retired.** This is matured leave, which is a fund expenditure. Government-wide, leave is expensed as earned.",
       "followups": [
         "Which other items are expenditures but never expenses?",
         "Is amortization of a lease asset treated the same way?",
         "How do interest amounts differ between the two bases?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01215.mcq-concept.v1",
+      "id": "MCQ-BAR-01215.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what separates the two measures of spending: expenditures measure the use of current financial resources, and expenses measure the cost of economic resources used up.\n\nMost costs pass through both measures, sometimes in different amounts or periods. A few appear on only one side, because one measure sees a flow of resources where the other sees none:\n\n| Item | Governmental fund expenditure | Government-wide expense |\n|---|---|---|\n| Buying a capital asset | Full cost, as capital outlay | No; it is capitalized |\n| Depreciation | Never | Yes, over the asset's life |\n| Repaying principal | Yes, when due | Never; it reduces the liability |\n| Interest | Yes, when due | Yes, as it accrues |\n| Matured leave | Yes | Yes, as earned |\n\nDepreciation spends no cash and uses up no current financial resources, so a governmental fund has nothing to record. The fund already charged the vehicles' full cost when it bought them, and it never records them again. The government-wide statements capitalize the vehicles and spread their cost over their useful lives as depreciation expense. That makes depreciation the item that is an expense but never an expenditure. See [The Two Measures Side by Side](/bar/governmental-transactions-and-items/expenditures-and-expenses#the-two-measures-side-by-side).",
+      "text": "Expenditures measure current financial resources used. Expenses measure economic resources used up. A few items appear in only one.\n\n| Item | Governmental fund expenditure | Government-wide expense |\n|---|---|---|\n| Buying a capital asset | Full cost, as capital outlay | No; it is capitalized |\n| Depreciation | Never | Yes, over the asset's life |\n| Repaying principal | Yes, when due | Never; it reduces the liability |\n| Interest | Yes, when due | Yes, as it accrues |\n| Matured leave | Yes | Yes, as earned |\n\nSo depreciation is the choice that is an expense but never an expenditure. See [The Two Measures Side by Side](/bar/governmental-transactions-and-items/expenditures-and-expenses#the-two-measures-side-by-side).",
       "followups": [
         "How does the conversion adjust for depreciation?",
         "How do the two bases differ for compensated absences?",
         "Are supplies an expenditure, an expense, or both?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01215.mcq-explain-choices": 1,
-    "MCQ-BAR-01215.mcq-concept": 1,
+    "MCQ-BAR-01215.mcq-explain-choices": 2,
+    "MCQ-BAR-01215.mcq-concept": 2,
     "MCQ-BAR-01215.mcq-remember": 1
   }
 }

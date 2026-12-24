@@ -3,7 +3,7 @@ import clsx from "clsx";
 import { Trash2, X } from "lucide-react";
 import { request } from "./api";
 import HistoryEntries, { KindTabs, MoreEntries } from "./HistoryEntries";
-import Shell, { PageHeader, useDashboard } from "./Shell";
+import Shell, { useDashboard } from "./Shell";
 import {
   DASHBOARD_API,
   HISTORY,
@@ -13,11 +13,11 @@ import {
 } from "./protocol";
 import {
   ConfirmDialog,
-  Loading,
   Message,
   styles,
   Switch,
 } from "./shared";
+import { Bone, EntryBones, Skeleton, TabBones } from "./Skeletons";
 
 // /account/history: the chapters the reader opened while signed in and the
 // practice they did, newest first and grouped by day, kept for
@@ -31,7 +31,21 @@ export default function HistoryPage(): React.JSX.Element {
     <Shell
       page="history"
       title="History"
+      lead={`The chapters you opened while signed in and how your practice went, newest first. CPA Bear keeps the last ${HISTORY.retentionDays} days, up to ${HISTORY.maxEntries.toLocaleString()} entries, and only you and the book's admins can see it.`}
       description="The chapters you read and the questions you practiced on CPA Bear."
+      skeleton={
+        <>
+          <Skeleton>
+            <div className={styles.toolbar}>
+              <Bone width="9.5rem" height="1.5rem" />
+            </div>
+            <div className={styles.spaced}>
+              <TabBones widths={["1.25rem", "4rem", "3.5rem"]} />
+            </div>
+          </Skeleton>
+          <EntryBones label="Loading your history" />
+        </>
+      }
     >
       <History />
     </Shell>
@@ -114,11 +128,6 @@ function History(): React.JSX.Element {
 
   return (
     <>
-      <PageHeader
-        title="History"
-        lead={`The chapters you opened while signed in and how your practice went, newest first. CPA Bear keeps the last ${HISTORY.retentionDays} days, up to ${HISTORY.maxEntries.toLocaleString()} entries, and only you and the book's admins can see it.`}
-      />
-
       <div className={styles.toolbar}>
         <Switch
           checked={!paused}
@@ -151,7 +160,7 @@ function History(): React.JSX.Element {
       </div>
 
       {loading ? (
-        <Loading />
+        <EntryBones label="Loading your history" />
       ) : entries.length === 0 ? (
         <p className={styles.empty}>
           {kind === null

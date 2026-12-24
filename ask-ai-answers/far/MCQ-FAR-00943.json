@@ -3,33 +3,33 @@
   "hash": "69575bda698b",
   "answers": [
     {
-      "id": "MCQ-FAR-00943.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00943.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Trace it to individual assets and correct the record that is wrong.\" A subledger is corrected item by item from source documents, never forced to a total, and a difference must be explained before its size means anything.\n\n**Trace it to individual assets and correct the record that is wrong.** This is the answer. Tracing shows, asset by asset, which record matches the source documents: the invoice, the construction records, the bill of sale, the retirement form, the depreciation schedule, the impairment analysis. Some differences may be ledger errors and others register errors, and because the ledger takes its depreciation from the register, a register error may also call for a ledger entry for depreciation.\n\n**Make no change, because the difference is below materiality.** A small net difference can be built from large differences running in both directions. In the chapter's exercise, an $8,000 net difference just like this one was made of a $65,000 difference in cost and a $57,000 difference in accumulated depreciation. Until the difference is explained, its size proves nothing.\n\n**Adjust the register's totals so that they agree with the ledger.** Forcing the register to the ledger copies any ledger errors into it. In the chapter's exercise, that would have put the scrapped forklift, which only the ledger still carried, back into the register, and spread the other differences over assets without knowing which ones they belong to.\n\n**Adjust the ledger to agree with the register, which holds the detail.** The register is not automatically right. In the chapter's exercise, two differences were ledger errors (the forklift and the mixer's disposal) and two were register errors (part of the warehouse addition and the impairment). Forcing the ledger to the register would have copied the register's errors into the financial statements.\n\nThe $60,000 materiality figure is there to make \"no change\" look safe. Materiality is judged after the difference is explained, not instead of explaining it.",
+      "text": "The answer is \"Trace it to individual assets and correct the record that is wrong.\" A difference must be explained before its size means anything.\n\n**Trace it to individual assets and correct the record that is wrong.** This is the answer. Source documents show, asset by asset, which record is right. A register error can also call for a ledger entry for depreciation.\n\n**Make no change, because the difference is below materiality.** A small net difference can hide large errors in opposite directions.\n\n**Adjust the register's totals so that they agree with the ledger.** This copies any ledger errors into the register, without knowing which assets they affect.\n\n**Adjust the ledger to agree with the register, which holds the detail.** The register can be wrong too. Forcing the ledger to match would carry its errors into the statements.",
       "followups": [
         "What made up the $8,000 in the chapter's exercise?",
         "How can a register error change the ledger's depreciation?",
         "When does materiality come into the decision?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00943.mcq-concept.v1",
+      "id": "MCQ-FAR-00943.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to resolve a difference between a subledger and the general ledger. The fixed asset register and the ledger are two records of the same assets, and when they disagree, neither one wins by default. The rule: trace each difference to its source documents and correct whichever record is wrong. Never force one record to the other's total.\n\nTwo ideas make the rule matter here.\n\n**Net agreement hides gross differences.** A small net difference can be the sum of large ones that offset. So cost and accumulated depreciation are reconciled separately, by class and by asset. In the chapter's exercise, Grizzly's $8,000 net difference broke down into four specific errors:\n\n| Item | Record that was wrong |\n|---|---|\n| Scrapped forklift still in the ledger | Ledger |\n| Mixer disposal entry used the January 1 accumulated depreciation | Ledger |\n| $40,000 of the warehouse addition missing from the register | Register, with a $250 ledger entry for depreciation |\n| Impairment missing from the register | Register |\n\n**Register errors can flow into the ledger.** Grizzly posts the register's depreciation to the ledger, so a register error, like the missing $40,000, understated the ledger's depreciation too. And the missing impairment would have overstated next year's depreciation.\n\nOnly after each item is traced does materiality come in. So the answer is to trace the difference to individual assets and correct the record that is wrong. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).",
+      "text": "Neither the register nor the ledger wins by default. Trace each difference to source documents and correct whichever is wrong. Never force one total onto the other.\n\nA small net difference can hide large offsetting ones, so reconcile cost and accumulated depreciation separately, by asset. Register errors can also flow into the ledger, because Grizzly posts the register's depreciation there.\n\nMateriality is judged only after the difference is explained.\n\nSee [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).",
       "followups": [
         "Why does a rollforward built from the ledger prove nothing?",
         "Which source documents support each rollforward line?",
         "What if part of the difference can't be explained?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00943.mcq-explain-choices": 1,
-    "MCQ-FAR-00943.mcq-concept": 1,
+    "MCQ-FAR-00943.mcq-explain-choices": 2,
+    "MCQ-FAR-00943.mcq-concept": 2,
     "MCQ-FAR-00943.mcq-remember": 1
   }
 }

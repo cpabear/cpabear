@@ -3,33 +3,33 @@
   "hash": "70ba4410f2a5",
   "answers": [
     {
-      "id": "MCQ-AUD-00920.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00920.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a statement that the evidence obtained is sufficient and appropriate. An adverse opinion is a conclusion from a completed audit, so the report still says the evidence supports it.\n\n**A Key Audit Matters section, as the engagement terms called for.** AU-C 705 prohibits key audit matters in a report that expresses an adverse opinion, unless law or regulation requires them. Bear's engagement terms asked for them, but an engagement letter is not law or regulation, so the prohibition wins and the section is left out.\n\n**A statement that the evidence obtained is sufficient and appropriate.** This is the answer. The auditor finished the audit and found a material, pervasive misstatement. The GAAS paragraph in the Basis for Adverse Opinion section ends: \"We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our adverse audit opinion.\"\n\n**An opening sentence stating that the firm was engaged to audit the statements.** \"We were engaged to audit\" is the opening of a disclaimer, where the auditor could not complete the work. An adverse report keeps \"We have audited,\" because the audit was completed.\n\n**The phrase \"in all material respects\" in the opinion sentence.** An adverse opinion drops that phrase, since it does not say the statements are fair in any material respect. It reads that the statements \"do not present fairly\" the financial position \"or the results of its operations or its cash flows.\"",
+      "text": "The answer is a statement that the evidence obtained is sufficient and appropriate. An adverse opinion is the conclusion of a completed audit, so the report still says the evidence supports it.\n\n**A Key Audit Matters section, as the engagement terms called for.** AU-C 705 bars key audit matters with an adverse opinion unless law or regulation requires them. An engagement letter is neither.\n\n**A statement that the evidence obtained is sufficient and appropriate.** This is the answer. The evidence provides a basis \"for our adverse audit opinion.\"\n\n**An opening sentence stating that the firm was engaged to audit the statements.** That opens a disclaimer. An adverse report says \"We have audited.\"\n\n**The phrase \"in all material respects\" in the opinion sentence.** An adverse opinion drops it and says the statements \"do not present fairly.\"",
       "followups": [
         "Why does an adverse opinion turn \"and\" into \"or\"?",
         "When could key audit matters appear with an adverse opinion?",
         "Which parts of the adverse report stay unchanged?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00920.mcq-concept.v1",
+      "id": "MCQ-AUD-00920.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an adverse report keeps and what it drops. The key idea is that an adverse opinion is not a failed audit. It is a completed audit with bad news.\n\nBecause the auditor obtained sufficient appropriate evidence and concluded the statements are materially and pervasively misstated, the report keeps the marks of a completed audit:\n\n- The opening still says \"We have audited.\"\n- The GAAS paragraph still says the evidence obtained is sufficient and appropriate, now \"to provide a basis for our adverse audit opinion.\"\n- The management and auditor responsibility sections are still there.\n\nWhat changes is the verdict:\n\n- The first section becomes Adverse Opinion, and the reason gets a Basis for Adverse Opinion section.\n- The opinion says the statements \"do not present fairly,\" drops \"in all material respects,\" and turns \"and\" into \"or.\"\n- Key audit matters are prohibited unless law or regulation requires them. Under PCAOB standards, the critical audit matter requirements do not apply to an adverse opinion.\n\nThe contrast with a disclaimer is the key: a disclaimer starts \"We were engaged to audit\" and drops the sufficiency statement, because there the evidence is missing.\n\nFor Bear, the engagement terms asked for key audit matters, but terms are not law or regulation, so that section is out. The sufficiency statement is the one choice that stays. See [Adverse Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#adverse-opinion).",
+      "text": "An adverse opinion is not a failed audit. It is a completed audit with bad news. So the report keeps \"We have audited,\" the sufficient-evidence statement (now for the adverse opinion), and the responsibility sections.\n\nWhat changes:\n\n- The sections become Adverse Opinion and Basis for Adverse Opinion.\n- The statements \"do not present fairly,\" and \"in all material respects\" is dropped.\n- Key audit matters are barred unless law or regulation requires them.\n\nA disclaimer differs: it says \"We were engaged to audit\" and drops the evidence statement. See [Adverse Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#adverse-opinion).",
       "followups": [
         "What goes in the Basis for Adverse Opinion section?",
         "What does the issuer adverse report say about evidence?",
         "How does the disclaimer's opening differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00920.mcq-explain-choices": 1,
-    "MCQ-AUD-00920.mcq-concept": 1,
+    "MCQ-AUD-00920.mcq-explain-choices": 2,
+    "MCQ-AUD-00920.mcq-concept": 2,
     "MCQ-AUD-00920.mcq-remember": 1
   }
 }

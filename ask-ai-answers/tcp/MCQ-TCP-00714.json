@@ -3,28 +3,28 @@
   "hash": "ce4634e601f3",
   "answers": [
     {
-      "id": "MCQ-TCP-00714.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00714.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000 long-term capital gain. Trading bitcoin for ether is a taxable disposition, and because Riley takes her father's basis, she also takes his holding period.\n\n**$0.** This treats a swap of one digital asset for another as nontaxable. Digital assets are property, and trading one for another is a taxable disposition, measured by the value of what is received: the ether's $100,000.\n\n**$10,000 long-term capital gain.** This gives Riley a basis equal to the bitcoin's $90,000 value when she received it: $100,000 - $90,000 = $10,000. That is the rule for inherited property. A donee takes the donor's basis when the property is worth more than that basis at the time of the gift, so Riley's basis is her father's $30,000.\n\n**$70,000 short-term capital gain.** This gets the amount right but starts Riley's holding period in May 2027, when she received the gift, making a July 2027 sale short-term. A donee who takes the donor's basis also takes the donor's holding period.\n\n**$70,000 long-term capital gain.** This is the answer. Riley's basis is her father's $30,000, so her gain is $100,000 - $30,000 = $70,000. Her holding period includes his, which began in 2023, so the bitcoin has been held more than one year and the gain is long-term.\n\nThat no gift tax is due is there to distract; it plays no part in Riley's basis here. Riley's basis in the ether is its $100,000 value, and her holding period for it starts fresh.",
+      "text": "The answer is $70,000 long-term capital gain. Trading bitcoin for ether is taxable, and Riley takes the father's basis and holding period.\n\n**$0.** This treats a swap of digital assets as nontaxable. They are property, so the trade is a disposition.\n\n**$10,000 long-term capital gain.** This uses the $90,000 value at the gift as basis, the rule for inherited property. A gift of appreciated property keeps the donor's $30,000 basis.\n\n**$70,000 short-term capital gain.** This starts the holding period in May 2027. It includes the father's.\n\n**$70,000 long-term capital gain.** This is the answer. The gain is $100,000 - $30,000 = $70,000, and the holding period began in 2023.",
       "followups": [
         "What if Riley had inherited the bitcoin instead?",
         "What if Riley sold the ether a month later?",
         "Would buying a car with the bitcoin also be taxable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00714.mcq-concept.v1",
+      "id": "MCQ-TCP-00714.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from the chapter: how digital assets are taxed, and what a donee inherits from the donor besides the property.\n\nIn plain English, a gift moves property without a sale, so the donor's investment history travels with it. Riley steps into her father's shoes: his cost becomes her basis, and his time holding the bitcoin counts as hers. When she then swaps the bitcoin for ether, that swap is a sale like any other.\n\nThe rules:\n\n1. Digital assets are **property**, not currency, and trading one digital asset for another is a **taxable disposition**.\n2. A donee whose basis is the **donor's basis** (because the property was worth more than that basis at the gift) adds the **donor's holding period** to her own.\n3. A holding period of more than one year gives long-term treatment.\n\n| Item | Riley's exchange |\n|---|---|\n| Amount realized | $100,000 (value of the ether) |\n| Basis | $30,000 (father's cost) |\n| Gain | $70,000 |\n| Holding period | From 2023, through her father: more than one year |\n| Character | Long-term capital gain |\n\nInherited property would work differently, with a basis equal to value at death and automatic long-term treatment. A gift keeps the donor's numbers. That is why the answer is $70,000 long-term capital gain. See [Holding Period](/tcp/property-transactions/gains-and-losses-on-asset-disposition#holding-period).",
+      "text": "A gift moves property without a sale, so the donor's history travels with it.\n\n- Digital assets are property, and trading one for another is a taxable disposition.\n- A donee who takes the donor's basis (because the property was worth more than it at the gift) also gets the donor's holding period.\n- A holding period over one year gives long-term treatment.\n\nRiley's basis is the father's $30,000 cost, and the holding period runs from 2023. Inherited property would instead take its value at death as basis. See [Holding Period](/tcp/property-transactions/gains-and-losses-on-asset-disposition#holding-period).",
       "followups": [
         "How are digital assets classified for tax purposes?",
         "Does an heir also take the decedent's holding period?",
         "Can an NFT be taxed at the 28% rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00714.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00714.mcq-explain-choices": 1,
-    "MCQ-TCP-00714.mcq-concept": 1,
+    "MCQ-TCP-00714.mcq-explain-choices": 2,
+    "MCQ-TCP-00714.mcq-concept": 2,
     "MCQ-TCP-00714.mcq-steps": 1
   }
 }

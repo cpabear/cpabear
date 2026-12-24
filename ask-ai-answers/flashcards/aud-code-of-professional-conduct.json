@@ -993,9 +993,9 @@
       "hash": "00c38e26caf1",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.covered-members.card-plain.v1",
+          "id": "aud-code-of-professional-conduct.covered-members.card-plain.v2",
           "preset": "card-plain",
-          "text": "In a large firm, thousands of people have nothing to do with a given audit, and it would be pointless to police all of their investments for it. So the Code asks who is close enough to bend this one.\n\nFirst come the people doing the audit, then those who could lean on them, such as a boss who sets their pay. Next are partners and managers who know the client through other work, and partners who share an office with the person in charge. The firm's own money counts, and so does anything these people control, so nobody can hide shares in a company they own.",
+          "text": "The Code does not police everyone in a large firm. It covers those close enough to affect this audit.\n\nThat means the audit team, people who can influence it (such as a boss who sets their pay), partners and managers with enough nonattest work for the client, partners in the lead partner's office, the firm, and anything these control.",
           "followups": [
             "Do the rules reach a covered member's spouse?",
             "Is a staff accountant doing tax work covered?",
@@ -1030,7 +1030,7 @@
         }
       ],
       "versions": {
-        "aud-code-of-professional-conduct.covered-members.card-plain": 1,
+        "aud-code-of-professional-conduct.covered-members.card-plain": 2,
         "aud-code-of-professional-conduct.covered-members.card-example": 1,
         "aud-code-of-professional-conduct.covered-members.card-matters": 1
       }
@@ -1393,9 +1393,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters.v1",
+          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters.v2",
           "preset": "card-matters",
-          "text": "Few loans give a lender as much power over a person as the one on their home. If a partner falls three months behind, the bank decides whether the partner's family keeps the house, while the partner decides whether the bank's own books are right.\n\nKnowing both conditions lets a firm accept a bank as a client without upending its people's lives, and warns it when the arrangement breaks. The trap is a loan that was fine for years. A new rate negotiated as a courtesy, or a run of late payments, ends the protection quietly, and the bank's investors are left with an auditor in its debt.",
+          "text": "A home lender has great power over a borrower. A partner behind on that loan could hesitate to challenge the bank's books. Knowing both conditions lets a firm take on the bank without forcing people to refinance. It also shows when protection ends: late payments, or newly negotiated terms.",
           "followups": [
             "What should the firm do if payments fall behind?",
             "Who in the firm counts as a covered member here?",
@@ -1408,7 +1408,7 @@
       "versions": {
         "aud-code-of-professional-conduct.grandfathered-mortgage.card-plain": 1,
         "aud-code-of-professional-conduct.grandfathered-mortgage.card-example": 1,
-        "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters": 1
+        "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters": 2
       }
     },
     {
@@ -2215,9 +2215,9 @@
       "hash": "f9c473eaa97a",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.subordination-of-judgment.card-plain.v1",
+          "id": "aud-code-of-professional-conduct.subordination-of-judgment.card-plain.v2",
           "preset": "card-plain",
-          "text": "If your boss tells you to record something you believe is seriously wrong, saying \"it was the boss's decision\" does not get you off the hook. Your professional judgment is yours, and you are expected to stand by it.\n\nThat does not mean quitting in protest on day one. You start with the person you disagree with, who may have a reason you missed. Then you go up a level at a time. Only when the whole organization has said no do the harder questions arise, about records, lawyers, outsiders, and whether to stay. Those are to be weighed, since no single answer fits every case.",
+          "text": "\"My boss decided it\" does not excuse you for recording something materially misleading. Your professional judgment stays yours.\n\nYou need not quit at once. Talk to your supervisor, who may have a reason you missed, then go higher. If nothing is resolved, you weigh harder steps, such as keeping records, getting legal advice, or leaving.",
           "followups": [
             "What if the supervisor's view is acceptable under GAAP?",
             "Who are those charged with governance?",
@@ -2252,7 +2252,7 @@
         }
       ],
       "versions": {
-        "aud-code-of-professional-conduct.subordination-of-judgment.card-plain": 1,
+        "aud-code-of-professional-conduct.subordination-of-judgment.card-plain": 2,
         "aud-code-of-professional-conduct.subordination-of-judgment.card-example": 1,
         "aud-code-of-professional-conduct.subordination-of-judgment.card-matters": 1
       }

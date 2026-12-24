@@ -3,16 +3,16 @@
   "hash": "2c118b70376d",
   "answers": [
     {
-      "id": "MCQ-FAR-01331.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01331.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $753,750. In a later year of an upstream asset sale, the year's excess depreciation is eliminated, and the gain it realizes is added to the subsidiary's income and shared with the noncontrolling interest.\n\n**$723,750.** This eliminates the $40,000 gain again in Year 3: consolidated net income of $765,000, less 25% of $165,000. The gain was in Polar's Year 1 income and was eliminated then. In Year 3, only that year's $5,000 of excess depreciation affects income.\n\n**$750,000.** This makes no adjustment: $800,000 of combined income less 25% of $200,000. It misses that Bear's depreciation includes $5,000 a year on Polar's gain, which is eliminated and raises consolidated net income.\n\n**$753,750.** This is the answer. Consolidated net income is $600,000 + $200,000 + $5,000 = $805,000. Polar's adjusted net income is $205,000, so the noncontrolling interest takes $51,250, and Bear $753,750.\n\n**$755,000.** This adds the $5,000 to consolidated net income but gives all of it to Bear: $805,000 - 25% × $200,000. That treatment fits a downstream sale. Polar recorded the gain, so the part realized each year goes into Polar's adjusted income and is shared 75/25.\n\n| Item | Amount |\n|---|---:|\n| Bear's own operations | $600,000 |\n| Polar's net income | 200,000 |\n| Excess depreciation eliminated ($40,000 ÷ 8) | 5,000 |\n| Consolidated net income | $805,000 |\n| Noncontrolling interest (25% × $205,000) | (51,250) |\n| Net income attributable to Bear | $753,750 |",
+      "text": "The answer is $753,750. Polar sold the equipment, so each year's realized gain goes into Polar's income and is shared 75/25.\n\n**$723,750.** This eliminates the $40,000 gain again in Year 3. It was already eliminated in Year 1.\n\n**$750,000.** This makes no adjustment. Excess depreciation of $40,000 ÷ 8 = $5,000 is eliminated each year.\n\n**$753,750.** This is the answer. Consolidated net income is $600,000 + $200,000 + $5,000 = $805,000. The noncontrolling share is 25% × ($200,000 + $5,000) = $51,250. That leaves $753,750.\n\n**$755,000.** This gives all of the $5,000 to Bear. That fits only a sale by Bear to Polar.",
       "followups": [
         "How would the split change if Bear had sold the equipment?",
         "How much of the gain is still unrealized after Year 3?",
         "What if Bear depreciated the equipment over 10 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01331.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01331.mcq-explain-choices": 1,
+    "MCQ-FAR-01331.mcq-explain-choices": 2,
     "MCQ-FAR-01331.mcq-concept": 1,
     "MCQ-FAR-01331.mcq-steps": 1
   }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00482.mcq-steps.v1",
+      "id": "MCQ-BAR-00482.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Drop the preliminary cost.** The $30,000 of evaluating vendors and technologies came before capitalization began, so it is expensed.\n2. **Keep the qualifying costs.** Outside programmers' fees $300,000 (external direct costs) + direct payroll $180,000 = $480,000.\n3. **Expense the rest.** Overhead $40,000, training $25,000, and data conversion $35,000, $100,000 in all, are expensed although incurred during development.\n4. **Compute annual amortization.** $480,000 ÷ 4 = $120,000.\n5. **Prorate for Year 1.** Amortization starts on July 1, when the system was ready for its intended use: $120,000 × 6/12 = $60,000.\n6. **Find the carrying amount.** $480,000 - $60,000 = $420,000.\n\nThe answer is $420,000.\n\nOn the exam, a carrying amount question hides two traps, the cost and the start date, so settle the capitalized cost before you touch amortization.",
+      "text": "1. **Find the capitalized cost.** Add outside programmers' fees and direct payroll: $300,000 + $180,000 = $480,000. The preliminary evaluation and the other costs are expensed.\n2. **Compute annual amortization.** $480,000 ÷ 4 years = $120,000.\n3. **Prorate Year 1.** The system was ready July 1, so it gets six months: $60,000.\n4. **Subtract.** $480,000 - $60,000 = **$420,000**.",
       "followups": [
         "What entry records Year 1 amortization?",
         "What would Year 2 amortization be?",
         "What if the system had been ready on October 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00482.mcq-explain-choices": 1,
     "MCQ-BAR-00482.mcq-concept": 1,
-    "MCQ-BAR-00482.mcq-steps": 1
+    "MCQ-BAR-00482.mcq-steps": 2
   }
 }

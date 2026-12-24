@@ -3,16 +3,16 @@
   "hash": "b59fd4e0cf1d",
   "answers": [
     {
-      "id": "MCQ-BAR-01488.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01488.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $240,000. Each year, software to be sold is amortized at the greater of a revenue-based amount and a straight-line amount, both applied to the unamortized cost at the start of the year.\n\n**$240,000.** This is the answer. In Year 1 the revenue-based amount, $600,000 × ($300,000 ÷ $2,000,000) = $90,000, is below the straight-line $600,000 ÷ 5 = $120,000, so amortization is $120,000 and $480,000 remains. In Year 2, revenue of $850,000 is 50% of the $1,700,000 then expected, giving $240,000, more than the straight-line $480,000 ÷ 4 = $120,000. That leaves $480,000 - $240,000 = $240,000.\n\n**$255,000.** This takes the revenue-based $90,000 in Year 1, leaving $510,000, then $510,000 × 50% = $255,000 in Year 2. The straight-line amount is a floor, so Year 1 amortization can be no less than $120,000.\n\n**$276,000.** This gets Year 1 right but divides Year 2 revenue by the original $2,000,000: $480,000 × 42.5% = $204,000. Each year's ratio uses current revenue over current plus expected future revenue, which at the start of Year 2 is $2,000,000 - $300,000 = $1,700,000.\n\n**$360,000.** This amortizes $120,000 a year on a straight-line basis, the method for internal-use software. For software to be sold, straight-line is only the floor, and in Year 2 the revenue-based amount, $240,000, is greater.\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Unamortized cost, beginning | $600,000 | $480,000 |\n| Revenue-based | $90,000 | $240,000 |\n| Straight-line | $120,000 | $120,000 |\n| Amortization (greater) | $120,000 | $240,000 |\n| Unamortized cost, end | $480,000 | $240,000 |",
+      "text": "The answer is $240,000. Each year, software to be sold is amortized at the greater of a revenue-based amount and a straight-line amount, using the unamortized cost at the start of the year.\n\n**$240,000.** This is the answer. Year 1: revenue-based $600,000 × ($300,000 ÷ $2,000,000) = $90,000 is below straight-line $600,000 ÷ 5 = $120,000, leaving $480,000. Year 2: expected revenue is $2,000,000 - $300,000 = $1,700,000. So $480,000 × ($850,000 ÷ $1,700,000) = $240,000 beats $480,000 ÷ 4 = $120,000, leaving $240,000.\n\n**$255,000.** This uses $90,000 in Year 1, leaving $600,000 - $90,000 = $510,000, then takes 50%. Straight-line is a floor, so Year 1 amortization is at least $120,000.\n\n**$276,000.** This divides Year 2 revenue by the original $2,000,000: $480,000 × 42.5% = $204,000. The ratio uses current plus expected future revenue.\n\n**$360,000.** This amortizes a flat $120,000 a year. Here straight-line is only the floor, and Year 2's revenue-based $240,000 is greater.",
       "followups": [
         "When does the revenue-based amount usually win?",
         "What if Year 2 revenue had been only $200,000?",
         "Why use the unamortized cost instead of the original cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01488.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01488.mcq-explain-choices": 1,
+    "MCQ-BAR-01488.mcq-explain-choices": 2,
     "MCQ-BAR-01488.mcq-concept": 1,
     "MCQ-BAR-01488.mcq-steps": 1
   }

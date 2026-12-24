@@ -3,33 +3,33 @@
   "hash": "4f8a29430410",
   "answers": [
     {
-      "id": "MCQ-ISC-00209.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00209.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reconciling each Amount to its lines regularly. A stored total is safe only if it stays equal to its parts, and because Panda's clerks can edit both tables, only a regular reconciliation, with its exceptions followed up, shows whether it does.\n\n**`CHECK (Amount > 0)` on Invoices.Amount.** The check keeps each total positive, a sensible domain rule, but a positive total can still differ from the sum of its lines. A `CHECK` sees only the row being saved, so it cannot compare the total with rows in InvoiceLines at all.\n\n**A `UNIQUE` constraint on Invoices.Amount.** `UNIQUE` is for alternate keys, and an invoice total is not one. Two invoices can have the same total, so the constraint would refuse the second, and it does nothing to keep totals equal to their lines.\n\n**Reconciling each Amount to its lines regularly.** This is the answer. The chapter's question about redundancy is not \"is this normalized?\" but \"is it deliberate, documented in the dictionary, and reconciled?\" Panda's redundancy is deliberate, for faster statements and agings. A reconciliation query lists each invoice whose Amount differs from the sum of its lines, and a second test looks for invoices with no lines at all, which an inner join would miss.\n\n**Dropping InvoiceLines and keeping only the totals.** This removes the redundancy by throwing away the detail of what was sold, which billing, inventory, and sales analysis need. The lines are the facts and the totals the copy, so this keeps the wrong one.",
+      "text": "The answer is reconciling each Amount to its lines regularly. Clerks can edit both tables, so only a regular comparison shows whether the stored total still equals its parts.\n\n**`CHECK (Amount > 0)` on Invoices.Amount.** A positive total can still be wrong. A `CHECK` sees only the row being saved, not the lines.\n\n**A `UNIQUE` constraint on Invoices.Amount.** It would refuse two invoices with the same total, which is legitimate. It compares nothing with the lines.\n\n**Reconciling each Amount to its lines regularly.** This is the answer. A query lists each invoice whose Amount differs from its lines, and another finds invoices with no lines. Exceptions are followed up.\n\n**Dropping InvoiceLines and keeping only the totals.** This throws away the detail of what was sold. The lines are the facts; the total is the copy.",
       "followups": [
         "Could a trigger keep Amount equal to its lines?",
         "What should the data dictionary say about Amount?",
         "Why is a warehouse star schema treated differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00209.mcq-concept.v1",
+      "id": "MCQ-ISC-00209.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when deliberate redundancy is acceptable, and which control makes it so.\n\nThe idea: normalization stores each fact once, but some designs store a fact twice on purpose, usually so that reading is faster. Panda keeps each invoice's total in Invoices.Amount so statements and agings do not have to add up lines every time. That is denormalization. It is not a deficiency in itself; the risk is that the two copies drift apart.\n\nThe rule the chapter gives: when you find redundancy, ask whether it is deliberate, documented in the dictionary, and reconciled. Where the copies are loaded by a controlled process and never edited, as in a warehouse's star schema, they cannot drift. Where users can edit them, something must test that they still agree.\n\nPanda's case is the second kind. Clerks can edit both Invoices and InvoiceLines, so a total and its lines can disagree. No single-row constraint can catch that, because a `CHECK` sees only the row being saved and the lines are rows in another table. What works is a regular reconciliation: a query that lists each invoice whose Amount differs from the sum of its lines, plus a test for invoices with no lines at all, with every exception followed up.\n\n| Control | Shows whether Amount equals its lines? |\n|---|---|\n| `CHECK (Amount > 0)` | No: tests one row's value |\n| `UNIQUE` on Amount | No: and it refuses equal totals, which are legitimate |\n| Regular reconciliation | Yes |\n| Dropping InvoiceLines | No: it removes the redundancy and the detail with it |\n\nSo the control is reconciling each Amount to its lines regularly. See [When Denormalization Is Deliberate](/isc/data-management/normalization-and-database-review#when-denormalization-is-deliberate).",
+      "text": "Some designs store a fact twice on purpose, usually so reading is faster. That is **denormalization**. It is not a flaw in itself. The risk is that the two copies drift apart.\n\nSo ask whether the redundancy is deliberate, documented in the data dictionary, and reconciled. Copies that a controlled process loads and nobody edits cannot drift. Panda's clerks can edit both tables, so its totals can.\n\nNo single-row constraint can compare a total with rows in another table. A regular reconciliation can. See [When Denormalization Is Deliberate](/isc/data-management/normalization-and-database-review#when-denormalization-is-deliberate).",
       "followups": [
         "When is a warehouse's denormalized table not a deficiency?",
         "What would the reconciliation query look like?",
         "Why can't a CHECK constraint compare two tables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00209.mcq-explain-choices": 1,
-    "MCQ-ISC-00209.mcq-concept": 1,
+    "MCQ-ISC-00209.mcq-explain-choices": 2,
+    "MCQ-ISC-00209.mcq-concept": 2,
     "MCQ-ISC-00209.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "c7468dc18066",
   "answers": [
     {
-      "id": "MCQ-FAR-00918.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00918.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Debit cash $2,600; credit accounts payable $2,600.\" Voiding the check reverses the payment: the cash returns to the books, and the debt the check was meant to pay comes back.\n\n**Debit accounts payable $2,600; credit cash $2,600.** This records the payment a second time. The check was recorded when it was written in Year 1, with a debit to accounts payable and a credit to cash. Voiding it reverses that entry, which increases cash.\n\n**Debit cash $2,600; credit miscellaneous income $2,600.** Voiding the check does not cancel the debt. A liability is removed only when it is paid or the creditor legally releases Bear, and the unclaimed property law will require Bear to remit the amount to the state.\n\n**Debit cash $2,600; credit supplies expense $2,600.** Bear received and used the supplies, so their cost stands. Only the payment is undone, and the debt it was meant to settle comes back.\n\n**Debit cash $2,600; credit accounts payable $2,600.** This is the answer. Bear again owes the $2,600, to the supplier's owners or, if they are never found, to the state.\n\nOn the reconciliation, both sides move together: the check leaves the outstanding list, which raises the adjusted bank balance by $2,600, and the entry raises the book balance by the same $2,600. Bear carries the liability until it pays the supplier's owners or remits the amount to the state, and either payment settles it.",
+      "text": "The answer is \"Debit cash $2,600; credit accounts payable $2,600.\" Voiding the check reverses the original payment: the cash returns, and the debt comes back.\n\n**Debit accounts payable $2,600; credit cash $2,600.** This repeats the entry made when the check was written in Year 1. It records the payment a second time.\n\n**Debit cash $2,600; credit miscellaneous income $2,600.** Voiding a check does not cancel the debt. A liability is removed only when it is paid or the creditor legally releases Bear.\n\n**Debit cash $2,600; credit supplies expense $2,600.** Bear received and used the supplies, so their cost stands. Only the payment is undone.\n\n**Debit cash $2,600; credit accounts payable $2,600.** This is the answer. Bear still owes $2,600, to the supplier's owners or, under state unclaimed property law, to the state.",
       "followups": [
         "What entry does Bear make when it remits to the state?",
         "How long should a check stay on the outstanding list?",
         "Why is the liability not simply written off as income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00918.mcq-concept.v1",
+      "id": "MCQ-FAR-00918.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "A stale check is one that has been outstanding a long time, often six months or more, because the payee lost it or never cashed it. Banks are not required to pay checks more than six months old, and many companies void them.\n\nVoiding does two things. It takes the check off the outstanding list, and it puts the cash back on the books, reversing the entry made when the check was written. What it does not do is cancel the debt. The chapter's rule is that a liability is removed only when it is paid or the creditor legally releases the debtor. A payee who never cashed a check has not released anyone, so the void reinstates the payable (or records a liability for unclaimed property), never income.\n\nBear's check 1874 paid a supplier's invoice already recorded in accounts payable, so the void is:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 2,600\nCr. Accounts payable[l] 2,600\n```\n\nIf the supplier's owners cannot be found, state unclaimed property law requires the amount to be remitted to the state after a dormancy period, three years in Bear's state, and that remittance settles the liability. Until then the $2,600 stays on the books as a liability.\n\nThe other credits fail for clear reasons. Income would treat the debt as forgiven, and supplies expense would undo a cost Bear did incur. Repeating the original entry would pay the invoice twice. See [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
+      "text": "A stale check has been outstanding a long time, often six months or more. Companies often void them.\n\nVoiding takes the check off the outstanding list and puts the cash back on the books. It does **not** cancel the debt. A liability is removed only when it is paid or the creditor legally releases the debtor. So the void restores the payable, or records unclaimed property, never income:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 2,600\nCr. Accounts payable[l] 2,600\n```\n\nThe debt stays until Bear pays the owners or, after three years in Bear's state, remits it to the state.\n\nSee [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
       "followups": [
         "How does a certified check differ from a stale one?",
         "What happens to the reconciliation when the check is voided?",
         "What if the supplier's owners turn up next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00918.mcq-explain-choices": 1,
-    "MCQ-FAR-00918.mcq-concept": 1,
+    "MCQ-FAR-00918.mcq-explain-choices": 2,
+    "MCQ-FAR-00918.mcq-concept": 2,
     "MCQ-FAR-00918.mcq-remember": 1
   }
 }

@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-matters.v1",
+          "id": "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-matters.v2",
           "preset": "card-matters",
-          "text": "A balance with no second record behind it is only a claim. If the ledger says customers owe $90,000 and nobody can name them, some of it may already have been paid, or may never have been owed, and assets are **overstated**.\n\nEach tool catches what the other cannot. Two records can agree at year-end because the same item is missing from both, and a rollforward built from sales and shipping records can show it. A rollforward can add up while an invoice is missing from the customer list, and only a comparison of the two records shows that nobody is being billed for it. Leave one out, and its kind of error stays in the statements.",
+          "text": "Each catches what the other misses. Two records can agree while both miss an item, which a rollforward from sales and shipping records can show. A rollforward can add up while a customer is missing from the list and never billed.",
           "followups": [
             "What outside evidence supports a reconciliation?",
             "Which errors would neither one catch?",
@@ -45,7 +45,7 @@
       "versions": {
         "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-plain": 1,
         "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-example": 1,
-        "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-matters": 1
+        "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-matters": 2
       }
     },
     {
@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-example.v1",
+          "id": "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. finds four differences in its year-end reconciliations:\n\n| Difference | Entry? |\n|---|---|\n| A $700 credit memo never reached the ledger | Yes: ledger error |\n| A January 3 customer payment was recorded in December | Yes: cutoff error |\n| An invoice was typed into the customer list twice | No: delete the copy |\n| A December 31 deposit reached the bank on January 2 | No: list it until it clears |\n\nThe second and fourth both look like \"a matter of a few days\". The difference is whose date is wrong. Bear received the deposit money in December, so its books are right. It received the January payment in January, so its books are not.",
+          "text": "Bear Co. finds four differences at year-end:\n\n| Difference | Entry? |\n|---|---|\n| A $700 credit memo never reached the ledger | Yes: ledger error |\n| A January 3 customer payment was recorded in December | Yes: cutoff error |\n| An invoice was typed into the customer list twice | No: delete the copy |\n| A December 31 deposit reached the bank on January 2 | No: list it until it clears |\n\nFor the last two dates, Bear got the deposit money in December, so its books are right. It got the January payment in January, so they are not.",
           "followups": [
             "What entry corrects the January payment?",
             "What if the deposit never clears?",
@@ -326,7 +326,7 @@
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-plain": 1,
-        "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-example": 1,
+        "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-example": 2,
         "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-matters": 1
       }
     },
@@ -723,9 +723,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps.v1",
+          "id": "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the true amount.** The check was written for $680, and that is what the bank pays.\n2. **Measure the error.** $860 - $680 = $180 too much taken out of the books.\n3. **Choose the direction.** The books removed too much cash, so **add $180** to the book balance.\n4. **Fix the other account.** Accounts payable was reduced by $860 rather than $680, so credit it for $180.\n\nThe usual slip is to subtract, on the feeling that a check error always lowers cash. Compare the two amounts instead: recorded too high means cash goes up, and recorded too low means it goes down. The $180 divides by 9, the mark of swapped digits.",
+          "text": "1. **Find the error.** $860 - $680 = $180 too much taken out.\n2. **Add it back to cash**, since the books removed too much.\n3. **Credit accounts payable** $180.\n\nRecorded too high means add to cash. Recorded too low means subtract.",
           "followups": [
             "What would the entry be for a check recorded at $608?",
             "Which side of the reconciliation does this go on?",
@@ -749,7 +749,7 @@
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.check-recorded-too-high.card-plain": 1,
-        "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps": 1,
+        "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps": 2,
         "far-reconciliations-and-rollforwards.check-recorded-too-high.card-matters": 1
       }
     },

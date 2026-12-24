@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00075.mcq-concept.v2",
+      "id": "MCQ-REG-00075.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question combines the standards for return positions with the substantial understatement penalty.\n\nIn plain English, the penalty is aimed at the part of an understatement that had no good support. So before testing whether an understatement is substantial, take out the items that were well supported, or disclosed with a reasonable basis. What is left is tested against the threshold, and if it is substantial, all of it is penalized.\n\nThe rules:\n\n- **Remove protected items first.** Items with substantial authority, and adequately disclosed items with a reasonable basis, come out of the understatement.\n- **Test what remains.** For an individual who does not claim the QBI deduction, it is substantial if it exceeds the greater of 10% of the correct tax or $5,000.\n- **Penalize all of it.** The 20% penalty applies to the whole remaining understatement, not just the excess over the threshold.\n\n| Step | Casey |\n|---|---|\n| Understatement before adjustments | $100,000 - $80,000 = $20,000 |\n| Less: position with substantial authority | (6,000) |\n| Understatement tested | $14,000 |\n| Threshold: greater of 10% × $100,000 or $5,000 | $10,000 |\n| Substantial? | Yes |\n| Penalty: 20% × $14,000 | $2,800 |\n\nThe $6,000 stays penalty-free: it had substantial authority, and Casey was not negligent. See [Accuracy-Related Penalties (§6662)](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662).",
+      "text": "The substantial understatement penalty reaches only the part of an understatement without good support.\n\n1. **Remove protected items:** those with substantial authority, and adequately disclosed items with a reasonable basis.\n2. **Test the rest.** For an individual without the QBI deduction, it is substantial if it exceeds the greater of 10% of the correct tax or $5,000.\n3. **Penalize all of it** at 20%, not just the excess.\n\nCasey's $6,000 is removed and escapes penalty, since she was not negligent either. See [Accuracy-Related Penalties (§6662)](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662).",
       "followups": [
         "What sources count toward substantial authority?",
         "Does disclosure help a tax shelter item?",
         "What is the threshold for most C corporations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00075.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00075.mcq-explain-choices": 2,
-    "MCQ-REG-00075.mcq-concept": 2,
+    "MCQ-REG-00075.mcq-concept": 3,
     "MCQ-REG-00075.mcq-steps": 2
   }
 }

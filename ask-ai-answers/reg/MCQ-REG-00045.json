@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00045.mcq-concept.v1",
+      "id": "MCQ-REG-00045.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the disciplinary process of a state board and where it ends.\n\nIn plain English, a board of accountancy is a government agency, so it gives a licensee a fair process before it acts, and its decisions can be challenged the way other government decisions are: in court.\n\nThe process runs in order:\n\n1. **Complaint.** It comes from a client, another CPA, a government agency, or the board's own review.\n2. **Investigation.** The board looks into it.\n3. **Notice and hearing.** If the board finds grounds, the licensee receives notice and an opportunity for a hearing.\n4. **Final decision.** The board decides the matter and imposes any sanction, from reprimand to revocation.\n5. **Court review.** A licensee who disagrees with the final decision can generally ask a court to review it.\n\nRiley has reached the end of step 4: after an investigation, notice, and a hearing, the board suspended her license for one year. Her next step is a court.\n\nThe other bodies have no place in this process. NASBA is the boards' association, the AICPA is a voluntary association that disciplines only its own members, and the SEC controls practice before the SEC. None of them can review, overturn, or reinstate a state license. So Riley can seek review in a court, which can review the board's final decision. See [The Process](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#the-process).",
+      "text": "A board of accountancy is a government agency, so it must follow a fair process, and its decisions can be challenged in court:\n\n1. **Complaint.** It comes from a client, another CPA, a government agency, or the board's own review.\n2. **Investigation.** The board looks into it.\n3. **Notice and hearing.** If the board finds grounds, the licensee receives notice and an opportunity for a hearing.\n4. **Final decision.** The board decides the matter and imposes any sanction, from reprimand to revocation.\n5. **Court review.** A licensee who disagrees with the final decision can generally ask a court to review it.\n\nRiley's case has reached the final decision, so the next step is a court. NASBA, the AICPA, and the SEC have no part in this process. See [The Process](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#the-process).",
       "followups": [
         "What grounds can lead to board discipline?",
         "Can a board act without offering a hearing?",
         "Could the AICPA also discipline Riley?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00045.mcq-explain-choices": 1,
-    "MCQ-REG-00045.mcq-concept": 1,
+    "MCQ-REG-00045.mcq-concept": 2,
     "MCQ-REG-00045.mcq-remember": 1
   }
 }

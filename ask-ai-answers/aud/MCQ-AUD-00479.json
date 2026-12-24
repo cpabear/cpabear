@@ -3,33 +3,33 @@
   "hash": "26805e75b7c4",
   "answers": [
     {
-      "id": "MCQ-AUD-00479.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00479.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"It is checked against the signed contracts before the team relies on it.\" Evidence produced by the firm's own software, including AI tools the firm has approved, is only as reliable as the data it used and the team's understanding of how it works. So the team checks the output against source documents, just as it would review a staff member's work.\n\n**It needs no testing, because the firm approved the tool before the audit began.** Firm approval shows the tool is acceptable to use. It does not show that the tool read Polar's 240 contracts correctly. A generative AI tool can misread a term or invent one, and approval in general says nothing about this particular output.\n\n**It is evidence independent of Polar, because the tool belongs to the audit firm.** The tool is the firm's, but the data are Polar's contracts. The output is only as reliable as those contracts and the tool's reading of them, so owning the tool does not make the list independent evidence.\n\n**It removes the need to understand how the tool works, because it reads every contract.** Reading every contract addresses completeness, but reading every contract does not make every reading correct. The team must still understand how the tool works and check what it produced.\n\n**It is checked against the signed contracts before the team relies on it.** This is the answer. The team agrees a sample of extracted terms, especially the term and monthly payment that drive the liability, to the signed contracts. Then it can use the verified list to recalculate Polar's lease liability.",
+      "text": "The answer is \"It is checked against the signed contracts before the team relies on it.\" The firm's own tools need checking too.\n\n**It needs no testing, because the firm approved the tool before the audit began.** Approval allows the tool to be used. It does not prove this output is right.\n\n**It is evidence independent of Polar, because the tool belongs to the audit firm.** The information still comes from Polar's contracts, so owning the tool adds no independence.\n\n**It removes the need to understand how the tool works, because it reads every contract.** Reading every contract does not mean reading each correctly.\n\n**It is checked against the signed contracts before the team relies on it.** This is the answer. The team agrees a sample of terms and payments to the contracts.",
       "followups": [
         "Which extracted fields matter most for the lease liability?",
         "How should the team confirm the tool read all 240 contracts?",
         "Would a staff member's lease list get the same review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00479.mcq-concept.v1",
+      "id": "MCQ-AUD-00479.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a point that is easy to forget: the reliability rules for technology-generated information apply to the **audit team's own tools** too.\n\nThe idea in plain English: an AI tool the firm has approved is a way of doing audit work faster. It is not a way to skip the work of making sure the result is right. A generative AI tool reading contracts can misread a term or invent one that is not there (a \"hallucination\"), and that risk does not depend on who owns the tool.\n\nThe chapter puts it this way: evidence produced by the firm's software, including AI tools the firm has approved, is only as reliable as the data it used and the team's understanding of how it works. The team checks a tool's output against source documents before relying on it, just as it would review a staff member's work.\n\n| Claim about the tool's output | Holds? | Why |\n|---|---|---|\n| Firm approval means no testing | No | Approval to use is not proof the output is right for Polar |\n| It is independent of Polar | No | The data are Polar's contracts |\n| Reading every contract removes the need to understand it | No | Reading every contract is not reading every contract correctly |\n| It is checked against signed contracts first | Yes | Output is only as reliable as data and understanding |\n\nFor Polar, the team agrees the extracted terms and payments for a sample of the 240 leases to the signed contracts, then uses the verified list to recalculate the liability. See [Applying the Four Attributes to an AI-Generated Schedule](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule).",
+      "text": "The reliability rules for technology-generated information apply to the audit team's own tools too. A firm-approved AI tool makes work faster, but the team must still make sure the result is right. Generative AI can misread a contract term or invent one, whoever owns the tool.\n\nSo output from the firm's software is only as reliable as the data it used and the team's understanding of how it works. The team checks it against source documents, just as it would review a staff member's work.\n\nFor Polar, that means agreeing terms and payments for a sample of the 240 leases to the signed contracts before recalculating the liability.\n\nSee [Applying the Four Attributes to an AI-Generated Schedule](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule).",
       "followups": [
         "Does the client's own AI tool get the same checks?",
         "What makes AI output \"plausible but wrong\"?",
         "Would effective controls over the tool reduce checking?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00479.mcq-explain-choices": 1,
-    "MCQ-AUD-00479.mcq-concept": 1,
+    "MCQ-AUD-00479.mcq-explain-choices": 2,
+    "MCQ-AUD-00479.mcq-concept": 2,
     "MCQ-AUD-00479.mcq-remember": 1
   }
 }

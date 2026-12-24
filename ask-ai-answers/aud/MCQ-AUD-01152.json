@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01152.mcq-concept.v1",
+      "id": "MCQ-AUD-01152.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the three SSARS engagements have in common, and what each adds. The SSARSs govern accounting and review services for nonissuers, and they form a ladder:\n\n| Engagement | Standard | Report | Assurance | Independence | Representation letter |\n|---|---|---|---|---|---|\n| Preparation | AR-C 70 | None; each page states that no assurance is provided | None | Not required | Not required |\n| Compilation | AR-C 80 | Compilation report | None | Not required, but a lack of it is disclosed | Not required |\n| Review | AR-C 90 | Review report | Limited | Required | Required |\n\nEach step up adds something: a compilation adds a report, and a review adds independence, procedures, limited assurance, and a management representation letter. Under all three sits the same foundation, a written engagement letter (or other suitable written agreement) signed by the accountant and by management or those charged with governance. All three also follow AR-C 60, the general principles section.\n\nBear has not chosen its engagement yet, so the only item it is sure to need is the one common to every rung: a written, signed engagement letter. See [Overview of Service Levels](/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels).",
+      "text": "The SSARSs cover three engagements for nonissuers, and each step up adds something:\n\n| Engagement | Report | Assurance | Independence | Representation letter |\n|---|---|---|---|---|\n| Preparation (AR-C 70) | None; each page states no assurance | None | Not required | Not required |\n| Compilation (AR-C 80) | Compilation report | None | Not required; a lack is disclosed | Not required |\n| Review (AR-C 90) | Review report | Limited | Required | Required |\n\nAll three require a written engagement letter, or other suitable written agreement, signed by the accountant and by management or those charged with governance. That is the one item Bear is sure to need. See [Overview of Service Levels](/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels).",
       "followups": [
         "What did SSARS 26 change in AR-C 60?",
         "Why does a review need a representation letter?",
         "Can a CPA who is not independent compile Bear's statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01152.mcq-explain-choices": 1,
-    "MCQ-AUD-01152.mcq-concept": 1,
+    "MCQ-AUD-01152.mcq-concept": 2,
     "MCQ-AUD-01152.mcq-remember": 1
   }
 }

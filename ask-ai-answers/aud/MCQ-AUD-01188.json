@@ -3,16 +3,16 @@
   "hash": "e3f44ca46160",
   "answers": [
     {
-      "id": "MCQ-AUD-01188.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01188.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to list the $1,400 and $2,900 differences and describe the threshold. The engaging party agreed in the engagement letter that differences under $1,000 need not be reported, so the report may leave out the $350 and $600 differences, but it must describe the threshold.\n\n**List all four differences, since materiality has no role in these engagements.** The premise is half right. Materiality does not decide which findings to report, and without an agreement every exception is reported, however small. But First Den Bank agreed to a $1,000 threshold, and the report may apply it.\n\n**List the $1,400 and $2,900 differences and describe the threshold.** This is the answer. The two differences of $1,000 or more are reported. The $350 and $600 differences fall below the agreed threshold and may be left out, and the report states the threshold, such as \"differences of less than $1,000 per item are not reported,\" so readers know smaller exceptions may exist.\n\n**List the $1,400 and $2,900 differences without mentioning the threshold.** This lists the right differences but hides the rule that filtered them. A reader would assume the two listed differences are the only ones the procedure found. An agreed threshold must be described in the report.\n\n**State that no difference was material to the inventory as a whole.** That is a conclusion about the inventory, which an agreed-upon procedures report never gives. Findings are reported as facts, and judging materiality is left to the users.",
+      "text": "The answer is to list the $1,400 and $2,900 differences and describe the threshold. First Den Bank agreed that differences under $1,000 need not be reported.\n\n**List all four differences, since materiality has no role in these engagements.** Without an agreement, every exception is reported. Here the bank agreed to a $1,000 threshold.\n\n**List the $1,400 and $2,900 differences and describe the threshold.** This is the answer. The $350 and $600 differences are below it, and stating the threshold tells readers smaller exceptions may exist.\n\n**List the $1,400 and $2,900 differences without mentioning the threshold.** Readers would think these were the only differences found. The threshold must be described.\n\n**State that no difference was material to the inventory as a whole.** That is a conclusion, which this report never gives. Users judge materiality.",
       "followups": [
         "Could Honeycomb & Hollow set the threshold on its own?",
         "What if the bank had agreed to a $500 threshold?",
         "How should each listed difference be described?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01188.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01188.mcq-explain-choices": 1,
+    "MCQ-AUD-01188.mcq-explain-choices": 2,
     "MCQ-AUD-01188.mcq-concept": 1,
     "MCQ-AUD-01188.mcq-remember": 1
   }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00046",
+  "hash": "f0a456969d60",
+  "answers": [
+    {
+      "id": "TBS-ISC-00046.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Sample sizes and conclusions come from how a control operates and what the sample shows. The firm's methodology sets the rules here.\n\n- **Scheduled controls.** How often the control runs sets the number of items.\n- **Event-driven controls.** The number of events in the period sets it.\n- **Automated controls.** Each condition is tested once, if change and access controls operated all period.\n- **Deviations.** One isolated deviation in 20 or 25 items calls for 15 more, which must be clean. Any deviation in 10 or fewer, or two or more in any sample, means failure.\n- **Reporting.** Every deviation is reported factually, with the number of items tested.\n\nFor Wrenfield, first decide which rule fits each control. See [Tolerable Deviations and Sample Sizes](/isc/soc-engagements/evaluating-soc-2-controls#tolerable-deviations-and-sample-sizes).",
+      "followups": [
+        "Why do automated controls need so few tests?",
+        "Why report a deviation if the control passed?",
+        "How is a deviation's cause investigated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00046.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The sizes come from the Sampling Methodology, and the facts come from the two control exhibits.\n\n1. **W-1 (C2 in the first table).** The dashboard review is performed daily, so the schedule table calls for 25 items.\n2. **W-2 and W-3 (C3, C4).** Weekly calls for 5 reports, and monthly calls for 2 scans.\n3. **W-4 (C5).** It is automated with two conditions, password length and lockout, so 2 tests. Change and access controls had no exceptions.\n4. **W-5 (C6).** It runs per new user, and 38 users falls in the 6 to 50 band, so test 10.\n5. **W-6 (B2, C2 in the second table).** One isolated deviation in 25, then 15 clean items: Operated effectively. Report it: \"Exception noted. For 1 of the 40 days sampled, there was no evidence that the backup job results were reviewed.\"\n6. **W-7 (B3, C3).** One missed review in a sample of 2 means it Did not operate effectively. Report: \"Exception noted. For 1 of the 2 quarters sampled (April 1 to June 30, Year 2), the access review was not performed.\"\n7. **W-8 (B4).** One isolated deviation in 25, with no extra items yet: Test 15 more items before concluding.",
+      "followups": [
+        "What makes a deviation's cause isolated?",
+        "Why not report management's corrective action?",
+        "Why can't a sample of 2 absorb a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00046.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Sampling Methodology.** Use the scheduled table for controls on a calendar and the event table for controls triggered by events. The automated-controls note matters for W-4, with its condition. The deviation and results rules drive the second table.\n\n**Controls Not Yet Tested.** For each control, note whether it runs on a schedule, per event, or automatically. Take the frequency for scheduled ones and the population for per-event ones. For W-4, count the conditions the settings handle.\n\n**Test Results to Date.** The note above the table matters for W-4. For W-6 to W-8, note items tested, the deviation and its cause, and whether more items were drawn. Then check each result wording against the rule on factual reporting.",
+      "followups": [
+        "What are general IT controls?",
+        "How does sample size depend on control frequency?",
+        "Who writes the results of tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00046.tbs-concept": 1,
+    "TBS-ISC-00046.tbs-steps": 1,
+    "TBS-ISC-00046.tbs-exhibits": 1
+  }
+}

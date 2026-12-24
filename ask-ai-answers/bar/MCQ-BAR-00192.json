@@ -3,33 +3,33 @@
   "hash": "a843051842cf",
   "answers": [
     {
-      "id": "MCQ-BAR-00192.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00192.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that orders shipped explain 64% of the variation in monthly shipping cost. R² is the coefficient of determination: the share of the variation in the dependent variable (shipping cost) that the independent variable (orders shipped) explains.\n\n**Orders shipped explain 64% of the variation.** This is the answer. An R² of 0.64 means 64% of the month-to-month swings in shipping cost move with orders. The other 36% comes from factors the model leaves out.\n\n**The correlation coefficient is 0.64.** This confuses R² with the correlation coefficient, r. The correlation coefficient is the square root of R²: the square root of 0.64 is 0.80, positive because cost rises with orders.\n\n**About 36% of shipping cost is fixed.** This reads the unexplained 36% of the variation as the fixed share of cost. The fixed component is the $6,000 intercept. At 3,500 orders, the middle of the data, predicted cost is $6,000 + $4.20 × 3,500 = $20,700, so the fixed part is about 29%. R² says nothing about how cost splits between fixed and variable.\n\n**A month with 9,000 orders should cost about $43,800.** The arithmetic follows the formula, $6,000 + $4.20 × 9,000 = $43,800, but 9,000 orders is far outside the 2,000 to 5,000 orders the model was fitted on. The cost formula is reliable only within that range.",
+      "text": "The answer is that orders shipped explain 64% of the variation in monthly shipping cost. That is what R² measures.\n\n**Orders shipped explain 64% of the variation.** This is the answer. The other 36% comes from factors outside the model.\n\n**The correlation coefficient is 0.64.** The correlation coefficient is the square root of R², or 0.80.\n\n**About 36% of shipping cost is fixed.** R² says nothing about fixed versus variable cost. The fixed part is the $6,000 intercept.\n\n**A month with 9,000 orders should cost about $43,800.** The arithmetic works, but 9,000 is far outside the 2,000 to 5,000 range of the data.",
       "followups": [
         "What would a month with 4,000 orders cost?",
         "Does a high R² prove orders cause the cost?",
         "What does a t-statistic on the slope tell me?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00192.mcq-concept.v1",
+      "id": "MCQ-BAR-00192.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to read a simple regression. Regression fits a line, Y = a + bX, using every observation, so it gives a cost formula: the intercept a is the fixed component and the slope b is the variable rate. Kodiak's formula is Shipping cost = $6,000 + $4.20 × Orders.\n\nTwo statistics describe how well the line fits:\n\n| Statistic | Range | What it measures | Kodiak |\n|---|---|---|---|\n| Correlation coefficient, r | -1 to +1 | Strength and direction of the relationship | 0.80 |\n| Coefficient of determination, R² | 0 to 1 | Share of the variation in Y that X explains | 0.64 |\n\nr is the square root of R², with the sign of the slope: cost rises with orders, so r is positive.\n\nTwo cautions limit what any regression supports. The formula is reliable only within the range of the data, here 2,000 to 5,000 orders a month, so it says little about 9,000. And a strong fit shows that two things move together, not that one causes the other.\n\nSo the conclusion the output supports is the plain reading of R²: orders shipped explain 64% of the variation in monthly shipping cost. See [Forecasting Techniques](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#forecasting-techniques).",
+      "text": "Regression fits a cost formula, Y = a + bX: a is the fixed cost and b the variable rate.\n\n| Statistic | Range | What it measures | Kodiak |\n|---|---|---|---|\n| Correlation coefficient, r | -1 to +1 | Strength and direction of the relationship | 0.80 |\n| Coefficient of determination, R² | 0 to 1 | Share of the variation in Y that X explains | 0.64 |\n\nr is the square root of R², with the sign of the slope. The formula is reliable only within the data's range. And a strong fit shows two things move together, not that one causes the other.\n\nSee [Forecasting Techniques](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#forecasting-techniques).",
       "followups": [
         "How is regression better than the high-low method?",
         "What if the scatter plot showed a curve?",
         "Could the correlation coefficient be negative here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00192.mcq-explain-choices": 1,
-    "MCQ-BAR-00192.mcq-concept": 1,
+    "MCQ-BAR-00192.mcq-explain-choices": 2,
+    "MCQ-BAR-00192.mcq-concept": 2,
     "MCQ-BAR-00192.mcq-remember": 1
   }
 }

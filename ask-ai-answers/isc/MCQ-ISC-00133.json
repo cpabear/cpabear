@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00133.mcq-concept.v1",
+      "id": "MCQ-ISC-00133.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between two data quality dimensions that are easy to confuse: validity and accuracy.\n\nThe idea: a value can look right and be wrong. **Validity** asks whether a value fits its required format, type, and range, which an input check can test. **Accuracy** asks whether the value matches the real world, which no format rule can know.\n\n| Dimension | Question it asks | Can an input check test it? |\n|---|---|---|\n| Validity | Does the value fit its format, type, and range? | Yes |\n| Accuracy | Does the value match the real world? | No; it needs a comparison with a source |\n\nThe chapter's rule: validity is not accuracy. A value can pass every format and range rule and still be wrong, so input validation alone cannot ensure accuracy, which needs a comparison with a source document or another independent check.\n\nBear's credit limit shows the gap. The system requires a whole-dollar amount from $1,000 to $100,000, and $80,000 meets that rule, so the value is valid and the check accepts it. But the credit manager approved $8,000, so the value is inaccurate. Completeness and uniqueness are not in question: the limit is present and recorded once. So the dimension that failed is accuracy, and the control that catches it is a review of new and changed limits against the approved credit applications, by someone other than the clerk. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
+      "text": "A value can pass every check and still be wrong.\n\n| Dimension | Question it asks | Can an input check test it? |\n|---|---|---|\n| Validity | Does the value fit its format, type, and range? | Yes |\n| Accuracy | Does the value match the real world? | No; it needs a comparison with a source |\n\nSo input validation alone cannot ensure accuracy. That takes a source document or other independent check. Bear's $80,000 fits the allowed range but not the $8,000 approved. A review of new and changed limits against approved applications, by someone else, would catch it. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
       "followups": [
         "What are the six data quality dimensions?",
         "Why should someone other than the clerk do the review?",
         "Can two systems agree and both be inaccurate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00133.mcq-explain-choices": 1,
-    "MCQ-ISC-00133.mcq-concept": 1,
+    "MCQ-ISC-00133.mcq-concept": 2,
     "MCQ-ISC-00133.mcq-remember": 1
   }
 }

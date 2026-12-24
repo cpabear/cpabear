@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00510.mcq-steps.v1",
+      "id": "MCQ-FAR-00510.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the fixed price.** $400,000.\n2. **Identify the variable consideration.** The $50,000 bonus depends on delivery by June 30, Year 1.\n3. **Pick the estimation method.** The bonus is earned in full or not at all, two outcomes, so use the most likely amount.\n4. **Estimate it.** An 80% chance makes earning it the most likely outcome: $50,000.\n5. **Apply the constraint.** Grizzly concluded that including the bonus will not lead to a significant reversal, so all $50,000 stays in.\n6. **Remove third-party amounts.** The $24,000 of sales tax belongs to the state, so it is excluded.\n7. **Add.** $400,000 + $50,000 = $450,000.\n\nOn the exam, \"earned in full or not at all\" points to the most likely amount. The probability only tells you which outcome is more likely; multiplying the bonus by it gives the expected value, the wrong method here.",
+      "text": "1. **Start with the fixed price.** $400,000.\n2. **Estimate the bonus.** It is all or nothing, so use the most likely amount, $50,000 (80% chance).\n3. **Apply the constraint.** It does not limit the bonus.\n4. **Exclude sales tax.** $24,000 belongs to the state.\n5. **Total.** $400,000 + $50,000 = **$450,000**.",
       "followups": [
         "What would the price be under the expected value method?",
         "What if the constraint were not met?",
         "How is a changed transaction price allocated later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00510.mcq-explain-choices": 1,
     "MCQ-FAR-00510.mcq-concept": 1,
-    "MCQ-FAR-00510.mcq-steps": 1
+    "MCQ-FAR-00510.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "4849f238ff8c",
   "answers": [
     {
-      "id": "MCQ-AUD-00928.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00928.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that communicating the matters does not alter the opinion. The section's introduction says: \"The communication of critical audit matters does not alter in any way our opinion on the financial statements, taken as a whole.\"\n\n**That the firm expresses a separate opinion on the goodwill balance.** The section says the opposite. The same sentence continues: \"and we are not, by communicating the critical audit matters below, providing separate opinions on the critical audit matters or on the accounts or disclosures to which they relate.\" There is one opinion, on the statements as a whole.\n\n**That the goodwill assessment contains a material misstatement.** A critical audit matter is not a finding of error. It is a matter that relates to material accounts or disclosures and involved especially challenging, subjective, or complex auditor judgment. Bear's goodwill assessment qualifies because management's discounted cash flow model rests on significant assumptions about revenue growth, operating margins, and the discount rate. And the opinion here is unqualified, which it could not be with a material misstatement left in the statements.\n\n**That management selected the matters the section communicates.** The auditor determines the critical audit matters. They come from the matters communicated or required to be communicated to the audit committee, and the choice of which to report is the auditor's, not management's.\n\n**That communicating the matters does not alter the opinion.** This is the answer. Critical audit matters explain where the audit was hardest. They add information about the audit; they do not qualify, weaken, or add to the opinion on the financial statements.",
+      "text": "The answer is that communicating the matters does not alter the opinion. The section's introduction says so.\n\n**That the firm expresses a separate opinion on the goodwill balance.** The section says the opposite: no separate opinions are given on critical audit matters or related accounts or disclosures.\n\n**That the goodwill assessment contains a material misstatement.** A critical audit matter is not an error finding. It involved especially challenging, subjective, or complex judgment about material accounts or disclosures.\n\n**That management selected the matters the section communicates.** The auditor selects them, from matters communicated or required to be communicated to the audit committee.\n\n**That communicating the matters does not alter the opinion.** This is the answer. The matters describe where the audit was hardest; they do not qualify or add to the opinion.",
       "followups": [
         "What does each critical audit matter describe?",
         "Where do critical audit matters come from?",
         "Does a qualified issuer report still include critical audit matters?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00928.mcq-concept.v1",
+      "id": "MCQ-AUD-00928.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a critical audit matter is and what the Critical Audit Matters section says about it.\n\nIn plain English: critical audit matters give readers a look inside the audit at the areas that took the most difficult judgment. They are not warnings, findings, or mini-opinions. The section's introduction says so in two statements.\n\nAs Bear's sample report states it, critical audit matters are matters arising from the current-period audit that:\n\n- were communicated or required to be communicated to the audit committee, and\n- relate to accounts or disclosures that are material to the statements, and\n- involved especially challenging, subjective, or complex auditor judgment.\n\nThe introduction then states that communicating them does not alter in any way the opinion on the financial statements, taken as a whole, and that the firm is not providing separate opinions on the matters or on the accounts or disclosures to which they relate. Each matter then describes what it is, why it is a critical audit matter, and how the audit addressed it.\n\nFor Bear's Retail reporting unit, the matter describes the goodwill and management's fair value model, explains that auditing its assumptions took a high degree of auditor judgment and valuation specialists, and lists the procedures performed. None of that changes the unqualified opinion. See [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
+      "text": "Critical audit matters show readers where the audit took the hardest judgment. They are not warnings or separate opinions. They are matters from the current audit that:\n\n- were communicated, or required to be communicated, to the audit committee,\n- relate to material accounts or disclosures, and\n- involved especially challenging, subjective, or complex auditor judgment.\n\nEach matter says what it is, why it is critical, and how the audit addressed it. The introduction states that communicating them does not alter the opinion. See [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
       "followups": [
         "Why is the goodwill assessment a critical audit matter?",
         "Can a critical audit matter replace a modified opinion?",
         "Which reports do not need critical audit matters?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00928.mcq-explain-choices": 1,
-    "MCQ-AUD-00928.mcq-concept": 1,
+    "MCQ-AUD-00928.mcq-explain-choices": 2,
+    "MCQ-AUD-00928.mcq-concept": 2,
     "MCQ-AUD-00928.mcq-remember": 1
   }
 }

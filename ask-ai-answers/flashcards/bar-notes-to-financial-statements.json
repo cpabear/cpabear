@@ -6,9 +6,9 @@
       "hash": "089fe419f612",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.notes-vs-rsi.card-plain.v1",
+          "id": "bar-notes-to-financial-statements.notes-vs-rsi.card-plain.v2",
           "preset": "card-plain",
-          "text": "Think of a used car listing. The specifications and the small print under them are part of the offer, and the seller vouches for both. A separate sheet about fuel costs over the past ten years helps you judge the car, but nobody vouches for it in the same way.\n\nThe notes are the small print. The totals cannot be understood without them, so they count as part of the statements, and the auditor's opinion covers them.\n\nRSI is the extra sheet. GASB insists that a government provide it, but it surrounds the statements and is not one of them, so the auditor does much less work on it.",
+          "text": "Notes are like the small print that completes a used car listing: the statements cannot be understood without them, so the auditor's opinion covers them. RSI is like an extra sheet of fuel costs over past years. GASB requires it, but it is outside the statements and gets much less auditing.",
           "followups": [
             "Which schedules come after the notes as RSI?",
             "What are the three parts of the basic statements?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "bar-notes-to-financial-statements.notes-vs-rsi.card-plain": 1,
+        "bar-notes-to-financial-statements.notes-vs-rsi.card-plain": 2,
         "bar-notes-to-financial-statements.notes-vs-rsi.card-example": 1,
         "bar-notes-to-financial-statements.notes-vs-rsi.card-matters": 1
       }
@@ -241,9 +241,9 @@
       "hash": "2075ddd4db07",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-plain.v1",
+          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-plain.v2",
           "preset": "card-plain",
-          "text": "A city lets a private hospital use its name to sell bonds, because debt issued by a government can carry a lower, tax-free interest rate. The hospital gets the money and makes the payments. The city's name is on the paper, but the debt is really the hospital's.\n\nSo the city reports no debt, unless it will probably end up paying.\n\nEven a promise to help if things go wrong is not enough. Compare it to telling a friend that you will chip in if they lose their job. You owe nothing while they are working. It becomes your problem once it looks likely that they cannot pay.",
+          "text": "A city lets a private hospital borrow in its name to get tax-free rates. The hospital gets the money and pays, so the debt is really its own. The city records no liability unless it will more likely than not have to pay. A promise to help if needed is not enough.",
           "followups": [
             "What must the notes say if there is no liability?",
             "What is a limited commitment?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "bar-notes-to-financial-statements.conduit-debt-liability.card-plain": 1,
+        "bar-notes-to-financial-statements.conduit-debt-liability.card-plain": 2,
         "bar-notes-to-financial-statements.conduit-debt-liability.card-example": 1,
         "bar-notes-to-financial-statements.conduit-debt-liability.card-matters": 1
       }

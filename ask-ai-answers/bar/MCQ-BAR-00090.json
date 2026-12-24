@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00090.mcq-concept.v1",
+      "id": "MCQ-BAR-00090.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the first step of a production cost report: accounting for the physical flow of units before any equivalent units are computed.\n\nThe physical flow balances like any inventory account. What the department had to work with equals where those units went:\n\n| Units to account for | Units | Units accounted for | Units |\n|---|---:|---|---:|\n| Beginning work in process | 2,500 | Completed from beginning work in process | 2,500 |\n| Started in September | 22,000 | Started and completed | 18,500 |\n| | | Ending work in process | 3,500 |\n| **Total** | **24,500** | **Total** | **24,500** |\n\nThe 21,000 units completed come from two sources. The 2,500 beginning units were started in August and finished in September. The rest, 18,500, were both started and completed in September. The quickest route is to start from the units started: 22,000 started - 3,500 still in process = 18,500.\n\nThe split matters for FIFO, which costs the beginning units separately from the units started and completed. Percentages of completion play no part in this step; they enter only when physical units are converted to equivalent units. See [Worked Example: Polar Inc. Mixing Department](/bar/business-analysis-historical/costing-methods#worked-example-polar-inc-mixing-department).",
+      "text": "The physical flow of units must balance:\n\n| To account for | Units | Accounted for | Units |\n|---|---:|---|---:|\n| Beginning work in process | 2,500 | Completed from beginning | 2,500 |\n| Started in September | 22,000 | Started and completed | 18,500 |\n| | | Ending work in process | 3,500 |\n| **Total** | **24,500** | **Total** | **24,500** |\n\n**Started and completed** = units started - units in ending work in process. Percentages of completion matter only for equivalent units.\n\nSee [Worked Example: Polar Inc. Mixing Department](/bar/business-analysis-historical/costing-methods#worked-example-polar-inc-mixing-department).",
       "followups": [
         "What comes after the physical flow in the report?",
         "How are the 2,500 beginning units costed under FIFO?",
         "What are weighted average equivalent units of conversion here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00090.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00090.mcq-explain-choices": 1,
-    "MCQ-BAR-00090.mcq-concept": 1,
+    "MCQ-BAR-00090.mcq-concept": 2,
     "MCQ-BAR-00090.mcq-steps": 1
   }
 }

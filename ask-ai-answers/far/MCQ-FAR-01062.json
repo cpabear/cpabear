@@ -3,16 +3,16 @@
   "hash": "f3d0caec70b4",
   "answers": [
     {
-      "id": "MCQ-FAR-01062.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01062.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $80,000. Cash paid for interest starts with interest expense, removes its noncash part, and adjusts for the change in interest payable; here the premium's amortization and the decrease in the payable are both added.\n\n**$70,000.** This subtracts the $5,000 of premium amortization, the way discount amortization is handled: $72,000 - $5,000 + $3,000. A discount makes interest expense higher than the cash interest owed, so its amortization is subtracted. A premium does the opposite: interest expense is lower than the interest owed in cash, so its amortization is added.\n\n**$74,000.** This handles the premium correctly but subtracts the $3,000 decrease in interest payable: $72,000 + $5,000 - $3,000. A smaller payable at year-end means Polar paid the year's interest plus $3,000 left over from the year before, so the decrease is added.\n\n**$77,000.** This stops after the premium: $72,000 + $5,000. That is the interest owed in cash for the year, but cash paid also includes the $3,000 paydown of interest payable.\n\n**$80,000.** This is the answer: $72,000 + $5,000 + $3,000.\n\nThe $40,000 of income taxes paid is a separate disclosure required under the indirect method and does not enter the interest computation. No interest was capitalized, so there is nothing to remove for it.\n\n| Step | Amount |\n|---|---:|\n| Interest expense | $72,000 |\n| Add premium amortization | 5,000 |\n| Add decrease in interest payable | 3,000 |\n| Cash paid for interest | $80,000 |",
+      "text": "The answer is $80,000. Start with interest expense, add back the premium amortization, and add the $3,000 decrease in interest payable ($12,000 - $9,000).\n\n**$70,000.** This subtracts the premium amortization: $72,000 - $5,000 + $3,000. A premium makes expense lower than the cash interest, so add it.\n\n**$74,000.** This subtracts the payable decrease: $72,000 + $5,000 - $3,000. Paying down an old balance takes more cash, not less.\n\n**$77,000.** This stops after the premium: $72,000 + $5,000. It leaves out the $3,000 paid off.\n\n**$80,000.** This is the answer: $72,000 + $5,000 + $3,000.",
       "followups": [
         "How would $5,000 of discount amortization change the answer?",
         "Why is capitalized interest left out of the disclosure?",
         "How are income taxes paid computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01062.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01062.mcq-explain-choices": 1,
+    "MCQ-FAR-01062.mcq-explain-choices": 2,
     "MCQ-FAR-01062.mcq-concept": 1,
     "MCQ-FAR-01062.mcq-steps": 1
   }

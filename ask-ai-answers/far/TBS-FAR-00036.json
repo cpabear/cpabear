@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00036",
+  "hash": "0156c32059d0",
+  "answers": [
+    {
+      "id": "TBS-FAR-00036.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A liability is accrued at year-end only when a past event has created an obligation, not merely because a cost is expected.\n\n- **Pay.** Accrue wages earned. Vested vacation is accrued if payment is probable and estimable. Sick pay that does not vest need not be.\n- **Losses.** Self-insurers accrue claims already incurred, reported or not. Expected future storms create no liability.\n- **Exit costs.** A contract termination cost is recognized when the contract is terminated. One-time termination benefits that require service beyond the minimum retention period build up over that service.\n- **Bonus.** Follow the plan's base, here income after the bonus.\n\nEach draft line gets this test. See [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
+      "followups": [
+        "When must compensated absences be accrued?",
+        "Why can't a company reserve for future storms?",
+        "What are incurred but not reported claims?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00036.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Accrued wages (C2).** The Payroll and Benefits Summary shows 6 of the 10 days fell in Year 2: $180,000 × 6/10 = $108,000.\n2. **Vacation pay (C3).** The days vest, so the draft is right: 2,400 × $210 = $504,000.\n3. **Sick pay (C4).** It does not vest and the policy is not to accrue it, so enter 0.\n4. **Management bonus (C5).** The bonus comes after deducting itself. B = 10% × ($2,420,000 - B), so 1.10B = $242,000 and B = $220,000.\n5. **Medical claims (C6).** A self-insurer also accrues care already received but not yet claimed. Add it to the unpaid claims: $85,000 + $40,000 = $125,000.\n6. **Storm reserve (C7).** No damage occurred, and choosing not to insure creates no obligation. Enter 0.\n7. **Termination benefits (C8).** The Memo on Dalton Plant Closure shows employees must stay past the 60-day minimum. So spread $360,000 over November 1 to April 30, and accrue 2 of 6 months: $360,000 × 2/6 = $120,000.\n8. **Supply contract (C9).** Notice was given December 15, so the $45,000 penalty is owed at year-end. The $70,000 moving cost is expensed when incurred in Year 3.",
+      "followups": [
+        "Why is the bonus less than 10% of income?",
+        "How would sick pay differ if it vested?",
+        "Why aren't relocation costs accrued now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00036.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Draft Accrued Liabilities.** Use the balance and basis of each line as your starting point. The basis notes also give the vacation days, sick days, and daily pay. Test each basis against the other exhibits.\n\n**Payroll and Benefits Summary.** Use it for wages, vacation, sick days, the bonus formula, medical claims, and the property note. Note whether each benefit vests, and how much of the payroll period fell in Year 2.\n\n**Memo on Dalton Plant Closure.** This is for the last two rows. Note the dates of each notice and payment, and the minimum retention period. Decide whether the moving cost belongs in any row.",
+      "followups": [
+        "When is a liability for termination benefits recognized?",
+        "Which sick pay must be accrued?",
+        "How is a bonus based on income computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00036.tbs-concept": 1,
+    "TBS-FAR-00036.tbs-steps": 1,
+    "TBS-FAR-00036.tbs-exhibits": 1
+  }
+}

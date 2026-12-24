@@ -3,33 +3,33 @@
   "hash": "26761c817a75",
   "answers": [
     {
-      "id": "MCQ-ISC-00446.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00446.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is weaponization. The attacker has built a spreadsheet that exploits a flaw in the spreadsheet program Panda's purchasing staff use but has not yet sent it, so the most recent step completed is building the payload.\n\n**Delivery.** Delivery is sending the payload to the target, for example by email. The stem says the attacker has not yet sent the file to anyone at Panda, so delivery has not happened.\n\n**Exploitation.** Exploitation is the payload running on the victim's system. That cannot happen until someone at Panda receives and opens the file, which is two steps away.\n\n**Reconnaissance.** The two weeks spent studying Panda's website, press releases, and employees' social media profiles were reconnaissance, and that step is complete. But the attacker has done more since: building the malicious file came after it. The question asks for the step most recently completed.\n\n**Weaponization.** This is the answer. Weaponization is building the malicious payload. The attacker turned what reconnaissance revealed, that Panda's purchasing staff use an older version of a spreadsheet program, into a file made to look like a supplier's price list with code that exploits that version.\n\nThe Kill Chain's seven steps run reconnaissance, weaponization, delivery, exploitation, installation, command and control, and actions on objectives. Weaponization happens on the attacker's own systems, so Panda cannot see it. Its best chances to break the chain come at delivery, with email filtering and trained staff, and at exploitation, by patching the spreadsheet program.",
+      "text": "The answer is weaponization. The attacker has built a malicious spreadsheet but has not yet sent it.\n\n**Delivery.** This is sending the payload, for example by email. The file has not been sent.\n\n**Exploitation.** This is the payload running on the victim's system, which needs someone to receive and open the file.\n\n**Reconnaissance.** Studying Panda's website and social media was reconnaissance, but the attacker has since completed a later step.\n\n**Weaponization.** This is the answer. Weaponization is building the malicious payload. The attacker used what reconnaissance revealed to make a fake price list that exploits the old spreadsheet version.",
       "followups": [
         "What happens in the installation and command and control steps?",
         "How do the Kill Chain steps map to the blueprint's stages?",
         "Why can't Panda detect weaponization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00446.mcq-concept.v1",
+      "id": "MCQ-ISC-00446.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the Lockheed Martin Cyber Kill Chain, an older model that describes an attack's progression in seven steps:\n\n1. **Reconnaissance:** learning about the target.\n2. **Weaponization:** building the malicious payload.\n3. **Delivery:** sending it, for example by email.\n4. **Exploitation:** the payload runs on the victim's system.\n5. **Installation:** malware is installed to persist.\n6. **Command and control:** the compromised system contacts the attacker for instructions.\n7. **Actions on objectives:** stealing, changing, or destroying data.\n\nThe steps that confuse candidates are the early ones. Reconnaissance and weaponization both happen before anything reaches the target. The difference is that reconnaissance gathers information, while weaponization turns that information into a tool. Delivery is the moment the tool crosses over to the target.\n\nThe attacker targeting Panda spent two weeks on reconnaissance and learned that the purchasing staff use an older version of a spreadsheet program. Then the attacker built a spreadsheet, dressed up as a supplier's price list, with code that exploits a flaw in that version. That is weaponization. The file has not been sent, so delivery has not happened, and nothing can be exploited until someone opens it.\n\nThe model's lesson, which the blueprint's stages share, is that the earlier the defender breaks the chain, the less damage the attack does. Weaponization happens on the attacker's own systems, so Panda's first real chances are at delivery (email filtering and trained staff) and exploitation (patching the spreadsheet program). See [Stages of a Cyber-Attack](/isc/security/threats-and-attacks#stages-of-a-cyber-attack).",
+      "text": "The Lockheed Martin Cyber Kill Chain has seven steps:\n\n1. **Reconnaissance:** learning about the target.\n2. **Weaponization:** building the malicious payload.\n3. **Delivery:** sending it, for example by email.\n4. **Exploitation:** the payload runs on the victim's system.\n5. **Installation:** malware is installed to persist.\n6. **Command and control:** the compromised system contacts the attacker for instructions.\n7. **Actions on objectives:** stealing, changing, or destroying data.\n\nReconnaissance gathers information; weaponization turns it into a tool. Delivery is when the tool reaches the target. Panda cannot see weaponization, so its first chances to break the chain are at delivery (email filtering, trained staff) and exploitation (patching).\n\nSee [Stages of a Cyber-Attack](/isc/security/threats-and-attacks#stages-of-a-cyber-attack).",
       "followups": [
         "Which Kill Chain step has malware contacting the attacker?",
         "How would patching the spreadsheet program break the chain?",
         "Is reconnaissance easy for defenders to detect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00446.mcq-explain-choices": 1,
-    "MCQ-ISC-00446.mcq-concept": 1,
+    "MCQ-ISC-00446.mcq-explain-choices": 2,
+    "MCQ-ISC-00446.mcq-concept": 2,
     "MCQ-ISC-00446.mcq-remember": 1
   }
 }

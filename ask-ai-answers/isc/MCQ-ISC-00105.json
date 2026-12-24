@@ -3,33 +3,33 @@
   "hash": "1e529ba26697",
   "answers": [
     {
-      "id": "MCQ-ISC-00105.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00105.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the controller ties a system log of production changes to approved requests. When a small IT staff cannot separate writing changes from moving them into production, the compensating control is a detective review performed outside IT, working from the system's own record of every change.\n\n**The two employees review each other's changes before deploying them to production.** Peer review inside IT is not independent. Both reviewers work in IT, and both can still deploy whatever they like, so either one could deploy a change the other never saw. A review that the person being reviewed can go around does not compensate for the missing segregation.\n\n**The two employees sign an annual statement that they followed the change policy.** A signed statement is an assertion, not evidence. It would not reveal an unauthorized change; it would only record a claim that there were none.\n\n**The controller ties a system log of production changes to approved requests.** This is the answer. It has the three parts of the usual design. The system itself records every change to production in a log the IT employees cannot edit or switch off without a trace. Someone outside IT with enough authority, here the controller, reviews a report from that log and matches every change to an approved request. And the reviewer follows up on any change without a match and documents the review. A change that no one approved would surface.\n\n**The external auditor inspects a sample of change tickets at year-end.** The external auditor's work is not one of Bear's controls. And tickets show only the changes that were ticketed, not ones that bypassed the process, so this procedure starts from the wrong population too.\n\nThe key is a reviewer outside IT working from a record IT cannot control.",
+      "text": "The answer is that the controller ties a system log of production changes to approved requests. With only two IT staff, someone outside IT must check every change after it happens.\n\n**The two employees review each other's changes before deploying them to production.** Both can still deploy without the other, so the review is not independent.\n\n**The two employees sign an annual statement that they followed the change policy.** A signed claim is not evidence and reveals nothing.\n\n**The controller ties a system log of production changes to approved requests.** This is the answer. The log comes from the system, the reviewer is outside IT, and unmatched changes are followed up.\n\n**The external auditor inspects a sample of change tickets at year-end.** This is not Bear's control, and tickets miss changes that bypassed the process.",
       "followups": [
         "What should the system log of production changes include?",
         "How often should the controller perform the review?",
         "What if the log comes from the IT employees instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00105.mcq-concept.v1",
+      "id": "MCQ-ISC-00105.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests compensating controls when a small IT department cannot segregate duties.\n\nThe idea in plain English: segregation of duties assumes there are enough people to split the work. With one or two IT employees, the person who writes a change often has to move it into production too. Since prevention through separation is not possible, the organization relies on detection instead: someone independent checks afterward that every change was authorized.\n\nThe rule: the compensating control is usually a detective control performed by someone independent of IT. The usual design has three parts:\n\n1. **A trustworthy record.** The system itself logs every change to production, including program changes, parameter changes, and new or changed user accounts, in a log the IT staff cannot edit or switch off without that being recorded too.\n2. **An independent reviewer.** Someone outside IT with enough authority, such as the controller or CFO, receives a report generated from that log and matches every change to an approved change request.\n3. **Follow-up and evidence.** The reviewer investigates any change with no match and documents the review.\n\nApplied to Bear Co., both IT employees write and deploy changes, and a third hire is not possible. The controller tying a system log of production changes to approved requests meets all three parts. Peer review between the two IT employees fails the independence test. An annual signed statement is not a review at all. The external auditor's year-end inspection is not Bear's own control, and it starts from tickets, which miss changes that skipped the process. See [Compensating Controls in Small IT Departments](/isc/information-systems/change-management#compensating-controls-in-small-it-departments).",
+      "text": "When a small IT team cannot separate writing changes from deploying them, the compensating control is usually a **detective** review by someone independent of IT:\n\n1. The system logs every production change, including program, parameter, and account changes, in a log IT cannot alter unnoticed.\n2. A person outside IT, such as the controller, matches each change to an approved request.\n3. Unmatched changes are investigated and the review is documented.\n\nThe controller's review meets all three. Peer review between the two IT employees does not.\n\nSee [Compensating Controls in Small IT Departments](/isc/information-systems/change-management#compensating-controls-in-small-it-departments).",
       "followups": [
         "Why must the reviewer be outside IT?",
         "What does Kodiak Corp.'s monthly review look like?",
         "Could the CFO perform the review instead of the controller?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00105.mcq-explain-choices": 1,
-    "MCQ-ISC-00105.mcq-concept": 1,
+    "MCQ-ISC-00105.mcq-explain-choices": 2,
+    "MCQ-ISC-00105.mcq-concept": 2,
     "MCQ-ISC-00105.mcq-remember": 1
   }
 }

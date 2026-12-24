@@ -65,9 +65,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-example.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a private company, changed from LIFO to FIFO in Year 2, with a material effect, and explains it in Note 3. Its auditor writes a separate section:\n\n**Emphasis of Matter**\n\n\"As discussed in Note 3 to the financial statements, in Year 2 the Company changed its method of valuing inventory from LIFO to FIFO. Our opinion is not modified with respect to this matter.\"\n\nThe heading, the matter with its note, and the statement about the opinion are all there, in two sentences. A first draft that said only \"The Company changed its inventory method\" lacked the note and the assurance, and would have left readers wondering whether the auditor objected.",
+          "text": "Kodiak Co., a private company, changed from LIFO to FIFO in Year 2, with a material effect. Its auditor adds a separate section:\n\n**Emphasis of Matter**\n\n\"As discussed in Note 3 to the financial statements, in Year 2 the Company changed its method of valuing inventory from LIFO to FIFO. Our opinion is not modified with respect to this matter.\"\n\nIt has the heading, the matter and note, and the opinion statement.",
           "followups": [
             "Must the paragraph give the dollar effect?",
             "Why is this paragraph required for Kodiak?",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-plain": 1,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-example": 1,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-example": 2,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-paragraph-form.card-matters": 1
       }
     },
@@ -429,9 +429,9 @@
       "hash": "0d0126b8124e",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-plain.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-plain.v2",
           "preset": "card-plain",
-          "text": "It is a courtesy with a purpose: \"We plan to point out the lawsuit in our report, and here is what we intend to write.\" The people who oversee the company hear it before the public does.\n\nThey may ask questions, correct a fact, or decide that the note behind it needs work. What they cannot do is strike the paragraph. The report is the auditor's own statement, and an auditor who needed the client's permission to speak would not be much use to outsiders.\n\nSo it works like a reporter calling for comment before publishing: you are told and you are heard, but you do not edit the story.",
+          "text": "The auditor tells those overseeing the company, \"We plan to include this paragraph, and here is the wording.\"\n\nThey can ask questions, correct facts, or improve the related note. But they cannot veto or control the paragraph. The report is the auditor's own statement, so outsiders can trust that the client did not edit it.",
           "followups": [
             "Who counts as \"those charged with governance\"?",
             "Does this apply to optional paragraphs too?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-plain": 1,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-plain": 2,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-example": 1,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.communicating-paragraph.card-matters": 1
       }
@@ -523,9 +523,9 @@
       "hash": "14ea7b3f83e2",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-plain.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each of these changes how a shareholder should read an otherwise clean report.\n\n- **It may not survive.** The figures assume that the company keeps operating, and there is real doubt that it will.\n- **The years do not line up.** A new method, or a corrected mistake, means that a change from last year is not just the business doing better or worse.\n- **More than one auditor.** Another firm audited part of the company, and this one is not taking responsibility for that part.\n\nThe opinion can still be unqualified in all three. The extra words make sure it is not taken for more than it says.",
+          "text": "Each case changes how to read an otherwise clean report.\n\nGoing concern doubt means the company may not survive. A change in principle or a material correction means years may not be comparable. Dividing responsibility means another firm audited part, and this auditor does not take responsibility for it.\n\nThe opinion itself can stay unqualified.",
           "followups": [
             "What does \"divides responsibility\" mean for investors?",
             "How would a nonissuer's report show going concern doubt?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-plain": 1,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-plain": 2,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-example": 1,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.issuer-explanatory-required.card-matters": 1
       }

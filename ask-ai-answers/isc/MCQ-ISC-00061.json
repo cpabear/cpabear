@@ -3,33 +3,33 @@
   "hash": "51464eb8a046",
   "answers": [
     {
-      "id": "MCQ-ISC-00061.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00061.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a UPS that carries the load until a generator starts. Kodiak's outages last several hours and its servers must not lose power for even a moment, and only the pair covers both.\n\n**A UPS whose batteries carry the load for 30 minutes.** The UPS takes over the instant utility power fails, so there is no gap. But batteries last minutes: long enough to ride out a brief interruption or shut systems down in an orderly way. Thirty minutes cannot carry the servers through an outage of several hours.\n\n**A generator that starts within 30 seconds of an outage.** The generator can run for hours or days as long as its fuel lasts, so the length of the outage is covered. But during the seconds it takes to start, unprotected servers lose power, and that is an interruption.\n\n**A UPS that carries the load until a generator starts.** This is the answer. The UPS covers the first instant, and the generator takes over within seconds and runs for as long as the outage lasts. Power never drops.\n\n**Two power supplies in each server, both on utility power.** Redundant power supplies protect against the failure of one supply inside a server. When the utility itself fails, both supplies lose power at the same moment, so this guards against the wrong failure.\n\nKodiak should also test the generator under load and keep its fuel current. An untested generator is no more reliable than an untested recovery plan.",
+      "text": "The answer is a UPS that carries the load until a generator starts. A UPS (uninterruptible power supply) covers the first moment, and the generator covers the hours.\n\n**A UPS whose batteries carry the load for 30 minutes.** It takes over instantly, but the batteries run out long before an outage of several hours ends.\n\n**A generator that starts within 30 seconds of an outage.** It can run for hours or days while its fuel lasts. But the servers lose power while it starts.\n\n**A UPS that carries the load until a generator starts.** This is the answer. The UPS takes over at once, and the generator then runs for as long as the outage lasts, given fuel. Power never drops.\n\n**Two power supplies in each server, both on utility power.** These protect against one supply failing inside a server. When utility power fails, both lose power together.",
       "followups": [
         "How long must the UPS last for this to work?",
         "Why does stale generator fuel matter?",
         "What protects a data center against fire and water?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00061.mcq-concept.v1",
+      "id": "MCQ-ISC-00061.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how layered power protection keeps servers running through an outage.\n\nPower failures are among the most common causes of outages, so the chapter lists layered protections for the primary site. Each one has a strength and a gap:\n\n| Protection | Strength | Gap |\n|---|---|---|\n| Uninterruptible power supply (UPS) | Takes over the instant utility power fails | Batteries last only minutes |\n| Backup generator | Runs for hours or days, as long as its fuel lasts | Needs seconds to a minute to start |\n| Redundant power paths | One failed component does not stop the equipment | Two supplies fed by the same utility both fail when it does |\n\nThe rule is that the UPS and the generator work as a pair. A UPS alone cannot last through a long outage, and a generator alone leaves a gap in which unprotected servers go down. In the chapter's example, Bear Co.'s UPS lasts 15 minutes and its generator starts within 30 seconds, so in a six-hour outage the UPS carries the servers for the first 30 seconds and the generator for the rest.\n\nKodiak's need has both halves. Outages of several hours rule out a 30-minute UPS alone, and \"without interruption\" rules out a generator alone, because the servers would drop during its 30-second start. Dual power supplies in each server guard against a failed supply, not a failed utility. So the answer is a UPS that carries the load until a generator starts. See [Protecting the Primary Site](/isc/information-systems/availability#protecting-the-primary-site).",
+      "text": "Each kind of power protection has a strength and a gap.\n\n| Protection | Strength | Gap |\n|---|---|---|\n| Uninterruptible power supply (UPS) | Takes over instantly | Batteries last only minutes |\n| Backup generator | Runs for hours or days while fuel lasts | Takes seconds to a minute to start |\n| Redundant power paths | Survive one failed component | Do not help if both rely on the same utility and it fails |\n\nSo the UPS and generator work as a pair: the UPS bridges the start-up time, and the generator carries the long outage. Kodiak needs both, since its outages last hours and its servers cannot stop.\n\nSee [Protecting the Primary Site](/isc/information-systems/availability#protecting-the-primary-site).",
       "followups": [
         "What happens if the generator fails to start?",
         "How should Kodiak test its generator?",
         "Which SOC 2 criterion covers environmental protections?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00061.mcq-explain-choices": 1,
-    "MCQ-ISC-00061.mcq-concept": 1,
+    "MCQ-ISC-00061.mcq-explain-choices": 2,
+    "MCQ-ISC-00061.mcq-concept": 2,
     "MCQ-ISC-00061.mcq-remember": 1
   }
 }

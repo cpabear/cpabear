@@ -3,33 +3,33 @@
   "hash": "d2f9b235af5f",
   "answers": [
     {
-      "id": "MCQ-AUD-00275.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00275.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reviewing how the prior year's significant estimates turned out. That retrospective review is part of reviewing accounting estimates for bias, one of the three procedures that respond to management override in every audit.\n\n**Engaging a specialist to develop an independent estimate of each one.** A specialist may help with a complex estimate, but AU-C 240 does not require one. The override procedure on estimates is a review for bias.\n\n**Testing every manual journal entry recorded during the year.** Journal entry testing is required, but the auditor selects entries with fraud characteristics, focusing on the end of the period. It need not test every manual entry.\n\n**Documenting why the risk of management override does not apply to Bear.** The risk of management override is present in every audit and cannot be rebutted, so there is no basis for concluding that it does not apply. Documenting the reasons for a rebuttal is the rule for the revenue recognition presumption, not for override.\n\n**Reviewing how the prior year's significant estimates turned out.** This is the answer. Looking back at how last year's significant estimates turned out helps the auditor spot bias in management's estimates, and the procedure is required whatever the assessed risk for estimates.\n\nHoneycomb's low risk assessment and its reliance on Bear's controls are there to distract. The override procedures do not depend on either.",
+      "text": "The answer is reviewing how the prior year's significant estimates turned out. This retrospective review is required in every audit to respond to management override.\n\n**Engaging a specialist to develop an independent estimate of each one.** A specialist may help with a complex estimate, but the standard does not require one.\n\n**Testing every manual journal entry recorded during the year.** Entry testing is required, but the auditor selects entries with fraud characteristics, not all of them.\n\n**Documenting why the risk of management override does not apply to Bear.** Override cannot be rebutted. Documenting a rebuttal applies to the presumed fraud risk in revenue recognition.\n\n**Reviewing how the prior year's significant estimates turned out.** This is the answer. It helps reveal management bias and is required whatever the assessed risk.",
       "followups": [
         "How does the auditor select journal entries for testing?",
         "Why can't the risk of management override be rebutted?",
         "What is the third management override procedure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00275.mcq-concept.v1",
+      "id": "MCQ-AUD-00275.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the procedures the auditor must perform for management override, whatever else it concludes.\n\nManagement can override controls that otherwise appear effective, and that risk exists in every entity. So it is a significant risk that cannot be rebutted, and whatever the auditor's assessment of other risks, the auditor must:\n\n1. **Test the appropriateness of journal entries** and other adjustments, focusing on entries made at the end of the period and selecting those with fraud characteristics\n2. **Review accounting estimates for bias**, including a retrospective review of the prior year's significant estimates to see how they turned out\n3. **Evaluate the business rationale** for significant transactions outside the normal course of business or otherwise unusual\n\nEstimates are where management's judgment, and so its bias, can hide. Seeing how last year's estimates turned out lets the auditor spot a pattern that no single year's estimate would show.\n\nHoneycomb has assessed the risk of material misstatement in Bear's estimates as low and plans to rely on Bear's controls over them. Neither fact removes the override procedures, because management can override even effective controls. A specialist is not required, journal entries are selected rather than tested in full, and override can never be documented away. What Honeycomb must still do is review how the prior year's significant estimates turned out. See [Management Override: A Fraud Risk in Every Audit](/aud/audit-planning-and-risk-assessment/fraud-risk#management-override-a-fraud-risk-in-every-audit).",
+      "text": "Management can override even effective controls, so this risk exists in every entity and cannot be rebutted. Whatever else it concludes, the auditor must:\n\n1. Test journal entries and adjustments, focusing on period end.\n2. Review estimates for bias, including how last year's significant estimates turned out.\n3. Evaluate the business rationale of significant unusual transactions.\n\nA look back can reveal a pattern of bias that one year's estimate would hide. A low assessed risk and reliance on Bear's controls remove none of these.\n\nSee [Management Override: A Fraud Risk in Every Audit](/aud/audit-planning-and-risk-assessment/fraud-risk#management-override-a-fraud-risk-in-every-audit).",
       "followups": [
         "Which journal entries have the characteristics of fraud?",
         "How does override differ from the revenue presumption?",
         "What makes a transaction unusual enough to evaluate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00275.mcq-explain-choices": 1,
-    "MCQ-AUD-00275.mcq-concept": 1,
+    "MCQ-AUD-00275.mcq-explain-choices": 2,
+    "MCQ-AUD-00275.mcq-concept": 2,
     "MCQ-AUD-00275.mcq-remember": 1
   }
 }

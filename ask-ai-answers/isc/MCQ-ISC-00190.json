@@ -3,33 +3,33 @@
   "hash": "1d6fe9b5291f",
   "answers": [
     {
-      "id": "MCQ-ISC-00190.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00190.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is `EmployeeID INTEGER PRIMARY KEY REFERENCES Employees (EmployeeID)`. As the primary key, EmployeeID can appear only once in EmployeeBank; as a foreign key, it must match an existing employee. Together they make a one-to-one relationship.\n\n**`EmployeeID INTEGER PRIMARY KEY`.** This applies the first rule: the key allows each employee only one row. But with no `REFERENCES` clause, nothing checks Employees, so a row could name an employee who does not exist, an orphan holding bank details.\n\n**`EmployeeID INTEGER NOT NULL REFERENCES Employees (EmployeeID)`.** This applies the second rule: every row must point to a real employee. But a foreign key need not be unique, so one employee could have several rows. That is one-to-many, not at most one.\n\n**`EmployeeID INTEGER PRIMARY KEY REFERENCES Employees (EmployeeID)`.** This is the answer. The primary key keeps each employee to one row, and the `REFERENCES` clause ties every row to a real employee. It is the same design as Bear Co.'s CustomerTax table, whose CustomerID is both its primary key and a foreign key to Customers.\n\n**`EmployeeID INTEGER NOT NULL REFERENCES Employees (EmployeeID) ON DELETE CASCADE`.** The referential action decides what happens to EmployeeBank rows when an employee is deleted. It does nothing to stop an employee from having several rows, so it still allows one-to-many.\n\nTables like this usually exist, as here, to give sensitive data its own access rights: payroll staff can be granted EmployeeBank while other users read only Employees.",
+      "text": "The answer is `EmployeeID INTEGER PRIMARY KEY REFERENCES Employees (EmployeeID)`. The primary key limits each employee to one row, and the foreign key requires a real employee.\n\n**`EmployeeID INTEGER PRIMARY KEY`.** This limits rows to one each, but nothing checks that the employee exists.\n\n**`EmployeeID INTEGER NOT NULL REFERENCES Employees (EmployeeID)`.** This checks the employee exists, but a foreign key can repeat, so one employee could have several rows.\n\n**`EmployeeID INTEGER PRIMARY KEY REFERENCES Employees (EmployeeID)`.** This is the answer. Both rules apply, giving a one-to-one relationship.\n\n**`EmployeeID INTEGER NOT NULL REFERENCES Employees (EmployeeID) ON DELETE CASCADE`.** `CASCADE` only acts on deletion. Several rows per employee are still allowed.",
       "followups": [
         "Why keep bank details in a separate table at all?",
         "How does a junction table differ from this design?",
         "Could a view protect the bank details instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00190.mcq-concept.v1",
+      "id": "MCQ-ISC-00190.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how cardinality is built into the keys: whether a foreign key is also unique decides whether a relationship is one-to-many or one-to-one.\n\nA foreign key links a child row to its parent. On its own it can repeat, so many child rows can point to one parent: one-to-many. To make the link one-to-one, the foreign key must also be unique, and the chapter's way to do that is to make it the child table's primary key.\n\n| Declaration of EmployeeBank.EmployeeID | Must be a real employee? | At most one row each? | Result |\n|---|---|---|---|\n| `PRIMARY KEY` only | No | Yes | An unenforced link |\n| `NOT NULL REFERENCES Employees` | Yes | No | One-to-many |\n| `PRIMARY KEY REFERENCES Employees` | Yes | Yes | One-to-one |\n\nBear Co.'s CustomerTax table is the chapter's example: its primary key, CustomerID, is also a foreign key to Customers, so a customer can have only one row there. The chapter adds that one-to-one tables usually exist to give some data its own access rights, which is Panda's purpose: only payroll staff can read EmployeeBank.\n\nSo the declaration that applies both rules is `EmployeeID INTEGER PRIMARY KEY REFERENCES Employees (EmployeeID)`. See [Relationships and Cardinality](/isc/data-management/relational-databases#relationships-and-cardinality).",
+      "text": "A foreign key can repeat by default, giving a one-to-many relationship. To make it **one-to-one**, the foreign key must also be unique, usually by making it the child table's primary key.\n\nSo `PRIMARY KEY` gives at most one row per employee, and `REFERENCES` requires that the employee exist. Such tables often exist to give sensitive data its own access rights, as here for bank details. A foreign key alone would leave the relationship one-to-many, and a primary key alone would not check that the employee exists. See [Relationships and Cardinality](/isc/data-management/relational-databases#relationships-and-cardinality).",
       "followups": [
         "How would crow's foot notation draw this link?",
         "Why does a foreign key normally repeat?",
         "Must every employee have an EmployeeBank row?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00190.mcq-explain-choices": 1,
-    "MCQ-ISC-00190.mcq-concept": 1,
+    "MCQ-ISC-00190.mcq-explain-choices": 2,
+    "MCQ-ISC-00190.mcq-concept": 2,
     "MCQ-ISC-00190.mcq-remember": 1
   }
 }

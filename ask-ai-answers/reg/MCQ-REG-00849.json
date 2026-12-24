@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00849.mcq-concept.v1",
+      "id": "MCQ-REG-00849.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which rules come with §501(c)(3) status itself and which apply only to private foundations.\n\nIn plain English, every §501(c)(3) organization accepts the same basic terms: stay out of political campaigns, pay tax on unrelated business income, and report to the IRS each year. A private foundation, funded and controlled by one individual, family, or company, gets an extra layer of excise taxes on how it uses its money.\n\n| Applies to every §501(c)(3) organization | Applies only to private foundations |\n|---|---|\n| Ban on political campaign activity | 1.39% excise tax on net investment income (§4940) |\n| Tax on UBTI, reported on Form 990-T | Self-dealing rules (§4941) |\n| Annual information return, with churches excused | Minimum distribution of about 5% of investment assets (§4942) |\n| Lobbying only as an insubstantial part of activities | Excess business holdings (§4943), jeopardizing investments (§4944), and taxable expenditures (§4945) |\n\nApply it to the four choices. Filing an annual return, paying tax on unrelated business income, and staying out of campaigns all sit in the left column: public charities owe them too. Only the minimum distribution sits in the right column, so it is the requirement that applies to a private foundation but not to a public charity. See [Private foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-foundations).",
+      "text": "Every §501(c)(3) organization accepts some basic terms. A private foundation, funded and controlled by a small group, also faces extra excise taxes on how it uses its money.\n\n| Every §501(c)(3) | Private foundations only |\n|---|---|\n| No political campaigns | Tax on net investment income |\n| Tax on unrelated business income | Self-dealing rules |\n| Annual return (churches excused) | Minimum distribution of about 5% of investment assets |\n| Only insubstantial lobbying | Rules on excess business holdings, risky investments, and taxable expenditures |\n\nThe return, unrelated business tax, and campaign ban apply to public charities too. Of the four choices, only the minimum distribution is special to private foundations.\n\nSee [Private foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-foundations).",
       "followups": [
         "Who counts as a disqualified person for self-dealing?",
         "What are excess business holdings?",
         "Which annual return does a private foundation file?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00849.mcq-explain-choices": 1,
-    "MCQ-REG-00849.mcq-concept": 1,
+    "MCQ-REG-00849.mcq-concept": 2,
     "MCQ-REG-00849.mcq-remember": 1
   }
 }

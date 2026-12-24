@@ -3,33 +3,33 @@
   "hash": "73e5683a924d",
   "answers": [
     {
-      "id": "MCQ-AUD-00259.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00259.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate their design and determine whether they have been implemented. AU-C 240 treats assessed fraud risks as significant risks, and for a significant risk the auditor evaluates the related controls' design and implementation, whatever it plans for testing them.\n\n**Nothing, because the auditor does not plan to rely on the controls.** A substantive approach decides whether the auditor tests the controls' operating effectiveness. It does not excuse the evaluation of design and implementation that every assessed fraud risk requires.\n\n**Test their operating effectiveness, because the risk involves fraud.** Tests of operating effectiveness are required only when the auditor plans to rely on controls or when substantive procedures alone cannot provide sufficient evidence. Kodiak's auditor plans a substantive approach without reliance. A fraud risk calls for evaluating design and implementation, not for testing.\n\n**Report them to those charged with governance as a significant deficiency.** Identifying a fraud risk does not mean the controls are deficient. Deficiencies are evaluated if the auditor finds them, and nothing in the stem says it has.\n\n**Evaluate their design and determine whether they have been implemented.** This is the answer. The risk that the sales manager records fictitious year-end sales to meet a bonus target is an assessed fraud risk, so it is a significant risk. As part of its risk assessment, the auditor evaluates whether Kodiak's controls over it are suitably designed and whether they have been put in place, even though it will respond with substantive procedures.",
+      "text": "The answer is to evaluate their design and determine whether they have been implemented. An assessed fraud risk is a significant risk, which requires this even without reliance.\n\n**Nothing, because the auditor does not plan to rely on the controls.** No reliance means no testing of operating effectiveness. Design and implementation must still be evaluated.\n\n**Test their operating effectiveness, because the risk involves fraud.** Testing is required only if the auditor relies on controls or substantive procedures alone are not enough.\n\n**Report them to those charged with governance as a significant deficiency.** A fraud risk does not show a control is deficient.\n\n**Evaluate their design and determine whether they have been implemented.** This is the answer. The sales manager risk is an assessed fraud risk.",
       "followups": [
         "What substantive procedures fit a fictitious sales risk?",
         "When would the auditor have to test the controls?",
         "Which fraud risks are presumed in every audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00259.mcq-concept.v1",
+      "id": "MCQ-AUD-00259.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what follows from classifying an assessed fraud risk as a significant risk.\n\nAU-C 240 has the auditor identify risks of material misstatement due to fraud at the financial statement level and the assertion level, and it treats every assessed fraud risk as a significant risk. That classification brings a requirement about controls: the auditor must evaluate the design of the entity's controls that address the risk and determine whether they have been implemented.\n\nTwo questions about controls are easy to run together:\n\n| Question about the controls | When the auditor must answer it |\n|---|---|\n| Are they suitably designed, and are they in place? (design and implementation) | For every assessed fraud risk, as part of risk assessment |\n| Did they work throughout the period? (operating effectiveness) | Only if the auditor plans to rely on them, or substantive procedures alone cannot provide sufficient evidence |\n\nThe first is part of understanding the risk. The second is a separate decision about how to respond to it.\n\nKodiak's auditor has identified a fraud risk that the sales manager records fictitious year-end sales to meet a bonus target. It plans a substantive approach, so it need not test operating effectiveness. But the risk is significant, so the auditor must still evaluate the design of the related controls and determine whether they have been implemented. See [4. Identify and Assess Fraud Risks](/aud/audit-planning-and-risk-assessment/fraud-risk#4-identify-and-assess-fraud-risks).",
+      "text": "AU-C 240 treats every assessed fraud risk as a significant risk. So the auditor must evaluate the design of the related controls and determine whether they have been implemented.\n\nThat is different from testing whether they worked all period (operating effectiveness). Testing is required only if the auditor plans to rely on the controls, or if substantive procedures alone cannot give sufficient evidence.\n\nKodiak's auditor takes a substantive approach, so it evaluates design and implementation but need not test.\n\nSee [4. Identify and Assess Fraud Risks](/aud/audit-planning-and-risk-assessment/fraud-risk#4-identify-and-assess-fraud-risks).",
       "followups": [
         "At which levels are fraud risks identified?",
         "Which fraud risk factor does the bonus target create?",
         "What if the auditor planned to rely on the controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00259.mcq-explain-choices": 1,
-    "MCQ-AUD-00259.mcq-concept": 1,
+    "MCQ-AUD-00259.mcq-explain-choices": 2,
+    "MCQ-AUD-00259.mcq-concept": 2,
     "MCQ-AUD-00259.mcq-remember": 1
   }
 }

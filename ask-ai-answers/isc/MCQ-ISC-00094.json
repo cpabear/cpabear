@@ -3,33 +3,33 @@
   "hash": "d6e229675dc9",
   "answers": [
     {
-      "id": "MCQ-ISC-00094.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00094.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a post-implementation review. Six months after go-live, Kodiak's team is doing the three things such a review does: comparing results with the business case, checking that the controls work as designed, and recording lessons for the next project.\n\n**A post-implementation review.** This is the answer. Controls over a new system do not stop at go-live. A post-implementation review, held a few months later, asks whether the system meets the objectives in its business case, whether its controls work as designed, and what the project can teach the next one. Kodiak's comparison of actual costs and benefits with the approved business case, its test of the approval controls, and its lessons learned match those three questions one for one.\n\n**A parallel run of the old and new systems.** A parallel run keeps the old and new systems side by side on the same work, before the old one is retired, and compares their results. Kodiak's new system has been the only one in use for six months, so there is nothing to run in parallel.\n\n**A user acceptance test of the new system.** User acceptance testing comes before go-live and asks whether the system meets users' requirements. It is a gate the system passes on its way into production, not a look back at costs, benefits, and lessons learned after six months of use.\n\n**A regression test of the new system.** Regression testing reruns earlier tests after a change to confirm that nothing that used to work is broken. No change is being tested here; the team is evaluating the whole project after the fact.\n\nThe timing in the stem, six months after go-live, rules out every choice that happens before or during conversion.",
+      "text": "The answer is a post-implementation review. Months after go-live, the team compares results with the business case, tests controls, and records lessons.\n\n**A post-implementation review.** This is the answer. These are exactly its three tasks: benefits against the business case, controls working as designed, and lessons for the next project.\n\n**A parallel run of the old and new systems.** A parallel run compares both systems before the old one is retired. Kodiak has used only the new one for six months.\n\n**A user acceptance test of the new system.** This comes before go-live and checks that users' requirements are met.\n\n**A regression test of the new system.** This reruns earlier tests after a change. No change is being tested here.",
       "followups": [
         "What does a parallel run compare, exactly?",
         "What controls apply during the data conversion itself?",
         "How is a business case used after go-live?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00094.mcq-concept.v1",
+      "id": "MCQ-ISC-00094.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens after a new system goes live, and how a post-implementation review differs from the tests that come before.\n\nThe idea in plain English: a system project makes promises in its business case (costs, benefits, and the controls it will provide). Going live proves only that the system runs. Months later, someone should check whether the promises were kept and whether the controls really work in daily use, and capture what the organization learned.\n\nThe rule: a post-implementation review, held a few months after go-live, asks three questions:\n\n1. Does the new system meet the objectives in its business case?\n2. Do its controls work as designed?\n3. What can the project teach the next one?\n\nIt differs from the earlier steps by timing and purpose:\n\n| Activity | When | Purpose |\n|---|---|---|\n| Parallel run | Before the old system is retired | Compare old and new results |\n| User acceptance testing | Before go-live | Confirm the system meets users' needs |\n| Regression testing | After any change | Confirm nothing that worked is broken |\n| Post-implementation review | Months after go-live | Measure results, check controls, record lessons |\n\nApplied to Kodiak, the team meets six months after go-live, compares actual costs and benefits with the approved business case, tests whether the configured approval controls operate as designed, and records lessons for the next project. All three questions, at the right time: a post-implementation review. See [Data Conversion Controls](/isc/information-systems/change-management#data-conversion-controls).",
+      "text": "A post-implementation review is held a few months after go-live. It asks:\n\n1. Does the system meet the objectives in its business case?\n2. Do its controls work as designed?\n3. What can the project teach the next one?\n\nGoing live shows only that the system runs. The review checks whether the promises were kept in daily use. It differs from acceptance testing (before go-live), parallel runs (before the old system retires), and regression tests (after changes).\n\nSee [Data Conversion Controls](/isc/information-systems/change-management#data-conversion-controls).",
       "followups": [
         "When is user acceptance testing performed?",
         "Who signs off on a data conversion before go-live?",
         "How do configuration baselines relate to post-implementation testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00094.mcq-explain-choices": 1,
-    "MCQ-ISC-00094.mcq-concept": 1,
+    "MCQ-ISC-00094.mcq-explain-choices": 2,
+    "MCQ-ISC-00094.mcq-concept": 2,
     "MCQ-ISC-00094.mcq-remember": 1
   }
 }

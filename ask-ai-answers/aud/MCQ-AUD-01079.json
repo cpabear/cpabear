@@ -3,33 +3,33 @@
   "hash": "6b56fbe531a9",
   "answers": [
     {
-      "id": "MCQ-AUD-01079.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01079.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to raise it with management as an apparent material misstatement. The auditor considers the other information against the financial statements and also against the knowledge it obtained in the audit, and its payroll testing showed that Cub has about 900 employees, not 2,000.\n\n**Raise it with management as an apparent material misstatement.** This is the answer. A headcount more than double what payroll shows conflicts with what the auditor learned in the audit. When the auditor identifies other information that appears materially misstated, its first step is to discuss it with management.\n\n**None, because headcount is not an amount in the financial statements.** This stops at the first comparison. The auditor also considers whether the other information is materially inconsistent with its own knowledge and stays alert for other information that appears materially misstated. Headcount has no counterpart in the statements, but the payroll work tells the auditor the real number.\n\n**Perform enough procedures to express an opinion on the headcount.** The auditor does not audit or review the other information and provides no assurance on it. It reads and considers the letter in light of what it already knows; it does not gather new evidence to support an opinion on it.\n\n**Modify the opinion on the financial statements because of the error.** The statements are not misstated; the CEO's letter is. A misstatement of the other information does not change the opinion on the financial statements.",
+      "text": "The answer is to raise it with management as an apparent material misstatement. Payroll testing showed about 900 employees, not 2,000.\n\n**Raise it with management as an apparent material misstatement.** This is the answer. The letter's figure is more than double what the audit showed. The first step is to discuss it with management.\n\n**None, because headcount is not an amount in the financial statements.** The auditor also considers consistency with its audit knowledge, not only with the statements.\n\n**Perform enough procedures to express an opinion on the headcount.** The auditor does not audit or review other information and gives no assurance on it. It reads the letter in light of what it already knows.\n\n**Modify the opinion on the financial statements because of the error.** The CEO's letter is misstated, not the statements. A misstatement of other information does not change the opinion.",
       "followups": [
         "What happens if management refuses to fix the letter?",
         "Would the answer change if headcount appeared in the notes?",
         "How is this different from a material inconsistency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01079.mcq-concept.v1",
+      "id": "MCQ-AUD-01079.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the second half of the auditor's reading duty. The auditor does not audit other information, but it does not read it with a blank mind either. It brings what it learned in the audit.\n\nUnder AU-C 720 the auditor:\n\n1. reads the other information;\n2. considers whether it is materially inconsistent with the financial statements;\n3. considers whether it is materially inconsistent with the auditor's knowledge obtained in the audit; and\n4. remains alert for signs that other information unrelated to either appears to be materially misstated.\n\nThe revised standard's umbrella term for a problem found this way is a misstatement of the other information: other information that is incorrectly stated or otherwise misleading. When the auditor finds an apparent one, it discusses it with management.\n\nCub's headcount fails the third step. Headcount appears nowhere in the statements, so there is nothing to compare it with there, but the auditor's payroll testing showed about 900 employees, and the letter claims about 2,000. That conflict with the auditor's knowledge is an apparent material misstatement, so the auditor raises it with management. It does not audit the headcount, and the opinion on the statements is unaffected because the statements are right. See [The Auditor's Responsibilities](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#the-auditors-responsibilities).",
+      "text": "The auditor does not audit other information, but it reads it with what it learned in the audit in mind. It:\n\n1. reads the other information;\n2. considers whether it is materially inconsistent with the financial statements;\n3. considers whether it is materially inconsistent with the auditor's audit knowledge; and\n4. stays alert for other apparent material misstatements unrelated to either.\n\nA \"misstatement of the other information\" means it is incorrectly stated or otherwise misleading. When one appears, the auditor discusses it with management.\n\nHeadcount is not in the statements, but the letter's 2,000 conflicts with the 900 shown by payroll testing. So it fails the third check. See [The Auditor's Responsibilities](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#the-auditors-responsibilities).",
       "followups": [
         "What does \"otherwise misleading\" add to the definition?",
         "Must the auditor search for facts management left out?",
         "What does the auditor compare with the statements themselves?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01079.mcq-explain-choices": 1,
-    "MCQ-AUD-01079.mcq-concept": 1,
+    "MCQ-AUD-01079.mcq-explain-choices": 2,
+    "MCQ-AUD-01079.mcq-concept": 2,
     "MCQ-AUD-01079.mcq-remember": 1
   }
 }

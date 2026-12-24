@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00131.mcq-concept.v1",
+      "id": "MCQ-BAR-00131.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to flex a budget when a cost is fixed only within a range.\n\nA flexible budget formula of a fixed amount plus a rate per unit holds only within the **relevant range**. Many costs that look fixed are really **step costs**: they stay flat until volume passes a point, then jump, because the business needs another supervisor, shift, or leased machine. When actual volume crosses a step, the flexible budget must include the step that volume requires. Otherwise the flexible budget variance charges the manager for a cost the plan itself would have called for.\n\nPolar's warehouse crossed the step:\n\n| Budget | Variable costs | Forklift lease | Total |\n|---|---:|---:|---:|\n| Static (7,500 orders) | $22,500 | $20,000 | $42,500 |\n| Flexible (9,000 orders) | $27,000 | $26,000 | $53,000 |\n| Actual (9,000 orders) | | | $54,500 |\n\nThe flexible budget variance is $54,500 - $53,000 = $1,500 unfavorable, the only part of the $12,000 static budget gap that reflects how the warehouse spent. The other $10,500, including the $6,000 lease step, belongs to the difference between the flexible and static budgets, because the higher volume caused it. See [Step Costs in the Flexible Budget](/bar/business-analysis-historical/variance-analysis#step-costs-in-the-flexible-budget).",
+      "text": "A budget of a fixed cost plus a rate per unit holds only within the **relevant range**. Many \"fixed\" costs are **step costs**: they stay flat until volume passes a point, then jump, as when more equipment must be leased.\n\nWhen actual volume passes a step, the flexible budget must use the higher step. Otherwise the manager is blamed for a cost the higher volume required. Polar shipped 9,000 orders, past the 8,000-order step.\n\nSee [Step Costs in the Flexible Budget](/bar/business-analysis-historical/variance-analysis#step-costs-in-the-flexible-budget).",
       "followups": [
         "How do I spot a step cost in an exam question?",
         "How does a step cost differ from a variable cost?",
         "What if 9,000 orders needed a $30,000 lease instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00131.mcq-steps.v1",
+      "id": "MCQ-BAR-00131.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the volume to flex to.** The warehouse shipped 9,000 orders.\n2. **Flex the variable costs.** 9,000 × $3 = $27,000.\n3. **Pick the lease step for that volume.** 9,000 orders is above 8,000 and within 12,000, so the lease is $26,000.\n4. **Total the flexible budget.** $27,000 + $26,000 = $53,000.\n5. **Compare with actual.** $54,500 - $53,000 = $1,500. Actual costs exceed the budget, so the variance is unfavorable.\n\nThe answer is $1,500 unfavorable.\n\nAs a check, the static budget is 7,500 × $3 + $20,000 = $42,500, a static budget variance of $12,000 unfavorable. Volume explains $10,500 of it: $4,500 of variable cost and $6,000 for the added forklifts.\n\nOn the exam, when a cost is given \"for up to\" some volume, check which side of the step the actual volume falls on before you flex anything. The 7,500 orders in the static budget sit on the lower step, which pulls toward the $20,000 lease.",
+      "text": "1. **Find the variable cost at actual volume.** 9,000 orders × $3 = $27,000.\n2. **Pick the lease step for that volume.** 9,000 is between 8,000 and 12,000 orders, so the lease is $26,000.\n3. **Build the flexible budget.** $27,000 + $26,000 = $53,000.\n4. **Compare with actual cost.** $54,500 - $53,000 = **$1,500 unfavorable**.",
       "followups": [
         "What if actual costs had been $52,000?",
         "How do I split the $12,000 static budget variance?",
         "Why not flex the lease in proportion to orders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00131.mcq-explain-choices": 1,
-    "MCQ-BAR-00131.mcq-concept": 1,
-    "MCQ-BAR-00131.mcq-steps": 1
+    "MCQ-BAR-00131.mcq-concept": 2,
+    "MCQ-BAR-00131.mcq-steps": 2
   }
 }

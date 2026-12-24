@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-required-supplementary-information.rsi-after-the-notes.card-matters.v1",
+          "id": "bar-required-supplementary-information.rsi-after-the-notes.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone deciding whether to buy a city's 30-year bonds cares about trends more than about one year. Is the pension debt climbing? Are the bridges getting worse? Did the city spend more than its council allowed? The answers are in these pages, and a reader who stops at the end of the notes misses them.\n\nTheir place in the report also says how much checking they have had. A buyer who finds the pension schedule right behind the audited notes could assume that it was audited as well. It was not: the auditor gives no opinion on it, and the buyer should weigh it with that in mind.",
+          "text": "Bond buyers care about trends: rising pension debt, worsening bridges, spending over budget. These pages show them, and stopping at the notes misses them. But sitting after audited notes does not make them audited. The auditor gives no opinion on RSI, so weigh it accordingly.",
           "followups": [
             "What does the auditor do with RSI?",
             "How many years do the pension schedules cover?",
@@ -45,7 +45,7 @@
       "versions": {
         "bar-required-supplementary-information.rsi-after-the-notes.card-plain": 1,
         "bar-required-supplementary-information.rsi-after-the-notes.card-example": 1,
-        "bar-required-supplementary-information.rsi-after-the-notes.card-matters": 1
+        "bar-required-supplementary-information.rsi-after-the-notes.card-matters": 2
       }
     },
     {

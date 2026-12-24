@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00708.mcq-concept.v1",
+      "id": "MCQ-AUD-00708.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests opening balances in a first-year audit. Cost of sales depends on two inventory balances: beginning inventory plus purchases minus ending inventory. A new auditor observes only the year-end count, yet an error in opening inventory flows straight into this year's cost of sales and net income. So AU-C 510 requires the auditor to obtain sufficient appropriate evidence about whether the opening balances contain misstatements that materially affect the current period's financial statements.\n\nThe chapter names three sources of that evidence:\n\n1. **The predecessor's working papers**, when another auditor audited the prior year, including those on the prior year-end count.\n2. **The records behind the opening balance**, such as the prior-year count sheets and costing.\n3. **A current count reconciled back** to the opening quantities through the year's purchases and sales, when the entity keeps reliable perpetual records.\n\nFor Panda, the first source is ready: the predecessor observed the count at the end of the prior year, and Panda has authorized access. Reviewing those working papers is the answer. Year-end test counts and vouched purchases address other parts of the cost of sales formula, and a written representation is an assurance, not evidence the auditor gathered.\n\nIf none of the sources worked, the result would be a scope limitation confined to the statements that report the year's activity. See [Opening Inventory in a First-Year Audit](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#opening-inventory-in-a-first-year-audit).",
+      "text": "In a first-year audit, the new auditor observes only the year-end count. But an error in opening inventory flows straight into this year's cost of sales. So AU-C 510 requires sufficient appropriate evidence that opening balances do not materially misstate the current statements.\n\nThree sources can give it:\n\n1. **The predecessor's working papers,** including the prior year-end count.\n2. **The records behind the balance,** such as count sheets and costing.\n3. **A current count reconciled back** through purchases and sales, if perpetual records are reliable.\n\nPanda has authorized access to the predecessor's papers, which covered the count. Without evidence from any source, the statements reporting the year's activity would have a scope limitation. See [Opening Inventory in a First-Year Audit](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#opening-inventory-in-a-first-year-audit).",
       "followups": [
         "What opinion follows if opening inventory cannot be supported?",
         "Which prior-year records could the auditor test directly?",
         "Why doesn't opening inventory affect the year-end balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00708.mcq-explain-choices": 1,
-    "MCQ-AUD-00708.mcq-concept": 1,
+    "MCQ-AUD-00708.mcq-concept": 2,
     "MCQ-AUD-00708.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00663.mcq-concept.v1",
+      "id": "MCQ-BAR-00663.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the rate for revenues, expenses, gains, and losses under the current rate method.\n\nThe rule is the rate on the date each item is recognized. Translating every sale and every expense at its own day's rate is impractical, so a weighted-average rate is allowed as a practical stand-in when items are spread across the period. The average is a shortcut for the rule, not a rule of its own, so it fits only items that occur evenly. It does not fit an item recognized on a single date, such as a gain on the sale of land, which takes the rate on that date. Revenue bunched into one season needs an average weighted to match its timing.\n\nApplied to Grizzly France:\n\n| Item | Euros | When recognized | Rate | Dollars |\n|---|--:|---|---|--:|\n| Revenues less expenses | €300,000 | Evenly during the year | $1.15 average | $345,000 |\n| Gain on sale of land | €100,000 | October 1 | $1.08 | $108,000 |\n| Net income | €400,000 | | | $453,000 |\n\nThe gain takes $1.08 because that is when it happened. Using the average would mix in rates from months when there was no gain at all. That is why $453,000 is the answer and not the $460,000 that one average rate gives.",
+      "text": "Under the current rate method, each revenue, expense, gain, or loss takes the rate on the date it is recognized.\n\nA weighted-average rate is only a practical stand-in for items spread across the period. It does not fit an item recognized on one date, such as a gain on a land sale. That takes the date's rate. Here the gain uses the October 1 rate, $1.08.",
       "followups": [
         "How is a weighted average built for seasonal sales?",
         "Why not use the October 1 rate for everything?",
         "How does the gain flow into retained earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00663.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00663.mcq-explain-choices": 1,
-    "MCQ-BAR-00663.mcq-concept": 1,
+    "MCQ-BAR-00663.mcq-concept": 2,
     "MCQ-BAR-00663.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00811.mcq-concept.v1",
+      "id": "MCQ-TCP-00811.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question compares the controlled group rule with the general §267 rule when the buyer later sells at a loss.\n\nIn plain English, a related buyer who sells at a loss normally gets nothing from the seller's disallowed loss, and the seller never gets it back. Two corporations in the same controlled group are different. The seller's loss is not disallowed, only deferred, so it comes back to the seller when the property leaves the group, whatever happens on the buyer's sale.\n\n| Sale to | Seller's loss | When the buyer later sells at a loss |\n|---|---|---|\n| Other related party | Disallowed | The buyer deducts only its own loss; the seller's loss is gone |\n| Member of the same controlled group (§267(f)) | Deferred | The seller deducts its loss when the property leaves the group; the buyer deducts its own loss |\n\nApplied:\n\n- Bear's loss: $240,000 - $300,000 = ($60,000), deferred.\n- Kodiak's basis: its $240,000 cost.\n- Kodiak's 2027 sale: $225,000 - $240,000 = ($15,000), its own loss.\n- The land leaves the group in 2027, so Bear recognizes its $60,000.\n\nSo Bear recognizes $60,000 and Kodiak $15,000. Had the buyer been an individual who owns 70% of Bear, the $60,000 would have been disallowed, and with the buyer later selling at a loss, gone for good. See [The Basic Rule](/tcp/property-transactions/related-party-transactions#the-basic-rule).",
+      "text": "Normally a related buyer who later sells at a loss gets nothing from the seller's disallowed loss. Controlled group members are different: the seller's loss is deferred, not disallowed.\n\n| Sale to | Seller's loss | Later buyer loss |\n|---|---|---|\n| Other related party | Disallowed, gone | Buyer deducts its own loss only |\n| Same controlled group (§267(f)) | Deferred | Seller deducts it when property leaves the group; buyer deducts its own |\n\nSo Bear's $60,000 returns when Kodiak sells to an outsider, and Kodiak's own $15,000 loss is measured from its $240,000 cost. See [The Basic Rule](/tcp/property-transactions/related-party-transactions#the-basic-rule).",
       "followups": [
         "What ownership puts two corporations in a controlled group?",
         "What if Bear had sold directly to the unrelated buyer?",
         "When exactly does Bear recognize the deferred loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00811.mcq-steps.v1",
+      "id": "MCQ-TCP-00811.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the rule.** Bear and Kodiak are in the same controlled group, so §267(f) defers Bear's loss instead of disallowing it.\n2. **Compute Bear's loss on the 2026 sale.** $240,000 - $300,000 = ($60,000), deferred.\n3. **Set Kodiak's basis.** Its cost, $240,000.\n4. **Compute Kodiak's result on the 2027 sale.** $225,000 - $240,000 = ($15,000), Kodiak's own loss, recognized because the buyer is unrelated.\n5. **Release Bear's deferred loss.** The land leaves the group in 2027, so Bear recognizes its $60,000 then.\n6. **Answer in the order asked.** Bear $60,000; Kodiak $15,000.\n\nCheck: $60,000 + $15,000 = $75,000 = $300,000 - $225,000, the group's whole loss on the land.\n\nWhen both parties are corporations in one controlled group, keep the seller's loss with the seller and wait for the property to leave the group. The buyer works only from its own cost.",
+      "text": "1. **Rule:** same controlled group, so §267(f) defers Bear's loss.\n2. **Bear's loss:** $240,000 - $300,000 = ($60,000).\n3. **Kodiak's basis:** its $240,000 cost.\n4. **Kodiak's loss:** $225,000 - $240,000 = ($15,000).\n5. **Release Bear's loss:** the land leaves the group in 2027.\n6. **Answer:** **$60,000; $15,000**.",
       "followups": [
         "What if Kodiak sold the land for $250,000?",
         "Would the result differ if Bear owned 40% of Kodiak?",
         "Why does Kodiak's loss start from $240,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00811.mcq-explain-choices": 1,
-    "MCQ-TCP-00811.mcq-concept": 1,
-    "MCQ-TCP-00811.mcq-steps": 1
+    "MCQ-TCP-00811.mcq-concept": 2,
+    "MCQ-TCP-00811.mcq-steps": 2
   }
 }

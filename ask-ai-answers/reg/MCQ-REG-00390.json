@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00390.mcq-concept.v1",
+      "id": "MCQ-REG-00390.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how group-term life insurance above $50,000 is taxed.\n\nThe idea: an employer may give an employee the first $50,000 of group-term life coverage tax free (§79). Coverage beyond that is a taxable fringe benefit, but the amount included is not what the employer actually pays for the policy. It comes from the IRS's uniform premium table (Table I), which sets a monthly cost for each $1,000 of coverage based on the employee's age at the end of the year.\n\nThe rule: the employee includes the Table I rate × each $1,000 of coverage above $50,000 × the months of coverage, less anything the employee paid for the coverage with after-tax dollars.\n\n| Step | Amount |\n|---|---:|\n| Units of excess coverage: ($150,000 - $50,000) ÷ $1,000 | 100 |\n| Monthly cost: 100 × $0.23 | $23 |\n| Annual cost: $23 × 12 | $276 |\n| Less Mara's after-tax payments | (60) |\n| Included in gross income | $216 |\n\nPanda reports the $216 in box 1 of Mara's Form W-2, and in box 12 with code C, and it is subject to Social Security and Medicare taxes. See [Group-Term Life Insurance Above $50,000](/reg/taxation-of-individuals/gross-income#group-term-life-insurance-above-50000).",
+      "text": "The first $50,000 of employer-provided group-term life coverage is tax free (§79). Coverage above that is taxable, but not at what the employer pays. It is valued from the IRS's Table I, a monthly cost per $1,000 based on the employee's age at year end.\n\nThe employee includes the Table I cost of the excess coverage for the months covered, minus any after-tax payments.\n\nFor Mara, the excess is 100 units of $1,000: 100 × $0.23 × 12 = $276, less $60 = $216. Panda reports it in box 1 of Form W-2 and in box 12 with code C, and it is subject to Social Security and Medicare taxes.\n\nSee [Group-Term Life Insurance Above $50,000](/reg/taxation-of-individuals/gross-income#group-term-life-insurance-above-50000).",
       "followups": [
         "Which age sets the Table I rate?",
         "Why isn't Panda's actual premium used?",
         "What if Mara had paid nothing toward the coverage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00390.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00390.mcq-explain-choices": 1,
-    "MCQ-REG-00390.mcq-concept": 1,
+    "MCQ-REG-00390.mcq-concept": 2,
     "MCQ-REG-00390.mcq-steps": 1
   }
 }

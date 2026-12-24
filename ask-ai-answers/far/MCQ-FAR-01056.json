@@ -3,28 +3,28 @@
   "hash": "fac755a97088",
   "answers": [
     {
-      "id": "MCQ-FAR-01056.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01056.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $350,000. The indirect method starts with net income, adds back noncash expenses, subtracts noncash items that raised income, adjusts for changes in operating assets and liabilities, and leaves investing and financing cash flows to their own sections.\n\n**$260,000.** This subtracts the $90,000 purchase of land. Land is a long-term asset, so buying it is an investing outflow. It never entered net income, so it is not an adjustment to it.\n\n**$350,000.** This is the answer: $310,000 + $48,000 - $4,000 + $22,000 - $35,000 + $9,000.\n\n**$358,000.** This adds the $4,000 of premium amortization, treating it like depreciation. Amortizing a premium reduces interest expense, so Panda paid more interest in cash than the expense shows, and net income overstates cash by $4,000. It is subtracted, the mirror image of discount amortization, which is added back.\n\n**$420,000.** This adds the $35,000 increase in inventory instead of subtracting it. A growing current asset means cash was tied up in goods not yet sold, so the increase reduces cash from operations.\n\n| Adjustment | Direction | Amount |\n|---|---|---:|\n| Depreciation | Add | $48,000 |\n| Premium amortization | Subtract | (4,000) |\n| Decrease in accounts receivable | Add | 22,000 |\n| Increase in inventory | Subtract | (35,000) |\n| Increase in accrued liabilities | Add | 9,000 |",
+      "text": "The answer is $350,000: $310,000 + $48,000 - $4,000 + $22,000 - $35,000 + $9,000.\n\n**$260,000.** This subtracts the $90,000 land purchase. Buying land is an investing outflow that never entered net income.\n\n**$350,000.** This is the answer: add depreciation, the receivables decrease, and the accrued liabilities increase. Subtract premium amortization and the inventory increase.\n\n**$358,000.** This adds the $4,000 of premium amortization. It lowers interest expense below the cash paid, so subtract it.\n\n**$420,000.** This adds the $35,000 inventory increase. More inventory ties up cash, so it is subtracted.",
       "followups": [
         "How would amortization of a bond discount be handled?",
         "Where does the land purchase appear in the statement?",
         "Why is a decrease in accounts receivable added?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01056.mcq-concept.v1",
+      "id": "MCQ-FAR-01056.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the indirect method: turning accrual net income into cash from operations. Net income counts revenues and expenses when they are earned or incurred, so the method adjusts it for every item where income and cash differ.\n\nThe rule, in three groups: add back noncash expenses such as depreciation and amortization; remove gains and losses on investing and financing transactions; and adjust for changes in operating assets and liabilities (subtract increases in current assets and add decreases; add increases in current liabilities and subtract decreases). Items that raised income without bringing in cash work the other way and are subtracted. Amortization of a bond premium is one: it lowers interest expense below the interest actually paid.\n\nApplied to Panda:\n\n- Start with net income of $310,000.\n- Add depreciation of $48,000; subtract premium amortization of $4,000.\n- Add the $22,000 decrease in receivables (customers paid down balances), subtract the $35,000 increase in inventory (cash tied up), and add the $9,000 increase in accrued liabilities (expenses not yet paid).\n- Leave out the $90,000 land purchase, an investing outflow.\n\nNet cash provided by operating activities is $350,000. The chapter lays out the three groups and the CLAD memory aid in [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
+      "text": "The indirect method turns net income into operating cash:\n\n- **Add back noncash expenses,** such as depreciation.\n- **Subtract noncash items that raised income.** Amortizing a bond premium is one, because interest paid exceeds interest expense.\n- **Remove investing and financing gains and losses.**\n- **Adjust for operating assets and liabilities:** subtract asset increases and add liability increases.\n\nBuying land is investing, so it is not an adjustment.\n\nSee [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
       "followups": [
         "What does each letter of CLAD stand for?",
         "How are changes in a deferred tax liability handled?",
         "Why is a gain on sale of equipment subtracted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01056.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01056.mcq-explain-choices": 1,
-    "MCQ-FAR-01056.mcq-concept": 1,
+    "MCQ-FAR-01056.mcq-explain-choices": 2,
+    "MCQ-FAR-01056.mcq-concept": 2,
     "MCQ-FAR-01056.mcq-steps": 1
   }
 }

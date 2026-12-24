@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00006",
+  "hash": "a8b1546f20b5",
+  "answers": [
+    {
+      "id": "TBS-BAR-00006.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Activity-based costing (ABC) charges overhead to products according to the activities each one actually uses. A single labor-hour rate can badly distort costs when products use activities in different proportions.\n\n- **Unit-level.** Cost rises with each unit made.\n- **Batch-level.** Cost is incurred once for each run, whatever its size.\n- **Product-sustaining.** Cost supports a product line, whatever its volume.\n- **Facility-level.** Cost supports the plant as a whole.\n\nLow-volume, complex products often use more setups and engineering work than their labor hours suggest. That matters when prices are based on cost. See [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
+      "followups": [
+        "Why do plantwide rates often undercost low-volume products?",
+        "When is ABC worth its cost?",
+        "How is an activity rate computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00006.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Plantwide overhead (B2, B3).** The rate is $1,800,000 ÷ 60,000 = $30 per labor hour. At 1.25 and 2.00 hours, that is $37.50 and $60.00.\n2. **ABC rates.** Divide each pool by its driver: $20 per machine hour, $800 per setup, $200 per move, $150 per inspection hour, and $2,000 per change order.\n3. **ABC overhead (C2, C3).** Apply the rates to each valve's driver volumes. Standard totals $940,000 over 40,000 units, or $23.50. Custom totals $860,000 over 5,000 units, or $172.00.\n4. **Full cost (D2, D3).** Add materials, labor at $24 an hour, and ABC overhead. Standard is $40 + $30 + $23.50 = $93.50. Custom is $90 + $48 + $172 = $310.00.\n5. **Machining (second table, B2).** Choose Unit-level, because every valve takes its own machine time.\n6. **Setups (B3 of that table).** Choose Batch-level, because one setup serves a whole run.\n7. **Engineering changes (B4 of that table).** Choose Product-sustaining, because they keep a product's design current.\n8. **Pricing (third table, B2).** Choose \"The plantwide rate overcosts the standard valve\". At $115, the standard valve still covers its $93.50 cost. The custom valve sells for $260, which is $50 below its $310 cost.",
+      "followups": [
+        "What would a facility-level cost look like here?",
+        "Should Larchmont raise the custom valve's price?",
+        "Why does total overhead stay the same under ABC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00006.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Overhead Cost Pools.** Each activity's cost and total driver volume give its ABC rate. The note below gives the labor hours for the plantwide rate. Its description of a setup helps you classify that activity.\n\n**Product Data.** Use units, materials, labor hours, and the $24 wage for unit costs. Each product's driver volumes go with the ABC rates. Total labor hours and units help you convert totals to per-unit amounts.\n\n**Email from Vice President of Sales.** The quoted prices and the competitor's price are for the third table. Compare each price with the cost you compute. The request for what each valve really costs is why the two methods are compared.",
+      "followups": [
+        "What makes a cost driver a good choice?",
+        "How does a batch-level cost differ from a unit-level cost?",
+        "Why might competitors avoid a low-volume product?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00006.tbs-concept": 1,
+    "TBS-BAR-00006.tbs-steps": 1,
+    "TBS-BAR-00006.tbs-exhibits": 1
+  }
+}

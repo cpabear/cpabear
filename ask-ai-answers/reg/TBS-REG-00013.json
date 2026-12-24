@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00013",
+  "hash": "968465fdff53",
+  "answers": [
+    {
+      "id": "TBS-REG-00013.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A contract needs an offer, an acceptance that matches it, and something bargained for in return.\n\n- **Offer and acceptance.** A call for bids only invites offers. A reply that changes a term is a counteroffer, which ends the original offer.\n- **Timing.** An acceptance sent by the invited means counts when sent. A revocation counts only when received.\n- **Options.** An offeror may revoke before acceptance, unless the other side paid to hold the offer open.\n- **Consideration.** Past acts and duties already owed are not enough. Reasonable reliance can still make a promise enforceable.\n- **Minors.** A minor may usually cancel a contract.\n\nThe bids test timing, and the Controller's four items test consideration and capacity. See [Formation](/reg/business-law/contracts#formation).",
+      "followups": [
+        "What is the mirror image rule?",
+        "How does an option contract differ from a firm offer?",
+        "When does promissory estoppel apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00013.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The first table, from the Correspondence Log:\n\n1. **Website notice (B2).** It asks for bids and reserves the right to reject them, so it is an invitation to negotiate.\n2. **March 12 email (B3).** Changing completion to May 1 makes it a counteroffer, which ends Halverson's offer.\n3. **March 13 email (B4).** The ended offer cannot be revived, so this \"acceptance\" is a new offer.\n4. **Grant's withdrawal (B5).** Painting is a service, and Corvane paid nothing for the promise to wait. Corvane read the email before accepting, so it is an effective revocation.\n5. **Dunmore's call (B6).** Corvane mailed its acceptance on March 18, as invited, forming a contract then. The revocation is ineffective.\n6. **Pell's email (B7).** Corvane paid $500 to keep the offer open until April 15, so this revocation is ineffective.\n\nThe second table, from the Email from Controller:\n\n7. **Ebner (B2).** The bonus rewards work already done, so it is not enforceable: past consideration.\n8. **Rowan (B3).** Rowan paid only part of an undisputed $12,000 debt then due. The agreement is not enforceable: preexisting duty.\n9. **Pantry (B4).** The pantry gave nothing back, but relied as Corvane expected. The promise is enforceable under promissory estoppel.\n10. **Laptop (B5).** Pratt is 17, so the sale is voidable at the minor's option.",
+      "followups": [
+        "Could Corvane still collect the rest from Rowan?",
+        "What if Corvane had not paid Pell the $500?",
+        "Would a dispute over the debt change Rowan's result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00013.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Correspondence Log.** Read each company's messages in date order, since each one depends on what came before. For each, note the terms compared with the earlier offer, how it was sent, and when it arrived or was read. Check whether anyone was paid to keep an offer open. These are service contracts, so common law applies.\n\n**Email from Controller.** Each item is one row of the second table. For Ebner, note when the work was done. For Rowan, note whether the debt was disputed and when it was due. For the pantry, look for what it gave and what it did because of the promise. For the laptop, note Pratt's age.",
+      "followups": [
+        "When does an acceptance take effect?",
+        "What counts as consideration?",
+        "Which contracts can a minor cancel?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00013.tbs-concept": 1,
+    "TBS-REG-00013.tbs-steps": 1,
+    "TBS-REG-00013.tbs-exhibits": 1
+  }
+}

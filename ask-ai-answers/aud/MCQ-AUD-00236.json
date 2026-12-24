@@ -3,33 +3,33 @@
   "hash": "8af602e61399",
   "answers": [
     {
-      "id": "MCQ-AUD-00236.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00236.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is charting daily sales for the year to spot unusual spikes. Risk assessment procedures help the auditor find where misstatements are likely: inquiries, analytical procedures, and observation and inspection, together with the team's discussion. Further audit procedures come after them and respond to the risks they find.\n\n**Charting daily sales for the year to spot unusual spikes.** This is the answer. It is an analytical procedure on high-level data, the kind of audit data analytic the chapter describes: a chart of sales by day that spikes in the last week of the year points the auditor to the transactions with a higher risk of misstatement. It tells the auditor where to look, not whether a balance is right.\n\n**Confirming year-end receivable balances with customers.** External confirmation is a substantive procedure. The auditor sends confirmations to get evidence about the receivables in response to an assessed risk. It is not one of the risk assessment procedures.\n\n**Recalculating depreciation for a sample of fixed assets.** Recalculation checks the arithmetic behind amounts the entity recorded. It is a substantive test of details, a further audit procedure that responds to an assessed risk rather than identifying one.\n\n**Reperforming a sample of the monthly bank reconciliations.** Reperformance here tests whether the reconciliation control operated effectively. That is a test of controls, which the auditor performs when it plans to rely on the control, so it is a further audit procedure too.\n\nThe stem's \"while planning\" does not decide the answer. What decides it is the procedure's job: finding risks, or responding to them.",
+      "text": "The answer is charting daily sales for the year to spot unusual spikes. Risk assessment procedures find where misstatements are likely. Further audit procedures respond to those risks.\n\n**Charting daily sales for the year to spot unusual spikes.** This is the answer. It is an analytical procedure on high-level data. A spike shows where to look, not whether a balance is right.\n\n**Confirming year-end receivable balances with customers.** This is a substantive procedure. It gets evidence about receivables in response to an assessed risk.\n\n**Recalculating depreciation for a sample of fixed assets.** This is a substantive test of details. It checks recorded amounts rather than identifying risks.\n\n**Reperforming a sample of the monthly bank reconciliations.** Here reperformance is a test of controls: it checks whether the control worked. That is a further audit procedure.",
       "followups": [
         "Can an analytical procedure also be a substantive procedure?",
         "Why aren't risk assessment procedures enough evidence for the opinion?",
         "Which people besides management does the auditor ask?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00236.mcq-concept.v1",
+      "id": "MCQ-AUD-00236.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between the procedures that find risks and the procedures that respond to them.\n\n**Risk assessment procedures** come first and are required in every audit. The auditor performs them to understand the entity and its environment, the financial reporting framework, and its internal control, and to identify and assess the risks of material misstatement. The chapter lists three kinds:\n\n- Inquiries of management, those charged with governance, internal audit, and others within the entity\n- Analytical procedures, usually on high-level data, and increasingly audit data analytics run over whole populations\n- Observation and inspection, such as touring facilities and reading minutes and business plans\n\nThe engagement team's discussion of how the statements could be misstated goes with them. These procedures tell the auditor where to look, but on their own they do not provide sufficient appropriate evidence for the opinion.\n\n**Further audit procedures** are designed in response to the assessed risks: tests of controls, when the auditor plans to rely on controls, and substantive procedures, such as tests of details.\n\n| Procedure in the question | Kind | Its job |\n|---|---|---|\n| Charting daily sales for the year | Risk assessment (analytical procedure) | Shows where the risk is |\n| Confirming receivables | Further (substantive) | Evidence about the balance |\n| Recalculating depreciation | Further (test of details) | Evidence about the amounts |\n| Reperforming bank reconciliations | Further (test of controls) | Evidence the control worked |\n\nSo charting daily sales for the year to spot unusual spikes is the risk assessment procedure. See [The Procedures](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-procedures).",
+      "text": "**Risk assessment procedures** come first and are required in every audit. They help the auditor understand the entity, its reporting framework, and its internal control, and assess the risks of material misstatement. There are three kinds:\n\n- Inquiries of management and others\n- Analytical procedures\n- Observation and inspection\n\nThe team's discussion goes with them. These procedures alone do not give sufficient appropriate evidence for the opinion.\n\n**Further audit procedures** respond to the assessed risks. They are tests of controls (when the auditor plans to rely on them) and substantive procedures.\n\nA chart of daily sales is an analytical procedure that points to risk. See [The Procedures](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-procedures).",
       "followups": [
         "Does the engagement team discussion count as a procedure too?",
         "Why does a spike in the last week signal risk?",
         "When does the auditor have to test controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00236.mcq-explain-choices": 1,
-    "MCQ-AUD-00236.mcq-concept": 1,
+    "MCQ-AUD-00236.mcq-explain-choices": 2,
+    "MCQ-AUD-00236.mcq-concept": 2,
     "MCQ-AUD-00236.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01060.mcq-concept.v1",
+      "id": "MCQ-BAR-01060.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a function's expenditures in the funds become its expenses in the statement of activities, combining the capital asset adjustments with the internal service fund's look-back adjustment.\n\n**Capital assets.** The funds charged the $700,000 of police vehicles as capital outlay. Government-wide, the vehicles are capital assets, so the outlay comes out of expenses and the year's depreciation, $450,000, goes in.\n\n**The look-back adjustment.** The fleet fund's billings to departments are eliminated, and its actual cost is charged to the functions it served instead, in proportion to what it billed each. The fleet fund billed $600,000 for services that cost $640,000, a $40,000 loss, so the departments were undercharged and their expenses rise.\n\n| Public safety | Amount |\n|---|--:|\n| Expenditures in the governmental funds | $8,000,000 |\n| Remove capital outlay | (700,000) |\n| Add depreciation | 450,000 |\n| Remove fleet fund billing | (300,000) |\n| Add share of fleet fund's actual cost: $640,000 × 50% | 320,000 |\n| Expenses in the statement of activities | $7,770,000 |\n\nThe last two lines net to $20,000, public safety's half of the $40,000 loss. Mind the direction: here depreciation is added because the question asks for expenses, while in the reconciliation of the change in net position the same depreciation is subtracted. See [Internal Service Fund Adjustments](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#internal-service-fund-adjustments).",
+      "text": "Two adjustments turn fund expenditures into expenses:\n\n- **Capital assets:** remove capital outlay and add depreciation.\n- **Look-back adjustment:** replace the fleet fund's billings with its actual cost, split by billings. It billed $600,000 for services costing $640,000, so a loss raises expenses.\n\nPublic safety's half of the $40,000 loss is $20,000.\n\nDepreciation is added here because the question asks for expenses. In the net position reconciliation, it is subtracted.\n\nSee [Internal Service Fund Adjustments](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#internal-service-fund-adjustments).",
       "followups": [
         "What if public safety had received 75% of the billings?",
         "Would a fleet fund profit reduce public safety expenses?",
         "Where is the fleet fund's loss reported government-wide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01060.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01060.mcq-explain-choices": 1,
-    "MCQ-BAR-01060.mcq-concept": 1,
+    "MCQ-BAR-01060.mcq-concept": 2,
     "MCQ-BAR-01060.mcq-steps": 1
   }
 }

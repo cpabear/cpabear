@@ -3,33 +3,33 @@
   "hash": "becfc3585784",
   "answers": [
     {
-      "id": "MCQ-AUD-00867.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00867.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no, because the audit did not comply with the ISAs in their entirety. A report may refer to GAAS and another set of auditing standards only when the auditor complied with both sets in full.\n\n**Yes, because the SASs are largely converged with the ISAs.** Converged is not identical. Some ISA requirements have no GAAS counterpart, and this audit missed one. Meeting every GAAS requirement does not by itself meet every ISA requirement.\n\n**Yes, if the report identifies the ISA procedure not performed.** Disclosing a shortfall does not cure it. The test is compliance with each set in its entirety, and a report that names what was skipped admits the test was not met.\n\n**No, because the audit did not comply with the ISAs in their entirety.** This is the answer. Honeycomb met every GAAS requirement but skipped one procedure the ISAs require and GAAS does not. As things stand, the report may refer to GAAS alone.\n\n**No, because a nonissuer's report may refer only to GAAS.** A nonissuer's report may also refer to another set of standards, such as the ISAs, when the auditor has complied with both sets in their entirety. The European bank's request is one the standards allow; this audit just did not meet it.\n\nCub's use of U.S. GAAP and the absence of misstatements are there to distract. They concern the financial statements, not whether the audit complied with the ISAs.",
+      "text": "The answer is no, because the audit did not comply with the ISAs in their entirety. A report may cite GAAS and another set of auditing standards only if the auditor fully complied with both.\n\n**Yes, because the SASs are largely converged with the ISAs.** Converged is not identical. Meeting every GAAS requirement does not meet every ISA requirement.\n\n**Yes, if the report identifies the ISA procedure not performed.** Disclosing a shortfall does not cure it. It admits that full compliance was not met.\n\n**No, because the audit did not comply with the ISAs in their entirety.** This is the answer. One ISA procedure was skipped, so the report may refer to GAAS alone.\n\n**No, because a nonissuer's report may refer only to GAAS.** It may also cite another set, such as the ISAs, when both were fully met.",
       "followups": [
         "How should an audit be planned to cite both sets?",
         "Why doesn't Cub's use of U.S. GAAP matter?",
         "Does the skipped ISA procedure affect the opinion itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00867.mcq-concept.v1",
+      "id": "MCQ-AUD-00867.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when an auditor's report may say that an audit followed two sets of auditing standards.\n\nA nonissuer with foreign lenders or owners may ask for an audit that also follows the International Standards on Auditing. That is allowed on one condition: the report may say the audit was conducted in accordance with both GAAS and another set of auditing standards only if the auditor complied with both sets in their entirety.\n\nThe reason is that the report's words are a claim of full compliance. The SASs are largely converged with the ISAs, but converged is not identical, so meeting every GAAS requirement does not by itself meet every ISA requirement. An auditor who wants to cite both plans the audit to meet every requirement of both sets, as Honeycomb does for Kodiak Partners in the chapter's example. If the audit falls short of any requirement of the second set, the report refers to GAAS alone.\n\nHoneycomb complied with GAAS for Cub but skipped one procedure the ISAs require and GAAS does not. So the audit did not comply with the ISAs in their entirety, and the report may not refer to both sets, whatever the European bank asked for. It may say only that the audit was conducted in accordance with GAAS. See [Reporting Under More Than One Set of Standards](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-under-more-than-one-set-of-standards).",
+      "text": "A nonissuer with foreign lenders or owners may ask for an audit that also follows the ISAs. The report may say the audit was conducted under both GAAS and another set of standards only if the auditor complied with both in their entirety.\n\nThe wording claims full compliance. The SASs are largely converged with the ISAs, but not identical. So an auditor wanting to cite both plans to meet every requirement of each.\n\nCub's audit skipped one ISA procedure, so its report cites GAAS only. See [Reporting Under More Than One Set of Standards](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-under-more-than-one-set-of-standards).",
       "followups": [
         "Why aren't converged standards treated as identical?",
         "What two situations blur the line between the standards?",
         "What does the report say if it cites GAAS alone?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00867.mcq-explain-choices": 1,
-    "MCQ-AUD-00867.mcq-concept": 1,
+    "MCQ-AUD-00867.mcq-explain-choices": 2,
+    "MCQ-AUD-00867.mcq-concept": 2,
     "MCQ-AUD-00867.mcq-remember": 1
   }
 }

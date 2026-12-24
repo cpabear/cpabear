@@ -3,32 +3,32 @@
   "hash": "95f0135e024a",
   "answers": [
     {
-      "id": "MCQ-TCP-01188.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01188.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the loss on land sold to Bear's 60% shareholder. Validation checks and diagnostics work only from what was entered, and nothing in the inputs tells the software who the buyer is.\n\n**Building sold with no §291 amount.** Software raises a diagnostic when a corporation's building shows no §291 amount, so this error arrives with a message. The fix is usually to the asset type or the depreciation input.\n\n**Depreciation on a truck bought and sold in 2026.** Software flags depreciation claimed on an asset placed in service and disposed of in the same year, which gets no MACRS or bonus depreciation at all.\n\n**Loss on land sold to Bear's 60% shareholder.** A loss on a sale to a person who owns more than 50% of the corporation is disallowed under §267. The software cannot read a purchase agreement to see that the buyer is related, so the return looks normal and no message appears. The reviewer finds it by reading minutes, leases, and purchase agreements.\n\n**Gross sales prices below the Forms 1099-S.** A validation check compares Form 4797, line 1a, with the Forms 1099-S and 1099-B on file, so a shortfall raises a message.\n\nThe lesson for the review: clear every message by tracing it to the source document and correcting the input, but do not treat a return with no messages as clean. Related-party sales and §1231 losses on returns prepared in another program are the classic errors that raise nothing.",
+      "text": "The answer is the loss on land sold to Bear's 60% shareholder. Software works only from what was entered, and nothing there says who the buyer is.\n\n**A building sold at a gain with no corporate depreciation recapture.** A diagnostic flags a corporation's building with no §291 amount.\n\n**Depreciation on a truck bought and sold in 2026.** Software flags depreciation on an asset bought and sold the same year, which gets none.\n\n**Loss on land sold to Bear's 60% shareholder.** This is the answer. Section 267 disallows a loss on a sale to an owner of more than 50%. No message appears, so the reviewer finds it in minutes, leases, and purchase agreements.\n\n**Gross sales prices below the Forms 1099-S.** A validation check compares Form 4797, line 1a, with the Forms 1099 on file.",
       "followups": [
         "How should a reviewer resolve a message for an item that is right?",
         "Why should a reviewer never override a computed amount?",
         "How does §267 affect a loss on a sale to a shareholder?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01188.mcq-concept.v2",
+      "id": "MCQ-TCP-01188.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests what tax software can and cannot catch, and so where the reviewer's own work matters most.\n\nThe idea: software raises two kinds of messages. Validation checks test whether the forms agree with each other and with information returns, such as Form 4797, line 1a, against the Forms 1099-S and 1099-B on file. Diagnostics flag inputs that look wrong, such as a corporation's building with no §291 amount or depreciation on an asset placed in service and disposed of in the same year. Both can work only from what was entered.\n\nThe rule for the reviewer: work every message by tracing it to the source document, applying the rule, correcting the input, and recomputing, or leave a correct item as reported and write a workpaper note. Never override a computed amount to clear a message. And expect errors that raise no message, because software cannot read a purchase agreement to see who the buyer is, or know about a §1231 loss on a return prepared in another program.\n\nApplied to Bear: the missing §291 amount, the same-year depreciation, and the shortfall against the Forms 1099-S all show in the inputs and raise messages. The loss on land sold to a 60% shareholder looks like any other loss, though §267 disallows it, so only the reviewer's reading of the documents will find it.\n\nSee [Validation Checks and Diagnostics](/tcp/property-transactions/how-to-review-asset-disposition-schedules#validation-checks-and-diagnostics).",
+      "text": "Software raises two kinds of messages. **Validation checks** compare forms with each other and with information returns. **Diagnostics** flag inputs that look wrong. Both work only from what was entered.\n\nSo a return with no messages is not necessarily clean. Software cannot read a purchase agreement to see that the buyer is related, or know about a §1231 loss on a return prepared in another program. Here the loss on the land sold to a 60% shareholder looks like any other loss, although §267 disallows it. See [Validation Checks and Diagnostics](/tcp/property-transactions/how-to-review-asset-disposition-schedules#validation-checks-and-diagnostics).",
       "followups": [
         "Which documents reveal sales to related parties?",
         "How can a reviewer find prior §1231 losses the software missed?",
         "What is the difference between a validation check and a diagnostic?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-01188.mcq-explain-choices": 2,
-    "MCQ-TCP-01188.mcq-concept": 2
+    "MCQ-TCP-01188.mcq-explain-choices": 3,
+    "MCQ-TCP-01188.mcq-concept": 3
   }
 }

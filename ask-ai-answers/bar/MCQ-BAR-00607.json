@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00607.mcq-concept.v1",
+      "id": "MCQ-BAR-00607.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what goes into the consideration transferred and what stays out.\n\nThe idea: the consideration transferred is the price of the business, everything the acquirer gives the former owners for it, each piece at fair value on the acquisition date. Money paid to lawyers and advisers for doing the deal, or to issue securities, does not go to the owners, so it is not part of the price.\n\nThe rule:\n\n| Component | Measured at |\n|---|---|\n| Cash | Amount paid |\n| Shares issued | Fair value on the acquisition date |\n| Other assets transferred | Fair value (any difference from carrying amount is a gain or loss) |\n| Liabilities to the former owners, such as a note | Fair value on the acquisition date |\n| Contingent consideration | Fair value on the acquisition date |\n\nTransaction costs are never part of the consideration. They are expensed, with one exception: costs to issue shares reduce additional paid-in capital, and costs to issue debt reduce the carrying amount of the debt.\n\nFor Panda:\n\n- Cash: $400,000.\n- Note to the sellers: $460,000 fair value, not the $500,000 face amount.\n- Costs to issue the note: $15,000, which reduce the note's carrying amount to $460,000 - $15,000 = $445,000.\n- Legal fees: $35,000, expensed.\n\nConsideration transferred: $400,000 + $460,000 = $860,000. See [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
+      "text": "Consideration transferred is what the acquirer gives the former owners, each piece at acquisition-date fair value. Fees paid to others are not part of it.\n\n| Component | Measured at |\n|---|---|\n| Cash | Amount paid |\n| Shares issued | Fair value |\n| Other assets transferred | Fair value (difference from carrying amount is a gain or loss) |\n| Notes to former owners | Fair value |\n| Contingent consideration | Fair value |\n\nTransaction costs are generally expensed. But share issue costs reduce additional paid-in capital, and debt issue costs reduce the debt's carrying amount.\n\nSo Panda counts $400,000 cash and the $460,000 note. The note is carried at $460,000 - $15,000 = $445,000.\n\nSee [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
       "followups": [
         "How are costs to issue shares treated?",
         "What if the earn-out were part of the deal?",
         "Is the legal fee ever capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00607.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00607.mcq-explain-choices": 1,
-    "MCQ-BAR-00607.mcq-concept": 1,
+    "MCQ-BAR-00607.mcq-concept": 2,
     "MCQ-BAR-00607.mcq-steps": 1
   }
 }

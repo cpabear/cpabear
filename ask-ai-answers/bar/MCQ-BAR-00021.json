@@ -3,33 +3,33 @@
   "hash": "12d69ae333ee",
   "answers": [
     {
-      "id": "MCQ-BAR-00021.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00021.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Agree the extract's total to the ledger's sales account.\" Completeness means every record that should be in the extract is there, and it can only be tested against something outside the extract.\n\n**Agree the extract's total to the ledger's sales account.** This is the answer. The general ledger sales account is an independent control total for the same year's invoices. If invoices were dropped by a filter or a cutoff, the extract's total would fall short of the ledger's, and the difference would point the analyst to what is missing.\n\n**Check that every invoice date falls within Year 2.** This is a range check. It finds records that do not belong in the extract, such as invoices from another year, and errors in dates. It cannot find invoices that are missing.\n\n**Compare a sample of extracted invoices with shipping records.** This tests whether invoices in the extract are real and accurate. It starts from records already in the extract, so it cannot find invoices that were left out.\n\n**Recompute each invoice's total from quantity and price.** This tests the accuracy of each record's amount. It says nothing about invoices that never reached the extract.\n\nThe three wrong choices share one flaw: each starts from the records in the extract. A test that starts there can show those records are right, but it cannot find what is missing.",
+      "text": "The answer is \"Agree the extract's total to the ledger's sales account.\" To find missing records, compare the extract with something outside it.\n\n**Agree the extract's total to the ledger's sales account.** This is the answer. The ledger gives an independent total. If invoices are missing, the extract's total will fall short.\n\n**Check that every invoice date falls within Year 2.** This finds records that do not belong. It cannot find ones that are missing.\n\n**Compare a sample of extracted invoices with shipping records.** This checks that extracted invoices are real and accurate. It starts inside the extract, so omitted invoices are never chosen.\n\n**Recompute each invoice's total from quantity and price.** This tests the accuracy of each record. A perfectly accurate extract can still leave invoices out.",
       "followups": [
         "What other tests check an extract for completeness?",
         "How would the analyst search for duplicate invoices?",
         "What if the extract's total exceeded the ledger's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00021.mcq-concept.v1",
+      "id": "MCQ-BAR-00021.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between completeness and accuracy when an analyst checks data before analyzing it.\n\nThe idea: an analysis is only as good as its data, so the analyst checks two things about an extract.\n\n- **Completeness:** every record that should be there is there, once. No invoices dropped by a filter or a cutoff, and none counted twice.\n- **Accuracy:** the values in each record are right. Amounts, dates, customers, and codes match what happened.\n\nThe rule: completeness is tested against something outside the extract, because a missing record leaves no trace inside it. The tests are agreeing the extract's record count and dollar total to an independent control total, such as the general ledger account, looking for gaps in document numbers, and searching for duplicates. Accuracy is tested record by record: comparing a sample with source documents, recomputing amounts, and running format and range checks.\n\n| Procedure | Tests |\n|---|---|\n| Agree the extract's total to the ledger's sales account | Completeness |\n| Check that every invoice date falls within Year 2 | Accuracy (range check) |\n| Compare a sample of invoices with shipping records | Accuracy and validity |\n| Recompute each invoice's total | Accuracy |\n\nOnly the first looks outside the extract, so it is the answer. In the chapter's Bear Co. example, an extract totaling $9,850,000 against a ledger balance of $9,910,000 revealed that the extract had stopped a day early. See [Checking Data Before the Analysis](/bar/business-analysis-historical/financial-statement-analysis#checking-data-before-the-analysis).",
+      "text": "Before analyzing data, check two things:\n\n- **Completeness:** every record that should be there is there, once.\n- **Accuracy:** the values in each record are right.\n\nA missing record leaves no trace inside the extract, so test completeness from outside: agree counts or dollar totals to a source such as the general ledger, or look for gaps in document numbers. Also search for duplicates. Test accuracy record by record, by checking source documents or recomputing.\n\nSee [Checking Data Before the Analysis](/bar/business-analysis-historical/financial-statement-analysis#checking-data-before-the-analysis).",
       "followups": [
         "How do gaps in invoice numbers reveal missing records?",
         "Why can't a sample of extracted invoices find omissions?",
         "What does a range check catch?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00021.mcq-explain-choices": 1,
-    "MCQ-BAR-00021.mcq-concept": 1,
+    "MCQ-BAR-00021.mcq-explain-choices": 2,
+    "MCQ-BAR-00021.mcq-concept": 2,
     "MCQ-BAR-00021.mcq-remember": 1
   }
 }

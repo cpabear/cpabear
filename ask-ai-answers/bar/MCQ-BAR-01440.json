@@ -3,28 +3,28 @@
   "hash": "8e787b2a3066",
   "answers": [
     {
-      "id": "MCQ-BAR-01440.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01440.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 100 bicycles. Add safety stock in blocks while each block saves more in expected stockout costs than it costs to hold. When a stockout is a lost sale, running short is costly, and full protection can pay.\n\n**0 bicycles.** This compares one order's expected stockout cost, 20 bicycles × $30 = $600, with a full year's holding cost. Stockouts can happen on every order, and Sun Bear places 15 a year, so with no safety stock the expected cost is 300 bicycles × $30 = $9,000 a year.\n\n**50 bicycles.** This covers lead-time demand up to 450 bicycles and stops there. With 50 bicycles of safety stock, Sun Bear still runs 50 short 10% of the time, 75 bicycles a year, which costs $2,250 of lost contribution margin. The next 50 bicycles cost only $1,000 a year to hold, so they pay.\n\n**100 bicycles.** This is the answer. Sun Bear never runs short, and its only cost is $2,000 a year of holding, against $3,250 at 50 bicycles and $9,000 at none.\n\n**500 bicycles.** This is the reorder point that the best safety stock produces, 400 + 100, not the safety stock itself.\n\n| Safety stock | Expected shortage a year | Stockout cost | Holding cost | Total |\n|---:|---:|---:|---:|---:|\n| 0 | 300 | $9,000 | $0 | $9,000 |\n| 50 | 75 | $2,250 | $1,000 | $3,250 |\n| 100 | 0 | $0 | $2,000 | $2,000 |",
+      "text": "The answer is 100 bicycles. It has the lowest total of holding cost and lost margin, $2,000 a year.\n\n**0 bicycles.** Running short can happen on all 15 orders. Expected shortages are 300 bicycles a year, costing $9,000.\n\n**50 bicycles.** This still runs 75 short a year ($2,250) plus $1,000 of holding, $3,250 in all.\n\n**100 bicycles.** This is the answer. Sun Bear never runs short and pays only $2,000 to hold the stock.\n\n**500 bicycles.** This is the resulting reorder point, 400 + 100, not the safety stock.",
       "followups": [
         "What if each stockout cost only $5 in rush shipping?",
         "What reorder point goes with this safety stock?",
         "Why does the number of orders a year matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01440.mcq-concept.v1",
+      "id": "MCQ-BAR-01440.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how to choose the level of safety stock, the extra inventory held against uncertain demand during the lead time.\n\nMore safety stock means fewer stockouts but more inventory to hold all year. The rule is marginal: add safety stock until the holding cost of the next block exceeds the stockout cost it saves. The stockout cost of each level is the expected units short per order × the number of orders a year × the cost per unit short. When a stockout means a lost sale rather than a small rush charge, running short costs much more, and more safety stock pays.\n\nSun Bear's normal lead-time demand is 400. With no safety stock, it runs 50 short 20% of the time and 100 short 10% of the time, 20 bicycles per order, or 300 a year over 15 orders: $9,000 of lost contribution margin. The first 50 bicycles of safety stock cost $1,000 to hold and cut expected shortages to 75 a year ($2,250), saving $6,750. The next 50 cost another $1,000 and save the remaining $2,250. Both blocks pay, so the best safety stock is 100 bicycles, for a total cost of $2,000 and a reorder point of 500.\n\nSee [Reorder Point and Safety Stock](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#reorder-point-and-safety-stock).",
+      "text": "**Safety stock** is extra inventory held against uncertain demand during the lead time. More of it means fewer stockouts but more holding cost.\n\nAdd safety stock as long as each extra block saves more stockout cost than it costs to hold. For each level:\n\n- **Stockout cost:** expected units short per order × orders a year × cost per unit short.\n- **Holding cost:** safety stock × cost to hold a unit for a year.\n\nPick the lowest total. Lost sales make shortages costly, so here full protection pays. See [Reorder Point and Safety Stock](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#reorder-point-and-safety-stock).",
       "followups": [
         "Why did Panda's example stop at 200 units?",
         "How is the reorder point computed from safety stock?",
         "What makes a lost sale costlier than rush shipping?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01440.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01440.mcq-explain-choices": 1,
-    "MCQ-BAR-01440.mcq-concept": 1,
+    "MCQ-BAR-01440.mcq-explain-choices": 2,
+    "MCQ-BAR-01440.mcq-concept": 2,
     "MCQ-BAR-01440.mcq-steps": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "6b758b51d26f",
   "answers": [
     {
-      "id": "MCQ-TCP-00901.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00901.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,800,000. Portability lets a surviving spouse add a deceased spouse's unused exclusion (the DSUE amount) to her own, but only the DSUE amount of the most recently deceased spouse counts.\n\n**$0.** This adds both husbands' DSUE amounts, $8,000,000 and $3,000,000, to Pat's $15,000,000, for $26,000,000, more than her $25,000,000 of gifts. DSUE amounts do not stack across spouses; only the last deceased spouse's counts.\n\n**$800,000.** This uses the first husband's larger $8,000,000 DSUE amount: $25,000,000 - $23,000,000 = $2,000,000, taxed at 40%. Once Riley died, he became Pat's most recently deceased spouse, and his $3,000,000 replaced the first husband's amount, even though it is smaller.\n\n**$2,800,000.** This is the answer. Riley's DSUE amount is $15,000,000 - $12,000,000 = $3,000,000, so Pat's exclusion is $18,000,000, and the $7,000,000 of gifts above it is taxed at 40%.\n\n**$4,000,000.** This ignores portability: $25,000,000 - $15,000,000 = $10,000,000, taxed at 40%. Riley's executor elected portability, so his unused exclusion passes to Pat.\n\n| Exclusion used | Amount | Gifts above it | Tax at 40% |\n|---|---:|---:|---:|\n| Pat's own plus Riley's DSUE (correct) | $18,000,000 | $7,000,000 | $2,800,000 |\n| Pat's own plus first husband's DSUE | 23,000,000 | 2,000,000 | 800,000 |\n| Pat's own only | 15,000,000 | 10,000,000 | 4,000,000 |\n\nThe 40% shortcut works because all of Pat's cumulative gifts above $1,000,000 are taxed at the top rate.",
+      "text": "The answer is $2,800,000. A survivor may add only the unused exclusion (the DSUE amount) of the **most recently** deceased spouse.\n\n**$0.** This adds both husbands' unused amounts, $8,000,000 and $3,000,000, to $15,000,000. They do not stack.\n\n**$800,000.** This uses the first husband's $8,000,000, giving Pat $15,000,000 + $8,000,000 = $23,000,000 of exclusion and 40% tax on $2,000,000. Riley died later, so his amount replaces it.\n\n**$2,800,000.** This is the answer. Riley left $15,000,000 - $12,000,000 = $3,000,000. Pat's exclusion is $18,000,000, and 40% of the $7,000,000 above it is $2,800,000.\n\n**$4,000,000.** This ignores portability and uses only Pat's own exclusion: ($25,000,000 - $15,000,000) × 40%. Riley's executor elected it, so his unused amount passes to Pat.",
       "followups": [
         "How is the DSUE amount fixed at the husband's death?",
         "Can Pat use the DSUE amount for lifetime gifts?",
         "Would remarrying again change which DSUE amount Pat uses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00901.mcq-concept.v1",
+      "id": "MCQ-TCP-00901.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests portability: how a surviving spouse uses a deceased spouse's unused exclusion, and which spouse's unused exclusion counts.\n\nThe idea: each person has a basic exclusion amount that shelters lifetime gifts and the estate at death. If the first spouse to die does not use all of it, portability lets the survivor pick up the rest instead of losing it. To limit the benefit, a survivor who outlives more than one spouse may use only the unused exclusion of the most recent one.\n\nThe rules: the executor must elect portability on a timely estate tax return. The deceased spousal unused exclusion (DSUE) amount is the lesser of the basic exclusion amount at that death or the part the deceased spouse's taxable estate and adjusted taxable gifts did not use; it is fixed at death. The survivor adds it to her own basic exclusion amount and can use it for lifetime gifts or at death. Only the DSUE amount of the most recently deceased spouse counts.\n\nApplied to Pat: her first husband left $8,000,000 of unused exclusion, but Riley died after him and left $3,000,000. Riley is the most recently deceased spouse, so Pat's exclusion for her December 2026 gifts is $15,000,000 + $3,000,000 = $18,000,000. Her $25,000,000 of gifts exceeds that by $7,000,000, taxed at 40%: $2,800,000.\n\nSee [One Rate Schedule, One Credit](/tcp/gift-taxation#one-rate-schedule-one-credit).",
+      "text": "**Portability** lets a surviving spouse use a deceased spouse's unused exclusion, the DSUE amount. The executor must elect it on a timely estate tax return.\n\nThe amount is the lesser of the basic exclusion at that death or what the estate and lifetime taxable gifts did not use. It is fixed at death. The survivor adds it to their own exclusion, for gifts or at death.\n\nOnly the most recently deceased spouse's amount counts, even if it is smaller. So Riley's amount controls.\n\nSee [One Rate Schedule, One Credit](/tcp/gift-taxation#one-rate-schedule-one-credit).",
       "followups": [
         "What unified credit corresponds to an $18,000,000 exclusion?",
         "Is the DSUE amount indexed for inflation after death?",
         "How do a spouse's adjusted taxable gifts reduce the DSUE amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00901.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00901.mcq-explain-choices": 1,
-    "MCQ-TCP-00901.mcq-concept": 1,
+    "MCQ-TCP-00901.mcq-explain-choices": 2,
+    "MCQ-TCP-00901.mcq-concept": 2,
     "MCQ-TCP-00901.mcq-steps": 1
   }
 }

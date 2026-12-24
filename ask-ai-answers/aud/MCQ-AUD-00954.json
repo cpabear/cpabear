@@ -3,33 +3,33 @@
   "hash": "19de58c40dc6",
   "answers": [
     {
-      "id": "MCQ-AUD-00954.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00954.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the confirmation request, from Bear to its customer, signed by Bear. The request goes out on Bear's letterhead with Bear's signature because the customer's relationship is with Bear, even though the auditor controls the mailing and receives the reply.\n\n**The representation letter, from the auditor to Bear, signed by the auditor.** Backward. The auditor drafts the representation letter, but it is management's letter: printed on Bear's letterhead, addressed to the auditor, and signed by the CEO and CFO. The representations are management's statements, so management must make them.\n\n**The legal letter, from the auditor to Bear's lawyer, signed by the auditor.** The audit inquiry letter comes from the client, because the lawyer's relationship, and the duty of confidentiality, run to Bear. Bear's management signs it and gives the lawyer consent to respond, and the reply goes directly to the auditor. The auditor sends it, as it does a confirmation, but it is not the auditor's letter.\n\n**The confirmation request, from Bear to its customer, signed by Bear.** This is the answer. The sample request to Sun Bear Sporting Goods is on Bear Co.'s letterhead and signed by its CFO. The auditor's part is control: it selects the balances, mails the requests, and receives the replies directly.\n\n**The internal control letter, from Bear to the auditor, signed by the CFO.** Backward again. The communication of internal control deficiencies is the auditor's letter, addressed to management and those charged with governance and signed by the auditor. It reports the auditor's findings about Bear's controls.",
+      "text": "The answer is the confirmation request, from Bear to its customer, signed by Bear. The customer's relationship is with Bear, though the auditor controls mailing and replies.\n\n**The representation letter, from the auditor to Bear, signed by the auditor.** It is backward. It is management's letter to the auditor, signed by the CEO and CFO.\n\n**The legal letter, from the auditor to Bear's lawyer, signed by the auditor.** It comes from Bear, since the lawyer's confidentiality duty runs to Bear.\n\n**The confirmation request, from Bear to its customer, signed by Bear.** This is the answer. It goes on Bear's letterhead, signed by its CFO.\n\n**The internal control letter, from Bear to the auditor, signed by the CFO.** It is backward. The auditor sends it to management and those charged with governance.",
       "followups": [
         "Which two letters does the auditor write and sign?",
         "Why does the lawyer need Bear's consent to respond?",
         "Who acknowledges the engagement letter for Bear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00954.mcq-concept.v1",
+      "id": "MCQ-AUD-00954.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who writes, sends, and signs each of the five audit letters.\n\nThe principle is simple: a letter comes from whoever is speaking in it, or whoever holds the relationship with the recipient. The auditor speaks in the letters about its own work. The client speaks in the letters that ask third parties to talk to the auditor, because those parties' relationships are with the client, and in the letter where management makes its own representations.\n\n| Letter | From | To | Signed by |\n|---|---|---|---|\n| Engagement letter | Auditor | Management or those charged with governance | Auditor, acknowledged by the client |\n| Confirmation request | Client, under the auditor's control | Customer; reply to the auditor | Client |\n| Legal letter | Client | Client's lawyer; reply to the auditor | Client |\n| Representation letter | Management | Auditor | CEO and CFO |\n| Internal control letter | Auditor | Management and those charged with governance | Auditor |\n\nSo the auditor writes and signs two letters, the engagement letter and the communication of internal control deficiencies, and the client writes and signs the other three. For the confirmation and legal letters, the auditor still controls the process and the replies come directly to it.\n\nOnly one choice matches the table: the confirmation request, which goes from Bear to its customer on Bear's letterhead and is signed by Bear. The other three choices reverse the direction or the signer. See [Comparing the Letters](/aud/completing-the-audit-and-reporting/sample-audit-letters#comparing-the-letters).",
+      "text": "A letter comes from whoever speaks in it or holds the relationship with the recipient.\n\n| Letter | From | Signed by |\n|---|---|---|\n| Engagement | Auditor | Auditor, acknowledged by client |\n| Confirmation request | Client | Client |\n| Legal letter | Client | Client |\n| Representation | Management | CEO and CFO |\n| Internal control | Auditor | Auditor |\n\nSo the auditor writes letters about its own work, and the client writes the rest. See [Comparing the Letters](/aud/completing-the-audit-and-reporting/sample-audit-letters#comparing-the-letters).",
       "followups": [
         "Why does the auditor control letters the client signs?",
         "What standard governs each letter for issuers?",
         "Who drafts the representation letter in practice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00954.mcq-explain-choices": 1,
-    "MCQ-AUD-00954.mcq-concept": 1,
+    "MCQ-AUD-00954.mcq-explain-choices": 2,
+    "MCQ-AUD-00954.mcq-concept": 2,
     "MCQ-AUD-00954.mcq-remember": 1
   }
 }

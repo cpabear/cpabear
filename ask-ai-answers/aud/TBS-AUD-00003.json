@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00003",
+  "hash": "77ebc87376f2",
+  "answers": [
+    {
+      "id": "TBS-AUD-00003.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An audit engagement letter records terms that GAAS and the AICPA Code allow the firm to agree to.\n\n- **Objective.** Reasonable assurance, which is high but not absolute, that the statements are free from material misstatement. It includes an opinion.\n- **Management's responsibilities.** The statements under the applicable framework, the related internal control, full access to information and people, and written representations.\n- **Limits.** The auditor cannot promise a particular opinion, or give assurance on internal control when it only audits the statements.\n- **Fees.** A fee contingent on an outcome is banned for an audit client.\n\nMarlowe is a nonissuer with a first-year audit, so the letter must follow GAAS, not PCAOB standards. See [The Engagement Letter](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter).",
+      "followups": [
+        "What are the preconditions for an audit?",
+        "Why can't an audit give absolute assurance?",
+        "What makes a fee contingent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00003.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The objective of our audit\".** Choose the version with reasonable assurance about misstatement from fraud or error, plus an opinion. No audit can give absolute assurance.\n2. **\"We will conduct our audit\".** The Engagement Acceptance Notes show that Marlowe is a nonissuer. Choose the version naming GAAS, because PCAOB standards govern issuers.\n3. **\"Because of the inherent limitations\".** Keep the original text, because it correctly states the unavoidable risk that the letter must describe.\n4. **\"As part of the audit\".** Choose the version saying the firm considers internal control to design procedures, not to give an opinion on it.\n5. **\"Management is responsible\".** Keep the original text, because it correctly names management's responsibility for U.S. GAAP statements and for internal control.\n6. **\"Management will give us access\".** Choose the version giving all relevant information, anything requested, and unrestricted access to persons. Management may not filter what the auditor sees.\n7. **\"At the conclusion\".** Keep the original text, because written representations from management are required at the end of every audit.\n8. **\"At the bank's request\".** Delete the text. An auditor may not report that no significant deficiencies were found, and both alternatives also offer assurance the audit does not support.\n9. **\"We will issue an unmodified opinion\".** Choose the version saying the report may differ from its expected form based on the results. The opinion cannot be promised in advance.\n10. **\"Our fee\".** A fee that depends on renewal or on the opinion is contingent, which is banned. Choose the fixed $68,000, billed 40% when fieldwork begins and 60% at report delivery.",
+      "followups": [
+        "Why can't the firm report that no significant deficiencies exist?",
+        "How does a review's assurance differ from an audit's?",
+        "When must written representations be obtained?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00003.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Acceptance Notes.** Check the passages on auditing standards and the financial reporting framework against the entity description and the reason for the audit. Check the fee passage against the fee line, which shows the amount and billing terms agreed with the CFO. Check the timing sentence against the timing line. Governance explains who the letter goes to. The predecessor inquiries are complete, so they change no passage.\n\n**Email from CFO.** Each of the three requests shows up in the draft. Compare the request about a bank letter, the request about the opinion, and the fee idea with the matching passages. Test each against what GAAS and the AICPA Code allow, not against what the bank or board wants. For the other passages, rely on the required contents of an engagement letter.",
+      "followups": [
+        "What must an audit engagement letter contain?",
+        "Which standards govern audits of nonissuers?",
+        "Can a client dictate the opinion it receives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00003.tbs-concept": 1,
+    "TBS-AUD-00003.tbs-steps": 1,
+    "TBS-AUD-00003.tbs-exhibits": 1
+  }
+}

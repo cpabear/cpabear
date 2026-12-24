@@ -3,33 +3,33 @@
   "hash": "141e710c0769",
   "answers": [
     {
-      "id": "MCQ-REG-00215.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00215.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the directors are not liable, because the business judgment rule applies. The rule protects decisions made in good faith, on an informed basis, and in the honest belief that the action serves the corporation's best interest, even when they turn out badly.\n\n**Liable for breaching the duty of care, because the purchase lost money.** The duty of care asks how the decision was made, not how it turned out. Panda's directors held three meetings, reviewed reports from outside financial and legal advisers, and discussed the risks. That is an informed decision, and a later loss does not make it a breach.\n\n**Liable for breaching the duty of loyalty to the shareholders.** The duty of loyalty is breached by self-dealing, a conflict of interest, or taking an opportunity that belongs to the entity. None of the directors had a personal interest in the deal.\n\n**Liable, because they relied on outside advisers' reports.** Relying in good faith on reports from qualified advisers is part of making an informed decision. It supports the directors' position rather than undermining it.\n\n**Not liable, because the business judgment rule applies.** This is the answer. The directors were disinterested, informed themselves, and acted in good faith, so the business judgment rule protects their decision even though Panda lost most of its investment. Liability would take something more than a loss, such as a conflict of interest, bad faith, or an uninformed decision.",
+      "text": "The answer is that the directors are not liable, because the business judgment rule applies. It protects decisions made in good faith, on an informed basis, and in the honest belief that they serve the corporation, even if they turn out badly.\n\n**Liable for breaching the duty of care, because the purchase lost money.** Care is judged by how the decision was made, not the result. Three meetings, outside reports, and a risk discussion make it informed.\n\n**Liable for breaching the duty of loyalty to the shareholders.** Loyalty is breached by self-dealing or a conflict of interest. No director had a personal interest.\n\n**Liable, because they relied on outside advisers' reports.** Good-faith reliance on qualified advisers helps show an informed decision.\n\n**Not liable, because the business judgment rule applies.** This is the answer. The directors were disinterested, informed, and acting in good faith.",
       "followups": [
         "What if one director owned part of the competitor?",
         "What if the board approved the deal in one short meeting?",
         "Would the shareholder sue directly or derivatively here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00215.mcq-concept.v1",
+      "id": "MCQ-REG-00215.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the business judgment rule and how it fits with the duties of care and loyalty.\n\nDirectors, officers, general partners, and managers of an LLC owe fiduciary duties to the entity and its owners:\n\n| Duty | What it requires |\n|---|---|\n| Care | The care an ordinarily prudent person in a similar position would use, and informed decisions |\n| Loyalty | Putting the entity first: no self-dealing, conflicts of interest, or taking its business opportunities |\n| Good faith | Acting honestly, not in conscious disregard of one's duties |\n\nThe business judgment rule protects directors and officers from liability for decisions made in good faith, on an informed basis, and in the honest belief that the action is in the corporation's best interest. Business means taking risks, and courts do not second-guess an honest, informed decision just because it failed. The rule does not protect decisions tainted by a conflict of interest or made in bad faith.\n\nPanda's directors meet every condition. None had a personal interest in the deal, so loyalty is not in question. They held three meetings, reviewed outside financial and legal advice, and discussed the risks, so the decision was informed. Nothing suggests bad faith. The rule therefore protects them even though the acquisition failed, and the shareholder's suit fails. See [Fiduciary Duties of Managers](/reg/business-law/business-structures#fiduciary-duties-of-managers).",
+      "text": "Directors, officers, general partners, and LLC managers owe fiduciary duties:\n\n| Duty | What it requires |\n|---|---|\n| Care | The care an ordinarily prudent person in a similar position would use, and informed decisions |\n| Loyalty | Putting the entity first: no self-dealing, conflicts, or taking its opportunities |\n| Good faith | Acting honestly, not in conscious disregard of duties |\n\nThe business judgment rule shields directors and officers for good-faith, informed decisions made in the honest belief that they serve the corporation. Courts do not second-guess such a decision because it failed. It does not protect conflicted or bad-faith decisions. Panda's directors meet the conditions. See [Fiduciary Duties of Managers](/reg/business-law/business-structures#fiduciary-duties-of-managers).",
       "followups": [
         "Does the business judgment rule protect officers as well?",
         "What counts as bad faith for a director?",
         "Do LLC managers owe the same fiduciary duties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00215.mcq-explain-choices": 1,
-    "MCQ-REG-00215.mcq-concept": 1,
+    "MCQ-REG-00215.mcq-explain-choices": 2,
+    "MCQ-REG-00215.mcq-concept": 2,
     "MCQ-REG-00215.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00037",
+  "hash": "e5c4e6a9ef84",
+  "answers": [
+    {
+      "id": "TBS-TCP-00037.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The entity's tax classification decides who deducts losses, who pays tax, and which payroll taxes apply.\n\n- **Partnership.** Losses pass through, and a partner's basis includes a share of partnership debt. Income can bear self-employment tax.\n- **S corporation.** Losses pass through only up to stock basis and loans the shareholder makes directly. FICA applies to salaries, not to other income.\n- **C corporation.** Losses stay in the corporation. Profit is taxed there, then again as dividends.\n\nFor Brightwater, the loan guarantees shape the 2026 loss, and payroll taxes shape the 2028 comparison. See [The Annual Tax Comparison](/tcp/entity-tax-planning/formation-and-liquidation#the-annual-tax-comparison).",
+      "followups": [
+        "Why does a guarantee help partners but not shareholders?",
+        "Which income qualifies for the business income deduction?",
+        "How does self-employment tax differ from FICA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00037.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Partnership loss (B2).** From the Business Plan Summary, each share is 50% × $260,000 = $130,000. Basis is $50,000 cash plus $200,000 guaranteed debt, so all of it is deductible.\n2. **S corporation loss (B3).** A guarantee adds no basis, so only the $50,000 of stock basis is deductible.\n3. **C corporation (B4).** A C corporation's loss stays inside the corporation, so each owner deducts 0.\n4. **C corporation total (second table, B2).** The Projection for a Profitable Year gives salaries of $160,000. Corporate tax is 21% × $200,000 = $42,000. Dividend tax is 18.8% × $158,000 = $29,704, and salary tax is 32% × $160,000 = $51,200. Together that is $122,904.\n5. **S corporation total (B3).** The $200,000 pass-through less its 20% deduction is $160,000. Add the salaries and tax at 32%: 32% × $320,000 = $102,400.\n6. **Partnership income tax (B4).** All $360,000 is qualified business income. After the 20% deduction, $288,000 remains, and 32% of it is $92,160.\n7. **Self-employment tax (B5).** Each partner's share is $180,000, so each pays $180,000 × 92.35% × 15.3% = $25,433. Both together pay $50,866.\n8. **Loss question (third table, B2).** Choose that a guarantee gives no basis and only a shareholder's direct loans do.\n9. **Lowest total (B3).** Add payroll taxes to income taxes. FICA on $160,000 of salaries is $24,480, giving $126,880 for the S corporation and $147,384 for the C corporation. The partnership totals $143,026. Choose the S corporation.",
+      "followups": [
+        "What happens to the suspended S corporation loss?",
+        "Why is the partnership's income tax the lowest?",
+        "Why don't salaries count as qualified business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00037.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Business Plan Summary.** Use it for the 2026 loss: each owner's share, cash put in, guarantees, and who lends. The full-time work matters for payroll and passive treatment. The equipment loan is the debt to test for basis. The tax classification choice is what you compare.\n\n**Projection for a Profitable Year.** It drives the 2028 totals. Take salaries only for the corporations, then the tax rates, the business income deduction, FICA, and the self-employment formula. The simplifications below the table say what to leave out, including the employer share of FICA when figuring income tax. The dividend rate and distribution assumption matter only for the C corporation.",
+      "followups": [
+        "How are losses limited in each entity type?",
+        "What is the qualified business income deduction?",
+        "Who pays self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00037.tbs-concept": 1,
+    "TBS-TCP-00037.tbs-steps": 1,
+    "TBS-TCP-00037.tbs-exhibits": 1
+  }
+}

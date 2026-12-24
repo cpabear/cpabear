@@ -3,33 +3,33 @@
   "hash": "eadef8d3fd86",
   "answers": [
     {
-      "id": "MCQ-AUD-00840.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00840.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no, because the evidence does not show that Bear can provide the support. A promise of support mitigates the conditions only if the supporter both intends to provide it and is able to. Bear's letter shows intent; its own statements show it lacks the ability.\n\n**Yes, because Bear's board has committed to the support in writing.** A signed letter is the usual evidence of intent, so it is a necessary piece. But intent is only half the test. The plan must be probable of being carried out, and that needs evidence that Bear can actually pay.\n\n**Yes, if Panda's management confirms the support in its representations.** Management's written representations about the support add to other evidence but cannot replace it. Panda's management has no better knowledge of Bear's cash than Bear's own audited statements, and those point the other way.\n\n**No, because the evidence does not show that Bear can provide it.** This is the answer. Bear has negative working capital, is in default on its own credit line, and holds $300,000 of cash, which covers only 15% of the $2,000,000 Panda needs within seven months ($300,000 / $2,000,000 = 15%). A parent in financial difficulty shows intent but not ability, so it is not probable the support will be provided, and the substantial doubt is not alleviated.\n\n**No, because support from a related party cannot be considered.** Support from a parent or owner can alleviate doubt. The auditor evaluates it like any other plan, looking for evidence of both intent and ability. The reason this plan fails is Bear's finances, not the relationship.\n\nPanda's 5% sales growth is there to distract; it does not provide the $2,000,000.",
+      "text": "The answer is no, because the evidence does not show that Bear can provide the support. Support counts only if the supporter both intends and is able to give it.\n\n**Yes, because Bear's board has committed to the support in writing.** The signed letter shows Bear intends to help, but that is only half the test. Bear must also be able to pay.\n\n**Yes, if Panda's management confirms the support in its representations.** Representations add to evidence but cannot replace it, and Bear's audited statements point the other way.\n\n**No, because the evidence does not show that Bear can provide it.** This is the answer. Bear has negative working capital and a default, and its cash is only 15% of the need: $300,000 / $2,000,000 = 15%.\n\n**No, because support from a related party cannot be considered.** Parent support can count. This plan fails on Bear's finances, not the relationship.",
       "followups": [
         "What evidence would show Bear can provide the support?",
         "Can the auditor confirm the letter with Bear directly?",
         "What must Panda's notes say if the doubt remains?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00840.mcq-concept.v1",
+      "id": "MCQ-AUD-00840.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor evaluates a plan that depends on support from a parent or owner.\n\nMany plans rest on someone else's promise: a parent that will cover a subsidiary's shortfalls, an owner who will lend cash, a party that will guarantee debts. The test is the same as for any plan: it must be probable that the support will be provided and probable that it will mitigate the conditions within the look-ahead period. That breaks into two kinds of evidence:\n\n| Element | Usual evidence | Panda's facts |\n|---|---|---|\n| Intent | A written commitment, such as a signed support letter, which the auditor may confirm with the supporter directly | Bear's board signed a letter: intent shown |\n| Ability | The supporter's financial statements, its cash and liquid resources, and the other demands on them | Negative working capital, a default on its credit line, $300,000 of cash: ability not shown |\n\nManagement's written representations about the support add to this evidence but cannot replace it. And a letter from a parent that is itself in financial difficulty shows intent but not ability.\n\nBear would need to provide $2,000,000 within seven months, and it has $300,000 of cash while defaulting on its own debt. So it is not probable that the support will be provided, the plan fails, and the substantial doubt about Panda remains. See [Support from an Owner or Parent](/aud/completing-the-audit-and-reporting/going-concern#support-from-an-owner-or-parent).",
+      "text": "A plan relying on a parent or owner must meet the same test: it is probable the support will be provided and will mitigate the conditions. That takes two kinds of evidence:\n\n- **Intent:** a written commitment, such as a signed support letter, which the auditor may confirm with the supporter.\n- **Ability:** the supporter's financial statements, cash and liquid resources, and other demands on them.\n\nManagement's representations add to this but cannot replace it.\n\nBear's letter shows intent. But with negative working capital, a default, and $300,000 of cash against $2,000,000 needed, ability is not shown, so the doubt remains.\n\nSee [Support from an Owner or Parent](/aud/completing-the-audit-and-reporting/going-concern#support-from-an-owner-or-parent).",
       "followups": [
         "Would unpledged marketable securities change the answer?",
         "How would the auditor report if the doubt remains?",
         "Does an owner-manager's promise work the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00840.mcq-explain-choices": 1,
-    "MCQ-AUD-00840.mcq-concept": 1,
+    "MCQ-AUD-00840.mcq-explain-choices": 2,
+    "MCQ-AUD-00840.mcq-concept": 2,
     "MCQ-AUD-00840.mcq-remember": 1
   }
 }

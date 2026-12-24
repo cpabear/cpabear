@@ -3,33 +3,33 @@
   "hash": "51b70c0d28e9",
   "answers": [
     {
-      "id": "MCQ-AUD-00579.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00579.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is positive requests that leave the balance owed blank for the supplier to fill in. The test is for completeness, so the request has to draw out amounts missing from Bear's records, and a blank request asks the supplier to state what Bear owes from its own books.\n\n**Positive requests with the balance blank.** This is the answer. The supplier writes in the amount its records show, so a liability Bear never recorded shows up as a difference, even for a supplier whose recorded balance is zero.\n\n**Positive requests that show Bear's recorded balance.** A formatted request invites the supplier to agree with Bear's figure. For a zero balance, that means agreeing that nothing is owed, possibly without checking, which is exactly the answer an understatement would hide behind.\n\n**Negative requests showing Bear's recorded balance.** Silence counts as agreement, so a supplier that ignores the request confirms nothing. Negative requests suit large numbers of small, low-risk balances, not major suppliers tested for completeness.\n\n**Positive requests that list Bear's recorded invoices.** Listing recorded invoices asks the supplier about items Bear already recorded. An invoice Bear never recorded would not appear on the request, so the supplier would have no reason to mention it.\n\nBlank requests draw fewer replies, so the auditor follows up on nonresponses and also searches for unrecorded liabilities among payments made after year-end.",
+      "text": "The answer is positive requests that leave the balance owed blank for the supplier to fill in. The test is for completeness, so the request must draw out amounts missing from Bear's records.\n\n**Positive requests with the balance blank.** This is the answer. The supplier writes what its own records show, so an unrecorded liability appears as a difference, even where Bear shows zero.\n\n**Positive requests that show Bear's recorded balance.** This invites the supplier to agree with Bear's figure. For a zero balance, it may agree without checking.\n\n**Negative requests showing Bear's recorded balance.** Silence counts as agreement, so an ignored request proves nothing. They suit many small, low-risk balances, not this test.\n\n**Positive requests that list Bear's recorded invoices.** An invoice Bear never recorded is not on the list, so the supplier has no reason to mention it.",
       "followups": [
         "Why include major suppliers with zero recorded balances?",
         "How does the search for unrecorded liabilities work?",
         "When would invoice-level requests be the right design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00579.mcq-concept.v1",
+      "id": "MCQ-AUD-00579.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the form of a confirmation request should match the assertion being tested.\n\nEvery form of request has a built-in direction. A formatted request, a list of recorded invoices, and a negative request all start from what the client recorded and ask the respondent to agree. That suits existence: are the recorded amounts real? But an amount the client never recorded is not on the request, and a respondent asked to agree with a figure has little reason to volunteer more.\n\nA blank request reverses the direction. It gives no amount and asks the respondent to state the balance from its own records, so anything missing from the client's books shows up as a difference. That is why blank forms are common for accounts payable, where the main risk is understatement and confirmations mainly test completeness.\n\n| Request | Starts from | Likely to reveal an unrecorded liability? |\n|---|---|---|\n| Blank positive | The supplier's records | Yes |\n| Formatted positive | Bear's recorded balance | Less likely |\n| List of recorded invoices | Bear's recorded invoices | No |\n| Negative | Bear's balance, with silence counted as agreement | No |\n\nApplied to Bear: the auditor is testing completeness by confirming with major suppliers, including some with zero recorded balances. A blank positive request lets each supplier report what Bear owes. Because blank requests draw fewer replies, the auditor follows up on nonresponses and also searches for unrecorded liabilities among payments after year-end. See [What Auditors Commonly Confirm](/aud/audit-evidence-and-procedures/external-confirmations#what-auditors-commonly-confirm).",
+      "text": "The form of the request should fit what is being tested. A request showing the client's figures suits **existence**: are recorded amounts real? It cannot easily reveal what the client never recorded.\n\nA **blank** request asks the respondent for the balance from its own records, so missing liabilities show up. That suits accounts payable, where the main risk is understatement.\n\n| Request | Starts from | Likely to reveal an unrecorded liability? |\n|---|---|---|\n| Blank positive | The supplier's records | Yes |\n| Formatted positive | Bear's recorded balance | Less likely |\n| List of recorded invoices | Bear's recorded invoices | No |\n| Negative | Bear's balance, with silence counted as agreement | No |\n\nBlank requests draw fewer replies, so Bear's auditor follows up and also searches payments made after year-end for unrecorded liabilities. See [What Auditors Commonly Confirm](/aud/audit-evidence-and-procedures/external-confirmations#what-auditors-commonly-confirm).",
       "followups": [
         "What is the downside of blank requests for payables?",
         "Would a formatted request suit testing payables for existence?",
         "Which suppliers should receive payables confirmations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00579.mcq-explain-choices": 1,
-    "MCQ-AUD-00579.mcq-concept": 1,
+    "MCQ-AUD-00579.mcq-explain-choices": 2,
+    "MCQ-AUD-00579.mcq-concept": 2,
     "MCQ-AUD-00579.mcq-remember": 1
   }
 }

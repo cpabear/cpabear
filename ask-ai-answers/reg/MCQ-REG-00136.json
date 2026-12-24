@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00136.mcq-concept.v1",
+      "id": "MCQ-REG-00136.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how contract damages are measured and the two limits on them.\n\nCompensatory damages put the injured party where it would have been if the contract had been performed. When a contractor walks away before starting, that usually means the extra cost of getting the same work from someone else.\n\nTwo limits keep damages from going further:\n\n- **Mitigation.** The injured party must take reasonable steps to limit its losses and cannot recover damages it could reasonably have avoided.\n- **Foreseeability.** Consequential damages, losses that flow from the breach, are recoverable only if they were reasonably foreseeable when the contract was made.\n\n| Panda's loss | Amount | Recoverable? |\n|---|---|---|\n| Cheapest reasonable substitute over the contract price: $68,000 - $60,000 | $8,000 | Yes |\n| Extra cost of the pricier roofer: $75,000 - $68,000 | $7,000 | No, avoidable |\n| Lost rent from the delayed tenant | $10,000 | No, unforeseeable when the contract was made |\n\nPanda's damages are $8,000. The test for foreseeability looks back to when the contract was made, so it does not matter that the lost rent was real and flowed from the breach. Cub had no reason to know about the tenant. See [Remedies for Breach](/reg/business-law/contracts#remedies-for-breach).",
+      "text": "Compensatory damages put the injured party where performance would have left it, usually the extra cost of getting the work elsewhere. Two limits apply:\n\n- **Mitigation.** The injured party must take reasonable steps to limit its losses and cannot recover damages it could reasonably have avoided.\n- **Foreseeability.** Consequential damages, losses that flow from the breach, are recoverable only if they were reasonably foreseeable when the contract was made.\n\nPanda chose the $75,000 roofer for no reason, so the $7,000 above the $68,000 bid is not recoverable. Cub had no reason to know of the tenant when the contract was made, so the lost rent is not either.\n\nSee [Remedies for Breach](/reg/business-law/contracts#remedies-for-breach).",
       "followups": [
         "When are punitive damages available for breach?",
         "What is anticipatory repudiation?",
         "How do liquidated damages fit with these limits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00136.mcq-steps.v1",
+      "id": "MCQ-REG-00136.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the contract price.** Cub agreed to do the job for $60,000.\n2. **Find the cheapest reasonable substitute.** Panda received bids of $68,000 and $75,000 from equally qualified roofers. The duty to mitigate limits Panda to the lower one: $68,000.\n3. **Compute compensatory damages.** $68,000 - $60,000 = $8,000.\n4. **Drop the avoidable cost.** Panda paid $75,000 for no particular reason. The extra $75,000 - $68,000 = $7,000 could have been avoided, so it is not recoverable.\n5. **Test the consequential loss.** The $10,000 of lost rent flowed from the delay, but Cub did not know, and had no reason to know, about the tenant when the contract was made. It was not reasonably foreseeable, so it is not recoverable.\n6. **Total.** $8,000.\n\nOn the exam, when a question gives two substitute prices, look for the reason behind the choice. Without a good reason for the higher one, damages are measured with the lower.",
+      "text": "1. **Note the contract price.** $60,000.\n2. **Take the cheapest reasonable substitute.** $68,000, because Panda must mitigate.\n3. **Subtract.** $68,000 - $60,000 = $8,000.\n4. **Drop the avoidable cost.** The extra $75,000 - $68,000 = $7,000 is not recoverable.\n5. **Drop the unforeseeable loss.** Cub did not know, and had no reason to know, about the tenant, so the $10,000 rent is out.\n6. **Answer.** **$8,000.**",
       "followups": [
         "What if the only bid had been $75,000?",
         "Did Panda have to wait until the job's due date to sue?",
         "What would rescission and restitution give Panda instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00136.mcq-explain-choices": 1,
-    "MCQ-REG-00136.mcq-concept": 1,
-    "MCQ-REG-00136.mcq-steps": 1
+    "MCQ-REG-00136.mcq-concept": 2,
+    "MCQ-REG-00136.mcq-steps": 2
   }
 }

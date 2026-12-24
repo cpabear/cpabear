@@ -3,16 +3,16 @@
   "hash": "466dd5f72352",
   "answers": [
     {
-      "id": "MCQ-BAR-01815.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01815.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000,000; $350,000. Kodiak reports its total OPEB liability as of the measurement date, and the benefits it paid after that date are deferred outflows of resources.\n\n**$5,500,000; $350,000.** This subtracts the $500,000 general fund reserve from the liability. Only plan assets held in a trust that meets all three criteria (irrevocable, dedicated, and legally protected) reduce the liability. Money the county sets aside in its own reserve is simply an asset of the county.\n\n**$5,650,000; $0.** This subtracts the $350,000 of benefits paid from the liability. In a plan with no trust, benefit payments do reduce the total OPEB liability, but the liability reported at June 30, Year 2, is the one measured at June 30, Year 1. Payments made after that date reduce the liability at the next measurement date; until then, they are deferred outflows.\n\n**$6,000,000; $0.** This keeps the liability right but treats the payments as OPEB expense. Benefit payments in a plan with no trust are not OPEB expense, and because these came after the measurement date, they are reported as deferred outflows of resources.\n\n**$6,000,000; $350,000.** This is the answer: the total OPEB liability measured at June 30, Year 1, and the $350,000 of benefits paid during fiscal Year 2 as deferred outflows.\n\nThe same timing rule applies to a plan administered through a trust, where the employer's contributions to the trust after the measurement date are the deferred outflows.",
+      "text": "The answer is $6,000,000; $350,000. Report the total OPEB liability at the measurement date. Benefits paid after that date are deferred outflows.\n\n**$5,500,000; $350,000.** This subtracts the $500,000 reserve. Only assets in a qualifying trust reduce the liability.\n\n**$5,650,000; $0.** This subtracts the $350,000 of benefits. Those payments reduce the liability at the next measurement date.\n\n**$6,000,000; $0.** This treats the payments as expense. Benefit payments are not OPEB expense.\n\n**$6,000,000; $350,000.** This is the answer. The liability is as of June 30, Year 1, and the benefits came later.",
       "followups": [
         "What discount rate measures this total OPEB liability?",
         "What are the general fund's OPEB expenditures for fiscal Year 2?",
         "How would a qualifying trust change the liability reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01815.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01815.mcq-explain-choices": 1,
+    "MCQ-BAR-01815.mcq-explain-choices": 2,
     "MCQ-BAR-01815.mcq-concept": 1,
     "MCQ-BAR-01815.mcq-steps": 1
   }

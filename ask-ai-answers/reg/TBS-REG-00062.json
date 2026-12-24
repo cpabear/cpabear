@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00062",
+  "hash": "2b9541af4781",
+  "answers": [
+    {
+      "id": "TBS-REG-00062.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each penalty has its own base, rate, and escape routes, so test each one separately.\n\n- **Late filing.** 5% of the unpaid tax per month or part month, up to 25%. It drops by the late-payment penalty for months where both apply.\n- **Late payment.** 0.5% of the unpaid tax per month or part month.\n- **Accuracy.** 20% of the underpayment from, for example, a substantial understatement. Authority, disclosure with a reasonable basis, or reasonable cause can protect an item.\n- **Estimated tax.** No penalty applies if tax after withholding is under $1,000, or if a full 12-month prior year showed no tax and the taxpayer was a U.S. citizen or resident.\n\nHere, each client's facts decide which of these rules bites. See [Taxpayer Penalties](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#taxpayer-penalties).",
+      "followups": [
+        "What makes an understatement substantial?",
+        "What counts as substantial authority?",
+        "How do the estimated tax safe harbors work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00062.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Cyprian, late filing (first table, B2).** From the Filing and Payment Record, the unpaid tax is $54,000 - $18,000 = $36,000. The return was 7 months late, counting part months. The penalty runs for only 5 months, at 5% less the 0.5% late-payment penalty: 4.5% × 5 × $36,000 = $8,100.\n2. **Cyprian, late payment (B3).** This penalty has run for all 7 months until he paid the unpaid tax: 0.5% × 7 × $36,000 = $1,260.\n3. **Land gain (second table, B2).** It was undisclosed, unsupported, and merely forgotten: subject to the 20% accuracy-related penalty.\n4. **Home office (B3).** Disclosure on Form 8275 plus a reasonable basis: removed from the understatement: disclosed, reasonable basis.\n5. **Legal fees (B4).** A Tax Court decision gives substantial authority, even without disclosure: removed from the understatement: substantial authority.\n6. **Settlement (B5).** Reliance on a competent CPA who had all the facts: no penalty: reasonable cause and good faith.\n7. **Threshold (third table, B2).** The greater of $5,000 or 10% of the correct tax: 10% × $91,000 = $9,100.\n8. **Accuracy penalty (B3).** The understatement is $91,000 - $64,000 = $27,000. Taking out the legal fees ($3,000) and home office ($5,000) leaves $19,000, which is substantial. The settlement's $5,000 has reasonable cause, so the penalty applies to $14,000: 20% × $14,000 = $2,800.\n9. **Wilmer (fourth table, B2).** No penalty, because tax owed after withholding is less than $1,000: $9,800 - $8,810 = $990.\n10. **Saoirse (B3).** No penalty, because she had a full 12-month prior year with no tax liability and is a U.S. citizen.",
+      "followups": [
+        "Why is the late-filing penalty reduced?",
+        "Does disclosure help an item with substantial authority?",
+        "What if Wilmer had owed $1,000 after withholding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00062.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Filing and Payment Record.** This is for Cyprian's two penalties. Use the due date, filing date, total tax, and withholding, and see when the balance was paid. His excuse is not reasonable cause, and adjusted gross income does not affect these penalties.\n\n**Examination Report Summary.** The two tax totals and the four adjustments drive the second and third tables. For each adjustment, look at disclosure, the level of authority, and any reasonable cause facts. The notes below the table matter for the substantial understatement test. Adjusted gross income does not.\n\n**Notes on Estimated Tax.** These are for the fourth table. For Wilmer, compare total tax with withholding, and note the prior-year figures. For Saoirse, look at her citizenship, how long her 2025 tax year was, and what that return showed.",
+      "followups": [
+        "How are months counted for late filing?",
+        "Which facts support a reasonable cause claim?",
+        "What is the estimated tax safe harbor based on prior-year tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00062.tbs-concept": 1,
+    "TBS-REG-00062.tbs-steps": 1,
+    "TBS-REG-00062.tbs-exhibits": 1
+  }
+}

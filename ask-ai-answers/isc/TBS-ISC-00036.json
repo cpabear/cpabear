@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00036",
+  "hash": "ffe423f47408",
+  "answers": [
+    {
+      "id": "TBS-ISC-00036.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "In a SOC 2 examination, each matter is tied to the criterion it affects and then judged as a design problem, an operating problem, or neither.\n\n- **Confidentiality.** C1 covers confidential information, including its disposal (C1.2).\n- **Privacy.** P1 to P8 cover personal information, such as notice, access, and handling complaints.\n- **Design deficiency.** The control would miss the criterion even if performed as described, or no control exists.\n- **Operating deviation.** A suitably designed control was not performed.\n- **Not an exception.** The control worked as designed, including any exception it allows for.\n\nFor each matter, ask whose information is involved and what the control's own wording requires. See [SOC 2® Confidentiality and Privacy Criteria](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#soc-2-confidentiality-and-privacy-criteria).",
+      "followups": [
+        "How do confidentiality and privacy differ?",
+        "What does each privacy criteria group cover?",
+        "What makes a missing control a design deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00036.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Harlan files (B2, C2).** These are client sales files due for disposal, so choose C1.2 Disposing of confidential information. It is not an exception, because CF-2 allows legal holds. The April 10 hold predates the April 30 deletion date and is recorded in the register.\n2. **Four clients' files (B3, C3).** Choose C1.2 Disposing of confidential information again, since this is client information. It is an operating deviation, because the suitably designed deletion was skipped for four months.\n3. **Missing notice link (B4, C4).** Choose P1 Notice, since 2,400 shoppers were not shown the notice. It is an operating deviation, because a suitable control stopped working after a mistaken release.\n4. **Request My Data (B5, C5).** Choose P5 Access, because shoppers asked for copies of their information. It is a design deficiency, since PR-3 covers only the privacy mailbox and misses app requests.\n5. **Complaints (B6, C6).** Choose P8 Monitoring and enforcement, which covers resolving privacy complaints. It is a design deficiency, because no control addresses them at all.",
+      "followups": [
+        "Why isn't Harlan's late deletion a deviation?",
+        "Why are the answered mailbox requests not enough?",
+        "Why is the files matter not under P4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00036.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Commitments and Controls (Excerpt).** The first paragraph tells you whose information counts as confidential and whose as personal, which guides each criterion. Then compare each matter with its control's exact wording, including any exception, time limit and channel it names. For the complaints matter, check whether any listed control applies.\n\n**Privacy Notice (Excerpt).** Use this for the privacy matters. Note what it tells shoppers about ways to get their data and where to take complaints, and compare that with the controls.\n\n**Results of Tests.** Each row gives the facts for one line of the response table. Check the dates against the control's time limit, any legal hold and when it was recorded, what changed and when, and where requests and complaints went.",
+      "followups": [
+        "What do the confidentiality criteria require?",
+        "What does the access criterion cover?",
+        "How is a deviation different from a design gap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00036.tbs-concept": 1,
+    "TBS-ISC-00036.tbs-steps": 1,
+    "TBS-ISC-00036.tbs-exhibits": 1
+  }
+}

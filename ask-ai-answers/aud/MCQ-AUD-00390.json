@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00390.mcq-concept.v1",
+      "id": "MCQ-AUD-00390.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why the cash receipts process separates custody of cash from the records, and how a lockbox takes that idea further.\n\nCash is the asset most easily stolen, and the riskiest moment is when a customer's check first arrives, before anything records it. So the process leans on segregation of duties: the people who handle payments do not post them to customer accounts or reconcile the bank account. Where checks still arrive at the entity, someone lists and endorses them at once, so a stolen check is visible before it is recorded anywhere.\n\nA lockbox removes the problem at its source. Customers mail payments to a post office box the bank controls; the bank deposits the checks and sends the entity a file of the remittances to apply. No employee handles the checks, so the risk of diversion before recording drops sharply.\n\nWhat the lockbox does not do matters as much:\n\n| Risk | Reduced by the lockbox? | What addresses it |\n|---|---|---|\n| Checks diverted before they are recorded | Yes | Custody moves to the bank |\n| Payments applied to the wrong invoices | No | Controls over applying the bank's file |\n| Customers not paying on time, or balances not collectible | No | Credit approval, follow-up on past-due accounts, the allowance |\n\nFor Polar, the bank receives and deposits every check, so the lockbox most directly reduces the risk of employees diverting customer checks before they are recorded. See [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).",
+      "text": "Cash is the asset most easily stolen, and the riskiest moment is when a check arrives, before it is recorded.\n\nWhen checks come to the entity, someone should list and endorse them at once, and people who handle payments should not post them or reconcile the bank.\n\nA **lockbox** goes further. Customers mail payments to a box the bank controls. The bank deposits the checks and sends a file of the payments. Employees never touch the checks.\n\nA lockbox does not stop payments being applied to the wrong invoices, or make customers pay.\n\nSee [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).",
       "followups": [
         "Who should reconcile the bank account?",
         "What does a remittance list do when checks arrive?",
         "Why is depositing intact each day a control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00390.mcq-explain-choices": 1,
-    "MCQ-AUD-00390.mcq-concept": 1,
+    "MCQ-AUD-00390.mcq-concept": 2,
     "MCQ-AUD-00390.mcq-remember": 1
   }
 }

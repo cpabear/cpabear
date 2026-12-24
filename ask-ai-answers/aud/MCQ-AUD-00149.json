@@ -3,33 +3,33 @@
   "hash": "b46139eaf16c",
   "answers": [
     {
-      "id": "MCQ-AUD-00149.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00149.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the other firm's name, location, and planned responsibilities. AS 1301 has the auditor of an issuer communicate an overview of the overall audit strategy and timing and, where they apply, the names, locations, and planned responsibilities of other accounting firms that will perform audit procedures in the current audit.\n\n**The fee Grizzly has agreed to pay the other firm for its work.** The fees paid to another firm are not among the matters AS 1301 lists for the overview of the audit strategy. The overview is about how the audit will be done and by whom.\n\n**The other firm's name, location, and planned responsibilities.** This is the answer. A Canadian firm will perform procedures at Grizzly's subsidiary, so the audit committee learns who that firm is, where it works, and what part of the audit it will do. And because Honeycomb will serve as lead auditor, AS 1301 also calls for the basis for concluding that it can serve in that role when other auditors perform significant parts of the audit.\n\n**The materiality amount the other firm will apply to the subsidiary.** The overview explains how the auditor applies the concept of materiality, focusing on the factors considered. Specific amounts are usually not shared, because they would make the procedures more predictable.\n\n**The sample sizes the other firm will use in its tests of controls.** Detailed procedures such as sample sizes are left out of the overview for the same reason: predictable procedures are easier to circumvent.\n\nThe two wrong choices about materiality and sample sizes fail for the same reason they would in any audit. The fee fails because it is simply not on the list.",
+      "text": "The answer is the other firm's name, location, and planned responsibilities. AS 1301 includes these, where they apply, in the overview of the audit strategy.\n\n**The fee Grizzly has agreed to pay the other firm for its work.** Fees are not on AS 1301's list. The overview is about how the audit will be done and by whom.\n\n**The other firm's name, location, and planned responsibilities.** This is the answer. A Canadian firm will work on the subsidiary. Honeycomb, as lead auditor, also gives the basis for serving in that role when others perform significant parts of the audit.\n\n**The materiality amount the other firm will apply to the subsidiary.** The overview covers the factors behind materiality. Specific amounts are usually not shared, because they make procedures predictable.\n\n**The sample sizes the other firm will use in its tests of controls.** Sample sizes are detailed procedures. Sharing them would make the tests predictable, so the overview leaves them out.",
       "followups": [
         "What other items does AS 1301 add to the overview?",
         "Must the committee hear about Grizzly's internal auditors?",
         "How is materiality explained without giving amounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00149.mcq-concept.v1",
+      "id": "MCQ-AUD-00149.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor of an issuer includes in its overview of the audit strategy when other firms take part. In plain English, the audit committee should know who is doing the audit, including firms other than the lead auditor, but not the details of the tests.\n\nUnder AS 1301, the auditor communicates an overview of the overall audit strategy and timing and discusses the significant risks identified. Where they apply, the communication also covers:\n\n- the specialized skill or knowledge the audit needs;\n- the planned use of the company's internal auditors;\n- the **names, locations, and planned responsibilities of other accounting firms** that will perform audit procedures; and\n- the basis for concluding that the firm can serve as lead auditor when other auditors perform significant parts of the audit.\n\nAs in any overview, the auditor leaves out details, such as specific materiality amounts and sample sizes, that would make its procedures predictable.\n\n| Item | Part of Honeycomb's overview? |\n|---|---|\n| The Canadian firm's name, location, and planned responsibilities | Yes |\n| The basis for Honeycomb serving as lead auditor | Yes, when other auditors do significant parts |\n| The materiality amount for the subsidiary | No: would make procedures predictable |\n| Sample sizes for tests of controls | No: same reason |\n| The other firm's fee | No: not on the list |\n\nSo Honeycomb includes the other firm's name, location, and planned responsibilities. See [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
+      "text": "The committee should know who is doing the audit, but not the details of the tests.\n\nUnder AS 1301, the overview of the audit strategy includes, where they apply:\n\n- specialized skill or knowledge needed;\n- planned use of the company's internal auditors;\n- the **names, locations, and planned responsibilities of other accounting firms** performing procedures; and\n- the basis for serving as lead auditor when others perform significant parts.\n\nDetails such as materiality amounts and sample sizes are left out, because they make procedures predictable. See [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
       "followups": [
         "What does a nonissuer's overview say about component auditors?",
         "When does the auditor tell the committee about strategy changes?",
         "What should Honeycomb ask the committee in return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00149.mcq-explain-choices": 1,
-    "MCQ-AUD-00149.mcq-concept": 1,
+    "MCQ-AUD-00149.mcq-explain-choices": 2,
+    "MCQ-AUD-00149.mcq-concept": 2,
     "MCQ-AUD-00149.mcq-remember": 1
   }
 }

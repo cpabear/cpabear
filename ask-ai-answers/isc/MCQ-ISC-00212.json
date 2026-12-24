@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00212.mcq-concept.v1",
+      "id": "MCQ-ISC-00212.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a `CHECK` constraint can and cannot do.\n\nThe idea: each kind of constraint looks at a fixed amount of data. A `CHECK` looks at one row, the row being saved. Inside that row it can compare fields and do arithmetic, but in most databases it cannot reach other rows or other tables, and many business rules need exactly that reach.\n\n| Constraint | What it can see |\n|---|---|\n| `CHECK` | The fields of the row being saved |\n| `UNIQUE` and the primary key | One value compared across rows |\n| Foreign key | One matching row in another table |\n\nNone of them adds anything up. Rules that total rows or compare a row with another table are applied by the application or by a trigger, which can query other tables and refuse the change. The examiner tests those rules with queries, because applications can be bypassed and triggers switched off.\n\nApplied to Panda's four rules:\n\n- **Credit limit:** totals many invoices and reads Customers. Needs a trigger or the application.\n- **Amount equals its lines:** totals rows in InvoiceLines. Needs a trigger or a reconciliation.\n- **Payment dated on or after its invoice:** reads a row in Invoices. Needs a trigger or the application.\n- **Line extended cost under $100,000:** uses Quantity and UnitCost in the same row. A `CHECK` works.\n\nSo the rule Panda could apply with a `CHECK` is that each PO line's quantity times unit cost is under $100,000. See [Rules That Span Rows or Tables](/isc/data-management/normalization-and-database-review#rules-that-span-rows-or-tables).",
+      "text": "A `CHECK` constraint looks at one row, the one being saved. It can compare that row's fields and do arithmetic, but in most databases it cannot reach other rows or tables.\n\nRules that total several rows, or compare a row with another table, need the application or a **trigger** (code the database runs when data changes). Because these can be bypassed or switched off, the examiner also tests such rules with queries.\n\nSo ask where each rule's data sits. Only the PO line limit uses fields that are all on one row. See [Rules That Span Rows or Tables](/isc/data-management/normalization-and-database-review#rules-that-span-rows-or-tables).",
       "followups": [
         "Why can't a CHECK enforce Polar's $15,000 approval rule?",
         "What can a trigger do that a CHECK cannot?",
         "How can a trigger's protection be lost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00212.mcq-explain-choices": 1,
-    "MCQ-ISC-00212.mcq-concept": 1,
+    "MCQ-ISC-00212.mcq-concept": 2,
     "MCQ-ISC-00212.mcq-remember": 1
   }
 }

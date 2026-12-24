@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00132.mcq-concept.v1",
+      "id": "MCQ-TCP-00132.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who can use the $25,000 allowance, and the owners the statute shuts out no matter how involved they are.\n\nIn plain English, the allowance rewards landlords who have a real stake and a real say. A real stake means owning at least 10% of the property by value. A real say means bona fide involvement in management decisions, such as approving tenants, setting rents, and approving repairs. A property manager can handle daily operations without costing the owner the allowance.\n\nThree groups cannot use it however much they do:\n\n| Owner | Why the allowance is closed |\n|---|---|\n| Limited partner | Treated by statute as not actively participating (§469(i)(6)(C)) |\n| Owner of less than 10% | Below the ownership minimum |\n| Married filing separately, lived with the spouse at any time | Allowance is zero |\n\nApply it. The 50% co-owner has the stake and, by approving tenants, the say, so the co-owner actively participates, and at $80,000 of MAGI the full $25,000 allowance is open. The 20% limited partner approves tenants but is barred by statute. The 5% co-owner helps set the rent but owns too little. The separate filer who lived with the spouse in March gets nothing. Only the co-owner can deduct part of the loss under the allowance. See [Limits on the $25,000 Allowance](/tcp/passive-activity-and-at-risk-loss-limitations/#limits-on-the-25000-allowance).",
+      "text": "The allowance requires active participation. That means owning at least 10% of the property by value and having a real say in management, such as approving tenants, setting rents, or approving repairs. A property manager can run daily operations.\n\nSome owners are shut out however much they do:\n\n| Owner | Why the allowance is closed |\n|---|---|\n| Limited partner | Treated by statute as not actively participating (§469(i)(6)(C)) |\n| Owner of less than 10% | Below the ownership minimum |\n| Married filing separately, lived with the spouse at any time | Allowance is zero |\n\nThe 50% co-owner has both the stake and the say, so the full $25,000 is open at $80,000 of MAGI. See [Limits on the $25,000 Allowance](/tcp/passive-activity-and-at-risk-loss-limitations/#limits-on-the-25000-allowance).",
       "followups": [
         "Is the 10% measured by value or by area?",
         "Is active participation the same as material participation?",
         "What happens to the limited partner's rental loss instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00132.mcq-explain-choices": 1,
-    "MCQ-TCP-00132.mcq-concept": 1,
+    "MCQ-TCP-00132.mcq-concept": 2,
     "MCQ-TCP-00132.mcq-remember": 1
   }
 }

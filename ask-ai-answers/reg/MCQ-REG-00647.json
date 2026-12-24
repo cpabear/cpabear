@@ -3,33 +3,33 @@
   "hash": "74c28f1df8d7",
   "answers": [
     {
-      "id": "MCQ-REG-00647.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00647.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is expenses of an activity not engaged in for profit. Hobby expenses are not deductible at all, so nothing is suspended, deferred, or carried forward. The other three are losses that are limited now but kept for later.\n\n**Expenses of an activity not engaged in for profit.** This is the answer. A hobby's income is taxed in full, and its expenses produce no deduction, this year or any other, so there is nothing to carry. In the chapter's Exercise 2, Avery's $9,500 of beekeeping expenses simply dropped off the return once the activity was found to be a hobby.\n\n**An S corporation loss in excess of stock and debt basis.** This carries forward. A loss disallowed by the basis limit is suspended and used once the shareholder has basis again, as Avery's $20,000 of suspended Kodiak Outfitters loss will be.\n\n**A net capital loss above the $3,000 annual limit.** This carries forward to later years and keeps its short-term or long-term character, as Avery's $23,000 long-term carryover does.\n\n**A loss disallowed under the wash sale rule.** This is deferred, not lost, though by a different route: it is added to the basis of the replacement shares and recovered when they are sold. Avery's $4,000 Panda Industries loss raised her new shares' basis from $6,500 to $10,500.\n\nA loss review is not finished at taxable income: each amount that carries forward has to be recorded so it is used in a later year.",
+      "text": "The answer is expenses of an activity not engaged in for profit. Hobby expenses are never deductible, so nothing carries forward. The other three are only delayed.\n\n**Expenses of an activity not engaged in for profit.** This is the answer. Hobby income is taxed, but its expenses produce no deduction in any year.\n\n**An S corporation loss in excess of stock and debt basis.** It is suspended until the shareholder has basis again.\n\n**A net capital loss above the $3,000 annual limit.** It carries forward and keeps its short-term or long-term character.\n\n**A loss disallowed under the wash sale rule.** It is added to the basis of the replacement shares and recovered when they are sold.",
       "followups": [
         "Is a loss on personal-use property also gone for good?",
         "When does a suspended S corporation loss become deductible?",
         "Does the wash sale change the new shares' holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00647.mcq-concept.v1",
+      "id": "MCQ-REG-00647.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between a loss that is deferred and an expense that is denied outright.\n\nIn plain English, most loss limits are timing rules. They stop a loss from being used this year but keep it for a later year. A few rules deny a deduction permanently, and then there is nothing to carry.\n\n| Item | Rule | What happens to the disallowed amount |\n|---|---|---|\n| Net capital loss over $3,000 | Annual limit | Carries forward, keeping its character |\n| S corporation loss over stock and debt basis | Basis limit | Suspended until the shareholder has basis again |\n| Wash sale loss | Disallowed on the sale | Added to the basis of the replacement shares |\n| Hobby expenses | Not deductible | Gone; nothing carries |\n\nThe first three are why the chapter treats carryforwards as part of the answer. Avery's corrected return in Exercise 2 carries a $23,000 long-term capital loss, a $20,000 suspended S corporation loss, and a $10,500 basis in the replacement Panda Industries shares into 2027. Her $9,500 of hobby expenses carries nothing; the activity's $6,000 of sales is simply taxed in full.\n\nSo the item that does **not** carry forward is the expenses of an activity not engaged in for profit. A loss on personal-use property, such as Avery's fishing boat, works the same way: denied, not deferred. See the carryforward table at the end of the Exercise 2 [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution-1).",
+      "text": "Most loss limits are timing rules: the loss cannot be used now, but it is kept. A few rules deny a deduction for good.\n\n| Item | Rule | What happens to the disallowed amount |\n|---|---|---|\n| Net capital loss over $3,000 | Annual limit | Carries forward, keeping its character |\n| S corporation loss over stock and debt basis | Basis limit | Suspended until the shareholder has basis again |\n| Wash sale loss | Disallowed on the sale | Added to the basis of the replacement shares |\n| Hobby expenses | Not deductible | Gone; nothing carries |\n\nA loss on personal-use property is also denied, not deferred. See the carryforward table at the end of the Exercise 2 [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution-1).",
       "followups": [
         "Why does a capital loss carryforward keep its character?",
         "What would make Avery's beekeeping a business instead?",
         "What if Avery's loan is repaid before her basis returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00647.mcq-explain-choices": 1,
-    "MCQ-REG-00647.mcq-concept": 1,
+    "MCQ-REG-00647.mcq-explain-choices": 2,
+    "MCQ-REG-00647.mcq-concept": 2,
     "MCQ-REG-00647.mcq-remember": 1
   }
 }

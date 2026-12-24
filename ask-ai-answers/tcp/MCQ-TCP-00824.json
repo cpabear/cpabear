@@ -3,45 +3,45 @@
   "hash": "11944f8d9726",
   "answers": [
     {
-      "id": "MCQ-TCP-00824.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00824.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,500. In a qualifying ESPP disposition, ordinary income is the lesser of the actual gain over the price paid or the discount measured at the grant date, and here the actual gain is smaller.\n\n**$2,500.** This is the answer. The actual gain is ($28.00 - $25.50) × 1,000 = $2,500. The grant-date discount, figured as if Sam had bought on January 1, 2025, is ($40 - $34) × 1,000 = $6,000. The lesser, $2,500, is ordinary income, and nothing is left for capital gain.\n\n**$4,500.** This is the discount at purchase, ($30.00 - $25.50) × 1,000. That is how ordinary income is measured in a disqualifying disposition. Sam held the shares more than 2 years after the grant date and more than 1 year after the purchase, so the sale is qualifying.\n\n**$6,000.** This is the grant-date discount without the limit. In a qualifying disposition, ordinary income cannot exceed the actual gain, and Sam's gain is only $2,500 because the stock fell after the offering period began.\n\n**$14,500.** This subtracts the $25.50 Sam actually paid from the $40 grant-date value. The grant-date discount uses the price as if the purchase had been made on the grant date, 85% × $40 = $34, so it is $6 per share, not $14.50.\n\n| Measure | Per share | Total |\n|---|---|---|\n| Actual gain ($28.00 - $25.50) | $2.50 | $2,500 |\n| Grant-date discount ($40 - $34) | $6.00 | $6,000 |\n| Ordinary income (the lesser) | $2.50 | $2,500 |",
+      "text": "The answer is $2,500. In a qualifying ESPP sale, ordinary income is the lesser of the actual gain or the discount measured at the grant date.\n\n**$2,500.** This is the answer. The gain is ($28.00 - $25.50) × 1,000 = $2,500. The grant-date discount is larger: ($40 - $34) × 1,000 = $6,000.\n\n**$4,500.** This is the discount at purchase, ($30.00 - $25.50) × 1,000. That measure is for disqualifying sales.\n\n**$6,000.** This is the grant-date discount without the limit of the actual gain.\n\n**$14,500.** This compares $40 with the $25.50 Sam paid. The discount uses the price as if bought at grant, 85% × $40 = $34.",
       "followups": [
         "What if Sam had sold in December 2025 instead?",
         "Does Polar get a deduction in a qualifying disposition?",
         "What if Sam sold the shares for $22 per share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00824.mcq-concept.v2",
+      "id": "MCQ-TCP-00824.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how a qualifying disposition of stock bought through a §423 employee stock purchase plan is taxed.\n\nThe idea: a qualified ESPP lets employees buy at a discount without tax at grant or purchase. The tax comes at the sale. If the employee holds the shares long enough, only a limited slice of the profit is treated as compensation, and the rest is capital gain.\n\nThe rule: a disposition more than 2 years after the grant date (the first day of the offering period) and more than 1 year after the purchase is qualifying. Ordinary income is the lesser of the actual gain over the price paid or the discount measured at the grant date: the grant-date value minus the price figured as if the purchase had been made that day. The rest of the gain is long-term capital gain, and the employer gets no deduction. A disqualifying disposition instead uses the full discount at purchase.\n\nApplied to Sam: the stock fell from $40 at grant to $30 at purchase, so Sam paid 85% × $30 = $25.50. The grant-date discount is $40 - $34 = $6 per share, but Sam sold for only $28, a $2.50 gain per share. Ordinary income is the lesser, $2,500, and there is no capital gain.\n\nSee [Employee Stock Purchase Plans (ESPPs)](/tcp/individual-compliance-and-tax-planning#employee-stock-purchase-plans-espps).",
+      "text": "A qualified employee stock purchase plan taxes nothing at grant or purchase. A sale is qualifying if it is more than 2 years after the grant date and 1 year after purchase.\n\nOrdinary income is then the lesser of:\n\n- the actual gain over the price paid, or\n- the grant-date discount: grant-date value minus the price as if bought that day.\n\nThe rest is long-term capital gain. The stock fell after grant, so Sam's $2,500 gain is below the $6,000 discount, and no capital gain remains.\n\nSee [Employee Stock Purchase Plans (ESPPs)](/tcp/individual-compliance-and-tax-planning#employee-stock-purchase-plans-espps).",
       "followups": [
         "How does an ESPP differ from an ISO for AMT?",
         "What if the stock rose to $50 before the sale?",
         "How is ordinary income measured in a disqualifying sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00824.mcq-steps.v2",
+      "id": "MCQ-TCP-00824.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Classify the sale.** Grant date January 1, 2025; purchase June 30, 2025; sale March 15, 2027. That is more than 2 years after the grant and more than 1 year after the purchase, so the sale is qualifying.\n2. **Compute the actual gain.** ($28.00 - $25.50) × 1,000 = $2,500.\n3. **Compute the price as if bought at grant.** 85% × $40 = $34.\n4. **Compute the grant-date discount.** ($40 - $34) × 1,000 = $6,000.\n5. **Take the lesser.** The lesser of $2,500 and $6,000 is $2,500 of ordinary income.\n6. **Find any capital gain.** Basis becomes $25,500 + $2,500 = $28,000, equal to the $28,000 realized, so there is none.\n\nThe answer is $2,500. On the exam, classify the sale first, because the two kinds of disposition measure ordinary income differently.",
+      "text": "1. **Classify the sale.** March 15, 2027, is more than 2 years after the January 1, 2025, grant and 1 year after purchase, so it qualifies.\n2. **Compute the actual gain.** ($28.00 - $25.50) × 1,000 = $2,500.\n3. **Compute the grant-date discount.** 85% × $40 = $34, and ($40 - $34) × 1,000 = $6,000.\n4. **Take the lesser.** Ordinary income is $2,500.\n\nThe answer is **$2,500**.",
       "followups": [
         "What would the ordinary income be in a disqualifying sale?",
         "Why is the purchase price $25.50 rather than $34?",
         "Does a qualified ESPP purchase create an AMT adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00824.mcq-explain-choices": 2,
-    "MCQ-TCP-00824.mcq-concept": 2,
-    "MCQ-TCP-00824.mcq-steps": 2
+    "MCQ-TCP-00824.mcq-explain-choices": 3,
+    "MCQ-TCP-00824.mcq-concept": 3,
+    "MCQ-TCP-00824.mcq-steps": 3
   }
 }

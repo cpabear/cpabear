@@ -3,33 +3,33 @@
   "hash": "ba7f909d875e",
   "answers": [
     {
-      "id": "MCQ-ISC-00294.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00294.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that after 2 days without approval, the manager is notified while approval continues. The timer sits on the edge of the activity, so it fires only if approval is still pending after 2 days, and its dashed double border makes it non-interrupting.\n\n**Every requisition waits 2 days before the department head may review it.** A built-in wait would be an intermediate timer event drawn on the sequence flow before the activity, like a \"30 days\" timer between \"Send payment reminder\" and \"Refer to collections.\" A timer on an activity's edge is a boundary event: it fires only if the activity is still under way when the time runs out.\n\n**The department head must approve within 2 days, or the requisition is rejected outright.** Nothing in the diagram rejects the requisition. The flow leaving the timer leads to \"Notify purchasing manager,\" not to a rejection or an end event.\n\n**After 2 days without approval, the approval is canceled and the manager decides.** That is how an interrupting boundary timer works, and it is drawn with a solid double border. A dashed border leaves the approval activity running.\n\n**After 2 days without approval, the manager is notified while approval continues.** This is the answer. The timer fires after 2 days if the department head has not approved, the purchasing manager is notified, and because the event is non-interrupting, the department head can still approve the requisition in the normal way. An escalation like this keeps stalled approvals from pushing work outside the system.",
+      "text": "The answer is that after 2 days without approval, the manager is notified while approval continues. The timer is on the activity's edge, and its dashed double border means non-interrupting.\n\n**Every requisition waits 2 days before the department head may review it.** A planned wait is a timer on the sequence flow, not on an activity's edge.\n\n**The department head must approve within 2 days, or the requisition is rejected outright.** The path leads to a notification, not a rejection.\n\n**After 2 days without approval, the approval is canceled and the manager decides.** That is an interrupting timer, drawn with a solid border.\n\n**After 2 days without approval, the manager is notified while approval continues.** This is the answer. The department head can still approve.",
       "followups": [
         "How would an interrupting timer change what happens here?",
         "What does an envelope inside an event circle mean?",
         "Where does waiting show on a BPMN diagram?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00294.mcq-concept.v1",
+      "id": "MCQ-ISC-00294.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests BPMN timer events, and the two details that decide what a timer means: where it sits and what its border looks like.\n\nThe idea: processes stall, and a model should show what happens when they do. BPMN draws a timer as a circle with a clock inside. Where the circle sits says whether the wait is planned or an escalation, and its border says whether the stalled work stops.\n\n| Timer | Where it sits | What it means |\n|---|---|---|\n| Intermediate timer | On the sequence flow between two activities | A wait built into the process |\n| Boundary timer, solid double border | On the edge of an activity | Interrupting: when time runs out, the activity stops and the new path takes over |\n| Boundary timer, dashed double border | On the edge of an activity | Non-interrupting: when time runs out, the new path runs alongside the activity, which carries on |\n\nApplied to Bear Co., the timer is on the edge of \"Department head approves requisition,\" so it is a boundary timer that fires only if approval is still pending after 2 days. Its border is dashed, so it is non-interrupting: the purchasing manager is notified, and the department head can still approve. The flow leads to a notification, not to a rejection.\n\nFor a reviewer, boundary timers show how a process handles work that stalls. An escalation like Bear's keeps a stalled approval visible without taking it away from the department head. See [Intermediate and Boundary Events](/isc/data-management/business-process-models#intermediate-and-boundary-events).",
+      "text": "A BPMN **timer** is a clock in a circle. Where it sits and how its border looks decide its meaning:\n\n| Timer | Where it sits | What it means |\n|---|---|---|\n| Intermediate timer | On the sequence flow between two activities | A wait built into the process |\n| Boundary timer, solid double border | On the edge of an activity | Interrupting: when time runs out, the activity stops and the new path takes over |\n| Boundary timer, dashed double border | On the edge of an activity | Non-interrupting: when time runs out, the new path runs alongside the activity, which carries on |\n\nBear Co.'s timer is on the approval activity, so it fires only if approval is still pending after 2 days. Its border is dashed, so approval continues while the manager is notified. See [Intermediate and Boundary Events](/isc/data-management/business-process-models#intermediate-and-boundary-events).",
       "followups": [
         "How does an intermediate timer show a planned wait?",
         "What would a solid border change for the department head?",
         "Could Polar use a timer for stalled invoice approvals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00294.mcq-explain-choices": 1,
-    "MCQ-ISC-00294.mcq-concept": 1,
+    "MCQ-ISC-00294.mcq-explain-choices": 2,
+    "MCQ-ISC-00294.mcq-concept": 2,
     "MCQ-ISC-00294.mcq-remember": 1
   }
 }

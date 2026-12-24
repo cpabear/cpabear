@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00065",
+  "hash": "b94b995c96c0",
+  "answers": [
+    {
+      "id": "TBS-AUD-00065.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A group auditor either directs another firm as a component auditor or makes reference to its audit. Which is open depends on that firm's independence, competence, and report.\n\n- **Component auditor.** It joins the engagement team, and the group auditor takes full responsibility, without mention in the report.\n- **Making reference.** It needs a GAAS audit and an unrestricted report.\n- **Serious concerns.** Lack of independence or serious competence concerns rule out using the firm. Lesser concerns call for more involvement.\n- **Communication.** Instructions flow down, and findings flow back.\n\nEach Ambergate firm has one fact that decides which applies. See [Two Ways to Work With Another Auditor](/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor).",
+      "followups": [
+        "What changed under SAS 149?",
+        "How is component performance materiality different from group materiality?",
+        "What does a group report say when making reference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00065.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "In the first table:\n\n1. **Ochoa Larrea (B2).** It audits for the group audit under instructions, so it is a component auditor on the team, not mentioned in the report.\n2. **Kirschner & Delacorte (B3).** It audited under GAAS, its report is unrestricted, and it is competent and independent. Referred-to auditor, reference permitted.\n3. **Nowak Lis (B4).** Lack of independence cannot be cured. Neither use nor refer to its work; get the evidence another way.\n4. **Brennard Ainsworth (B5).** Its inexperience is not a serious concern, so it stays a component auditor with more direction, supervision and review.\n5. **Saxe & Whitlam (B6).** Its report is restricted, so no reference, though it may still be a component auditor.\n\nIn the second table:\n\n6. **Mexico materiality (B2).** Group materiality is 5% × $30,400,000 = $1,520,000, and group performance materiality is 75% of that, $1,140,000. The significant risk calls for 50%: $570,000.\n7. **Drummore assets (B3).** The report states Drummore's share of the group, so divide its $27.9 million of total assets by the consolidated $186.0 million: 15.\n8. **Drummore revenues (B4).** For the revenue share, divide Drummore's $50.4 million by the consolidated $315.0 million: 16.\n\nIn the third table:\n\n9. **Mexico materiality and work (B2).** The group auditor sets and directs it: from the group auditor to the component auditor.\n10. **Related parties (B3).** The group team identified them, so it tells the component auditor: from the group auditor to the component auditor.\n11. **Misstatements (B4).** The findings belong to the component auditor: from the component auditor to the group auditor.",
+      "followups": [
+        "Why does independence matter more than experience?",
+        "When would the group report name Kirschner & Delacorte?",
+        "Who tells the audit committee about component misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00065.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Group Structure.** Use it for the second table: Drummore's assets and revenues against the consolidated totals. It also shows which firm covers which component. The other components' amounts change no answer.\n\n**Group Planning Memo.** Items 1 to 5 each decide one firm's treatment, so note its independence, competence, report restrictions, and role. Item 6 gives the figures and policy for Ambergate de Mexico's component performance materiality, including the significant risk in item 1. You can skip the board and audit committee detail in item 7.",
+      "followups": [
+        "What makes a component auditor's report usable for reference?",
+        "What must a group auditor tell component auditors?",
+        "How does a significant risk affect component work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00065.tbs-concept": 1,
+    "TBS-AUD-00065.tbs-steps": 1,
+    "TBS-AUD-00065.tbs-exhibits": 1
+  }
+}

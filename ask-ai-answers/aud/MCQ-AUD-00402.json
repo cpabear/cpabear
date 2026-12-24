@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00402.mcq-concept.v1",
+      "id": "MCQ-AUD-00402.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests precision, the design question about how small a misstatement a control will catch.\n\nA control is effectively designed if, operated as prescribed, it can prevent, or detect and correct, a material misstatement. That takes more than existing and running on time: the control has to be sensitive enough. For an automated control, the settings decide that. The chapter's example: a match that accepts price differences of up to 10% is far less precise than one set at 2%. The same idea applies to a manual review: one that investigates only variances over $500,000 will not reliably find a $300,000 error.\n\nSloth's match passes every design question but one:\n\n| Design question | Sloth's match |\n|---|---|\n| Coverage | Every vendor invoice |\n| Timing | Before payment; exceptions cleared within two days |\n| Performer | A buyer independent of accounts payable |\n| Follow-up | Every exception investigated and resolved |\n| Precision | 15% tolerance: up to 15% × $40,000,000 = $6,000,000 a year could pass unreviewed, 20 times materiality of $300,000 |\n\nBecause the match could let a material misstatement through even operating exactly as configured, the weakness is a design deficiency, and it sits in precision. A much tighter tolerance would fix it. See [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).",
+      "text": "**Precision** asks how small a misstatement a control will catch. A control can run on time and cover everything yet still be too loose. For an automated control, the settings decide: a 10% price tolerance is far less precise than 2%. A review that investigates only variances over $500,000 will not reliably find a $300,000 error.\n\nSloth's 15% tolerance could pass up to $6,000,000 a year unreviewed, 20 times materiality. So even working as configured, it could miss a material misstatement. A much tighter tolerance would help.\n\nSee [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).",
       "followups": [
         "How does the auditor examine an automated match's settings?",
         "What happens to control risk after a design deficiency?",
         "Can a control fail on more than one design question?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00402.mcq-explain-choices": 1,
-    "MCQ-AUD-00402.mcq-concept": 1,
+    "MCQ-AUD-00402.mcq-concept": 2,
     "MCQ-AUD-00402.mcq-remember": 1
   }
 }

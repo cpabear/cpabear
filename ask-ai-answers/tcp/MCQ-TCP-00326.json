@@ -3,28 +3,28 @@
   "hash": "9658aa8b0fa2",
   "answers": [
     {
-      "id": "MCQ-TCP-00326.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00326.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $250,000. Selling 25% of the stock leaves Bear Co. with 75%, below the 80% needed for membership, so Kodiak Realty leaves the group. The shares sold produce $100,000 of gain, and Kodiak Realty's departure triggers the $150,000 excess loss account in the shares Bear Co. keeps.\n\n**$50,000.** This treats Bear Co.'s basis in the shares sold as zero: $50,000 - $0. Basis in a member's stock can go below zero, and the shares sold carry 25% × $200,000 = $50,000 of the excess loss account, which adds to the gain.\n\n**$100,000.** This is only the gain on the shares sold: $50,000 price + $50,000 excess loss account. It treats the remaining shares as untouched. But after the sale Kodiak Realty is no longer a member, and an excess loss account is taken into income when the subsidiary leaves the group, so the other $150,000 comes in too.\n\n**$200,000.** This takes the whole excess loss account into income but leaves out the $50,000 Bear Co. receives from the buyer. Because basis in the shares sold is negative, the whole price is gain on top of the account.\n\n**$250,000.** This is the answer. Shares sold: $50,000 + $50,000 = $100,000 of gain. Shares kept: Kodiak Realty leaves the group, so their $150,000 excess loss account is taken into income. Total: $100,000 + $150,000 = $250,000.\n\nA partial sale can be a full trigger. Before computing, check whether the ownership left after the sale still meets the 80% test.",
+      "text": "The answer is $250,000. The sale drops Bear Co. to 75%, below the 80% needed for membership. So the whole excess loss account comes into income, along with the sale price.\n\n**$50,000.** This treats basis in the shares sold as zero. Those shares carry $50,000 of the excess loss account, which adds to the gain.\n\n**$100,000.** This is only the gain on the shares sold, $50,000 + $50,000. The other $150,000 also comes in when Kodiak Realty leaves.\n\n**$200,000.** This takes in the account but omits the $50,000 price.\n\n**$250,000.** This is the answer: $100,000 on the shares sold plus $150,000 on the shares kept.",
       "followups": [
         "What if Bear Co. had sold only 15% of the stock?",
         "Why does leaving the group trigger the excess loss account?",
         "Would any deferred intercompany gains be accelerated too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00326.mcq-concept.v1",
+      "id": "MCQ-TCP-00326.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when an **excess loss account** is taken into income, and how a partial stock sale can cause a member to leave the group.\n\nIn plain English, an excess loss account is negative basis: the group has taken more out of the subsidiary, in losses used and distributions, than the parent put in. The account waits while the subsidiary stays in the group. It comes into income when the parent sells the stock, or when the subsidiary stops being a member, because the group has already had the benefit of the losses or distributions behind it, and the subsidiary's departure is the group's last chance to take that benefit back.\n\nThe rules from the chapter:\n\n1. If the negative adjustments exceed the parent's basis, the result is an excess loss account.\n2. The excess loss account is taken into income if the parent sells the stock or the subsidiary leaves the group.\n3. Membership requires 80% ownership.\n\n| Shares | Excess loss account | Trigger | Income |\n|---|---:|---|---:|\n| 25% sold for $50,000 | $50,000 | Sale | $50,000 price + $50,000 = $100,000 |\n| 75% kept | $150,000 | Kodiak Realty leaves the group | $150,000 |\n| Total | $200,000 | | $250,000 |\n\nWith only 75% left, Bear Co. falls below the 80% test, so Kodiak Realty leaves the group at the end of the day. The sale reaches every share Bear Co. owns, not just the ones sold. See [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "text": "An excess loss account is negative stock basis: the group has used more losses or taken more distributions than the parent invested. It is taken into income when the parent sells the stock or the subsidiary leaves the group.\n\nMembership requires 80% ownership. So a partial sale can trigger the account on every share.\n\nHere 25% of the stock is sold, leaving Bear Co. at 75%. Kodiak Realty leaves, and the $150,000 account on the kept shares is included too.\n\nSee [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
       "followups": [
         "How is an excess loss account created in the first place?",
         "How do intercompany dividends add to an excess loss account?",
         "Could Kodiak Realty rejoin the group right away?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00326.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00326.mcq-explain-choices": 1,
-    "MCQ-TCP-00326.mcq-concept": 1,
+    "MCQ-TCP-00326.mcq-explain-choices": 2,
+    "MCQ-TCP-00326.mcq-concept": 2,
     "MCQ-TCP-00326.mcq-steps": 1
   }
 }

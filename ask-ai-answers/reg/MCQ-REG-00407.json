@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00407.mcq-concept.v1",
+      "id": "MCQ-REG-00407.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why a gift from an employer is usually not a gift for tax purposes.\n\nThe gift exclusion (§102) does not reach transfers from an employer to an employee (§102(c)). Whatever the employer calls them, they come because of the job, so they are compensation unless another section excludes them. For small holiday items, that section is the de minimis fringe (§132(e)): property or a service so small in value that accounting for it would be unreasonable. Cash and cash equivalents, such as gift cards, never qualify, however small.\n\n| Item | From | Rule | Included |\n|---|---|---|---:|\n| $500 cash | Employer | Compensation; cash is never de minimis | $500 |\n| $75 gift card | Employer | Compensation; a cash equivalent | 75 |\n| $40 ham | Employer | De minimis fringe | 0 |\n| $2,000 cash | Aunt | Gift, excluded under §102 | 0 |\n| Total | | | $575 |\n\nThe two cash payments make the point. The aunt's $2,000 is excluded because it comes from detached generosity; Grizzly's $500 is taxable because it comes from an employer. Who gives matters more than what the giver calls it. See [Gifts and Awards From an Employer](/reg/taxation-of-individuals/gross-income#gifts-and-awards-from-an-employer).",
+      "text": "The gift exclusion (§102) does not cover transfers from an employer to an employee (§102(c)). They are compensation unless another section excludes them. For small holiday items, that is the de minimis fringe (§132(e)): property or a service so small that accounting for it is unreasonable. Cash and cash equivalents, such as gift cards, never qualify.\n\n| Item | From | Rule | Included |\n|---|---|---|---:|\n| $500 cash | Employer | Compensation | $500 |\n| $75 gift card | Employer | Cash equivalent | 75 |\n| $40 ham | Employer | De minimis fringe | 0 |\n| $2,000 cash | Aunt | Gift, excluded under §102 | 0 |\n\nSo Ty includes $575.\n\nSee [Gifts and Awards From an Employer](/reg/taxation-of-individuals/gross-income#gifts-and-awards-from-an-employer).",
       "followups": [
         "What else counts as a de minimis fringe?",
         "When is an employee achievement award excluded?",
         "Are occasional sports tickets from an employer taxable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00407.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00407.mcq-explain-choices": 1,
-    "MCQ-REG-00407.mcq-concept": 1,
+    "MCQ-REG-00407.mcq-concept": 2,
     "MCQ-REG-00407.mcq-steps": 1
   }
 }

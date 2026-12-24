@@ -3,33 +3,33 @@
   "hash": "b3efcb812f97",
   "answers": [
     {
-      "id": "MCQ-AUD-00376.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00376.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to select a current-year sale and follow it forward from the customer's order. A walkthrough follows a typical transaction from origination through the entity's processes and information systems until it is reflected in the financial records.\n\n**Select a sale from the revenue account and trace it back to the customer's order.** This runs the path backward, from the ledger to the source. A walkthrough starts where the transaction starts, with the source document, and follows it forward through each step in the order Polar's people and systems handle it.\n\n**Select a sale from the prior year, whose collection and reporting are complete.** A finished transaction is appealing because every step is done, but the walkthrough uses a typical transaction from the current year, so that it shows the process and controls as they operate now. A prior-year sale could have run through steps or controls that have since changed.\n\n**Select a current-year sale and follow it forward from the customer's order.** This is the answer. The auditor starts with the customer's order and follows the sale, with the people who do the work, through each system and hand-off to the general ledger, the trial balance, and the line item and disclosure in the statements. At each control point it corroborates what it is told by inspecting, observing, or reperforming, and then it compares what it saw with Polar's documentation and its own flowchart and updates them.\n\n**Review Polar's flowchart with the sales manager instead of tracing an actual sale.** A flowchart is the auditor's map, not evidence. The walkthrough follows a real transaction using the same documents and IT that Polar's personnel use, and the results are compared with the flowchart afterward.",
+      "text": "The answer is to select a current-year sale and follow it forward from the customer's order. A walkthrough traces a transaction from its start to the financial records.\n\n**Select a sale from the revenue account and trace it back to the customer's order.** This runs backward, from ledger to source. A walkthrough goes forward from origination.\n\n**Select a sale from the prior year, whose collection and reporting are complete.** Processes and controls may have changed. The walkthrough shows how they work now.\n\n**Select a current-year sale and follow it forward from the customer's order.** This is the answer. It follows the sale through each system and hand-off to the statements.\n\n**Review Polar's flowchart with the sales manager instead of tracing an actual sale.** A flowchart is a map, not evidence. No real transaction is followed.",
       "followups": [
         "What should the auditor record from the walkthrough?",
         "Why ask probing questions during a walkthrough?",
         "What if the sales process changed during the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00376.mcq-concept.v1",
+      "id": "MCQ-AUD-00376.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a walkthrough is performed.\n\nA walkthrough follows one transaction along its real path, using the same documents and IT that the entity's people use, so the auditor sees the process as it actually runs rather than as someone describes it. The chapter lays out the steps:\n\n1. **Select a typical transaction** from the current year, such as one sale from the sales journal.\n2. **Start at origination**, with the source document (the customer's order), not the ledger.\n3. **Follow it step by step** with the people who do the work, through each system and hand-off, to the general ledger, the trial balance, and the line item and disclosure in the statements.\n4. **At each control point**, ask what the control requires, then corroborate by inspecting evidence, observing, or reperforming.\n5. **Compare** what was seen with the entity's documentation and the flowchart, and update them.\n6. **Record** the document numbers, the people spoken to, the procedures, and the conclusion on each control.\n\nEach wrong choice breaks one of these steps. Tracing from the revenue account breaks step 2, a prior-year sale breaks step 1, and reviewing the flowchart instead of following a sale skips the walkthrough altogether.\n\nFor Polar, that means picking a current-year sale and following it forward from the customer's order. See [Steps and Probing Questions](/aud/internal-control/business-processes-and-walkthroughs#steps-and-probing-questions).",
+      "text": "A walkthrough follows one transaction along its real path, using the same documents and IT the staff use. Its steps are:\n\n1. select a typical current-year transaction;\n2. start at origination, the source document;\n3. follow it through each system and hand-off to the statements;\n4. at each control point, ask what is required and corroborate by inspecting, observing, or reperforming;\n5. compare with the entity's documentation and the flowchart; and\n6. record what was done and concluded.\n\nFor Polar, that starts with the customer's order. See [Steps and Probing Questions](/aud/internal-control/business-processes-and-walkthroughs#steps-and-probing-questions).",
       "followups": [
         "Does one walkthrough show every type of sale?",
         "How does a walkthrough corroborate an automated control?",
         "Is a walkthrough required for a nonissuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00376.mcq-explain-choices": 1,
-    "MCQ-AUD-00376.mcq-concept": 1,
+    "MCQ-AUD-00376.mcq-explain-choices": 2,
+    "MCQ-AUD-00376.mcq-concept": 2,
     "MCQ-AUD-00376.mcq-remember": 1
   }
 }

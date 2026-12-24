@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00112.mcq-steps.v1",
+      "id": "MCQ-FAR-00112.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Know the test.** For a not-for-profit, a cash contribution is a financing inflow only when the donor restricts it to a long-term purpose: acquiring a long-lived asset or adding to an endowment.\n2. **Unrestricted gifts, $400,000.** No restriction: operating.\n3. **Community center gift, $250,000.** Restricted to building a long-lived asset: financing.\n4. **Endowment gift, $500,000.** Required to be held as a permanent endowment: financing.\n5. **Literacy program gift, $60,000.** Restricted, but to a current-year program, a current purpose: operating.\n6. **Add the financing inflows.** $250,000 + $500,000 = $750,000.\n\nAs a check, the operating inflows are $400,000 + $60,000 = $460,000, and $750,000 + $460,000 = $1,210,000, so every gift is reported in one section or the other.\n\nOn the exam, \"restricted\" is not the trigger. Ask what the restriction is for: a long-lived asset or an endowment means financing.",
+      "text": "1. **Apply the test.** Only gifts restricted to long-lived assets or endowments are financing.\n2. **Take the building gift.** $250,000 is financing.\n3. **Take the endowment gift.** $500,000 is financing.\n4. **Leave out the rest.** The unrestricted $400,000 and the current-year literacy gift of $60,000 are operating.\n5. **Add.** $250,000 + $500,000 = **$750,000**.",
       "followups": [
         "Why is the endowment gift financing rather than operating?",
         "Which sections does a not-for-profit statement of cash flows use?",
         "How does a business classify cash from issuing stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00112.mcq-explain-choices": 1,
     "MCQ-FAR-00112.mcq-concept": 1,
-    "MCQ-FAR-00112.mcq-steps": 1
+    "MCQ-FAR-00112.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "cf22e0364d9f",
   "answers": [
     {
-      "id": "MCQ-AUD-01117.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01117.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the titles, which suggest that the statements follow GAAP. \"Balance Sheet\" and \"Income Statement\" are GAAP titles, and the auditor evaluates whether special-purpose statements are suitably titled.\n\n**Note 1, so that it quantifies the effect of each difference from GAAP.** The summary of significant accounting policies must adequately describe the framework and how it differs from GAAP, but the effects of the differences do not need to be quantified. Note 1 already does what is required.\n\n**The titles, which suggest that the statements follow GAAP.** This is the answer. Cash-basis statements should be titled to show the basis, such as a \"Statement of Assets and Liabilities Arising From Cash Transactions\" and a \"Statement of Revenues Collected and Expenses Paid.\" Titles that signal GAAP could lead readers to take the amounts for accrual-basis amounts.\n\n**The statements, so that they record receivables and payables.** Pure cash-basis statements show only cash received and paid. Having no receivables or payables is what the framework requires, not a problem to fix; recording them would turn the statements into accrual-basis statements.\n\n**Note 1, so that it no longer describes the differences from GAAP.** The description of the framework and how it differs from GAAP is required. Removing it would make the statements less adequate, not more.\n\nOf the facts in the stem, only the titles fall short. The unquantified Note 1 and the missing receivables and payables are both right for cash-basis statements.",
+      "text": "The answer is the titles, which suggest that the statements follow GAAP. Special-purpose statements need suitable titles.\n\n**Note 1, so that it quantifies the effect of each difference from GAAP.** The note must describe the framework and its differences from GAAP, but not quantify them.\n\n**The titles, which suggest that the statements follow GAAP.** This is the answer. Titles such as \"Statement of Revenues Collected and Expenses Paid\" would show the cash basis.\n\n**The statements, so that they record receivables and payables.** A pure cash basis records only cash. Adding these would make it accrual accounting.\n\n**Note 1, so that it no longer describes the differences from GAAP.** Describing how the basis differs from GAAP is required, so removing it would make the statements less adequate.",
       "followups": [
         "What titles fit income tax basis statements?",
         "What disclosures do cash-basis statements still need?",
         "Why don't the GAAP differences need to be quantified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01117.mcq-concept.v1",
+      "id": "MCQ-AUD-01117.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor evaluates, beyond the usual audit work, in forming an opinion on special-purpose statements. The audit is performed under GAAS like any other, and the chapter lists three things the statements must have:\n\n- **Suitable titles.** A \"balance sheet\" or \"income statement\" suggests GAAP. A cash-basis entity presents a \"statement of assets and liabilities arising from cash transactions\" and a \"statement of revenues collected and expenses paid.\"\n- **A summary of significant accounting policies** that adequately describes the framework and how it differs from GAAP. The effects of the differences do not need to be quantified.\n- **Informative disclosures** similar to those GAAP would require, for items that are the same as or similar to items in GAAP statements, plus any additional disclosures needed for fair presentation.\n\nAll three serve one idea: readers should not mistake special-purpose statements for GAAP statements, and they should understand the basis well enough to use them.\n\nApply that to Sloth Bear Advisors. Note 1 describes the cash basis and its differences from GAAP without quantifying them, which meets the requirement. The statements report no receivables or payables, which is what the cash basis calls for. But the titles \"Balance Sheet\" and \"Income Statement\" suggest GAAP, so the auditor would ask management to retitle them to show the cash basis. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
+      "text": "Besides the usual audit work, the auditor checks that special-purpose statements have:\n\n- **Suitable titles.** \"Balance sheet\" and \"income statement\" suggest GAAP.\n- **A summary of significant accounting policies** describing the framework and how it differs from GAAP, without quantifying the effects.\n- **Informative disclosures** similar to GAAP's for similar items, plus any others needed for fair presentation.\n\nThe point is that readers should not mistake these for GAAP statements. Sloth Bear's note and lack of receivables are fine, but its titles suggest GAAP. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
       "followups": [
         "What counts as an item similar to a GAAP item?",
         "What must contractual-basis statements describe in addition?",
         "What does the auditor learn before accepting this engagement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01117.mcq-explain-choices": 1,
-    "MCQ-AUD-01117.mcq-concept": 1,
+    "MCQ-AUD-01117.mcq-explain-choices": 2,
+    "MCQ-AUD-01117.mcq-concept": 2,
     "MCQ-AUD-01117.mcq-remember": 1
   }
 }

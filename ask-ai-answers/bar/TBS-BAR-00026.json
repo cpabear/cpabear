@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00026",
+  "hash": "8f2a9d3bbab9",
+  "answers": [
+    {
+      "id": "TBS-BAR-00026.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An equity-classified option is measured once, at its grant-date fair value. That cost is expensed over the service period, with a matching credit to additional paid-in capital (APIC) for stock options.\n\n- **Graded attribution.** Each tranche is treated as a separate award over its own service period, so more cost falls in the early years.\n- **Forfeitures when they occur.** Cost already recorded on unvested options is reversed.\n- **Vested options that expire.** Expense is not reversed. The balance moves to ordinary APIC.\n- **Exercise.** Remove the options' balance and record the new shares. The market price is not used.\n\nCobalt Ridge's engineers have three tranches, leavers and exercises across two years. See [Equity-Classified Awards](/bar/technical-accounting-assets-and-revenue/stock-compensation#equity-classified-awards).",
+      "followups": [
+        "How does graded attribution differ from straight-line?",
+        "Why aren't equity awards remeasured after the grant date?",
+        "How would liability classification change the accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00026.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Year 1 cost (entry 1).** One tranche is 400 × $6 = $2,400. Year 1 takes all of the first, half of the second and a third of the third, or $4,400 an engineer. For the 23 who stayed, debit Compensation expense and credit APIC, stock options for $101,200.\n2. **Expiration (entry 2).** These 1,200 options had vested, so expense stays. At $6 each, debit APIC, stock options and credit Additional paid-in capital for $7,200.\n3. **Exercise (entry 3).** Debit Cash for 4,000 × $20 = $80,000 and APIC, stock options for 4,000 × $6 = $24,000. Credit Common stock at $1 par for $4,000 and Additional paid-in capital for $100,000.\n4. **Year 2 cost (entry 4).** The 20 who stayed earn $2,000 each, or $40,000. Subtract the $6,000 already recorded on the three leavers' unvested tranches. Debit Compensation expense and credit APIC, stock options for $34,000.\n5. **Option balance (B2).** Start with the Year 1 credit, remove the expired and exercised amounts, then add the Year 2 cost: $101,200 - $7,200 - $24,000 + $34,000 = $104,000.\n6. **Unrecognized cost (B3).** Only a third of the third tranche is left for 20 engineers: 20 × $2,400 ÷ 3 = $16,000.\n7. **Straight-line Year 1 (B4).** Spread all three tranches for 23 engineers over three years: 23 × $7,200 ÷ 3 = $55,200. That total is no less than the value of the tranches already vested, as required.",
+      "followups": [
+        "Why is the leavers' first tranche not reversed?",
+        "What if forfeitures were estimated instead?",
+        "Why is the $31 market price ignored?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00026.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Stock Option Award Terms.** Use the number of engineers, the options each received, the $20 exercise price, the $1 par and the three vesting dates. The forfeiture and expiry terms tell you how to treat each departure.\n\n**Valuation and Policy Memo.** The $6.00 fair value prices every option. All three policies matter: graded attribution, forfeitures when they occur and equity classification. The model's inputs are already built into the $6.00, so skip them.\n\n**Option Activity Log.** For each departure or expiry, decide whether the options had vested. The June 30 and September 28 rows involve the same three engineers. Use the exercise row for entry 3, and the vesting rows to count who remains each year.",
+      "followups": [
+        "What makes an option vested?",
+        "How is compensation cost measured at the grant date?",
+        "What happens to cost when an employee forfeits options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00026.tbs-concept": 1,
+    "TBS-BAR-00026.tbs-steps": 1,
+    "TBS-BAR-00026.tbs-exhibits": 1
+  }
+}

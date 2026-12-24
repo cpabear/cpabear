@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00017",
+  "hash": "b5b01eedb4bd",
+  "answers": [
+    {
+      "id": "TBS-FAR-00017.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A not-for-profit's liquidity note shows which financial assets it can use for general spending within a year.\n\n- **Financial assets.** Start with cash, receivables, and investments. Supplies, prepaid expenses, and property are not financial assets.\n- **Subtractions.** Remove amounts not convertible to cash within a year, amounts donors restrict to long-term purposes or in perpetuity, and board designations.\n- **Qualitative notes.** A credit line is not an asset, so it is only described.\n\nA time restriction that ends within the year does not block availability if donors set no other purpose. Fernhill's items get sorted by these rules. See [Liquidity and Availability Note](/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
+      "followups": [
+        "Why are board designations subtracted if the board can reverse them?",
+        "What goes in the qualitative liquidity information?",
+        "Are prepaid expenses ever financial assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00017.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Credit line and supplies (first table, B2, B3).** The line is only a promise to lend: Left out of the table: described only in the qualitative information. Supplies will be used, not turned into cash: Left out of the table: not a financial asset.\n2. **Near-term pledges (B4).** The $70,000 arrives within the year for general operations: Included as available for general expenditures.\n3. **Trust and reserve (B5, B6).** Fernhill never gets the trust principal, and only the board's emergency vote frees the reserve. Both are Included in financial assets, then subtracted as not available.\n4. **Total financial assets (second table, B2).** Add cash, restricted cash, patient and grant receivables, pledges, investments, and the trust: $640,000 + $120,000 + $185,000 + $90,000 + $310,000 + $1,650,000 + $400,000 = $3,395,000.\n5. **Donor limits (B3).** Add building cash, building pledges, the whole endowment, and the trust: $120,000 + $240,000 + $900,000 + $400,000 = $1,660,000.\n6. **Board limit (B4).** The board set aside the operating reserve, so enter its $300,000 as the amount designated.\n7. **Available (B5).** The amount left for general spending is the total less both limits: $3,395,000 - $1,660,000 - $300,000 = $1,435,000.",
+      "followups": [
+        "Why not subtract all net assets with donor restrictions?",
+        "Why does the endowment's unappropriated return get subtracted?",
+        "How does this compare with the 90-day goal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00017.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Statement of Financial Position.** This supplies the amounts for total financial assets. Decide which asset lines are financial assets. The liabilities and net asset totals are not table amounts.\n\n**Controller's Notes.** These explain the limits on each asset. For pledges and cash, check the donor's purpose and the due date. For investments, separate the endowment, the board reserve, and the unrestricted securities. For the trust and the credit line, ask what Fernhill can actually receive or draw. The expense figure and the 90-day goal change no amount here.\n\n**Liquidity Policy.** Its three reasons for unavailability are your test for each item in the first table and for both subtraction rows in the second.",
+      "followups": [
+        "What makes a financial asset unavailable within one year?",
+        "Is an unused line of credit an asset?",
+        "What are general expenditures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00017.tbs-concept": 1,
+    "TBS-FAR-00017.tbs-steps": 1,
+    "TBS-FAR-00017.tbs-exhibits": 1
+  }
+}

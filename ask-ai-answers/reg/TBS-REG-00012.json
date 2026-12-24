@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00012",
+  "hash": "c68273cb4c9d",
+  "answers": [
+    {
+      "id": "TBS-REG-00012.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Who pays a third party depends on whether the dealing was a contract or a tort.\n\n- **Contracts.** A disclosed principal is liable on an authorized contract, and the agent generally is not. With an undisclosed principal, both are liable. With no authority and no ratification, only the agent is liable.\n- **Torts.** A principal is liable for an employee's torts within the scope of employment. It generally is not liable for an independent contractor's torts. The wrongdoer is always liable.\n- **Misstatements.** A principal is liable for an agent's misrepresentations on a subject the agent is authorized to speak about.\n- **Between the two.** The principal reimburses authorized costs. The agent hands over secret profits and repays losses the agent's wrong caused.\n\nThe Quillan claims test each rule separately. See [Liability to Third Parties](/reg/business-law/agency#liability-to-third-parties).",
+      "followups": [
+        "How is an undisclosed principal different from a disclosed one?",
+        "What is the difference between a detour and a frolic?",
+        "What does an agent's duty of loyalty require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00012.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The first table:\n\n1. **Arrowpoint (B2).** Velez signed in her own name for an undisclosed Quillan, with authority. Both are liable.\n2. **Northbay Linen (B3).** Okafor named Quillan and stayed within his authority, so only Quillan is liable.\n3. **Cyclist (B4).** A coffee stop on the route is a small detour within Lind's job, despite the rule. Both are liable.\n4. **Sunday move (B5).** Burris's personal 90-mile trip is a frolic, so only Burris is liable.\n5. **Florist van (B6).** Fairfield is an independent contractor, so Quillan is not liable. Mercer is, for his own negligence.\n6. **Spire Audio (B7).** Wilkes had no authority and Quillan refused approval, so only Wilkes is liable.\n7. **Ballroom (B8).** Faye made a false statement about the space Faye was hired to book. Both are liable, although Faye is a contractor and Quillan did not know.\n\nThe second table, using the three exhibits:\n\n8. **Velez's claim (B2).** Quillan owes the authorized survey cost, $28,000, plus coach travel, $2,350: $28,000 + $2,350 = $30,350. It owes nothing for the $900 upgrades, which were barred, or the $1,200 fence repair, which her carelessness caused.\n9. **Finder's fee (B3).** The Seller's Closing Statement shows a secret $15,000 fee. Loyalty requires Velez to hand over all of it: $15,000.\n10. **Settlement (B4).** Lind's negligence made Quillan pay, so Quillan may recover the full $18,000.",
+      "followups": [
+        "Can Arrowpoint collect from both Velez and Quillan?",
+        "Why is Quillan liable for a contractor's lie but not negligence?",
+        "Must Quillan prove harm to recover the finder's fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00012.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Consulting Agreement.** Sections 1 and 2 show what Velez could do in her own name, and her cost limit. This drives the Arrowpoint claim. Sections 3 and 5 govern which expenses Quillan reimburses and what she may accept from others. You can skip the site's price limit and the fee terms in section 4.\n\n**Consultant's Claim for Payment.** Use this for the first amount in the second table. Test each of the four lines separately: was it authorized, and whose conduct caused it? Ignore the total until you have decided.\n\n**Seller's Closing Statement.** Look for any money that went to Velez, and compare it with section 5. The note below tells you when Quillan learned of it. The other deductions and the net proceeds affect nothing.",
+      "followups": [
+        "When must a principal reimburse an agent's expenses?",
+        "What may an agent keep from a third party?",
+        "When is an independent contractor's principal liable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00012.tbs-concept": 1,
+    "TBS-REG-00012.tbs-steps": 1,
+    "TBS-REG-00012.tbs-exhibits": 1
+  }
+}

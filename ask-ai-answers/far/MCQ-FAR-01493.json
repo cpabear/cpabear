@@ -3,16 +3,16 @@
   "hash": "86d3bad171e3",
   "answers": [
     {
-      "id": "MCQ-FAR-01493.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01493.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is No effect; understated. Recording the held checks took $40,000 out of both cash and accounts payable, which leaves working capital unchanged but moves the current ratio, and Panda's ratio is below 1.\n\n**Overstated; overstated.** This counts only the $40,000 taken out of accounts payable, as if the entry had lowered liabilities alone. The same entry credited cash for $40,000, so current assets fell by the same amount.\n\n**No effect; overstated.** Working capital is right, but this applies the usual example without checking the ratio. Shrinking both sides equally raises a ratio above 1, which is why holding checks usually flatters it. Panda's ratio is below 1, so the same shrinking lowers it.\n\n**No effect; understated.** This is the answer. As drafted, the ratio is $180,000 ÷ $240,000 = 0.75, with working capital of negative $60,000. Corrected, it is $220,000 ÷ $280,000 = 0.79, with working capital still negative $60,000. The draft understates the ratio and leaves working capital unchanged.\n\n**Understated; understated.** This counts only the $40,000 taken out of cash. Accounts payable fell by the same $40,000, so working capital did not change.\n\n| | As drafted | Corrected |\n|---|---:|---:|\n| Current assets | $180,000 | $220,000 |\n| Current liabilities | 240,000 | 280,000 |\n| Working capital | (60,000) | (60,000) |\n| Current ratio | 0.75 | 0.79 |\n\nThe $900,000 of total assets plays no part. The correcting entry adds the checks back:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 40,000\n    Cr. Accounts payable[l] 40,000\n```",
+      "text": "The answer is No effect; understated. Recording unmailed checks cut both cash and accounts payable by $40,000. Equal cuts leave working capital unchanged, but they lower a current ratio that is already below 1.\n\n**Overstated; overstated.** This counts only the drop in accounts payable. Cash, a current asset, fell by the same $40,000.\n\n**No effect; overstated.** This assumes holding checks always improves the ratio. That is true above 1, but Panda's ratio is below 1.\n\n**No effect; understated.** This is the answer. Adding the checks back gives current assets of $220,000 and current liabilities of $280,000. So the ratio is $220,000 ÷ $280,000 = 0.79, against $180,000 ÷ $240,000 = 0.75 as drafted.\n\n**Understated; understated.** This counts only the drop in cash. Liabilities fell equally.",
       "followups": [
         "What if Panda's current ratio had been above 1?",
         "When does a check count as a payment?",
         "What if the checks were mailed but recorded in January?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01493.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01493.mcq-explain-choices": 1,
+    "MCQ-FAR-01493.mcq-explain-choices": 2,
     "MCQ-FAR-01493.mcq-concept": 1,
     "MCQ-FAR-01493.mcq-remember": 1
   }

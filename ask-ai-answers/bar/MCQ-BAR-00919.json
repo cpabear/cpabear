@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00919.mcq-concept.v1",
+      "id": "MCQ-BAR-00919.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how GASB 84 changed the treatment of donated scholarship funds.\n\nThe idea: fiduciary funds report resources a government holds for others, not resources it has received for its own programs. When residents give a city money to award scholarships, the gifts are the city's own resources, given for a program that serves its residents. GASB 84 makes this explicit: assets derived from the government's own voluntary nonexchange transactions, such as donations, fail the fiduciary activity test. The only exception is a pass-through grant with no administrative or direct financial involvement.\n\nSo the gifts go in a governmental fund, and the donors' terms decide which one:\n\n| Donors' terms | Fund |\n|---|---|\n| The gifts may be spent on the program | Special revenue fund |\n| The gifts must be kept; only the earnings may be spent on the program | Permanent fund |\n\nBear City's donors require the $2,000,000 to stay invested permanently and allow only the earnings to be spent, on scholarships for graduates of local high schools. That is a permanent fund. City staff choosing the recipients each year fits the same conclusion: the city runs the program itself. See [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
+      "text": "Fiduciary funds report resources held for others, not resources received for the government's own programs. Under GASB 84, donations to the government fail the fiduciary test. The only exception is a pass-through grant with no administrative or direct financial involvement.\n\nSo the gifts go in a governmental fund, chosen by the donors' terms:\n\n| Donors' terms | Fund |\n|---|---|\n| The gifts may be spent on the program | Special revenue fund |\n| The gifts must be kept; only the earnings may be spent on the program | Permanent fund |\n\nBear City must keep the $2,000,000 invested and spend only earnings, so it uses a permanent fund.\n\nSee [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
       "followups": [
         "What still goes in a private-purpose trust fund?",
         "What other resources fail the fiduciary test?",
         "Is a park endowment treated the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00919.mcq-explain-choices": 1,
-    "MCQ-BAR-00919.mcq-concept": 1,
+    "MCQ-BAR-00919.mcq-concept": 2,
     "MCQ-BAR-00919.mcq-remember": 1
   }
 }

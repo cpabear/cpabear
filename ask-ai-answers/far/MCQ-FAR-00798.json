@@ -3,33 +3,33 @@
   "hash": "7ddfd9b1a74d",
   "answers": [
     {
-      "id": "MCQ-FAR-00798.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00798.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Investment trust fund; $18,000,000.\" An investment trust fund reports the external portion of an investment pool that a government manages for other governments, and here the external portion is the school districts' $18,000,000.\n\n**Custodial fund; $18,000,000.** The amount is right, but a custodial fund reports resources held for others outside a qualifying trust. This pool is held in a trust that meets GASB's criteria, and the external portion of an investment pool has a fund type of its own.\n\n**Investment trust fund; $18,000,000.** This is the answer. The four school districts are separate governments outside the county's reporting entity, so their $18,000,000 share is held for others, in trust, and goes in an investment trust fund, a fiduciary fund.\n\n**Investment trust fund; $50,000,000.** The fund is right, but this reports the whole pool, including the county's own share: $50,000,000 - $18,000,000 = $32,000,000. That internal portion belongs to the county's own funds and is reported as investments of the funds that own it, not in a fiduciary fund.\n\n**Private-purpose trust fund; $18,000,000.** The amount is right, but a private-purpose trust fund holds trust arrangements that benefit others and are not reported in another kind of trust fund. The external portion of an investment pool is reported in its own kind, the investment trust fund.\n\nBecause the investment trust fund is a fiduciary fund, it appears only in the fiduciary fund statements, not in the government-wide statements.",
+      "text": "The answer is \"Investment trust fund; $18,000,000.\" That fund reports the external portion of an investment pool run for other governments.\n\n**Custodial fund; $18,000,000.** Custodial funds hold resources outside a qualifying trust. This pool is in a qualifying trust and has its own fund type.\n\n**Investment trust fund; $18,000,000.** This is the answer: the school districts' share.\n\n**Investment trust fund; $50,000,000.** This adds the county's own $32,000,000, which stays with the county's own funds.\n\n**Private-purpose trust fund; $18,000,000.** That is for trust arrangements not covered by another trust fund type.",
       "followups": [
         "Where is the county's $32,000,000 share reported?",
         "How is a custodial fund different from an investment trust fund?",
         "What basis of accounting does an investment trust fund use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00798.mcq-concept.v1",
+      "id": "MCQ-FAR-00798.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a government splits an investment pool it runs for itself and for others.\n\nGovernments often pool the cash of many funds to invest it together, and some let other governments join. Each share of the pool is reported according to who owns it:\n\n| Portion | Owner | Reported in |\n|---|---|---|\n| Internal portion, $32,000,000 | The county's own funds | Those funds, as their investments |\n| External portion, $18,000,000 | The four school districts | Investment trust fund |\n\nThe external portion belongs to other governments, so it goes in a **fiduciary fund**. Among the fiduciary fund types (CIPPOE), the **investment trust fund** is defined for exactly this: the external portion of investment pools the government manages for other governments. The other types do not fit. A custodial fund is for resources held for others outside a qualifying trust, and a private-purpose trust fund is the trust fund for arrangements not reported in another kind of trust fund.\n\nGrizzly County's pool is held in a trust that meets GASB's criteria, and the school districts are outside the county's reporting entity. So their $18,000,000 is reported in an investment trust fund. Like every fiduciary fund, it appears only in the fiduciary fund statements, while the county's own $32,000,000 stays with the funds that own it. See [Fiduciary Funds (CIPPOE)](/far/specialized-reporting/governmental-accounting#fiduciary-funds-cippoe).",
+      "text": "In a shared investment pool, each share is reported by who owns it:\n\n| Portion | Owner | Reported in |\n|---|---|---|\n| Internal portion, $32,000,000 | The county's own funds | Those funds, as their investments |\n| External portion, $18,000,000 | The four school districts | Investment trust fund |\n\nThe **investment trust fund** is made for the external portion. It is a fiduciary fund, so it appears only in the fiduciary fund statements. See [Fiduciary Funds (CIPPOE)](/far/specialized-reporting/governmental-accounting#fiduciary-funds-cippoe).",
       "followups": [
         "Why aren't the school districts' shares reported government-wide?",
         "What does a private-purpose trust fund hold, then?",
         "Which fiduciary fund reports employee pension plan assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00798.mcq-explain-choices": 1,
-    "MCQ-FAR-00798.mcq-concept": 1,
+    "MCQ-FAR-00798.mcq-explain-choices": 2,
+    "MCQ-FAR-00798.mcq-concept": 2,
     "MCQ-FAR-00798.mcq-remember": 1
   }
 }

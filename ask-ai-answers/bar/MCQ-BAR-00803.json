@@ -3,33 +3,33 @@
   "hash": "6be4aef036f5",
   "answers": [
     {
-      "id": "MCQ-BAR-00803.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00803.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The participants; no.\" A profit-sharing plan is a defined contribution plan: Polar promises a contribution of 5% of salary, not a benefit, so the 8% loss falls on the participants' accounts, and the plan reports no benefit obligation.\n\n**The participants; no.** This is the answer. Polar's promise is met once it puts 5% of each salary into the accounts. When the investments lose 8%, the accounts shrink, and each participant's benefit is simply whatever is left in his or her account. Because the benefit is the account balance, there is nothing separate for the plan to measure and report as an obligation.\n\n**The participants; yes.** The first half is right, but a defined contribution plan reports no benefit obligation. Only a defined benefit plan reports one, the actuarial present value of accumulated plan benefits, because only it promises a future benefit that has to be measured.\n\n**Polar; no.** The sponsor bears investment risk only in a defined benefit plan, where poor returns mean it must contribute more to fund the promised benefit. Polar's contribution is fixed at 5% of salary, and the stem says it does not change after the loss.\n\n**Polar; yes.** This describes a defined benefit plan on both counts: the sponsor bears the risk, and the plan reports the actuarial present value of accumulated plan benefits. A profit-sharing plan promises a contribution, not a benefit, so it is the opposite on both counts.\n\nThe employees' choice of investments points the same way, but the deciding fact is what Polar promised: a contribution, not a benefit.",
+      "text": "The answer is \"The participants; no.\" A profit-sharing plan is a defined contribution plan. Polar promises a contribution, not a benefit.\n\n**The participants; no.** This is the answer. Once Polar contributes, each benefit is simply the account balance, so losses fall on participants and there is no obligation to report.\n\n**The participants; yes.** The first half is right, but a defined contribution plan reports no benefit obligation, since no set benefit is promised.\n\n**Polar; no.** The sponsor bears investment risk only in a defined benefit plan. Polar's contribution stays at 5%.\n\n**Polar; yes.** Both halves describe a defined benefit plan, where the sponsor must fund a promised benefit.",
       "followups": [
         "How would the answers change for a traditional pension plan?",
         "Is a 403(b) plan also a defined contribution plan?",
         "What statements does a profit-sharing plan present?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00803.mcq-concept.v1",
+      "id": "MCQ-BAR-00803.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one feature that sorts every pension plan into one of two kinds: what the sponsor promises. Who bears the investment risk, and whether the plan reports an obligation, both follow from it.\n\nIn a **defined contribution plan** (ASC 962), the sponsor promises a contribution now, such as 5% of salary, into an individual account. What the participant eventually receives depends on how that account performs. In a **defined benefit plan** (ASC 960), the sponsor promises a benefit later, usually from a formula based on salary and years of service, and must contribute whatever it takes to pay it.\n\n| Feature | Defined benefit | Defined contribution |\n|---|---|---|\n| What is promised | A specified future benefit | A specified contribution now |\n| Who bears investment risk | The sponsor | The participants |\n| Benefit obligation reported? | Yes, the actuarial present value of accumulated plan benefits | No, each participant gets his or her account balance |\n| Examples | Traditional pension plans | 401(k), 403(b), and profit-sharing plans |\n\nPolar's plan puts 5% of salary into individual accounts that employees invest themselves, so it is a defined contribution plan. When the investments fall 8%, Polar's contribution stays the same and the accounts shrink: the participants bear the loss. And since each participant is entitled only to the account balance, there is no separate obligation for the plan's statements to report. That gives \"The participants; no.\" See [Two Kinds of Pension Plan](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#two-kinds-of-pension-plan).",
+      "text": "What the sponsor promises sorts plans into two kinds:\n\n| Feature | Defined benefit | Defined contribution |\n|---|---|---|\n| What is promised | A specified future benefit | A specified contribution now |\n| Who bears investment risk | The sponsor | The participants |\n| Benefit obligation reported? | Yes, the actuarial present value of accumulated plan benefits | No, each participant gets his or her account balance |\n| Examples | Traditional pension plans | 401(k), 403(b), and profit-sharing plans |\n\nPolar puts 5% of salary into accounts that employees invest, so this is defined contribution. When investments fall, the contribution is unchanged and the accounts shrink.\n\nSee [Two Kinds of Pension Plan](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#two-kinds-of-pension-plan).",
       "followups": [
         "Why doesn't a defined contribution plan have a funded status?",
         "How does a defined benefit plan measure its obligation?",
         "Is the plan's reporting separate from Polar's own pension accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00803.mcq-explain-choices": 1,
-    "MCQ-BAR-00803.mcq-concept": 1,
+    "MCQ-BAR-00803.mcq-explain-choices": 2,
+    "MCQ-BAR-00803.mcq-concept": 2,
     "MCQ-BAR-00803.mcq-remember": 1
   }
 }

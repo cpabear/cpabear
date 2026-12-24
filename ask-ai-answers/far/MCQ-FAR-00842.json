@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00842.mcq-concept.v1",
+      "id": "MCQ-FAR-00842.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two basic EPS rules: the cumulative preferred dividend in the numerator, and a stock split in the denominator.\n\n**Numerator.** Basic EPS starts with net income and subtracts the dividends that belong to preferred shareholders for the period. For cumulative preferred stock, that is the current year's dividend whether or not the board declared it, because a skipped cumulative dividend is still owed before common shareholders get anything. Grizzly: $520,000 - $40,000 = $480,000.\n\n**Denominator.** Shares issued for cash are weighted by the months outstanding: 80,000 + 20,000 × 6/12 = 90,000. A stock split, though, changes the number of shares without bringing in resources. So it is treated as if it had occurred at the beginning of the earliest period presented, and every share count is restated. The same treatment applies to a split **after year-end but before the statements are issued**, so EPS matches the share structure readers see when the statements come out.\n\n| Step | Shares |\n|---|---:|\n| Weighted average before the split | 90,000 |\n| Restated for the 2-for-1 split | 180,000 |\n\n**Result.** $480,000 ÷ 180,000 = $2.67. Prior-year EPS presented with it would be restated for the split as well. See [Stock Dividends and Stock Splits](/far/specialized-reporting/public-company-reporting#stock-dividends-and-stock-splits).",
+      "text": "**Numerator:** for cumulative preferred stock, subtract the current year's dividend, declared or not.\n\n**Denominator:** weight shares issued for cash by months outstanding. A stock split brings in no resources, so it restates all share counts from the start of the earliest period presented. That includes a split **after year-end but before the statements are issued**.\n\nGrizzly's February split therefore doubles its Year 2 weighted shares. Prior-year EPS shown would be restated too. See [Stock Dividends and Stock Splits](/far/specialized-reporting/public-company-reporting#stock-dividends-and-stock-splits).",
       "followups": [
         "How would a 10% stock dividend be handled instead?",
         "How are treasury share purchases weighted?",
         "What if the split had happened on July 1, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00842.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00842.mcq-explain-choices": 1,
-    "MCQ-FAR-00842.mcq-concept": 1,
+    "MCQ-FAR-00842.mcq-concept": 2,
     "MCQ-FAR-00842.mcq-steps": 1
   }
 }

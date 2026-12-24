@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00535.mcq-concept.v1",
+      "id": "MCQ-BAR-00535.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules: consideration payable to a customer, and estimating variable consideration.\n\nThe idea: Panda sells to Polar, then pays Polar back $1.10 for every coupon a shopper uses at Polar's stores. Those payments buy nothing from Polar; they hand back part of what Polar paid. So they come off Panda's revenue rather than out of its marketing budget. And because Panda does not yet know how many coupons will be used, the reduction is an estimate.\n\nThe rules:\n\n- Consideration payable to a customer, such as a coupon, reduces the transaction price unless it pays for a distinct good or service the customer provides. Neither the $1.00 reimbursement nor the $0.10 handling fee does.\n- An amount that depends on future events is variable consideration, estimated when the sale is recognized. Panda's experience supports a 30% redemption rate.\n\n| | Coupons | Cost per coupon | Reduction of revenue |\n|---|--:|--:|--:|\n| Expected redemptions, 100,000 × 30% | 30,000 | $1.10 | $33,000 |\n| Redeemed by December 31 (part of the 30,000) | 10,000 | $1.10 | Not the measure |\n\nRevenue is $800,000 - $33,000 = $767,000. Panda updates the estimate at each reporting date as redemptions come in. That is why the answer is $767,000. See [Noncash Consideration and Consideration Payable to a Customer](/bar/technical-accounting-assets-and-revenue/revenue-recognition#noncash-consideration-and-consideration-payable-to-a-customer).",
+      "text": "Payments to a customer that buy no distinct good or service reduce the transaction price. Neither the $1.00 reimbursement nor the $0.10 handling fee buys one.\n\nAn amount that depends on future events is variable consideration, estimated when the sale is recognized and updated each reporting date. Panda expects 30% of 100,000 coupons to be redeemed, so it deducts 30,000 × $1.10 now, not only the 10,000 redeemed so far.\n\nSee [Noncash Consideration and Consideration Payable to a Customer](/bar/technical-accounting-assets-and-revenue/revenue-recognition#noncash-consideration-and-consideration-payable-to-a-customer).",
       "followups": [
         "When would a payment to Polar be a selling expense?",
         "What if Panda had no redemption history?",
         "How does a slotting fee compare with these coupons?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00535.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00535.mcq-explain-choices": 1,
-    "MCQ-BAR-00535.mcq-concept": 1,
+    "MCQ-BAR-00535.mcq-concept": 2,
     "MCQ-BAR-00535.mcq-steps": 1
   }
 }

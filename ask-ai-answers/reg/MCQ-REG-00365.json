@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00365.mcq-concept.v1",
+      "id": "MCQ-REG-00365.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to measure basis in the 40% test for the mid-quarter convention.\n\nThe test asks whether more than 40% of the depreciable basis of property placed in service during the year, other than buildings, went into service in the last quarter. If so, the mid-quarter convention applies to all of that property, and each asset takes the first-year rate for its own quarter. How basis is measured can flip the result. Measure it:\n\n- **after** any Section 179 deduction and any personal-use portion,\n- **before** bonus depreciation, and\n- **leaving out** buildings, land, intangibles, and assets from earlier years.\n\n| Chen's asset | Quarter | Basis in the test |\n|---|---|---:|\n| Car: $80,000 × 60% business use | First | $48,000 |\n| Office equipment | Second | 30,000 |\n| Machinery | Fourth | 60,000 |\n| Total | | $138,000 |\n\n$60,000 ÷ $138,000 = 43.5%, more than 40%, so the mid-quarter convention applies. The office equipment went into service in May, the second quarter: $30,000 × 25% = $7,500. Counting the car at its full $80,000 would give $60,000 ÷ $170,000 = 35% and the half-year convention, which is the trap in this question.",
+      "text": "The 40% test asks whether more than 40% of the year's depreciable basis, other than buildings, went into service in the last quarter. If so, mid-quarter applies to all of it, and each asset takes the rate for its own quarter. Measure basis:\n\n- **after** Section 179 and any personal-use portion,\n- **before** bonus depreciation, and\n- **leaving out** buildings, land, intangibles, and earlier years' assets.\n\nChen's car counts at $80,000 × 60% = $48,000. The total is $138,000, and the November machinery's $60,000 is 43.5%. So mid-quarter applies, and May's office equipment takes the second-quarter rate: $30,000 × 25% = $7,500. Counting the car at $80,000 would wrongly give 35% and half-year.",
       "followups": [
         "Do the passenger automobile caps change the car's test basis?",
         "Would bonus depreciation change the test's result?",
         "What if Chen's car had been used 75% for business?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00365.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00365.mcq-explain-choices": 1,
-    "MCQ-REG-00365.mcq-concept": 1,
+    "MCQ-REG-00365.mcq-concept": 2,
     "MCQ-REG-00365.mcq-steps": 1
   }
 }

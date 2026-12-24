@@ -3,45 +3,45 @@
   "hash": "37c08a291061",
   "answers": [
     {
-      "id": "MCQ-REG-00905.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00905.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,200. An undisclosed position needs substantial authority, and this one has only a reasonable basis, so it is unreasonable and the §6694(a) penalty applies: the greater of $1,000 or 50% of the income the preparer derived from the return.\n\n**$0.** A reasonable basis is enough only for a disclosed position, on Form 8275 or 8275-R or on the return. Taylor did not disclose the deduction, so the standard is substantial authority, which the position lacks. The mistake is applying the disclosed-position standard to an undisclosed one.\n\n**$1,000.** This uses the $1,000 minimum without comparing it with 50% of the fee. Half of $2,400 is $1,200, which is greater, so the minimum does not control.\n\n**$1,200.** This is the answer: the greater of $1,000 or 50% × $2,400 = $1,200.\n\n**$4,500.** This takes 50% of the client's $9,000 understatement. The penalty is measured by the income the preparer derived from the return, here the $2,400 fee, not by the client's tax.\n\n| Position | Standard the preparer needs |\n|---|---|\n| Not disclosed | Substantial authority |\n| Disclosed | Reasonable basis |\n| Tax shelter or reportable transaction | More likely than not, disclosed or not |\n\nHad Taylor disclosed the deduction on Form 8275, the reasonable basis would have been enough and the penalty would be $0. Taylor also cannot show reasonable cause and good faith, the other way out of the penalty.",
+      "text": "The answer is $1,200. An undisclosed position needs substantial authority, and this one lacks it. So the §6694(a) penalty applies: the greater of $1,000 or 50% of the preparer's income from the return.\n\n**$0.** A reasonable basis is enough only for a disclosed position. Taylor did not disclose this one.\n\n**$1,000.** This is only the minimum. Half of the fee is greater.\n\n**$1,200.** This is the answer: 50% × $2,400 = $1,200, which is greater than $1,000.\n\n**$4,500.** This is 50% of the client's $9,000 understatement. The penalty is based on Taylor's $2,400 fee, not on the client's tax.",
       "followups": [
         "What if the position were a reportable transaction?",
         "When does the §6694(b) penalty apply instead?",
         "Does a nonsigning preparer face the same penalty?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00905.mcq-concept.v2",
+      "id": "MCQ-REG-00905.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the §6694(a) penalty on a preparer for an understatement caused by an unreasonable position.\n\nThe idea: a preparer may take aggressive positions, but must either have strong support for them or flag them for the IRS. Disclosure lowers the bar because it lets the IRS see the issue.\n\nThe rule: a preparer is penalized when an understatement results from a position the preparer knew or should have known was unreasonable. A position is reasonable if:\n\n- It is not disclosed and has substantial authority, or\n- It is disclosed (on Form 8275 or 8275-R, or on the return) and has a reasonable basis, or\n- For a tax shelter or reportable transaction, the preparer reasonably believes it is more likely than not to be sustained, whether or not it is disclosed.\n\nThe penalty is the greater of $1,000 or 50% of the income the preparer derived from the return, unless the preparer shows reasonable cause and good faith.\n\nApplied here, Taylor's deduction has a reasonable basis but not substantial authority, and Taylor did not disclose it. An undisclosed position needs substantial authority, so it was unreasonable, and Taylor knew it. With no reasonable cause, the penalty is the greater of $1,000 or 50% × $2,400 = $1,200. The $9,000 understatement triggers the penalty but does not measure it.\n\nSee [Understatements Due to Unreasonable Positions: §6694(a)](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a).",
+      "text": "The §6694(a) penalty applies when an understatement comes from a position the preparer knew or should have known was unreasonable. A position is reasonable if:\n\n- It is not disclosed and has substantial authority, or\n- It is disclosed (on Form 8275 or 8275-R, or on the return) and has a reasonable basis, or\n- For a tax shelter or reportable transaction, the preparer reasonably believes it is more likely than not to be sustained, whether or not it is disclosed.\n\nThe penalty is the greater of $1,000 or 50% of the preparer's income from the return, unless the preparer shows reasonable cause and good faith.\n\nTaylor's undisclosed position had only a reasonable basis, so it was unreasonable. Disclosure would have avoided the penalty. See [Understatements Due to Unreasonable Positions: §6694(a)](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a).",
       "followups": [
         "How do substantial authority and reasonable basis differ?",
         "What is the penalty if Taylor acted willfully?",
         "Would a $1,600 fee change the penalty amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00905.mcq-steps.v2",
+      "id": "MCQ-REG-00905.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Classify the position.** The deduction has a reasonable basis but not substantial authority, and it is not a tax shelter or reportable transaction.\n2. **Check disclosure.** Taylor did not disclose it, so the standard is substantial authority. The position falls short, so it is unreasonable.\n3. **Check for a way out.** Taylor cannot show reasonable cause and good faith, so the §6694(a) penalty applies.\n4. **Find the base.** The base is the income Taylor derived from the return: the $2,400 fee. The $9,000 understatement is not the base.\n5. **Compute 50%.** 50% × $2,400 = $1,200.\n6. **Compare with the minimum.** The greater of $1,000 or $1,200 is $1,200.\n\nThe penalty is $1,200. On the exam, decide first whether the position was disclosed, because that sets the standard, and only then compute.",
+      "text": "1. **Find the standard.** The position is not a tax shelter or a reportable transaction, and Taylor did not disclose it, so it needs substantial authority.\n2. **Test the position.** It has only a reasonable basis, so it is unreasonable.\n3. **Check the defense.** Taylor cannot show reasonable cause and good faith, so the §6694(a) penalty applies.\n4. **Compute 50% of the fee.** 50% × $2,400 = $1,200. The $9,000 understatement is not the base.\n5. **Compare with the minimum.** $1,200 is greater than $1,000, so the penalty is **$1,200**.",
       "followups": [
         "What if Taylor's fee had been $1,500?",
         "How is §6694(b) reduced by a §6694(a) penalty?",
         "Would a tax shelter position change the standard?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00905.mcq-explain-choices": 2,
-    "MCQ-REG-00905.mcq-concept": 2,
-    "MCQ-REG-00905.mcq-steps": 2
+    "MCQ-REG-00905.mcq-explain-choices": 3,
+    "MCQ-REG-00905.mcq-concept": 3,
+    "MCQ-REG-00905.mcq-steps": 3
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00597.mcq-concept.v1",
+      "id": "MCQ-AUD-00597.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the written agreements AU-C 610 requires before internal auditors provide direct assistance.\n\nIn direct assistance, Polar's own internal auditors do audit work under Honeycomb's direction, supervision, and review. That creates a tension: they answer to Polar in their day jobs but must answer to Honeycomb for this work. The written agreements address it from both sides.\n\n| Who agrees in writing | What they agree to |\n|---|---|\n| The entity (Polar) | The internal auditors may follow the external auditor's instructions, and the entity will not interfere with their work for the auditor |\n| The internal auditors | To keep the audit matters confidential, and to report any threat to their objectivity |\n\nThese sit alongside the other direct-assistance safeguards. The external auditor evaluates each internal auditor's objectivity and competence; directs, supervises, and reviews the work; and keeps the internal auditors away from significant judgments, higher-risk areas needing more than limited judgment, work they were involved in that internal audit has reported or will report, and decisions about using the internal audit function. Throughout, the external auditor keeps sole responsibility for the opinion.\n\nApplied to Polar: Honeycomb has evaluated each internal auditor's objectivity and competence. The agreement it must obtain from Polar is that the internal auditors may follow Honeycomb's instructions without interference. Confidentiality comes from the internal auditors, and Polar neither reviews their work first nor shares responsibility. See [Direct Assistance](/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance).",
+      "text": "Internal auditors giving direct assistance answer to Polar day to day but must answer to Honeycomb for this work. The written agreements cover both sides:\n\n| Who agrees in writing | What they agree to |\n|---|---|\n| The entity (Polar) | The internal auditors may follow the external auditor's instructions, and the entity will not interfere with their work for the auditor |\n| The internal auditors | To keep the audit matters confidential, and to report any threat to their objectivity |\n\nThe auditor also evaluates each internal auditor, supervises and reviews the work, limits which tasks they do, and keeps sole responsibility for the opinion. See [Direct Assistance](/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance).",
       "followups": [
         "Can PCAOB auditors use direct assistance too?",
         "Does direct assistance change who is responsible for the opinion?",
         "Who evaluates each internal auditor before the work begins?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00597.mcq-explain-choices": 1,
-    "MCQ-AUD-00597.mcq-concept": 1,
+    "MCQ-AUD-00597.mcq-concept": 2,
     "MCQ-AUD-00597.mcq-remember": 1
   }
 }

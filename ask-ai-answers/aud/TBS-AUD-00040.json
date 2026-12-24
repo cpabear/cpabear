@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00040",
+  "hash": "3104fbdd0cf6",
+  "answers": [
+    {
+      "id": "TBS-AUD-00040.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Emphasis-of-matter and other-matter paragraphs add information without changing the opinion, and they cannot fix a misstatement.\n\n- **Emphasis of matter.** It points to something presented or disclosed in the statements. It is required for a material change affecting comparability, and optional for matters fundamental to users.\n- **Other matter.** It covers matters not in the statements, such as a prior period that was reviewed.\n- **Omissions.** A missing required disclosure calls for a modified opinion.\n\nSort each Wexcombe item into one of these. See [Telling Them Apart](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#telling-them-apart).",
+      "followups": [
+        "When is an emphasis-of-matter paragraph required?",
+        "Where does an other-matter paragraph appear?",
+        "How do these paragraphs differ from key audit matters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00040.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Because Wexcombe applied the change\" (change in principle).** Choose the emphasis paragraph referring to Note 2, with opinion not modified, since the change materially affects comparability.\n2. **\"Each emphasis-of-matter paragraph\" (placement).** Keep the original: each emphasis paragraph gets its own section, with a heading that includes \"Emphasis of Matter.\"\n3. **\"We may also add\" (hurricane).** Keep the original. A disclosed subsequent event may be emphasized at the auditor's judgment.\n4. **\"Because Wexcombe will not disclose\" (headquarters lease).** Because Wexcombe will not disclose the lease from Tidewater, choose the qualified opinion, describing the omitted information in the Basis for Qualified Opinion section. The omission is material but not pervasive.\n5. **\"Because other accountants examined\" (Year 1).** Choose the other-matter paragraph saying Year 1 was reviewed, with the review report's date and its limited scope.\n6. **\"Because our report will include\" (effect on opinion).** Choose the statement that these paragraphs do not modify the opinion; only the lease omission does.\n7. **\"Because these paragraphs\" (communication).** Tell the audit committee on March 10 about the expected paragraphs and wording. Approval is not needed.\n8. **\"We will also add\" (accounting policies).** Delete the sentence, because routine policy notes are not fundamental matters.",
+      "followups": [
+        "Why can't an emphasis paragraph replace a missing disclosure?",
+        "What must a reviewed prior period paragraph say?",
+        "Why tell the audit committee in advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00040.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Draft Notes to the Financial Statements (Excerpts).** Check the change in principle and hurricane sentences of the memo against Notes 2 and 14. Note the retrospective application and the hurricane's size.\n\n**Email from the Chief Financial Officer.** Use it for the headquarters lease sentence. It shows what Wexcombe will not disclose and who owns the landlord.\n\n**Engagement Team Notes.** Check the memo's judgments here: the change's effect, the hurricane's importance, the omission's severity, the service performed on Year 1, and the key audit matters engagement. The dates of the audit committee meeting and report matter for communication. The accounting policy sentence has no support to find here, so judge it on the standards.",
+      "followups": [
+        "What is the purpose of an emphasis paragraph?",
+        "How are related party disclosures handled in the report?",
+        "How is a reviewed prior year reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00040.tbs-concept": 1,
+    "TBS-AUD-00040.tbs-steps": 1,
+    "TBS-AUD-00040.tbs-exhibits": 1
+  }
+}

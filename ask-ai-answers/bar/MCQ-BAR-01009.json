@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01009.mcq-concept.v1",
+      "id": "MCQ-BAR-01009.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between the notes to RSI and the notes to the financial statements.\n\nThe idea: each set of notes explains what it sits next to. The notes to the financial statements explain the amounts in the basic financial statements, such as the net pension liability. The notes to RSI explain the RSI schedules, such as the schedule of employer contributions and its ADC column.\n\n| Notes to RSI | Notes to the financial statements |\n|---|---|\n| Significant methods and assumptions used to calculate the ADC | A description of the plan and its benefit terms |\n| Factors that significantly affect the trends, such as changes of benefit terms or assumptions | The discount rate and other assumptions used to measure the total pension liability |\n| | The net pension liability at a discount rate 1 percentage point higher and lower |\n\nGrizzly County's ADC is calculated each year and appears in its schedule of employer contributions, which is RSI. The methods and assumptions behind it explain that schedule, so they are presented as notes to RSI. The plan description, the discount rate, and the sensitivity analysis all explain the net pension liability in the statements, so they go in the notes to the financial statements. See [The Schedule of Employer Contributions](/bar/governmental-financial-statements/required-supplementary-information#the-schedule-of-employer-contributions).",
+      "text": "Each set of notes explains what it sits next to:\n\n| Notes to RSI | Notes to the financial statements |\n|---|---|\n| Methods and assumptions used to calculate the ADC | Plan description and benefit terms |\n| Factors affecting trends, such as benefit or assumption changes | Discount rate and assumptions behind the liability |\n| | Liability at discount rates 1 point higher and lower |\n\nThe ADC is in the schedule of employer contributions, which is RSI. See [The Schedule of Employer Contributions](/bar/governmental-financial-statements/required-supplementary-information#the-schedule-of-employer-contributions).",
       "followups": [
         "Does the auditor give an opinion on the notes to RSI?",
         "What trend factors would the notes to RSI describe?",
         "Are OPEB sensitivity disclosures handled the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01009.mcq-explain-choices": 1,
-    "MCQ-BAR-01009.mcq-concept": 1,
+    "MCQ-BAR-01009.mcq-concept": 2,
     "MCQ-BAR-01009.mcq-remember": 1
   }
 }

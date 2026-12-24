@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00224.mcq-concept.v1",
+      "id": "MCQ-BAR-00224.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the indifference point, the volume at which two cost structures earn the same operating income.\n\nThe idea: one choice has higher fixed costs but a better margin on every unit (leasing a machine); the other has lower fixed costs but a thinner margin (outsourcing). At low volume, the low-fixed-cost choice wins because it does not have a big fixed bill to cover. At high volume, the high-margin choice wins because its extra margin on every unit adds up. Somewhere in between they tie.\n\nThe rule: set the two profit equations equal and solve for volume, Q.\n\n$21 × Q - $180,000 = $15 × Q - $60,000\n\nQ = ($180,000 - $60,000) ÷ ($21 - $15) = 20,000 units\n\nBelow the indifference point, the alternative with lower fixed costs earns more; above it, the one with the higher contribution margin does.\n\n| Units | Leasing | Outsourcing | Earns more |\n|---:|---:|---:|---|\n| 18,000 | $198,000 | $210,000 | Outsourcing |\n| 20,000 | $240,000 | $240,000 | Tie |\n| 22,000 | $282,000 | $270,000 | Leasing |\n\nAt Polar's expected 18,000 units, outsourcing earns $12,000 more, so the answer is 20,000 units; outsourcing. Outsourcing also has the lower breakeven (4,000 units against about 8,571) and lower operating leverage, so it is the safer choice if volume disappoints. See [Comparing Cost Structures: The Indifference Point](/bar/business-analysis-prospective/planning-techniques#comparing-cost-structures-the-indifference-point).",
+      "text": "The indifference point is the volume at which two cost structures earn the same income. Set the two profit equations equal and solve for volume, Q:\n\n$21 × Q - $180,000 = $15 × Q - $60,000\n\nQ = $120,000 ÷ $6 = 20,000 units\n\nBelow that volume, the option with lower fixed costs earns more. Above it, the option with the higher contribution margin does. Polar expects 18,000 units, so outsourcing wins.\n\nSee [Comparing Cost Structures: The Indifference Point](/bar/business-analysis-prospective/planning-techniques#comparing-cost-structures-the-indifference-point).",
       "followups": [
         "How much does each unit change the gap between methods?",
         "What if Polar expected 25,000 units?",
         "Why does the high-fixed-cost choice carry more risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00224.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00224.mcq-explain-choices": 1,
-    "MCQ-BAR-00224.mcq-concept": 1,
+    "MCQ-BAR-00224.mcq-concept": 2,
     "MCQ-BAR-00224.mcq-steps": 1
   }
 }

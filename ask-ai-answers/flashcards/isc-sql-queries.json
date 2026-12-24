@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.select-query-clauses.card-matters.v1",
+          "id": "isc-sql-queries.select-query-clauses.card-matters.v2",
           "preset": "card-matters",
-          "text": "You may never write a query, but you will rely on lists that someone else pulled. The four clauses show you where such a list can go wrong.\n\nIf `FROM` names a table that ended with last year's system, the list is old. If `WHERE` says Open and you needed Open and Disputed, unpaid invoices are missing, and the allowance based on the list is **too low**. If `SELECT` leaves out the approval date, you cannot test approvals at all.\n\n`ORDER BY` is the harmless one. It is also the only one you can see at a glance, so ask for the query as well as its result.",
+          "text": "You may rely on lists others pulled, and these clauses show where they can go wrong. An outdated table in `FROM` gives old data. A narrow `WHERE` drops unpaid invoices and understates an allowance. A `SELECT` without approval dates blocks approval testing. Ask to see the query.",
           "followups": [
             "Which clause should a reviewer read first?",
             "How does a query read two tables?",
@@ -45,7 +45,7 @@
       "versions": {
         "isc-sql-queries.select-query-clauses.card-plain": 1,
         "isc-sql-queries.select-query-clauses.card-example": 1,
-        "isc-sql-queries.select-query-clauses.card-matters": 1
+        "isc-sql-queries.select-query-clauses.card-matters": 2
       }
     },
     {
@@ -147,9 +147,9 @@
       "hash": "fa76cdd9a3b3",
       "answers": [
         {
-          "id": "isc-sql-queries.query-processing-order.card-plain.v1",
+          "id": "isc-sql-queries.query-processing-order.card-plain.v2",
           "preset": "card-plain",
-          "text": "A recipe card may put the name of the dish at the top, but you still have to buy the food before you can plate it. `SELECT` is the name of the dish: it is written first and done near the end.\n\nThe database starts by fetching the data (`FROM`). It throws out rows it does not want (`WHERE`), sorts the rest into piles (`GROUP BY`), throws out whole piles (`HAVING`), works out what to show (`SELECT`), and arranges it (`ORDER BY`).\n\nEach step sees only what the step before left behind. That is why `WHERE` cannot ask about a total: there are **no piles yet** to have one.",
+          "text": "The database does not run clauses in the order written. It fetches (`FROM`), filters rows (`WHERE`), groups (`GROUP BY`), filters groups (`HAVING`), picks output (`SELECT`), then sorts (`ORDER BY`). So `WHERE` cannot test a total, because no groups exist yet.",
           "followups": [
             "Why can HAVING use a total when WHERE cannot?",
             "At which steps can rows be lost?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "isc-sql-queries.query-processing-order.card-plain": 1,
+        "isc-sql-queries.query-processing-order.card-plain": 2,
         "isc-sql-queries.query-processing-order.card-example": 1,
         "isc-sql-queries.query-processing-order.card-matters": 1
       }
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.where-rows-are-lost.card-matters.v1",
+          "id": "isc-sql-queries.where-rows-are-lost.card-matters.v2",
           "preset": "card-matters",
-          "text": "Missing rows are silent. A wrong amount can be spotted by someone who knows the customer. A customer who is not on the list raises no question, because nobody sees the gap.\n\nThe consequences run in one direction. Payables that were never listed make the liabilities **too low**, and exceptions that were filtered out make a control look better than it is.\n\nA reviewer who spends ten minutes on column names and formatting, and one on the filter, has it backward. Read the first clauses line by line, and compare the row count and the total with the whole table to see how much was removed, and why.",
+          "text": "Missing rows are silent: nobody questions a customer who never appears on the list. Unlisted payables understate liabilities, and filtered-out exceptions make a control look better than it is. So read those clauses closely and compare the count and total with the whole table.",
           "followups": [
             "Which filters lose rows by accident most often?",
             "How do NULLs cause rows to disappear?",
@@ -233,7 +233,7 @@
       "versions": {
         "isc-sql-queries.where-rows-are-lost.card-plain": 1,
         "isc-sql-queries.where-rows-are-lost.card-example": 1,
-        "isc-sql-queries.where-rows-are-lost.card-matters": 1
+        "isc-sql-queries.where-rows-are-lost.card-matters": 2
       }
     },
     {
@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.and-before-or.card-example.v1",
+          "id": "isc-sql-queries.and-before-or.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. wants staff in IT or HR who are at grade 5 or above.\n\n| Name | Dept | Grade |\n|---|---|---:|\n| Ana | IT | 3 |\n| Sam | HR | 3 |\n| Lena | HR | 6 |\n\n```sql\nSELECT Name FROM Staff\nWHERE Dept = 'IT'\n  OR Dept = 'HR'\n  AND Grade >= 5;\n```\n\n- Ana is in IT, so the first test lets her in, whatever her grade.\n- Sam is in HR but below 5, so he is out.\n- Lena is in HR and at grade 6, so she is in.\n\nThe result is Ana and Lena. With `(Dept = 'IT' OR Dept = 'HR') AND Grade >= 5`, it is **Lena only**.",
+          "text": "Polar Inc. wants IT or HR staff at grade 5 or above. Ana is IT grade 3, Sam HR grade 3, and Lena HR grade 6. Without parentheses, `Dept = 'IT' OR Dept = 'HR' AND Grade >= 5` returns Ana and Lena. With `(Dept = 'IT' OR Dept = 'HR')`, only **Lena** returns.",
           "followups": [
             "How would this look written with IN?",
             "What if the IT test came last?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "isc-sql-queries.and-before-or.card-plain": 1,
-        "isc-sql-queries.and-before-or.card-example": 1,
+        "isc-sql-queries.and-before-or.card-example": 2,
         "isc-sql-queries.and-before-or.card-matters": 1
       }
     },
@@ -382,9 +382,9 @@
       "hash": "ab0830ffdc64",
       "answers": [
         {
-          "id": "isc-sql-queries.between-with-times.card-plain.v1",
+          "id": "isc-sql-queries.between-with-times.card-plain.v2",
           "preset": "card-plain",
-          "text": "\"Until December 31\" sounds as if it includes that whole day. To a computer that stores times, a date with no time means **midnight at the start** of the day. The filter closes the door just as December 31 begins, and everything that happens during the day is left outside.\n\nSo the month loses its last day, and nothing says so.\n\nThe safe version does not try to name the last moment of the month. It names the first moment of the next one and takes everything before that. Whether a payment came at 9 in the morning or a second before midnight, it is in.",
+          "text": "A date with no time means midnight at the **start** of that day. So the filter stops just as December 31 begins, and payments made during that day are left out. The safe way is to take everything before the first moment of January.",
           "followups": [
             "Is BETWEEN safe if only dates are stored?",
             "How can I tell whether a field stores times?",
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.between-with-times.card-matters.v1",
+          "id": "isc-sql-queries.between-with-times.card-matters.v2",
           "preset": "card-matters",
-          "text": "The last day of the period is not just any day. It is when the big sales are pushed out of the door and when someone may be tempted to slip in one that belongs to January. A cutoff test that misses December 31 misses **the day it was designed for**.\n\nIt also breaks reconciliations in a confusing way. The report of December payments comes out lower than the bank statement, by a different amount each month, and people blame timing.\n\nAn auditor who finds such a gap should look first at the end of the date range. It is one of the cheapest errors in the file to fix.",
+          "text": "The last day of a period is when late sales are rushed in, or January sales are slipped into December. A cutoff test that misses December 31 misses the day it was built for. It also leaves December payments lower than the bank statement, so check the end of the date range first.",
           "followups": [
             "What other periods does this affect?",
             "How would I list what the filter missed?",
@@ -419,9 +419,9 @@
         }
       ],
       "versions": {
-        "isc-sql-queries.between-with-times.card-plain": 1,
+        "isc-sql-queries.between-with-times.card-plain": 2,
         "isc-sql-queries.between-with-times.card-example": 1,
-        "isc-sql-queries.between-with-times.card-matters": 1
+        "isc-sql-queries.between-with-times.card-matters": 2
       }
     },
     {
@@ -500,9 +500,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.like-pattern-scenario.card-matters.v1",
+          "id": "isc-sql-queries.like-pattern-scenario.card-matters.v2",
           "preset": "card-matters",
-          "text": "Account codes often carry meaning in their digits, so people use patterns to pull a group of accounts. This one was probably meant to collect the 500 series. It leaves out 505, 512, and every other account that does not end in 0. Any costs posted there are missing from the report, and the total for the group is **understated**.\n\nIt also lets in 5B0, which may be a test account or a typing error.\n\nBefore using the result, compare the accounts it returned with the full chart of accounts. A list of what a pattern missed is far more useful than a list of what it found.",
+          "text": "Account codes often carry meaning, so people use patterns to pull a series. This one, likely meant for the 500 series, misses 505 and 512, so group totals are **understated**. It also catches 5B0, perhaps an error. Compare the results with the chart of accounts.",
           "followups": [
             "How would I select every account from 500 to 599?",
             "What would the pattern '5__' return?",
@@ -515,7 +515,7 @@
       "versions": {
         "isc-sql-queries.like-pattern-scenario.card-plain": 1,
         "isc-sql-queries.like-pattern-scenario.card-example": 1,
-        "isc-sql-queries.like-pattern-scenario.card-matters": 1
+        "isc-sql-queries.like-pattern-scenario.card-matters": 2
       }
     },
     {
@@ -711,9 +711,9 @@
       "hash": "0ab54865cb8d",
       "answers": [
         {
-          "id": "isc-sql-queries.coalesce.card-plain.v1",
+          "id": "isc-sql-queries.coalesce.card-plain.v2",
           "preset": "card-plain",
-          "text": "It is a stand-in arrangement: \"Use the value if there is one. If not, use this.\"\n\nYou can line up several: try the mobile number, then the home number, then the word \"none\". The first one that exists is used, and the rest are ignored.\n\nThe computer does not ask whether the stand-in makes sense. Putting 0 where a credit limit is missing says, \"Treat this customer as approved for nothing\", which is a careful choice in a credit review. Putting 0 where an exam score is missing says that the student failed. **You decide** what the blank means, and the function only carries it out.",
+          "text": "`COALESCE` says, \"Use the value if there is one; if not, use this.\" With several choices, it takes the first that exists. It does not judge whether the stand-in makes sense. A 0 for a missing credit limit may be fine, but a 0 for a missing exam score says the student failed.",
           "followups": [
             "When does replacing a NULL mislead?",
             "Does COALESCE change the stored data?",
@@ -735,9 +735,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.coalesce.card-matters.v1",
+          "id": "isc-sql-queries.coalesce.card-matters.v2",
           "preset": "card-matters",
-          "text": "A blank is a warning that something was never filled in. Replace it with a zero, and the warning is gone: the report looks complete, and nobody asks.\n\nAn average is the clearest case. Zeros that stand for \"we do not know\" drag it down, so a company may conclude that its customers' limits are lower than they are and loosen its credit policy as a result.\n\nUsed well, it does the opposite and brings the gaps **into view**, as when missing limits count as zero in a search for low limits. Whoever relies on the result should be told which blanks were replaced, how many, and with what.",
+          "text": "A blank warns that something was never filled in, and a zero hides it. Zeros that mean \"unknown\" drag an average of credit limits down, which could lead to looser credit policy. So tell users which blanks were replaced, how many, and with what.",
           "followups": [
             "Which purpose makes zero the right stand-in?",
             "How do I count the values that were replaced?",
@@ -748,9 +748,9 @@
         }
       ],
       "versions": {
-        "isc-sql-queries.coalesce.card-plain": 1,
+        "isc-sql-queries.coalesce.card-plain": 2,
         "isc-sql-queries.coalesce.card-example": 1,
-        "isc-sql-queries.coalesce.card-matters": 1
+        "isc-sql-queries.coalesce.card-matters": 2
       }
     },
     {
@@ -899,9 +899,9 @@
       "hash": "e1835ff944fc",
       "answers": [
         {
-          "id": "isc-sql-queries.group-by-rule.card-plain.v1",
+          "id": "isc-sql-queries.group-by-rule.card-plain.v2",
           "preset": "card-plain",
-          "text": "You are asked for one line per family. \"Family name\" is fine, since everybody in the family shares it. \"Total income\" is fine, since you can add it up. \"First name\" is not: there are four people and one space. Whose name goes in it?\n\nThat is the rule. After grouping, each line stands for many rows. Anything on that line must be either the same for the whole group or **boiled down** to one value, by adding, counting, averaging, or taking the largest.\n\nMost databases refuse to guess. A few pick any one person's first name and print it as if it were the answer.",
+          "text": "After grouping, each line stands for many rows. So each column must either be the same for the whole group, like a region, or be boiled down to one value, like a total. A sales rep's name, for example, has no single answer for a region with several reps.",
           "followups": [
             "Which functions boil a group down to one value?",
             "Can I group by two columns?",
@@ -911,9 +911,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.group-by-rule.card-example.v1",
+          "id": "isc-sql-queries.group-by-rule.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. totals its sales by region:\n\n| Region | Rep | Amount |\n|---|---|---:|\n| West | Ana | 100 |\n| West | Sam | 300 |\n| East | Lena | 200 |\n\n```sql\nSELECT Region, Rep, SUM(Amount)\nFROM Sales\nGROUP BY Region;\n```\n\nRep is neither grouped nor inside a function, so standard SQL **rejects** the query. A lenient product might print \"West, Ana, 400\". The 400 is right for the West, and it was not Ana who sold it all: Sam sold 300 of it.\n\nTake Rep out, and the result is West 400 and East 200. Or group by both columns, and get a line for each rep.",
+          "text": "Kodiak Co.'s sales: in the West, Ana sold 100 and Sam 300; in the East, Lena sold 200. Selecting Region, Rep, and `SUM(Amount)` while grouping only by Region is **rejected**, because the West has two reps and only one line. Drop Rep to get West 400 and East 200.",
           "followups": [
             "What does grouping by both columns return?",
             "Why does East look right even with the error?",
@@ -936,8 +936,8 @@
         }
       ],
       "versions": {
-        "isc-sql-queries.group-by-rule.card-plain": 1,
-        "isc-sql-queries.group-by-rule.card-example": 1,
+        "isc-sql-queries.group-by-rule.card-plain": 2,
+        "isc-sql-queries.group-by-rule.card-example": 2,
         "isc-sql-queries.group-by-rule.card-matters": 1
       }
     },
@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.nulls-in-groups.card-example.v1",
+          "id": "isc-sql-queries.nulls-in-groups.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. totals its orders by region:\n\n| Region | Amount |\n|---|---:|\n| West | 300 |\n| NULL | 120 |\n| West | 100 |\n| NULL | 80 |\n| East | 50 |\n\n`GROUP BY Region` with `COUNT(*)` and `SUM(Amount)` returns three rows:\n\n| Region | Orders | Total |\n|---|---:|---:|\n| East | 1 | 50 |\n| West | 2 | 400 |\n| NULL | 2 | 200 |\n\nThe totals add up to 50 + 400 + 200 = 650, the same as the table. `WHERE Region <> 'West'`, by contrast, returns only East's 50, and the $200 with no region is **nowhere to be seen**.",
+          "text": "| Region | Orders | Total |\n|---|---:|---:|\n| East | 1 | 50 |\n| West | 2 | 400 |\n| NULL | 2 | 200 |\n\nCub Co.'s summary keeps orders with no region as their own group, so 50 + 400 + 200 = 650 matches the table. The filter `WHERE Region <> 'West'` returns only East, silently dropping the NULL rows.",
           "followups": [
             "What would COUNT(Region) show for each group?",
             "How should Cub present the $200?",
@@ -1064,9 +1064,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-queries.nulls-in-groups.card-matters.v1",
+          "id": "isc-sql-queries.nulls-in-groups.card-matters.v2",
           "preset": "card-matters",
-          "text": "On a printed report, the NULL group often shows up as a line with an empty label. People take it for a formatting glitch, delete it, and present the rest. The total then no longer agrees with the ledger, or worse, someone adjusts it until it does.\n\nThat line may hold real money: orders with no region, or payments with no approver. It is a small list of records that something went wrong with, gathered in one place **for free**.\n\nBecause the summary keeps them, it can be reconciled to the table. That makes it a sound first look at any new file, before a filter starts leaving things out.",
+          "text": "A NULL group can print as a blank label, so someone may delete it as a glitch. The totals then stop matching the ledger. That line may hold real money, such as orders with no region. Grouping keeps it, so a summary by group is a good first check of a new file.",
           "followups": [
             "How do I list the rows in the NULL group?",
             "Which filters would drop these rows?",
@@ -1078,8 +1078,8 @@
       ],
       "versions": {
         "isc-sql-queries.nulls-in-groups.card-plain": 1,
-        "isc-sql-queries.nulls-in-groups.card-example": 1,
-        "isc-sql-queries.nulls-in-groups.card-matters": 1
+        "isc-sql-queries.nulls-in-groups.card-example": 2,
+        "isc-sql-queries.nulls-in-groups.card-matters": 2
       }
     },
     {

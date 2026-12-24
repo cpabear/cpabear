@@ -3,33 +3,33 @@
   "hash": "d7eb4c7cf578",
   "answers": [
     {
-      "id": "MCQ-BAR-01221.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01221.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A flexible budget tied to the volume of water treated.\" The utility's chemical and power costs move with the volume it treats, and a flexible budget adjusts the allowed costs to the level of activity.\n\n**A fixed budget recorded in the ledger with appropriations.** This is how governmental funds control spending: the appropriation is a legal dollar ceiling, recorded through budgetary integration. A fixed ceiling does not adjust when demand drives costs up or down. Proprietary funds such as a water utility are controlled by the revenues they earn rather than by appropriations, and they generally do not record their budgets.\n\n**A capital budget for the life of the treatment plant.** A capital budget authorizes long-term projects such as buildings and plants. It controls what the utility spends to build or replace the plant, not the day-to-day operating costs of treating water.\n\n**A line-item budget with a dollar ceiling for each object.** A line-item budget organizes spending by type, which is fine, but a fixed ceiling for chemicals would be too low in a busy year and too high in a slow one. It would flag normal, demand-driven spending as overruns and miss waste in a slow year.\n\n**A flexible budget tied to the volume of water treated.** This is the answer. Because the allowed cost rises and falls with the gallons treated, the utility can compare actual costs with what that volume should have cost. That suits proprietary funds, where demand drives costs.",
+      "text": "The answer is \"A flexible budget tied to the volume of water treated.\" These costs move with volume, and a flexible budget adjusts the allowed cost to match.\n\n**A fixed budget recorded in the ledger with appropriations.** This suits governmental funds. A fixed ceiling does not move with demand, and proprietary funds generally do not record budgets.\n\n**A capital budget for the life of the treatment plant.** This controls spending to build or replace the plant, not the daily costs of treating water.\n\n**A line-item budget with a dollar ceiling for each object.** A fixed ceiling would be too low in a busy year and too high in a slow one.\n\n**A flexible budget tied to the volume of water treated.** This is the answer. Actual costs are compared with what that volume should have cost.",
       "followups": [
         "Why don't proprietary funds record their budgets?",
         "Which funds usually record budgets in the ledger?",
         "How does a program budget differ from a line-item budget?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01221.mcq-concept.v1",
+      "id": "MCQ-BAR-01221.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the type of budget should fit the kind of fund it controls.\n\nThe idea: a government runs two very different kinds of activity. Governmental funds, such as the general fund, provide services paid for mainly by taxes, and the council decides how much each department may spend. Proprietary funds, such as a water utility, operate like businesses: they charge customers, and when customers use more water, the utility both earns more and spends more. A budget that cannot move with volume is the wrong tool there.\n\nThe rule:\n\n| | Governmental funds | Proprietary funds |\n|---|---|---|\n| Budget type | Fixed: the appropriation is a dollar ceiling | Flexible: allowed costs adjust to the level of activity |\n| What controls spending | Appropriations, the legal limit | The revenues the fund earns |\n| Recorded in the ledger? | Yes, the legally adopted annual operating budget | Generally no |\n\nBear City's water utility is an enterprise fund, a proprietary fund, and its chemical and power costs rise and fall with the water it treats. A flexible budget tied to the volume treated sets the allowed cost for whatever volume actually occurred, so it measures how well the utility controlled costs rather than how busy the year was. See [Types of Budgets](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#types-of-budgets).",
+      "text": "The budget should fit the kind of fund.\n\n| | Governmental funds | Proprietary funds |\n|---|---|---|\n| Budget type | Fixed: the appropriation is a dollar ceiling | Flexible: allowed costs adjust to the level of activity |\n| What controls spending | Appropriations, the legal limit | The revenues the fund earns |\n| Recorded in the ledger? | Yes, the legally adopted annual operating budget | Generally no |\n\nA water utility is a proprietary fund whose costs rise with volume. A flexible budget measures cost control, not how busy the year was. See [Types of Budgets](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#types-of-budgets).",
       "followups": [
         "What is the legal level of budgetary control?",
         "When would the utility use a capital budget?",
         "What does a zero-based budget require?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01221.mcq-explain-choices": 1,
-    "MCQ-BAR-01221.mcq-concept": 1,
+    "MCQ-BAR-01221.mcq-explain-choices": 2,
+    "MCQ-BAR-01221.mcq-concept": 2,
     "MCQ-BAR-01221.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "1909c3ca1f76",
   "answers": [
     {
-      "id": "MCQ-BAR-01818.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01818.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $540,000. Under GASB 101, unused leave is a liability when it is attributable to services already rendered, accumulates, and is more likely than not to be used or paid, and some kinds of leave are recognized only when used.\n\n**$360,000.** This leaves out all of the sick leave, 12,000 × $30. That was the result under the old GASB 16 rules, which accrued sick leave only if it would be paid at termination. GASB 101 also recognizes sick leave that is more likely than not to be used as time off.\n\n**$540,000.** This is the answer: the 12,000 vacation hours plus the 6,000 sick leave hours that history shows will be used, 18,000 × $30.\n\n**$564,000.** This adds the directors' 800 hours of unlimited leave. Unlimited leave is one of the types recognized only when it is used, so nothing is accrued for it at year-end.\n\n**$960,000.** This includes all 20,000 hours of accumulated sick leave. Accumulating is only one of the three tests; the leave must also be more likely than not to be used or paid. History shows that only 6,000 of the hours will be used.\n\n| Leave | Hours recognized | Why |\n|---|--:|---|\n| Vacation | 12,000 | Meets all three tests |\n| Sick leave | 6,000 | Only the hours expected to be used |\n| Unlimited leave | 0 | Recognized when used |",
+      "text": "The answer is $540,000. Under GASB 101, unused leave is accrued if it was earned, carries forward, and is more likely than not to be used or paid. Some kinds of leave wait until they are used.\n\n**$360,000.** This counts only the 12,000 vacation hours at $30. The old GASB 16 rule accrued sick leave only if it was paid at termination. GASB 101 also counts sick leave that is likely to be used as time off.\n\n**$540,000.** This is the answer. The 12,000 vacation hours plus the 6,000 sick leave hours that history shows will be used make 18,000 hours, priced at $30.\n\n**$564,000.** This also counts the directors' 800 hours. Unlimited leave is recognized only when it is used, so nothing is accrued at year-end.\n\n**$960,000.** This counts all 20,000 sick leave hours. Carrying forward is not enough, because only 6,000 of those hours are likely to be used.",
       "followups": [
         "How is parental leave recognized under GASB 101?",
         "What if sick leave were paid out at termination?",
         "How do floating holidays differ from fixed-date holidays?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01818.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01818.mcq-explain-choices": 1,
+    "MCQ-BAR-01818.mcq-explain-choices": 2,
     "MCQ-BAR-01818.mcq-concept": 1,
     "MCQ-BAR-01818.mcq-steps": 1
   }

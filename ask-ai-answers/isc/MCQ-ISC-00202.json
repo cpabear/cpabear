@@ -3,33 +3,33 @@
   "hash": "3559c1f6440c",
   "answers": [
     {
-      "id": "MCQ-ISC-00202.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00202.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to move AccountDescription to an Accounts table. A table is in second normal form when every non-key field depends on the whole primary key. AccountDescription depends on AccountCode alone, part of the key, so it is a partial dependency.\n\n**Move AccountDescription to an Accounts table.** This is the answer. To know an account's description you need only its code, not the department. Moving the description to a table keyed by AccountCode stores each description once instead of on up to 40 rows, so renaming an account changes one row. Budget keeps DepartmentID, AccountCode, and BudgetAmount, with Budget.AccountCode as a foreign key to Accounts.\n\n**Move BudgetAmount to a Departments table.** BudgetAmount is the field that belongs where it is. Each amount is one department's budget for one account, so it takes both parts of the key to know it. In a table keyed by department alone, the account detail would be lost.\n\n**Replace the key with a system-assigned number.** A surrogate key changes the label, not the dependency. DepartmentID and AccountCode would still identify each row, so together they would remain a candidate key, and the 2NF test applies to every candidate key, not only the one declared primary. AccountDescription would still depend on AccountCode alone and still repeat on every department's row.\n\n**Give each department a budget table of its own.** Forty tables would each still repeat the account descriptions, so a renamed account would still have to be changed in up to 40 places, and every report across departments would have to combine the tables.",
+      "text": "The answer is to move AccountDescription to an Accounts table. Second normal form requires every non-key field to depend on the whole primary key. AccountDescription depends only on AccountCode, part of the key.\n\n**Move AccountDescription to an Accounts table.** This is the answer. Each description is then stored once, not on up to 40 department rows. Budget keeps AccountCode as a foreign key to the new table.\n\n**Move BudgetAmount to a Departments table.** BudgetAmount is already in the right place. It is one department's budget for one account, so it depends on both parts of the key.\n\n**Replace the key with a system-assigned number.** DepartmentID and AccountCode would still identify each row, so they remain a candidate key. The description still depends on only part of it and still repeats.\n\n**Give each department a budget table of its own.** The descriptions would still repeat across 40 tables. Renaming an account would still mean up to 40 changes.",
       "followups": [
         "What is a candidate key?",
         "Would the Budget table also be in third normal form?",
         "Why does UnitPrice stay in Bear's InvoiceLines table?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00202.mcq-concept.v2",
+      "id": "MCQ-ISC-00202.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests second normal form, the middle part of the rule that every non-key field must depend on \"the key, the whole key, and nothing but the key.\"\n\nThe idea: a field belongs in a table only if it describes what each row records. Each row of Polar's Budget table is one department's budget for one account, so the row is identified by DepartmentID and AccountCode together. A field that needs only one of the two to be known describes something else, and it repeats on every row that shares that part.\n\nThe rule: a table is in 2NF when it is in 1NF and every non-key field depends on the whole primary key. A field that depends on only part of a composite key is a **partial dependency**. Strictly, the test applies to every candidate key, not only the key declared primary.\n\nTest each field by asking what you need to know to determine it:\n\n| Field | Determined by | Dependency |\n|---|---|---|\n| BudgetAmount | DepartmentID and AccountCode | On the whole key |\n| AccountDescription | AccountCode alone | Partial |\n\nA partial dependency moves to a table keyed by the part it depends on: here an Accounts table keyed by AccountCode, holding each description once. Budget keeps DepartmentID, AccountCode, and BudgetAmount, with AccountCode as a foreign key to Accounts. Renaming an account then changes one row instead of up to 40, and the update anomaly is gone.\n\nA system-assigned key cannot do this, because DepartmentID and AccountCode would still identify each row as a candidate key, and the description would still depend on part of it. See [Second Normal Form](/isc/data-management/normalization-and-database-review#second-normal-form).",
+      "text": "A table is in **second normal form (2NF)** when it is in first normal form and every non-key field depends on the whole primary key. A field that depends on only part of a two-field key is a **partial dependency**.\n\nEach Budget row is one department's budget for one account:\n\n| Field | Determined by | Dependency |\n|---|---|---|\n| BudgetAmount | DepartmentID and AccountCode | On the whole key |\n| AccountDescription | AccountCode alone | Partial |\n\nThe fix is to move the partial dependency to a table keyed by AccountCode. Strictly, the test applies to every candidate key, so adding a new system-assigned key would not solve it. See [Second Normal Form](/isc/data-management/normalization-and-database-review#second-normal-form).",
       "followups": [
         "What anomalies does this partial dependency cause?",
         "How do I tell a partial dependency from a transitive one?",
         "Is a table with a single-field key always in 2NF?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00202.mcq-explain-choices": 2,
-    "MCQ-ISC-00202.mcq-concept": 2,
+    "MCQ-ISC-00202.mcq-explain-choices": 3,
+    "MCQ-ISC-00202.mcq-concept": 3,
     "MCQ-ISC-00202.mcq-remember": 2
   }
 }

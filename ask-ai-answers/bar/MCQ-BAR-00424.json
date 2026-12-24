@@ -3,33 +3,33 @@
   "hash": "d45b64fb11d9",
   "answers": [
     {
-      "id": "MCQ-BAR-00424.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00424.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is falls; indeterminate. The subsidy increases supply and the fading fad decreases demand. Both shifts push the price down, but they push quantity in opposite directions.\n\n**Falls; falls.** This counts only the drop in demand, which lowers both price and quantity. It leaves out the subsidy, which increases supply and pushes quantity up. Without the sizes of the two shifts, there is no telling which effect on quantity wins.\n\n**Falls; rises.** This counts only the increase in supply, which lowers the price and raises quantity. It leaves out the fading fad, a change in tastes that decreases demand and pushes quantity down.\n\n**Indeterminate; indeterminate.** This gives up on price too soon. An increase in supply lowers the price, and a decrease in demand lowers it too. When both shifts push a variable the same way, its direction is certain. Only quantity is in doubt.\n\n**Falls; indeterminate.** This is the answer. Take each shift on its own, then combine them:\n\n| Shift | Price | Quantity |\n|---|---|---|\n| Subsidy: supply increases | Falls | Rises |\n| Fad fades: demand decreases | Falls | Falls |\n| Both together | Falls | Indeterminate |\n\nThe two shifts agree on price, so it falls. They disagree on quantity, so its direction depends on which shift is larger, and the question gives no sizes.",
+      "text": "The answer is falls; indeterminate. The subsidy increases supply, and the fading fad decreases demand. Both shifts lower the price, but they move quantity in opposite directions.\n\n**Falls; falls.** This counts only the drop in demand. The subsidy pushes quantity up, so quantity need not fall.\n\n**Falls; rises.** This counts only the increase in supply. Weaker demand pushes quantity down.\n\n**Indeterminate; indeterminate.** This assumes two shifts leave both outcomes unknown. Price is certain, because both shifts push it down.\n\n**Falls; indeterminate.** This is the answer. Whether quantity rises or falls depends on which shift is larger, and the question does not say.",
       "followups": [
         "What if the subsidy's effect were much larger?",
         "Why is a subsidy a supply shifter?",
         "What if demand rose instead of falling?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00424.mcq-concept.v1",
+      "id": "MCQ-BAR-00424.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to predict the equilibrium when supply and demand shift at the same time.\n\nThe idea: work out each shift on its own, then put them together. Where both shifts push price, or quantity, the same way, the result is certain. Where they push in opposite directions, the result depends on which shift is bigger. A question that gives no sizes wants the answer \"indeterminate.\"\n\nFirst classify the events:\n\n- A per-unit **subsidy** lowers producers' costs, so it shifts supply, like taxes, input costs, and technology. Supply increases.\n- A **fading fad** is a change in tastes, which shifts demand. Demand decreases.\n\nThen use the chapter's table for two shifts:\n\n| Shifts | Equilibrium price | Equilibrium quantity |\n|---|---|---|\n| Demand increases, supply increases | Indeterminate | Rises |\n| Demand decreases, supply decreases | Indeterminate | Falls |\n| Demand increases, supply decreases | Rises | Indeterminate |\n| Demand decreases, supply increases | Falls | Indeterminate |\n\nPanda's lamp market is the last row. More supply and less demand both lower the price. More supply raises quantity, but less demand lowers it, so the net change in quantity cannot be predicted. That is why the answer is falls; indeterminate. See [When Both Curves Shift](/bar/business-analysis-prospective/economic-and-market-influences#when-both-curves-shift).",
+      "text": "When both curves shift, take each on its own, then combine. If both push price or quantity the same way, the result is certain. If not, it is **indeterminate** without the sizes of the shifts.\n\n- A per-unit **subsidy** lowers producers' costs, so supply increases.\n- A **fading fad** is a change in tastes, so demand decreases.\n\nBoth lower price. One raises quantity and the other lowers it. See [When Both Curves Shift](/bar/business-analysis-prospective/economic-and-market-influences#when-both-curves-shift).",
       "followups": [
         "How would I find quantity if the shifts' sizes were given?",
         "What if both curves shifted in the same direction?",
         "Does the chapter's cold winter example follow this pattern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00424.mcq-explain-choices": 1,
-    "MCQ-BAR-00424.mcq-concept": 1,
+    "MCQ-BAR-00424.mcq-explain-choices": 2,
+    "MCQ-BAR-00424.mcq-concept": 2,
     "MCQ-BAR-00424.mcq-remember": 1
   }
 }

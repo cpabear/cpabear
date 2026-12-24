@@ -6,9 +6,9 @@
       "hash": "100e83afa4fb",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-plain.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-plain.v2",
           "preset": "card-plain",
-          "text": "All three budgets decide who gets how much. They differ in the question they ask.\n\nA line-item budget asks, \"What are you buying?\" So much for salaries, so much for supplies. It is easy to police, because an auditor can check each line. A program budget asks, \"What are you trying to achieve?\" and puts the money next to a goal, such as shorter ambulance waits. A zero-based budget asks, \"Why should we pay for this at all?\" and does not accept last year's amount as an answer.\n\nThe same dollars can be presented any of these ways. The choice shapes what the council ends up arguing about.",
+          "text": "Each budget asks a different question. **Line-item:** what are you buying, such as salaries or supplies? It is easy to police. **Program:** what goal is the money for, such as faster ambulances? **Zero-based:** why fund this at all? Last year's amount does not justify this year's.",
           "followups": [
             "What is a performance budget?",
             "Which of these controls spending most tightly?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-plain": 1,
+        "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-plain": 2,
         "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-example": 1,
         "bar-budgetary-accounting-and-encumbrances.budgets-by-organization-of-spending.card-matters": 1
       }
@@ -53,9 +53,9 @@
       "hash": "54030a38158c",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-plain.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-plain.v2",
           "preset": "card-plain",
-          "text": "A police department gets a set amount for the year. If crime rises, it cannot simply spend more. It must go back to the council and ask. That is a fixed budget: a ceiling written in dollars.\n\nA water utility is different. If a hot summer makes people use more water, it must pump more and buy more chemicals, and customers pay for what they use. Holding it to a fixed dollar figure would punish it for serving more people. So its budget bends: so much cost for each gallon delivered.\n\nThe difference follows who controls the spending: the council in one case, the customers in the other.",
+          "text": "A police department has a spending ceiling. To spend more, it must ask the council: a fixed budget.\n\nA water utility's costs rise when customers use more water, and they pay for it. So its budget flexes with volume, such as an allowed cost per gallon.",
           "followups": [
             "Can a fixed budget be changed during the year?",
             "Do proprietary funds record their budgets?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-plain": 1,
+        "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-plain": 2,
         "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-example": 1,
         "bar-budgetary-accounting-and-encumbrances.fixed-vs-flexible-budget.card-matters": 1
       }
@@ -100,9 +100,9 @@
       "hash": "6c9b3f2f0f45",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-plain.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-plain.v2",
           "preset": "card-plain",
-          "text": "Most organizations keep the budget in a binder or a spreadsheet and look at it now and then. A government puts its General Fund budget right into the accounting records, beside the real transactions.\n\nThe reason is that this budget is law. The council has said what each department may spend, so the books need to show at any moment how much of that permission is left.\n\nA water utility has no such ceiling. It earns its money from customers, and what it earns limits what it can spend. Its budget is a plan for managers, not a legal limit, so it generally stays out of the ledger.",
+          "text": "A government's General Fund budget is law: it caps what departments may spend. Recording it in the books shows how much spending authority is left.\n\nA water utility is different. Its revenues control spending, so its budget is just a management plan and usually stays out of the ledger.",
           "followups": [
             "Which accounts hold the budget?",
             "Are budget amounts reported in the financial statements?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-plain": 1,
+        "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-plain": 2,
         "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-example": 1,
         "bar-budgetary-accounting-and-encumbrances.budget-recorded-in-ledger.card-matters": 1
       }
@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-matters.v2",
           "preset": "card-matters",
-          "text": "A council gives something up wherever it draws this line. Set it at the whole fund, and officials can quietly turn money voted for parks into money for administration, which voters may never notice. Set it at every object of expenditure, and a manager must wait for a council meeting to buy an extra box of gloves.\n\nStaff also need to know exactly where it is. A manager who assumes the looser level can break the law with a transfer that seemed routine, and a clerk who assumes the tighter one can hold up spending that was allowed. In either case, residents get worse service for the same taxes.",
+          "text": "The level decides how freely officials can move money. A whole-fund level could let parks money become administration money unnoticed. A very detailed level makes managers wait for the council over small items. Staff who get it wrong may spend illegally or hold up allowed purchases.",
           "followups": [
             "Which budget comparison shows spending against the limit?",
             "When is a budget amendment required?",
@@ -186,7 +186,7 @@
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-plain": 1,
         "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.legal-level-of-control.card-matters": 2
       }
     },
     {
@@ -194,9 +194,9 @@
       "hash": "2862c3abf49a",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-plain.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-plain.v2",
           "preset": "card-plain",
-          "text": "Budget accounts are mirror images of the real ones. Real revenues are credits, so the plan for revenues is a debit. Real expenditures are debits, so permission to spend is a credit.\n\nThe mirror is useful. As actual revenues come in as credits, you can set them against the debit for estimated revenues and see how much of the plan is still to come. As spending adds debits, you can set it against the credit for appropriations and see how much permission is left.\n\nIf the plan does not balance, Budgetary Fund Balance fills the gap. A credit means a planned surplus, and a debit a planned deficit.",
+          "text": "Budget accounts mirror actual ones. Real revenues are credits, so estimated revenues are debits. Real expenditures are debits, so appropriations are credits.\n\nThat way, actual activity offsets the plan and shows what is left. Budgetary Fund Balance balances the entry: a credit for a planned surplus, a debit for a deficit.",
           "followups": [
             "How do bond proceeds appear in the budget entry?",
             "Is Estimated Revenues an asset?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-plain": 1,
+        "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-plain": 2,
         "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-example": 1,
         "bar-budgetary-accounting-and-encumbrances.budgetary-normal-balances.card-matters": 1
       }
@@ -570,9 +570,9 @@
       "hash": "eb0784909da3",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-plain.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-plain.v2",
           "preset": "card-plain",
-          "text": "At year-end some orders are still on their way. The money for them has not been spent, so it is still in fund balance. But it would be misleading to call it free, because the city means to use it for those orders.\n\nSo where does it go? It stays with the kind of money that will pay for it. If grant money will pay, it is already restricted. If money that the council set aside will pay, it is already committed. If it is ordinary money, the order itself shows an intention to use it, and that is what \"assigned\" means.\n\nBeing on order is not a category of its own.",
+          "text": "Money for unfilled orders is not spent, so it stays in fund balance, under whichever category fits its source.\n\nGrant money is restricted. Money set aside by the council is committed. Ordinary money becomes assigned, because placing the order shows intent. There is no separate encumbrance category.",
           "followups": [
             "What entry moves the amount to assigned?",
             "Is the order also disclosed in the notes?",
@@ -594,9 +594,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-matters.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave $30,000 of open orders in unassigned, and the council sees $30,000 that looks ready for anything. If it votes to spend that money in January, the computers arrive in February with nothing to pay for them.\n\nA separate \"encumbrances\" line would hide something else. A reader would learn that an amount is on order, but not whether the city could change its mind. An order paid for by a grant is tied to an outsider's terms, while an ordinary one is only a manager's plan. Showing each amount within its own classification keeps that information, and it is what a lender or a council needs in a tight year.",
+          "text": "Leaving $30,000 of open orders in unassigned makes it look free. The council might spend it elsewhere and then have nothing to pay when the goods arrive. Showing it in the category of the money that pays for it also tells readers how tightly it is tied up.",
           "followups": [
             "Which fund balance classification needs a council vote?",
             "Can encumbrances make unassigned fund balance negative?",
@@ -607,9 +607,9 @@
         }
       ],
       "versions": {
-        "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-plain": 1,
+        "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-plain": 2,
         "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-example": 1,
-        "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-matters": 1
+        "bar-budgetary-accounting-and-encumbrances.encumbrances-in-fund-balance.card-matters": 2
       }
     }
   ]

@@ -3,33 +3,33 @@
   "hash": "ac60faa12533",
   "answers": [
     {
-      "id": "MCQ-BAR-01070.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01070.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as unrestricted net position. Enabling legislation restricts net position only while the restriction is legally enforceable, and Bear City has concluded that this one no longer is.\n\n**As restricted net position, since the ordinance remains in effect.** Being on the books is not enough. A restriction from enabling legislation counts only if an external party, such as citizens, a public interest group, or the courts, can compel the government to use the resources as the legislation directs. After spending fee proceeds on streets, the city had to reevaluate the restriction, and it concluded with legal counsel that no one can compel it. The fact that the ordinance has not been repealed does not save the restriction.\n\n**As committed net position, since the council itself imposed the fee.** Committed is a fund balance classification, used in the governmental funds. Net position has only three components: net investment in capital assets, restricted, and unrestricted. A constraint the government places on itself that no one can enforce falls into unrestricted.\n\n**As a liability to the customers who paid the fee.** Nothing in the facts requires the city to refund the fee. The $550,000 still belongs to the city; the only question is which component of net position it falls in.\n\n**As unrestricted net position.** This is the answer. Once the city concludes that the restriction is no longer legally enforceable, the resources raised under that ordinance, including the $550,000 still unspent, are reported as unrestricted net position.",
+      "text": "The answer is as unrestricted net position. Enabling legislation restricts net position only while it is legally enforceable, and the city concluded that this restriction is not.\n\n**As restricted net position, since the ordinance remains in effect.** Being on the books is not enough. An external party, such as citizens or a court, must be able to compel the city to follow the ordinance, and no one can.\n\n**As committed net position, since the council itself imposed the fee.** Committed is a fund balance classification, not a component of net position. A self-imposed limit that cannot be enforced is unrestricted.\n\n**As a liability to the customers who paid the fee.** Nothing requires the city to refund the fee, so it is not a liability.\n\n**As unrestricted net position.** This is the answer. Once the restriction is no longer enforceable, the unspent $550,000 is unrestricted.",
       "followups": [
         "Does this conclusion affect the city's hotel tax restriction too?",
         "What triggers a reevaluation of an enabling legislation restriction?",
         "Is the unspent fee still in the enabling legislation disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01070.mcq-concept.v1",
+      "id": "MCQ-BAR-01070.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a restriction the government imposes on itself counts as a restriction of net position.\n\nThe idea: most restrictions come from outsiders, like grantors and creditors, who can hold the government to them. Enabling legislation is different: the government restricts itself. To keep that from becoming a label the government can ignore, GASB 46 sets a firm test, and the test is whether someone outside can enforce it.\n\nThe rule: enabling legislation restricts net position when it authorizes the government to levy or charge for resources, requires that they be used only for the purposes it names, and that requirement is **legally enforceable**, meaning an external party can compel the government to honor it. Enforceability is not settled once. If the government spends any of the resources for a purpose the legislation does not allow, or has other cause to reconsider, it must reevaluate the restriction, often with legal counsel. If it concludes the restriction is no longer enforceable, the resources raised under that legislation are reported as unrestricted net position.\n\nBear City walked through each step. Spending fee proceeds on street repaving triggered the reevaluation, and counsel concluded that no citizen, group, or court could compel the city to spend the fee on emergency communications. So the $550,000 of unspent fee resources is unrestricted net position, even though the ordinance still stands. Deciding that this restriction is unenforceable may prompt a review of the city's other enabling legislation, but it does not decide those cases. See [Restrictions From Enabling Legislation](/bar/governmental-transactions-and-items/net-position-and-components#restrictions-from-enabling-legislation).",
+      "text": "Enabling legislation restricts net position when it authorizes a levy or charge, limits the money to named purposes, and is **legally enforceable**. Enforceable means an outside party, such as citizens or a court, can make the government comply.\n\nEnforceability is not settled once. If the government spends the money on something else, or has other cause to doubt it, it must reevaluate the restriction. If it concludes the restriction cannot be enforced, the resources become unrestricted.\n\nPaving streets triggered that review here. The city concluded that no one could compel it, so the fee money is unrestricted even though the ordinance still stands. See [Restrictions From Enabling Legislation](/bar/governmental-transactions-and-items/net-position-and-components#restrictions-from-enabling-legislation).",
       "followups": [
         "Who counts as an external party that can enforce it?",
         "What if counsel had found the restriction still enforceable?",
         "How does a hotel tax ordinance pass this test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01070.mcq-explain-choices": 1,
-    "MCQ-BAR-01070.mcq-concept": 1,
+    "MCQ-BAR-01070.mcq-explain-choices": 2,
+    "MCQ-BAR-01070.mcq-concept": 2,
     "MCQ-BAR-01070.mcq-remember": 1
   }
 }

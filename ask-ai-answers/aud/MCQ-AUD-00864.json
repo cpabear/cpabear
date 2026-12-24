@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00864.mcq-concept.v1",
+      "id": "MCQ-AUD-00864.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from the chapter: which engagements require written representations, and how the letter is dated.\n\n**Which engagements.** Written representations go with assurance. Auditors obtain them, and so do accountants performing reviews of financial statements under the SSARSs, because a review provides limited assurance. Compilations and preparation engagements, which provide no assurance, do not require a representation letter.\n\n**What date.** In an audit, the letter is dated as of the date of the auditor's report, the date through which the auditor is responsible for subsequent events, so management's representations cover the same period. A review follows the same rule: the letter is dated as of the date of the accountant's review report.\n\nPanda's timeline sorts the choices:\n\n| Date | Event |\n|---|---|\n| December 31, Year 1 | Balance sheet date |\n| January 15, Year 2 | Management finished the statements |\n| February 20, Year 2 | Accountant's review report |\n| March 1, Year 2 | Statements sent to the bank |\n\nThe balance sheet date and the date the statements were finished are too early and leave a gap before the report. The date the statements reached the bank is later than the period the report covers. The letter is dated as of the review report date, February 20, Year 2. See [Other Engagements](/aud/completing-the-audit-and-reporting/written-representations#other-engagements).",
+      "text": "Written representations go with assurance. A review under the SSARSs gives limited assurance, so it requires them. Compilations and preparation engagements give none and do not.\n\nIn an audit, the letter is dated as of the auditor's report date, so management's representations cover the same period as the work. A review follows the same rule: the letter is dated as of the accountant's review report.\n\nThe balance sheet date and the date Panda finished the statements are too early. The date the bank got them is later than the report. So the date is February 20, Year 2. See [Other Engagements](/aud/completing-the-audit-and-reporting/written-representations#other-engagements).",
       "followups": [
         "What do management's representations in a review cover?",
         "Does a review of interim information need a letter too?",
         "Why is a letter dated before the report a problem?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00864.mcq-explain-choices": 1,
-    "MCQ-AUD-00864.mcq-concept": 1,
+    "MCQ-AUD-00864.mcq-concept": 2,
     "MCQ-AUD-00864.mcq-remember": 1
   }
 }

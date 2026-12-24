@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00280.mcq-concept.v1",
+      "id": "MCQ-REG-00280.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the buyer of a business sets the basis of each asset it acquires.\n\nWhen a buyer pays one price for all the assets of a business, it must split that price among them, because each asset's share becomes its basis, and different assets are recovered in different ways. The split follows the residual method of §1060: the price is assigned class by class in a fixed order, no asset receives more than its fair market value, and whatever is left after the first six classes goes to goodwill and going-concern value.\n\n| Class | Bear's assets | Allocated |\n|---|---|---:|\n| I | Cash | $30,000 |\n| III | Accounts receivable | 70,000 |\n| IV | Inventory | 100,000 |\n| V | Equipment | 400,000 |\n| VI | Trade name and covenant not to compete | 250,000 |\n| VII | Goodwill and going-concern value | 350,000 |\n| | Total | $1,200,000 |\n\nIn plain English, goodwill is what a buyer pays beyond the value of everything it can identify, so it is measured last, as the residual. The equipment takes its $400,000 value, not the seller's $280,000 basis. The trade name and covenant are amortized over 15 years like goodwill, but they are Class VI assets with their own basis. See [Allocating the Price of a Business](/reg/property-transactions/determination-of-basis#allocating-the-price-of-a-business).",
+      "text": "A buyer of a business splits one price among the assets, and each share is that asset's basis. The **residual method** of §1060 assigns it class by class in a fixed order, never above fair market value. What is left after Classes I through VI is goodwill and going-concern value (Class VII).\n\nGoodwill is what a buyer pays beyond everything identifiable. So equipment takes its $400,000 value, not the seller's basis. See [Allocating the Price of a Business](/reg/property-transactions/determination-of-basis#allocating-the-price-of-a-business).",
       "followups": [
         "Why does goodwill come last in the allocation?",
         "What if Bear had paid only $1,000,000?",
         "Are customer lists in Class VI too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00280.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00280.mcq-explain-choices": 1,
-    "MCQ-REG-00280.mcq-concept": 1,
+    "MCQ-REG-00280.mcq-concept": 2,
     "MCQ-REG-00280.mcq-steps": 1
   }
 }

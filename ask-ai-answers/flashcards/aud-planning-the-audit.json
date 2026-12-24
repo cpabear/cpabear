@@ -6,9 +6,9 @@
       "hash": "854b148a4950",
       "answers": [
         {
-          "id": "aud-planning-the-audit.preliminary-activities.card-plain.v1",
+          "id": "aud-planning-the-audit.preliminary-activities.card-plain.v2",
           "preset": "card-plain",
-          "text": "A builder asked to renovate a house settles three things before picking up a hammer: do I want this customer, is anything stopping me from taking the job, and have we agreed on what the job is?\n\nAn auditor does the same. The first question is about the client: can management be trusted, and can the firm do the work? The second is about the firm itself: does anyone on the team own the client's stock or have a relative running its accounting? The third puts the deal in writing. If any answer is bad, the time to find out is before months of work, not after.",
+          "text": "Before starting, the auditor asks three things. Should we take this client: is management trustworthy, and can we do the work? Are we allowed: is everyone independent? What exactly is the job: put the terms in an engagement letter.\n\nProblems are much cheaper to find before months of work.",
           "followups": [
             "What could make the auditor refuse to proceed?",
             "Are these steps repeated for a returning client?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-planning-the-audit.preliminary-activities.card-plain": 1,
+        "aud-planning-the-audit.preliminary-activities.card-plain": 2,
         "aud-planning-the-audit.preliminary-activities.card-example": 1,
         "aud-planning-the-audit.preliminary-activities.card-matters": 1
       }
@@ -817,9 +817,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-planning-the-audit.pcaob-assertions.card-example.v1",
+          "id": "aud-planning-the-audit.pcaob-assertions.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a public company, reports equipment of $8 million. One account gives rise to all five questions:\n\n1. **Existence:** are the machines on the factory floor?\n2. **Completeness:** was the press bought in November recorded?\n3. **Valuation or allocation:** has enough depreciation been taken?\n4. **Rights and obligations:** does Grizzly own them, or are some rented by the month?\n5. **Presentation and disclosure:** do the notes say which machines are pledged for a loan?\n\nThe auditor walks the floor and cannot find a $400,000 machine. It was scrapped in June, and nobody took it off the books. That is a problem of existence: the cost is still there, and the machine is not.",
+          "text": "Grizzly Inc. reports $8 million of equipment. Do the machines exist? Was November's new press recorded (completeness)? Is depreciation adequate (valuation)? Does Grizzly own or just rent them (rights)? Are pledged machines disclosed (presentation)?\n\nA $400,000 machine scrapped in June but still on the books is an existence problem.",
           "followups": [
             "Which procedure would find the missing press?",
             "How would this list look for a nonissuer?",
@@ -843,7 +843,7 @@
       ],
       "versions": {
         "aud-planning-the-audit.pcaob-assertions.card-plain": 1,
-        "aud-planning-the-audit.pcaob-assertions.card-example": 1,
+        "aud-planning-the-audit.pcaob-assertions.card-example": 2,
         "aud-planning-the-audit.pcaob-assertions.card-matters": 1
       }
     },

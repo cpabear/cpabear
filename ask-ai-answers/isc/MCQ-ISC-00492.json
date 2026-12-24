@@ -3,33 +3,33 @@
   "hash": "3ae4d041a721",
   "answers": [
     {
-      "id": "MCQ-ISC-00492.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00492.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is FIDO2 security keys tied to the genuine sign-in site. The attacker relayed both the password and the app code to the real site in real time, so any factor the employee can type or approve can be stolen the same way. A FIDO2 key responds only to the site it was registered with, so the fake page gets nothing it can use.\n\n**Codes sent by text message instead of from the app.** A text-message code can be typed into a fake page and relayed just like an app code. It also adds a risk of its own: codes sent by text can be stolen by SIM swapping. This is a step backward.\n\n**Push notifications that the employee approves in the app.** When the attacker relays her password to the real site, the real site sends a push request at exactly the moment she expects one, so she is likely to approve it. Push notifications also invite MFA fatigue, where an attacker sends approval requests over and over until a tired user taps Approve.\n\n**Passwords of at least 16 characters.** She typed her password into the fake page. A longer password is captured just as easily, and length does nothing against a relay.\n\n**FIDO2 security keys tied to the genuine sign-in site.** This is the answer. A FIDO2 credential proves possession with public key cryptography and is tied to the site it was registered with. The browser tells the key the address of the site actually asking, so the key will not respond to a look-alike page, however convincing it looks. The attacker ends up with a password and nothing more.\n\nText codes, app codes, and push approvals are all stronger than a password alone, but none of them resists a phishing kit that relays in real time.",
+      "text": "The answer is FIDO2 security keys tied to the genuine sign-in site. The attacker relayed the password and code to the real site in real time. A FIDO2 key responds only to the site it was registered with, so a fake page gets nothing usable.\n\n**Codes sent by text message instead of from the app.** A text code can be relayed the same way. It can also be stolen by SIM swapping, so this is a step backward.\n\n**Push notifications that the employee approves in the app.** The attacker's sign-in sends a push just when she expects one, so she would likely approve it.\n\n**Passwords of at least 16 characters.** A longer password typed into a fake page is captured just as easily.\n\n**FIDO2 security keys tied to the genuine sign-in site.** This is the answer. The browser tells the key which site is actually asking, so it will not answer a look-alike page.",
       "followups": [
         "What does CISA count as phishing-resistant MFA?",
         "Is a FIDO2 key something you have?",
         "How does the browser help a FIDO2 key?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00492.mcq-concept.v1",
+      "id": "MCQ-ISC-00492.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests phishing-resistant multi-factor authentication.\n\nMFA defeats a stolen password, but not every second factor stands up to phishing. The chapter walks through the common ones:\n\n| Second factor | Weakness |\n|---|---|\n| Codes sent by text message | Can be stolen by SIM swapping, and can be typed into a fake page |\n| Codes from an authenticator app | A user can type one into a fake page, and phishing kits relay it to the real site within seconds |\n| Push notifications | MFA fatigue: repeated requests until a user taps Approve (number matching blunts it) |\n| FIDO2 keys, passkeys, PKI smart cards | Phishing-resistant: bound to the genuine site |\n\n**Phishing-resistant MFA** removes the step a user can be tricked into. FIDO2 security keys and passkeys, and smart cards that hold a private key under a public key infrastructure, prove possession with public key cryptography. A FIDO2 credential is tied to the site it was registered with, and the browser tells the authenticator the address of the site actually asking, so the key answers only the genuine site. A look-alike page gets nothing it can use. CISA treats FIDO and PKI-based methods as the phishing-resistant forms of MFA.\n\nKingfisher's employee entered her password and a current app code on a fake page, and the attacker relayed both to the real site within a minute. The attack did not break the MFA; it borrowed it. Any factor the employee types or approves can be borrowed the same way. A FIDO2 key would not have responded to the fake site at all, so FIDO2 security keys best prevent this attack. See [Phishing-Resistant MFA](/isc/security/mitigation#phishing-resistant-mfa).",
+      "text": "MFA defeats a stolen password, but some second factors can still be phished. A user can type a code into a fake page, and the attacker relays it to the real site. A user can also be worn down into approving push requests, called MFA fatigue.\n\n**Phishing-resistant MFA** removes the step a user can be tricked into. FIDO2 keys, passkeys, and PKI smart cards use public key cryptography. A FIDO2 credential is tied to one site, so a fake page gets nothing it can use.\n\nKingfisher's attacker relayed what the employee typed. A FIDO2 key would not have answered the fake site. See [Phishing-Resistant MFA](/isc/security/mitigation#phishing-resistant-mfa).",
       "followups": [
         "How does number matching blunt MFA fatigue?",
         "Why is a smart card's signature hard to relay?",
         "What did Panda Industries give its finance staff?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00492.mcq-explain-choices": 1,
-    "MCQ-ISC-00492.mcq-concept": 1,
+    "MCQ-ISC-00492.mcq-explain-choices": 2,
+    "MCQ-ISC-00492.mcq-concept": 2,
     "MCQ-ISC-00492.mcq-remember": 1
   }
 }

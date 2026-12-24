@@ -1,3 +1,4 @@
+import { withCodes } from "@site/src/components/SectionCode";
 import { PinIcon } from "../icons";
 
 interface HeaderRibbonProps {
@@ -11,7 +12,7 @@ export function HeaderRibbon(props: HeaderRibbonProps) {
   return (
     <header className="exam-ribbon">
       <div className="exam-ribbon__title" title={props.title}>
-        {props.title}
+        {withCodes(props.title)}
       </div>
       {/* The exam has a tab for each testlet; a practice set is one. */}
       <div className="exam-ribbon__testlets">

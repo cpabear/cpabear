@@ -3,33 +3,33 @@
   "hash": "be1d8b7f3650",
   "answers": [
     {
-      "id": "MCQ-AUD-00480.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00480.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is totaling the differences the tool wrote off during the year. Matching rules decide what an automated reconciliation treats as reconciled, and a tolerance that clears differences under $100 can hide many small differences that add up to a large amount, or a pattern such as a steady leak of cash.\n\n**Agreeing the reconciled book balance to the general ledger cash account.** The book balance is one side of the reconciliation, and agreeing it is worth doing. But it says nothing about the differences the tolerance cleared, which were written off before the reconciliation showed its clean result.\n\n**Reperforming the year-end reconciliation with the same software settings.** Running the tool again with the same rules produces the same result. It tests whether the software works as set, not whether the setting hides differences.\n\n**Asking the treasurer whether the tool ever cleared a large difference.** The answer is built into the setting: no single write-off can exceed $100. The risk is in the total and pattern of many small write-offs, and inquiry does not measure that.\n\n**Totaling the differences the tool wrote off during the year.** This is the answer. The total shows whether the small write-offs add up to something significant, and their pattern, such as all in one direction or all with the same payee, shows whether they need investigation. The auditor also reads the matching rules and tolerances and asks who can change them.\n\nThe \"no unmatched items\" result is what makes the reconciliation look clean. With a write-off rule in place, a clean result is partly the rule's doing.",
+      "text": "The answer is totaling the differences the tool wrote off during the year. Many small hidden differences can add up or form a pattern, such as a steady cash leak.\n\n**Agreeing the reconciled book balance to the general ledger cash account.** This says nothing about the differences already written off.\n\n**Reperforming the year-end reconciliation with the same software settings.** The same rules give the same result, so hidden differences stay hidden.\n\n**Asking the treasurer whether the tool ever cleared a large difference.** No write-off can reach $100. The risk is the total of small ones.\n\n**Totaling the differences the tool wrote off during the year.** This is the answer. The total and any pattern show whether investigation is needed.",
       "followups": [
         "Who should be allowed to change the tolerance setting?",
         "What pattern in write-offs would suggest fraud?",
         "How should the auditor test the reconciliation's two balances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00480.mcq-concept.v1",
+      "id": "MCQ-AUD-00480.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests **reconciliations produced by automation**, and in particular the first feature the chapter says needs attention: the **matching rules**.\n\nThe idea in plain English: reconciliation software matches items between two sources, such as the bank statement and the cash ledger, and reports only what it cannot match. Its output looks clean because the software decides what counts as a match. If it treats items as matched when their amounts differ by less than a tolerance, or writes off unmatched differences below a threshold, those differences disappear from the report. Each one is small, but there may be thousands.\n\nFor any automated reconciliation, the auditor:\n\n- Reads the matching rules and tolerances.\n- Asks who can change them.\n- Obtains the total of the differences the tool cleared or wrote off, and looks for a pattern.\n\nGrizzly's tool matches items that differ by less than $100 and writes the difference off to miscellaneous expense. The year-end reconciliation shows nothing unmatched, but that tells the auditor only that every difference was either matched or written off. Totaling the write-offs for the year shows how much the setting cleared. Agreeing the book balance, rerunning the tool, or asking the treasurer about large differences would not reveal it.\n\nThe chapter's Cub Entertainment example shows why: differences under $25 looked trivial one by one, but 3,800 of them in December totaled $61,000, all in the same direction. See [Reconciliations Produced by Automation](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciliations-produced-by-automation).",
+      "text": "Reconciliation software decides what counts as a match and reports only what it cannot match. If it allows a tolerance, or writes off small differences, those differences never appear on the report. A clean reconciliation may be partly the rule's doing.\n\nSo the auditor reads the matching rules and tolerances, asks who can change them, and totals what the tool cleared or wrote off, looking for a pattern.\n\nFor Grizzly, \"no unmatched items\" means only that every difference was matched or written off. The write-off total shows how much the $100 setting cleared.\n\nSee [Reconciliations Produced by Automation](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciliations-produced-by-automation).",
       "followups": [
         "What is the second feature that needs attention in these reconciliations?",
         "Why does a one-directional pattern call for investigation?",
         "Why doesn't a clean reconciliation prove much here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00480.mcq-explain-choices": 1,
-    "MCQ-AUD-00480.mcq-concept": 1,
+    "MCQ-AUD-00480.mcq-explain-choices": 2,
+    "MCQ-AUD-00480.mcq-concept": 2,
     "MCQ-AUD-00480.mcq-remember": 1
   }
 }

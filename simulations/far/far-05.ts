@@ -1060,7 +1060,7 @@ export const simulations: TbsQuestion[] = [
           cell("Part of the deferred income tax expense (benefit) caused by the change in the tax rate"),
           num(
             8800,
-            "The opening balances, a net taxable difference of $300,000 - $80,000 = $220,000, were measured at 21% and are remeasured at 25%: $220,000 × (25% - 21%) = $8,800. The whole effect of an enacted rate change goes to income tax expense in the period of enactment. The other $10,000 of deferred expense is the year's net new differences, ($120,000 - $30,000 - $50,000) × 25%.",
+            "The opening balances were measured at 21% and are remeasured at 25%. They are a net taxable difference of $300,000 - $80,000 = $220,000, so the effect is $220,000 × (25% - 21%) = $8,800. The whole effect of an enacted rate change goes to income tax expense in the period of enactment.",
           ),
         ],
       ]),
@@ -1616,7 +1616,7 @@ export const simulations: TbsQuestion[] = [
           pick(
             ["December 31, Year 2", "February 24, Year 3", "March 12, Year 3", "March 20, Year 3"],
             "March 12, Year 3",
-            "An entity that is not an SEC filer evaluates subsequent events through the date its statements are available to be issued: complete in a form that complies with GAAP, with every approval obtained. That is March 12, Year 3. The February 24 draft was not yet approved, and March 20 is the issue date, which an SEC filer would use. Quarry Hill also discloses the March 12 date and that it is the date the statements were available to be issued.",
+            "An entity that is not an SEC filer evaluates subsequent events through the date its statements are available to be issued. By that date, they are complete in a form that complies with GAAP, and every approval has been obtained. Quarry Hill reached that point on March 12, Year 3. The February 24 draft was not yet approved. March 20 is the issue date, which an SEC filer would use.",
           ),
         ],
       ]),

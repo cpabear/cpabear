@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00034",
+  "hash": "50558ddb4974",
+  "answers": [
+    {
+      "id": "TBS-ISC-00034.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Keep records as long as the retention schedule requires, then dispose of them, unless a legal hold covers them.\n\n- **Retention period.** Count from the starting event the schedule names, such as termination or the message date.\n- **Legal hold.** It overrides the schedule until released. Then the records return to the schedule.\n- **Over-retention.** Keeping data longer than needed only adds risk.\n- **Protect by design.** Collect only what the purpose needs, encrypt data in transit, and dispose of media with a method that works for that media.\n\nEach report item turns on a date and a possible hold, and each observation on where the data is exposed. See [Legal Holds](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#legal-holds).",
+      "followups": [
+        "What happens to records when a hold is released?",
+        "Why is keeping old data a risk?",
+        "How should solid-state drives be sanitized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00034.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **R-2207 applications (B2).** One year after February 1, Year 4, ended February 1, Year 5, and no hold applies. Dispose of them now.\n2. **Personnel files (B3).** The schedule counts 4 years from termination, not hire. Retain them because the period has not ended.\n3. **Dorsey calls (B4).** LH-07 is active and covers them, so retain them despite the 90-day limit.\n4. **Pell billing (B5).** The period ended December 31, Year 4, and LH-08 was released April 30, Year 5. Dispose of them now.\n5. **Access logs (B6).** Logs are kept 13 months, so deletion on May 15, Year 5, was an exception: too early.\n6. **Quinn's email (B7).** LH-09 was active, so deletion was an exception even though the messages were over 2 years old.\n7. **Other recruiter calls (B8).** They were deleted after 90 days with no hold covering them, so there is no exception.\n8. **Application form (second table, B2).** Collect only the data needed for the stated purpose, because Social Security numbers matter only after a conditional offer.\n9. **Emailed reports (B3).** Encrypt the data in transit, because ordinary attachments can be read on the way.\n10. **Retired laptops (B4).** Purge the drives by cryptographic erase. Overwriting misses spare blocks on solid-state drives, and degaussing works only on magnetic media.",
+      "followups": [
+        "Why is deleting held email so serious?",
+        "When should the Social Security number be collected?",
+        "Why does a second overwrite not help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00034.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Records Retention Schedule.** For each item, find its record class, the period, and the event the period counts from. The paragraph below the table explains how a legal hold and its release affect the schedule.\n\n**Legal Hold Register.** For each item, check whether a hold matches the records by party, person and dates, and whether it has been released as of June 30, Year 5.\n\n**Retention Exception Report.** Section A lists records still kept, and Section B records already deleted. Do not rely on the disposal dates from the records system without checking how they were measured. Compare each deletion date in Section B with the schedule and the holds. The second table's observations appear in the task itself, not in an exhibit.",
+      "followups": [
+        "What starts each retention period?",
+        "How does a legal hold affect automated deletion?",
+        "What is spoliation of evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00034.tbs-concept": 1,
+    "TBS-ISC-00034.tbs-steps": 1,
+    "TBS-ISC-00034.tbs-exhibits": 1
+  }
+}

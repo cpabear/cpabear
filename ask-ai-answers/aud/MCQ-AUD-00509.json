@@ -3,33 +3,33 @@
   "hash": "6226a7f63d0c",
   "answers": [
     {
-      "id": "MCQ-AUD-00509.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00509.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is agree the financial statements and notes to the accounting records. Every audit includes substantive procedures on the financial statement closing process, whatever the assessed risks: the auditor agrees or reconciles the statements, including the disclosures, to the underlying accounting records and examines material journal entries and other adjustments made in preparing them.\n\n**Confirm accounts receivable with a sample of customers.** Confirming receivables is presumed, but the presumption has exceptions, including a low assessed risk when other planned substantive procedures address it. With every assertion at low risk, Bear's auditor may use that exception, so confirmation is not required in every audit.\n\n**Test the operating effectiveness of the controls over the closing process.** Tests of controls are required only when the auditor plans to rely on them or when substantive procedures alone are not enough. The requirement about the closing process is a substantive one: tie the statements to the records and examine the adjustments. It does not call for testing controls.\n\n**Perform tests of details, not just analytics, on each material balance.** Substantive procedures are required for each material balance, but they need not be tests of details. With low assessed risks, substantive analytical procedures may be enough for many assertions. Tests of details are specifically required in the response to a significant risk, and Bear has none.\n\n**Agree the financial statements and notes to the accounting records.** This is the answer. The closing process is where the recorded amounts become the statements, and a mistake or a manipulation there could escape tests of the underlying transactions. That is why the step is required in every audit, even one with low risks and effective controls.",
+      "text": "The answer is \"Agree the financial statements and notes to the accounting records.\" Every audit includes this work on the closing process, including examining material journal entries and other adjustments.\n\n**Confirm accounts receivable with a sample of customers.** Confirmation is presumed, but there are exceptions, such as low assessed risk addressed by other procedures.\n\n**Test the operating effectiveness of the controls over the closing process.** The closing requirement is substantive. Controls are tested only when relied on or when substantive work alone is not enough.\n\n**Perform tests of details, not just analytics, on each material balance.** With low risk and no significant risks, analytics may be enough for many assertions.\n\n**Agree the financial statements and notes to the accounting records.** This is the answer. Errors or manipulation in preparing the statements could escape transaction testing.",
       "followups": [
         "Why does the closing process need substantive work every audit?",
         "When may the auditor skip confirming receivables?",
         "Does the closing process requirement cover the notes too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00509.mcq-concept.v1",
+      "id": "MCQ-AUD-00509.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the substantive work that no audit can skip, however low the risks and however good the controls.\n\nEffective controls and low assessed risks can shrink substantive testing a great deal, but they never eliminate it, because the risk assessment is a judgment that could be wrong and controls have inherent limitations, including management override. So some procedures are required in every audit:\n\n- **Substantive procedures for each material item.** The auditor performs substantive procedures for the relevant assertions of each material class of transactions, account balance, and disclosure. With low risks, these may be substantive analytical procedures.\n- **The financial statement closing process.** The auditor agrees or reconciles the financial statements, including the disclosures, to the underlying accounting records, and examines material journal entries and other adjustments made in preparing the statements.\n- **Significant risks.** When there are any, the auditor responds to each with specific substantive procedures, including tests of details when the response is substantive only.\n\nBear's auditor has low risks everywhere, effective controls, and no significant risks. That frees it to use analytical procedures for many assertions, to use the low-risk exception to confirming receivables, and to skip testing controls it does not plan to rely on. What it cannot skip is the closing process work, so it must agree the statements and notes to the accounting records. See [Why Substantive Procedures Are Always Required](/aud/audit-evidence-and-procedures/substantive-procedures#why-substantive-procedures-are-always-required).",
+      "text": "Risk assessment can be wrong, and controls have limits, including management override. So some substantive work is never skipped:\n\n- Substantive procedures for each material class of transactions, balance, and disclosure. These may be analytics when risk is low.\n- Agreeing or reconciling the statements and notes to the accounting records, and examining material journal entries and adjustments.\n- Specific procedures for any significant risk.\n\nBear has low risks, effective controls, and no significant risks. The closing process work is still required.\n\nSee [Why Substantive Procedures Are Always Required](/aud/audit-evidence-and-procedures/substantive-procedures#why-substantive-procedures-are-always-required).",
       "followups": [
         "Can low risk let the auditor rely only on analytics?",
         "How does management override relate to the closing process?",
         "What would change if Bear had one significant risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00509.mcq-explain-choices": 1,
-    "MCQ-AUD-00509.mcq-concept": 1,
+    "MCQ-AUD-00509.mcq-explain-choices": 2,
+    "MCQ-AUD-00509.mcq-concept": 2,
     "MCQ-AUD-00509.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "1836384ac03d",
   "answers": [
     {
-      "id": "MCQ-TCP-01203.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01203.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $19,000; $111,000. Blake controls Grizzly, but §1239 applies only to property that is depreciable in the buyer's hands, so the building's gain is characterized as it would be on a sale to anyone else, with §291 for a corporation.\n\n**$19,000; $111,000.** This is the answer. The building's gain is $310,000 - ($275,000 - $95,000) = $130,000. Straight-line depreciation leaves no §1250 recapture, and §291 makes 20% of the lesser of the gain or the depreciation ordinary: 20% × $95,000 = $19,000. The other $111,000 is §1231 gain.\n\n**$26,000; $104,000.** This takes 20% of the whole $130,000 gain. Section 291 starts from the lesser of the gain or the depreciation, and here the depreciation, $95,000, is smaller.\n\n**$95,000; $35,000.** This recaptures all of the depreciation, as §1245 would for equipment. A building depreciated straight-line is §1250 property with no recapture, and a corporation adds only the 20% §291 amount.\n\n**$130,000; $0.** This applies §1239 because Blake owns more than 50% of Grizzly. Section 1239 makes the gain ordinary only when the property is depreciable by the buyer, and Blake lives in the house, so it is not. In the chapter's Exercise 2, Kai leased the headquarters back to Panda, so the building was depreciable to him and §1239 did apply.\n\nThe land is a separate asset: its $20,000 gain is §1231 gain. Had it been sold at a loss, §267 would have disallowed the loss, whatever Blake's use of the house.",
+      "text": "The answer is $19,000; $111,000. §1239 applies only if the property is depreciable to the buyer, and Blake lives in the house. Ordinary corporate rules apply.\n\n**$19,000; $111,000.** This is the answer. Gain is $310,000 - ($275,000 - $95,000) = $130,000. There is no §1250 recapture, but §291 makes 20% × $95,000 = $19,000 ordinary (the lesser of gain or depreciation). The other $111,000 is §1231 gain.\n\n**$26,000; $104,000.** This takes 20% of the whole $130,000 gain, not of the smaller depreciation.\n\n**$95,000; $35,000.** This recaptures all depreciation, as §1245 would for equipment.\n\n**$130,000; $0.** This applies §1239 because Blake owns over 50%. But a personal residence is not depreciable.",
       "followups": [
         "Would §1239 apply if Blake owned only 40%?",
         "What if the land had been sold at a loss?",
         "How would an individual seller report this building's gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01203.mcq-concept.v2",
+      "id": "MCQ-TCP-01203.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the limits of §1239 on a sale between a corporation and its controlling shareholder.\n\nThe idea: a related buyer who can depreciate property could let the seller report capital gain while the buyer takes ordinary depreciation deductions on the stepped-up basis. Section 1239 shuts that down by making the seller's gain ordinary. If the buyer cannot depreciate the property, there is nothing to shut down, and the rule does not apply.\n\nThe rule: §1239 makes the whole gain ordinary on a sale of property between a person and a controlled entity (more than 50% ownership, counting attribution) when the property is depreciable in the buyer's hands. It works asset by asset. When it does not apply, a corporation's building follows the usual rules: no §1250 recapture on straight-line depreciation, and §291 makes 20% of the lesser of the gain or the depreciation ordinary, with the rest §1231 gain. Section 267 separately disallows any loss between related parties.\n\nApplied to Grizzly: Blake owns 75%, so the two are related, but he lives in the house, so it is not depreciable to him. The building's $130,000 gain is §1231 gain except for the §291 amount, 20% × $95,000 = $19,000, which leaves $111,000 of §1231 gain.\n\nThe chapter's [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution-1) to Exercise 2 works the other case, a building the owner leases out, where §1239 makes the whole gain ordinary.",
+      "text": "§1239 stops a controlling owner from buying property, depreciating its higher basis against ordinary income, while the seller reports capital gain.\n\nIt makes the whole gain ordinary only when both hold:\n\n- The sale is between a person and a controlled entity (more than 50% ownership, counting attribution).\n- The property is depreciable **in the buyer's hands**.\n\nIt applies asset by asset. §267 separately disallows losses between related parties.\n\nWhen §1239 does not apply, a corporation's straight-line building has no §1250 recapture, and §291 makes 20% of the lesser of gain or depreciation ordinary. Blake's residence use puts this sale there. See [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution-1).",
       "followups": [
         "Does §1239 apply to the land's gain?",
         "What counts as a controlled entity under §1239?",
         "Why must the building and land be computed separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01203.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01203.mcq-explain-choices": 2,
-    "MCQ-TCP-01203.mcq-concept": 2,
+    "MCQ-TCP-01203.mcq-explain-choices": 3,
+    "MCQ-TCP-01203.mcq-concept": 3,
     "MCQ-TCP-01203.mcq-steps": 2
   }
 }

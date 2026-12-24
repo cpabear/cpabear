@@ -3,33 +3,33 @@
   "hash": "46155836ae73",
   "answers": [
     {
-      "id": "MCQ-BAR-01090.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01090.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Unassigned.\" The $1,000,000 meets neither the restricted nor the committed criteria for a stabilization amount, and GASB 54 does not let a failed stabilization amount fall back to assigned, so it stays in unassigned fund balance.\n\n**Restricted.** Restricted fund balance needs a constraint imposed by outside parties or by a constitution or enabling legislation. The stem rules all of those out. The council's own ordinance can be repealed by the council, so it cannot create a restriction.\n\n**Committed.** This is the tempting choice, because the council acted by ordinance, which is formal action of the highest level of decision-making authority. For a stabilization amount, though, formal action is not enough: the money must be usable only in specific circumstances that are not expected to occur routinely. This ordinance lets the council use it in any year budgeted revenues fall short of budgeted expenditures, and budget shortfalls can be expected to occur routinely.\n\n**Assigned.** GASB 54 sets a high bar for stabilization amounts and does not allow one that fails the committed criteria to be reported as assigned. In the general fund, it is unassigned.\n\n**Unassigned.** This is the answer. With no outside or legal restriction, and no non-routine condition for its use, the $1,000,000 remains part of unassigned fund balance. The city still discloses the arrangement in its notes: the authority that set it up, the requirements for additions, the conditions for spending, and the balance if the statements do not show it.",
+      "text": "The answer is unassigned. The stabilization money is neither restricted nor committed, and it cannot fall back to assigned.\n\n**Restricted.** No outside party, constitution, or enabling legislation requires it.\n\n**Committed.** An ordinance is formal action, but a stabilization amount also needs a specific use condition that is not expected to occur routinely. Budget shortfalls are routine.\n\n**Assigned.** GASB 54 does not let a stabilization amount that fails the committed test be reported as assigned.\n\n**Unassigned.** This is the answer. The city still discloses the arrangement in its notes.",
       "followups": [
         "What condition would make this set-aside committed?",
         "Why can't a stabilization amount be assigned?",
         "How does a minimum fund balance policy differ from this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01090.mcq-concept.v1",
+      "id": "MCQ-BAR-01090.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how GASB 54 classifies a stabilization arrangement, the \"rainy day\" money many governments keep.\n\nThe idea: a rainy day fund sounds like money set aside for a purpose, so it is natural to think it must be committed or at least assigned. GASB 54 is stricter. If the government can dip into the money whenever an ordinary budget gap appears, it is not really separated from the rest of its unconstrained resources.\n\nThe rule: a stabilization amount is classified by the source of its constraint, with a high bar for anything other than unassigned.\n\n| Circumstance | Classification |\n|---|---|\n| Required by enabling legislation, a constitution, or an outside party | Restricted |\n| Set by formal action of the highest decision-making authority, with specific circumstances for its use that are not expected to occur routinely | Committed |\n| Does not meet the criteria for restricted or committed | Unassigned (in the general fund) |\n\nGASB 54's own example matches this question: an arrangement that lets the government use the money to offset an anticipated revenue shortfall does not qualify as committed, even if the governing body created it by ordinance, because budget shortfalls can be expected to occur routinely. A specific condition that is not expected to recur routinely, such as a declared emergency, can support a commitment.\n\nBear City's ordinance is formal action, but its trigger, budgeted revenues falling short of budgeted expenditures, is routine. With no outside or legal requirement, the $1,000,000 is unassigned. See [Stabilization Arrangements](/bar/governmental-transactions-and-items/fund-balances-and-components#stabilization-arrangements).",
+      "text": "A \"rainy day\" amount is classified by its constraint:\n\n| Circumstance | Classification |\n|---|---|\n| Required by outside party, constitution, or enabling legislation | Restricted |\n| Formal action, usable only in specific, non-routine circumstances | Committed |\n| Neither | Unassigned (general fund) |\n\nA declared emergency can be a non-routine condition. A revenue shortfall cannot, because shortfalls can be expected to recur. So Bear City's $1,000,000 is unassigned. The point is that money the city can tap for any ordinary budget gap is not really set apart. See [Stabilization Arrangements](/bar/governmental-transactions-and-items/fund-balances-and-components#stabilization-arrangements).",
       "followups": [
         "What disclosures does the city make about this arrangement?",
         "Would a state law requiring the reserve change the answer?",
         "How is a disaster reserve recorded when the ordinance passes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01090.mcq-explain-choices": 1,
-    "MCQ-BAR-01090.mcq-concept": 1,
+    "MCQ-BAR-01090.mcq-explain-choices": 2,
+    "MCQ-BAR-01090.mcq-concept": 2,
     "MCQ-BAR-01090.mcq-remember": 1
   }
 }

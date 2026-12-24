@@ -3,33 +3,33 @@
   "hash": "5be86b3f53e9",
   "answers": [
     {
-      "id": "MCQ-AUD-00033.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00033.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is his sister owning 30% of Kodiak's voting stock. The tax partner is a covered member because he is a partner in the office where the lead engagement partner primarily practices. For a partner covered only for that reason, a close relative's financial interest impairs independence when it meets two tests: the partner knows or has reason to believe it is material to the relative, and it lets the relative exercise significant influence over the client.\n\n**His mother owns 1% of Kodiak's voting stock, which is material to her.** The mother is a close relative, and the partner knows her interest is material to her, so the first test is met. But 1% of the voting stock gives her no significant influence over Kodiak, so the second is not. The trap is the rule for the engagement team, where materiality alone would be enough.\n\n**His sister owns 30% of Kodiak's voting stock, which is material to her.** This is the answer. A sister is a close relative, the partner knows the interest is material to her, and a 30% stake is presumed to give her significant influence over Kodiak. Both tests are met.\n\n**His adult son, not his dependent, owns stock immaterial to the son.** A nondependent son is a close relative, not immediate family, and an immaterial interest fails the first test. Had the son been a dependent, he would be immediate family, and any direct interest would impair independence.\n\n**A Denver staff accountant with no role on the audit owns 10 Kodiak shares.** Only partners in the lead engagement partner's office are covered members because of where they practice. A staff accountant with no role on the audit is not covered, so the accountant's shares do not matter.\n\nTake it in two steps: first decide who is a covered member and why, then apply the close-relative test that goes with that role.",
+      "text": "The answer is his sister owning 30% of Kodiak's voting stock. The tax partner is covered only because of his office. For him, a close relative's interest impairs independence only if he knows or has reason to believe it is material to the relative **and** it gives the relative significant influence over the client.\n\n**His mother owns 1% of Kodiak's voting stock, which is material to her.** This stops at materiality. A 1% holding gives her no significant influence.\n\n**His sister owns 30% of Kodiak's voting stock, which is material to her.** This is the answer. It is material to her, and 30% is presumed to give significant influence.\n\n**His adult son, not his dependent, owns stock immaterial to the son.** He is a close relative, and his interest fails the materiality test.\n\n**A Denver staff accountant with no role on the audit owns 10 Kodiak shares.** The office test covers only partners, so a staff accountant is not covered.",
       "followups": [
         "Would a dependent son's immaterial shares impair independence?",
         "What if his sister were Kodiak's controller instead?",
         "What if the tax partner joined the engagement team?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00033.mcq-concept.v2",
+      "id": "MCQ-AUD-00033.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question combines two rules: who is a covered member, and how a close relative's financial interest is treated.\n\n**Step 1: the covered member.** A partner in the office where the lead attest engagement partner primarily practices is a covered member, even with no role on the engagement. So the Denver tax partner is covered. A Denver staff accountant with no role is not, because the office test reaches only partners.\n\n**Step 2: the relatives.** The Code treats immediate family (spouse, spousal equivalent, dependents) almost like the covered member, and close relatives (parents, siblings, nondependent children) more leniently. How leniently depends on the covered member's role. A close relative's financial interest is measured by two tests: the covered member knows or has reason to believe it is material to the relative, and it lets the relative exercise significant influence over the client.\n\n- For someone on the **engagement team**, meeting **either** test impairs independence.\n- For someone who can **influence the engagement**, or a **partner in the lead partner's office**, only meeting **both** does.\n\nThe Denver tax partner is in the second group:\n\n| Relative | Known to be material? | Significant influence? | Impairs? |\n|---|---|---|---|\n| Mother, 1% | Yes | No | No |\n| Sister, 30% | Yes | Yes | Yes |\n| Nondependent son | No | Not needed to decide | No |\n\nOnly the sister's holding meets both tests, so it impairs the firm's independence. See [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
+      "text": "First, find the covered member. A partner in the office where the lead attest engagement partner primarily practices is covered, even with no role on the audit. Staff in that office are not.\n\nSecond, apply the close relative test (parents, siblings, nondependent children). It asks whether the interest is material to the relative, as far as the covered member knows or has reason to believe, and whether it gives significant influence over the client.\n\n- For the **engagement team**, **either** one impairs independence.\n- For someone who can **influence the engagement**, or a **partner in the lead partner's office**, it takes **both**.\n\nOnly the sister's 30% meets both. See [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
       "followups": [
         "Is a dependent child treated as a close relative?",
         "How is a close relative's key position treated for this partner?",
         "What counts as significant influence over a client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00033.mcq-explain-choices": 2,
-    "MCQ-AUD-00033.mcq-concept": 2,
+    "MCQ-AUD-00033.mcq-explain-choices": 3,
+    "MCQ-AUD-00033.mcq-concept": 3,
     "MCQ-AUD-00033.mcq-remember": 1
   }
 }

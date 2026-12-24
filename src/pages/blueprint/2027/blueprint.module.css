@@ -5,7 +5,6 @@
 
 .page {
   --guide-quiet: var(--ifm-color-emphasis-700);
-  --guide-wash: color-mix(in srgb, var(--ifm-font-color-base) 5%, transparent);
   --guide-line: color-mix(in srgb, var(--ifm-font-color-base) 7%, transparent);
   box-sizing: border-box;
   width: 100%;
@@ -153,15 +152,16 @@
 .tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem;
-  margin: 0.5rem 0 1rem -0.9rem;
+  gap: 0.25rem 1.75rem;
+  margin: 0.5rem 0 1.25rem;
   font-size: 0.9375rem;
 }
 
+/* The one shown has a line under it, as wide as its code. */
 .tab {
-  padding: 0.45rem 0.9rem;
+  padding: 0.45rem 0;
   border: 0;
-  border-radius: 1.25rem;
+  border-bottom: 2px solid transparent;
   background: none;
   color: var(--guide-quiet);
   font: inherit;
@@ -169,7 +169,7 @@
   line-height: 1.45;
   cursor: pointer;
   transition:
-    background 120ms,
+    border-color 120ms,
     color 120ms;
 }
 
@@ -178,7 +178,7 @@
 }
 
 .tab[aria-selected="true"] {
-  background: var(--guide-wash);
+  border-bottom-color: var(--cpab-link-accent);
   color: var(--ifm-font-color-base);
 }
 
@@ -463,12 +463,7 @@
   }
 
   .tabs {
-    gap: 0;
-    margin-left: -0.75rem;
-  }
-
-  .tab {
-    padding: 0.45rem 0.75rem;
+    column-gap: 1.25rem;
   }
 
   .facts {

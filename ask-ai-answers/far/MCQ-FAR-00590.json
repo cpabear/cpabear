@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00590.mcq-concept.v1",
+      "id": "MCQ-FAR-00590.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the effective tax rate and why only permanent differences move it.\n\nThe effective tax rate is total income tax expense, current plus deferred, divided by pretax financial income. Temporary differences shift tax between years, but each one comes with a deferred tax that offsets its effect on this year's expense, so on their own they leave total expense at the statutory rate times book income. Permanent differences never reverse and get no deferred tax, so they change total expense for good and move the effective rate.\n\nGrizzly's total expense is $182,700 current + $16,800 deferred = $199,500, or 19.95% of $1,000,000. A rate reconciliation, like the one a public business entity presents, shows where the gap from 21% comes from:\n\n| | Amount | Percent |\n|---|--:|--:|\n| Tax at the statutory rate ($1,000,000 × 21%) | $210,000 | 21.00% |\n| Municipal bond interest, nontaxable ($60,000 × 21%) | (12,600) | (1.26%) |\n| Fines, nondeductible ($10,000 × 21%) | 2,100 | 0.21% |\n| Income tax expense and effective rate | $199,500 | 19.95% |\n\nThe $80,000 depreciation difference does not appear: it lowers current tax by $16,800 and raises deferred tax by the same $16,800. See [Permanent Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#permanent-differences).",
+      "text": "The effective tax rate is total tax expense, current plus deferred, divided by pretax financial income.\n\nTemporary differences shift tax between years. The deferred tax offsets them, so with one rate they do not change the effective rate. Permanent differences never reverse, so they do.\n\nHere, the municipal interest pulls the rate down, and the fines push it up less. The depreciation difference has no net effect. See [Permanent Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#permanent-differences).",
       "followups": [
         "What if the enacted rate changed during the year?",
         "Do tax credits change the effective rate too?",
         "Which items appear in a rate reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00590.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00590.mcq-explain-choices": 1,
-    "MCQ-FAR-00590.mcq-concept": 1,
+    "MCQ-FAR-00590.mcq-concept": 2,
     "MCQ-FAR-00590.mcq-steps": 1
   }
 }

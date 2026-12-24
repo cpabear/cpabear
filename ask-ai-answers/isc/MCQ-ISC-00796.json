@@ -3,33 +3,33 @@
   "hash": "6b59313ad72d",
   "answers": [
     {
-      "id": "MCQ-ISC-00796.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00796.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Exception noted. For 1 of the 50 days sampled, there was no evidence of review.\" It reports the full extent of testing, 30 + 20 = 50 days, and the number and nature of the deviation, in factual terms.\n\n**Exception noted. For 1 of the 50 days sampled, there was no evidence of review.** This is the answer. When a test finds deviations, the results state how many items were tested and the number and nature of the deviations. The service auditor extended its sample after finding the deviation, so the extent covers every day it inspected: the first 30 plus the 20 added. One day out of 50 had no evidence of review.\n\n**Exception noted. For 1 of the 30 days first sampled, there was no evidence of review.** This reports only the first sample. The 20 added days were tested too, and they are part of the evidence behind the service auditor's conclusion. Leaving them out understates the testing and overstates the deviation rate (1 of 30 rather than 1 of 50).\n\n**No exceptions noted. The 20 days added to the sample showed no further deviations.** Extending the sample does not erase the deviation it was meant to evaluate. Every deviation is reported, even when the service auditor concludes the criterion was met.\n\n**Exception noted. For 1 day, the review was skipped, which was within the tolerable rate.** This fails twice. It omits the number of items tested, and \"within the tolerable rate\" is the service auditor's judgment about whether the deviation matters. That judgment belongs in its evaluation and opinion, not in the factual results.\n\nThe cause, a reviewer on leave with no backup assigned, may be added to the entry to help users understand the deviation. The conclusion that the criterion was met is why the opinion can stay unmodified, but it is not written into the results.",
+      "text": "The answer is \"Exception noted. For 1 of the 50 days sampled, there was no evidence of review.\" It states the full testing, 30 + 20 = 50 days, factually.\n\n**Exception noted. For 1 of the 50 days sampled, there was no evidence of review.** This is the answer. Results give the number tested and the number and nature of deviations.\n\n**Exception noted. For 1 of the 30 days first sampled, there was no evidence of review.** This omits the 20 added days and overstates the deviation rate.\n\n**No exceptions noted. The 20 days added to the sample showed no further deviations.** Extending the sample does not erase the deviation, which must be reported.\n\n**Exception noted. For 1 day, the review was skipped, which was within the tolerable rate.** This omits the number tested, and the tolerable-rate judgment does not belong in results.",
       "followups": [
         "Where does the service auditor's conclusion appear instead?",
         "Could management's fix go next to this exception?",
         "Why do Type 2 reports often show exceptions with clean opinions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00796.mcq-concept.v1",
+      "id": "MCQ-ISC-00796.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the service auditor writes up a deviation in the results column of a SOC 2® Type 2 report.\n\nThe idea: the results column is a factual record of what the tests found, so users can judge the deviation for themselves. It is not where the service auditor argues that the deviation does not matter. That evaluation happens separately and shapes the opinion.\n\nThe rule: when a test finds deviations, the results state the extent of the testing, including the number of items tested, and the number and nature of the deviations, factually and without minimizing them. Every deviation is reported, even when the service auditor concludes that the criterion was met.\n\n| Belongs in the results | Does not belong in the results |\n|---|---|\n| Number of items tested, including any extension | The service auditor's conclusion, such as \"within the tolerable rate\" |\n| Number and nature of the deviations | Management's responses, such as how the gap was fixed |\n| The cause, where it helps users | Silence about a deviation because the criterion was met |\n\nHere the service auditor inspected 30 days, found 1 with no evidence of review, extended the sample by 20 days, and found nothing more. The extent is 30 + 20 = 50 days, and the deviation is one day with no evidence of review. So the entry reads \"Exception noted. For 1 of the 50 days sampled, there was no evidence of review,\" and the service auditor's conclusion that the criterion was met stays out of it. See [Results With and Without Exceptions](/isc/soc-engagements/reporting-on-soc-engagements#results-with-and-without-exceptions).",
+      "text": "The results column is a factual record of what the tests found, so users can judge for themselves. Evaluating the deviation happens separately and shapes the opinion.\n\nWhen a test finds deviations, state how many items were tested and the number and nature of the deviations, without minimizing them. Report every deviation, even if the criterion was met. The cause may be added.\n\nConclusions such as \"within the tolerable rate\" and management's responses do not belong in the results.\n\nHere 30 + 20 = 50 days were inspected and 1 had no evidence of review.\n\nSee [Results With and Without Exceptions](/isc/soc-engagements/reporting-on-soc-engagements#results-with-and-without-exceptions).",
       "followups": [
         "Why extend a sample after finding one deviation?",
         "How might the cause be worded in the entry?",
         "Does an exception automatically modify the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00796.mcq-explain-choices": 1,
-    "MCQ-ISC-00796.mcq-concept": 1,
+    "MCQ-ISC-00796.mcq-explain-choices": 2,
+    "MCQ-ISC-00796.mcq-concept": 2,
     "MCQ-ISC-00796.mcq-remember": 1
   }
 }

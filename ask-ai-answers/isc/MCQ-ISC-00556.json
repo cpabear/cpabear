@@ -3,33 +3,33 @@
   "hash": "e18aa2a96dc7",
   "answers": [
     {
-      "id": "MCQ-ISC-00556.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00556.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is classify each kind of data by its sensitivity. Controls start with data classification, because Bear cannot protect data appropriately until it knows how sensitive the data is, and every later control is set by class.\n\n**Encrypt all stored data and every backup with AES.** Encryption is one control for stored data, but it answers only one question. Until Bear knows how sensitive each kind of data is, it cannot tell what else each needs, such as who may see it, how long to keep it, and whether it may leave the organization.\n\n**Write DLP rules for each kind of data it holds.** DLP rules must track the classification scheme, because a DLP tool protects only the kinds of data it is set to recognize. Rules written before the classes exist will leave gaps.\n\n**Set a retention period for each type of record.** A retention schedule sets how long each class of data is kept, so the classes have to exist before the schedule can be written.\n\n**Classify each kind of data by its sensitivity.** This is the answer. A four-level scheme ranks data by the harm disclosure would cause: Bear's marketing materials are public, its unreleased financial statements confidential, and its customer and employee personal data restricted. Once each kind has a level, Bear can set controls for each activity by class.\n\nEach wrong choice is a real control that belongs later in the sequence. The phrase \"has not yet decided how sensitive each kind of data is\" is the clue that classification comes first.",
+      "text": "The answer is Classify each kind of data by its sensitivity. Bear cannot protect data properly until it knows how sensitive it is, and later controls are set by class.\n\n**Encrypt all stored data and every backup with AES.** Encryption is a sound control, but it does not say who may see each kind of data or how long to keep it.\n\n**Write DLP rules for each kind of data it holds.** DLP rules follow the classification scheme, so the classes must come first.\n\n**Set a retention period for each type of record.** Retention periods are set for classes of data, which do not yet exist.\n\n**Classify each kind of data by its sensitivity.** This is the answer. A four-level scheme ranks data by the harm disclosure would cause. Marketing materials are public, unreleased financial statements confidential, and customer and employee personal data restricted.",
       "followups": [
         "What are the four levels in the classification scheme?",
         "Which controls go with collecting personal data?",
         "Where would internal memos fall in the scheme?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00556.mcq-concept.v1",
+      "id": "MCQ-ISC-00556.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where controls over confidential and personal data begin: with data classification.\n\nThe blueprint frames these controls around five activities: collecting, processing, storing, transmitting, and deleting data. Each has its own controls, from notice and consent at collection to secure deletion at the end. But every one of those controls depends on knowing how sensitive the data is. A common four-level scheme ranks data by the harm disclosure would cause:\n\n| Level | Harm if disclosed | Bear's data |\n|---|---|---|\n| Public | None | Marketing materials |\n| Internal | Minor | None in Bear's list (internal memos are the usual example) |\n| Confidential | Significant | Unreleased financial statements |\n| Restricted | Severe | Personal data in customer records and employee files |\n\nOnce data has a level, the rest follows by class: who may access it, whether it is encrypted, how long the retention schedule keeps it, which DLP rules apply, and how it is destroyed. Doing any of those first means guessing at the classes they depend on.\n\nBear has four kinds of data and has not decided how sensitive any of them is. Encryption, DLP rules, and retention periods are all sound controls, but each is set by class, so the first step is to classify each kind of data by its sensitivity. See [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
+      "text": "Controls over collecting, processing, storing, transmitting, and deleting data all depend on knowing how sensitive the data is. A common four-level scheme ranks data by the harm disclosure would cause:\n\n| Level | Harm if disclosed | Bear's data |\n|---|---|---|\n| Public | None | Marketing materials |\n| Internal | Minor | None in Bear's list (internal memos are the usual example) |\n| Confidential | Significant | Unreleased financial statements |\n| Restricted | Severe | Personal data in customer records and employee files |\n\nOnce data has a level, access, encryption, retention, DLP rules, and destruction follow from it. Bear has not ranked its data, so classification comes first.\n\nSee [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
       "followups": [
         "What controls apply when data is transmitted?",
         "Why is keeping data too long a risk?",
         "How do DLP rules depend on classification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00556.mcq-explain-choices": 1,
-    "MCQ-ISC-00556.mcq-concept": 1,
+    "MCQ-ISC-00556.mcq-explain-choices": 2,
+    "MCQ-ISC-00556.mcq-concept": 2,
     "MCQ-ISC-00556.mcq-remember": 1
   }
 }

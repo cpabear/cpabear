@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00711.mcq-concept.v1",
+      "id": "MCQ-REG-00711.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a partner can recognize a loss on a liquidating distribution.\n\nThe idea: a liquidating distribution ends the partner's interest, so all of his outside basis has to go somewhere. Normally it moves into the assets he receives, and no loss is recognized. But some assets have a cap on the basis they can take. If the partner receives only those, the leftover basis cannot move, and it becomes a loss.\n\nThe rule, in order:\n\n1. Cash reduces outside basis first.\n2. Unrealized receivables and inventory take the partnership's basis in them, never more.\n3. Any other property absorbs whatever basis remains.\n4. A loss is recognized only if the partner receives nothing but cash, unrealized receivables, and inventory, and their total is less than his outside basis.\n\nFor Jordan:\n\n| Step | Basis left |\n|---|---:|\n| Outside basis before the distribution | $50,000 |\n| Cash received | (10,000) |\n| Inventory, at the partnership's $15,000 basis | (15,000) |\n| Remaining basis, recognized as a capital loss | $25,000 |\n\nThe inventory's $18,000 fair market value does not matter. Had Jordan also received land, it would have taken the $25,000, and he would have had no loss. That is why the answer is $25,000. See [Liquidating distributions](/reg/taxation-of-entities/general-partnership#liquidating-distributions).",
+      "text": "A liquidating distribution ends the interest, so outside basis normally moves into the assets received. Cash comes first, then unrealized receivables and inventory, which take no more than the partnership's basis. Any other property absorbs what is left. A loss arises only if nothing but cash, receivables, and inventory is received, and their total is less than outside basis.\n\nJordan has $50,000 - $10,000 - $15,000 = $25,000 left over, a capital loss. Had land been received too, it would have absorbed it.\n\nSee [Liquidating distributions](/reg/taxation-of-entities/general-partnership#liquidating-distributions).",
       "followups": [
         "How does a current distribution of inventory differ?",
         "What if Kodiak had liabilities that Jordan shared?",
         "Why does receiving land change the result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00711.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00711.mcq-explain-choices": 1,
-    "MCQ-REG-00711.mcq-concept": 1,
+    "MCQ-REG-00711.mcq-concept": 2,
     "MCQ-REG-00711.mcq-steps": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00042",
+  "hash": "8a6b070bbef6",
+  "answers": [
+    {
+      "id": "TBS-FAR-00042.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An error is corrected by restating prior periods and adjusting opening retained earnings for what the closed years got wrong.\n\n- **Closed years.** Their income now sits in retained earnings, so correct that account, not an old revenue or expense.\n- **Current year.** It is still open, so fix or record its expense directly.\n- **Counterbalancing errors.** Some, such as inventory miscounts, reverse over two years. Once both years close, no entry is needed, but comparative statements are still restated.\n- **Not an error.** A good-faith estimate that later proves off is a change in estimate, recorded when the new information arrives.\n\nFor each finding, ask which years are wrong and which balances are still wrong now. See [Error Corrections](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections).",
+      "followups": [
+        "What is a counterbalancing error?",
+        "How is a prior period adjustment reported?",
+        "When does a revised estimate become an error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00042.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Panel saw (entry 1).** Straight-line depreciation is $90,000 ÷ 6 = $15,000 a year. Restore the cost and record three years of depreciation, including Year 3. Retained earnings is understated by the $90,000 expensed less two years of depreciation, or $60,000.\n\n```journal\nDr. Equipment[a] 90,000\nDr. Depreciation expense[x] 15,000\nCr. Accumulated depreciation[ca] 45,000\nCr. Retained earnings[e] 60,000\n```\n\n2. **Double count (entry 2).** The $24,000 overstated Year 1 income and reversed in Year 2. Both years are closed: No Entry Required.\n3. **Goods in transit (entry 3).** Title passed at shipment, so the missed goods understated Year 2 income. Debit Inventory and credit Retained earnings for $18,000.\n4. **Wages (entry 4).** The Year 2 expense was charged to Year 3. Debit Retained earnings and credit Wages expense for $12,000.\n5. **Insurance (entry 5).** The $36,000 covers 36 months, so $1,000 a month. Year 2 should bear $6,000, not $36,000. Year 3 bears $12,000, and $18,000 stays prepaid.\n\n```journal\nDr. Prepaid insurance[a] 18,000\nDr. Insurance expense[x] 12,000\nCr. Retained earnings[e] 30,000\n```\n\n6. **Lawsuit (entry 6).** The accrual was a best estimate, so the extra $15,000 is a Year 3 change in estimate: No Entry Required.\n7. **Year 2 net income (B2).** Start at $380,000 reported. Take out saw depreciation and wages, and add back the count reversal, transit goods, and excess premium: $380,000 - $15,000 + $24,000 + $18,000 - $12,000 + $30,000 = $425,000.\n8. **January 1, Year 2 (B3).** Only Year 1 errors count. The saw adds $90,000 - $15,000 = $75,000, and the double count removes $24,000: $1,150,000 + $75,000 - $24,000 = $1,201,000.\n9. **December 31, Year 2 (B4).** Start from the restated opening balance, add the restated income, and subtract the dividends: $1,201,000 + $425,000 - $100,000 = $1,526,000.",
+      "followups": [
+        "Why does the double count still affect restated Year 2?",
+        "Why credit retained earnings instead of an expense?",
+        "Why isn't the settlement's extra loss restated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00042.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Internal Audit Findings.** Each finding matches one journal entry. For each, note the dates, the amount, and how it was recorded. Decide which years are wrong, whether any balance is still wrong, and whether it was an error at all. These also drive the restated Year 2 column. The findings are not yet corrected.\n\n**Insurance Policy Declarations.** This is for entry 5. Use the policy period and the premium to spread the cost by month. The liability limit and deductible change nothing.\n\n**Statement of Retained Earnings.** This is for the restated column. Start from its opening retained earnings, net income, and dividends, then adjust for the findings that touch each one.",
+      "followups": [
+        "How do I know whether an error has reversed itself?",
+        "How is a prepaid premium allocated over time?",
+        "What does restating comparative statements involve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00042.tbs-concept": 1,
+    "TBS-FAR-00042.tbs-steps": 1,
+    "TBS-FAR-00042.tbs-exhibits": 1
+  }
+}

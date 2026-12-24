@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00768.mcq-steps.v1",
+      "id": "MCQ-REG-00768.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Decide whether the machine was destroyed or damaged.** The fire completely destroyed it.\n2. **Measure the loss before insurance.** For destroyed business property, use adjusted basis: $30,000. The $25,000 value does not matter.\n3. **Subtract the insurance.** $30,000 - $10,000 = $20,000.\n4. **Apply any floor.** None. A corporation's business casualty loss has no $100 floor and no 10%-of-AGI limit.\n\nKodiak deducts $20,000 as an ordinary loss. Between the $10,000 of insurance and the $20,000 deduction, the machine's whole $30,000 basis is recovered. Had the machine only been damaged, step 2 would instead use the lesser of the decline in value and the adjusted basis.\n\nOn the exam, the word \"completely\" (or \"destroyed\") is the signal. It switches the measure to adjusted basis and makes the value just before the casualty a distractor.",
+      "text": "1. **Classify the loss.** The machine was completely destroyed.\n2. **Measure it.** For destroyed business property, use adjusted basis, $30,000. The $25,000 value does not matter.\n3. **Subtract insurance.** $30,000 - $10,000 = **$20,000**.\n4. **Apply floors.** None. A corporation has no $100 floor or 10%-of-AGI limit.\n\nIf the machine had only been damaged, you would use the lesser of the drop in value and the basis.",
       "followups": [
         "What if the machine's adjusted basis were $20,000?",
         "What if the insurer paid nothing?",
         "What if the machine was only damaged, falling to $10,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00768.mcq-explain-choices": 1,
     "MCQ-REG-00768.mcq-concept": 1,
-    "MCQ-REG-00768.mcq-steps": 1
+    "MCQ-REG-00768.mcq-steps": 2
   }
 }

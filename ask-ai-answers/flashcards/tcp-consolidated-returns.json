@@ -65,9 +65,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-consolidated-returns.combined-member-ownership.card-steps.v1",
+          "id": "tcp-consolidated-returns.combined-member-ownership.card-steps.v2",
           "preset": "card-steps",
-          "text": "Assume each percentage is of both the votes and the value.\n\n1. **Find the parent's direct holding.** The common parent must itself own at least 80% of one corporation. Polar owns 90% of Cub Supply, so Cub Supply is a member.\n2. **Add up the members' holdings in the next company.** Polar owns 30% of Honey Supply and Cub Supply, now a member, owns 55%: 30% + 55% = 85%. That is at least 80%, so Honey Supply is a member too.\n\n**Both can join.** The usual slip is to multiply down the chain, as if only Polar's economic share counted: 30% + (90% × 55%) = 79.5%, which wrongly fails. The law adds the full holdings of each member.",
+          "text": "Assume each percentage covers both votes and value.\n\n1. **Test the parent's direct holding.** Polar owns 90% of Cub Supply, at least the 80% required, so Cub Supply is a member.\n2. **Add the members' holdings in Honey Supply:** 30% + 55% = 85%. That meets 80%, so it joins too.\n\nDo not multiply down the chain: 30% + (90% × 55%) = 79.5% would wrongly fail.",
           "followups": [
             "Why is Cub Supply's 55% not reduced to 49.5%?",
             "What if Cub Supply sold a tenth of its shares?",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "tcp-consolidated-returns.combined-member-ownership.card-plain": 1,
-        "tcp-consolidated-returns.combined-member-ownership.card-steps": 1,
+        "tcp-consolidated-returns.combined-member-ownership.card-steps": 2,
         "tcp-consolidated-returns.combined-member-ownership.card-matters": 1
       }
     },
@@ -676,9 +676,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-consolidated-returns.group-capital-netting.card-steps.v1",
+          "id": "tcp-consolidated-returns.group-capital-netting.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Net the group's §1231 items.** All members count together: $60,000 - $10,000 = $50,000.\n2. **Decide its character.** It is a net gain, and there are no §1231 losses in the last five years to turn it into ordinary income. So the $50,000 is treated as a long-term capital gain.\n3. **Net it with the group's capital items.** Bear Co.'s capital loss joins here: $50,000 - $40,000 = **$10,000** of consolidated capital gain net income.\n\nThe usual slip is to stop at each company. Bear Co. alone has a $40,000 capital loss and no gains, so it looks as if the loss must carry over and $50,000 is taxed. The netting belongs to the group.",
+          "text": "1. **Net the group's §1231 items:** $60,000 - $10,000 = $50,000.\n2. **Decide its character.** It is a net gain with no §1231 losses in the last five years, so it is a long-term capital gain.\n3. **Net it with Bear Co.'s capital loss:** $50,000 - $40,000 = **$10,000** of consolidated capital gain net income.\n\nDo not stop company by company. Bear Co.'s loss offsets the subsidiaries' gain.",
           "followups": [
             "What if Bear's capital loss were $70,000?",
             "How would a $20,000 prior loss change the result?",
@@ -702,7 +702,7 @@
       ],
       "versions": {
         "tcp-consolidated-returns.group-capital-netting.card-plain": 1,
-        "tcp-consolidated-returns.group-capital-netting.card-steps": 1,
+        "tcp-consolidated-returns.group-capital-netting.card-steps": 2,
         "tcp-consolidated-returns.group-capital-netting.card-matters": 1
       }
     },

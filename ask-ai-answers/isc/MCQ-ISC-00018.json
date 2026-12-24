@@ -3,33 +3,33 @@
   "hash": "ebc06d6d19e9",
   "answers": [
     {
-      "id": "MCQ-ISC-00018.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00018.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Polar's board and management stay accountable for governing its cloud use. The central message of COSO's *Enterprise Risk Management for Cloud Computing* is that outsourcing the technology does not outsource accountability.\n\n**Accountability for risks in the layers the provider runs passes to the provider.** This is the misconception the guidance corrects. The provider will operate the hardware, operating systems, and database software, but Polar remains responsible for the risks of its cloud use, including the risks in those layers.\n\n**The guidance applies the 17 principles of COSO's internal control framework.** The guidance applies COSO's 2017 enterprise risk management framework, *Enterprise Risk Management: Integrating with Strategy and Performance*, working through its five components and 20 principles. The 17 principles belong to COSO's internal control framework, a different framework.\n\n**Polar's board and management stay accountable for governing its cloud use.** This is the answer. The board and management must still decide whether cloud use fits Polar's strategy and risk appetite, oversee provider and concentration risk, data location, and contract terms, and keep monitoring the provider.\n\n**A SOC 2 report from the provider ends Polar's need to monitor cloud risks.** A SOC report is one source of information for monitoring, not a substitute for it. Management still reviews the reports and service levels and reassesses cloud risks as the business and the provider change.\n\nHow much of the stack the provider runs does not change the answer. Accountability stays with Polar under every service model.",
+      "text": "The answer is that Polar's board and management stay accountable for governing its cloud use. COSO's guidance says that outsourcing the technology does not outsource accountability.\n\n**Accountability for risks in the layers the provider runs passes to the provider.** The provider operates those layers, but Polar remains responsible for the risks of its cloud use.\n\n**The guidance applies the 17 principles of COSO's internal control framework.** It applies COSO's 2017 enterprise risk management framework, with five components and 20 principles. The 17 principles belong to the internal control framework.\n\n**Polar's board and management stay accountable for governing its cloud use.** This is the answer. They must decide whether cloud use fits strategy and risk appetite, oversee provider and contract risks, and keep monitoring.\n\n**A SOC 2 report from the provider ends Polar's need to monitor cloud risks.** A SOC report is one input to monitoring. Management still reviews service levels and reassesses risks.",
       "followups": [
         "What are the five components of the ERM framework?",
         "What governance questions should Polar's board ask?",
         "How should management use the provider's SOC reports?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00018.mcq-concept.v1",
+      "id": "MCQ-ISC-00018.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests COSO's view of cloud governance in *Enterprise Risk Management for Cloud Computing* (2021).\n\nThe idea in plain English: a company can hire someone else to run its technology, but it cannot hire someone else to be responsible for the results. If the provider has an outage or a breach, Polar's financial reporting suffers, and Polar's board and management answer for it.\n\nThe guidance applies COSO's 2017 enterprise risk management (ERM) framework, *Enterprise Risk Management: Integrating with Strategy and Performance*, to two things: the decision to use cloud services and the ongoing oversight of them. It works through the framework's five components and 20 principles one by one, offers a roadmap for adopting cloud computing, and describes the roles and responsibilities involved. Its central message is that outsourcing the technology does not outsource accountability.\n\nIn practice, that accountability means asking a handful of governance questions:\n\n- Does the cloud strategy support Polar's objectives, within the board's risk appetite?\n- What happens if the provider has an outage, raises prices, or fails, and how hard would it be to leave?\n- Where is the data stored and processed, and does that satisfy the law?\n- Do the contracts cover service levels, incident notification, SOC reports, and an exit plan?\n- Can business units sign up for cloud services without IT, legal, or finance knowing?\n- Does management keep reviewing SOC reports and service levels?\n\nSo the statement consistent with COSO's guidance is that Polar's board and management stay accountable for governing its cloud use. See [COSO Guidance on Cloud Computing Governance](/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance).",
+      "text": "A company can hire someone to run its technology, but not to answer for the results. If the provider has a breach or an outage, Polar's board and management are still accountable.\n\nCOSO's *Enterprise Risk Management for Cloud Computing* (2021) applies its 2017 enterprise risk management framework to deciding on and overseeing cloud use. It asks, for example:\n\n- Does cloud use fit strategy and risk appetite?\n- What if the provider fails or raises prices, and how hard is leaving?\n- Where is data stored, and is that lawful?\n- Do contracts cover service levels, incident notice, and exit?\n- Is management still monitoring the provider?\n\nSee [COSO Guidance on Cloud Computing Governance](/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance).",
       "followups": [
         "How does COSO's guidance treat vendor lock-in?",
         "What is shadow IT in cloud governance?",
         "Why does data location matter for cloud governance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00018.mcq-explain-choices": 1,
-    "MCQ-ISC-00018.mcq-concept": 1,
+    "MCQ-ISC-00018.mcq-explain-choices": 2,
+    "MCQ-ISC-00018.mcq-concept": 2,
     "MCQ-ISC-00018.mcq-remember": 1
   }
 }

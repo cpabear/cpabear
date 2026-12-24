@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00002",
+  "hash": "f9e2f1b964af",
+  "answers": [
+    {
+      "id": "TBS-TCP-00002.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The amount you may contribute to an IRA and the amount you may deduct or put in a Roth are tested separately.\n\n- **Contribution limit.** One limit covers all of a person's traditional and Roth IRAs, with a catch-up at 50. It cannot exceed taxable compensation, and joint filers may combine compensation.\n- **Traditional deduction.** It phases out only if the person or a spouse is covered by a workplace plan. The range depends on who is covered.\n- **Roth contribution.** It phases out by modified AGI and filing status, whatever plans exist.\n- **Nondeductible amount.** Contributing within the limit but beyond the deductible amount gives basis.\n\nEach family member here needs a separate test of coverage and income. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
+      "followups": [
+        "What makes someone an active participant?",
+        "Can a spouse with little pay contribute to an IRA?",
+        "How is IRA basis recovered later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00002.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Callum (first table, B2).** Form W-2 shows Callum is covered. The limit at 52 is $7,500 + $1,100 = $8,600. Joint income of $137,000 is $8,000 into the $20,000 range, so the reduction is $8,600 × $8,000 ÷ $20,000 = $3,440. Enter $5,160.\n2. **Marisa (B3).** She is not covered, but Callum is, so her range starts at $242,000. At $137,000 she deducts the full $7,500, using the couple's combined pay.\n3. **Jasper (B4).** His 403(b) makes him covered. His $85,000 is $4,000 into the $10,000 single range: $7,500 × $4,000 ÷ $10,000 = $3,000 reduction. Enter $4,500.\n4. **Noor (B5).** She has no workplace plan and is single, so no income limit applies. Enter $7,500.\n5. **Callum's Roth (second table, B2).** The two IRA types share his limit: $8,600 - $5,160 = $3,440. Joint income is below the Roth phase-out.\n6. **Noor's Roth (second table, B3).** Her $160,000 is $7,000 into the $15,000 single range: $7,500 × $7,000 ÷ $15,000 = $3,500 reduction. Enter $4,000.\n7. **Jasper's excess over the deduction (third table, B2).** His $7,500 is within the limit, so the undeducted $3,000 is a nondeductible contribution that gives him basis. It is not an excess contribution.\n8. **Deadline (third table, B3).** Choose April 15, 2027, the return due date. An extension does not move it.",
+      "followups": [
+        "What is Form 8606 used for?",
+        "When does the 6% excise tax apply?",
+        "Could Noor use both a Roth and traditional IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00002.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from Client.** Note each person's age, filing status, modified AGI, and planned IRA type. Ages decide the catch-up amount. Remember that no one has contributed yet for 2026.\n\n**Form W-2 Summaries.** Use the box 13 column to decide who is covered by a workplace plan. Noor has no form, so rely on the email for her. Marisa's wages matter only as part of the combined compensation test. The deferral amounts in box 12 do not change any answer.\n\n**IRA Limits for 2026.** Use the limit and rounding rules for every amount. Match each person to the right phase-out row, using the traditional table for deductions and the Roth table for Roth contributions.",
+      "followups": [
+        "Which phase-out applies when only one spouse is covered?",
+        "How is a reduced limit rounded?",
+        "Does a 401(k) deferral reduce the IRA limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00002.tbs-concept": 1,
+    "TBS-TCP-00002.tbs-steps": 1,
+    "TBS-TCP-00002.tbs-exhibits": 1
+  }
+}

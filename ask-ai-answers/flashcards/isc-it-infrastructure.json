@@ -429,9 +429,9 @@
       "hash": "71be811b46d2",
       "answers": [
         {
-          "id": "isc-it-infrastructure.nist-cloud-characteristics.card-plain.v1",
+          "id": "isc-it-infrastructure.nist-cloud-characteristics.card-plain.v2",
           "preset": "card-plain",
-          "text": "Cloud computing is computing bought the way a household buys electricity. You flip the switch yourself without calling the power company (**self-service**). You can plug in almost any appliance, wherever there is an outlet (**broad access**). The power comes from a grid that serves the whole region, not a generator with your name on it (**pooling**). You can run one lamp or every appliance in the house, and the supply keeps up (**elasticity**). A meter counts what you used, and that is your bill (**measured service**).\n\nIf one of these is missing, such as a fixed server on a one-year lease, it is ordinary hosting rather than cloud.",
+          "text": "Think of electricity. You turn it on yourself (**self-service**), plug in almost anything (**broad access**), draw from a shared grid (**pooling**), use more or less at will (**elasticity**), and pay by the meter (**measured service**). A fixed server on a one-year lease is just hosting.",
           "followups": [
             "How is resource pooling different from rapid elasticity?",
             "Does a private cloud have these characteristics?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "isc-it-infrastructure.nist-cloud-characteristics.card-plain": 1,
+        "isc-it-infrastructure.nist-cloud-characteristics.card-plain": 2,
         "isc-it-infrastructure.nist-cloud-characteristics.card-example": 1,
         "isc-it-infrastructure.nist-cloud-characteristics.card-matters": 1
       }
@@ -523,9 +523,9 @@
       "hash": "d58a15be4875",
       "answers": [
         {
-          "id": "isc-it-infrastructure.choosing-a-service-model.card-plain.v1",
+          "id": "isc-it-infrastructure.choosing-a-service-model.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask what the company needs to control, then buy everything above that point ready-made.\n\nAn old database version has to be installed by someone, and a provider that runs the databases itself offers the versions it chooses. So the company needs a bare virtual server where it can install what it likes. Developers who only want to write programs would rather never see a server, so a ready platform suits them. Payroll works much the same way everywhere, so there is nothing to gain from building it: subscribe to a finished product.\n\nMore control always brings more work, which is why you take only as much as you need.",
+          "text": "Buy as much ready-made as your needs allow. An old database version must be installed by you, so you need a virtual server (**IaaS**). Developers who just want to write code use a ready platform (**PaaS**). Payroll works alike everywhere, so subscribe to a finished product (**SaaS**). More control means more work.",
           "followups": [
             "What work comes with choosing IaaS?",
             "Can a company change the code of a SaaS application?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "isc-it-infrastructure.choosing-a-service-model.card-plain": 1,
+        "isc-it-infrastructure.choosing-a-service-model.card-plain": 2,
         "isc-it-infrastructure.choosing-a-service-model.card-example": 1,
         "isc-it-infrastructure.choosing-a-service-model.card-matters": 1
       }
@@ -641,9 +641,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-it-infrastructure.hybrid-vs-multi-cloud.card-matters.v1",
+          "id": "isc-it-infrastructure.hybrid-vs-multi-cloud.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each word warns of its own trouble. In a **hybrid** setup, data moves between private and public environments, so sensitive records can slip to the shared side. In a **multi-cloud** setup, every provider has its own security settings, contract, and SOC reports, so the danger is that one of them goes unreviewed or is set up wrongly by staff who know the other one better.\n\nIf a report to the board uses the wrong word, the board asks about the wrong risk. A company that calls itself hybrid when it has two public providers may review one provider's SOC report each year and never notice that it needed two.",
+          "text": "Each setup has its own risk. Hybrid risks sensitive data slipping to the shared side. Multi-cloud means each provider has its own settings and SOC reports, so one may go unreviewed. A company calling two public clouds \"hybrid\" may review only one report.",
           "followups": [
             "Does multi-cloud prevent vendor lock-in?",
             "What should be reviewed for each cloud provider?",
@@ -656,7 +656,7 @@
       "versions": {
         "isc-it-infrastructure.hybrid-vs-multi-cloud.card-plain": 1,
         "isc-it-infrastructure.hybrid-vs-multi-cloud.card-example": 1,
-        "isc-it-infrastructure.hybrid-vs-multi-cloud.card-matters": 1
+        "isc-it-infrastructure.hybrid-vs-multi-cloud.card-matters": 2
       }
     },
     {

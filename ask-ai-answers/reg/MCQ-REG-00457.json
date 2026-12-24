@@ -3,33 +3,33 @@
   "hash": "a3bece5ce9c5",
   "answers": [
     {
-      "id": "MCQ-REG-00457.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00457.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a payment under a 2016 decree that was modified in 2022 to raise it. A pre-2019 instrument keeps the old treatment after a later modification unless the modification expressly adopts the new rules, and a change in the amount does not.\n\n**A payment under a decree executed in 2020.** Alimony under an instrument executed after December 31, 2018, is neither deductible by the payor nor included in the payee's income. The stem's other facts (cash, a written decree, an obligation that ends at death) cannot rescue a post-2018 decree.\n\n**A 2016 decree, paid while the former spouses share a home.** The date is right, but a payment counts as alimony only if the spouses do not live in the same household when it is paid. While they share a home, it is not deductible alimony.\n\n**A 2016 decree modified in 2022 to adopt the new rules.** A modification that expressly adopts the new rules moves the payments to the post-2018 treatment: not deductible and not taxable. The original 2016 date no longer controls.\n\n**A 2016 decree modified in 2022 to raise it.** This is the answer. The modification changes only the amount. It does not expressly adopt the new rules, so the decree keeps its pre-2019 treatment, and the payment, which meets the other tests, is deductible by the payor and taxable to the payee.",
+      "text": "The answer is a payment under a 2016 decree that was modified in 2022 to raise it. A pre-2019 decree keeps the old treatment unless a modification expressly adopts the new rules.\n\n**A payment under a decree executed in 2020.** Under an instrument executed after 2018, alimony is neither deductible nor taxable.\n\n**A 2016 decree, paid while the former spouses share a home.** A payment is not alimony while they live in the same household.\n\n**A 2016 decree modified in 2022 to adopt the new rules.** A modification that expressly adopts the new rules ends the deduction, whatever the original date.\n\n**A 2016 decree modified in 2022 to raise it.** This is the answer. Changing only the amount keeps the pre-2019 treatment.",
       "followups": [
         "Must alimony be paid in cash to be deductible?",
         "What if the 2016 decree labeled part as child support?",
         "Is the recipient taxed on the raised payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00457.mcq-concept.v1",
+      "id": "MCQ-REG-00457.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a payment under a divorce decree is deductible alimony. Two kinds of test apply.\n\n**The date test.** Alimony is deductible by the payor and taxable to the payee only under an instrument executed before January 1, 2019. Under a later instrument, it is neither. A pre-2019 instrument that is modified later keeps the old treatment unless the modification expressly adopts the new rules.\n\n**The payment tests.** Under a pre-2019 instrument, a payment is deductible alimony only if:\n\n- it is made in cash (or by check) under a written divorce or separation instrument,\n- the instrument does not label it as something other than alimony,\n- the spouses do not live in the same household when it is paid, and\n- the obligation ends at the payee's death.\n\nRun each payment through both:\n\n| Payment | Result | Why |\n|---|---|---|\n| Under a 2020 decree | Not deductible | Executed after 2018 |\n| 2016 decree, spouses share a home | Not deductible | Same household when paid |\n| 2016 decree, modified to adopt the new rules | Not deductible | The modification expressly adopts the new rules |\n| 2016 decree, modified to raise the amount | Deductible | Pre-2019 decree, and the modification only changes the amount |\n\nOnly the payment under the 2016 decree modified to raise it passes both. See [Alimony](/reg/taxation-of-individuals/adjustments-and-deductions#alimony).",
+      "text": "Alimony is deductible by the payor and taxable to the payee only under an instrument executed before 2019. A later change keeps that treatment unless it expressly adopts the new rules.\n\nUnder a pre-2019 instrument, a payment is alimony only if:\n\n- it is made in cash (or by check) under a written divorce or separation instrument,\n- the instrument does not label it as something other than alimony,\n- the spouses do not live in the same household when it is paid, and\n- the obligation ends at the payee's death.\n\nOnly the 2016 decree raised in 2022 passes both the date and payment tests. See [Alimony](/reg/taxation-of-individuals/adjustments-and-deductions#alimony).",
       "followups": [
         "What if the 2022 modification only extended the payment term?",
         "Is alimony under a 2020 decree taxable to the recipient?",
         "What if the former spouses move apart later in the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00457.mcq-explain-choices": 1,
-    "MCQ-REG-00457.mcq-concept": 1,
+    "MCQ-REG-00457.mcq-explain-choices": 2,
+    "MCQ-REG-00457.mcq-concept": 2,
     "MCQ-REG-00457.mcq-remember": 1
   }
 }

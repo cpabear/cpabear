@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00009",
+  "hash": "23c3464e324c",
+  "answers": [
+    {
+      "id": "TBS-AUD-00009.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "General IT controls support automated controls by keeping programs and data unchanged except as authorized.\n\n- **General IT controls.** They manage access, program and other changes, and IT operations. Application controls, such as a credit check, work inside one business process.\n- **Deficiency in design.** A needed control is missing, or the control would not meet its objective even if followed.\n- **Deficiency in operation.** A sound control is not carried out as designed.\n- **Reliance.** One test of an automated control covers a year only if general IT controls show it was not changed or bypassed.\n\nFenwick's results decide whether one September test is enough. See [General IT Controls](/aud/internal-control/information-technology-controls#general-it-controls).",
+      "followups": [
+        "How do design and operating deficiencies differ?",
+        "Why do automated controls depend on change controls?",
+        "What is an application control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00009.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Terminated accounts (B2, C2).** Removing leavers' accounts is part of managing access. The IT Controls Testing Summary shows a sound design, but 6 of 25 accounts stayed active late, so this is a deficiency in operation.\n2. **Program changes (B3, C3).** Approving and moving changes is managing program and other changes. Programmers can move their own changes into production with no comparison to approvals, so this is a deficiency in design.\n3. **Backups (B4, C4).** Backups and restore tests are part of managing IT operations. The restore test was skipped in the third and fourth quarters, so this is a deficiency in operation.\n4. **Credit limit (B5, C5).** This check works inside order entry, so it is an application control, not a general IT control. The September test orders behaved correctly, so no deficiency is identified.\n5. **Database administrators (B6, C6).** Controlling direct data changes is part of managing access. The protected log and the controller's reviews worked, so no deficiency is identified.\n6. **Reliance on the automated controls (second table, B2).** Unapproved program changes could go unnoticed, so one September test says nothing about other months. Do not rely on one test of each automated control; test the controls more extensively or obtain the evidence substantively.",
+      "followups": [
+        "Why don't approved sample changes settle program change risk?",
+        "How does late account removal create risk?",
+        "What substantive evidence could replace control reliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00009.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**IT Environment.** Note that Fenwick has heavily modified its ERP and has its own programmers. The two automated controls, the credit-limit check and the three-way match, were each tested once, in September. The plan to rely on general IT controls for the whole year drives the second table.\n\n**IT Controls Testing Summary.** For each row, read the description to choose the kind of control, then the results to evaluate it. Ask what each control is meant to prevent. Check whether it is designed to do that, and whether it was carried out as described, including how often and for how long. Also ask who can bypass it.",
+      "followups": [
+        "What are the three kinds of general IT controls?",
+        "When can one test cover the whole year?",
+        "How does an auditor test an automated control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00009.tbs-concept": 1,
+    "TBS-AUD-00009.tbs-steps": 1,
+    "TBS-AUD-00009.tbs-exhibits": 1
+  }
+}

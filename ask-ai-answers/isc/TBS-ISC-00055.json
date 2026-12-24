@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00055",
+  "hash": "2d69d4b17709",
+  "answers": [
+    {
+      "id": "TBS-ISC-00055.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A firewall applies the first rule that matches a packet, so both the rules and their order decide what gets through.\n\n- **Order.** A rule placed after a broader rule that matches the same traffic never takes effect.\n- **Default deny.** The last rule should block everything not permitted above it.\n- **Least privilege.** Name specific sources, destinations, and services, and open only what is needed.\n- **Administration.** Route remote administration through a controlled jump host.\n- **Cleartext and logging.** Avoid protocols that send passwords unencrypted, and log matching traffic.\n\nHere, test each rule against the standard, then trace each packet from the top down. See [Firewall Types](/isc/security/mitigation#firewall-types).",
+      "followups": [
+        "What is default deny?",
+        "Why does rule order matter in a firewall?",
+        "What is a jump host?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00055.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Rules 1 and 2 (first table, B2, B3).** Each admits only the internet traffic that 3.4 allows, to the named server, with logging. Both comply.\n2. **Rules 3 and 4 (B4, B5).** Rule 3 has logging off, which breaks 3.8. Rule 4 uses only JUMP-01 for SSH and RDP, so it complies.\n3. **Rule 5 (B6).** It allows RDP to servers from the IT staff VLAN, not only the jump host.\n4. **Rule 6 (B7).** It opens the claims database to the internet, which 3.4 does not allow.\n5. **Rule 7 (B8).** The rule permits TCP 23, which is Telnet. Requirement 3.6 bans it because it sends passwords in cleartext.\n6. **Rule 8 (B9).** Its service is Any, which 3.3 allows only in the last rule.\n7. **Rule 9 (B10).** Threat list addresses are internet addresses, so rule 1 matches them first. Rule 9 never takes effect.\n8. **Rule 10 (B11).** It permits everything left over, instead of denying it as 3.2 requires.\n9. **Threat list packet (second table, B2).** It is to WEB-01 on TCP 443, so rule 1 permits it first.\n10. **Packet to APP-02 (B3).** No rule from 1 to 9 matches this source and service, so rule 10 permits it.",
+      "followups": [
+        "Where should the threat list rule go?",
+        "How does the jump host protect servers?",
+        "Why is Telnet unsafe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00055.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Network Security Standard.** These are the tests for the first table. Read each requirement's exact scope: which source, destination, or service it covers, and which rule may use Any.\n\n**Network Objects.** Use this to see what each rule and packet really covers. Note which zone each server is in, and what the Internet and ThreatList objects include.\n\n**Firewall Rule Base.** Check each rule's source, destination, service, action, and log setting. Keep the order in mind for both tables, because the first matching rule applies. Compare each rule's hit count with its purpose. Weigh the engineer's note about rule 10 against the standard's requirement for the last rule.",
+      "followups": [
+        "How does a firewall choose which rule applies?",
+        "What does the DMZ separate?",
+        "Why should every rule log its traffic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00055.tbs-concept": 1,
+    "TBS-ISC-00055.tbs-steps": 1,
+    "TBS-ISC-00055.tbs-exhibits": 1
+  }
+}

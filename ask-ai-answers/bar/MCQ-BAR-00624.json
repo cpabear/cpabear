@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00624.mcq-concept.v1",
+      "id": "MCQ-BAR-00624.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two asset acquisition rules: cost allocated by relative fair value, and in-process research and development expensed.\n\n**The allocation.** An asset acquisition records assets at cost, not fair value. The cost, the price plus the transaction costs, is spread over the assets in proportion to their fair values. Here the cost is below fair value ($1,020,000 against $1,200,000), but no gain arises: the allocation simply uses up the cost.\n\n**IPR&D.** In a business combination, acquired in-process research and development is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned. In an asset acquisition, it is expensed unless it has an alternative future use.\n\n| | Business combination | Asset acquisition |\n|---|---|---|\n| Legal costs | Expensed | Part of the cost |\n| IPR&D with no alternative future use | Capitalized at fair value | Expensed at its share of cost |\n| Price below fair value | Bargain purchase gain | No gain; cost is allocated |\n\n| Asset | Fair value | Share | Allocated cost | Treatment |\n|---|---:|---:|---:|---|\n| Equipment | $300,000 | 25% | $255,000 | Capitalized |\n| IPR&D project | 900,000 | 75% | 765,000 | Expensed |\n| Total | $1,200,000 | 100% | $1,020,000 | |\n\nSo Polar expenses $765,000 on April 1, Year 1. See [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
+      "text": "An asset acquisition records assets at cost, the price plus transaction costs, spread by relative fair value. A price below fair value creates no gain.\n\nIn-process R&D is expensed in an asset acquisition unless it has an alternative future use.\n\n| | Business combination | Asset acquisition |\n|---|---|---|\n| Legal costs | Expensed | Part of the cost |\n| IPR&D with no alternative future use | Capitalized at fair value | Expensed at its share of cost |\n| Price below fair value | Bargain purchase gain | No gain; cost is allocated |\n\nSo Polar expenses the project's share of cost, not its fair value.\n\nSee [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
       "followups": [
         "What happens to IPR&D after a business combination?",
         "How would a business combination record this purchase?",
         "Why is the equipment recorded below its fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00624.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00624.mcq-explain-choices": 1,
-    "MCQ-BAR-00624.mcq-concept": 1,
+    "MCQ-BAR-00624.mcq-concept": 2,
     "MCQ-BAR-00624.mcq-steps": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00048",
+  "hash": "52364bc9eef5",
+  "answers": [
+    {
+      "id": "TBS-ISC-00048.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A SOC 2 Type 2 report says exactly what was examined, over what period, and with what opinion. Its parts turn on these rules.\n\n- **Carve-out.** The subservice organization is identified, its assumed controls are listed, and they are not tested.\n- **CUECs.** They are not tested, and the opinion assumes they operate.\n- **Other information.** Management's response gets no opinion.\n- **Qualified opinion.** A material but confined failure is stated with \"except for\" wording.\n- **Date.** The report is dated no earlier than when sufficient evidence, including management's signed assertion, is in hand.\n\nFor Ferrisgate, check each passage against the engagement's facts. See [The Service Auditor's Report](/isc/soc-engagements/reporting-on-soc-engagements#the-service-auditors-report).",
+      "followups": [
+        "When would the opinion be adverse instead of qualified?",
+        "Why is the SOC 2 report restricted?",
+        "What is a disclaimer of opinion used for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00048.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The engagement facts come from the Engagement Completion Memo, and the failure from the Summary of A1.2 Exception.\n\n1. **\"throughout the period January 1\".** A Type 2 covers a period, the calendar year, so keep the original text.\n2. **\"Ferrisgate uses Cirrane\".** Cirrane is carved out. Say the description presents Ferrisgate's controls and the types of controls assumed at Cirrane, and the examination did not extend to Cirrane's controls.\n3. **\"We tested the complementary\".** No user entity controls were tested. Say they are necessary to achieve the commitments, were not included in the examination, and were not evaluated.\n4. **\"It has been subjected\".** Management's response is other information: it has not been subjected to examination procedures, and no opinion is expressed.\n5. **\"attestation standards\".** A SOC 2 is an AICPA attestation engagement, so keep the original text.\n6. **\"controls were not suitably\".** The review was designed well but not performed. Say controls did not operate effectively throughout the period for A1.2.\n7. **\"Management assigned a new\".** Remediation is management's statement, so delete the text.\n8. **\"in all material respects\".** The failure is material but confined, so use \"except for the effects of the matter described in the preceding paragraph, in all material respects,\".\n9. **\"is intended solely\".** The list of specified parties for a SOC 2 report is correct, so keep the original text, which says the report is intended solely for them.\n10. **\"February 20\".** The signed assertion arrived March 4, so date the report March 4, Year 3.",
+      "followups": [
+        "Why doesn't the fix in October change the opinion?",
+        "Why is this a failure of operation, not design?",
+        "What if Cirrane had agreed to take part?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00048.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Completion Memo.** Check the period, the categories, and Cirrane's method against the scope and Cirrane passages. Check the user entity passage against what was tested. The conclusions guide the opinion passages. The Section V note is for the other information passage. Use the key dates for the report date. The standards and restricted use passages rest on the type of engagement.\n\n**Summary of A1.2 Exception.** This is for the passages about the matter. Note what the control says, what failed, for how long, and whether it is a problem of design or of operation.\n\n**Section V: Management's Response.** Check whose statements these are and whether the report should repeat them. Compare them with the draft's sentence that begins \"Management assigned a new\".",
+      "followups": [
+        "What does a service auditor do with other information?",
+        "Who are the specified users of a SOC 2 report?",
+        "What determines the date of a service auditor's report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00048.tbs-concept": 1,
+    "TBS-ISC-00048.tbs-steps": 1,
+    "TBS-ISC-00048.tbs-exhibits": 1
+  }
+}

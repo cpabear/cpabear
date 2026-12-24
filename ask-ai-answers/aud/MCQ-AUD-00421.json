@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00421.mcq-concept.v1",
+      "id": "MCQ-AUD-00421.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines hand-offs between systems with timing, one of the design questions.\n\nWhenever transactions move from one system to another, some can be lost or rejected. An interface error log captures the rejects, and a review of the log that corrects each one is a sensible control over the completeness of what reaches the ledger.\n\nBut a control is effectively designed only if, operated as prescribed, it can prevent, or detect and correct, a material misstatement. Detection that comes after the statements are prepared is too late to correct them. That is the timing question: does the control operate early and often enough for errors to be corrected before they reach the statements?\n\nKodiak's review against the design questions:\n\n| Design question | Kodiak's error-log review |\n|---|---|\n| Coverage | Every rejected shipment |\n| Performer | Billing supervisor, independent of shipping |\n| Follow-up | Every record corrected |\n| Timing | About three weeks after each month's close, corrected in the following month |\n\nThe timing gap matters most at year-end. Shipments rejected in late December would be corrected after the year closes, so they would be missing from the year-end revenue and receivables, a completeness and cutoff misstatement. Because the gap lies in how the control is set up, not in a failure to perform it, it is a design weakness. See [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).",
+      "text": "An interface can lose or reject transactions when data moves between systems. Reviewing the error log and correcting rejects is a sensible completeness control.\n\nBut a control must work early and often enough to fix errors before they reach the statements. That is **timing**.\n\nKodiak's review covers everything, uses an independent performer, and follows up on each record. It is simply too late: corrections land in the next month, so year-end rejects would be missing from revenue and receivables, a completeness and cutoff problem.\n\nSee [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).",
       "followups": [
         "What should Kodiak change to fix the timing?",
         "What substantive work covers late-December shipments?",
         "Which design question did Sloth's 15% match fail?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00421.mcq-explain-choices": 1,
-    "MCQ-AUD-00421.mcq-concept": 1,
+    "MCQ-AUD-00421.mcq-concept": 2,
     "MCQ-AUD-00421.mcq-remember": 1
   }
 }

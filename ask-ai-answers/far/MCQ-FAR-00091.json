@@ -3,33 +3,33 @@
   "hash": "82d14ce758eb",
   "answers": [
     {
-      "id": "MCQ-FAR-00091.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00091.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A patent with eight years of remaining legal life.\" Only an asset that is amortized is reported net of accumulated amortization, and of these four, only a finite-lived intangible is amortized.\n\n**A patent with eight years of remaining legal life.** This is the answer. A patent has a finite life, so its cost is amortized over the years it benefits Bear, and the balance sheet reports it net of accumulated amortization, like the chapter's other finite-lived examples, copyrights and customer lists.\n\n**A trademark Bear expects to keep renewing indefinitely.** This treats every intangible as amortized. A trademark the company expects to renew indefinitely is an indefinite-lived intangible: it is not amortized but is tested for impairment at least annually.\n\n**Goodwill from Bear's acquisition of Polar Co.** This applies the alternative open to other entities. Private companies and not-for-profit entities may elect to amortize goodwill over 10 years or less, but Bear is a public business entity, which does not amortize goodwill. It reports goodwill separately and tests it for impairment.\n\n**Land on which Bear's headquarters building stands.** Land is property, plant, and equipment with an unlimited useful life, so it is neither depreciated nor amortized. The building on it is depreciated, and that is reported net of accumulated depreciation, not amortization.\n\nThe phrase \"public business entity\" in the stem is there to settle the goodwill choice, and \"eight years of remaining legal life\" is there to show the patent's life is limited.",
+      "text": "The answer is \"A patent with eight years of remaining legal life.\" Only a finite-lived intangible is amortized.\n\n**A patent with eight years of remaining legal life.** This is the answer. Its limited life means it is amortized.\n\n**A trademark Bear expects to keep renewing indefinitely.** It has an indefinite life, so it is not amortized. It is tested for impairment.\n\n**Goodwill from Bear's acquisition of Polar Co.** A public business entity does not amortize goodwill. Only private companies and not-for-profits may elect to.\n\n**Land on which Bear's headquarters building stands.** Land has an unlimited life. It is neither depreciated nor amortized.",
       "followups": [
         "How would a private company report the goodwill?",
         "When would the trademark's carrying amount be reduced?",
         "How is property, plant, and equipment presented by class?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00091.mcq-concept.v1",
+      "id": "MCQ-FAR-00091.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which noncurrent assets are amortized, and so which are reported net of accumulated amortization.\n\nAmortization spreads the cost of an intangible asset over a limited life, the way depreciation does for a building or equipment. An intangible with no foreseeable end to its life has nothing to spread its cost over, so it is not amortized; it is tested for impairment instead.\n\nThe chapter sorts the assets this way:\n\n| Asset | Amortized? | Balance sheet treatment |\n|---|---|---|\n| Finite-lived intangible (patent, copyright, customer list) | Yes | Reported net of accumulated amortization |\n| Indefinite-lived intangible (trademark renewed indefinitely) | No | Tested for impairment at least annually |\n| Goodwill of a public business entity | No | Reported separately, tested for impairment |\n| Land | No | Property, plant, and equipment, not depreciated |\n\nPrivate companies and not-for-profit entities may elect to amortize goodwill over 10 years or less, but Bear is a public business entity, so that option does not apply.\n\nBear's patent has eight years of legal life left, so its life is limited and it is amortized. It is the only one of the four reported net of accumulated amortization. See [Noncurrent Assets](/far/financial-statement-presentation/balance-sheet#noncurrent-assets).",
+      "text": "Amortization spreads an intangible's cost over a limited life. An intangible with no foreseeable end is not amortized.\n\n| Asset | Amortized? | Balance sheet treatment |\n|---|---|---|\n| Finite-lived intangible (patent, copyright, customer list) | Yes | Reported net of accumulated amortization |\n| Indefinite-lived intangible (trademark renewed indefinitely) | No | Tested for impairment at least annually |\n| Goodwill of a public business entity | No | Reported separately, tested for impairment |\n| Land | No | Property, plant, and equipment, not depreciated |\n\nBear is public, so the private-company goodwill option does not apply. See [Noncurrent Assets](/far/financial-statement-presentation/balance-sheet#noncurrent-assets).",
       "followups": [
         "What makes a trademark indefinite-lived rather than finite-lived?",
         "Why is goodwill reported separately from other intangibles?",
         "Is accumulated amortization shown on the face of the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00091.mcq-explain-choices": 1,
-    "MCQ-FAR-00091.mcq-concept": 1,
+    "MCQ-FAR-00091.mcq-explain-choices": 2,
+    "MCQ-FAR-00091.mcq-concept": 2,
     "MCQ-FAR-00091.mcq-remember": 1
   }
 }

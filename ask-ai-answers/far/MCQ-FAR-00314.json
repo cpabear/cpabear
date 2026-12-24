@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00314.mcq-concept.v1",
+      "id": "MCQ-FAR-00314.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two ideas together: cash received before performing is a liability, and a liability is split between current and noncurrent by when it will be settled.\n\n**Customer advances are liabilities.** When Polar collects for issues it has not delivered, it owes the subscribers those issues or their money back. The advance is unearned revenue (a contract liability) and moves to revenue as Polar delivers.\n\n**The classification rule.** A liability is current to the extent the company expects to settle it within one year of the balance sheet date or the operating cycle, whichever is longer. Unearned revenue is settled by performing, so the part Polar will earn in the next 12 months is current, and the rest is noncurrent.\n\nApplied to Polar:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 720,000\nCr. Unearned subscription revenue[l] 720,000\n```\n\n```journal\nDec 31, Year 1\nDr. Unearned subscription revenue[l] 240,000\nCr. Subscription revenue[r] 240,000\n```\n\nThat leaves $480,000 unearned. The Year 2 issues, $240,000, will be delivered within a year, so they are current. The Year 3 issues, $240,000, are noncurrent. So the answer is $240,000; $240,000. The chapter's Cub Entertainment example splits a two-year pass the same way. See [Customer Advances and Refundable Deposits](/far/liabilities/current-liabilities-and-contingencies#customer-advances-and-refundable-deposits).",
+      "text": "**Advances are liabilities.** When Polar is paid for issues not yet delivered, it owes the issues or a refund. That unearned revenue moves to revenue as issues are delivered.\n\n**Classification.** A liability is current to the extent it is expected to be settled within one year of the balance sheet date or the operating cycle, whichever is longer. Unearned revenue is settled by performing. So the part earned in the next 12 months is current, and the rest is noncurrent.\n\nSee [Customer Advances and Refundable Deposits](/far/liabilities/current-liabilities-and-contingencies#customer-advances-and-refundable-deposits).",
       "followups": [
         "How much unearned revenue remains at the end of Year 2?",
         "Why isn't the full subscription a current liability?",
         "How does a forfeited deposit leave the liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00314.mcq-steps.v1",
+      "id": "MCQ-FAR-00314.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the cash collected.** 2,000 subscriptions × $360 = $720,000.\n2. **Find the revenue per year.** The subscriptions cover three years of monthly issues: $720,000 ÷ 3 = $240,000 a year.\n3. **Find Year 1 revenue.** Polar delivered all of Year 1's issues: $240,000.\n4. **Find the unearned balance.** $720,000 - $240,000 = $480,000 at December 31, Year 1.\n5. **Split it by when it will be earned.** The operating cycle is shorter than one year, so use one year. Year 2 issues, $240,000, will be delivered within a year: current. Year 3 issues, $240,000: noncurrent.\n6. **Answer in the order asked.** Current first, then noncurrent: $240,000; $240,000.\n\nOn the exam, when a question says \"respectively,\" write down the two items in the order named before you look at the choices.",
+      "text": "1. **Find the cash.** 2,000 × $360 = $720,000.\n2. **Find revenue per year.** $720,000 ÷ 3 = $240,000.\n3. **Find the unearned balance.** $720,000 - $240,000 = $480,000.\n4. **Split it.** Year 2's $240,000 is current. Year 3's $240,000 is noncurrent.\n\nThe answer, current first, is **$240,000; $240,000**.",
       "followups": [
         "What if the subscriptions started on July 1, Year 1?",
         "What is the current portion at December 31, Year 2?",
         "How is a two-year pass sold in September split?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00314.mcq-explain-choices": 1,
-    "MCQ-FAR-00314.mcq-concept": 1,
-    "MCQ-FAR-00314.mcq-steps": 1
+    "MCQ-FAR-00314.mcq-concept": 2,
+    "MCQ-FAR-00314.mcq-steps": 2
   }
 }

@@ -6,9 +6,9 @@
       "hash": "62b4c96bd915",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-plain.v1",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-plain.v2",
           "preset": "card-plain",
-          "text": "Three amounts, and only one counts. The $3,000,000 is what the government promised. The $1,400,000 is what has come into the bank so far. The $900,000 is what the nonprofit has actually used.\n\nThe audit is there to check how federal money was spent, so it looks at spending. Money that is promised or sitting in the bank has not been used for anything yet, so there is nothing to check.\n\nThe nonprofit used less than $1,000,000 this year, so no single audit is needed. If it spends more next year from the same grant, the answer may change, because each year is judged on its own.",
+          "text": "Only money spent counts. The $3,000,000 was promised and $1,400,000 received, but the nonprofit used just $900,000.\n\nThat is below $1,000,000, so no single audit is needed this year. The audit checks how federal money was used. Each year is judged separately, so later spending could trigger one.",
           "followups": [
             "Does money passed on to others count as spent?",
             "What was the threshold for earlier years?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-plain": 1,
+        "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-plain": 2,
         "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-example": 1,
         "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-matters": 1
       }
@@ -53,9 +53,9 @@
       "hash": "3422b49bf1b8",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-plain.v1",
+          "id": "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-plain.v2",
           "preset": "card-plain",
-          "text": "A city gets a federal grant to feed homebound seniors and pays two organizations out of it. One finds the seniors, decides who qualifies, and plans the meals. The other sells the city some freezers.\n\nThe first has been handed part of the mission. The federal rules travel with the money, and that makes it a subrecipient. The second has been handed a purchase order. It would sell the same freezers to a restaurant, and it does not need to know what the grant is for. It is a contractor.\n\nWhat the paper is called does not settle it. A \"vendor agreement\" can still make someone a subrecipient if that is the work it does.",
+          "text": "A city spends a grant feeding seniors. The group that picks eligible seniors and plans meals is running part of the program, so federal rules follow it: a subrecipient.\n\nA company that sells the city freezers in its ordinary business is a contractor. The agreement's title does not decide.",
           "followups": [
             "Who decides which one an organization is?",
             "Can one organization be both?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-plain": 1,
+        "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-plain": 2,
         "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-example": 1,
         "aud-uniform-guidance-for-single-audits.subrecipient-vs-contractor.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "f3308fb86afa",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-plain.v1",
+          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-plain.v2",
           "preset": "card-plain",
-          "text": "\"Large program\" means something different for a small town than for a state. A $1,300,000 program would tower over a town's other grants. Among $50 million, it is one of the crowd.\n\nSo the line that separates large programs (Type A) from the rest (Type B) moves with the total. Up to $34 million of spending, the line stays at $1,000,000. Above that, for a while, it is 3% of the total.\n\nAt $50 million, the line sits at $1,500,000, and this program falls below it. Being Type B does not mean that it is ignored. It only means that it is picked in a different way.",
+          "text": "What counts as a big program depends on total federal spending, so the Type A line moves. Up to $34 million it is $1,000,000, and above that, up to $100 million, 3%.\n\nAt $50 million the line is $1,500,000, so $1,300,000 is Type B. It can still be tested.",
           "followups": [
             "What happens above $100 million?",
             "How are Type B programs picked for testing?",
@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps.v1",
+          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the tier.** The total is $50 million, which is over $34 million and not over $100 million. In that tier the threshold is 3% of total federal awards expended.\n2. **Compute the threshold.** $50,000,000 × 3% = **$1,500,000**.\n3. **Compare the program.** Type A programs exceed the threshold. $1,300,000 is less than $1,500,000, by $200,000, so the program is **Type B**.\n\nThe usual slip is to use the flat $1,000,000, which applies only when the total is $34 million or less. That would make the program Type A.\n\nAs a check on the tiers, $34,000,000 × 3% = $1,020,000, just above $1,000,000. So the line moves up smoothly from one tier to the next.",
+          "text": "1. **Find the tier:** $50 million is over $34 million and at most $100 million, so use 3%.\n2. **Threshold:** $50,000,000 × 3% = **$1,500,000**.\n3. **Compare:** $1,300,000 does not exceed it, so the program is **Type B**.\n\nDo not use the flat $1,000,000, which applies only up to $34 million.",
           "followups": [
             "Would this Type B program be assessed for risk?",
             "What if the total were $30 million?",
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-matters.v1",
+          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-matters.v2",
           "preset": "card-matters",
-          "text": "The line steers the auditor's hours. Type A programs get tested unless they can be shown to be low risk. Type B programs get tested mostly when something about them looks risky.\n\nSet the line too low, and a state agency's auditor spends weeks on a dozen middling programs and has less time for the ones where the big money is. Set it too high, and a large program slips into the second group, where it may never be tested, and money meant for school lunches could be misspent for years. Using the wrong tier can make either happen, and the federal agencies reading the report would not know.",
+          "text": "Type A programs are tested unless shown to be low risk, while Type B programs are tested mainly when risky. A line set too low wastes audit time on middling programs. A line set too high lets a large program go untested, possibly for years.",
           "followups": [
             "When is a Type A program low risk?",
             "Where is the threshold reported?",
@@ -231,9 +231,9 @@
         }
       ],
       "versions": {
-        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps": 1,
-        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-matters": 1
+        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-plain": 2,
+        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps": 2,
+        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-matters": 2
       }
     },
     {
@@ -241,9 +241,9 @@
       "hash": "2dbdfdd7aad0",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-plain.v1",
+          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-plain.v2",
           "preset": "card-plain",
-          "text": "A large program can skip a year of testing if it has recently shown that it behaves. Think of a driver with a clean record who gets a longer gap between checks.\n\nThis program was checked last year, which is good. But the auditor estimated that $240,000 of its spending was questionable. For a $4,000,000 program that is six cents of every dollar, and the rules forgive no more than five.\n\nSo it has not earned a year off. It gets tested again. \"Likely\" costs count here too, because the question is how much is probably wrong, not only how much was found in the sample.",
+          "text": "A large program can skip testing only with a clean recent record.\n\nThis one was major last year, but its $240,000 of likely questioned costs is 6% of $4,000,000, above the 5% limit. So it is not low risk and must be tested again. \"Likely\" costs count, not just those actually found.",
           "followups": [
             "What else would keep a program from being low risk?",
             "What if it was last tested three years ago?",
@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps.v1",
+          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Was it tested recently?** It was a major program last year, which is one of the two most recent audit periods. This condition is met.\n2. **Measure the questioned costs.** $240,000 ÷ $4,000,000 = 6% of the program's expenditures.\n3. **Compare with the limit.** The most that is allowed is 5%, or $4,000,000 × 5% = $200,000. The program is over by $240,000 - $200,000 = $40,000.\n4. **Conclude.** One failed condition is enough. The program is **not low risk**, so it must be audited as a major program this year.\n\nA common slip is to dismiss the $240,000 because it is \"only likely\". Known **or** likely questioned costs count. Another is to compare it with the organization's total federal spending in place of this program's.",
+          "text": "1. **Recently audited?** Yes, it was major last year.\n2. **Questioned cost rate:** $240,000 ÷ $4,000,000 = 6%.\n3. **Compare with 5%:** $4,000,000 × 5% = $200,000, so $240,000 is over.\n4. **Conclude:** **not low risk**, so audit it as major.\n\nLikely costs count, not only known ones, and the test uses this program's spending.",
           "followups": [
             "What if likely questioned costs were exactly $200,000?",
             "Can the auditor call it high risk anyway?",
@@ -278,8 +278,8 @@
         }
       ],
       "versions": {
-        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps": 1,
+        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-plain": 2,
+        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps": 2,
         "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-matters": 1
       }
     },
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.major-program-minimum.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.major-program-minimum.card-example.v2",
           "preset": "card-example",
-          "text": "Polar University is not a low-risk auditee. It spends $15 million of federal awards, so its Type A threshold is $1,000,000.\n\n- **Group 1.** Four programs are Type A: $5 million, $4 million, $2 million, and $1.5 million. Only the $2 million one is not low risk, so it is in.\n- **Group 2.** The other $2.5 million is in Type B programs. A $900,000 one had serious findings and is high risk, so it is in. Total so far: $2.9 million.\n- **Group 3.** The university needs 40%: $15,000,000 × 40% = $6,000,000. The auditor adds the $4 million program, though it is low risk.\n\n$2.9 million + $4 million = $6.9 million. **Three major programs**, and the rule is met.",
+          "text": "Polar University, not low risk, spends $15 million, so it needs 40% coverage, $6,000,000.\n\nIts one Type A program that is not low risk, $2 million, is in. A $900,000 high-risk Type B program is also in, bringing the total to $2.9 million. The auditor adds a $4 million program, low risk, reaching $6.9 million. That is three major programs.",
           "followups": [
             "Could the auditor have added the $5 million program instead?",
             "What if the university were a low-risk auditee?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.major-program-minimum.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.major-program-minimum.card-example": 1,
+        "aud-uniform-guidance-for-single-audits.major-program-minimum.card-example": 2,
         "aud-uniform-guidance-for-single-audits.major-program-minimum.card-matters": 1
       }
     },
@@ -382,9 +382,9 @@
       "hash": "128877164068",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-plain.v1",
+          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-plain.v2",
           "preset": "card-plain",
-          "text": "After picking the programs that must be tested, the auditor asks whether they add up to a fair share of the money. The rule sets a minimum share: 40% for most organizations, and 20% for those with two clean years behind them.\n\nThis one has the clean record, so a fifth of its $12,000,000 is enough, or $2,400,000. The programs picked so far come to $2,100,000. The auditor has to add another program, or more than one, to make up at least $300,000.\n\nGood behavior is rewarded here in a concrete way. The same organization with a bad year behind it would need twice as much.",
+          "text": "The programs tested must cover enough of the federal money spent: 20% for a low-risk auditee, 40% for others.\n\nThis auditee is low risk, so it needs $2,400,000 of its $12,000,000. Programs so far total $2,100,000, so the auditor adds at least $300,000 more.",
           "followups": [
             "How does an auditee become low risk?",
             "Can the auditor test part of a program to reach 20%?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-plain": 1,
+        "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-plain": 2,
         "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-steps": 1,
         "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-matters": 1
       }
@@ -429,9 +429,9 @@
       "hash": "346ff3b71b9e",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-plain.v1",
+          "id": "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-plain.v2",
           "preset": "card-plain",
-          "text": "A federal program can come with hundreds of rules. The auditor tests the ones that could change where a real amount of money goes: who may get it, what it may be spent on, when. A rule about the size of the poster in the lobby is not one of them.\n\nIt does not have to work the list out alone. Each year the government publishes a guide that sorts the rules into 12 kinds and marks which ones matter for each program. It is like a recipe book for testing.\n\nIf a program is not in the book, the auditor reads the general instructions and the grant agreement and works out its own list.",
+          "text": "The auditor tests only rules that could directly and materially affect the program, such as who may receive money and what it may be spent on.\n\nThe yearly OMB Compliance Supplement sorts rules into 12 types and shows which apply. For programs it omits, use its general guidance and the award terms.",
           "followups": [
             "What are the 12 types of requirements?",
             "What does \"direct and material\" mean?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-plain": 1,
+        "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-plain": 2,
         "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-example": 1,
         "aud-uniform-guidance-for-single-audits.compliance-requirements-tested.card-matters": 1
       }
@@ -523,9 +523,9 @@
       "hash": "c3e40780e76a",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-plain.v1",
+          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-plain.v2",
           "preset": "card-plain",
-          "text": "In an ordinary audit, the auditor may decide that it is quicker to check the numbers directly and leave the controls alone. For a major program, that choice is taken away.\n\nThe government wants to know more than whether this year's money was spent properly. It wants to know whether the organization has a way of keeping it that way. So the auditor has to test the checks and approvals as if it meant to lean on them heavily.\n\n\"Generally\" is there for one case. If the controls are plainly likely to fail, testing them proves nothing. The auditor reports the weakness and checks more of the spending itself.",
+          "text": "In a financial statement audit, testing controls is optional. For a major program, the auditor generally must test them, planning for low control risk, because the government cares whether money stays properly spent.\n\nIf controls are clearly ineffective, the auditor reports the weakness and tests spending more directly.",
           "followups": [
             "What does a low level of control risk require?",
             "What is reported when controls are ineffective?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-plain": 1,
+        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-plain": 2,
         "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-example": 1,
         "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-matters": 1
       }
@@ -570,9 +570,9 @@
       "hash": "046330d9d639",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-plain.v1",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-reports.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask where the auditor did enough work to reach a verdict.\n\nIt audited the financial statements in full, so there is an opinion. The federal schedule was checked along with them, so there is an opinion on that too. And it tested each major program's rules in depth, so each gets one.\n\nControls are another matter. The auditor tested some of them, but in order to plan its other work, not to judge the whole system. The same goes for the laws and contracts it looked at for the statements. There it describes what it tested and what it found, and says that this is not an opinion.",
+          "text": "Opinions come where the auditor did enough work to judge: the financial statements, the SEFA in relation to them, and compliance for each major program.\n\nControls, and compliance under GAGAS, were tested only as far as needed, so the reports describe testing and findings without an opinion.",
           "followups": [
             "How many documents do these reports make up?",
             "What does \"in relation to\" mean for the SEFA?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "aud-uniform-guidance-for-single-audits.single-audit-reports.card-plain": 1,
+        "aud-uniform-guidance-for-single-audits.single-audit-reports.card-plain": 2,
         "aud-uniform-guidance-for-single-audits.single-audit-reports.card-example": 1,
         "aud-uniform-guidance-for-single-audits.single-audit-reports.card-matters": 1
       }
@@ -770,9 +770,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-example.v1",
+          "id": "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Health Center has one major program. Its auditor tests three types of requirements and finds a few bad costs in each.\n\n| Requirement | Known | Likely | Finding? |\n|---|---:|---:|---|\n| Allowable costs | $6,000 | $31,000 | Yes |\n| Equipment | $4,000 | $18,000 | No |\n| Matching | $27,000 | $27,000 | Yes |\n\nFor allowable costs, the known amount is small, but the likely one is over $25,000. The finding gives the **$6,000** that the auditor can point to. For equipment, neither amount is over the limit. For matching, the known amount passes on its own.\n\nEach requirement is tested by itself, so the auditor does not add the likely amounts together.",
+          "text": "Koala Health Center's auditor tests three requirements. Allowable costs have $6,000 known but $31,000 likely, so report a finding, stating the $6,000.\n\nEquipment has $4,000 known and $18,000 likely, both under $25,000, so no finding. Matching has $27,000 known, so report it. Each requirement is judged separately, not added together.",
           "followups": [
             "How is the likely amount estimated?",
             "Would these findings change the compliance opinion?",
@@ -796,7 +796,7 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-plain": 1,
-        "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-example": 1,
+        "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-example": 2,
         "aud-uniform-guidance-for-single-audits.questioned-costs-reporting.card-matters": 1
       }
     }

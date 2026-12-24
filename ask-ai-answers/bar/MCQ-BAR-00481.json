@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00481.mcq-concept.v1",
+      "id": "MCQ-BAR-00481.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests whether paying an outsider changes the treatment of internal-use software costs. It does not. Fees paid to consultants are one of the three qualifying kinds of cost (external direct costs of materials and services), but like every other cost, they are capitalized only when incurred during the application development stage and not for training or maintenance.\n\nThe three stages decide each fee:\n\n| Firm's service | Stage | Treatment |\n|---|---|---|\n| Evaluating packages and recommending one, $60,000 | Preliminary project | Expense |\n| Configuring and coding the chosen package, $300,000 | Application development | Capitalize |\n| Testing before go-live, $40,000 | Application development | Capitalize |\n| Training warehouse staff, $45,000 | Training, always expensed | Expense |\n| Support after go-live, $25,000 | Post-implementation | Expense |\n\nCapitalization began when management committed to funding, after the firm recommended a package, and stopped when the tested system went live, ready for its intended use. The fees for work inside that window total $300,000 + $40,000 = $340,000.\n\nThe chapter's Bear Co. ERP example works the same way: the outside consultant's coding and the testing before go-live are capitalized, and the vendor evaluation, training, and post-launch fixes are expensed. See [Example: Bear Co. Builds an ERP System](/bar/technical-accounting-assets-and-revenue/internally-developed-software#example-bear-co-builds-an-erp-system).",
+      "text": "Paying an outsider does not change the treatment. Consultants' fees are external direct costs, but they are capitalized only for application development work.\n\n- **Preliminary stage** (evaluating and selecting): expense.\n- **Application development** (configuring, coding, testing): capitalize.\n- **Training** and **post-implementation** support: expense.\n\nThe window runs from the funding commitment until the tested system is ready. See [Example: Bear Co. Builds an ERP System](/bar/technical-accounting-assets-and-revenue/internally-developed-software#example-bear-co-builds-an-erp-system).",
       "followups": [
         "What if the firm also converted Kodiak's old data?",
         "Does a purchased package follow the same rules?",
         "When does Kodiak begin amortizing the $340,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00481.mcq-steps.v1",
+      "id": "MCQ-BAR-00481.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the window.** Capitalization starts when management commits to funding a project it judges probable of completion, here after the firm recommended a package. It stops when the system is ready for its intended use, when it went live after testing.\n2. **Place each fee.**\n   - Evaluating packages and recommending one: before the commitment, preliminary stage, expense $60,000.\n   - Configuring and coding the chosen package: application development, capitalize $300,000.\n   - Testing before go-live: application development, capitalize $40,000.\n   - Training warehouse staff: always expensed, $45,000.\n   - Support after go-live: post-implementation, expense $25,000.\n3. **Add the capitalized fees.** $300,000 + $40,000 = $340,000.\n4. **Check.** $340,000 capitalized + $130,000 expensed = $470,000 paid to the firm.\n\nThe answer is $340,000.\n\nOn the exam, set aside who did the work and ask what the work was and when it happened.",
+      "text": "1. **Find the window.** Capitalization runs from the funding commitment, after the firm's recommendation, until the system goes live.\n2. **Capitalize the fees inside it.** These are configuring and coding ($300,000) and testing ($40,000).\n3. **Expense the other fees.** Evaluation came before the window, training is always expensed, and support came after go-live.\n4. **Add.** $300,000 + $40,000 = **$340,000**.",
       "followups": [
         "What entry would Kodiak record for the fees?",
         "Is post-launch support ever capitalized as an enhancement?",
         "How would payroll of Kodiak's own testers be treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00481.mcq-explain-choices": 1,
-    "MCQ-BAR-00481.mcq-concept": 1,
-    "MCQ-BAR-00481.mcq-steps": 1
+    "MCQ-BAR-00481.mcq-concept": 2,
+    "MCQ-BAR-00481.mcq-steps": 2
   }
 }

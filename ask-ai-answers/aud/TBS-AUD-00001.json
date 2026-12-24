@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00001",
+  "hash": "5efeff78a704",
+  "answers": [
+    {
+      "id": "TBS-AUD-00001.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A firm judges a matter by the threat it creates to independence, then by what the Code requires about it.\n\n- **Self-review and management participation.** Auditing your own work is self-review. Doing management's job, such as authorizing payments, is management participation, and no safeguard cures it.\n- **Self-interest.** A direct financial interest held by a covered member or immediate family impairs independence, however small.\n- **Familiarity.** A team member whose close relative holds a key position at the client impairs independence.\n- **Adverse interest.** It arises when the firm's interests oppose the client's. A lawsuit naming both as defendants does not by itself create it.\n\nEach matter in the memo turns on who is involved and what relationship or act it is. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
+      "followups": [
+        "What makes someone a covered member?",
+        "Which nonattest services can an auditor never provide?",
+        "Who counts as a close relative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00001.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Depreciation schedule (B2, C2).** The Independence Matters Memo shows that the firm would compute depreciation and then audit it, which is self-review. The firm may do this only if Corvane takes management responsibility and names someone with suitable skill, knowledge, or experience to oversee it. The untrained clerk does not qualify, so require such a person.\n2. **Inherited shares (B3, C3).** A spouse's direct interest counts as the partner's own, so this is self-interest, even though $18,000 is not material. Because the shares were inherited, dispose of the interest no later than 30 days after learning of it and gaining the right to sell it. January 12 plus 30 days is February 11, Year 3.\n3. **New controller (B4, C4).** Paul's sister will hold a key position, and a sister is a close relative, which creates familiarity. Remove Paul from the attest engagement team. The firm does not need to withdraw, because removing him solves the problem.\n4. **Class action (B5, C5).** The lawsuit names the firm and Corvane together, with no cross-claims and no defense claiming management fraud or deceit. Select that the matter by itself does not threaten independence. No action is needed.\n5. **Payments (B6, C6).** Approving invoices and signing checks are management's job, so this is management participation. Decline the service, because no safeguard would make it acceptable.",
+      "followups": [
+        "Would a cross-claim change the lawsuit answer?",
+        "Why isn't the depreciation service simply declined?",
+        "What if the shares had been bought, not inherited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00001.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Independence Matters Memo.** Each row of the table comes from one numbered matter. For the depreciation schedule, note who chose the method and life, and who would review the work. For the shares, note how and when the husband got them and whether he can sell them. For the controller, note her relationship to a team member and his role. For the lawsuit, look at who is being sued and whether any cross-claim or fraud defense exists. For the payments, note exactly what the staff would do.\n\n**Engagement Information.** Note that Corvane is a nonissuer, so the AICPA Code applies, and that the firm performs no other services. The team list shows which people in the memo are on the engagement. You can skip the fees and the expected report date, which none of the five matters turns on.",
+      "followups": [
+        "What is the difference between self-review and management participation?",
+        "Whose financial interests count against the firm's independence?",
+        "When does a lawsuit threaten independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00001.tbs-concept": 1,
+    "TBS-AUD-00001.tbs-steps": 1,
+    "TBS-AUD-00001.tbs-exhibits": 1
+  }
+}

@@ -3,33 +3,33 @@
   "hash": "f70039e786ef",
   "answers": [
     {
-      "id": "MCQ-ISC-00117.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00117.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is ELT; reports restricted to the validated tables. Bear's team loads the raw data first and transforms it inside the warehouse, which is ELT, and the risk ELT creates is unvalidated data sitting in the warehouse beside the clean data.\n\n**ETL; validation of the data in a staging area before loading.** Both halves describe ETL, where data is cleaned in a separate staging area and only the transformed data reaches the target. Bear's team does the opposite: it loads the data unchanged and transforms it afterward.\n\n**ETL; reports restricted to the validated tables.** The control fits Bear's situation, but the approach is misnamed. In ETL the transform step comes before the load, and Bear's team loads first.\n\n**ELT; reports restricted to the validated tables.** This is the answer. Extract, load, then transform inside the target with its own processing, keeping the raw tables so new transformations can run without extracting again: that is ELT. Because raw data, with its duplicates and errors, now sits in the warehouse before anyone validates it, the key controls are a clear separation between raw and validated tables, restricted access to the raw data, and a rule that reports draw only on the validated tables.\n\n**ELT; validation of the data in a staging area before loading.** The approach is right, but the control belongs to ETL. ELT has no staging step before loading; the raw data goes straight into the warehouse. That is exactly why separating raw from validated tables matters.\n\nRecord counts and control totals still apply in ELT, now to each transformation run inside the warehouse.",
+      "text": "The answer is ELT; reports restricted to the validated tables. Bear loads raw data first and transforms it inside the warehouse. That leaves unvalidated data beside the clean data.\n\n**ETL; validation of the data in a staging area before loading.** Both parts describe ETL, which cleans data in a staging area before loading it. Bear loads first.\n\n**ETL; reports restricted to the validated tables.** The control fits, but the name is wrong. ETL transforms before loading.\n\n**ELT; reports restricted to the validated tables.** This is the answer. Also keep raw and validated tables clearly separate and limit access to raw data. Keeping raw tables lets new transformations run without re-extracting.\n\n**ELT; validation of the data in a staging area before loading.** The approach is right, but ELT has no staging step before loading. That control belongs to ETL.",
       "followups": [
         "Why does ELT suit a cloud data warehouse?",
         "Which kind of data store works the way ELT does?",
         "How do control totals work inside an ELT warehouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00117.mcq-concept.v1",
+      "id": "MCQ-ISC-00117.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between ETL and ELT, and the control risk that comes with ELT.\n\nThe three steps are the same in both; only the order changes. In **ETL** (extract, transform, load), data is cleaned and standardized in a separate staging area, and only the transformed data is loaded into the target. In **ELT** (extract, load, transform), raw data is loaded unchanged into the target, usually a cloud data warehouse or a data lake, and transformed there with the target's own processing, while the raw data stays beside the cleaned version.\n\n| | ETL | ELT |\n|---|---|---|\n| Where data is transformed | Staging area, before loading | Inside the target, after loading |\n| What the target holds | Transformed data only | Raw and transformed data |\n| A new transformation later | Usually means extracting again | Rerun on the raw data already loaded |\n\nELT's flexibility is also its risk. Raw data, duplicates and errors included, sits in the target before anyone validates it. So the chapter's controls are a clear separation between raw and validated tables, restricted access to the raw data, and a rule that reports draw only on the validated tables.\n\nBear's team loads first, transforms inside the warehouse, and keeps the raw tables to run new transformations later, so it uses ELT. The control it most needs is the one that keeps reports off the raw data: reports restricted to the validated tables. See [ETL and ELT](/isc/data-management/#etl-and-elt).",
+      "text": "ETL and ELT use the same three steps in a different order.\n\n| | ETL | ELT |\n|---|---|---|\n| Where data is transformed | Staging area, before loading | Inside the target, after loading |\n| What the target holds | Transformed data only | Raw and transformed data |\n| A new transformation later | Usually means extracting again | Rerun on the raw data already loaded |\n\nELT's flexibility is also its risk: raw data, with duplicates and errors, sits in the target before anyone validates it. The controls are separate raw and validated tables, restricted access to raw data, and reports that use only validated tables. See [ETL and ELT](/isc/data-management/#etl-and-elt).",
       "followups": [
         "Is ELT riskier than ETL for financial reporting?",
         "What does the chapter's Polar Inc. example show about ELT?",
         "How should raw and validated tables be kept apart?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00117.mcq-explain-choices": 1,
-    "MCQ-ISC-00117.mcq-concept": 1,
+    "MCQ-ISC-00117.mcq-explain-choices": 2,
+    "MCQ-ISC-00117.mcq-concept": 2,
     "MCQ-ISC-00117.mcq-remember": 1
   }
 }

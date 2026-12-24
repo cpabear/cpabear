@@ -3,33 +3,33 @@
   "hash": "60d489c2a8ac",
   "answers": [
     {
-      "id": "MCQ-AUD-00903.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00903.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Basis for Opinion; Responsibilities of Management. The PCAOB's issuer report (AS 3101) states management's responsibility within its Basis for Opinion section, while the AICPA's nonissuer report (AU-C 700) gives it a section of its own, Responsibilities of Management for the Financial Statements. The question asks for Polar, the issuer, first and Bear, the nonissuer, second.\n\n**Basis for Opinion; Basis for Opinion.** This gets Polar right but not Bear. Bear's report has a separate section on management's responsibilities. Only the issuer report places the statement within Basis for Opinion.\n\n**Basis for Opinion; Responsibilities of Management.** This is the answer. Polar's compact report folds the statement into Basis for Opinion, along with the auditor's responsibility to express an opinion, PCAOB registration, independence, and a description of the audit. Bear's report sets out management's responsibilities, including internal control and, when the framework requires it, the going concern evaluation, in their own section.\n\n**Opinion; Responsibilities of Management.** This gets Bear right but not Polar. The Opinion section of an issuer report identifies the statements and states the opinion. Management's responsibility is stated in the Basis for Opinion section that follows.\n\n**Responsibilities of Management; Basis for Opinion.** This reverses the two models. The separate section belongs to the nonissuer report; the issuer report folds the statement into Basis for Opinion.\n\nOn a \"respectively\" question, settle which company comes first before reading the choices. Here it is Polar, the issuer.",
+      "text": "The answer is Basis for Opinion; Responsibilities of Management. The issuer report folds management's responsibility into Basis for Opinion, while the nonissuer report gives it a separate section. Polar (issuer) comes first.\n\n**Basis for Opinion; Basis for Opinion.** Right for Polar, but Bear's report has a separate section.\n\n**Basis for Opinion; Responsibilities of Management.** This is the answer. Polar uses AS 3101 and Bear uses AU-C 700.\n\n**Opinion; Responsibilities of Management.** Polar's Opinion section only identifies the statements and states the opinion.\n\n**Responsibilities of Management; Basis for Opinion.** This reverses the models: the separate section belongs to the nonissuer, Bear, not to Polar.",
       "followups": [
         "What else does the issuer's Basis for Opinion section state?",
         "Does Bear's management section mention going concern?",
         "Which section follows Bear's management section?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00903.mcq-concept.v1",
+      "id": "MCQ-AUD-00903.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests one structural difference between the two report models. Both state that the financial statements are management's responsibility, but they put the statement in different places.\n\nThe PCAOB's issuer report under AS 3101 is compact. Its Basis for Opinion section carries several statements that the nonissuer report spreads out: that the statements are management's responsibility, that the auditor's responsibility is to express an opinion, that the firm is registered with the PCAOB and required to be independent, and how the audit was conducted.\n\nThe AICPA's nonissuer report under AU-C 700 gives each party its own section:\n\n| Report | Where management's responsibility appears |\n|---|---|\n| Issuer (PCAOB): Polar | Within Basis for Opinion |\n| Nonissuer (AICPA): Bear | Responsibilities of Management for the Financial Statements, a separate section |\n\nThe nonissuer section is also fuller: management is responsible for preparing and fairly presenting the statements, for designing, implementing, and maintaining internal control relevant to that preparation, and, when the framework requires it, for evaluating whether conditions raise substantial doubt about going concern. A section on the auditor's responsibilities follows it.\n\nBoth reports open with the opinion, so neither puts management's responsibility in the Opinion section. Taking Polar first and Bear second, as \"respectively\" requires, the answer is Basis for Opinion; Responsibilities of Management. See [The Issuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report).",
+      "text": "Both reports say the statements are management's responsibility, but in different places.\n\n| Report | Location |\n|---|---|\n| Issuer (AS 3101): Polar | Basis for Opinion |\n| Nonissuer (AU-C 700): Bear | A separate Responsibilities of Management section |\n\nThe issuer's Basis for Opinion also covers the auditor's responsibility, PCAOB registration, independence, and the audit. The nonissuer section adds internal control and, when required, going concern. See [The Issuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report).",
       "followups": [
         "What is the title of each company's report?",
         "Does Polar's report also state auditor tenure?",
         "Where does Bear's report describe the auditor's use of internal control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00903.mcq-explain-choices": 1,
-    "MCQ-AUD-00903.mcq-concept": 1,
+    "MCQ-AUD-00903.mcq-explain-choices": 2,
+    "MCQ-AUD-00903.mcq-concept": 2,
     "MCQ-AUD-00903.mcq-remember": 1
   }
 }

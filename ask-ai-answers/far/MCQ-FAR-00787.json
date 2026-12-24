@@ -3,33 +3,33 @@
   "hash": "01ca1e2b7757",
   "answers": [
     {
-      "id": "MCQ-FAR-00787.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00787.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Enterprise fund.\" An internal service fund may serve other governments as well as the city's own departments, but only if the reporting government is the predominant participant. Bear City's departments bought $600,000 ÷ $2,000,000 = 30% of the services, and the four towns bought the other 70%.\n\n**Enterprise fund.** This is the answer. Outside customers predominate, so the department is reported in an enterprise fund, even though it charges only enough to recover its costs. In the government-wide statements it is then part of business-type activities.\n\n**Custodial fund.** A custodial fund holds resources that belong to others and that the government only passes along. The fees the towns pay belong to Bear City, in return for the computing services it provides.\n\n**General fund.** The general fund reports resources not required to be reported in another fund. An activity that sells services at cost, mainly to outside governments, is a business-type activity reported in a proprietary fund.\n\n**Internal service fund.** The cost-reimbursement pricing and the city's own departments as customers make this tempting, and an internal service fund may serve other governments too. But that is allowed only while Bear City is the predominant participant. At 30% of the billings, it is not.\n\nThe $3,000,000 cost of the equipment is there to distract. Both proprietary fund types capitalize and depreciate equipment, so it does not help choose between them.",
+      "text": "The answer is \"Enterprise fund.\" An internal service fund may serve other governments only if the city is the predominant participant. Here the city bought just 30% ($600,000 ÷ $2,000,000).\n\n**Enterprise fund.** This is the answer. Outside customers predominate, even though fees only recover costs.\n\n**Custodial fund.** This holds money for others. The towns' fees belong to the city, in return for its services.\n\n**General fund.** Services sold at cost, mainly to outsiders, are business-type and belong in a proprietary fund.\n\n**Internal service fund.** Cost pricing makes this tempting, but the city is not the predominant participant.",
       "followups": [
         "How does the IT department recognize its revenue?",
         "Why does the choice matter in the government-wide statements?",
         "Can an enterprise fund charge only enough to cover costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00787.mcq-concept.v1",
+      "id": "MCQ-FAR-00787.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what separates the two proprietary fund types. An internal service fund and an enterprise fund can do the same kind of work. Both charge for goods or services, and both use the economic resources focus and the accrual basis. What separates them is **who the customers are**.\n\n- An **internal service fund** provides goods or services to the government's own departments on a cost-reimbursement basis. It may also serve other governments, but only if the reporting government itself is the **predominant participant**.\n- An **enterprise fund** serves outside customers. If they predominate, the activity is an enterprise fund, even when it charges them only enough to recover its costs.\n\nThe chapter's Grizzly County printing office shows one side of the line: outside governments bought 30% of its output, the county remained the predominant participant, and the internal service fund stayed. Bear City's IT department is the mirror image. The city's departments bought only $600,000 of the $2,000,000 billed, 30%, and the four towns bought $1,400,000, 70%. Bear City is not the predominant participant, so the department is reported in an enterprise fund.\n\nThe choice carries into the government-wide statements. An internal service fund is generally folded into governmental activities, while an enterprise fund is reported in business-type activities. See [Internal Service or Enterprise Fund](/far/specialized-reporting/governmental-accounting#internal-service-or-enterprise-fund).",
+      "text": "Internal service and enterprise funds both charge fees and use full accrual. What separates them is **who the customers are**.\n\n- **Internal service fund:** serves the government's own departments at cost. It may also serve other governments, if the reporting government is the predominant participant.\n- **Enterprise fund:** used when outside customers predominate, even if they pay only cost.\n\nHere outsiders bought 70%, so it is an enterprise fund. It is then reported in business-type activities. See [Internal Service or Enterprise Fund](/far/specialized-reporting/governmental-accounting#internal-service-or-enterprise-fund).",
       "followups": [
         "What if the city's departments bought 60% of the services?",
         "Do internal service funds use modified accrual?",
         "What other activities are typical internal service funds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00787.mcq-explain-choices": 1,
-    "MCQ-FAR-00787.mcq-concept": 1,
+    "MCQ-FAR-00787.mcq-explain-choices": 2,
+    "MCQ-FAR-00787.mcq-concept": 2,
     "MCQ-FAR-00787.mcq-remember": 1
   }
 }

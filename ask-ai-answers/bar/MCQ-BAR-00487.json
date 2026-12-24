@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00487.mcq-concept.v1",
+      "id": "MCQ-BAR-00487.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when a company licenses software it built for itself. The idea is that a company should not report a quick profit on an asset it already capitalized for its own use: the proceeds first recover what is on the books.\n\nThe rule: if a substantive plan to market the software exists or is being developed while it is being built, the project falls under ASC 985-20. When the decision to market comes only after development is complete, the software stays internal-use software under ASC 350-40. The license proceeds, net of the direct incremental costs of marketing (such as commissions, software reproduction costs, warranty and service obligations, and installation costs), are applied against the carrying amount. No profit is recognized until net proceeds and amortization together have reduced the carrying amount to zero; after that, further proceeds are revenue as they are earned.\n\n| | Amount |\n|---|--:|\n| Carrying amount, January 1, Year 3 | $600,000 |\n| Less Year 3 amortization | (150,000) |\n| Carrying amount before the licenses | $450,000 |\n| Net proceeds, $520,000 - $40,000 | $480,000 |\n| Applied against the carrying amount | (450,000) |\n| Revenue | $30,000 |\n\nPanda had no plan to market the system while developing it, so the rule applies, and $30,000 is revenue. See [Marketing Software Built for Internal Use](/bar/technical-accounting-assets-and-revenue/internally-developed-software#marketing-software-built-for-internal-use).",
+      "text": "If a substantive plan to market the software exists or develops while it is being built, ASC 985-20 applies. If the decision comes after completion, it stays internal-use software.\n\nThen license proceeds, net of direct incremental marketing costs such as commissions, are applied against the carrying amount. No profit is recognized until net proceeds and amortization reduce it to zero; later proceeds are revenue as earned.\n\nSee [Marketing Software Built for Internal Use](/bar/technical-accounting-assets-and-revenue/internally-developed-software#marketing-software-built-for-internal-use).",
       "followups": [
         "How would the entry for the licenses look?",
         "What if net proceeds were below the carrying amount?",
         "Does Panda keep amortizing once the carrying amount is zero?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00487.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00487.mcq-explain-choices": 1,
-    "MCQ-BAR-00487.mcq-concept": 1,
+    "MCQ-BAR-00487.mcq-concept": 2,
     "MCQ-BAR-00487.mcq-steps": 1
   }
 }

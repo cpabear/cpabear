@@ -3,28 +3,28 @@
   "hash": "f2a10821bbb6",
   "answers": [
     {
-      "id": "MCQ-AUD-01524.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01524.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"$1,240,000; yes.\" Once the auditor corroborates the price increase, the expectation is refined to include it, and the remaining difference is compared with the same threshold.\n\n**$1,200,000; yes.** This is the first expectation: 500 × $200 × 12 = $1,200,000. The conclusion happens to match, but the expectation ignores a price increase the auditor has already corroborated. The point of corroborating management's explanation is to refine the expectation and see what difference is left.\n\n**$1,240,000; yes.** This is the answer. The refined expectation is (500 × $200 × 8) + (500 × $220 × 4) = $800,000 + $440,000 = $1,240,000. Recorded revenue of $1,290,000 exceeds it by $50,000, which is more than the $35,000 threshold.\n\n**$1,240,000; no.** The expectation is right, but the conclusion treats the corroborated explanation as settling the whole difference. The price increase explains only $40,000 of the first $90,000 difference, and the remaining $50,000 is still over the threshold. Performance materiality of $90,000 is not the comparison either; the threshold is.\n\n**$1,320,000; no.** This prices all 12 months at $220: 500 × $220 × 12 = $1,320,000. The fee was $200 from January through August. With this figure, recorded revenue looks $30,000 low, inside the threshold, so the error hides the real difference.\n\nThe chapter's Sloth Security example ended with a remaining difference inside the threshold. Here it does not, so the auditor seeks an explanation for the remaining $50,000, corroborates it, and treats any part left unexplained as a potential misstatement.",
+      "text": "The answer is \"$1,240,000; yes.\" The corroborated price increase goes into the expectation, and the remaining difference is still over the threshold.\n\n**$1,200,000; yes.** This is the first expectation, 500 × $200 × 12. It ignores the increase the auditor already corroborated.\n\n**$1,240,000; yes.** This is the answer. $800,000 for January to August, plus $440,000 for September to December, gives $1,240,000. Revenue of $1,290,000 exceeds it by $50,000, above $35,000.\n\n**$1,240,000; no.** The expectation is right, but the increase explains only part of the gap. The remaining $50,000 is still over $35,000, and performance materiality is not the test.\n\n**$1,320,000; no.** This charges $220 all 12 months: 500 × $220 × 12. The fee was $200 through August.",
       "followups": [
         "What if the refined difference were within the threshold?",
         "How should the auditor investigate the remaining $50,000?",
         "Why is the threshold lower than performance materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01524.mcq-concept.v1",
+      "id": "MCQ-AUD-01524.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a substantive analytical procedure handles an explanation that accounts for only part of a difference, following the chapter's worked example.\n\nThe idea: when management explains a difference, the auditor neither simply accepts it nor rejects it. The auditor corroborates it, builds it into the expectation, and checks what difference remains.\n\nThe rule: the auditor investigates any difference above the threshold by inquiring of management, corroborating the explanation with evidence, and performing other procedures if it cannot be corroborated. A corroborated explanation refines the expectation. The refined expectation is compared with the recorded amount against the same threshold, and a difference that stays unexplained is treated as a potential misstatement.\n\nApplied to Grizzly:\n\n- First expectation: 500 × $200 × 12 = $1,200,000, a $90,000 difference.\n- The fee increase is corroborated by the price-change notice and invoices.\n- Refined expectation: (500 × $200 × 8) + (500 × $220 × 4) = $1,240,000.\n- Remaining difference: $1,290,000 - $1,240,000 = $50,000, above the $35,000 threshold.\n\nIn the chapter's Sloth Security example, the refined difference fell inside the threshold, so the auditor accepted recorded revenue for that procedure. Here the price increase explains only part of the gap, so the auditor keeps investigating the remaining $50,000.\n\nSee the [Worked Example](/aud/audit-evidence-and-procedures/analytical-procedures#worked-example).",
+      "text": "When management explains a difference, the auditor neither just accepts nor rejects it. It corroborates the explanation, builds it into the expectation, and checks what remains.\n\nThe auditor investigates any difference above the threshold by inquiry, corroboration, and, if needed, other procedures. The refined expectation is compared against the same threshold, and anything unexplained is a potential misstatement.\n\nGrizzly's price increase is corroborated, but it explains only part of the first $90,000 gap. The auditor keeps investigating the rest.\n\nSee the [Worked Example](/aud/audit-evidence-and-procedures/analytical-procedures#worked-example).",
       "followups": [
         "What evidence would corroborate the remaining difference?",
         "How does the auditor set the $35,000 threshold?",
         "What happens if the $50,000 stays unexplained?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01524.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01524.mcq-explain-choices": 1,
-    "MCQ-AUD-01524.mcq-concept": 1,
+    "MCQ-AUD-01524.mcq-explain-choices": 2,
+    "MCQ-AUD-01524.mcq-concept": 2,
     "MCQ-AUD-01524.mcq-steps": 1
   }
 }

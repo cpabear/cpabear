@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00904.mcq-concept.v1",
+      "id": "MCQ-AUD-00904.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when the two kinds of significant-matter sections are required. CAMs and KAMs do a similar job, telling readers about the matters that mattered most in the audit, but their defaults are opposite.\n\n| | Critical audit matters (issuers, PCAOB) | Key audit matters (nonissuers, AICPA) |\n|---|---|---|\n| Default | Required | Not reported |\n| Exceptions | Not required for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and employee stock purchase, savings, and similar plans, which may include them voluntarily | Reported when the auditor is engaged to report them, or law or regulation requires it |\n| Opinion types | Requirements do not apply with an adverse opinion or a disclaimer | Not reported with an adverse opinion or a disclaimer, unless law or regulation requires them |\n\nGrizzly files with the SEC, so it is an issuer and the CAM default would apply, but as an emerging growth company its audit is exempt, and its auditor does not opt in. Kodiak is a nonissuer with no engagement to report KAMs and no law or regulation requiring them, so the KAM default, not reported, holds.\n\nSo neither report must include the section. See [Key Audit Matters (Nonissuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#key-audit-matters-nonissuers).",
+      "text": "CAMs and KAMs both report the most significant audit matters, but their defaults are opposite.\n\n| | CAMs (issuers) | KAMs (nonissuers) |\n|---|---|---|\n| Default | Required | Not reported |\n| Exceptions | Exempt: emerging growth companies, broker-dealers, investment companies other than business development companies, employee stock purchase, savings, and similar plans | Reported if engaged or required by law |\n| Adverse opinion or disclaimer | Requirements do not apply | Not reported unless law requires |\n\nGrizzly is an emerging growth company that did not opt in. Kodiak did not engage its auditor to report KAMs. So neither needs the section. See [Key Audit Matters (Nonissuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#key-audit-matters-nonissuers).",
       "followups": [
         "Are KAMs and CAMs selected the same way?",
         "What must the report describe for each KAM?",
         "What does an issuer report say when there are no CAMs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00904.mcq-explain-choices": 1,
-    "MCQ-AUD-00904.mcq-concept": 1,
+    "MCQ-AUD-00904.mcq-concept": 2,
     "MCQ-AUD-00904.mcq-remember": 1
   }
 }

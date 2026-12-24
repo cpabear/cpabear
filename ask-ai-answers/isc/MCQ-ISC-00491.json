@@ -3,33 +3,33 @@
   "hash": "124a050b513e",
   "answers": [
     {
-      "id": "MCQ-ISC-00491.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00491.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a separate user ID for each clerk. Grizzly's sign-in is strong, but four people share one ID, so the log records an account, not a person. Only one ID per person ties each logged action to the clerk who took it.\n\n**A separate user ID for each clerk.** This is the answer. With one ID per person, the log records which clerk entered each payment, including the one to the fictitious vendor. That accountability is what Grizzly gave up to save license fees.\n\n**A longer and more complex shared password.** A stronger password makes it harder for an outsider to sign in. But all four clerks would still use the same ID, so the log still could not tell them apart. The payment was entered by someone who was supposed to have access.\n\n**A hardware token in place of the authenticator app.** A token changes how the clerks prove their identity, from one possession factor to another. With one shared ID, the log would still record the account rather than the person.\n\n**Longer retention of the system's sign-in logs.** The log already records the payment; Grizzly's problem is not that the record is gone. Keeping it longer cannot show which of the four clerks was using the shared ID.\n\nThe stem's detail about the strong sign-in, a password plus an authenticator app code, which is two categories of factor, is there to show that the weakness is not authentication. Three of the choices strengthen or preserve something that already works.",
+      "text": "The answer is a separate user ID for each clerk. Four people share one ID, so the log records an account, not a person.\n\n**A separate user ID for each clerk.** This is the answer. The log would show which clerk entered each payment, including the one to the fictitious vendor.\n\n**A longer and more complex shared password.** This makes it harder for outsiders to sign in. All four clerks would still share one ID, so the log could not tell them apart.\n\n**A hardware token in place of the authenticator app.** This swaps one possession factor for another. With a shared ID, the log would still record only the account.\n\n**Longer retention of the system's sign-in logs.** Keeping the logs longer cannot show which clerk was using the shared ID.",
       "followups": [
         "When does the chapter allow a shared account?",
         "How should a shared administrator password be controlled?",
         "What else breaks when users share one password?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00491.mcq-concept.v1",
+      "id": "MCQ-ISC-00491.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests accountability, the last link in the access control chain, and why shared accounts break it.\n\nAccess control is often described as a chain:\n\n1. **Identification:** who are you? (entering a user ID)\n2. **Authentication:** prove it. (a password, an app code, a fingerprint)\n3. **Authorization:** what may you do?\n4. **Accountability:** which person took each action recorded in the logs?\n\nAccountability is what lets an organization investigate an incident, discipline misuse, and show an auditor who entered or approved a transaction. It depends on the first link: identification does its job only if each user ID belongs to one person. When several people share an ID, every later link works on the account, not the person, and the log can say only that the account did something. Shared passwords also spread, are rarely changed, and cannot be withdrawn from one person who leaves without locking everyone else out.\n\nThe rule is one ID per person. A shared account is allowed only where a system requires one, such as a built-in administrator account, and then it is controlled through a password vault that records who checked the password out and when.\n\nGrizzly's four AP clerks share one ID. Their authentication is strong, two categories of factor, but it proves only that someone who knows the password and holds an app signed in. When the fictitious payment turned up, the log pointed to the account. A separate user ID for each clerk would have pointed to the person. See [Unique User IDs and Accountability](/isc/security/mitigation#unique-user-ids-and-accountability).",
+      "text": "Access control is a chain: identification (who are you), authentication (prove it), authorization (what may you do), and **accountability** (which person took each logged action).\n\nAccountability lets an organization investigate misuse and show who entered or approved a transaction. It works only if each user ID belongs to one person. A shared account is allowed only where a system requires it, and then a password vault records who checked out the password and when.\n\nGrizzly's sign-in is strong, but it proves only that someone with the password and app signed in. Separate IDs would point to the person. See [Unique User IDs and Accountability](/isc/security/mitigation#unique-user-ids-and-accountability).",
       "followups": [
         "How does a password vault restore accountability?",
         "Why do auditors care about unique user IDs?",
         "What is the Bear Co. cashier example about?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00491.mcq-explain-choices": 1,
-    "MCQ-ISC-00491.mcq-concept": 1,
+    "MCQ-ISC-00491.mcq-explain-choices": 2,
+    "MCQ-ISC-00491.mcq-concept": 2,
     "MCQ-ISC-00491.mcq-remember": 1
   }
 }

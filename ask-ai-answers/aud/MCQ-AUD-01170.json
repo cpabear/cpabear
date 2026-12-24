@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01170.mcq-concept.v1",
+      "id": "MCQ-AUD-01170.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why the representation letter is essential to a review. A review's evidence comes mainly from inquiry and analytical procedures, and the inquiries are mostly oral. The representation letter puts management's key answers in writing and makes its responsibilities explicit: that it has fulfilled its responsibility for the statements, recorded all transactions, provided all relevant information, answered every inquiry fully and truthfully, disclosed its related parties, any known fraud, any noncompliance with laws, and the information relevant to going concern, and accounted for subsequent events. Without it, the review cannot be completed.\n\nA review also has no way to report around missing evidence:\n\n| Problem | Review response |\n|---|---|\n| A known material departure | Qualified or adverse conclusion |\n| Procedures that cannot be completed, such as a refused representation letter or unanswered key inquiries | No review report is issued |\n\nThere is no review disclaimer. That is the difference from an audit, where a refusal to provide written representations can lead to a disclaimer of opinion.\n\nGrizzly's inquiries and analytical procedures found no departures, but the CEO refuses to sign the letter. The review is incomplete, so Birch & Burrow issues no review report, whatever the bank's deadline. It should also consider withdrawing and whether the refusal raises doubts about management's integrity. See [Written Representations](/aud/attestation-and-review-engagements/accounting-and-review-services#written-representations).",
+      "text": "A review's evidence comes mainly from inquiry and analytical procedures, and the inquiries are mostly oral. The representation letter puts management's key answers and responsibilities in writing. Without it, the review cannot be completed.\n\nA review has no disclaimer:\n\n| Problem | Review response |\n|---|---|\n| A known material departure | Qualified or adverse conclusion |\n| Procedures that cannot be completed, such as a refused representation letter or unanswered key inquiries | No review report is issued |\n\nSo although Grizzly's procedures found no departures and the bank has a deadline, Birch & Burrow issues no report. It should also consider withdrawing and whether the refusal casts doubt on management's integrity. See [Written Representations](/aud/attestation-and-review-engagements/accounting-and-review-services#written-representations).",
       "followups": [
         "What date should the representation letter carry?",
         "What other refusals leave a review incomplete?",
         "Which periods must the letter cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01170.mcq-explain-choices": 1,
-    "MCQ-AUD-01170.mcq-concept": 1,
+    "MCQ-AUD-01170.mcq-concept": 2,
     "MCQ-AUD-01170.mcq-remember": 1
   }
 }

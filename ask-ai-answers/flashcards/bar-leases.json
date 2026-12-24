@@ -65,9 +65,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.lease-classification-benchmarks.card-example.v1",
+          "id": "bar-leases.lease-classification-benchmarks.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. uses 75% and 90% as its policy.\n\n- **Lease 1:** a machine with 8 years of life left, leased for 6 years. 6 ÷ 8 = 75%, so the term is a major part of the life, and the lease is sales-type.\n- **Lease 2:** a machine with 8 years left, leased for 5 years. 5 ÷ 8 = 62.5%, and the present value of the payments is 89% of fair value. Under the policy, neither test is met.\n\nA manager may say that 89% is \"close enough.\" Another company might reasonably judge it that way, but Grizzly has chosen its lines and follows them for Lease 2 as it does for the rest.",
+          "text": "Grizzly Inc. adopts 75% and 90% as its policy.\n\n- **Lease 1:** 6 years of an 8-year remaining life is 75%, so it is a major part of the life and the lease is sales-type.\n- **Lease 2:** 5 of 8 years is 62.5%, and present value is 89% of fair value. Neither test is met.\n\nAnother company could judge 89% differently, but Grizzly follows its own lines consistently.",
           "followups": [
             "Could Lease 2 still be a direct financing lease?",
             "What if Lease 2 had a guaranteed residual?",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "bar-leases.lease-classification-benchmarks.card-plain": 1,
-        "bar-leases.lease-classification-benchmarks.card-example": 1,
+        "bar-leases.lease-classification-benchmarks.card-example": 2,
         "bar-leases.lease-classification-benchmarks.card-matters": 1
       }
     },
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.sales-type-commencement-entry.card-steps.v1",
+          "id": "bar-leases.sales-type-commencement-entry.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Revenue.** The lower of fair value ($90,000) and the lease receivable ($80,000), so $80,000.\n2. **Cost of goods sold.** The carrying amount less the unguaranteed residual: $65,000 - $10,000 = $55,000.\n3. **Selling profit.** $80,000 - $55,000 = **$25,000**.\n4. **Check the profit.** Fair value less carrying amount: $90,000 - $65,000 = $25,000.\n5. **Check the entry.** Debits of $80,000 + $10,000 + $55,000 = $145,000 equal credits of $80,000 + $65,000 = $145,000.\n\nThe usual slip is to charge the full $65,000 to cost of goods sold, which cuts the profit to $15,000. The machine does leave inventory at $65,000, but $10,000 of that becomes the residual asset, not a cost of the sale.",
+          "text": "1. **Revenue:** the lower of fair value ($90,000) and the receivable ($80,000): $80,000.\n2. **Cost of goods sold:** $65,000 - $10,000 unguaranteed residual = $55,000.\n3. **Selling profit:** $80,000 - $55,000 = **$25,000**, which equals $90,000 - $65,000.\n\nThe slip is charging all $65,000 to cost of goods sold, which shows only $15,000 of profit. In fact, $10,000 of the $65,000 becomes the residual asset.",
           "followups": [
             "What is interest computed on in Year 1?",
             "What does the entry look like with no residual?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "bar-leases.sales-type-commencement-entry.card-plain": 1,
-        "bar-leases.sales-type-commencement-entry.card-steps": 1,
+        "bar-leases.sales-type-commencement-entry.card-steps": 2,
         "bar-leases.sales-type-commencement-entry.card-matters": 1
       }
     },
@@ -1240,9 +1240,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.leaseback-no-sale-situations.card-example.v1",
+          "id": "bar-leases.leaseback-no-sale-situations.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. sells its headquarters and leases it back for 10 of its remaining 30 years, in an operating lease. So far, the transfer is a **sale**. Now add an option to buy the building back.\n\n- **At a fixed $900,000 in Year 5:** not a sale. Koala can take the building back at a set price, so the buyer does not control it.\n- **At fair value when exercised:** most likely still not a sale. The price is fine, but each building has its own location, so it is hard to say that substantially similar ones are readily available.\n\nIf the asset were a standard delivery van, with many like it on the market, the second option would not prevent a sale.",
+          "text": "Koala Co. sells its headquarters and leases it back for 10 of its remaining 30 years, an operating lease, so this is a **sale**. Now add a repurchase option.\n\n- **At a fixed $900,000:** not a sale.\n- **At fair value when exercised:** likely still not a sale, because each building is unique and similar ones are not readily available.\n\nFor a standard delivery van, the second option would not block a sale.",
           "followups": [
             "What if there were no repurchase option at all?",
             "How would Koala record the cash received?",
@@ -1266,7 +1266,7 @@
       ],
       "versions": {
         "bar-leases.leaseback-no-sale-situations.card-plain": 1,
-        "bar-leases.leaseback-no-sale-situations.card-example": 1,
+        "bar-leases.leaseback-no-sale-situations.card-example": 2,
         "bar-leases.leaseback-no-sale-situations.card-matters": 1
       }
     },
@@ -1287,9 +1287,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.leaseback-gain-at-fair-value.card-steps.v1",
+          "id": "bar-leases.leaseback-gain-at-fair-value.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Compare price with fair value.** Both are $650,000, so there is nothing to adjust.\n2. **Gain.** $650,000 - $500,000 = **$150,000**, all recognized now.\n3. **Record the sale.** Cash of $650,000 comes in, and the building goes out at $500,000.\n4. **Record the leaseback.** The right-of-use asset and the lease liability are both the present value of the payments, $280,000.\n\nAs a check on the word \"sale,\" $280,000 ÷ $650,000 = 43%, far below the 90% benchmark, so the payments do not make the leaseback a finance lease.\n\nDo not hold back part of the gain because the company still uses the building, and do not net the $280,000 against it. The two entries stand on their own.",
+          "text": "1. **Compare:** price and fair value are both $650,000, so no adjustment.\n2. **Gain:** $650,000 - $500,000 = **$150,000**, all recognized now.\n3. **Sale:** record $650,000 cash and remove the $500,000 building.\n4. **Leaseback:** record a right-of-use asset and lease liability of $280,000.\n\nSince $280,000 is only 43% of fair value, the payments do not make the leaseback a finance lease. Do not defer any gain or net the two entries.",
           "followups": [
             "What is Year 1's entry for the leaseback?",
             "What if the leaseback were a finance lease?",
@@ -1313,7 +1313,7 @@
       ],
       "versions": {
         "bar-leases.leaseback-gain-at-fair-value.card-plain": 1,
-        "bar-leases.leaseback-gain-at-fair-value.card-steps": 1,
+        "bar-leases.leaseback-gain-at-fair-value.card-steps": 2,
         "bar-leases.leaseback-gain-at-fair-value.card-matters": 1
       }
     },
@@ -1992,9 +1992,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps.v1",
+          "id": "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Lessor.** It counts the full amount it is guaranteed, wherever it comes from: **$40,000**.\n2. **Lessee.** It counts only what it will probably owe, guaranteed less expected value: $40,000 - $28,000 = **$12,000**.\n3. **Explain the gap.** $40,000 - $12,000 = $28,000, the machine itself. The lessor expects to get that much back as a machine, and the lessee does not expect to pay it in cash.\n4. **Discount.** Each party then takes the present value of its own amount and adds it to the present value of the rent.\n\nMany people put the full $40,000 in the lessee's liability. The full amount belongs in the lessee's work in only one place: the 90% test for classification.",
+          "text": "1. **Lessor:** include the full guaranteed **$40,000**.\n2. **Lessee:** include only the probable shortfall, $40,000 - $28,000 = **$12,000**. The rest is expected to be covered by the machine itself.\n3. **Discount:** each takes the present value of its amount and adds the present value of the rent.\n\nThe lessee uses the full $40,000 only in the 90% classification test.",
           "followups": [
             "How does the lessee update the $12,000 later?",
             "What are the present values at a 6% rate?",
@@ -2018,7 +2018,7 @@
       ],
       "versions": {
         "bar-leases.residual-guarantee-lessee-vs-lessor.card-plain": 1,
-        "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps": 1,
+        "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps": 2,
         "bar-leases.residual-guarantee-lessee-vs-lessor.card-matters": 1
       }
     }

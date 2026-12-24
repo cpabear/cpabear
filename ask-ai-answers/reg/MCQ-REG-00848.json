@@ -3,28 +3,28 @@
   "hash": "5d037c7a5a45",
   "answers": [
     {
-      "id": "MCQ-REG-00848.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00848.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $49,250. A gift to a donor-advised fund is a completed gift to the sponsoring organization, a public charity, so Sarah deducts all $50,000 in 2026, within the 60% limit for cash, less the floor of 0.5% of AGI.\n\n**$9,250.** This deducts only the $10,000 the fund granted in 2026, less the $750 floor. The timing of the fund's grants does not matter. Sarah's gift was complete in December 2026, when the sponsoring organization took ownership and legal control of the cash; she kept only the right to advise it.\n\n**$44,250.** This applies the 30% limit for cash given to a private nonoperating foundation: 30% × $150,000 = $45,000, less the $750 floor. Bruin Community Foundation is a public charity, so the 60% limit applies. A donor-advised fund gives a donor some of a foundation's flexibility, but the gift still goes to a public charity.\n\n**$49,250.** This is the answer. The 60% limit is 60% × $150,000 = $90,000, which the $50,000 gift does not reach. The floor is 0.5% × $150,000 = $750, so the deduction is $50,000 - $750 = $49,250.\n\n**$50,000.** This omits the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI, here $750.\n\nThe split of the grants between the food bank in 2026 and Ursa University in 2027 is there to distract. The sponsoring organization makes the grants, so they change neither the year nor the amount of Sarah's deduction.",
+      "text": "The answer is $49,250. A gift to a donor-advised fund is complete when made, to a public charity. Sarah deducts it all in 2026, less a floor of 0.5% of AGI.\n\n**$9,250.** This counts only the $10,000 granted in 2026, less the $750 floor. When the fund makes grants does not matter. The sponsor owned the cash once Sarah gave it, and she kept only advisory rights.\n\n**$44,250.** This uses the 30% limit for private nonoperating foundations: 30% × $150,000 = $45,000, less $750. The sponsor is a public charity, so the cash limit is 60%.\n\n**$49,250.** This is the answer. The limit is 60% × $150,000 = $90,000, which the gift does not reach. The floor is 0.5% × $150,000 = $750, so $50,000 - $750 = $49,250.\n\n**$50,000.** This deducts the whole gift. From 2026, only the part above 0.5% of AGI is deductible.",
       "followups": [
         "What if Sarah had given to a private foundation instead?",
         "Could Sarah deduct the gift without itemizing?",
         "What if her gift exceeded 60% of her AGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00848.mcq-concept.v1",
+      "id": "MCQ-REG-00848.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when, and how much, a donor deducts for a gift to a donor-advised fund (DAF).\n\nIn plain English, a DAF lets a donor give now and recommend grants later. The donor contributes cash or property to a fund held by a sponsoring organization, a public charity, which owns the assets and has legal control over them. The donor keeps only the right to advise on which charities receive grants and when.\n\nBecause the sponsoring organization owns the money as soon as it arrives, the gift is complete when it is made:\n\n| Question | Rule for a gift to a DAF |\n|---|---|\n| Year deducted | The year of the gift, not the years of the grants |\n| AGI limit | The public charity limit: 60% of AGI for cash |\n| Floor, from 2026 | Deductible only to the extent it exceeds 0.5% of AGI |\n| Standard deduction takers | The gift does not count toward their charitable deduction |\n\nApply it to Sarah. She gave $50,000 in December 2026, so the whole gift belongs to 2026, even though $40,000 of the grants go out in 2027. Her 60% limit is $90,000, so nothing is cut back. The floor is 0.5% × $150,000 = $750, leaving $50,000 - $750 = $49,250.\n\nThe trade-off for the public charity limits is control: Sarah can only recommend grants. A donor who wants to direct them needs a private foundation, with its lower limits, excise taxes, and minimum distributions. See [Donor-advised funds](/reg/taxation-of-entities/tax-exempt-organizations#donor-advised-funds).",
+      "text": "A donor-advised fund lets a donor give now and recommend grants later. A sponsoring public charity owns the money and legally controls it, so the gift is complete when made.\n\n- It is deducted in the year of the gift, not the years of the grants.\n- Cash follows the public charity limit of 60% of AGI.\n- From 2026, only the amount above 0.5% of AGI is deductible.\n\nSarah's 2027 grants therefore do not delay any of her 2026 deduction. The trade-off for the public charity limit is that she can only advise on grants, not direct them.\n\nSee [Donor-advised funds](/reg/taxation-of-entities/tax-exempt-organizations#donor-advised-funds).",
       "followups": [
         "Who legally controls the assets in a donor-advised fund?",
         "Why would a donor choose a private foundation instead?",
         "Does the floor carry forward when a gift is under the limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00848.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00848.mcq-explain-choices": 1,
-    "MCQ-REG-00848.mcq-concept": 1,
+    "MCQ-REG-00848.mcq-explain-choices": 2,
+    "MCQ-REG-00848.mcq-concept": 2,
     "MCQ-REG-00848.mcq-steps": 1
   }
 }

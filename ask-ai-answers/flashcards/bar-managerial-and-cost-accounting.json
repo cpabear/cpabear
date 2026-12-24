@@ -382,9 +382,9 @@
       "hash": "677efb954822",
       "answers": [
         {
-          "id": "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-plain.v1",
+          "id": "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-plain.v2",
           "preset": "card-plain",
-          "text": "Whose cost is it, and can we still get out of it? These are different questions.\n\nThe machine was bought for this line, so its depreciation clearly belongs to the line. But the money left the company when the machine was bought. Depreciation only spreads that old payment over the years. If the machine has no other use and nobody will buy it, dropping the line does not bring a dollar back.\n\nA manager's salary is traceable too, but it stops once the job does. So when you decide whether to drop a line, sort its costs by whether the cash would **stop**, not by whose name is on them.",
+          "text": "The machine was bought for this line, so its depreciation belongs to the line. But the money was spent long ago, and if the machine has no other use or buyer, dropping the line saves nothing. A line manager's salary would stop. So ask which costs would actually stop.",
           "followups": [
             "What if the machine could be sold?",
             "What if another line could use the machine?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-plain": 1,
+        "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-plain": 2,
         "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-example": 1,
         "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-matters": 1
       }
@@ -758,9 +758,9 @@
       "hash": "c540024065a2",
       "answers": [
         {
-          "id": "bar-managerial-and-cost-accounting.what-moves-breakeven.card-plain.v1",
+          "id": "bar-managerial-and-cost-accounting.what-moves-breakeven.card-plain.v2",
           "preset": "card-plain",
-          "text": "Breakeven is a hole to fill, one shovel at a time. The fixed costs are the size of the hole, and the contribution from each unit is the size of the shovel.\n\nA higher rent digs a deeper hole, so it takes more shovels. A higher price gives you a bigger shovel, so it takes fewer. A higher material cost makes the shovel smaller, so it takes more.\n\nSelling more units just means that you keep shoveling. It fills the hole and then builds a hill, which is profit, but the hole was never a different size. To move breakeven you have to change the costs or the price.",
+          "text": "Breakeven is a hole to fill. Fixed costs set its size, and each unit's contribution margin is a shovelful. More rent digs a deeper hole. A higher price makes a bigger shovel, and higher material cost makes it smaller. Selling more units fills the hole faster but does not change its size.",
           "followups": [
             "What does selling more do to operating income?",
             "Which change has the largest effect?",
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.what-moves-breakeven.card-matters.v1",
+          "id": "bar-managerial-and-cost-accounting.what-moves-breakeven.card-matters.v2",
           "preset": "card-matters",
-          "text": "A struggling business decides that its breakeven point is too high and tells the sales team to bring it down by selling more. They work harder, offer discounts to close deals, and are puzzled when the target moves away from them. More volume was never going to lower it, and the discounts made each sale contribute less, so breakeven went **up**.\n\nAn owner who knows the three levers asks better questions. Can we renegotiate the rent? Can we raise the price a little without losing many customers? Can we use a cheaper box? Each of these moves the line itself, and keeps working in the slow months when no sales campaign can.",
+          "text": "A business that tries to lower breakeven by selling more, using discounts, finds that breakeven rises instead, because each sale now contributes less. Only fixed costs such as rent, price, and unit variable cost move it. Knowing this, an owner can renegotiate rent or trim packaging cost, changes that help even in slow months.",
           "followups": [
             "What does a discount do to contribution margin?",
             "How do I weigh a higher price against lost sales?",
@@ -795,9 +795,9 @@
         }
       ],
       "versions": {
-        "bar-managerial-and-cost-accounting.what-moves-breakeven.card-plain": 1,
+        "bar-managerial-and-cost-accounting.what-moves-breakeven.card-plain": 2,
         "bar-managerial-and-cost-accounting.what-moves-breakeven.card-example": 1,
-        "bar-managerial-and-cost-accounting.what-moves-breakeven.card-matters": 1
+        "bar-managerial-and-cost-accounting.what-moves-breakeven.card-matters": 2
       }
     },
     {
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.margin-of-safety.card-matters.v1",
+          "id": "bar-managerial-and-cost-accounting.margin-of-safety.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two companies may each expect the same profit, and one of them is a single lost customer away from a loss. If 30% of this company's sales go to one buyer, a 25% margin of safety means that the buyer's departure puts it under water. Profit alone never shows that.\n\nIt is useful before a decision, too. Leasing a second warehouse adds fixed costs, raises breakeven, and eats into the cushion at the same time. An owner who watches the margin shrink from 25% to 8% may decide to wait. The people who would pay for a wrong guess are the owner's family, the staff, and the bank.",
+          "text": "Profit alone does not show risk. A company with a 25% margin of safety that gets 30% of its sales from one buyer would fall below breakeven if that buyer left. The margin also warns before a decision: a second warehouse raises breakeven and shrinks the cushion.",
           "followups": [
             "How do fixed costs affect the margin of safety?",
             "How does operating leverage relate to it?",
@@ -1032,7 +1032,7 @@
       "versions": {
         "bar-managerial-and-cost-accounting.margin-of-safety.card-plain": 1,
         "bar-managerial-and-cost-accounting.margin-of-safety.card-steps": 1,
-        "bar-managerial-and-cost-accounting.margin-of-safety.card-matters": 1
+        "bar-managerial-and-cost-accounting.margin-of-safety.card-matters": 2
       }
     },
     {
@@ -1040,9 +1040,9 @@
       "hash": "991cef82e697",
       "answers": [
         {
-          "id": "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-plain.v1",
+          "id": "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-plain.v2",
           "preset": "card-plain",
-          "text": "The same costs can be sorted into boxes in two ways. The traditional statement sorts by **what the money was for**: making the product, or selling it and running the office. The contribution statement sorts by **how the cost behaves**: does it grow with each sale, or stay put?\n\nThe first tells you whether the factory's work is worth more than it cost. The second tells you what one more sale would bring in. The traditional format can't answer that, because its cost of goods sold mixes materials, which grow with sales, and factory rent, which doesn't.\n\nWhen production equals sales, both end at the same operating income.",
+          "text": "Traditional statements sort costs by **purpose**: making the product, or selling and administration. Contribution statements sort by **behavior**: variable or fixed. Only the contribution format shows what one more sale adds, because cost of goods sold mixes variable materials with fixed factory rent. When production equals sales, both show the same operating income.",
           "followups": [
             "Which format do outside investors see?",
             "Why might the two give different incomes?",
@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-example.v1",
+          "id": "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. makes and sells 1,000 units for $50,000. Its costs are $20,000 of variable and $10,000 of fixed manufacturing, plus $5,000 of commissions and $8,000 of office salaries.\n\n| Traditional | | Contribution | |\n|---|---:|---|---:|\n| Sales | $50,000 | Sales | $50,000 |\n| Cost of goods sold | $30,000 | All variable costs | $25,000 |\n| Gross margin | $20,000 | Contribution margin | $25,000 |\n| Selling and administrative | $13,000 | All fixed costs | $18,000 |\n| Operating income | $7,000 | Operating income | $7,000 |\n\nThe bottom line is the same. But only the right side tells Cub that sales of $60,000 would add 50% × $10,000 = $5,000 to income.",
+          "text": "Cub Co. sells 1,000 units for $50,000. It has $20,000 variable and $10,000 fixed manufacturing costs, $5,000 of commissions, and $8,000 of office salaries.\n\n| Traditional | | Contribution | |\n|---|---:|---|---:|\n| Sales | $50,000 | Sales | $50,000 |\n| Cost of goods sold | $30,000 | All variable costs | $25,000 |\n| Gross margin | $20,000 | Contribution margin | $25,000 |\n| Selling and administrative | $13,000 | All fixed costs | $18,000 |\n| Operating income | $7,000 | Operating income | $7,000 |\n\nBoth reach $7,000. Only the contribution side shows that $10,000 more sales would add 50% × $10,000 = $5,000.",
           "followups": [
             "What is Cub's breakeven in sales dollars?",
             "Why would the gross margin ratio give the wrong answer?",
@@ -1077,8 +1077,8 @@
         }
       ],
       "versions": {
-        "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-plain": 1,
-        "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-example": 1,
+        "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-plain": 2,
+        "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-example": 2,
         "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-matters": 1
       }
     },

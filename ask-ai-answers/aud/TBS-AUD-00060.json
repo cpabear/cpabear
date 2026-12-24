@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00060",
+  "hash": "15326a2b4940",
+  "answers": [
+    {
+      "id": "TBS-AUD-00060.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "In an agreed-upon procedures engagement, the accountant performs set procedures and reports the findings, with no opinion or conclusion.\n\n- **Report.** The title includes \"independent\". It names the responsible party and follows the attestation standards.\n- **Findings.** They state factual results in full, unless an agreed threshold applies, which the report describes.\n- **Independence.** It is required from the responsible party.\n- **Restricted use.** An alert is optional under SSAE 19.\n\nHere, the bank engaged the firm, but Maplecrest prepared the documents. See [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements).",
+      "followups": [
+        "How does an agreed-upon procedures report differ from a review?",
+        "Who must acknowledge that the procedures are appropriate?",
+        "When may use of a report be restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00060.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Title.** Use \"Independent Accountant's Report\", since an agreed-upon procedures report's title must include the word \"independent\".\n2. **Responsibility.** Say Maplecrest is responsible for the schedule and certificate, because it prepared them. The bank only engaged the firm.\n3. **Schedule finding.** Keep the original text. The schedule footed and agreed with account 1200, so the factual finding is no exceptions.\n4. **Account differences.** List the $640 and $2,150 differences, and state that $250 or less went unreported as the bank agreed.\n5. **Ratio.** Say the recomputed 1.31 agreed with the certificate, which is what the procedure asked. An opinion on compliance would give assurance.\n6. **Standards.** Name the AICPA attestation standards, which govern this work.\n7. **No examination or review.** Keep the original text, because the report must disclaim any opinion or conclusion.\n8. **Independence.** Name Maplecrest Senior Living Inc., the responsible party. The independence requirement does not extend to the bank, which engaged the firm.\n9. **Restriction.** Keep the original text, which says the report is intended solely for the bank and Maplecrest. The engagement letter provides for this alert, though the standard does not require it.\n10. **Recommendation.** Delete the text, because users draw their own conclusions from findings.",
+      "followups": [
+        "Why can't the accountant give negative assurance?",
+        "What if the threshold had not been agreed?",
+        "Who is the engaging party here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00060.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Letter (Excerpt).** Check the passages about responsibility for the documents and restricted use against it. The title, standards, and independence passages rest on the attestation standards, using the parties named here. Note who engaged the firm, who prepared the documents, the reporting threshold, and the planned alert. The threshold also matters for the account finding.\n\n**Summary of Results.** Check the three findings against these results. Compare each difference with the threshold, and the recomputed ratio with what the procedure asked. The facts under the table include the acknowledgment and independence. The credit committee date and resident count change no passage.",
+      "followups": [
+        "What must an agreed-upon procedures report contain?",
+        "How should a finding be worded?",
+        "Why does the responsible party matter for independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00060.tbs-concept": 1,
+    "TBS-AUD-00060.tbs-steps": 1,
+    "TBS-AUD-00060.tbs-exhibits": 1
+  }
+}

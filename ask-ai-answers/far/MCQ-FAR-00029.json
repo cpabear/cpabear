@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00029.mcq-concept.v1",
+      "id": "MCQ-FAR-00029.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the time horizon of the going concern evaluation under ASC 205-40.\n\nSubstantial doubt exists when conditions and events, considered in the aggregate, indicate that it is probable that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued (or available to be issued). Probable means likely to occur, as in the contingencies guidance. Management makes this evaluation for every annual and interim reporting period.\n\nThe key is where the year starts: the issuance date, not the balance sheet date. Statements are usually issued weeks or months after year-end, so the horizon reaches past the next year-end. In the chapter's example, Bear Co.'s December 31, Year 1, statements are issued on March 15, Year 2, so management looks ahead through March 15, Year 3. A $2,000,000 loan maturing on February 28, Year 3, falls inside the period even though it is due more than a year after the balance sheet date.\n\nPolar files with the SEC, so its period starts on the date its statements are issued, March 10, Year 2. One year later is March 10, Year 3, which is why that is the answer. See [Evaluating Substantial Doubt](/far/introduction-and-conceptual-framework/conceptual-framework#evaluating-substantial-doubt).",
+      "text": "Under ASC 205-40, substantial doubt exists when it is probable, looking at conditions and events together, that the entity cannot meet its obligations as they come due within one year after the statements are issued (or available to be issued). Probable means likely to occur. Management checks every annual and interim period.\n\nThe year starts at issuance, not at year-end. So a debt maturing in February of Year 3 still counts for Polar, whose period runs to March 10, Year 3.\n\nSee [Evaluating Substantial Doubt](/far/introduction-and-conceptual-framework/conceptual-framework#evaluating-substantial-doubt).",
       "followups": [
         "Does a loan due in February, Year 3, count here?",
         "What makes management's plans count in the evaluation?",
         "Does substantial doubt change how the statements are prepared?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00029.mcq-explain-choices": 1,
-    "MCQ-FAR-00029.mcq-concept": 1,
+    "MCQ-FAR-00029.mcq-concept": 2,
     "MCQ-FAR-00029.mcq-remember": 1
   }
 }

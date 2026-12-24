@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01119.mcq-concept.v1",
+      "id": "MCQ-BAR-01119.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two rules for adding capital assets: the capitalization threshold and what goes into historical cost.\n\n**The threshold.** Each government sets a capitalization threshold, such as $5,000 per item, below which purchases are simply expensed. The threshold is applied item by item, not to the total of a purchase.\n\n**Historical cost.** A capital asset is recorded at historical cost, including the charges needed to place it into its intended location and condition, such as freight, site preparation, and professional fees. Costs of using the asset afterward, such as insurance, are operating costs.\n\n| Item | Treatment | Added to machinery and equipment |\n|---|---|--:|\n| 40 laptops at $1,500 each | Each below $5,000: expensed | $0 |\n| Copier | Capitalized | 12,000 |\n| Copier delivery and installation | Part of the copier's cost | 800 |\n| Vehicle | Capitalized | 45,000 |\n| Vehicle insurance | Operating cost of the year | 0 |\n| Total | | $57,800 |\n\nIn the government-wide statements, the addition is:\n\n```journal\nDr. Machinery and Equipment[a] 57,800\nCr. Cash[a] 57,800\n```\n\nIn the General Fund, all $119,000 of these payments are expenditures. See [What Counts as a Capital Asset](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#what-counts-as-a-capital-asset).",
+      "text": "Two rules decide what is added to capital assets.\n\n**The threshold** is applied item by item, not to the total purchase. Items below it are expensed.\n\n**Historical cost** includes what it takes to get the asset to its location and condition for use, such as freight, installation, site preparation, and professional fees. Costs of using it afterward, such as insurance, are operating costs.\n\nSo the copier counts with its delivery and installation, the vehicle counts without its insurance, and the $1,500 laptops do not count. In the General Fund itself, all of these payments are expenditures.\n\nSee [What Counts as a Capital Asset](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#what-counts-as-a-capital-asset).",
       "followups": [
         "Can each government choose its own threshold?",
         "What entry records the copier government-wide?",
         "What other costs are included in historical cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01119.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01119.mcq-explain-choices": 1,
-    "MCQ-BAR-01119.mcq-concept": 1,
+    "MCQ-BAR-01119.mcq-concept": 2,
     "MCQ-BAR-01119.mcq-steps": 1
   }
 }

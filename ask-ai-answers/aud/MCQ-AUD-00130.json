@@ -3,33 +3,33 @@
   "hash": "8ecb4535b2c5",
   "answers": [
     {
-      "id": "MCQ-AUD-00130.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00130.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is who reviewed it, and the date and extent of the review. For the procedures performed, AU-C 230 requires the file to record the identifying characteristics of the items tested, who performed the work and when, who reviewed it and the date and extent of the review, and the conclusions reached. Panda's workpaper has everything except the review.\n\n**The number of hours the staff accountant spent on the test.** Time spent may be tracked for billing or budgets, but AU-C 230 does not require it in the workpaper. It tells a reader nothing about what was tested or concluded.\n\n**Management's written approval of the workpaper's conclusion.** The workpaper records the auditor's own work and conclusion. Management does not approve audit workpapers, and its agreement is not a documentation requirement.\n\n**The total dollar amount of the 25 paychecks tested.** The employee numbers and pay dates already identify the items tested, so another auditor could find the same paychecks. A total adds nothing the identification requirement calls for.\n\n**Who reviewed it, and the date and extent of the review.** This is the answer. The senior did review the workpaper, but the file does not show it. The fix is a review sign-off recording who reviewed the work, when, and how extensively.\n\nChecking the workpaper against the four required elements makes the gap plain:\n\n| Required element | In Panda's workpaper? |\n|---|---|\n| Identifying characteristics (employee number, pay date) | Yes |\n| Who performed it and when (initials and date) | Yes |\n| Who reviewed it, when, and the extent | No |\n| Conclusion (payroll expense not materially misstated) | Yes |",
+      "text": "The answer is who reviewed it, and the date and extent of the review. AU-C 230 requires this, and the workpaper has everything else.\n\n**The number of hours the staff accountant spent on the test.** Time may be tracked for billing, but the standard does not require it in the workpaper.\n\n**Management's written approval of the workpaper's conclusion.** The workpaper records the auditor's own work, so management does not approve it.\n\n**The total dollar amount of the 25 paychecks tested.** The employee numbers and pay dates already identify the items.\n\n**Who reviewed it, and the date and extent of the review.** This is the answer. The senior did review it, but the file does not show it.",
       "followups": [
         "Who else reviews audit work besides the senior?",
         "Is a review sign-off needed in a one-person audit?",
         "How would an issuer's workpaper requirements differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00130.mcq-concept.v1",
+      "id": "MCQ-AUD-00130.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the elements every workpaper must record for the audit procedures performed. In plain English, a workpaper should let a later reader see what was tested, who did it, who checked it, and what it showed.\n\nAU-C 230 requires the auditor to record:\n\n- the **identifying characteristics** of the specific items tested, so another auditor could find the same items;\n- **who performed** the work and the date it was completed;\n- **who reviewed** the work, and the date and **extent** of the review; and\n- the **conclusions** reached.\n\nThe review element matters because review is part of how the audit is supervised and how reviewers evaluate the work. If the file does not show a review, a later reader, such as a peer reviewer, cannot tell whether anyone checked the work, how carefully, or when. The fact that the senior really did review it does not help, since the file is meant to speak for itself.\n\nThe requirement is also limited to these elements. Hours spent, management's approval, and a dollar total of the items tested are not on the list.\n\nPanda's payroll workpaper identifies each paycheck by employee number and pay date, shows the staff accountant's initials and completion date, and states her conclusion that payroll expense is not materially misstated. The only missing element is the review, so the senior adds a sign-off showing who reviewed the work, when, and how extensively. See [What Documentation Must Show](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show).",
+      "text": "AU-C 230 requires the auditor to record:\n\n- the **identifying characteristics** of the specific items tested, so another auditor could find the same items;\n- **who performed** the work and the date it was completed;\n- **who reviewed** the work, and the date and **extent** of the review; and\n- the **conclusions** reached.\n\nWithout a review record, a later reader cannot tell whether anyone checked the work, how carefully, or when. That the senior really did review it is not enough, since the file must speak for itself.\n\nThe payroll workpaper meets every element except review.\n\nSee [What Documentation Must Show](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show).",
       "followups": [
         "Why must the file identify the specific paychecks tested?",
         "Could the senior add her sign-off after the file is locked?",
         "Does documentation have to show compliance with every requirement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00130.mcq-explain-choices": 1,
-    "MCQ-AUD-00130.mcq-concept": 1,
+    "MCQ-AUD-00130.mcq-explain-choices": 2,
+    "MCQ-AUD-00130.mcq-concept": 2,
     "MCQ-AUD-00130.mcq-remember": 1
   }
 }

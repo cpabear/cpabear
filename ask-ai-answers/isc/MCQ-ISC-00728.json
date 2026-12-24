@@ -3,33 +3,33 @@
   "hash": "7b1a48100b22",
   "answers": [
     {
-      "id": "MCQ-ISC-00728.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00728.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is adverse opinions on the description and on the controls. A misstatement that is material and pervasive leads to an adverse opinion on the description, and when any of the three opinions is adverse, the SOC 2® guide says the others should be adverse too.\n\n**A qualified opinion on the description, since only DC7 is affected.** DC7 is not the only criterion affected. Describing the provider's work as if Grizzly's own staff performed it misstates the components under DC3 (the people and procedures that run the network operations center) and the controls under DC5, as well as leaving out the subservice organization under DC7. A misstatement that reaches three criteria is not confined to one part, and a material and pervasive misstatement leads to an adverse opinion.\n\n**A disclaimer of opinion, since the provider's controls were not tested.** A disclaimer answers a scope limitation, where the service auditor cannot get evidence, or an omitted applicable criterion. Here the service auditor knows exactly what is wrong: the description is misstated. A known misstatement of the description like this one leads to a qualified or adverse opinion, not a disclaimer.\n\n**An adverse opinion on the description, with unmodified opinions on the controls.** The opinion on the description is right, but the SOC 2® guide says that if any of the three opinions is adverse, the others should be adverse too. So the opinions on design and operating effectiveness follow the description opinion.\n\n**Adverse opinions on the description and on the controls.** This is the answer. Omitting a subservice organization altogether is often pervasive because it distorts several criteria at once. Management refuses to correct it, so the opinion on the description is adverse, and the opinions on design and operating effectiveness are adverse with it. In the chapter's Polar Inc. case, refusing to disclose Sun Bear Security would have led to the same result.",
+      "text": "The answer is adverse opinions on the description and on the controls. The misstatement is material and pervasive, and one adverse opinion should make the others adverse too.\n\n**A qualified opinion on the description, since only DC7 is affected.** It also misstates the components (DC3) and controls (DC5). Qualified is for a problem confined to one part.\n\n**A disclaimer of opinion, since the provider's controls were not tested.** A disclaimer answers a scope limitation or an omitted applicable criterion. Here the misstatement is known.\n\n**An adverse opinion on the description, with unmodified opinions on the controls.** The SOC 2® guide says that if any of the three opinions is adverse, the others should be too.\n\n**Adverse opinions on the description and on the controls.** This is the answer. Omitting a subservice organization and presenting its work as Grizzly's own distorts several criteria, and management refuses to correct it.",
       "followups": [
         "How should Grizzly's description present the provider instead?",
         "Why is omitting a vendor often pervasive?",
         "What would a carve-out presentation require here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00728.mcq-concept.v1",
+      "id": "MCQ-ISC-00728.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a description misstatement is pervasive, and what follows from an adverse opinion on the description.\n\nThe idea: some misstatements stay in one corner of the description. Others change the whole picture. Leaving out a subservice organization, and presenting its work as the service organization's own, is the second kind: the reader gets the wrong idea of who runs the system, which controls exist and who performs them, and where the reader's reliance actually rests.\n\nThe rule: if management refuses to amend a material misstatement, the opinion on the description is qualified when the misstatement is confined to a specific part, and adverse when it is pervasive: not confined, a substantial part, or fundamental to users' understanding. A subservice organization omitted altogether is often pervasive, because it distorts DC3, DC5, and DC7 at once. And the SOC 2® guide says that if any of the three opinions is adverse, the others should be adverse too.\n\n| Criterion | What Grizzly's omission distorts |\n|---|---|\n| DC3, components | Who runs the network operations center and administers the firewalls |\n| DC5, controls | Controls presented as Grizzly's that the provider performs |\n| DC7, subservice organizations | The provider, its services, and its controls are missing |\n\nSo the misstatement is material and pervasive, the opinion on the description is adverse, and the opinions on design and operating effectiveness are adverse too. The chapter's table for Polar Inc. reaches the same answer for a refusal to disclose Sun Bear Security, its managed security provider. See [Conclusions and Report Effect](/isc/soc-engagements/evaluating-the-system-description#conclusions-and-report-effect).",
+      "text": "Some misstatements stay in one corner of the description. Others distort the whole picture: who runs the system, which controls exist, and where the reader's reliance rests.\n\nIf management refuses to amend a material misstatement, the description opinion is qualified when the problem is confined to one part, and adverse when it is pervasive (not confined, a substantial part, or fundamental to users' understanding). If any of the three opinions is adverse, the others should be too.\n\nOmitting Grizzly's provider distorts its components (DC3), controls (DC5), and subservice disclosures (DC7). So it is pervasive, and all opinions are adverse.\n\nSee [Conclusions and Report Effect](/isc/soc-engagements/evaluating-the-system-description#conclusions-and-report-effect).",
       "followups": [
         "What makes a misstatement \"fundamental to users' understanding\"?",
         "What did Polar disclose about Sun Bear after correcting?",
         "When would omitting a vendor be only qualified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00728.mcq-explain-choices": 1,
-    "MCQ-ISC-00728.mcq-concept": 1,
+    "MCQ-ISC-00728.mcq-explain-choices": 2,
+    "MCQ-ISC-00728.mcq-concept": 2,
     "MCQ-ISC-00728.mcq-remember": 1
   }
 }

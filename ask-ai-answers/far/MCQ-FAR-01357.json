@@ -3,16 +3,16 @@
   "hash": "45bc9a4c5889",
   "answers": [
     {
-      "id": "MCQ-FAR-01357.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01357.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $250,000. The expected present value technique starts from the probability-weighted expected cash flow and reflects risk exactly once.\n\n**$243,056.** This deducts the $7,500 risk adjustment and then discounts at 8%, a rate that already includes a risk premium: $262,500 × 0.925926. Risk is counted twice, which understates fair value.\n\n**$250,000.** This is the answer. The expected cash flow is $270,000; less the $7,500 risk adjustment, it is $262,500; discounted at the 5% risk-free rate, $262,500 × 0.952381 = $250,000. Discounting the unadjusted $270,000 at the 8% risk-adjusted rate gives the same amount, because both routes reflect the same risk once.\n\n**$257,143.** This discounts the $270,000 expected cash flow at the 5% risk-free rate without the risk adjustment: $270,000 × 0.952381. Risk is left out, which overstates fair value.\n\n**$278,571.** This uses the most likely amount, $300,000, less the risk adjustment: $292,500 × 0.952381. The expected present value technique uses the probability-weighted average of all the outcomes, not the single most likely one.\n\n| Cash flow | Risk adjustment | Rate | Result |\n|---|---|---|---|\n| $262,500 | Deducted | 5% | $250,000, risk counted once |\n| $270,000 | None | 8% | $250,000, risk counted once |\n| $262,500 | Deducted | 8% | $243,056, risk counted twice |\n| $270,000 | None | 5% | $257,143, risk left out |",
+      "text": "The answer is $250,000. The probability-weighted cash flow is $270,000. Less the $7,500 risk adjustment, it is $262,500. Discount that at the 5% risk-free rate.\n\n**$243,056.** This deducts the adjustment and also discounts at 8%, a rate that already includes risk. That counts risk twice.\n\n**$250,000.** This is the answer: $262,500 × 0.952381. Discounting $270,000 at 8% gives the same.\n\n**$257,143.** This discounts $270,000 at 5% with no risk adjustment, leaving risk out.\n\n**$278,571.** This uses the most likely amount, $300,000, instead of the probability-weighted average.",
       "followups": [
         "What is the discount rate adjustment technique?",
         "How would this change for a payment in two years?",
         "Why is the most likely amount ignored here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01357.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01357.mcq-explain-choices": 1,
+    "MCQ-FAR-01357.mcq-explain-choices": 2,
     "MCQ-FAR-01357.mcq-concept": 1,
     "MCQ-FAR-01357.mcq-steps": 1
   }

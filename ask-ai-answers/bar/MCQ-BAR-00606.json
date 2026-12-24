@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00606.mcq-concept.v1",
+      "id": "MCQ-BAR-00606.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests deferred taxes in a business combination, one of the items measured under its own standard rather than at fair value.\n\nThe idea: when an acquirer buys the acquiree's shares, the tax bases of the acquiree's assets and liabilities usually carry over unchanged. The acquisition method, though, marks the assets up to fair value. Book amounts above tax bases mean more taxable income later, so the acquirer has taken on a deferred tax liability along with the assets.\n\nThe rule (ASC 805-740): at the acquisition date, the acquirer recognizes deferred tax liabilities and assets for these differences, measured at the enacted tax rate, as part of the identifiable net assets. A deferred tax liability lowers the identifiable net assets, so goodwill rises by the same amount. The one exception: no deferred tax liability is recognized for goodwill whose amortization is not deductible. Goodwill is a residual, so a liability on it would raise goodwill, which would raise the liability, and so on.\n\n| | Amount |\n|---|---:|\n| Identifiable assets at fair value | $2,600,000 |\n| Liabilities at fair value | (600,000) |\n| Deferred tax liability: 25% × ($2,600,000 - $1,800,000) | (200,000) |\n| Identifiable net assets | $1,800,000 |\n| Price paid | $2,400,000 |\n| Goodwill: $2,400,000 - $1,800,000 | $600,000 |\n\nThe $50,000 of legal fees is expensed and stays out of the computation. See [Deferred Income Taxes](/bar/technical-accounting-combinations-and-reporting/business-combinations#deferred-income-taxes).",
+      "text": "In a share purchase, tax bases usually carry over, but assets are marked up to fair value. Book amounts above tax bases mean more taxable income later, so the acquirer also takes on a deferred tax liability.\n\nIt is measured at the enacted rate and included in identifiable net assets. So it lowers net assets and raises goodwill dollar for dollar. No deferred tax liability is recorded on nondeductible goodwill itself.\n\nHere the liability is 25% of the $800,000 difference. The liabilities' fair value equals their tax basis, so they create none.\n\nSee [Deferred Income Taxes](/bar/technical-accounting-combinations-and-reporting/business-combinations#deferred-income-taxes).",
       "followups": [
         "What if the assets' tax bases exceeded fair value?",
         "Would deductible goodwill change the computation?",
         "How does the deferred tax liability reverse later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00606.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00606.mcq-explain-choices": 1,
-    "MCQ-BAR-00606.mcq-concept": 1,
+    "MCQ-BAR-00606.mcq-concept": 2,
     "MCQ-BAR-00606.mcq-steps": 1
   }
 }

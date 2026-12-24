@@ -3,7 +3,7 @@ import clsx from "clsx";
 import { RefreshCw, Search } from "lucide-react";
 import { request } from "./api";
 import { HistoryLink, Methods, Role, Status, useUserActions, Who } from "./adminActions";
-import Shell, { PageHeader, useDashboard } from "./Shell";
+import Shell, { useDashboard } from "./Shell";
 import {
   ADMIN_PAGE_SIZE,
   DASHBOARD_API,
@@ -11,7 +11,8 @@ import {
   type AdminUser,
   type AdminUserList,
 } from "./protocol";
-import { formatDate, Loading, Message, Pager, plural, styles, Tabs, timeAgo } from "./shared";
+import { formatDate, Message, Pager, plural, styles, Tabs, timeAgo } from "./shared";
+import { Bone, ReaderBones, SearchBones, Skeleton, TabBones, vary } from "./Skeletons";
 
 // /admin: every reader's account, after Dataslope's admin Users page, but
 // on the page itself rather than in a card. Search by name or email, show
@@ -28,9 +29,93 @@ const FILTERS: { value: AdminFilter; label: string }[] = [
 
 const SEARCH_DELAY = 300;
 
+const HEAD = (
+  <thead>
+    <tr>
+      <th scope="col">User</th>
+      <th scope="col">Sign-in</th>
+      <th scope="col">Role</th>
+      <th scope="col">Status</th>
+      <th scope="col">Joined</th>
+      <th scope="col">Last active</th>
+      <th scope="col" className={styles.alignRight}>
+        Ask AI
+      </th>
+      <th scope="col" className={styles.alignRight}>
+        <span className={styles.srOnly}>Actions</span>
+      </th>
+    </tr>
+  </thead>
+);
+
+function UserBones(): React.JSX.Element {
+  return (
+    <ReaderBones
+      label="Loading the accounts"
+      head={HEAD}
+      actions
+      cells={(row) => (
+        <>
+          <td>
+            <span className={styles.methods}>
+              <Bone width="1rem" height="1rem" round />
+              {row % 3 === 0 ? <Bone width="1rem" height="1rem" round /> : null}
+            </span>
+          </td>
+          <td>
+            <Bone width="3.5rem" />
+            <div>
+              <Bone width="5rem" />
+            </div>
+          </td>
+          <td>
+            <Bone width="3.5rem" />
+          </td>
+          <td>
+            <Bone width="5.5rem" />
+          </td>
+          <td>
+            <Bone width={vary(row, "5.5rem", "4.5rem")} />
+            <div className={styles.historyLink}>
+              <Bone width="4rem" />
+            </div>
+          </td>
+          <td className={styles.alignRight}>
+            <Bone width="1.5rem" />
+          </td>
+          <td>
+            <span className={styles.actions}>
+              <Bone width="5.5rem" />
+              <Bone width="2.5rem" />
+              <Bone width="4rem" />
+            </span>
+          </td>
+        </>
+      )}
+    />
+  );
+}
+
 export default function UsersPage(): React.JSX.Element {
   return (
-    <Shell page="users" title="Users" description="Readers' accounts, for the book's admins." wide>
+    <Shell
+      page="users"
+      title="Users"
+      lead="Every reader's account: how they sign in, when they were last here, and how much they use Ask AI. Impersonate a reader to see the book as they do, ban an account to block sign-in while keeping it, or remove it for good."
+      description="Readers' accounts, for the book's admins."
+      wide
+      skeleton={
+        <>
+          <Skeleton>
+            <SearchBones />
+            <div className={styles.toolbar}>
+              <TabBones widths={["1.25rem", "3rem", "3.25rem", "2rem"]} />
+            </div>
+          </Skeleton>
+          <UserBones />
+        </>
+      }
+    >
       <Users />
     </Shell>
   );
@@ -95,11 +180,6 @@ function Users(): React.JSX.Element {
 
   return (
     <>
-      <PageHeader
-        title="Users"
-        lead="Every reader's account: how they sign in, when they were last here, and how much they use Ask AI. Impersonate a reader to see the book as they do, ban an account to block sign-in while keeping it, or remove it for good."
-      />
-
       <div className={styles.toolbar}>
         <label className={styles.search}>
           <Search size={15} aria-hidden />
@@ -143,9 +223,9 @@ function Users(): React.JSX.Element {
       {error ? <Message kind="error">{error}</Message> : null}
       {actionError ? <Message kind="error">{actionError}</Message> : null}
 
-      {list === null && loading ? (
-        <Loading />
-      ) : users.length === 0 ? (
+      {loading && users.length === 0 ? (
+        <UserBones />
+      ) : list === null ? null : users.length === 0 ? (
         <p className={styles.empty}>
           {query.trim() ? "No accounts match your search." : "No accounts here."}
         </p>
@@ -153,22 +233,7 @@ function Users(): React.JSX.Element {
         <div aria-busy={loading || undefined}>
           <div className={clsx(styles.tableWrap, styles.desktopOnly)}>
             <table className={styles.table}>
-              <thead>
-                <tr>
-                  <th scope="col">User</th>
-                  <th scope="col">Sign-in</th>
-                  <th scope="col">Role</th>
-                  <th scope="col">Status</th>
-                  <th scope="col">Joined</th>
-                  <th scope="col">Last active</th>
-                  <th scope="col" className={styles.alignRight}>
-                    Ask AI
-                  </th>
-                  <th scope="col" className={styles.alignRight}>
-                    <span className={styles.srOnly}>Actions</span>
-                  </th>
-                </tr>
-              </thead>
+              {HEAD}
               <tbody>
                 {users.map((user) => (
                   <tr key={user.id}>

@@ -3,33 +3,33 @@
   "hash": "1922c5713866",
   "answers": [
     {
-      "id": "MCQ-AUD-00538.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00538.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the expectation and the factors considered in developing it. For every substantive analytical procedure, AU-C 520 requires the auditor to document the expectation and its basis, the results of comparing it with the recorded amount, and any additional procedures performed on significant differences, with their results.\n\n**The expectation and the factors considered in developing it.** This is the answer. It is required whether or not a difference turns up. Because Panda's difference fell within the threshold, there were no significant differences to follow up, so the third item has nothing in it, but the expectation, its basis, and the comparison must still be documented.\n\n**Management's written approval of the expectation before comparing.** The expectation is the auditor's own, developed independently of the recorded amount. Management does not approve it, and the standard requires no such approval.\n\n**A comparison of the expectation with industry averages for interest.** Industry data can help build some expectations, but no comparison with industry averages is required. Industry figures may not even fit Panda's own borrowings.\n\n**Tests of details performed on each interest payment made in the year.** A substantive analytical procedure can provide evidence without tests of details on every item. The standard requires documenting the procedure the auditor performed, not adding tests of details to it.\n\nFor an issuer, PCAOB AS 2305 has a similar documentation requirement when a substantive analytical procedure is the principal procedure for a significant assertion.",
+      "text": "The answer is the expectation and the factors considered in developing it. AU-C 520 requires documenting the expectation and its basis, the comparison results, and any follow-up on significant differences.\n\n**The expectation and the factors considered in developing it.** This is the answer. It is required even though Panda's difference fell within the threshold.\n\n**Management's written approval of the expectation before comparing.** The expectation is the auditor's own, built independently. Management does not approve it.\n\n**A comparison of the expectation with industry averages for interest.** No industry comparison is required, and industry figures may not fit Panda's borrowings.\n\n**Tests of details performed on each interest payment made in the year.** An analytic can provide evidence without testing every item. The requirement is to document what was done.",
       "followups": [
         "What if the difference had exceeded the threshold?",
         "When does AS 2305 require this documentation for issuers?",
         "Why must the expectation be developed independently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00538.mcq-concept.v1",
+      "id": "MCQ-AUD-00538.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the documentation a substantive analytical procedure needs. The idea is that the procedure's value lies in the expectation, so the file has to show what the auditor expected and why, what it found, and what it did about any significant difference.\n\nThe rule under AU-C 520, for every substantive analytical procedure, is to document:\n\n1. The expectation and the factors considered in developing it\n2. The results of comparing the expectation with the recorded amount\n3. Any additional procedures performed in response to significant differences, and their results\n\nThe PCAOB's rule is narrower in scope:\n\n| Standards | When this documentation is required |\n|---|---|\n| AICPA, AU-C 520 (nonissuers) | Every substantive analytical procedure |\n| PCAOB, AS 2305 (issuers) | When the procedure is the principal procedure for a significant assertion |\n\nPanda is a nonissuer, so AU-C 520 applies to its interest expense procedure. The difference fell within the threshold, which removes only the third item: there were no significant differences to follow up. The expectation, its basis, and the comparison still go in the file. Management's approval, an industry comparison, and tests of details on every payment are not part of the requirement.\n\nSo the auditor must document the expectation and the factors considered in developing it. See [Step 5: Investigate Significant Differences](/aud/audit-evidence-and-procedures/analytical-procedures#step-5-investigate-significant-differences).",
+      "text": "The value of the procedure lies in the expectation, so the file must show what the auditor expected, what it found, and what it did about significant differences. AU-C 520 requires documenting, for every substantive analytic:\n\n1. The expectation and the factors considered in developing it\n2. The results of comparing the expectation with the recorded amount\n3. Any additional procedures performed in response to significant differences, and their results\n\nPCAOB AS 2305 requires this only when the analytic is the principal procedure for a significant assertion.\n\nPanda is a nonissuer. With the difference inside the threshold, the third item is empty, but the other two still go in the file.\n\nSee [Step 5: Investigate Significant Differences](/aud/audit-evidence-and-procedures/analytical-procedures#step-5-investigate-significant-differences).",
       "followups": [
         "What factors go into an interest expense expectation?",
         "What counts as a significant difference here?",
         "When are tests of details needed after this procedure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00538.mcq-explain-choices": 1,
-    "MCQ-AUD-00538.mcq-concept": 1,
+    "MCQ-AUD-00538.mcq-explain-choices": 2,
+    "MCQ-AUD-00538.mcq-concept": 2,
     "MCQ-AUD-00538.mcq-remember": 1
   }
 }

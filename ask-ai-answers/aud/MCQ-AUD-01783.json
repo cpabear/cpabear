@@ -3,16 +3,16 @@
   "hash": "1002093dc4eb",
   "answers": [
     {
-      "id": "MCQ-AUD-01783.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01783.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Material, because it turns a pretax loss into reported income. A misstatement below materiality can still be material because of its nature or circumstances, and changing a loss into a profit is one of the factors most often tested.\n\n**Immaterial, because $45,000 is less than a fifth of materiality.** The arithmetic is right: $45,000 is 18% of $250,000. But this judges the misstatement by size alone. Kodiak reported $30,000 of pretax income, and without the $45,000 overstatement it would have a $15,000 loss.\n\n**Immaterial, because no covenant or bonus depends on Kodiak's earnings.** This treats covenants and compensation as the only qualitative factors. The chapter's list also includes trends, segments, and fraud. A misstatement that turns a loss into a profit changes the trend users see, with no covenant or bonus needed.\n\n**Material, because it turns a pretax loss into reported income.** This is the answer. Reported income of $30,000 less the $45,000 overstatement is a loss of $15,000. Users would see a profit where there was a loss, which makes the misstatement material by its nature.\n\n**Material, because it exceeds the clearly trivial threshold.** This mixes up two thresholds. The clearly trivial threshold decides which misstatements are accumulated. A misstatement above $12,000 is accumulated and evaluated, but it may still prove immaterial.\n\nThe fall from Year 1's $410,000 shows a decline whether or not the misstatement is corrected. What makes this one material is the change from a loss to income.",
+      "text": "The answer is \"Material, because it turns a pretax loss into reported income.\" A misstatement below materiality can still be material because of its nature, and turning a loss into a profit is a factor often tested.\n\n**Immaterial, because $45,000 is less than a fifth of materiality.** It is 18% of $250,000, but size alone misses the point. Without the error, reported income of $30,000 would be a $15,000 loss.\n\n**Immaterial, because no covenant or bonus depends on Kodiak's earnings.** Those are not the only factors. The chapter's list also includes trends, segments, and fraud.\n\n**Material, because it turns a pretax loss into reported income.** This is the answer. $30,000 less $45,000 is a $15,000 loss, so users see a profit where there was a loss.\n\n**Material, because it exceeds the clearly trivial threshold.** That threshold only decides what is accumulated. An item above it may still be immaterial.",
       "followups": [
         "What other qualitative factors can make a small misstatement material?",
         "What opinion follows if Kodiak will not correct it?",
         "Would a misstatement that hides an earnings decline also matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01783.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01783.mcq-explain-choices": 1,
+    "MCQ-AUD-01783.mcq-explain-choices": 2,
     "MCQ-AUD-01783.mcq-concept": 1
   }
 }

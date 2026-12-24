@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.refinancing-after-cash-payment.card-example.v1",
+          "id": "far-current-liabilities-and-contingencies.refinancing-after-cash-payment.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries owes $200,000 due January 31, Year 2, and issues its Year 1 statements on March 15.\n\n- **Borrow, then pay.** Panda closes a five-year loan on January 25 and uses it to pay the note. The long-term loan replaced the note, so it is **noncurrent** at December 31, Year 1.\n- **Pay, then borrow.** Panda pays the note from its own cash on January 31 and closes the five-year loan on February 12. The note is **current**.\n\nBy March, Panda has the same cash and the same debt either way. But in the second case it met the note with $200,000 of the current assets on its year-end balance sheet, and readers should see that claim on them.",
+          "text": "Panda Industries owes $200,000 on January 31, Year 2, and issues its Year 1 statements on March 15.\n\n- **Borrow, then pay.** A five-year loan closes January 25 and pays off the note. The note is **noncurrent** at December 31, Year 1.\n- **Pay, then borrow.** Panda pays from its own cash on January 31 and gets the five-year loan on February 12. The note is **current**.",
           "followups": [
             "What if Panda had a signed agreement on January 31?",
             "How is the five-year loan reported at March 31?",
@@ -232,7 +232,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.refinancing-after-cash-payment.card-plain": 1,
-        "far-current-liabilities-and-contingencies.refinancing-after-cash-payment.card-example": 1,
+        "far-current-liabilities-and-contingencies.refinancing-after-cash-payment.card-example": 2,
         "far-current-liabilities-and-contingencies.refinancing-after-cash-payment.card-matters": 1
       }
     },
@@ -958,9 +958,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.sick-pay-exception.card-example.v1",
+          "id": "far-current-liabilities-and-contingencies.sick-pay-exception.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. has 20 employees, each with 3 unused sick days that carry forward, at $200 a day. That is 20 × 3 × $200 = $12,000.\n\n- **Unused days are lost when an employee leaves.** The rights accumulate but do not vest. Bear may accrue the $12,000 or accrue nothing. Both are acceptable.\n- **Unused days are paid out when an employee leaves.** The rights vest. If payment is probable and can be estimated, Bear **must** accrue them.\n\nNow make them vacation days that carry forward but are lost when an employee leaves. If payment is probable and can be estimated, Bear must accrue the $12,000, because vacation gets no such exception.",
+          "text": "Bear Co.'s 20 employees each carry forward 3 unused sick days at $200 a day: 20 × 3 × $200 = $12,000.\n\n- **Lost when an employee leaves:** Bear may accrue $12,000 or nothing.\n- **Paid out when an employee leaves:** Bear **must** accrue, if payment is probable and can be estimated.\n\nVacation days lost at departure would still have to be accrued on those two conditions.",
           "followups": [
             "Why does vacation not get the same exception?",
             "What if the sick days did not carry forward?",
@@ -984,7 +984,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.sick-pay-exception.card-plain": 1,
-        "far-current-liabilities-and-contingencies.sick-pay-exception.card-example": 1,
+        "far-current-liabilities-and-contingencies.sick-pay-exception.card-example": 2,
         "far-current-liabilities-and-contingencies.sick-pay-exception.card-matters": 1
       }
     },

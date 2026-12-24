@@ -3,33 +3,33 @@
   "hash": "21992ca63ed6",
   "answers": [
     {
-      "id": "MCQ-AUD-01029.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01029.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to consider the effect on its risk assessment and on the evidence available. Under AU-C 260, communication with those charged with governance runs both ways, and when it is not adequate, the auditor considers the effect on its assessment of the risks of material misstatement and on its ability to obtain sufficient appropriate evidence, and takes appropriate action.\n\n**Rely on management's answers, since inquiries of management are sufficient.** Management's answers do not replace the committee's. Those charged with governance oversee management, and two-way communication exists partly to learn what they know that management may not say, such as complaints about a senior officer. Management's prompt replies are in the stem to make this choice look reasonable.\n\n**Consider the effect on its risk assessment and on the evidence available.** This is the answer. A committee chair who cancels every meeting and will not answer written questions about actual or suspected fraud is withholding information the auditor needs. The auditor weighs what that does to its risk assessment and its evidence. If the situation cannot be resolved, the action may include modifying the opinion for a scope limitation or withdrawing from the engagement.\n\n**Express an adverse opinion, because governance over reporting is ineffective.** An adverse opinion responds to statements that are materially and pervasively misstated. Inadequate communication is a problem of missing information, so at most it leads to a modified opinion for a scope limitation, or to withdrawal.\n\n**Take no action, since the auditor's duty is only to report its own findings.** Communication runs both ways. The auditor must evaluate whether the communication from those charged with governance has been adequate for the purpose of the audit.",
+      "text": "The answer is to consider the effect on its risk assessment and on the evidence available. Under AU-C 260, communication runs both ways, and when it is inadequate the auditor responds.\n\n**Rely on management's answers, since inquiries of management are sufficient.** The committee may know things management will not say, so management's answers cannot replace theirs.\n\n**Consider the effect on its risk assessment and on the evidence available.** This is the answer. The chair is withholding information the auditor needs about fraud. If the problem cannot be resolved, the auditor may modify the opinion for a scope limitation or withdraw.\n\n**Express an adverse opinion, because governance over reporting is ineffective.** Adverse is for material, pervasive misstatement. Missing information leads at most to a scope limitation or withdrawal.\n\n**Take no action, since the auditor's duty is only to report its own findings.** The auditor must also evaluate whether the communication from those charged with governance has been adequate for the audit.",
       "followups": [
         "What should the auditor ask the audit committee about?",
         "When would the auditor withdraw from the engagement?",
         "How would a scope limitation change the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01029.mcq-concept.v1",
+      "id": "MCQ-AUD-01029.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two-way communication between the auditor and those charged with governance.\n\nThe idea is that the audit committee is not just an audience for the auditor's findings. It is also a source of evidence. Its members oversee management and may know things management will not volunteer: their view of the entity's risks, any suspected fraud, and areas they want the auditor to focus on. The chapter's Cub Entertainment example shows why: the committee chair told the auditor about complaints that the CFO was overriding expense approval controls, and the auditor expanded its testing.\n\nThe rule in AU-C 260: the auditor evaluates whether the two-way communication has been **adequate** for the purpose of the audit. If it has not, the auditor:\n\n1. considers the effect on its assessment of the risks of material misstatement;\n2. considers the effect on its ability to obtain sufficient appropriate evidence; and\n3. takes appropriate action, which can include modifying the opinion for a scope limitation or withdrawing from the engagement.\n\nKodiak's committee chair has cancelled every meeting and ignored written questions about fraud. Management's prompt answers cannot fill the gap, because management is the group the committee oversees. So the auditor considers how the silence affects its risk assessment and its evidence, and acts on that. See [Two-Way Communication](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#two-way-communication).",
+      "text": "The audit committee is not just an audience for findings. It is also a source of evidence, because its members oversee management and may know of risks or suspected fraud that management will not volunteer.\n\nUnder AU-C 260, the auditor evaluates whether the two-way communication has been **adequate** for the audit. If not, the auditor:\n\n1. considers the effect on its assessment of the risks of material misstatement;\n2. considers the effect on its ability to obtain sufficient appropriate evidence; and\n3. takes appropriate action, which can include modifying the opinion for a scope limitation or withdrawing from the engagement.\n\nKodiak's chair has cancelled every meeting and ignored questions about fraud, and management's prompt answers cannot fill that gap. See [Two-Way Communication](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#two-way-communication).",
       "followups": [
         "What kinds of things does the committee tell the auditor?",
         "Could the committee's silence raise the fraud risk assessment?",
         "Could the auditor go to the full board instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01029.mcq-explain-choices": 1,
-    "MCQ-AUD-01029.mcq-concept": 1,
+    "MCQ-AUD-01029.mcq-explain-choices": 2,
+    "MCQ-AUD-01029.mcq-concept": 2,
     "MCQ-AUD-01029.mcq-remember": 1
   }
 }

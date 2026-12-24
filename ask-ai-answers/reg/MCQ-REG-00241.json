@@ -3,33 +3,33 @@
   "hash": "e8ff4cd85ad7",
   "answers": [
     {
-      "id": "MCQ-REG-00241.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00241.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is fitness for a particular purpose. Grizzly had reason to know Panda's particular purpose and that Panda was relying on Grizzly's manager to choose a suitable truck, and Panda did rely on him. Any seller, merchant or not, can give this warranty.\n\n**Merchantability, because the truck cannot tow Panda's trailer.** This fails twice. Grizzly is a software company that does not deal in trucks, so it gave no warranty of merchantability. And even a merchant's warranty promises only fitness for ordinary purposes; the truck is otherwise in good working order, and towing a 9,000-pound trailer is Panda's particular purpose, not the ordinary purpose of a pickup.\n\n**Fitness for a particular purpose.** This is the answer. Panda told the manager it needed to tow its 9,000-pound trailer (the particular purpose) and asked him to pick the right truck (reliance on his judgment), and it bought the truck he picked (actual reliance). The truck can safely tow only 6,000 pounds, so it is not fit for that purpose.\n\n**None, because Grizzly is not a dealer in trucks.** Being a non-merchant rules out only the warranty of merchantability. The warranty of fitness for a particular purpose can arise from any seller.\n\n**An express warranty created by the manager's choice of truck.** An express warranty needs an affirmation of fact, a promise, a description, or a sample or model. The manager picked a truck but said nothing about its towing capacity, so there was no statement to warrant anything.",
+      "text": "The answer is fitness for a particular purpose. Grizzly had reason to know Panda's purpose and that Panda was relying on the manager's choice, and Panda did rely. Any seller can give this warranty.\n\n**Merchantability, because the truck cannot tow Panda's trailer.** Grizzly does not deal in trucks. Even a merchant promises only ordinary use, and towing this trailer is a particular purpose.\n\n**Fitness for a particular purpose.** This is the answer. The truck can tow only 6,000 pounds, not the 9,000-pound trailer.\n\n**None, because Grizzly is not a dealer in trucks.** That rules out only the merchantability warranty. Any seller can give the fitness warranty.\n\n**An express warranty created by the manager's choice of truck.** An express warranty needs a statement, description, sample, or model. Choosing says nothing.",
       "followups": [
         "What if the manager had said the truck could tow 9,000 pounds?",
         "How could Grizzly have disclaimed the fitness warranty?",
         "Would a truck dealer also give a merchantability warranty here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00241.mcq-concept.v1",
+      "id": "MCQ-REG-00241.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the implied warranty of fitness for a particular purpose and how it differs from merchantability.\n\nThe idea is simple: if a buyer says, \"Here is what I need; please choose for me,\" and the seller chooses, the seller is answerable for its choice. The law implies that promise from the buyer's reliance, so the seller does not have to say anything.\n\nThe warranty arises when three things are true:\n\n1. The seller has reason to know the buyer's **particular purpose**.\n2. The seller has reason to know the buyer is **relying on the seller's skill or judgment** to choose suitable goods.\n3. The buyer **does rely** on it.\n\n| | Merchantability | Fitness for a particular purpose |\n|---|---|---|\n| Who gives it | Only a merchant who deals in goods of the kind | Any seller |\n| What it promises | Fit for the ordinary purposes of such goods | Fit for the buyer's particular purpose |\n| How it arises | From the sale itself | From the buyer's reliance on the seller's choice |\n\nGrizzly sells software, so it gave no warranty of merchantability on a used truck, and the truck is fine for ordinary pickup use anyway. But Panda told the office manager exactly what it needed, asked him to choose, and bought his choice. All three elements are met, and the truck cannot tow 9,000 pounds, so Grizzly breached the warranty of fitness for a particular purpose. See [Implied Warranty of Fitness for a Particular Purpose](/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-fitness-for-a-particular-purpose).",
+      "text": "If a buyer says what they need and asks the seller to choose, the seller answers for the choice. The warranty arises when:\n\n1. The seller has reason to know the buyer's **particular purpose**.\n2. The seller has reason to know the buyer **relies on the seller's skill** to choose.\n3. The buyer **does rely**.\n\n| | Merchantability | Fitness for a particular purpose |\n|---|---|---|\n| Who gives it | Only a merchant in goods of the kind | Any seller |\n| What it promises | Fit for ordinary purposes | Fit for the buyer's particular purpose |\n\nAll three elements are met for Panda. See [Implied Warranty of Fitness for a Particular Purpose](/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-fitness-for-a-particular-purpose).",
       "followups": [
         "Does the buyer have to tell the seller its purpose directly?",
         "What damages could Panda recover for this breach?",
         "Could Panda's own choice of truck still create this warranty?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00241.mcq-explain-choices": 1,
-    "MCQ-REG-00241.mcq-concept": 1,
+    "MCQ-REG-00241.mcq-explain-choices": 2,
+    "MCQ-REG-00241.mcq-concept": 2,
     "MCQ-REG-00241.mcq-remember": 1
   }
 }

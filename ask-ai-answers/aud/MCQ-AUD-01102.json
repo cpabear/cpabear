@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01102.mcq-concept.v1",
+      "id": "MCQ-AUD-01102.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when a review cannot be finished. The idea is that a review gives limited assurance only because the auditor completes a defined set of procedures. Take one away and there is no basis for any conclusion, clean or modified.\n\nThe rule: a review is not modified for a scope limitation the way an audit opinion is. If the auditor cannot complete the review, for example because management will not answer key inquiries or provide written representations, the review is incomplete and the auditor does not issue a review report. It communicates the reasons to management and those charged with governance.\n\n| Scope problem | Audit | Review of interim information |\n|---|---|---|\n| Auditor cannot complete the work | Qualified opinion or disclaimer of opinion | No review report |\n\nWritten representations are one of the core review procedures, along with analytical procedures, inquiries, reading minutes, and agreeing the information to the records. Grizzly's CFO refuses to sign them, so the review cannot be completed, even though the analytical procedures and inquiries found nothing. The auditor issues no report and explains why to management and those charged with governance. It also considers what the refusal means for the annual audit, including management's other representations. See [An Incomplete Review](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#an-incomplete-review).",
+      "text": "A review gives limited assurance only because the auditor completes a defined set of procedures. Written representations are one of them.\n\nA review is not modified for a scope limitation as an audit opinion is. If it cannot be completed, such as when management will not answer key inquiries or give written representations, the auditor issues no review report. It tells management and those charged with governance why.\n\nSo the CFO's refusal means no report, even though the analytics and inquiries found nothing. The auditor also considers what the refusal means for the annual audit. See [An Incomplete Review](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#an-incomplete-review).",
       "followups": [
         "What do the written representations in a review cover?",
         "What if management also refused to record a needed adjustment?",
         "Can the auditor issue a report once the CFO signs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01102.mcq-explain-choices": 1,
-    "MCQ-AUD-01102.mcq-concept": 1,
+    "MCQ-AUD-01102.mcq-concept": 2,
     "MCQ-AUD-01102.mcq-remember": 1
   }
 }

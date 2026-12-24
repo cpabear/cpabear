@@ -3,33 +3,33 @@
   "hash": "fbac6ae5eac7",
   "answers": [
     {
-      "id": "MCQ-FAR-00052.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00052.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"In continuing operations, with the planned sale disclosed in the notes.\" Classification follows the facts at the balance sheet date, and at December 31, Year 2, the frozen foods division was still held and used.\n\n**In continuing operations, with no disclosure of the planned sale.** The classification is right, but the disclosure is missing. When the held-for-sale criteria are met after the balance sheet date but before the statements are issued, the notes describe the planned disposal: the facts and circumstances that led to it and its expected manner and timing.\n\n**In discontinued operations, net of tax, since the plan preceded issuance.** This lets an event after year-end change the Year 2 classification. A component is reported in discontinued operations only in the statements for a period at whose end it has been disposed of or is classified as held for sale. The criteria were first met on January 20, Year 3.\n\n**In continuing operations as a separate line item, net of tax.** Results that stay in continuing operations are reported before tax, with their tax effect in income tax expense. Only discontinued operations are reported net of tax.\n\n**In continuing operations, with the planned sale disclosed in the notes.** This is the answer. The $200,000 pretax loss stays in income from continuing operations for Year 2, the division's assets keep being depreciated and are not remeasured to fair value less costs to sell, and the notes describe the planned sale. In the Year 3 statements, the division moves to discontinued operations, and its Year 2 results are reclassified there too.",
+      "text": "The answer is \"In continuing operations, with the planned sale disclosed in the notes.\" The division did not meet the held-for-sale criteria until January 20, Year 3.\n\n**In continuing operations, with no disclosure of the planned sale.** The classification is right, but the news cannot be left out. Criteria met before the statements are issued must be disclosed.\n\n**In discontinued operations, net of tax, since the plan preceded issuance.** This uses the issue date as the test. Classification depends on the facts at December 31.\n\n**In continuing operations as a separate line item, net of tax.** Results in continuing operations are shown before tax. Only discontinued operations are net.\n\n**In continuing operations, with the planned sale disclosed in the notes.** This is the answer. The Year 3 statements will move Year 2's results to discontinued operations.",
       "followups": [
         "What exactly do the notes say about the planned sale?",
         "What if the criteria were met on December 20, Year 2?",
         "How does the Year 3 comparative statement show Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00052.mcq-concept.v1",
+      "id": "MCQ-FAR-00052.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests timing: which period's statements show a component as discontinued.\n\nFinancial statements describe the entity as it stood at the balance sheet date. A decision made after that date is news about Year 3, not a fact about Year 2. So the held-for-sale classification, and discontinued operations with it, follows the date the criteria are met, not the date the statements are issued.\n\nThe rule:\n\n- A component is reported in discontinued operations only in the statements for a period at whose end it has been disposed of or is classified as held for sale.\n- If the criteria are first met after the balance sheet date but before the statements are issued (or available to be issued), the component is still **held and used** in those statements. Its results stay in income from continuing operations, its assets continue to be depreciated and are not remeasured to fair value less costs to sell, and the notes describe the planned disposal.\n\n| Date | Event | Effect on reporting |\n|---|---|---|\n| December 31, Year 2 | Criteria not yet met | Division is held and used |\n| January 20, Year 3 | Board commits; criteria met | Planned sale described in the Year 2 notes |\n| March 15, Year 3 | Year 2 statements issued | Division's $200,000 loss in continuing operations |\n| Year 3 statements | | Division in discontinued operations, with Year 2 reclassified |\n\nSee [Criteria Met After Year-End](/far/financial-statement-presentation/income-statement#criteria-met-after-year-end).",
+      "text": "A component goes in discontinued operations only if, by period-end, it has been disposed of or is held for sale.\n\nIf the criteria are first met after year-end but before the statements are issued (or available to be issued), it is still **held and used**:\n\n- Results stay in continuing operations.\n- Depreciation continues, with no write-down to fair value less costs to sell.\n- The notes describe the planned sale.\n\nIn Year 3, it moves to discontinued operations, and Year 2 is reclassified.\n\nSee [Criteria Met After Year-End](/far/financial-statement-presentation/income-statement#criteria-met-after-year-end).",
       "followups": [
         "Why does the division keep being depreciated in Year 2?",
         "What makes the frozen foods division a component?",
         "Would the answer change if the statements were issued January 10?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00052.mcq-explain-choices": 1,
-    "MCQ-FAR-00052.mcq-concept": 1,
+    "MCQ-FAR-00052.mcq-explain-choices": 2,
+    "MCQ-FAR-00052.mcq-concept": 2,
     "MCQ-FAR-00052.mcq-remember": 1
   }
 }

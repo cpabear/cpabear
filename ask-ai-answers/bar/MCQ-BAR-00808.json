@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00808.mcq-concept.v1",
+      "id": "MCQ-BAR-00808.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where a plan's investments sit in its fair value disclosures.\n\nPlan investments are reported at fair value under ASC 820, and the plan discloses them by the level of the inputs used to measure them:\n\n| Level | Inputs | The chapter's examples |\n|---|---|---|\n| Level 1 | Quoted prices in active markets | Publicly traded stocks, Treasury securities, mutual funds with published daily prices |\n| Level 2 | Observable inputs other than those quoted prices | Corporate bonds priced from observable market inputs |\n| Level 3 | Unobservable inputs | Real estate partnerships, private equity |\n| Not categorized | Net asset value as a practical expedient | Hedge funds, collective trusts |\n\nThe idea: the hierarchy ranks fair value measurements by how observable their inputs are. An investment measured at NAV as a practical expedient takes the fund's net asset value per share as a shortcut to fair value, so it is shown apart from the three levels rather than in one of them. It still counts in total investments, and showing it separately keeps the disclosure's total in agreement with the statement of net assets.\n\nIn the Bear Co. plan, the mutual fund is Level 1, the corporate bonds are Level 2, and the real estate partnership is Level 3. Only the hedge fund at NAV per share sits outside the three levels. See [Measuring Plan Assets](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#measuring-plan-assets).",
+      "text": "Under ASC 820, a plan discloses investments by the level of inputs used to value them:\n\n| Level | Inputs | The chapter's examples |\n|---|---|---|\n| Level 1 | Quoted prices in active markets | Publicly traded stocks, Treasury securities, mutual funds with published daily prices |\n| Level 2 | Observable inputs other than those quoted prices | Corporate bonds priced from observable market inputs |\n| Level 3 | Unobservable inputs | Real estate partnerships, private equity |\n| Not categorized | Net asset value as a practical expedient | Hedge funds, collective trusts |\n\nNAV per share is a shortcut to fair value, not an input level, so those investments are listed apart. They still count in total investments. Only the hedge fund is measured that way.\n\nSee [Measuring Plan Assets](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#measuring-plan-assets).",
       "followups": [
         "Why is a real estate partnership a Level 3 investment?",
         "Which plan assets are not measured at fair value at all?",
         "Does the hierarchy level change the amount reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00808.mcq-explain-choices": 1,
-    "MCQ-BAR-00808.mcq-concept": 1,
+    "MCQ-BAR-00808.mcq-concept": 2,
     "MCQ-BAR-00808.mcq-remember": 1
   }
 }

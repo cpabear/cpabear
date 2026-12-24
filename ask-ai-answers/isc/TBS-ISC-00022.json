@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00022",
+  "hash": "adb4074c1d89",
+  "answers": [
+    {
+      "id": "TBS-ISC-00022.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Name the threat agent by who acted and why, and the attack type by how it was done.\n\n- **Outsider motives.** A hacktivist promotes a cause. An organized crime group seeks profit. A competitor wants business information. A nation-state actor is backed by a government.\n- **Insiders.** A malicious insider uses granted access to do harm on purpose. A negligent insider causes harm by accident.\n- **Attack methods.** Look at the mechanism: how access or damage happened, such as through a flood of traffic, a deceptive message, hidden code, or a physical door.\n\nCalder's five incidents each come with investigation findings that point to the actor, while the register shows the method. See [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
+      "followups": [
+        "How does a hacktivist differ from a nation-state actor?",
+        "What is the difference between a logic bomb and a Trojan?",
+        "How does spear phishing differ from business email compromise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00022.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **IR-1, order portal (B2, C2).** The Investigation Notes show a group protesting the old-growth harvest, with no demand for money. That makes it a Hacktivist. Traffic from about 60,000 devices flooded the portal, a Distributed denial of service (DDoS).\n2. **IR-2, payment (B3, C3).** A criminal ring took the money for profit, so it is an Organized crime group. It used the supplier's taken-over email to redirect payments, which is Business email compromise. The clerk's missed call was careless, but the attacker is the ring.\n3. **IR-3, deleted files (B4, C4).** The programmer acted on purpose with access Calder gave him, so he is a Malicious insider. His hidden code waited until his employee number disappeared, which makes it a Logic bomb.\n4. **IR-4, drawings (B5, C5).** The rival paid for the drawings and used the design, so the agent is the Competitor. The man followed an engineer through a badge door, which is Tailgating.\n5. **IR-5, malware (B6, C6).** A federal advisory ties the malware to a foreign intelligence service, a Nation-state actor. Attackers planted code on an association site the engineers visited, a Watering hole attack.",
+      "followups": [
+        "Why is the man in IR-4 not an insider?",
+        "How does pharming differ from a watering hole attack?",
+        "What control stops business email compromise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00022.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Security Incident Register.** It shows how each incident happened, which decides the type of attack in column C. For each, note the delivery method: traffic volume, an email request, when files vanished, how someone entered, or how workstations were infected. The dollar amounts and delays change no choice.\n\n**Investigation Notes.** These decide the threat agent in column B. For each, ask who was behind it, what they wanted, and whether they had authorized access. Also check for payment, government ties, or a stated cause. The IR-3 and IR-5 notes also explain how the code behaved and how it arrived, which helps with column C.",
+      "followups": [
+        "What makes an insider malicious rather than negligent?",
+        "What is a watering hole attack?",
+        "How can a company prevent tailgating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00022.tbs-concept": 1,
+    "TBS-ISC-00022.tbs-steps": 1,
+    "TBS-ISC-00022.tbs-exhibits": 1
+  }
+}

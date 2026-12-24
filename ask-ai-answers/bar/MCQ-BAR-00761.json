@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00761.mcq-concept.v1",
+      "id": "MCQ-BAR-00761.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a termination option changes the lease term and the lease payments.\n\nThe idea: the lease term is how long the lessee will really use the asset. If Bear has every reason to leave after four years, measuring six years of payments would overstate what it owes. But leaving costs $12,000, and that cost is part of what Bear will pay for its four years.\n\nThe rule: the lease term is the noncancelable period, plus periods covered by an option to extend that the lessee is reasonably certain to exercise, plus periods covered by an option to terminate that the lessee is reasonably certain **not** to exercise. The test works in reverse for a termination option: if the lessee is reasonably certain to terminate, the term ends at the termination date, and the termination penalty becomes a lease payment.\n\n| Bear's expectation | Lease term | Lease payments |\n|---|---|---|\n| Reasonably certain to terminate (this question) | 4 years | Four $45,000 payments plus the $12,000 penalty |\n| Reasonably certain not to terminate | 6 years | Six $45,000 payments, no penalty |\n\nAt Bear's 6% incremental borrowing rate, the liability is $45,000 × 3.465106 = $155,930 plus $12,000 × 0.792094 = $9,505, or $165,435. See [Judging Whether an Option Is Reasonably Certain](/bar/technical-accounting-combinations-and-reporting/leases#judging-whether-an-option-is-reasonably-certain).",
+      "text": "The lease term includes periods after a termination option only if the lessee is reasonably certain **not** to terminate.\n\n| Expectation | Term | Payments |\n|---|---|---|\n| Reasonably certain to terminate | 4 years | Four rents plus the penalty |\n| Reasonably certain not to terminate | 6 years | Six rents, no penalty |\n\nBear has signed a contract for its own distribution center, so the first row applies.\n\nSee [Judging Whether an Option Is Reasonably Certain](/bar/technical-accounting-combinations-and-reporting/leases#judging-whether-an-option-is-reasonably-certain).",
       "followups": [
         "Why is the penalty included only when termination is expected?",
         "How does a renewal option compare with this?",
         "When would Bear reassess the lease term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00761.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00761.mcq-explain-choices": 1,
-    "MCQ-BAR-00761.mcq-concept": 1,
+    "MCQ-BAR-00761.mcq-concept": 2,
     "MCQ-BAR-00761.mcq-steps": 1
   }
 }

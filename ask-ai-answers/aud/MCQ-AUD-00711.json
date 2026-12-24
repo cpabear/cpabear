@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00711.mcq-concept.v1",
+      "id": "MCQ-AUD-00711.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the auditor's work after the count, which turns the observed count into evidence about the final inventory listing. The chapter splits the count work into three stages:\n\n1. **Before the count:** review management's written count instructions, such as prenumbered tags or count sheets, two-person teams, a plan for damaged and obsolete goods, and a halt to shipping and receiving.\n2. **During the count:** observe whether teams follow the instructions, make test counts, record the last receiving and shipping documents, and note damaged, obsolete, or slow-moving goods.\n3. **After the count:** trace the test counts to the final listing, account for all prenumbered tags (used, unused, and voided), and test the listing's accuracy by recalculating quantity times price and footing the totals.\n\nPrenumbered tags make the count a closed set. Once the auditor has accounted for every number in the sequence, nothing can quietly drop out of the listing, which would understate it, or be slipped in after the count, which would overstate it. That is the purpose of the tag check here: making sure no tags were added to or dropped from Polar's final listing, which supports both its completeness and its existence.\n\nPricing, the exclusion of goods held for others, and compliance with the count instructions are all tested too, but by other procedures at other stages. See [Observing the Physical Count](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count).",
+      "text": "The count work has three stages:\n\n1. **Before:** review management's count instructions, such as prenumbered tags and two-person teams.\n2. **During:** observe the teams, make test counts, record the last receiving and shipping documents, and note damaged or obsolete goods.\n3. **After:** trace test counts to the final listing, account for all tags (used, unused, voided), and recalculate and foot the listing.\n\nAccounting for every tag number stops tags from being dropped, which understates inventory, or added, which overstates it. That supports completeness and existence. Pricing, outside goods, and compliance with instructions are tested by other procedures. See [Observing the Physical Count](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count).",
       "followups": [
         "Why are test counts traced to the final listing?",
         "What does the auditor record at the count for cutoff?",
         "Who takes the count, the auditor or management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00711.mcq-explain-choices": 1,
-    "MCQ-AUD-00711.mcq-concept": 1,
+    "MCQ-AUD-00711.mcq-concept": 2,
     "MCQ-AUD-00711.mcq-remember": 1
   }
 }

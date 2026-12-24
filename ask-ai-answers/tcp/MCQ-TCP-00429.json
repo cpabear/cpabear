@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00429.mcq-concept.v2",
+      "id": "MCQ-TCP-00429.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a partner's outside basis absorbs distributions, and two items that throw the computation off: guaranteed payments and changes in the partner's share of liabilities.\n\nIn plain English, a partner can take money out of a partnership tax-free up to her outside basis, and anything beyond that is gain. Two quirks matter here. A drop in her share of partnership debt counts as money she received, even though no check was written. And a guaranteed payment, though it is income to her, does not add to basis.\n\nThe rules, in order:\n\n1. Start with outside basis, which includes the partner's share of liabilities.\n2. Add her share of income, taxable and tax-exempt. Do not add guaranteed payments; the partnership deducts them before computing the income the partners share.\n3. Subtract distributions of money, including any decrease in her share of liabilities, which is a deemed distribution.\n4. Money in excess of basis is gain under §731(a), generally capital, and basis stops at zero.\n\n| Dana's outside basis | Amount |\n|---|---:|\n| Beginning basis | $30,000 |\n| Ordinary business income | 10,000 |\n| Tax-exempt interest | 2,000 |\n| Basis before distributions | $42,000 |\n| Cash distributions | (50,000) |\n| Deemed distribution ($20,000 to $12,000) | (8,000) |\n| Excess recognized as §731 gain | 16,000 |\n| Ending basis | $0 |\n\nDana received $58,000 of money against $42,000 of basis, so she recognizes $16,000 of gain. Jamie's corrected schedule in [Exercise 2's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-1) follows the same pattern.",
+      "text": "A partner can receive money tax-free up to outside basis, which includes her share of liabilities.\n\nAdd her share of income, taxable and tax-exempt. Guaranteed payments add nothing, because the partnership deducts them before figuring income. Then subtract money distributed, including any drop in her liability share, which is a deemed distribution. Money above basis is gain under §731(a), generally capital, and basis stops at zero.\n\nSo Dana's lower year-end liability share counts alongside her cash. See [Exercise 2's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-1).",
       "followups": [
         "How is a partner's share of recourse debt set?",
         "Would a distribution of property also trigger §731 gain?",
         "How does box 19, code D report deemed distributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00429.mcq-steps.v2",
+      "id": "MCQ-TCP-00429.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning basis.** $30,000, which includes Dana's $20,000 share of liabilities.\n2. **Add the year's income items.** Ordinary income $10,000 and tax-exempt interest $2,000; leave out the $24,000 guaranteed payment. Basis before distributions: $30,000 + $10,000 + $2,000 = $42,000.\n3. **Find the change in liabilities.** Her share fell from $20,000 to $12,000, an $8,000 decrease, treated as a distribution of money.\n4. **Total the money distributed.** $50,000 + $8,000 = $58,000.\n5. **Compare with basis.** $58,000 - $42,000 = $16,000 in excess of basis.\n6. **Recognize the excess.** $16,000 of §731(a) gain, generally capital; outside basis ends at zero.\n\nAnswer: $16,000.\n\nOn the exam, compare the item K1 liability shares at the start and end of the year before you look at the cash. A decrease is money distributed, and it is often the difference between no gain and some.",
+      "text": "1. **Add income to basis.** $30,000 + $10,000 ordinary income + $2,000 tax-exempt interest = $42,000. Skip the guaranteed payment, which does not add to basis.\n2. **Find the liability drop.** $20,000 - $12,000 = $8,000, treated as cash.\n3. **Total money received.** $50,000 + $8,000 = $58,000.\n4. **Compute the gain.** $58,000 - $42,000 = $16,000. Basis ends at zero.\n\nAnswer: $16,000.",
       "followups": [
         "What if her liability share had stayed at $20,000?",
         "How is the $24,000 guaranteed payment taxed?",
         "What is Dana's outside basis at the start of 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00429.mcq-explain-choices": 2,
-    "MCQ-TCP-00429.mcq-concept": 2,
-    "MCQ-TCP-00429.mcq-steps": 2
+    "MCQ-TCP-00429.mcq-concept": 3,
+    "MCQ-TCP-00429.mcq-steps": 3
   }
 }

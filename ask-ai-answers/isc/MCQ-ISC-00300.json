@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00300.mcq-steps.v1",
+      "id": "MCQ-ISC-00300.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find touch time.** Add every minute someone actually works on the invoice: the clerk's 18 minutes + the approver's 6 minutes = 24 minutes.\n2. **Find cycle time.** The invoice took 5 working days of 8 hours: 5 × 8 = 40 hours.\n3. **Put both in the same unit.** 40 hours × 60 = 2,400 minutes.\n4. **Divide.** 24 ÷ 2,400 = 0.01, or 1.00%.\n5. **Set aside what the formula does not use.** The $40 hourly pay rate is a cost, not a time.\n\nThe answer is 1.00%.\n\nOn the exam, convert units before dividing and count every person's work as touch time. Each trap choice comes from skipping one step: 0.75% leaves out the approver, 60% skips the conversion, and 99% is the waiting share, 100% - 1%.",
+      "text": "1. **Find touch time.** The clerk's 18 minutes plus the approver's 6 is 24 minutes.\n2. **Find cycle time.** 5 days × 8 hours = 40 hours.\n3. **Match units.** 40 hours × 60 = 2,400 minutes.\n4. **Divide.** 24 ÷ 2,400 = **1.00%**.\n\nThe $40 hourly pay is a cost, not a time, so leave it out.",
       "followups": [
         "What would the efficiency be with 12 minutes of work?",
         "How should Grizzly shorten the cycle?",
         "Does a system's processing time count as touch time?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00300.mcq-explain-choices": 1,
     "MCQ-ISC-00300.mcq-concept": 1,
-    "MCQ-ISC-00300.mcq-steps": 1
+    "MCQ-ISC-00300.mcq-steps": 2
   }
 }

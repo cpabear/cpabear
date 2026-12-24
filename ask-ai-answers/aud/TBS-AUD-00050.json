@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00050",
+  "hash": "f76e2745c128",
+  "answers": [
+    {
+      "id": "TBS-AUD-00050.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The auditor must tell management and those charged with governance, in writing, about significant deficiencies and material weaknesses in internal control.\n\n- **Material weakness.** There is a reasonable possibility that a material misstatement will not be prevented, or detected and corrected, on time.\n- **Significant deficiency.** It is less severe but merits governance attention.\n- **Remediation.** One fixed during the audit is still communicated.\n- **Limits.** The letter gives no opinion on internal control, never says control is effective, and restricts its use.\n\nThe deadline is 60 days after the report release date for a nonissuer. See [Communicating Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies).",
+      "followups": [
+        "What indicates a material weakness?",
+        "Which deficiencies may be communicated orally?",
+        "Who are those charged with governance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00050.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"To the Chief Financial Officer.\"** Address Management, the Audit Committee, and the Board, because governance must receive the letter.\n2. **\"express an opinion on the effectiveness.\"** Say control was considered only to design procedures, and that no opinion on its effectiveness is expressed.\n3. **\"limited purpose.\"** Keep it. The letter must say other significant deficiencies or material weaknesses may exist.\n4. **\"reasonable possibility.\"** Keep it, because it matches the definition of a material weakness.\n5. **\"no potential effect.\"** Replace it with the text about the $640,000 of undetected inventory misstatements and the potential effect. Booking adjustments does not remove that effect.\n6. **\"is not described.\"** Describe the former employees' access and note it was corrected in October, Year 2. Fixed significant deficiencies are still reported.\n7. **\"any other deficiencies.\"** Delete this sentence. The audit cannot show control is effective, and the petty cash deficiency exists.\n8. **\"has been tested.\"** Say management's response was not subjected to audit procedures and no opinion is expressed on it.\n9. **\"furnished to the Company's lenders.\"** Say use by others is not intended. A bank's request does not make it a specified party.\n10. **Letter date.** Use April 20, Year 3. The 60-day deadline after March 4 is May 3, so June 12 is too late.",
+      "followups": [
+        "Why report a deficiency already corrected?",
+        "Why can't the letter say controls are effective?",
+        "How does the deadline differ for issuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00050.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Summary of Control Deficiencies.** Each row's evaluation and status tell you what the letter must describe. Row 1 gives the facts and the misstatement amount for the reconciliations paragraph. Row 3 is for the former employees' access paragraph. Use rows 2 and 4 to check the other paragraphs, including the draft's sentence about other deficiencies. Overall materiality helps you weigh the misstatement.\n\n**Engagement Notes.** The audit committee is for the addressee. The report release date and meeting dates are for the letter date. The note on management's response is for that paragraph, and the bank's request is for the use restriction. You can skip the revenue and ERP plans.",
+      "followups": [
+        "What must a deficiency letter include?",
+        "When is the written communication due?",
+        "How is severity of a deficiency judged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00050.tbs-concept": 1,
+    "TBS-AUD-00050.tbs-steps": 1,
+    "TBS-AUD-00050.tbs-exhibits": 1
+  }
+}

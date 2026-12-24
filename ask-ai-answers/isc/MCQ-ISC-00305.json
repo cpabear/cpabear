@@ -3,33 +3,33 @@
   "hash": "2eed58c63795",
   "answers": [
     {
-      "id": "MCQ-ISC-00305.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00305.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a lane in Grizzly's pool holding its activities. In BPMN, a lane is a role or system within a participant, and the ERP system belongs to Grizzly.\n\n**As a separate pool that exchanges messages with Grizzly.** A pool is a participant, such as Grizzly, a customer, or the bank. The ERP system is not a separate party; it is part of Grizzly. Drawing it as its own pool would turn Grizzly's handoffs to its own system into message flows, as if the system were an outsider.\n\n**As a gateway that routes each order down one path.** A gateway splits or merges the flow, such as at a decision. The ERP system performs work, and work belongs in a lane, as activities.\n\n**As an event that starts each credit check.** An event is something that happens, such as an order arriving. The ERP system is what performs the check, not something that happens.\n\n**As a lane in Grizzly's pool holding its activities.** This is the answer. Grizzly's pool gets lanes for its people and for the ERP system, and the automated credit check sits in the ERP system's lane, showing that the system performs it. The chapter's BPMN diagram of Polar Inc. does the same, with an ERP system lane beside the AP clerk's and the buyer's. Grizzly's customers and its bank are separate participants, each with its own pool, and communication with them is drawn as message flows.",
+      "text": "The answer is a lane in Grizzly's pool holding its activities. A lane is a role or system within a participant, and the ERP system belongs to Grizzly.\n\n**As a separate pool that exchanges messages with Grizzly.** A pool is a separate party, so Grizzly's own system would look like an outsider.\n\n**As a gateway that routes each order down one path.** A gateway splits or merges the flow. It performs no work.\n\n**As an event that starts each credit check.** An event is something that happens, such as an order arriving. The ERP does the check.\n\n**As a lane in Grizzly's pool holding its activities.** This is the answer. The credit check sits in the ERP's lane, beside the people's lanes. Customers and the bank get their own pools.",
       "followups": [
         "How would a customer's order reach Grizzly's pool?",
         "What activities sit in Polar's ERP system lane?",
         "How do lanes reveal segregation of duties problems?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00305.mcq-concept.v1",
+      "id": "MCQ-ISC-00305.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between a BPMN pool and a lane.\n\nThe idea: BPMN organizes a diagram by who takes part. A **pool** is a participant, a separate party such as a company, a customer, or a bank. A **lane** is a band within a pool for one role or system inside that participant. The pools say which party does something; the lanes say who or what inside that party does it.\n\n| Element | What it is | In Grizzly's order-to-cash diagram |\n|---|---|---|\n| Pool | A participant | Grizzly; each customer; the bank |\n| Lane | A role or system within a participant | Each of Grizzly's roles, and its ERP system |\n| Message flow | Communication between pools | Messages to and from customers and the bank |\n| Sequence flow | The order of activities within a pool | The credit check, then the next step |\n\nApplied to Grizzly, the ERP system performs the credit check automatically, but it belongs to Grizzly, so it is a lane in Grizzly's pool, beside the lanes for people, and the credit check sits in it. That is how the chapter draws Polar Inc.'s process, with lanes for the AP clerk, the ERP system, and the buyer. The customers and the bank are outside Grizzly, so each gets its own pool.\n\nThe lane placement is what makes BPMN useful to an auditor: it shows at a glance which steps people perform and which the system performs. See [BPMN Diagrams](/isc/data-management/business-process-models#bpmn-diagrams).",
+      "text": "A **pool** is a participant: a separate party such as a company, a customer, or a bank. A **lane** is a band within a pool for one role or system inside that participant. Pools show which party does something; lanes show who or what inside it does the work.\n\n**Message flows** carry communication between pools, and **sequence flows** order the activities within a pool.\n\nThe ERP system performs the credit check automatically but belongs to Grizzly, so it gets a lane in Grizzly's pool. This lets an auditor see which steps people perform and which the system performs. Customers and the bank get their own pools.\n\nSee [BPMN Diagrams](/isc/data-management/business-process-models#bpmn-diagrams).",
       "followups": [
         "How does BPMN show the bank's part in the process?",
         "How is a gateway different from an activity?",
         "What arrow carries work from the ERP lane to another lane?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00305.mcq-explain-choices": 1,
-    "MCQ-ISC-00305.mcq-concept": 1,
+    "MCQ-ISC-00305.mcq-explain-choices": 2,
+    "MCQ-ISC-00305.mcq-concept": 2,
     "MCQ-ISC-00305.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01337.mcq-concept.v1",
+      "id": "MCQ-BAR-01337.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the financing section of a cash budget, and in particular how a repayment is sized.\n\nThe idea: a company sets a minimum cash balance it does not want to dip below. When a month runs short, it borrows; when a later month runs long, it uses the extra cash to pay the loan down. The financing section shows both.\n\nThe rule has three steps. First, compute cash before financing: beginning cash plus collections less every cash payment. Second, compare it with the minimum balance. If it falls short, borrow enough to restore the minimum, rounded up to the bank's increment. If it is above the minimum, the excess is available to repay the loan. Third, when repayments must also come in an increment, round the excess down, because rounding up would push cash below the minimum.\n\nApplied to Bear: cash before financing is $24,000 + $310,000 - $268,000 = $66,000. Above the $20,000 minimum, $46,000 is available. Rounded down to a multiple of $5,000, Bear repays $45,000, ends the month with $21,000, and carries $15,000 of the loan into December. Depreciation does not enter the cash budget, and the interest is already in disbursements. Had the loan agreement required interest to be paid with the principal, that interest would also have come out of the excess.\n\nSee [Financing Section of the Cash Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#financing-section-of-the-cash-budget).",
+      "text": "A company borrows when cash falls below its minimum balance and repays when cash runs above it.\n\n1. Compute cash before financing: beginning cash plus collections, less all cash payments.\n2. If it is below the minimum, borrow enough to restore it, rounded up to the bank's increment.\n3. If it is above the minimum, the excess can repay the loan. Round down to the increment, so cash does not drop below the minimum.\n\nBear has $66,000 before financing, so $46,000 is available and it repays $45,000.\n\nSee [Financing Section of the Cash Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#financing-section-of-the-cash-budget).",
       "followups": [
         "What if Bear's cash before financing were only $30,000?",
         "How is interest computed when it is paid with principal?",
         "Does capital spending belong in cash before financing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01337.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01337.mcq-explain-choices": 1,
-    "MCQ-BAR-01337.mcq-concept": 1,
+    "MCQ-BAR-01337.mcq-concept": 2,
     "MCQ-BAR-01337.mcq-steps": 1
   }
 }

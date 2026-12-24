@@ -3,33 +3,33 @@
   "hash": "3f718d6827a9",
   "answers": [
     {
-      "id": "MCQ-BAR-00247.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00247.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is scenario analysis; it covers only the few stories chosen. The CFO's concern is that sales, prices, and wages fall together in a recession, and only a technique that moves several assumptions at once can show that.\n\n**Scenario analysis; covers only the few stories chosen.** This is the answer. Scenario analysis changes several assumptions together around a coherent story, such as a recession, which is exactly the CFO's point. Its weakness is coverage: it shows only the handful of stories the analyst builds and says nothing about the outcomes between them.\n\n**Scenario analysis; ignores assumptions that move together.** The technique is right, but the weakness belongs to sensitivity analysis. Ignoring assumptions that move together is the very problem the CFO raised, and scenario analysis is the fix for it.\n\n**Sensitivity analysis; covers only the few stories chosen.** Sensitivity analysis is what the analyst already did. It moves one assumption at a time with the rest at base, so it cannot show the combined effect the CFO describes, and the weakness named belongs to scenario analysis.\n\n**A tornado ranking; ignores assumptions that move together.** The weakness fits this technique, but the technique does not fit the concern. A tornado ranking is a form of sensitivity analysis: it moves each assumption across its own plausible range, but still one at a time, so it shares the problem rather than solving it.",
+      "text": "The answer is scenario analysis; it covers only the few stories chosen. In a recession several assumptions fall together, so the analysis must change them at the same time.\n\n**Scenario analysis; covers only the few stories chosen.** This is the answer. A recession scenario moves sales, prices, and wages together, but says nothing about cases nobody built.\n\n**Scenario analysis; ignores assumptions that move together.** The technique is right, but that weakness belongs to sensitivity analysis.\n\n**Sensitivity analysis; covers only the few stories chosen.** The analyst already did this. It moves one assumption at a time, so it misses the CFO's point.\n\n**A tornado ranking; ignores assumptions that move together.** It is a form of sensitivity analysis, still one assumption at a time.",
       "followups": [
         "How would a recession scenario be built for Polar?",
         "What technique covers more than a few stories?",
         "Why use both techniques together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00247.mcq-concept.v1",
+      "id": "MCQ-BAR-00247.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between sensitivity analysis and scenario (what-if) analysis, and what each one misses.\n\nThe idea: sensitivity analysis asks \"what if this one estimate is wrong?\" It freezes everything else, which makes it clean but unrealistic, because real conditions push several estimates at once. In a recession, Polar's unit sales, prices, and wage rates would all fall together. Scenario analysis asks \"what if this whole story happens?\" and changes all the linked assumptions together.\n\n| Feature | Sensitivity analysis | Scenario analysis |\n|---|---|---|\n| What changes | One assumption at a time | Several assumptions together |\n| Typical output | Sensitivity table, tornado ranking, flip values | Base, best, and worst cases; expected value |\n| Weakness | Ignores assumptions that move together | Covers only the few stories chosen |\n\nThe CFO's objection is the weakness in the sensitivity column, so the remedy is scenario analysis, which brings its own weakness: three or four stories cannot cover every combination. The answer is scenario analysis; it covers only the few stories chosen.\n\nThe two work best together. Sensitivity analysis finds the assumptions that matter, and scenarios show how they move in combination. Monte Carlo simulation goes further, drawing thousands of combinations from probability distributions. See [Sensitivity Analysis Versus Scenario Analysis](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#sensitivity-analysis-versus-scenario-analysis).",
+      "text": "Sensitivity analysis changes one assumption and holds the rest. That is clean but unrealistic, because a recession moves several at once. Scenario analysis changes linked assumptions together around one story.\n\n| Feature | Sensitivity analysis | Scenario analysis |\n|---|---|---|\n| What changes | One assumption at a time | Several assumptions together |\n| Typical output | Sensitivity table, tornado ranking, flip values | Base, best, and worst cases; expected value |\n| Weakness | Ignores assumptions that move together | Covers only the few stories chosen |\n\nUse them together. Sensitivity analysis finds what matters, and scenarios show how those move together.\n\nSee [Sensitivity Analysis Versus Scenario Analysis](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#sensitivity-analysis-versus-scenario-analysis).",
       "followups": [
         "Is a tornado ranking sensitivity or scenario analysis?",
         "How does Monte Carlo simulation fix the coverage problem?",
         "Which technique finds where the decision flips?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00247.mcq-explain-choices": 1,
-    "MCQ-BAR-00247.mcq-concept": 1,
+    "MCQ-BAR-00247.mcq-explain-choices": 2,
+    "MCQ-BAR-00247.mcq-concept": 2,
     "MCQ-BAR-00247.mcq-remember": 1
   }
 }

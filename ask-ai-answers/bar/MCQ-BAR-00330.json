@@ -3,33 +3,33 @@
   "hash": "ca69c2963aa3",
   "answers": [
     {
-      "id": "MCQ-BAR-00330.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00330.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is practices integrated with strategy and performance to create value. That is the heart of COSO's definition: ERM is \"the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value.\"\n\n**A compliance function that checks business plans after they are adopted.** This is the view the framework rejects. COSO says ERM is not a department or a checklist. Risk is weighed when the strategy is chosen and as it is carried out, not reviewed once the plan is already set.\n\n**Practices integrated with strategy and performance to create value.** This is the answer. The framework's title, *Integrating with Strategy and Performance*, carries its message: risk is part of how the whole organization makes decisions, and the purpose is to create, preserve, and realize value.\n\n**A system of internal control over operations, reporting, and compliance.** This describes the subject of COSO's separate *Internal Control* framework. Internal control is a narrower subject than ERM, which reaches into choosing the strategy itself.\n\n**A process for removing the risks that threaten the entity's objectives.** Removing risk would mean doing nothing, since every strategy carries some. ERM aims to keep risk within limits the entity has chosen. And COSO's definition of risk includes positive effects as well as negative ones, so ERM is not only about threats.",
+      "text": "The answer is practices integrated with strategy and performance to create value. COSO's definition ties managing risk to strategy, performance, and value.\n\n**A compliance function that checks business plans after they are adopted.** COSO rejects this. Risk is weighed when strategy is chosen and carried out, not afterward.\n\n**Practices integrated with strategy and performance to create value.** This is the answer. ERM helps the entity create, preserve, and realize value.\n\n**A system of internal control over operations, reporting, and compliance.** This describes COSO's separate Internal Control framework. ERM is broader and reaches into choosing strategy.\n\n**A process for removing the risks that threaten the entity's objectives.** ERM keeps risk within chosen limits, not at zero. Risk can also be positive.",
       "followups": [
         "How is ERM different from COSO's Internal Control framework?",
         "What benefits does COSO say ERM brings?",
         "Why does COSO's definition of risk include positive effects?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00330.mcq-concept.v1",
+      "id": "MCQ-BAR-00330.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what COSO means by enterprise risk management, and the answer is in the framework's title: *Enterprise Risk Management: Integrating with Strategy and Performance*.\n\nIn plain English, ERM is not a separate office that inspects plans. It is how the whole organization thinks about risk when it decides what to do and when it measures how it is doing. A company weighing an expansion asks about the risks before it commits, not after.\n\nCOSO's definition is precise: ERM is \"the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value.\" Three points follow from it:\n\n- **Integrated, not separate.** Risk is considered when the strategy is chosen and as it is carried out.\n- **Value, not just protection.** The purpose is to create, preserve, and realize value. COSO defines risk as the possibility that events will affect the achievement of strategy and objectives, and that effect can be positive as well as negative.\n- **Within limits, not eliminated.** The aim is to keep risk within the limits the entity has chosen.\n\nCOSO's *Internal Control* framework covers the narrower subject of internal control over operations, reporting, and compliance. So the chief risk officer should describe ERM as practices integrated with strategy and performance to create value. See [The COSO ERM Framework (2017)](/bar/business-analysis-prospective/risk-management#the-coso-erm-framework-2017).",
+      "text": "COSO defines ERM as \"the culture, capabilities, and practices, integrated with strategy-setting and its performance, that organizations rely on to manage risk in creating, preserving, and realizing value.\"\n\n- **Integrated, not separate.** Risk is considered when strategy is chosen and as it is carried out, not inspected afterward.\n- **Value, not just protection.** Risk can have positive or negative effects on strategy and objectives.\n- **Limits, not elimination.** Risk is kept within the limits the entity has chosen.\n\nInternal control is a narrower subject with its own COSO framework. See [The COSO ERM Framework (2017)](/bar/business-analysis-prospective/risk-management#the-coso-erm-framework-2017).",
       "followups": [
         "What are the five components of the ERM framework?",
         "What does resilience mean among COSO's listed benefits?",
         "How does ERM affect the choice of a strategy?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00330.mcq-explain-choices": 1,
-    "MCQ-BAR-00330.mcq-concept": 1,
+    "MCQ-BAR-00330.mcq-explain-choices": 2,
+    "MCQ-BAR-00330.mcq-concept": 2,
     "MCQ-BAR-00330.mcq-remember": 1
   }
 }

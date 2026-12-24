@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00695.mcq-concept.v1",
+      "id": "MCQ-BAR-00695.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which exchange rate measures unrealized intercompany profit when a foreign subsidiary sells to its parent.\n\nThe idea: the profit was earned on the day of the sale, and on that day Bear fixed its dollar cost for the goods: €200,000 × $1.10 = $220,000. Whatever the euro does afterward, Bear's dollar cost does not change, so neither does the profit built into it. ASC 830 therefore measures the profit to eliminate at the exchange rate on the date of the sale, with reasonable averages or approximations allowed.\n\nThe method: find the profit in euros, keep only the part still in the buyer's inventory, and convert it at the sale-date rate.\n\n| Goods Bear still holds | Euros | Rate | Dollars |\n|---|--:|---|--:|\n| Bear's cost | €100,000 | $1.10 | $110,000 |\n| Sun Bear's cost | 75,000 | 1.10 | 82,500 |\n| Unrealized profit | €25,000 | | $27,500 |\n\nThe elimination:\n\n```journal\nDec 31, Year 2\nDr. Cost of Goods Sold[x] 27,500\nCr. Inventory[a] 27,500\n```\n\nThe inventory is left at $82,500, which is Sun Bear's own cost at the same rate. The half Bear sold to outside customers is realized, so its profit stays. See [Eliminating Intercompany Profit](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#eliminating-intercompany-profit).",
+      "text": "The profit was earned on the sale date, when Bear's dollar cost was fixed. So ASC 830 measures unrealized intercompany profit at that date's exchange rate. Reasonable averages or approximations are allowed.\n\nFind the profit in euros, keep only the part still in the buyer's inventory, and convert it at the sale-date rate. Later changes in the euro do not affect it. See [Eliminating Intercompany Profit](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#eliminating-intercompany-profit).",
       "followups": [
         "Would the rule differ for a sale from Bear to Sun Bear?",
         "What if Bear had sold all the goods by year-end?",
         "When can an average rate stand in for the sale date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00695.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00695.mcq-explain-choices": 1,
-    "MCQ-BAR-00695.mcq-concept": 1,
+    "MCQ-BAR-00695.mcq-concept": 2,
     "MCQ-BAR-00695.mcq-steps": 1
   }
 }

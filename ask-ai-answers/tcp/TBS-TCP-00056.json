@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00056",
+  "hash": "218a1662ad6e",
+  "answers": [
+    {
+      "id": "TBS-TCP-00056.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An exempt organization's size and type decide how it applies for exemption, what it files, and what tax it pays.\n\n- **Form 1023-EZ.** Actual receipts for the past three years, and projected receipts for this year and the next two, stay at $50,000 or less each year. Assets are $250,000 or less.\n- **Annual return.** Form 990-N, 990-EZ, or 990 turns on receipts and assets. A private foundation files 990-PF.\n- **Public support.** At least 33⅓% must come from the public. Gifts from each private donor, including a foundation, count only up to 2% of total support.\n- **Excise tax.** A private foundation pays 1.39% of net investment income.\n\nEach organization in the memo is tested against the rule that fits it. See [Annual Filing Requirements](/tcp/entity-tax-compliance/tax-exempt-organizations#annual-filing-requirements).",
+      "followups": [
+        "What makes a charity a private foundation?",
+        "Which organizations can file Form 990-N?",
+        "What counts as net investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00056.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Meadowsweet's form (\"Meadowsweet may apply\").** Its highest projected year, $46,000, and $12,000 of assets fit the limits. Keep the text.\n2. **Ospreyfield's form.** Receipts of $68,000 for 2027 and $95,000 for 2028 exceed $50,000. It must use the full Form 1023.\n3. **Ospreyfield's deadline.** The 27 months run from the end of February 2026, so choose May 31, 2028.\n4. **Kettle River's return.** Its $540,000 of assets reach $500,000, so it files Form 990.\n5. **Kettle River's percentage.** Total support leaves out the $60,000 gain, giving $800,000. Its 2% cap is $16,000. Public support is $90,000 county + $210,000 individuals + $16,000 founder + $16,000 foundation = $332,000. That is 41.50%.\n6. **Public support conclusion.** Because 41.50% is at least 33⅓%, keep the original sentence.\n7. **Wilder Commons.** Its three-year average is ($38,000 + $52,000 + $44,000) ÷ 3 = $44,667. It may file Form 990-N.\n8. **Hollander's tax.** Net investment income is $90,000 + $28,000 + $20,000 net gain - $18,000 fees = $120,000. Choose $1,668, or 1.39% of it.\n9. **Grant sentence (\"Kettle River must also pay\").** The tax falls only on a foundation's own investment income, so delete the passage.",
+      "followups": [
+        "Why is the capital gain left out of total support?",
+        "Why doesn't one large year block Form 990-N?",
+        "Are grants paid deductible against investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00056.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Client Facts.** Use each organization's formation date, receipts, projections, and assets. These check the Form 1023-EZ, deadline, and annual return passages. Note which entity is a private foundation.\n\n**Kettle River Support, 2022-2026.** Check the public support passages against this table. For each source, decide whether it counts in total support, and whether it counts in full or is capped as public support.\n\n**Hollander Family Foundation: 2026.** Use it for the excise tax passage. Sort each line into investment income, investment expense, or neither.\n\n**Filing Thresholds and Rates.** This is the rule to test every passage against: form limits, timing, the 990 tests, public support, and the 1.39% tax.",
+      "followups": [
+        "How is the public support percentage measured?",
+        "When does recognition reach back to formation?",
+        "Who pays the net investment income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00056.tbs-concept": 1,
+    "TBS-TCP-00056.tbs-steps": 1,
+    "TBS-TCP-00056.tbs-exhibits": 1
+  }
+}

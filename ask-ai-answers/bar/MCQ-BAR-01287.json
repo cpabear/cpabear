@@ -3,28 +3,28 @@
   "hash": "04f75aba01a2",
   "answers": [
     {
-      "id": "MCQ-BAR-01287.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01287.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $153,600. A material over- or underapplied balance is prorated among Work in Process, Finished Goods, and Cost of Goods Sold, here on their total ending balances, and an underapplied balance increases each of them.\n\n**$146,400.** This finds finished goods' 15% share, $3,600, but subtracts it. Underapplied overhead is a debit balance: jobs were charged less than was spent, so they are undercosted, and closing the balance adds cost to the accounts that hold them.\n\n**$150,000.** This leaves finished goods as it was, as if the whole $24,000 went to cost of goods sold. Closing to cost of goods sold alone is the treatment for an immaterial balance. Bear considers this one material, so the inventory accounts take their share.\n\n**$153,000.** This prorates on applied overhead, where finished goods holds $50,000 of $400,000, or 12.5%, and receives $3,000. Applied overhead is the more accurate basis, but Bear prorates on total ending balances.\n\n**$153,600.** This is the answer. Finished goods holds $150,000 of the $1,000,000 total, or 15%, so it receives 15% × $24,000 = $3,600.\n\n| Account | Ending balance | Share | Adjustment | Adjusted balance |\n|---|---:|---:|---:|---:|\n| Work in process | $100,000 | 10% | $2,400 | $102,400 |\n| Finished goods | $150,000 | 15% | $3,600 | $153,600 |\n| Cost of goods sold | $750,000 | 75% | $18,000 | $768,000 |\n| Total | $1,000,000 | 100% | $24,000 | $1,024,000 |",
+      "text": "The answer is $153,600. A material balance is prorated among Work in Process, Finished Goods, and Cost of Goods Sold, here on total ending balances. An underapplied balance increases each one.\n\n**$146,400.** This subtracts finished goods' share of $3,600. Underapplied overhead means jobs were undercosted, so the share is added.\n\n**$150,000.** This sends all $24,000 to cost of goods sold and leaves finished goods alone. That is done only when the balance is immaterial.\n\n**$153,000.** This prorates on applied overhead, where finished goods holds 12.5% and gets $3,000. Bear prorates on total ending balances.\n\n**$153,600.** This is the answer. Finished goods holds 15% of the combined ending balances, so it gets 15% of $24,000, or $3,600. $150,000 + $3,600 = $153,600.",
       "followups": [
         "What would finished goods be if the balance were overapplied?",
         "Why is prorating on applied overhead more accurate?",
         "How does prorating affect income compared with closing it entirely?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01287.mcq-concept.v1",
+      "id": "MCQ-BAR-01287.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a material over- or underapplied overhead balance is disposed of.\n\nBecause the predetermined rate is an estimate, the overhead charged to jobs rarely equals the overhead spent. When the difference is immaterial, it is closed to cost of goods sold, since most of the miscosted jobs have been sold anyway. When it is material, closing it all to cost of goods sold would misstate both inventory and income, so it is prorated among the three accounts that hold the year's jobs: Work in Process, Finished Goods, and Cost of Goods Sold.\n\nThe most accurate basis is the applied overhead in each account's ending balance; some questions use total ending balances instead. Underapplied overhead, a debit balance, adds to the accounts; overapplied overhead, a credit balance, reduces them.\n\nFor Bear Co., on total ending balances of $1,000,000:\n\n- Work in process: 10% × $24,000 = $2,400\n- Finished goods: 15% × $24,000 = $3,600\n- Cost of goods sold: 75% × $24,000 = $18,000\n\nFinished goods becomes $150,000 + $3,600 = $153,600. Had Bear prorated on applied overhead, finished goods would have received 12.5%, or $3,000.\n\nSee [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead) for both bases and the closing entries.",
+      "text": "Jobs are charged overhead at an estimated rate, so applied overhead rarely equals actual overhead. An immaterial difference is closed to cost of goods sold. A material one is prorated among Work in Process, Finished Goods, and Cost of Goods Sold, because all three hold miscosted jobs.\n\nThe most accurate basis is the applied overhead in each account's ending balance. Some questions, like this one, use total ending balances instead. Underapplied overhead is added to the accounts, and overapplied overhead is subtracted. So finished goods gets 15% of the $24,000 added to it.\n\nSee [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead).",
       "followups": [
         "When should the balance go entirely to cost of goods sold?",
         "What does the proration entry look like for overapplied overhead?",
         "What would cost of goods sold be on applied overhead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01287.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01287.mcq-explain-choices": 1,
-    "MCQ-BAR-01287.mcq-concept": 1,
+    "MCQ-BAR-01287.mcq-explain-choices": 2,
+    "MCQ-BAR-01287.mcq-concept": 2,
     "MCQ-BAR-01287.mcq-steps": 1
   }
 }

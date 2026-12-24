@@ -3,33 +3,33 @@
   "hash": "6ae17c44fba5",
   "answers": [
     {
-      "id": "MCQ-ISC-00489.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00489.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a smart card and a PIN. Multi-factor authentication requires factors from at least two different categories, and only this combination crosses categories: something you have plus something you know.\n\n**A smart card and a PIN.** This is the answer. A smart card, a card with an embedded chip that stores credentials, is something you have (possession). A PIN is something you know (knowledge). Two categories make it multi-factor. An attacker who steals the card still needs the PIN, and one who learns the PIN still needs the card.\n\n**A password and a PIN.** Both are something you know. Two credentials from the same category are still one factor, and an attacker who learns one secret by watching or phishing can learn the other the same way.\n\n**A fingerprint scan and a facial scan.** Both are biometrics, something you are. Two traits from the same category do not make the login multi-factor, however advanced the scanners sound.\n\n**A password and the answer to a security question.** Both are something you know. An attacker who learns them both, as through phishing, gets in. Security questions add a step, not a factor.\n\nEach wrong choice pairs two credentials from one category, and each looks stronger than a single password. The test is the number of categories, not the number of credentials.",
+      "text": "The answer is a smart card and a PIN. Multi-factor authentication needs factors from at least two different categories.\n\n**A smart card and a PIN.** This is the answer. The card, with its embedded chip, is something you have. The PIN is something you know. An attacker needs both.\n\n**A password and a PIN.** Both are something you know, so this is still one factor. An attacker who phishes one secret can get the other the same way.\n\n**A fingerprint scan and a facial scan.** Both are biometrics, something you are. Two traits from one category are not multi-factor.\n\n**A password and the answer to a security question.** Both are something you know. A security question adds a step, not a factor.",
       "followups": [
         "Is a password plus an authenticator app code multi-factor?",
         "What makes a smart card phishing-resistant?",
         "Should single sign-on be paired with MFA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00489.mcq-concept.v1",
+      "id": "MCQ-ISC-00489.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes authentication multi-factor.\n\nAuthentication proves an identity claim, and the proof can come from three categories of factor:\n\n| Factor | Category | Examples |\n|---|---|---|\n| Something you know | Knowledge | Passwords, PINs, answers to security questions |\n| Something you have | Possession | Smart cards, hardware tokens, authenticator apps, digital certificates |\n| Something you are | Inherence (biometrics) | Fingerprints, facial recognition, iris scans, voice |\n\n**Multi-factor authentication (MFA)** requires two or more factors from different categories. The reason is that factors from different categories fail in different ways. A password can be phished but not held; a card can be stolen but not guessed. An attacker has to defeat two different kinds of protection at once. Two factors from the same category share the same weakness, so the chapter's rule is blunt: a password plus a PIN is not MFA, because both are something you know.\n\nSort Kingfisher's options by category:\n\n- Smart card (have) and PIN (know): two categories.\n- Password (know) and PIN (know): one category.\n- Fingerprint (are) and face (are): one category.\n- Password (know) and security answer (know): one category.\n\nOnly the smart card and PIN qualify. The pairing is also the chapter's standard example of PIN management: a short numeric code usually combined with something you have, a card plus a PIN. See [Identification and Authentication](/isc/security/mitigation#identification-and-authentication).",
+      "text": "Authentication proves who someone is, using three categories of factor:\n\n| Factor | Category | Examples |\n|---|---|---|\n| Something you know | Knowledge | Passwords, PINs, answers to security questions |\n| Something you have | Possession | Smart cards, hardware tokens, authenticator apps, digital certificates |\n| Something you are | Inherence (biometrics) | Fingerprints, facial recognition, iris scans, voice |\n\n**Multi-factor authentication (MFA)** requires factors from at least two categories. They fail in different ways: a password can be phished, while a card must be stolen. Two factors from one category share a weakness.\n\nKingfisher's smart card (have) and PIN (know) cross two categories. Each other pair stays within one. See [Identification and Authentication](/isc/security/mitigation#identification-and-authentication).",
       "followups": [
         "Which factor category is a digital certificate?",
         "How does a biometric reader's error rate matter here?",
         "What is the difference between identification and authentication?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00489.mcq-explain-choices": 1,
-    "MCQ-ISC-00489.mcq-concept": 1,
+    "MCQ-ISC-00489.mcq-explain-choices": 2,
+    "MCQ-ISC-00489.mcq-concept": 2,
     "MCQ-ISC-00489.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "8a4961571a94",
   "answers": [
     {
-      "id": "MCQ-TCP-01181.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01181.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $330,000 on the building and $100,000 on the land. Real property sold with its land is two assets, and the price is split between them using the contract allocation or an appraisal, because they go in different parts of Form 4797.\n\n**$0; $430,000.** This is the draft's single line, with the building coded as land. The total gain is right, but the building's gain belongs in Part III. Coded as land, it escapes the §291 amount a C corporation owes on a building.\n\n**$150,000; $100,000.** This uses the building's $600,000 cost as its basis: $750,000 - $600,000 = $150,000. Basis is cost less the depreciation claimed, $420,000, so the building's gain is $330,000.\n\n**$330,000; $100,000.** The contract puts $750,000 on the building, which has an adjusted basis of $600,000 - $180,000 = $420,000, for a $330,000 gain. The land gets $250,000 against its $150,000 cost, a $100,000 gain.\n\n**$380,000; $50,000.** This splits the price in proportion to the original costs: $600,000 of $750,000, or 80%, gives the building $800,000 and the land $200,000. The contract allocation, or an appraisal, splits the price, not the historical costs.\n\nOnce the building is in Part III, Grizzly reports a §291 amount of 20% of the lesser of its gain or its depreciation: 20% × $180,000 = $36,000 of ordinary income. The rest of the building's gain, $294,000, and the land's $100,000 are §1231 gain.",
+      "text": "The answer is $330,000 on the building and $100,000 on the land. They are two assets, reported in different parts of Form 4797, so the price is split using the contract allocation.\n\n**$0; $430,000.** This is the draft's single line. The building belongs in Part III, where its §291 amount is computed.\n\n**$150,000; $100,000.** The building's share of the price is $750,000, since the land gets $250,000. This subtracts its $600,000 cost, but depreciation reduces the basis to $420,000.\n\n**$330,000; $100,000.** This is the answer. The building's gain is $750,000 - $420,000 = $330,000. The land's is $250,000 - $150,000 = $100,000.\n\n**$380,000; $50,000.** This splits the price by original cost, giving the building $800,000. The contract allocation controls.",
       "followups": [
         "How is the §291 amount computed on Form 4797?",
         "What if the contract did not allocate the price?",
         "Would an individual seller owe any ordinary income here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01181.mcq-concept.v1",
+      "id": "MCQ-TCP-01181.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the accuracy pass: getting the amount realized and adjusted basis right for each asset, including a building sold with its land.\n\nThe idea: a building and the land under it are different kinds of property. The building is depreciable §1250 property, and its gain goes through Form 4797, Part III, where recapture and a corporation's §291 amount are computed. Land is not depreciable, and its gain is §1231 gain in Part I. A draft that reports them on one line, or codes the building as land, can get the total gain right and the character wrong.\n\nThe rule: split the price between building and land using the contract allocation or an appraisal, and compute each asset's gain from its own adjusted basis, taken from the tax records.\n\nApplied to Grizzly: the contract allocates $250,000 to the land and $750,000 to the building. The building's adjusted basis is $600,000 - $180,000 = $420,000, so its gain is $330,000, reported in Part III. The land's gain is $250,000 - $150,000 = $100,000, reported in Part I. Because Grizzly is a C corporation, Part III also produces a §291 amount of 20% × $180,000 = $36,000 of ordinary income, which the draft's single line left out.\n\nSee [Accuracy: Amount Realized and Adjusted Basis](/tcp/property-transactions/how-to-review-asset-disposition-schedules#accuracy-amount-realized-and-adjusted-basis).",
+      "text": "A building is depreciable §1250 property. Its gain goes through Form 4797, Part III, where recapture and a corporation's §291 amount are computed. Land is not depreciable, and its gain is §1231 gain in Part I.\n\nSo split the price using the contract allocation or an appraisal, and measure each gain from its own tax basis. Coding the building as land can leave the total right and the character wrong.\n\nGrizzly also has a §291 amount of 20% × $180,000 = $36,000, which the draft left out. See [Accuracy: Amount Realized and Adjusted Basis](/tcp/property-transactions/how-to-review-asset-disposition-schedules#accuracy-amount-realized-and-adjusted-basis).",
       "followups": [
         "Why does a building coded as land escape recapture?",
         "Does land ever produce depreciation recapture?",
         "Where does unrecaptured §1250 gain come in for individuals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01181.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01181.mcq-explain-choices": 1,
-    "MCQ-TCP-01181.mcq-concept": 1,
+    "MCQ-TCP-01181.mcq-explain-choices": 2,
+    "MCQ-TCP-01181.mcq-concept": 2,
     "MCQ-TCP-01181.mcq-steps": 1
   }
 }

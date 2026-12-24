@@ -3,33 +3,33 @@
   "hash": "e0c9d5a2bfa4",
   "answers": [
     {
-      "id": "MCQ-AUD-00743.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00743.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is vouching recorded payables to receiving reports and invoices. The auditor wants evidence that what is recorded is real, so the test has to start from the recorded payables and look for support. That is a test of existence.\n\n**Examining January disbursements and the invoices behind them.** This is the search for unrecorded liabilities. It starts outside the payables records and works back to them, looking for liabilities that were left out. It tests completeness, not whether recorded payables are real.\n\n**Confirming payables with vendors that show zero balances.** A vendor with a zero recorded balance has no recorded payable to support. Confirming such vendors looks for liabilities that were never recorded, again a completeness test.\n\n**Recalculating accrued liabilities such as wages and interest.** Recalculation tests whether accruals are computed correctly, which addresses accuracy, valuation, and allocation. It does not show whether recorded purchases of goods and services occurred.\n\n**Vouching recorded payables to receiving reports and invoices.** This is the answer. Starting from each recorded payable, the auditor examines the purchase order, receiving report, and vendor invoice behind it. A payable backed by a receiving report and an invoice is for goods or services Grizzly actually received; one with no support may not exist.\n\nCompleteness is the main concern for payables, so three of the four choices are procedures an auditor would usually emphasize. But the question asks about existence, and only one of them runs in that direction.",
+      "text": "The answer is vouching recorded payables to receiving reports and invoices. To show that recorded amounts are real (existence), a test must start from the records and look for support.\n\n**Examining January disbursements and the invoices behind them.** This search for unrecorded liabilities works from outside evidence back to the records. It tests completeness.\n\n**Confirming payables with vendors that show zero balances.** There is no recorded payable to support. This looks for unrecorded liabilities, again completeness.\n\n**Recalculating accrued liabilities such as wages and interest.** This tests accuracy, valuation, and allocation, not whether recorded purchases occurred.\n\n**Vouching recorded payables to receiving reports and invoices.** This is the answer. A payable supported by a purchase order, receiving report, and invoice is for goods or services Grizzly actually received. One without support may not exist.",
       "followups": [
         "Why is completeness the bigger risk for payables?",
         "What does the receiving report prove in this test?",
         "How would the auditor test cutoff for payables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00743.mcq-concept.v1",
+      "id": "MCQ-AUD-00743.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the direction of testing: where a test starts determines which assertion it addresses.\n\n- **From the records to the evidence (vouching).** The auditor selects items that are recorded and looks for support. If the support is missing, a recorded item may not be real. This tests existence (or occurrence), so it can find overstatement.\n- **From the evidence to the records (tracing).** The auditor starts with evidence outside the records, such as payments after year-end, receiving reports, or vendor statements, and checks that each item was recorded. If it was not, something is missing. This tests completeness, so it can find understatement.\n\nFor payables, the primary concern is completeness, because a company that wants to look healthier leaves bills unrecorded. So most payables procedures run outside-in: the search for unrecorded liabilities and confirmations of vendors with small or zero balances. But existence still gets tested, and for that the direction reverses.\n\n| Procedure | Assertion |\n|---|---|\n| Vouch recorded payables to purchase orders, receiving reports, and invoices | Existence |\n| Search for unrecorded liabilities; confirm zero-balance vendors | Completeness |\n| Recalculate accruals | Accuracy, valuation, and allocation |\n\nGrizzly's auditor wants evidence that recorded payables represent goods and services actually received, which is existence. Vouching recorded payables to receiving reports and invoices is the procedure that provides it. See [Other Procedures for Payables and Expenses](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#other-procedures-for-payables-and-expenses).",
+      "text": "Where a test starts decides which assertion it addresses.\n\n- **Vouching** starts with a recorded item and looks for support. It tests existence or occurrence, so it can find overstatement.\n- **Tracing** starts with evidence outside the records and checks that it was recorded. It tests completeness, so it can find understatement.\n\nFor payables, completeness is the main concern, so most procedures run from outside evidence to the records. But Grizzly's auditor wants proof that recorded payables reflect goods and services actually received. That is existence, so the test reverses: start with recorded payables and check their receiving reports and invoices. See [Other Procedures for Payables and Expenses](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#other-procedures-for-payables-and-expenses).",
       "followups": [
         "Why can't vouching find an unrecorded liability?",
         "Which procedure tests the classification of expenses?",
         "How does this compare with testing receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00743.mcq-explain-choices": 1,
-    "MCQ-AUD-00743.mcq-concept": 1,
+    "MCQ-AUD-00743.mcq-explain-choices": 2,
+    "MCQ-AUD-00743.mcq-concept": 2,
     "MCQ-AUD-00743.mcq-remember": 1
   }
 }

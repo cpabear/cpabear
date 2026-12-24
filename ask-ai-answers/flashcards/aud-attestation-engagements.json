@@ -288,9 +288,9 @@
       "hash": "60eee0aa8c49",
       "answers": [
         {
-          "id": "aud-attestation-engagements.no-review-subject-matters.card-plain.v1",
+          "id": "aud-attestation-engagements.no-review-subject-matters.card-plain.v2",
           "preset": "card-plain",
-          "text": "A review works by comparing numbers and asking questions. That is useful for things that leave a trail of comparable numbers. These three do not.\n\nA forecast has no actual results to compare with; it is about the future. Controls either operate or they do not, and you find that out by testing, not by asking whether they do. Whether a company kept its promises is similar: the answer is in the documents, and \"Did you comply?\" gets you a yes.\n\nA review of these would sound reassuring and rest on almost nothing. So the choice is to do the full job, or to do specific steps and report only what was found.",
+          "text": "A review relies on comparing numbers and asking questions. A forecast has no actual results to compare. Whether controls work or promises were kept takes testing, not asking. So these need an examination or specific agreed steps.",
           "followups": [
             "What does an examination of a forecast involve?",
             "Can pro forma information be reviewed?",
@@ -325,7 +325,7 @@
         }
       ],
       "versions": {
-        "aud-attestation-engagements.no-review-subject-matters.card-plain": 1,
+        "aud-attestation-engagements.no-review-subject-matters.card-plain": 2,
         "aud-attestation-engagements.no-review-subject-matters.card-example": 1,
         "aud-attestation-engagements.no-review-subject-matters.card-matters": 1
       }
@@ -382,9 +382,9 @@
       "hash": "9a2a80f3d269",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-procedures-responsibility.card-plain.v1",
+          "id": "aud-attestation-engagements.aup-procedures-responsibility.card-plain.v2",
           "preset": "card-plain",
-          "text": "In this kind of work, the customer orders specific steps. The CPA can suggest some, as a waiter can suggest a dish, but the customer has to say, \"Yes, that is what I want.\"\n\nThe reason is that the CPA will not say whether the steps were enough. It only reports what they turned up. Somebody has to take responsibility for having asked the right questions, and that is the party who hired the CPA.\n\nThe order can change along the way. A step may turn out to be useless, or a better one may appear. What counts is that the customer has agreed to the final list before the report goes out.",
+          "text": "The CPA can suggest steps, but the engaging party must agree that they are appropriate. That is because the CPA reports only what the steps found, not whether they were enough. The steps may change, as long as that agreement comes before the report is issued.",
           "followups": [
             "Who can be the engaging party?",
             "Must the users of the report agree as well?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "aud-attestation-engagements.aup-procedures-responsibility.card-plain": 1,
+        "aud-attestation-engagements.aup-procedures-responsibility.card-plain": 2,
         "aud-attestation-engagements.aup-procedures-responsibility.card-example": 1,
         "aud-attestation-engagements.aup-procedures-responsibility.card-matters": 1
       }
@@ -476,9 +476,9 @@
       "hash": "1b5efeec63b8",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-independence.card-plain.v1",
+          "id": "aud-attestation-engagements.aup-independence.card-plain.v2",
           "preset": "card-plain",
-          "text": "Independence means having no stake in how the answer comes out. The answer here is about Koala's records, so what matters is whether the CPA has ties to Koala.\n\nThe bank is only the one asking. It wants the truth, whatever it is, and the CPA is reporting facts about somebody else. If the CPA has a loan at that bank, it still has no reason to make Koala's records look better or worse.\n\nIn an audit, the client and the company being examined are usually the same, so the question rarely comes up. Here they are two parties, and the rules care about the one being looked at.",
+          "text": "Independence means having no stake in the answer. The findings are about Koala's records, so what matters is the CPA's ties to Koala. The bank only asks, and a tie to it gives no reason to shade Koala's results.",
           "followups": [
             "Would the same rule apply to an examination?",
             "What ties to Koala would be a problem?",
@@ -513,7 +513,7 @@
         }
       ],
       "versions": {
-        "aud-attestation-engagements.aup-independence.card-plain": 1,
+        "aud-attestation-engagements.aup-independence.card-plain": 2,
         "aud-attestation-engagements.aup-independence.card-example": 1,
         "aud-attestation-engagements.aup-independence.card-matters": 1
       }
@@ -523,9 +523,9 @@
       "hash": "acbacd1d64b7",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-assertion-and-restriction.card-plain.v1",
+          "id": "aud-attestation-engagements.aup-assertion-and-restriction.card-plain.v2",
           "preset": "card-plain",
-          "text": "Both requirements used to exist, and both have been dropped, for good reasons.\n\nAn assertion is somebody's claim, there to be tested. In this work no claim is tested and no opinion is given; the CPA just performs steps and reports. So a signed statement adds little, and it could block the job if the other party would not sign.\n\nA restriction made sense when only the parties who had agreed to the steps could use the report. Now a report can go to other people as well, since each step is described and readers can judge for themselves. If the CPA sees a risk of misunderstanding, it can still add a warning.",
+          "text": "No claim is being tested, so requiring a written assertion added little and could block the job. And since the report describes each step, other readers can judge for themselves. A restriction is needed only if the CPA sees a risk of misunderstanding.",
           "followups": [
             "When would a CPA decide to restrict the report?",
             "What does the engaging party still have to provide?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "aud-attestation-engagements.aup-assertion-and-restriction.card-plain": 1,
+        "aud-attestation-engagements.aup-assertion-and-restriction.card-plain": 2,
         "aud-attestation-engagements.aup-assertion-and-restriction.card-example": 1,
         "aud-attestation-engagements.aup-assertion-and-restriction.card-matters": 1
       }
@@ -570,9 +570,9 @@
       "hash": "3f25d5de7a12",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-report-statements.card-plain.v1",
+          "id": "aud-attestation-engagements.aup-report-statements.card-plain.v2",
           "preset": "card-plain",
-          "text": "A list of findings looks tidy and official, and it is easy to read more into it than it says. These three statements push back.\n\nThe first says that these steps were chosen for one purpose, and you must judge whether they suit yours. The second says that we checked these things and nothing more, and we are not telling you what it all means. The third says that if we had looked elsewhere, we might have found something else.\n\nTogether they hand the thinking back to the reader. The CPA stands behind each finding, not behind any picture that the reader builds out of them.",
+          "text": "A list of findings is easy to overread. The statements warn that the steps were chosen for one purpose, that nothing was concluded, and that more work might have found more. The CPA stands behind each finding, not the bigger picture you draw.",
           "followups": [
             "What else does the report have to include?",
             "Does the report list procedures without exceptions?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "aud-attestation-engagements.aup-report-statements.card-plain": 1,
+        "aud-attestation-engagements.aup-report-statements.card-plain": 2,
         "aud-attestation-engagements.aup-report-statements.card-example": 1,
         "aud-attestation-engagements.aup-report-statements.card-matters": 1
       }
@@ -664,9 +664,9 @@
       "hash": "4269503d8408",
       "answers": [
         {
-          "id": "aud-attestation-engagements.forecast-vs-projection.card-plain.v1",
+          "id": "aud-attestation-engagements.forecast-vs-projection.card-plain.v2",
           "preset": "card-plain",
-          "text": "A forecast answers, \"What do you think will happen?\" Management puts down what it really expects, given how things look and what it plans to do.\n\nA projection answers, \"What would happen if?\" It takes an assumption that may never come true, such as winning a big contract or building a second plant, and works out the results from there. Management is not saying that it expects this.\n\nIt is like planning a trip. \"We will arrive at six\" is a forecast. \"If we took the ferry, we would arrive at four\" is a projection. Both can be worked out with care, but only the first says what you believe.",
+          "text": "A forecast says what management thinks will happen. A projection says what would happen if something happened that may never occur, such as building a second plant. Like a trip: \"We'll arrive at six\" versus \"If we took the ferry, we'd arrive at four.\"",
           "followups": [
             "Can one set of statements be both?",
             "Who is allowed to use each one?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "aud-attestation-engagements.forecast-vs-projection.card-plain": 1,
+        "aud-attestation-engagements.forecast-vs-projection.card-plain": 2,
         "aud-attestation-engagements.forecast-vs-projection.card-example": 1,
         "aud-attestation-engagements.forecast-vs-projection.card-matters": 1
       }
@@ -770,9 +770,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-attestation-engagements.pro-forma-engagements.card-example.v1",
+          "id": "aud-attestation-engagements.pro-forma-engagements.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. buys Cub Co. on September 1. For its investors it prepares an income statement for the year as if it had owned Cub since January 1.\n\nIt adds Cub's January to August results to its own and makes one adjustment. Grizzly borrowed $3,000,000 at 5% for the purchase and has already recorded four months of interest. The other eight months add $3,000,000 × 5% × 8/12 = **$100,000** of interest expense.\n\nA CPA can **examine or review** this: are the assumptions reasonable, do the adjustments follow from them, and does the column add up? If Grizzly only wants help presenting it, a **compilation** under the SSARSs is possible, with no assurance.",
+          "text": "Grizzly Inc. buys Cub Co. on September 1 and shows the year as if it had owned Cub since January 1. It adds Cub's January to August results.\n\nIt also adds interest at 5% on the $3,000,000 borrowed for the purchase, for the eight months not yet recorded: $3,000,000 × 5% × 8/12 = **$100,000**. A CPA can **examine or review** this.",
           "followups": [
             "Does the CPA re-audit Grizzly's own numbers?",
             "What if Cub's statements were never audited?",
@@ -796,7 +796,7 @@
       ],
       "versions": {
         "aud-attestation-engagements.pro-forma-engagements.card-plain": 1,
-        "aud-attestation-engagements.pro-forma-engagements.card-example": 1,
+        "aud-attestation-engagements.pro-forma-engagements.card-example": 2,
         "aud-attestation-engagements.pro-forma-engagements.card-matters": 1
       }
     },

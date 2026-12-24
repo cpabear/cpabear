@@ -3,33 +3,33 @@
   "hash": "11ab40cc4d2e",
   "answers": [
     {
-      "id": "MCQ-BAR-00833.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00833.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is assets and liabilities listed in order of their liquidity. GASB lets a government list assets and liabilities in order of liquidity or classify them as current and noncurrent. Each of the other three presentations breaks a requirement.\n\n**Long-term liabilities reported as one total, not split by due date.** Whichever order a government uses, long-term liabilities must show separately the amounts due within one year and the amounts due in more than one year. A single total would hide how much of the debt draws on resources next year.\n\n**Net position reported as one total, without its components.** Net position is always reported in three components: net investment in capital assets, restricted, and unrestricted. One total would hide how much is tied up in capital assets or limited by outside parties.\n\n**Fiduciary fund assets reported in a separate column.** Fiduciary activities are never included in the government-wide statements, in a column of their own or anywhere else. Those resources belong to others and cannot support the government's own programs, so they appear only in the fiduciary fund statements.\n\n**Assets and liabilities listed in order of their liquidity.** This is the answer. GASB allows a liquidity order, starting with the most liquid assets, such as cash, or a classified statement that separates current from noncurrent items. The format is flexible too: the encouraged net position format (assets plus deferred outflows, less liabilities and deferred inflows, equals net position) or a balance sheet format.",
+      "text": "The answer is assets and liabilities listed in order of their liquidity. GASB allows that, or a current and noncurrent classification. The other three break a requirement.\n\n**Long-term liabilities reported as one total, not split by due date.** Long-term liabilities must show amounts due within one year and after one year.\n\n**Net position reported as one total, without its components.** Net position always has three parts: net investment in capital assets, restricted, and unrestricted.\n\n**Fiduciary fund assets reported in a separate column.** Fiduciary activities are never in the government-wide statements, because the resources belong to others.\n\n**Assets and liabilities listed in order of their liquidity.** This is the answer. Cash comes first, for example.",
       "followups": [
         "How do the net position and balance sheet formats differ?",
         "What goes in restricted net position?",
         "Does a classified statement still split long-term liabilities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00833.mcq-concept.v1",
+      "id": "MCQ-BAR-00833.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which parts of the statement of net position are fixed and which are left to the government.\n\nThe idea: every statement of net position must tell readers how much the government owes and when, and how much of what is left is free to use. Within that, GASB leaves the layout flexible.\n\n| Feature | GASB's rule |\n|---|---|\n| Format | Net position format (encouraged) or balance sheet format |\n| Order of assets and liabilities | Liquidity, or classified as current and noncurrent |\n| Long-term liabilities | Always split: due within one year and due in more than one year |\n| Net position | Always in three components |\n| Fiduciary activities | Always left out |\n\nThe net position format reads:\n\n$$\\text{Assets} + \\text{Deferred Outflows} - \\text{Liabilities} - \\text{Deferred Inflows} = \\text{Net Position}$$\n\nThe balance sheet format sets assets plus deferred outflows equal to liabilities plus deferred inflows plus net position.\n\nOf Grizzly County's four presentations, only listing assets and liabilities in order of liquidity is one of the choices GASB leaves open. A single total for long-term liabilities or for net position drops a required split, and a fiduciary column brings in resources that belong to others. See [Format](/bar/governmental-financial-statements/government-wide-financial-statements#format).",
+      "text": "Some parts of the statement of net position are fixed, and others are the government's choice.\n\n| Feature | GASB's rule |\n|---|---|\n| Format | Net position format (encouraged) or balance sheet format |\n| Order of assets and liabilities | Liquidity, or classified as current and noncurrent |\n| Long-term liabilities | Always split: due within one year and due in more than one year |\n| Net position | Always in three components |\n| Fiduciary activities | Always left out |\n\nThe encouraged net position format reads:\n\n$$\\text{Assets} + \\text{Deferred Outflows} - \\text{Liabilities} - \\text{Deferred Inflows} = \\text{Net Position}$$\n\nThe balance sheet format instead shows assets plus deferred outflows equal to liabilities plus deferred inflows plus net position.\n\nOnly liquidity order is an open choice among the four. See [Format](/bar/governmental-financial-statements/government-wide-financial-statements#format).",
       "followups": [
         "How do internal balances appear on this statement?",
         "What makes net position restricted rather than unrestricted?",
         "Where are fiduciary fund assets reported, then?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00833.mcq-explain-choices": 1,
-    "MCQ-BAR-00833.mcq-concept": 1,
+    "MCQ-BAR-00833.mcq-explain-choices": 2,
+    "MCQ-BAR-00833.mcq-concept": 2,
     "MCQ-BAR-00833.mcq-remember": 1
   }
 }

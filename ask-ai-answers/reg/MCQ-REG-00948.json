@@ -3,16 +3,16 @@
   "hash": "6b7835986362",
   "answers": [
     {
-      "id": "MCQ-REG-00948.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00948.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The duty of accounting.\" An agent must keep the principal's money and property separate from its own and account for everything received, and putting the principal's collections in a personal account breaks that duty even if every dollar is later paid over.\n\n**The duty of care.** Care asks whether the agent used the skill and care a reasonable agent would use. Nothing in the facts suggests Morgan worked carelessly: she collected the accounts and paid Polar the full $20,000.\n\n**The duty of loyalty.** Loyalty forbids self-dealing, secret profits, and competing with the principal. Morgan made nothing from Polar's money, because her account pays no interest, and she paid all of it to Polar. There was no profit at Polar's expense.\n\n**The duty of accounting.** This is the answer. The duty requires an agent to keep the principal's property separate and to account for all money received. Depositing Polar's $20,000 in her personal checking account mixed it with her own funds. Paying Polar in full on June 30 does not undo the breach; it only means Polar lost nothing from it.\n\n**The duty of notification.** Notification requires the agent to tell the principal all material facts about the agency. Morgan reported each collection the day she received it.\n\n| Duty | What it requires | Did Morgan keep it? |\n|---|---|---|\n| Loyalty | No self-dealing or secret profits | Yes |\n| Obedience | Follow reasonable, lawful instructions | Yes |\n| Care | Reasonable skill and care | Yes |\n| Accounting | Keep property separate and account for it | No |\n| Notification | Tell the principal material facts | Yes |",
+      "text": "The answer is \"The duty of accounting.\" An agent must keep the principal's money separate from her own and account for it, even if she later pays every dollar.\n\n**The duty of care.** Care is about skill and diligence. Nothing shows Morgan worked carelessly.\n\n**The duty of loyalty.** Loyalty forbids self-dealing, secret profits, and competing. Her account pays no interest, so she gained nothing.\n\n**The duty of accounting.** This is the answer. Depositing Polar's $20,000 in her personal account mixed it with her own funds. Paying in full later only means Polar lost nothing.\n\n**The duty of notification.** Notification means telling the principal material facts. She reported each collection the day she got it.",
       "followups": [
         "What if Morgan had earned interest on Polar's money?",
         "Which duty forbids an agent from competing with the principal?",
         "Must an agent obey an unlawful instruction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00948.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00948.mcq-explain-choices": 1,
+    "MCQ-REG-00948.mcq-explain-choices": 2,
     "MCQ-REG-00948.mcq-concept": 1
   }
 }

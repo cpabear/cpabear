@@ -3,33 +3,33 @@
   "hash": "a661af19c717",
   "answers": [
     {
-      "id": "MCQ-ISC-00659.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00659.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to treat it as evidence about June 30 that affects the description and the opinion. For a Type 1 report, subsequent events fall between the as-of date and the report date, and this one reveals a condition that existed on the as-of date itself: the edit check the description presents as in place on June 30 was not switched on until July 10.\n\n**As irrelevant, since it came to light after the as-of date.** Events between the as-of date and the report date are subsequent events, and the service auditor considers them. Kodiak told the service auditor on July 25, inside that window, and the news is about June 30.\n\n**As a subsequently discovered fact, since it arose after June 30.** Subsequently discovered facts become known after the report date. Kodiak told the service auditor on July 25, before the August 12 report date, so this is a subsequent event.\n\n**As a condition arising after June 30, to be disclosed if significant.** Switching the check on in July was new, but what matters is what the news reveals: the check was not in place on June 30, although the description says it was. That is a condition at the as-of date, not one that arose afterward.\n\n**As evidence about June 30 that affects the description and opinion.** This is the answer. A Type 1 description presents the system as designed and implemented as of a date, so a control presented as implemented on June 30 that was not in place that day makes the description wrong. Management should correct it; otherwise the opinion on the description, and on the design of the controls for the related control objective, may have to be modified.\n\nThe delayed software release explains why the check came late, but it does not change the fact that the check was missing on June 30.",
+      "text": "The answer is to treat it as evidence about June 30 that affects the description and the opinion. The edit check described as in place on June 30 was not switched on until July 10.\n\n**As irrelevant, since it came to light after the as-of date.** Events between the as-of date and the report date are subsequent events, and the auditor considers them.\n\n**As a subsequently discovered fact, since it arose after June 30.** That label is for facts learned after the August 12 report date. This came on July 25.\n\n**As a condition arising after June 30, to be disclosed if significant.** The news shows the check was missing on June 30, which is a condition at that date.\n\n**As evidence about June 30 that affects the description and opinion.** This is the answer. Management should correct the description, or the opinion may have to be modified.",
       "followups": [
         "What if Kodiak had told the service auditor on August 20?",
         "Would the answer differ for a Type 2 report?",
         "What does a SOC 1® Type 1 assertion cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00659.mcq-concept.v1",
+      "id": "MCQ-ISC-00659.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question applies the subsequent events rules to a Type 1 report, where an as-of date takes the place of a period.\n\nThe idea: a Type 1 report is a snapshot. It says what the system looked like, and whether its controls were suitably designed, on one date. Anything learned before the report is dated that shows the snapshot was wrong has to be dealt with before the report goes out.\n\nThe rule: subsequent events occur between the end of the period, or the as-of date of a Type 1 report, and the date of the service auditor's report. Some reveal conditions that existed at that date; these may require changes to the description or affect the opinion. Others are new conditions that arise afterward; these do not affect the opinion but are disclosed if users would be misled without them. Facts that become known only after the report date are subsequently discovered facts. In a SOC 1® Type 1 engagement, management asserts that the description fairly presents the system as designed and implemented as of a date, and that the controls were suitably designed as of that date to achieve the control objectives.\n\nApplied to Kodiak:\n\n| Date | Event |\n|---|---|\n| June 30, Year 2 | As-of date; the description presents the edit check as in place |\n| July 10 | The check is actually switched on |\n| July 25 | Management tells the service auditor |\n| August 12 | Planned report date |\n\nThe news arrived inside the subsequent events window, and it is about June 30: the check was not implemented that day. Management should correct the description; otherwise the opinion on the description, and on design for the related control objective, may have to be modified. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
+      "text": "A Type 1 report describes the system and the suitability of its controls' design as of one date. Its subsequent events fall between that date and the report date.\n\nEvents that reveal conditions existing at that date may require changes to the description or affect the opinion. New conditions arising afterward do not affect the opinion but are disclosed if users would otherwise be misled. Facts known only after the report date are subsequently discovered facts.\n\n| Date | Event |\n|---|---|\n| June 30, Year 2 | As-of date; the description presents the edit check as in place |\n| July 10 | The check is actually switched on |\n| July 25 | Management tells the service auditor |\n| August 12 | Planned report date |\n\nHere the description is wrong. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
       "followups": [
         "Why is a service organization's first report often a Type 1?",
         "When could Kodiak move to a Type 2 report?",
         "How does a SOC 2® Type 1 assertion differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00659.mcq-explain-choices": 1,
-    "MCQ-ISC-00659.mcq-concept": 1,
+    "MCQ-ISC-00659.mcq-explain-choices": 2,
+    "MCQ-ISC-00659.mcq-concept": 2,
     "MCQ-ISC-00659.mcq-remember": 1
   }
 }

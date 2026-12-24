@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00749.mcq-concept.v1",
+      "id": "MCQ-REG-00749.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the enhanced deduction for inventory a C corporation gives to care for the ill, the needy, or infants.\n\nNormally, inventory is ordinary income property: a sale would have produced ordinary income, so a gift of it counts only at basis. C corporations get one exception. When the corporation gives inventory to a public charity that uses it solely for the care of the ill, the needy, or infants, and the charity gives a written statement confirming that use, the gift counts at basis plus half of the appreciation, but never more than twice the basis.\n\n| Step | Bear's coats |\n|---|---:|\n| Basis | $10,000 |\n| Appreciation: $50,000 - $10,000 | 40,000 |\n| Basis plus half the appreciation: $10,000 + $20,000 | 30,000 |\n| Ceiling: 2 × basis | 20,000 |\n| Contribution: the lesser | $20,000 |\n\nBear manufactures outerwear, so the coats are inventory. The homeless shelter is a public charity that gives them to people in need, and Bear has the written statement, so the enhanced rule applies. Basis plus half the appreciation would be $30,000, but the ceiling of twice basis caps the contribution at $20,000. See [Contributions of property](/reg/taxation-of-entities/c-corporation#contributions-of-property).",
+      "text": "A gift of inventory normally counts only at basis. A C corporation gets an exception when a public charity uses it solely to care for the ill, the needy, or infants and confirms that in writing. The gift then counts at basis plus half the appreciation, but never more than twice basis.\n\n| Step | Bear's coats |\n|---|---:|\n| Basis | $10,000 |\n| Appreciation: $50,000 - $10,000 | 40,000 |\n| Basis plus half the appreciation: $10,000 + $20,000 | 30,000 |\n| Ceiling: 2 × basis | 20,000 |\n| Contribution: the lesser | $20,000 |\n\nThe shelter's use of the coats and the written statement Bear received meet the conditions. So the coats count at the $20,000 ceiling. See [Contributions of property](/reg/taxation-of-entities/c-corporation#contributions-of-property).",
       "followups": [
         "Why is inventory normally limited to its basis?",
         "When does the twice-basis ceiling actually bind?",
         "How is long-term stock given to charity measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00749.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00749.mcq-explain-choices": 1,
-    "MCQ-REG-00749.mcq-concept": 1,
+    "MCQ-REG-00749.mcq-concept": 2,
     "MCQ-REG-00749.mcq-steps": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "5d58e58ea72f",
   "answers": [
     {
-      "id": "MCQ-BAR-01399.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01399.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 15.43%; $10,000. ROI pools the project's NOPAT and capital with the division's, while EVA rises by the project's NOPAT less a charge for the capital it uses.\n\n**14.00%; $10,000.** The EVA part is right, but the ROI averages the division's 16% and the project's 12%: (16% + 12%) ÷ 2 = 14%. A simple average gives the $500,000 project the same weight as the $3,000,000 division. ROI is total NOPAT over total capital, which weights each by its size.\n\n**15.43%; $10,000.** This is the answer. ROI = ($480,000 + $60,000) ÷ ($3,000,000 + $500,000) = $540,000 ÷ $3,500,000 = 15.43%. EVA rises by $60,000 - 10% × $500,000 = $10,000.\n\n**15.43%; $60,000.** The ROI is right, but this adds the project's NOPAT to EVA without charging for its capital. EVA = NOPAT - WACC × invested capital, so the $500,000 brings a $50,000 charge.\n\n**18.00%; $10,000.** The EVA part is right, but this adds the project's NOPAT and not its capital: $540,000 ÷ $3,000,000 = 18%. The $500,000 invested becomes part of the division's invested capital.\n\n| | Without project | With project |\n|---|---:|---:|\n| NOPAT | $480,000 | $540,000 |\n| Invested capital | $3,000,000 | $3,500,000 |\n| ROI | 16.00% | 15.43% |\n| Capital charge at 10% | $300,000 | $350,000 |\n| EVA | $180,000 | $190,000 |\n\nThe project lowers ROI but raises EVA, the goal-congruence problem that EVA avoids.",
+      "text": "The answer is 15.43%; $10,000. With the project, NOPAT is $540,000 and capital $3,500,000. EVA rises by the project's $60,000 less a $50,000 capital charge.\n\n**14.00%; $10,000.** This takes a simple average of 16% and 12%. The division is much larger than the project, so weight by capital.\n\n**15.43%; $10,000.** This is the answer: $540,000 ÷ $3,500,000 = 15.43%, and $60,000 - $50,000 = $10,000.\n\n**15.43%; $60,000.** This leaves out the capital charge on the project's $500,000.\n\n**18.00%; $10,000.** This adds the project's NOPAT to the division but not its $500,000 of capital.",
       "followups": [
         "Would a manager judged on ROI accept this project?",
         "What return must a project earn to raise EVA?",
         "What NOPAT would keep the division's ROI at 16%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01399.mcq-concept.v1",
+      "id": "MCQ-BAR-01399.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests why EVA and ROI can point in different directions. ROI is a percentage, NOPAT divided by invested capital. It lets you compare divisions of different sizes, but in a division that already earns a high return, any project that earns less pulls the average down, even one that earns more than the cost of capital. EVA is a dollar amount, NOPAT less a charge for capital at the WACC, and it rises whenever a project's return beats the WACC.\n\nThe rules:\n\n- ROI = NOPAT ÷ invested capital, for the division as a whole.\n- EVA = NOPAT - (WACC × invested capital). A project changes EVA by its own NOPAT less its own capital charge.\n\nApplied to Sun Bear's Western division: it earns $480,000 on $3,000,000, or 16%. The project earns $60,000 on $500,000, or 12%. With the project, ROI is $540,000 ÷ $3,500,000 = 15.43%, lower than before. EVA changes by $60,000 - 10% × $500,000 = $10,000, higher than before, because 12% beats the 10% WACC.\n\nSo the project creates value for Sun Bear but lowers the division's ROI. A manager paid on ROI might reject it, while a manager paid on EVA would take it. Lining up the manager's interest with the company's is called goal congruence. The tax rate is not needed, since NOPAT is already after tax.\n\nThe chapter's section on [EVA Versus Return on Investment](/bar/business-analysis-prospective/investment-alternatives#eva-versus-return-on-investment) works a similar example.",
+      "text": "**ROI** is NOPAT ÷ invested capital. A project that earns less than the division's current ROI lowers it.\n\n**EVA** is NOPAT - (WACC × invested capital). A project raises it whenever its return beats the WACC.\n\nThis project earns 12%: below the division's 16% but above the 10% WACC. So it creates value but lowers ROI. A manager paid on ROI might reject it, which is a failure of **goal congruence**. See [EVA Versus Return on Investment](/bar/business-analysis-prospective/investment-alternatives#eva-versus-return-on-investment).",
       "followups": [
         "How is NOPAT computed from operating income?",
         "What is goal congruence in performance measurement?",
         "Why is EVA used mainly for existing operations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01399.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01399.mcq-explain-choices": 1,
-    "MCQ-BAR-01399.mcq-concept": 1,
+    "MCQ-BAR-01399.mcq-explain-choices": 2,
+    "MCQ-BAR-01399.mcq-concept": 2,
     "MCQ-BAR-01399.mcq-steps": 1
   }
 }

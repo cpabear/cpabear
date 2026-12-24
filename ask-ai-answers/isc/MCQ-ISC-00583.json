@@ -3,33 +3,33 @@
   "hash": "d4a0397b021d",
   "answers": [
     {
-      "id": "MCQ-ISC-00583.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00583.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an outside messaging service, used on mobile phones. The attacker has administrator access to Kodiak's email and chat servers, so the team needs a channel that does not depend on those servers at all.\n\n**Company email, marked confidential.** A label is an instruction to people, not a technical barrier. An attacker with administrator access to the email server can read every message, whatever it is marked.\n\n**Company email, from a new mailbox.** A new mailbox sits on the same compromised server, and an administrator can read any mailbox on it. Changing the address does not change who controls the system.\n\n**The company chat system, in a private channel.** A private channel is private only from other users. An attacker with administrator access to the chat servers can read it, and worse, would see the team planning its moves and know when to hide or strike again.\n\n**An outside messaging service on mobile phones.** This is the answer. A service hosted outside Kodiak's network, reached on mobile phones, does not depend on the compromised servers, so the team's plans stay out of the attacker's view. The team should also use a contact list kept outside the affected systems and keep the investigation out of company email and chat until the attacker is removed.\n\nThe chat system's one-year message log is there to distract. How long messages are kept does not matter when the attacker can read them as they are written.",
+      "text": "The answer is An outside messaging service, used on mobile phones. The attacker controls Kodiak's email and chat servers, so the channel must not depend on them.\n\n**Company email, marked confidential.** A label does not stop an administrator from reading it.\n\n**Company email, from a new mailbox.** The new mailbox is on the same compromised server.\n\n**The company chat system, in a private channel.** The attacker can read it and learn when to hide or strike.\n\n**An outside messaging service on mobile phones.** This is the answer. It is hosted outside Kodiak's network, so the team's plans stay hidden. Use a contact list kept outside the affected systems too.",
       "followups": [
         "Where should the plan keep the response team's contact list?",
         "Who decides when the team moves to backup channels?",
         "How can a tabletop exercise test out-of-band communication?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00583.mcq-concept.v1",
+      "id": "MCQ-ISC-00583.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests out-of-band communication: how a response team talks when its own channels cannot be trusted.\n\nA communication protocol assumes the organization's channels work and are private. During a serious incident, neither may be true. An attacker inside the network may be reading email and chat, and watching the team plan its response would tell the attacker when to hide or strike again. Ransomware may also take email and the phone system down entirely.\n\nSo the plan should provide **out-of-band communication**: channels that do not depend on the affected systems, such as mobile phones, a messaging service hosted outside the organization's network, or an outside conference line. It should also:\n\n- keep the contact list for the team, executives, counsel, the insurer, and outside specialists where it can be reached when internal systems are down, such as in print and on team members' phones;\n- say who decides to move the team to the backup channels; and\n- test the switch in tabletop exercises, since a backup channel no one has used is unlikely to work smoothly in a crisis.\n\nKodiak's attacker has had administrator access to the email and chat servers for weeks. Every option on those servers, whether a confidential label, a new mailbox, or a private channel, can be read by an administrator. Only a separately hosted service on mobile phones keeps the team's coordination with executives, counsel, and the forensic firm out of the attacker's view, as in the chapter's Grizzly Inc. example. See [Out-of-Band Communication](/isc/confidentiality-privacy-and-incident-response/incident-response#out-of-band-communication).",
+      "text": "During a serious incident, the organization's own channels may be read by the attacker or be down. So the plan should provide **out-of-band communication**: channels that do not depend on affected systems, such as mobile phones or an outside messaging service or conference line.\n\nIt should also keep contact lists reachable when systems are down, say who decides to switch, and test the switch in tabletop exercises.\n\nAnything on Kodiak's email or chat servers can be read by the attacker, so only the outside service works.\n\nSee [Out-of-Band Communication](/isc/confidentiality-privacy-and-incident-response/incident-response#out-of-band-communication).",
       "followups": [
         "What if ransomware has taken down the phone system too?",
         "Should the team tell staff to avoid company email?",
         "Which role decides to switch to out-of-band channels?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00583.mcq-explain-choices": 1,
-    "MCQ-ISC-00583.mcq-concept": 1,
+    "MCQ-ISC-00583.mcq-explain-choices": 2,
+    "MCQ-ISC-00583.mcq-concept": 2,
     "MCQ-ISC-00583.mcq-remember": 1
   }
 }

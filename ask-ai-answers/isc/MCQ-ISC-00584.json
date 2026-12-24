@@ -3,33 +3,33 @@
   "hash": "91d5a1c5de0d",
   "answers": [
     {
-      "id": "MCQ-ISC-00584.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00584.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is within 60 days after the calendar year ends. The breach affects 300 individuals, fewer than 500, so the health plan logs it and reports it to HHS no later than 60 days after the end of the calendar year in which it was discovered.\n\n**Within 72 hours after discovering the breach.** This is the GDPR's deadline for notifying the supervisory authority, counted from when the controller becomes aware of the breach. The HIPAA Breach Notification Rule has no 72-hour deadline.\n\n**Within 30 days after discovering the breach.** Thirty days is the deadline under the FTC Safeguards Rule and SEC Regulation S-P, which apply to certain financial institutions, not to a HIPAA covered entity.\n\n**Within 60 days after discovering the breach.** Sixty days from discovery is the outer limit for notifying the affected individuals, whatever the breach's size. HHS is held to that same timing only when 500 or more people are affected, because it is then notified at the same time as the individuals. With 300 affected, that rule does not apply.\n\n**Within 60 days after the calendar year ends.** This is the answer. Breaches affecting fewer than 500 people are logged and reported to HHS together, within 60 days after the end of the calendar year.\n\nThe health plan still owes the 300 individuals notice without unreasonable delay and within 60 days of the March 3 discovery, so by May 2 at the latest. The fact that all 300 live in one state does not matter here: media notice is required only when more than 500 residents of a state are affected.",
+      "text": "The answer is Within 60 days after the calendar year ends. Fewer than 500 people are affected, so the plan logs the breach and reports it to HHS after the year ends.\n\n**Within 72 hours after discovering the breach.** This is the GDPR's deadline to the supervisory authority.\n\n**Within 30 days after discovering the breach.** Thirty days applies under rules such as the FTC Safeguards Rule, not HIPAA.\n\n**Within 60 days after discovering the breach.** This is the limit for notifying individuals. HHS follows that timing only when 500 or more are affected.\n\n**Within 60 days after the calendar year ends.** This is the answer. The 300 individuals still get notice without unreasonable delay, within 60 days of discovery.",
       "followups": [
         "What if the breach had affected 600 people?",
         "When is a HIPAA breach treated as discovered?",
         "Can the health plan wait the full 60 days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00584.mcq-concept.v1",
+      "id": "MCQ-ISC-00584.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how HIPAA's notification deadlines depend on the size of the breach.\n\nThe HIPAA Breach Notification Rule sends notice to up to three audiences, and the number of people affected decides who is told and when:\n\n| Audience | When notified |\n|---|---|\n| Affected individuals | Always: without unreasonable delay, and within 60 days of discovery |\n| HHS, 500 or more affected | At the same time as the individuals |\n| HHS, fewer than 500 affected | In a log reported within 60 days after the end of the calendar year |\n| Prominent media in a state | Only when more than 500 residents of that state are affected, without unreasonable delay and within 60 days of discovery |\n\nThe logic is proportion. A large breach needs the regulator's attention at once, and a very large one in one state calls for public notice there. Smaller breaches still reach HHS, but in a batch after the year closes, so the regulator can track them without a separate report for each.\n\nThe health plan's breach affects 300 people, all in one state. The individuals must be notified within 60 days of the March 3 discovery: by May 2 at the latest. Because 300 is fewer than 500, HHS is not notified with them; the breach goes in the year's log, reported to HHS within 60 days after the calendar year ends. And with only 300 residents of the state affected, no media notice is required. See [Notification Deadlines the Plan Must Track](/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track).",
+      "text": "The number of people affected decides who is notified and when:\n\n| Audience | When notified |\n|---|---|\n| Affected individuals | Always: without unreasonable delay, and within 60 days of discovery |\n| HHS, 500 or more affected | At the same time as the individuals |\n| HHS, fewer than 500 affected | In a log reported within 60 days after the end of the calendar year |\n| Prominent media in a state | Only when more than 500 residents of that state are affected, without unreasonable delay and within 60 days of discovery |\n\nSmaller breaches still reach HHS, in a batch after the year closes.\n\nHere 300 people in one state are affected. They must be notified by May 2, HHS gets the breach in the annual log, and no media notice is required.\n\nSee [Notification Deadlines the Plan Must Track](/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track).",
       "followups": [
         "Does encryption remove the duty to notify HHS?",
         "How does the GDPR's 72-hour rule compare?",
         "Can law enforcement delay the HIPAA notices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00584.mcq-explain-choices": 1,
-    "MCQ-ISC-00584.mcq-concept": 1,
+    "MCQ-ISC-00584.mcq-explain-choices": 2,
+    "MCQ-ISC-00584.mcq-concept": 2,
     "MCQ-ISC-00584.mcq-remember": 1
   }
 }

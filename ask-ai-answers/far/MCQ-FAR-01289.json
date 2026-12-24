@@ -3,16 +3,16 @@
   "hash": "9d8ee5d6b149",
   "answers": [
     {
-      "id": "MCQ-FAR-01289.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01289.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $56,000; $18,000. When the lessee owns the improvements, it records them at full cost and amortizes them over the shorter of their useful life and the lease term, and the landlord's allowance is a lease incentive that lowers lease cost.\n\n**$56,000; $18,000.** This is the answer. Lease cost spreads the total net cost of the lease evenly: (5 × $60,000 - $20,000) ÷ 5 = $56,000. The improvements cost $90,000 and are amortized over the five-year term, shorter than their nine-year life: $90,000 ÷ 5 = $18,000.\n\n**$60,000; $14,000.** This nets the allowance against the improvements, ($90,000 - $20,000) ÷ 5, and leaves lease cost at the payment. The allowance does not reduce the cost of improvements Kodiak owns; it is a payment from the lessor that reduces the cost of the lease.\n\n**$60,000; $18,000.** The amortization is right, but this leaves the allowance out of lease cost, as if the $20,000 were income when received. A lease incentive received at commencement reduces the right-of-use asset and, through it, lease cost over the term.\n\n**$64,000; $18,000.** This adds the allowance to the cost of the lease, (5 × $60,000 + $20,000) ÷ 5, as if it were an initial direct cost Kodiak paid. Kodiak received the $20,000, so it is subtracted.\n\nTotal Year 1 expense is $74,000 under the netting approach too. The difference is where it lands: the rule puts the allowance's benefit in lease cost, not in amortization. The right-of-use asset starts at $252,742 - $20,000 = $232,742.",
+      "text": "The answer is $56,000; $18,000. The landlord's $20,000 allowance is a lease incentive, so it lowers lease cost. The improvements Kodiak owns are recorded at full cost.\n\n**$56,000; $18,000.** This is the answer. Lease cost is (5 × $60,000 - $20,000) ÷ 5, and amortization is $90,000 over the 5-year term, which is shorter than the 9-year life.\n\n**$60,000; $14,000.** This subtracts the allowance from the improvements. The allowance lowers the cost of the lease instead.\n\n**$60,000; $18,000.** This leaves the allowance out of lease cost entirely.\n\n**$64,000; $18,000.** This adds the $20,000 to the lease cost. Kodiak received it, so it is subtracted.",
       "followups": [
         "What if the landlord paid the allowance a year later?",
         "Would the answer change for a finance lease?",
         "How does the allowance affect the lease liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01289.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01289.mcq-explain-choices": 1,
+    "MCQ-FAR-01289.mcq-explain-choices": 2,
     "MCQ-FAR-01289.mcq-concept": 1,
     "MCQ-FAR-01289.mcq-steps": 1
   }

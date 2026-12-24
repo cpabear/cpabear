@@ -3,28 +3,28 @@
   "hash": "bca6549d3689",
   "answers": [
     {
-      "id": "MCQ-REG-01284.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01284.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $155,000. Ordinary business income nets the items that need no special treatment at the shareholder level, and anything a shareholder might treat differently is separately stated.\n\n**$155,000.** This is the answer: $600,000 of gross receipts, less $250,000 of cost of goods sold, $160,000 of salaries (including the shareholder's $70,000 of reasonable compensation), $30,000 of MACRS depreciation, and $5,000, the deductible half of the $10,000 of business meals.\n\n**$160,000.** This leaves the meals out entirely, as if none of them were deductible. Business meals are 50% deductible, so $5,000 goes into ordinary business income and only the other $5,000 is a nondeductible expense.\n\n**$167,000.** This adds the $12,000 §1231 gain to ordinary income because the equipment was used in the business. A §1231 gain is still separately stated, because each shareholder nets it with his or her own §1231 gains and losses.\n\n**$175,000.** This adds both the $8,000 of bond interest and the $12,000 §1231 gain. Interest on investments is portfolio income, which is separately stated, and so is the §1231 gain.\n\n| Item | Treatment |\n|---|---|\n| Gross receipts, cost of goods sold, salaries, depreciation | Ordinary business income |\n| Business meals | $5,000 deducted, $5,000 nondeductible |\n| Bond interest | Separately stated (portfolio income) |\n| §1231 gain | Separately stated |\n| Penalty | Nondeductible |\n\nThe $3,000 penalty is never deductible. Like the disallowed half of the meals, it reduces the shareholder's stock basis.",
+      "text": "The answer is $155,000. Ordinary business income nets items that need no special treatment on the shareholder's return. Items shareholders may treat differently are stated separately.\n\n**$155,000.** This is the answer. Half of the $10,000 of meals, $5,000, is deductible, so it is $600,000 - $250,000 - $160,000 - $30,000 - $5,000.\n\n**$160,000.** This leaves the meals out entirely. Business meals are 50% deductible.\n\n**$167,000.** This adds the $12,000 §1231 gain. It is separately stated, because each shareholder nets it with other §1231 gains and losses.\n\n**$175,000.** This adds the gain and the $8,000 of bond interest. Interest on investments is portfolio income, which is also separately stated.",
       "followups": [
         "How does the penalty affect the shareholder's stock basis?",
         "Why are charitable contributions separately stated?",
         "Is the shareholder's salary also reported on a W-2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01284.mcq-concept.v2",
+      "id": "MCQ-REG-01284.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how an S corporation sorts its items between ordinary business income and separately stated items. The idea is the same as for a partnership: items that would come out the same on every shareholder's return are netted into one figure, and items that could affect shareholders differently are reported on their own, so each shareholder can apply his or her own limits and netting.\n\nThe rule:\n\n- **Ordinary business income** includes sales, cost of goods sold, salaries (shareholders' wages included), regular depreciation, and the deductible part of business meals.\n- **Separately stated items** include capital gains and losses, §1231 gains and losses, portfolio income such as interest and dividends, charitable contributions, tax-exempt income, rental real estate income and losses, the §179 deduction, foreign taxes, and investment interest expense.\n- **Nondeductible expenses,** such as penalties and the disallowed 50% of meals, are not deducted anywhere, but they reduce stock basis.\n\nApplied to Polar: $600,000 - $250,000 - $160,000 - $30,000 - $5,000 = $155,000 of ordinary business income. The $8,000 of bond interest and the $12,000 §1231 gain are separately stated on Schedule K and the shareholder's K-1. The $3,000 penalty and the other $5,000 of meals are nondeductible.\n\nThe chapter's section on [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items) lists the categories and the common misclassifications on a draft Form 1120-S.",
+      "text": "Items that would come out the same on every shareholder's return are netted together. Items that could affect shareholders differently are reported separately.\n\n- **Ordinary business income:** sales, cost of goods sold, salaries (including shareholders'), depreciation, and the deductible part of meals.\n- **Separately stated:** capital and §1231 gains and losses, portfolio income, charitable contributions, tax-exempt income, rental real estate results, the §179 deduction, foreign taxes, and investment interest expense.\n- **Nondeductible:** penalties and the other half of meals. They reduce stock basis.\n\nSo the bond interest and §1231 gain stay out of the $155,000. See [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
       "followups": [
         "What if Polar had a §1231 loss instead?",
         "Are distributions to the shareholder ever deductible?",
         "Where does tax-exempt interest go on the K-1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01284.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01284.mcq-explain-choices": 2,
-    "MCQ-REG-01284.mcq-concept": 2,
+    "MCQ-REG-01284.mcq-explain-choices": 3,
+    "MCQ-REG-01284.mcq-concept": 3,
     "MCQ-REG-01284.mcq-steps": 2
   }
 }

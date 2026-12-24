@@ -3,33 +3,33 @@
   "hash": "0fdc41c3c43c",
   "answers": [
     {
-      "id": "MCQ-AUD-00001.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00001.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the fee from Polar for a cost-reduction study equal to 25% of the savings. A fee based on savings is a contingent fee, and the Code allows one for a client that is not an attest client, as long as the service is not preparing a tax return or a refund claim.\n\n**A fee from Polar for a cost-reduction study equal to 25% of the savings.** This is the answer. Honeycomb only prepares Polar's tax returns, so Polar is not a client for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure. The contingent fee ban for attest clients does not reach Polar, and a cost-reduction study is not a tax return or refund claim.\n\n**A fee from Polar for an amended tax return equal to 20% of the refund obtained.** This is the one contingent fee the Code bans for every client. A fee that depends on the result for preparing an original or amended tax return, or a claim for a tax refund, is prohibited whether or not the client is an attest client.\n\n**A fee from Bear for a cost-reduction study equal to 25% of the savings achieved.** The service is the same as the permitted one, but the client is not. Bear is an audit client, and the firm may not charge it a contingent fee for any service during the engagement and the period its financial statements cover.\n\n**A commission from a software vendor for recommending its product to Bear.** A member may not accept a commission involving a client for whom the firm performs an audit, so this one is prohibited even if disclosed. Disclosure makes a commission acceptable only for a client that is not an attest client.\n\nTwo choices describe the same 25% savings fee. What separates them is the client: an audit client cannot pay one, and a tax-only client can.",
+      "text": "The answer is the fee from Polar for a cost-reduction study equal to 25% of the savings. A contingent fee is allowed for a non-attest client, except for preparing a tax return or refund claim.\n\n**A fee from Polar for a cost-reduction study equal to 25% of the savings.** This is the answer. The firm only prepares Polar's tax returns, and a study is not a return or refund claim.\n\n**A fee from Polar for an amended tax return equal to 20% of the refund obtained.** Contingent fees for original or amended returns, or refund claims, are banned for every client.\n\n**A fee from Bear for a cost-reduction study equal to 25% of the savings achieved.** Bear is an audit client, so no contingent fee is allowed for any service during the engagement and the period its financial statements cover.\n\n**A commission from a software vendor for recommending its product to Bear.** Commissions involving an audit client are banned, even if disclosed.",
       "followups": [
         "What if Honeycomb also reviewed Polar's financial statements?",
         "Could Honeycomb accept a referral fee involving Bear?",
         "Would a disclosed commission from Polar be allowed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00001.mcq-concept.v1",
+      "id": "MCQ-AUD-00001.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the Contingent Fees Rule and the Commissions and Referral Fees Rule turn on the kind of client. A contingent fee depends on a result, such as a share of the savings or of a refund. A commission is paid by someone else for recommending its product or service. The Code bans both where objectivity matters most: clients that receive attest services.\n\nThe rules sort clients into two groups:\n\n| Arrangement | Attest client | Other client |\n|---|---|---|\n| Contingent fee for a tax return or refund claim | Prohibited | Prohibited |\n| Contingent fee for any other service | Prohibited | Permitted |\n| Commission | Prohibited | Permitted if disclosed |\n\nAn attest client here is one for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure. The prohibitions run during the engagement and the period its financial statements cover.\n\nApplied to this question, Bear is an audit client, so neither the 25% savings fee from Bear nor the vendor's commission for recommending software to Bear is allowed. Polar is only a tax client, so a contingent fee from Polar is allowed unless it is for preparing a return or a refund claim. The fee of 20% of the refund on Polar's amended return falls in that one category banned for everyone. The cost-reduction study for Polar does not, so its fee based on the savings is permitted. See [How the Code Is Organized](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#how-the-code-is-organized).",
+      "text": "A contingent fee depends on a result, such as a share of savings. A commission is pay for recommending a product or service.\n\n| Arrangement | Attest client | Other client |\n|---|---|---|\n| Contingent fee for a tax return or refund claim | Prohibited | Prohibited |\n| Contingent fee for any other service | Prohibited | Permitted |\n| Commission | Prohibited | Permitted if disclosed |\n\nAn attest client here receives an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure. The bans run during the engagement and the period the financial statements cover.\n\nSo neither arrangement with Bear is allowed, but Polar's study fee is. See [How the Code Is Organized](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#how-the-code-is-organized).",
       "followups": [
         "Why is a tax return contingent fee banned for every client?",
         "How long does the ban last for an audit client?",
         "Does a compilation client count as an attest client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00001.mcq-explain-choices": 1,
-    "MCQ-AUD-00001.mcq-concept": 1,
+    "MCQ-AUD-00001.mcq-explain-choices": 2,
+    "MCQ-AUD-00001.mcq-concept": 2,
     "MCQ-AUD-00001.mcq-remember": 1
   }
 }

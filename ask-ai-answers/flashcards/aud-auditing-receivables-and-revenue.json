@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-example.v1",
+          "id": "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries closes its year on December 31. The auditor lines up bills of lading for December 27 to January 5 with the sales journal:\n\n| Shipped | Terms | Recorded |\n|---|---|---|\n| Dec 30 | FOB shipping point | Dec 30 |\n| Dec 31 | FOB destination, arrived Jan 3 | Dec 31 |\n| Jan 2 | FOB shipping point | Jan 2 |\n\nThe first and third are right. The second, for $45,000, left in December but passed to the customer on delivery in January. The auditor proposes moving the **$45,000** sale to the new year. A test that looked only at shipping dates would have passed it.",
+          "text": "Panda Industries closes its year on December 31. The auditor compares shipping documents with the sales journal and finds a $45,000 sale recorded December 31.\n\nThe goods left that day, but the terms were FOB destination and they arrived January 3. The sale belongs in the new year, so the auditor proposes moving it. Checking only the shipping date would have missed this.",
           "followups": [
             "What if the December 31 goods never reached the customer?",
             "Would a consignment shipment pass this test?",
@@ -326,7 +326,7 @@
       ],
       "versions": {
         "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-plain": 1,
-        "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-example": 1,
+        "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-example": 2,
         "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-matters": 1
       }
     },
@@ -617,9 +617,9 @@
       "hash": "5c788fedb2ec",
       "answers": [
         {
-          "id": "aud-auditing-receivables-and-revenue.allowance-rollforward.card-plain.v1",
+          "id": "aud-auditing-receivables-and-revenue.allowance-rollforward.card-plain.v2",
           "preset": "card-plain",
-          "text": "Picture the allowance as a jar that holds the company's estimate of what customers will never pay. There is no cash in it, only a number. During the year, each account given up on is taken out of the jar. A little goes back in when one of those customers pays after all. At year-end, management decides how full the jar should be.\n\nThe expense is whatever has to be poured in to reach that level. It is not a prediction by itself; it is the top-up. A year with heavy write-offs empties the jar and needs a larger one, even if the target never changed.",
+          "text": "The allowance is the company's estimate of what customers will never pay. Think of its balance as a level to reach at year-end.\n\nWrite-offs lower it, and recoveries raise it. The expense is whatever must be added to reach the year-end estimate. So heavy write-offs mean a larger expense, even if the estimate has not changed.",
           "followups": [
             "Why doesn't a write-off create expense?",
             "How does the auditor test the year-end estimate?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "aud-auditing-receivables-and-revenue.allowance-rollforward.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.allowance-rollforward.card-plain": 2,
         "aud-auditing-receivables-and-revenue.allowance-rollforward.card-steps": 1,
         "aud-auditing-receivables-and-revenue.allowance-rollforward.card-matters": 1
       }

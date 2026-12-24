@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00373.mcq-concept.v1",
+      "id": "MCQ-BAR-00373.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two cash management tools that remove idle balances, and which one fits Kodiak.\n\nThe idea: money sitting in many small accounts earns nothing, but a company still wants separate accounts so each purpose keeps its own records. Two tools solve this, one on each side of the cash flow:\n\n| Tool | Side | How it works |\n|---|---|---|\n| Concentration banking | Collections | Deposits at many local or regional banks are swept each day into one central account. |\n| Zero-balance accounts | Payments | Payroll and divisional accounts are kept at zero; each day the bank moves just enough from the master account to cover the checks presented. |\n\nKodiak's five accounts pay out checks and are funded from a master account, so this is a zero-balance account system.\n\nThe value: the five accounts now hold 5 × $60,000 = $300,000 that does nothing. Freed once, that cash earns $300,000 × 4% = $12,000 a year. After the bank's $3,000 annual fee, the net benefit is $9,000. As with a lockbox, the one-time cash freed is turned into a yearly amount at the rate it will earn before it is compared with the yearly cost.\n\nThat is why the answer is \"Zero-balance accounts; $9,000.\" See [Concentration Banking and Zero-Balance Accounts](/bar/business-analysis-prospective/working-capital-management#concentration-banking-and-zero-balance-accounts).",
+      "text": "Money in many small accounts sits idle, but companies still want separate records. Two tools solve this:\n\n| Tool | Side | How it works |\n|---|---|---|\n| Concentration banking | Collections | Deposits at local banks are swept daily into one central account. |\n| Zero-balance accounts | Payments | Accounts are kept at zero; the bank moves in just enough to cover checks. |\n\nKodiak's accounts pay checks, so this is a zero-balance system. Compare the yearly earnings on the cash freed with the yearly fee. See [Concentration Banking and Zero-Balance Accounts](/bar/business-analysis-prospective/working-capital-management#concentration-banking-and-zero-balance-accounts).",
       "followups": [
         "How does a lockbox differ from concentration banking?",
         "Would the benefit change if Kodiak had bank debt?",
         "What annual fee would make the arrangement break even?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00373.mcq-explain-choices": 1,
-    "MCQ-BAR-00373.mcq-concept": 1,
+    "MCQ-BAR-00373.mcq-concept": 2,
     "MCQ-BAR-00373.mcq-remember": 1
   }
 }

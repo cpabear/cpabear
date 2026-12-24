@@ -3,33 +3,33 @@
   "hash": "2330a47733ff",
   "answers": [
     {
-      "id": "MCQ-AUD-01220.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01220.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the program audited as a major program last year, with a significant deficiency and 3% questioned costs. A Type A program can be low risk only if it was audited as a major program in at least one of the two most recent audit periods and, in the most recent period, had no material weakness in internal control over compliance, no modified opinion, and no known or likely questioned costs above 5% of its expenditures.\n\n**Qualified compliance opinion last year.** A qualified opinion is a modified opinion, and a modified opinion on the program in the most recent audit period keeps it from being low risk.\n\n**Likely questioned costs of 7%.** Known or likely questioned costs above 5% of the program's expenditures in the most recent audit period disqualify the program, and 7% is over the limit.\n\n**Not audited as a major program in either recent period.** This fails the first condition. A Type A program needs a recent record as a major program, in at least one of the two most recent audit periods, before it can be low risk.\n\n**Significant deficiency and 3% questioned costs.** This is the answer. The program was audited as a major program last year. A significant deficiency is less severe than a material weakness, so it does not disqualify the program, and 3% questioned costs are within the 5% limit. The stem also rules out any other reason for high risk, so nothing in the auditor's judgment overrides the result.",
+      "text": "The answer is the program audited as major last year, with a significant deficiency and 3% questioned costs. A low-risk Type A program needs a major program audit in one of the last two periods and clean results in the most recent one.\n\n**Qualified compliance opinion last year.** A qualified opinion is a modified opinion, which disqualifies the program.\n\n**Likely questioned costs of 7%.** Known or likely questioned costs above 5% of the program's expenditures disqualify it.\n\n**Not audited as a major program in either recent period.** It fails the first condition: it needs a recent record as a major program.\n\n**Significant deficiency and 3% questioned costs.** This is the answer. A significant deficiency is less severe than a material weakness, and 3% is within the 5% limit. Nothing else makes it high risk.",
       "followups": [
         "Can the auditor still treat a qualifying program as high risk?",
         "What happens to Type A programs that are not low risk?",
         "Is the 5% measured against the program or the entity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01220.mcq-concept.v1",
+      "id": "MCQ-AUD-01220.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests Step 2 of major program determination: which Type A programs can be treated as low risk. A Type A program that is not low risk is automatically a major program, so the Uniform Guidance lets a program skip that only with a recent, clean audit record.\n\nThe rule has two parts:\n\n1. **Recent audit:** the program was audited as a major program in at least one of the two most recent audit periods.\n2. **Clean results in the most recent period:** none of\n   - a material weakness in internal control over compliance,\n   - a modified opinion on the program, or\n   - known or likely questioned costs exceeding 5% of the program's expenditures.\n\nEven when both parts are met, the auditor uses judgment: findings, weak oversight by the federal agency, or changes in personnel or systems can make a program high risk.\n\n| Program | Recent major program audit? | Clean last year? | Low risk? |\n|---|---|---|---|\n| Qualified compliance opinion | Yes | No: modified opinion | No |\n| Likely questioned costs of 7% | Yes | No: over 5% | No |\n| Not audited as major in either period | No | Not reached | No |\n| Significant deficiency, 3% questioned costs | Yes | Yes | Yes |\n\nThe significant deficiency is the detail that looks like a problem but is not one: the test bars only material weaknesses. So the last program meets the criteria. See [Step 2: Identify Low-Risk Type A Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-2-identify-low-risk-type-a-programs).",
+      "text": "A Type A program is automatically major unless it is low risk. It can skip that only with a recent, clean record.\n\n1. **Recent audit:** audited as a major program in at least one of the two most recent audit periods.\n2. **Clean in the most recent period:** no material weakness in internal control over compliance, no modified opinion, and no known or likely questioned costs above 5% of program expenditures.\n\nThe auditor may still judge a program high risk because of findings, weak federal oversight, or changes in personnel or systems. A significant deficiency alone does not disqualify, so only the last program meets the criteria. See [Step 2: Identify Low-Risk Type A Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-2-identify-low-risk-type-a-programs).",
       "followups": [
         "How are high-risk Type B programs identified?",
         "Why might a significant deficiency still lead to high risk?",
         "Can a low-risk Type A program still become a major program?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01220.mcq-explain-choices": 1,
-    "MCQ-AUD-01220.mcq-concept": 1,
+    "MCQ-AUD-01220.mcq-explain-choices": 2,
+    "MCQ-AUD-01220.mcq-concept": 2,
     "MCQ-AUD-01220.mcq-remember": 1
   }
 }

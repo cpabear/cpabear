@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00725.mcq-concept.v1",
+      "id": "MCQ-FAR-00725.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests three kinds of gifts and the rule for each.\n\n**Materials and supplies.** Significant contributed materials are recognized at fair value as contribution revenue and an asset, or an expense if used right away. Polar used its $15,000 of lab supplies in Year 1:\n\n```journal\nDr. Supplies expense[x] 15,000\nCr. Contribution revenue (donated materials)[r] 15,000\n```\n\n**Collection items.** Works of art and similar items need not be capitalized if all three conditions are met: they are held for public exhibition, education, or research; they are protected, kept unencumbered, cared for, and preserved; and the NFP's policy requires sale proceeds to go to other collection items or the direct care of existing collections. With a policy of not capitalizing, applied consistently and disclosed, the NFP records neither an asset nor revenue. Polar's museum meets all three conditions and its policy is not to capitalize, so the $250,000 painting is not recorded.\n\n**Services.** Volunteer time is recognized only if it creates or enhances a nonfinancial asset, or requires specialized skills that the volunteer has and that the NFP would otherwise buy. Museum guides who need no special skills meet neither test.\n\nContribution revenue is $15,000. Contributed nonfinancial assets like the supplies are presented as a separate line in the statement of activities, apart from gifts of cash. See [Contributed Materials and Supplies](/far/specialized-reporting/not-for-profit-accounting#contributed-materials-and-supplies).",
+      "text": "Each kind of gift has its own rule.\n\n- **Materials** are revenue at fair value, with an asset or, if used, an expense.\n- **Collection items** need not be capitalized if they are held for public exhibition, education, or research; protected and preserved; and subject to a policy that sale proceeds go to other collection items or care of the collection. An NFP that does not capitalize records no asset or revenue.\n- **Services** count only if they create or enhance a nonfinancial asset, or use specialized skills the NFP would otherwise buy.\n\nSo only the $15,000 of supplies is revenue. See [Contributed Materials and Supplies](/far/specialized-reporting/not-for-profit-accounting#contributed-materials-and-supplies).",
       "followups": [
         "What must Polar disclose about its collection policy?",
         "What if the guides were art historians giving lectures?",
         "Would unused donated supplies be recorded as inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00725.mcq-steps.v1",
+      "id": "MCQ-FAR-00725.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Lab supplies, $15,000.** Contributed materials are recognized at fair value. They were used in Year 1, so Polar records $15,000 of revenue and $15,000 of expense. Recognized: $15,000.\n2. **Painting, $250,000.** Check the three collection conditions: held for public exhibition (yes), protected and preserved (yes), sale proceeds used for other collection items (yes). All three are met, and Polar's policy is not to capitalize, so there is no asset and no revenue. Recognized: $0.\n3. **Volunteer guides, $40,000.** The work needs no special skills and creates or enhances no nonfinancial asset. Recognized: $0.\n4. **Add.** $15,000 + $0 + $0 = $15,000.\n\nOn the exam, a fair value column does not mean every item is recognized. Run each gift through its own test: materials at fair value, collection items through the three conditions and the NFP's policy, and services through the asset or specialized-skills test.",
+      "text": "1. **Record the supplies.** Fair value is $15,000 of revenue, and expense once used.\n2. **Test the painting.** The collection conditions are met and Polar does not capitalize: $0.\n3. **Test the guides.** No special skills and no asset: $0.\n4. **Add.** $15,000 + $0 + $0 = **$15,000**.",
       "followups": [
         "How much total expense do these gifts create?",
         "How would a donated building for the museum be recorded?",
         "Would a painting hung in the president's office be capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00725.mcq-explain-choices": 1,
-    "MCQ-FAR-00725.mcq-concept": 1,
-    "MCQ-FAR-00725.mcq-steps": 1
+    "MCQ-FAR-00725.mcq-concept": 2,
+    "MCQ-FAR-00725.mcq-steps": 2
   }
 }

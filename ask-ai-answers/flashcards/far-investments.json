@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-investments.afs-year-end-entry.card-steps.v1",
+          "id": "far-investments.afs-year-end-entry.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start with amortized cost.** The bonds were bought at par, so there is no discount or premium to amortize, and amortized cost is still $100,000.\n2. **Compare it with fair value.** $94,000 - $100,000 = -$6,000, a loss.\n3. **Ask what caused it.** Market rates rose and no credit loss exists, so none of the decline belongs in an allowance or in net income.\n4. **Check for a planned or forced sale.** Neither applies here, so the loss goes to OCI.\n5. **Record it.** Debit OCI and credit the investment for **$6,000**, which brings the bonds to $94,000.\n\nThe common slip is to set up an allowance for any drop in price. An allowance is only for cash the investor does not expect to collect.",
+          "text": "1. **Amortized cost:** bought at par, so $100,000.\n2. **Compare with fair value:** $94,000 - $100,000 = -$6,000.\n3. **Check the cause.** Rates rose with no credit loss, so no allowance.\n4. **Check for a planned or forced sale.** Neither, so it goes to OCI.\n5. **Record it.** Debit OCI and credit the investment for **$6,000**.\n\nAn allowance is only for cash the investor does not expect to collect.",
           "followups": [
             "What if $2,000 of the decline were a credit loss?",
             "What would the entry be for trading bonds?",
@@ -185,7 +185,7 @@
       ],
       "versions": {
         "far-investments.afs-year-end-entry.card-plain": 1,
-        "far-investments.afs-year-end-entry.card-steps": 1,
+        "far-investments.afs-year-end-entry.card-steps": 2,
         "far-investments.afs-year-end-entry.card-matters": 1
       }
     },

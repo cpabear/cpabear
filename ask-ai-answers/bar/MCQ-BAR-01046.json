@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01046.mcq-concept.v1",
+      "id": "MCQ-BAR-01046.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a bond premium is reported in each set of statements, and how the difference runs through the reconciliation in the year of issuance and after.\n\nA governmental fund reports no long-term debt, so it reports what a bond issue brings in as flows: the face amount as an other financing source and a premium as a further other financing source. Both raise fund balance in the year of issuance. Government-wide, the bonds are a liability, and a premium is part of that liability: it is added to the bonds and amortized over their life as a reduction of interest expense.\n\n| Item | Governmental funds | Government-wide | Reconciliation |\n|---|---|---|---|\n| Face amount, $4,000,000 | Other financing source | Liability | Subtract |\n| Premium, $200,000 | Other financing source | Added to the liability | Subtract |\n| Amortization, $20,000 a year | Not recorded | Reduces interest expense | Add |\n\nKodiak sold the bonds at 105, so the premium is $4,000,000 × 5% = $200,000, amortized at $200,000 ÷ 10 = $20,000 a year. The funds' interest expenditures equal the interest paid, while government-wide interest expense is $20,000 less, so net position rises $20,000 more than fund balance.\n\nIn Year 2 all three lines apply: $5,000,000 - $4,000,000 - $200,000 + $20,000 = $820,000. In each later year only the $20,000 amortization line remains, until the premium is gone. See [Premiums, Discounts, and Issuance Costs](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#premiums-discounts-and-issuance-costs).",
+      "text": "A governmental fund reports bond proceeds as flows: the face amount and any premium are each other financing sources that raise fund balance. Government-wide, both are a liability. The premium is amortized over the bonds' life as a reduction of interest expense.\n\n| Item | Reconciliation |\n|---|---|\n| Face amount, $4,000,000 | Subtract |\n| Premium, $200,000 (at 105) | Subtract |\n| Amortization, $200,000 ÷ 10 = $20,000 a year | Add |\n\nIn the issue year all three apply. In later years only the amortization does.\n\nSee [Premiums, Discounts, and Issuance Costs](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#premiums-discounts-and-issuance-costs).",
       "followups": [
         "What worksheet entry amortizes the premium?",
         "How would a discount change each reconciling line?",
         "Why doesn't the fund amortize the premium itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01046.mcq-steps.v1",
+      "id": "MCQ-BAR-01046.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the proceeds.** At 105, the bonds sold for $4,000,000 × 105% = $4,200,000: the $4,000,000 face amount and a $200,000 premium. The funds reported both as other financing sources.\n2. **Subtract the face amount.** It is a liability government-wide: $5,000,000 - $4,000,000 = $1,000,000.\n3. **Subtract the premium.** It is added to the liability, not revenue: $1,000,000 - $200,000 = $800,000.\n4. **Compute a year of amortization.** Straight-line over 10 years: $200,000 ÷ 10 = $20,000.\n5. **Add the amortization.** It makes interest expense lower than the interest the funds paid: $800,000 + $20,000 = $820,000.\n6. **Check for accrued interest.** Interest is paid each December 31, so none is owed but unpaid at the end of Year 2.\n\nThe answer is $820,000.\n\nOn the exam, a premium is subtracted once, when the bonds are issued, then added back a little each year as it is amortized. A discount works the reverse way.",
+      "text": "1. **Find the premium.** Bonds at 105 sold for $4,000,000 × 105% = $4,200,000, so the premium is $200,000.\n2. **Subtract the face amount,** which is debt: $5,000,000 - $4,000,000 = $1,000,000.\n3. **Subtract the premium,** also debt: $1,000,000 - $200,000 = $800,000.\n4. **Amortize one year:** $200,000 ÷ 10 = $20,000.\n5. **Add it,** since it lowers interest expense: $800,000 + $20,000 = **$820,000**.\n\nInterest is paid December 31, so none is accrued.",
       "followups": [
         "What would Year 3's reconciling item for these bonds be?",
         "How much interest expense does the statement of activities report?",
         "What if the county used the effective interest method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01046.mcq-explain-choices": 1,
-    "MCQ-BAR-01046.mcq-concept": 1,
-    "MCQ-BAR-01046.mcq-steps": 1
+    "MCQ-BAR-01046.mcq-concept": 2,
+    "MCQ-BAR-01046.mcq-steps": 2
   }
 }

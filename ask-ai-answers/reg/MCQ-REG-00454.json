@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00454.mcq-concept.v1",
+      "id": "MCQ-REG-00454.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the HSA's last-month rule and the testing period that comes with it.\n\nNormally, a taxpayer eligible for only part of the year earns the HSA limit month by month: 1/12 of the annual limit for each month she is eligible on the first day of the month. The last-month rule is the exception. A taxpayer eligible on December 1 is treated as eligible for the whole year and may contribute the full annual limit.\n\nThe price is a testing period: the taxpayer must stay eligible through December 31 of the following year. If she fails, for any reason other than death or disability:\n\n- the contributions that only the last-month rule allowed are included in gross income in the year of the failure, and\n- that amount also carries a 10% additional tax.\n\nFor Kendra:\n\n| Item | Amount |\n|---|---:|\n| Contributed and deducted for 2026 (the full limit) | $4,400 |\n| Allowed without the rule: 3/12 × $4,400 (October through December) | 1,100 |\n| Allowed only by the last-month rule | $3,300 |\n| Additional tax: 10% × $3,300 | $330 |\n\nKendra was eligible on December 1, 2026, so she could contribute $4,400, but she had to stay eligible through December 31, 2027. She left the HDHP on July 1, 2027, and has not become disabled, so she includes $3,300 in her 2027 gross income and pays $330 of additional tax. The $1,100 she earned month by month stays deductible. See [Partial-Year Eligibility](/reg/taxation-of-individuals/adjustments-and-deductions#partial-year-eligibility).",
+      "text": "Normally, a partial-year HSA limit is earned month by month. The last-month rule is an exception: someone eligible on December 1 may contribute the full annual limit.\n\nThe price is a testing period. She must stay eligible through December 31 of the next year. If she fails for any reason but death or disability, the extra amount the rule allowed is income in the year of failure, plus a 10% additional tax.\n\nKendra earned $4,400 × 3/12 = $1,100 by months. The other $3,300 came from the rule. Leaving the HDHP in July 2027 puts $3,300 in her 2027 income, plus $330 tax. See [Partial-Year Eligibility](/reg/taxation-of-individuals/adjustments-and-deductions#partial-year-eligibility).",
       "followups": [
         "Does Kendra amend her 2026 return for the recapture?",
         "How is a nonmedical HSA withdrawal taxed instead?",
         "What if Kendra left the HDHP in January 2028?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00454.mcq-steps.v1",
+      "id": "MCQ-REG-00454.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the months Kendra earned without the rule.** She was eligible on the first day of October, November, and December 2026: 3 months.\n2. **Compute that limit.** 3/12 × $4,400 = $1,100.\n3. **Find the amount only the last-month rule allowed.** $4,400 - $1,100 = $3,300.\n4. **Check the testing period.** Eligible on December 1, 2026, she had to stay eligible through December 31, 2027. She left the HDHP on July 1, 2027, and was not disabled, so she fails.\n5. **Include the $3,300 in the year of the failure.** It goes into her 2027 gross income.\n6. **Compute the additional tax.** 10% × $3,300 = $330.\n7. **Answer in the order asked.** $3,300; $330.\n\nOn the exam, keep the two HSA rates apart: 10% for failing the testing period, 20% for a nonmedical distribution before 65.",
+      "text": "1. **Find the months earned without the rule.** October through December: 3.\n2. **Compute that limit:** $4,400 × 3/12 = $1,100.\n3. **Find the extra the rule allowed:** $4,400 - $1,100 = $3,300.\n4. **Check the testing period.** She had to stay eligible through December 31, 2027, but left on July 1, so she fails.\n5. **Include $3,300 in 2027 income.**\n6. **Add the tax:** 10% × $3,300 = $330.\n7. **Answer:** $3,300; $330.",
       "followups": [
         "What if Kendra had started coverage on July 1, 2026?",
         "Is the $1,100 she earned ever recaptured?",
         "Can Kendra keep contributing to her HSA in 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00454.mcq-explain-choices": 1,
-    "MCQ-REG-00454.mcq-concept": 1,
-    "MCQ-REG-00454.mcq-steps": 1
+    "MCQ-REG-00454.mcq-concept": 2,
+    "MCQ-REG-00454.mcq-steps": 2
   }
 }

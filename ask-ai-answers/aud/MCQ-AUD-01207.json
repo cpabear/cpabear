@@ -3,33 +3,33 @@
   "hash": "2ccbc1f0d2e6",
   "answers": [
     {
-      "id": "MCQ-AUD-01207.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01207.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no, custody of assets is a management responsibility. GAGAS lists having custody of an audited entity's assets among management responsibilities, and an auditor who performs a management responsibility impairs its independence. No oversight or safeguard can fix that.\n\n**Yes, because a qualified city official would oversee it.** Designating an official with suitable skill to oversee a nonaudit service is required before the auditor provides any nonaudit service. But it is a condition for permissible services. It cannot turn a management responsibility into an acceptable one.\n\n**Yes, because staff outside the audit team would hold them.** Using separate staff can be a safeguard for some threats. The threat from assuming a management responsibility is so significant that no safeguard can reduce it to an acceptable level, so who holds the certificates does not matter.\n\n**Yes, if the auditor documents safeguards against the threat.** Documenting safeguards does not help either. GAGAS treats management responsibilities as impairments that no safeguards can cure; the conceptual framework's safeguards work only where the threat can be reduced to an acceptable level.\n\n**No, custody of assets is a management responsibility.** This is the answer. Holding the city's $2,000,000 of investment certificates in the firm's vault is having custody of the entity's assets, which appears on the GAGAS list of management responsibilities alongside setting policies, directing employees, deciding which recommendations to implement, and accepting responsibility for internal control. Honeycomb & Hollow must decline.\n\nThe deputy treasurer's skill and the separate staff are there to make the service sound properly controlled. They would matter for a permissible nonaudit service, such as calculating depreciation, but not for this one.",
+      "text": "The answer is no, custody of assets is a management responsibility. GAGAS says an auditor who performs a management responsibility impairs independence, and no safeguard can fix that.\n\n**Yes, because a qualified city official would oversee it.** A skilled overseer is a condition for permissible nonaudit services. It cannot make a management responsibility acceptable.\n\n**Yes, because staff outside the audit team would hold them.** Separate staff can safeguard against some threats, but not this one. It does not matter who in the firm holds the certificates.\n\n**Yes, if the auditor documents safeguards against the threat.** Safeguards work only when a threat can be reduced to an acceptable level. This one cannot.\n\n**No, custody of assets is a management responsibility.** This is the answer. Keeping the city's $2,000,000 of certificates in the firm's vault is custody of the entity's assets, so the firm must decline.",
       "followups": [
         "Which other services count as management responsibilities?",
         "Could the firm calculate depreciation for the city?",
         "What happens to independence if the firm holds the certificates anyway?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01207.mcq-concept.v1",
+      "id": "MCQ-AUD-01207.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between a nonaudit service GAGAS permits with conditions and one it does not permit at all. An auditor who makes management's decisions or controls management's assets would be auditing its own role, so GAGAS draws a hard line around management responsibilities.\n\nTwo layers of rules apply to nonaudit services:\n\n1. **The absolute bar.** An auditor may never assume management responsibilities for the audited entity. GAGAS treats the threat as so significant that no safeguards could reduce it to an acceptable level, so performing one impairs independence. The chapter lists examples: setting policies, directing employees, deciding which recommendations to implement, accepting responsibility for internal control, and **having custody of the entity's assets**.\n2. **The conditions for everything else.** For a nonaudit service that is not a management responsibility, the auditor determines that management has designated an individual with suitable skill, knowledge, or experience to oversee it, then uses the conceptual framework to identify threats, evaluate them, and apply safeguards.\n\n| Service | Layer | Result |\n|---|---|---|\n| Calculating depreciation, overseen by a qualified official | Conditions | May be permitted |\n| Holding the city's investment certificates | Absolute bar | Not permitted |\n\nHolding Bear City's $2,000,000 of investment certificates is custody of assets. The deputy treasurer's oversight and the separate staff belong to the second layer, and the second layer never comes into play for a service caught by the first. The firm may not provide the service. See [Ethics and Independence](/aud/attestation-and-review-engagements/governmental-auditing#ethics-and-independence).",
+      "text": "An auditor who makes management's decisions or controls the entity's assets would be auditing the auditor's own role. So nonaudit services face two tests, in order:\n\n1. **The absolute bar.** An auditor may never assume a management responsibility, such as setting policies, directing employees, accepting responsibility for internal control, or **having custody of the entity's assets**. No safeguard is enough.\n2. **Conditions for other services.** Management designates someone with suitable skill, knowledge, or experience to oversee the service, and the auditor identifies and evaluates threats and applies safeguards.\n\nHolding Bear City's certificates fails the first test, so the deputy treasurer's oversight and the separate staff never come into play. See [Ethics and Independence](/aud/attestation-and-review-engagements/governmental-auditing#ethics-and-independence).",
       "followups": [
         "What does the GAGAS conceptual framework require?",
         "Is GAGAS stricter than the AICPA Code here?",
         "What must the firm do if the city insists?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01207.mcq-explain-choices": 1,
-    "MCQ-AUD-01207.mcq-concept": 1,
+    "MCQ-AUD-01207.mcq-explain-choices": 2,
+    "MCQ-AUD-01207.mcq-concept": 2,
     "MCQ-AUD-01207.mcq-remember": 1
   }
 }

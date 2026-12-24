@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00024.mcq-steps.v1",
+      "id": "MCQ-FAR-00024.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the change in equity.** $950,000 - $800,000 = $150,000 increase.\n2. **List the transactions with owners.** Stock issued, $120,000, is an investment by owners. The treasury stock purchase, $30,000, and the dividends declared, $40,000, are distributions to owners.\n3. **Take out the investment.** The $120,000 raised equity without being income: $150,000 - $120,000 = $30,000.\n4. **Add back the distributions.** The treasury stock ($30,000) and dividends ($40,000) lowered equity without being losses, so add back $70,000: $30,000 + $70,000 = $100,000.\n5. **Check against net income.** $100,000 - $85,000 = $15,000, the other comprehensive income for the year.\n\nComprehensive income is $100,000.\n\nOn the exam, count dividends when declared, not when paid, and treat a treasury stock purchase the same way as a dividend: both are distributions to owners.",
+      "text": "1. **Find the change in equity.** $950,000 - $800,000 = $150,000.\n2. **Remove the investment.** Stock issued is money from owners, not income: $150,000 - $120,000 = $30,000.\n3. **Add back distributions.** Treasury stock of $30,000 and all $40,000 of declared dividends total $70,000. Neither is a loss: $30,000 + $70,000 = **$100,000**.",
       "followups": [
         "How do I find net income from an equity rollforward?",
         "Would dividends payable change total equity at year-end?",
         "What if the dividends were declared in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00024.mcq-explain-choices": 1,
     "MCQ-FAR-00024.mcq-concept": 1,
-    "MCQ-FAR-00024.mcq-steps": 1
+    "MCQ-FAR-00024.mcq-steps": 2
   }
 }

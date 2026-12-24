@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00021",
+  "hash": "3b31700b7b5d",
+  "answers": [
+    {
+      "id": "TBS-REG-00021.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A wash sale postpones a loss when you replace the stock you sold at a loss. You cannot deduct that loss now.\n\n- **Trigger.** You buy substantially identical stock within 30 days before or after the loss sale. A purchase by your own IRA counts too.\n- **Partial replacement.** Only the loss on the shares replaced is disallowed.\n- **Basis.** The disallowed loss is added to the cost of the replacement shares. It is lost for good if your IRA bought them.\n- **Holding period.** The old shares' holding period is added to the replacement shares'.\n- **Gains.** The rule never applies to a gain.\n\nMarisol sold four stocks and bought some of them again, so test each sale separately. See [Stock Acquired in a Wash Sale](/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale).",
+      "followups": [
+        "What counts as substantially identical stock?",
+        "Why does an IRA purchase lose the deduction permanently?",
+        "How does a wash sale differ from a related party loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00021.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Arbor sale (B2).** The lots exhibit shows a $24,000 cost, and the shares sold for $14,000, a loss of $24,000 - $14,000 = $10,000, or $25 a share. She bought 300 shares 18 days later, so 300 × $25 = $7,500 is disallowed. Only the loss on the other 100 shares, $2,500, is recognized. Enter -2,500.\n2. **Cinder Rail sale (B3).** Her email shows she identified the June 2025 lot. Its loss is $20,000 - $12,500 = $7,500. She bought 250 identical shares 17 days before the sale, so the whole loss is disallowed. Enter 0.\n3. **Dunmore sale (B4).** The loss is $9,000 - $6,600 = $2,400. Her IRA bought 150 identical shares 14 days later, so all of it is disallowed. Enter 0.\n4. **Eastlake sale (B5).** The sale made a gain of $8,200 - $5,000 = $3,200. Buying the stock again does not defer a gain. Enter 3,200.\n5. **New Arbor shares (B2 and C2, second table).** Add the disallowed loss to their cost: $11,100 + $7,500 = $18,600. Choose \"Includes the holding period of the shares sold.\"\n6. **New Cinder shares (B3, C3, second table).** Their basis is $13,250 + $7,500 = $20,750, even though she bought them before the sale. Their holding period also includes that of the shares sold.\n7. **New Eastlake shares (B4, C4, second table).** No loss was disallowed, so the basis is the $8,000 cost. Choose \"Begins the day after the shares were bought.\"",
+      "followups": [
+        "Would the Granary Hill purchase matter if it were Arbor stock?",
+        "Why is Arbor's recognized loss long-term?",
+        "Would a February 2027 Eastlake sale be long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00021.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Brokerage Account Activity.** Use each sale's date and proceeds for the first table. Look for purchases of the same company within 30 days before or after each loss sale, and count the shares bought. Those purchases' costs start the second table. You can skip the Juniper dividend.\n\n**Lots Held at January 1, 2026.** This gives the cost and acquisition date of the lots sold, for gain or loss and for holding periods. Juniper was not sold.\n\n**Email from Marisol Vance.** Item 1 says which Cinder lot was sold. Item 2 reports an IRA purchase that is not in the brokerage activity; decide its effect on the Dunmore sale. Item 3 helps you decide whether Granary Hill matters to Arbor. Item 5's planned sale date shows why the holding periods matter.",
+      "followups": [
+        "How long is the wash sale window?",
+        "Does an IRA purchase count as a repurchase?",
+        "How is the holding period of stock counted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00021.tbs-concept": 1,
+    "TBS-REG-00021.tbs-steps": 1,
+    "TBS-REG-00021.tbs-exhibits": 1
+  }
+}

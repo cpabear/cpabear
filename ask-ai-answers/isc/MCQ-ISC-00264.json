@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00264.mcq-concept.v1",
+      "id": "MCQ-ISC-00264.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the rule that `UPDATE` and `DELETE` act on every row their `WHERE` clause selects, so the `WHERE` clause is the whole control.\n\n`UPDATE Customers SET CreditLimit = 75000 WHERE CustomerID = 102` changes Grizzly Inc. only. Leave out the `WHERE` clause, and the same statement changes every customer. The database does not warn, ask, or refuse: a missing clause is not an error, and $75,000 is a valid credit limit.\n\n`SET` also replaces whatever is in the column. A NULL can make a `WHERE` comparison unknown and so skip a row, but here there is no comparison at all, so Sun Bear Sporting's NULL is overwritten like any other value.\n\n| Customer | Limit before | Limit after |\n|---|---:|---:|\n| Polar Inc. | $50,000 | $75,000 |\n| Grizzly Inc. | $60,000 | $75,000 |\n| Panda Industries | $30,000 | $75,000 |\n| Kodiak Partners | $20,000 | $75,000 |\n| Sun Bear Sporting | NULL | $75,000 |\n| `SUM(CreditLimit)` | $160,000 | $375,000 |\n\nSo the sum afterward is $375,000. The control lesson is that only database administrators, working under change control, should be able to run data changes directly in production, and the database log should record who did. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
+      "text": "`UPDATE` and `DELETE` act on every row the `WHERE` clause selects. Leave the clause out, and they hit **every** row. The database does not warn, because a missing clause is not an error and $75,000 is a valid limit.\n\n`SET` compares nothing, so it overwrites a NULL too. Sun Bear Sporting now looks approved for credit no one approved.\n\nThe controls must be outside the statement: restrict who can change production data directly, require approved change requests, and log and review what ran. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
       "followups": [
         "Does DELETE without WHERE behave the same way?",
         "Why are direct production changes a control risk?",
         "How do approved procedures replace direct data changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00264.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-ISC-00264.mcq-explain-choices": 1,
-    "MCQ-ISC-00264.mcq-concept": 1,
+    "MCQ-ISC-00264.mcq-concept": 2,
     "MCQ-ISC-00264.mcq-steps": 1
   }
 }

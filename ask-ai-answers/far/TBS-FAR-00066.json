@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00066",
+  "hash": "59f4ef8b270d",
+  "answers": [
+    {
+      "id": "TBS-FAR-00066.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "ASC 250 asks what caused the change, because that sets whether past statements are restated.\n\n- **Principle.** A switch between acceptable methods is applied retrospectively, net of tax.\n- **Estimate.** New information or judgment is applied from now on. A new depreciation method counts as an estimate change effected by a principle change.\n- **Error.** Misapplying GAAP with facts then available requires restatement, with opening retained earnings adjusted for earlier years.\n- **Reporting entity.** Prior periods are restated as if the new entity had always reported.\n\nA method adopted for new kinds of transactions is not a change at all. See [The Four Types at a Glance](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-four-types-at-a-glance).",
+      "followups": [
+        "How do you tell an estimate change from an error?",
+        "When is retrospective application impracticable?",
+        "What must be disclosed for an error correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00066.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **LIFO to FIFO (B2).** Both are acceptable methods and FIFO data exist, so it is a Change in accounting principle.\n2. **Depreciation method (B3).** A new method reflects new judgment about wear, so choose Change in estimate effected by a change in principle.\n3. **Warehouse and land (B4, B5).** The new study makes the shorter life a Change in accounting estimate. Expensing land misapplied GAAP, so it is a Correction of an error.\n4. **Combined statements and warranties (B6, B7).** Combining Fulbrook is a Change in reporting entity. First-time warranties are Not an accounting change.\n5. **Opening retained earnings (second table, B2).** At December 31, Year 1, FIFO exceeds LIFO by $80,000, or $60,000 after 25% tax. Add it to $3,920,000 for $3,980,000.\n6. **Year 2 net income (second table, B3).** The FIFO excess grew by $32,000, adding $24,000 after tax. Removing the land expense adds $72,000 after tax. The total is $1,240,000 + $24,000 + $72,000 = $1,336,000.\n7. **Ending retained earnings (second table, B4).** Add restated net income to the restated opening balance, then subtract the dividends: $3,980,000 + $1,336,000 - $300,000 = $5,016,000.\n8. **Depreciation (second table, B5).** Apply the change forward. Cost less accumulated depreciation is $1,480,000. Subtract $200,000 salvage and divide by 1,280,000 units, giving $1.00 each. For 200,000 units, that is $200,000.\n9. **Land entry.** Restore the land. The return also deducted it, so $24,000 of tax is owed. Year 2 is closed, so the after-tax $72,000 goes to Retained earnings.\n\n```journal\nDr. Land[a] 96,000\nCr. Income taxes payable[l] 24,000\nCr. Retained earnings[e] 72,000\n```",
+      "followups": [
+        "Why is the warehouse change not retrospective?",
+        "Why does the land error not counterbalance?",
+        "What if the amended return were already filed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00066.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Controller.** Its six matters are the rows of the first table. For each, ask whether the facts, the method or the entity changed, or whether something was wrong when recorded. Items 1 and 4 also feed the restated amounts, along with the tax rate and the periods presented.\n\n**Inventory and Machine Data.** Compare the two inventory methods at the dates bounding Year 2. Use the machine record's cost, salvage value, accumulated depreciation and output figures for Year 3 depreciation. The old straight-line life and tax depreciation do not feed the Year 3 charge.\n\n**Year 2 Amounts as Reported.** These are the starting figures you restate. The issue date shows the Year 2 books are closed.",
+      "followups": [
+        "How does retrospective application affect opening retained earnings?",
+        "When is a change applied prospectively?",
+        "How is units-of-production depreciation computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00066.tbs-concept": 1,
+    "TBS-FAR-00066.tbs-steps": 1,
+    "TBS-FAR-00066.tbs-exhibits": 1
+  }
+}

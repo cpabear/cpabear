@@ -3,33 +3,33 @@
   "hash": "cf2606776471",
   "answers": [
     {
-      "id": "MCQ-AUD-01096.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01096.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to accept it, because it is reasonable and consistent with what the auditor knows. In a review, the auditor is not required to corroborate management's responses with other evidence. It considers whether they are reasonable and consistent with the results of the other review procedures and its knowledge of the entity.\n\n**Test a sample of warranty claims to corroborate the controller's explanation.** A review does not require the auditor to corroborate management's responses. Testing claims is an audit procedure, and nothing here calls for going beyond inquiry.\n\n**Modify the review report until the year-end audit tests the accrual.** A modified report is for a departure from the framework. Nothing suggests one: the explanation is plausible and fits the evidence the auditor already has.\n\n**Accept it, because it is reasonable and consistent with what the auditor knows.** This is the answer. Warranty expense fell from 4% of sales to 2%, and the controller says a redesign cut claims in half. Half of 4% is 2%, which matches, and the explanation agrees with the claims data from the annual audit and the drop in claims in Bear's second-quarter claims report.\n\n**Treat the decline as a misstatement, because it differs from the prior-year quarter.** An unexpected change in an analytical procedure is a reason to ask questions, not a misstatement in itself. A plausible explanation that fits the evidence resolves it.",
+      "text": "The answer is to accept it, because it is reasonable and consistent with what the auditor knows. In a review, management's answers need not be corroborated. The auditor checks that they fit the other review results and its knowledge.\n\n**Test a sample of warranty claims to corroborate the controller's explanation.** That is an audit procedure. Nothing here calls for more than inquiry.\n\n**Modify the review report until the year-end audit tests the accrual.** Modification is for a departure from the framework. None is indicated.\n\n**Accept it, because it is reasonable and consistent with what the auditor knows.** This is the answer. Halving claims would take the 4% of sales to 2%, and the audit's claims data and the second-quarter report agree.\n\n**Treat the decline as a misstatement, because it differs from the prior-year quarter.** An unexpected change prompts questions. It is not a misstatement by itself.",
       "followups": [
         "What if the claims report showed no drop in claims?",
         "What other comparisons would the auditor's analytics include?",
         "How might this finding affect the year-end audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01096.mcq-concept.v1",
+      "id": "MCQ-AUD-01096.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor evaluates management's answers in a review. Inquiry is the heart of a review, but the auditor neither records answers blindly nor demands proof for each one.\n\nThe rule: the auditor is not required to corroborate management's responses with other evidence, which would turn the review into an audit. It does consider whether the responses are reasonable and consistent with the results of the other review procedures and with what it knows about the entity's business and internal control. An answer that fits can be accepted. When the auditor becomes aware of information suggesting the interim information may not conform with the framework, it makes additional inquiries or performs other procedures.\n\n| Management's answer | What the auditor does |\n|---|---|\n| Reasonable and consistent with the analytics and the auditor's knowledge | Accepts it |\n| Conflicts with the analytics or the auditor's knowledge | Makes additional inquiries or performs other procedures |\n\nBear's warranty expense fell from 4% of sales in the prior-year quarter to 2%, an unexpected result the auditor must investigate. The controller's explanation, that a redesign introduced late in Year 1 cut warranty claims in half, accounts for the size of the drop. It also fits the claims data the auditor saw in the annual audit and the drop shown in the second-quarter claims report. So the auditor accepts it without testing claims. See [Evaluating Management's Answers](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#evaluating-managements-answers).",
+      "text": "Inquiry is the heart of a review. The auditor neither accepts answers blindly nor demands proof of each one.\n\nIt need not corroborate management's responses, but it considers whether they are reasonable and consistent with the other review procedures and its knowledge of the business. A fitting answer can be accepted. If information suggests the interim information may not conform with the framework, it asks more questions or performs other procedures.\n\nThe redesign explains the drop's size and fits the claims data, so the auditor accepts it. See [Evaluating Management's Answers](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#evaluating-managements-answers).",
       "followups": [
         "What counts as information that the answer does not fit?",
         "Can a review ever include reading contracts?",
         "Why would corroboration turn the review into an audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01096.mcq-explain-choices": 1,
-    "MCQ-AUD-01096.mcq-concept": 1,
+    "MCQ-AUD-01096.mcq-explain-choices": 2,
+    "MCQ-AUD-01096.mcq-concept": 2,
     "MCQ-AUD-01096.mcq-remember": 1
   }
 }

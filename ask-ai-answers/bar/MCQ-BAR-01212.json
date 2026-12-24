@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01212.mcq-concept.v1",
+      "id": "MCQ-BAR-01212.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between expenditures and expenses: the same three items, measured two ways.\n\n**Expenditures** (governmental funds) measure the use of current financial resources on the modified accrual basis. **Expenses** (government-wide statements) measure the cost of economic resources used up on the accrual basis. Where an item is paid for at a different time from when it is used up, the two diverge.\n\n| Item | General fund expenditure | Governmental activities expense |\n|---|--:|--:|\n| Supplies | $80,000: everything bought (purchase method) | $65,000: what was used |\n| Vacation leave | $90,000: only what matured and was paid | $120,000: everything earned |\n| Pension | $800,000: the contribution paid | $1,050,000: GASB 68 pension expense |\n| Total | $970,000 | $1,235,000 |\n\nEach row follows a rule from the chapter. Under the purchase method, supplies are expenditures when bought, while accrual always expenses supplies as used. A governmental fund recognizes compensated absences only as they mature, while accrual expenses leave as employees earn it. And a fund's pension expenditure is the amount paid plus any change in matured, unpaid contributions, while government-wide pension expense is measured under GASB 68.\n\nSo the fund reports $970,000 and governmental activities report $1,235,000. See [Expenses Under Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenses-under-accrual).",
+      "text": "**Expenditures** (governmental funds) measure current financial resources used, on the modified accrual basis. **Expenses** (government-wide) measure economic resources used up, on the accrual basis.\n\n| Item | General fund expenditure | Governmental activities expense |\n|---|--:|--:|\n| Supplies | $80,000: everything bought (purchase method) | $65,000: what was used |\n| Vacation leave | $90,000: only what matured and was paid | $120,000: everything earned |\n| Pension | $800,000: the contribution paid | $1,050,000: GASB 68 pension expense |\n| Total | $970,000 | $1,235,000 |\n\nSee [Expenses Under Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenses-under-accrual).",
       "followups": [
         "Why can pension expense differ so much from the contribution?",
         "Which items are the same on both bases?",
         "How are these differences shown in the reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01212.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01212.mcq-explain-choices": 1,
-    "MCQ-BAR-01212.mcq-concept": 1,
+    "MCQ-BAR-01212.mcq-concept": 2,
     "MCQ-BAR-01212.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-22"
     },
     {
-      "id": "MCQ-AUD-01888.mcq-concept.v1",
+      "id": "MCQ-AUD-01888.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a misstatement that looks isolated is treated when the auditor evaluates a sample.\n\n**The idea.** A sample stands in for the whole population. When it turns up an error, the natural reading is that the items not examined hold similar errors. It is tempting to set aside an error with an unusual cause, but that is also an easy way to make bad results go away.\n\n**The rule.** Under AU-C 530, the auditor investigates the nature and cause of each misstatement in the sample and projects the sample's results to the population. There is no exception for one that looks isolated. PCAOB standards have none either. The international standard, ISA 530, does allow a proven **anomaly** to be left out in extremely rare circumstances, and the Auditing Standards Board chose not to adopt that rule.\n\n**What the cause is for.** It shows where else to look. When misstatements share a feature, such as a location, product line, or period, the auditor may identify all items with that feature and test them too. The cause can also point to a control deficiency or fraud.\n\n**Applied to Polar.** The sample holds $2,500 of pricing error and a $6,000 duplicate posting, $8,500 in all, or 1.7% of the $500,000 examined. Projected to $4,000,000, that is $68,000. The clean review of the other postings from that day does not change the figure.\n\nSee [Misstatements That Look Isolated](/aud/audit-evidence-and-procedures/substantive-procedures#misstatements-that-look-isolated).",
+      "text": "A sample stands in for the whole population, so an error in it suggests similar errors in the items not examined. Setting aside an unusual-looking error is an easy way to make bad results go away.\n\nUnder AU-C 530, the auditor investigates each misstatement's cause and projects it, with no exception for one that looks isolated. PCAOB standards have none either. ISA 530 allows a proven **anomaly** to be left out in extremely rare cases, but U.S. standards did not adopt that.\n\nThe cause still shows where else to look and may point to a control deficiency or fraud. So the $6,000 stays in.\n\nSee [Misstatements That Look Isolated](/aud/audit-evidence-and-procedures/substantive-procedures#misstatements-that-look-isolated).",
       "followups": [
         "How does ISA 530 treat an anomaly?",
         "When would the auditor test every item that shares a feature?",
         "How does the projected misstatement reach the final evaluation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01888.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01888.mcq-explain-choices": 1,
-    "MCQ-AUD-01888.mcq-concept": 1,
+    "MCQ-AUD-01888.mcq-concept": 2,
     "MCQ-AUD-01888.mcq-steps": 1
   }
 }

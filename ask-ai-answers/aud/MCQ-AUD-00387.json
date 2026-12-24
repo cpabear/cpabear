@@ -3,33 +3,33 @@
   "hash": "a568689a725b",
   "answers": [
     {
-      "id": "MCQ-AUD-00387.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00387.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is evidence that the report it uses is complete and accurate. The credit manager's review is a manual control, but it is IT-dependent: she can follow up only on the customers the system-generated report lists. When the auditor relies on such a control, it needs evidence about the information the control uses, not only about the person who uses it.\n\n**No further evidence, because a manual review does not depend on IT.** This treats the review as purely manual. The credit manager works from a system report, so if the report leaves out some customers over their limits, she never sees them, and her careful follow-up controls nothing about them.\n\n**An inquiry of the IT manager about how the report is produced.** Inquiry helps the auditor understand how the report works, but inquiry alone does not show that the report is complete and accurate.\n\n**A test of every weekly review, because manual controls cannot be sampled.** Manual controls are routinely tested by sampling occurrences across the period, so all 52 weekly reviews need not be tested. And even a test of every review would examine only the follow-up, not whether the report lists every over-limit customer.\n\n**Evidence that the report it uses is complete and accurate.** This is the answer. The auditor can get it by testing the report's logic and parameters (does it really select every customer whose balance exceeds its limit?), agreeing its totals to the ledger, and testing the general IT controls over the application that produces it. A review is only as good as its report.",
+      "text": "The answer is evidence that the report it uses is complete and accurate. The review is manual but depends on a system report.\n\n**No further evidence, because a manual review does not depend on IT.** If the report omits customers over their limits, the manager never sees them.\n\n**An inquiry of the IT manager about how the report is produced.** Inquiry helps the auditor understand the report, but alone does not show it is complete and accurate.\n\n**A test of every weekly review, because manual controls cannot be sampled.** Manual controls are routinely sampled. Testing every review would still not test the report.\n\n**Evidence that the report it uses is complete and accurate.** This is the answer. The auditor can test the report's logic, agree totals to the ledger, and test the related general IT controls.",
       "followups": [
         "What makes a manual control IT-dependent?",
         "How does the auditor test a report's logic and parameters?",
         "Do general IT controls matter for this review too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00387.mcq-concept.v1",
+      "id": "MCQ-AUD-00387.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests IT-dependent manual controls. A manual control, such as a review or a reconciliation, depends on a person doing it on time, with the competence and authority to act. But many manual controls start from a system report: the reviewer looks at what the report shows and acts on it. Such a control is only as good as the report. A manager who carefully reviews an aging report that leaves out a tenth of the customers controls nothing about that tenth.\n\nSo when the auditor relies on an IT-dependent manual control, it needs evidence on two things:\n\n| Part of the control | Evidence the auditor needs |\n|---|---|\n| The person's review | The review was performed, with follow-up on every item listed |\n| The report it uses | The report is complete and accurate: its logic and parameters tested, its totals agreed to the ledger, and the general IT controls over the application that produces it tested |\n\nAt Cub Entertainment, the credit manager follows up on each customer listed on the weekly over-limit report. Testing her review shows that she acts on what she sees. It does not show that she sees every customer over its limit. If the report's selection logic were wrong, or someone could change it, over-limit customers could go unlisted, the review would never reach them, and the auditor's reduced testing of the valuation of receivables would rest on a gap.\n\nSo besides testing the review itself, the auditor needs evidence that the report is complete and accurate. See [Automated and Manual Controls in the Flow](/aud/internal-control/controls-in-business-processes#automated-and-manual-controls-in-the-flow).",
+      "text": "An **IT-dependent manual control** is performed by a person who relies on a system report. It is only as good as the report.\n\nSo relying on it takes evidence about two things:\n\n| Part | Evidence needed |\n|---|---|\n| The person's review | It was performed, with follow-up on each item |\n| The report | Complete and accurate: logic tested, totals agreed to the ledger, general IT controls tested |\n\nCub's credit manager can follow up only on listed customers. A missing customer would undercut the reduced testing of receivables' valuation.\n\nSee [Automated and Manual Controls in the Flow](/aud/internal-control/controls-in-business-processes#automated-and-manual-controls-in-the-flow).",
       "followups": [
         "How is an automated control's reliability different?",
         "What if the credit manager skipped some listed customers?",
         "Would agreeing the report's total to the ledger be enough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00387.mcq-explain-choices": 1,
-    "MCQ-AUD-00387.mcq-concept": 1,
+    "MCQ-AUD-00387.mcq-explain-choices": 2,
+    "MCQ-AUD-00387.mcq-concept": 2,
     "MCQ-AUD-00387.mcq-remember": 1
   }
 }

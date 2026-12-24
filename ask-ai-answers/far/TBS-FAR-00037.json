@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00037",
+  "hash": "7271adb7a97c",
+  "answers": [
+    {
+      "id": "TBS-FAR-00037.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Under the effective interest method, interest expense is the bonds' carrying amount times the market rate at issue.\n\n- **Expense.** Multiply the carrying amount at the start of the period by the half-year market rate.\n- **Discount.** When expense exceeds the cash coupon, the difference amortizes the discount and raises the carrying amount. Expense therefore grows each period.\n- **Straight-line.** It spreads the discount evenly, so it amortizes too much early on. A material difference must be corrected.\n\nWhitcombe's Year 1 books are still open, so the fix goes to interest expense rather than retained earnings. See [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
+      "followups": [
+        "Why is the bond issued at a discount?",
+        "When is straight-line amortization acceptable?",
+        "How are errors in closed years corrected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00037.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **First half of Year 1 (B2).** The Bond Terms and Closing Statement gives a 4% half-year yield, so expense is $2,650,431 × 4% = $106,017. The excess over the $90,000 coupon, $16,017, raises the carrying amount to $2,666,448.\n2. **Second half (B3, B4).** Expense is $2,666,448 × 4% = $106,658. Adding the $16,658 amortization gives a year-end carrying amount of $2,683,106.\n3. **Year 2 (B5, B6).** The first half is $2,683,106 × 4% = $107,324, raising the balance to $2,700,430. The second is $108,017, for total expense of $215,341. The year-end balance is $2,700,430 + $18,017 = $2,718,447.\n4. **Correction (entry 1).** The draft recorded $223,696 of Year 1 expense, but the correct total is $212,675. Debit Discount on bonds payable and credit Interest expense for $11,021.\n5. **June 30, Year 2 payment (entry 2).** Expense is the $107,324 first-half figure. Cash paid is the $90,000 coupon, and the difference amortizes the discount.\n\n```journal\nDr. Interest expense[x] 107,324\nCr. Discount on bonds payable[cl] 17,324\nCr. Cash[a] 90,000\n```",
+      "followups": [
+        "Why does interest expense rise each period?",
+        "Why is the correction not to retained earnings?",
+        "What is the carrying amount at maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00037.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Bond Terms and Closing Statement.** Use the proceeds as the starting carrying amount, the 6% rate for the cash coupon, and the market yield for expense. Halve both annual rates. Decide whether the redemption option affects anything here.\n\n**Draft Amortization Schedule.** This shows what was posted, so compare it with your effective interest figures for entry 1. Its interest expense and discount amortization are the amounts in the ledger.\n\n**Email from Engagement Senior.** It sets the method, asks for Year 2 amounts, and says the Year 1 difference is material. Check whether Year 1 has been closed, because that decides which accounts entry 1 uses.",
+      "followups": [
+        "How does the effective interest method work?",
+        "How are bond discounts shown on the balance sheet?",
+        "What records an interest payment on discount bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00037.tbs-concept": 1,
+    "TBS-FAR-00037.tbs-steps": 1,
+    "TBS-FAR-00037.tbs-exhibits": 1
+  }
+}

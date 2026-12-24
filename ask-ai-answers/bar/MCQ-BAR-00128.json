@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00128.mcq-concept.v1",
+      "id": "MCQ-BAR-00128.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the flexible budget splits a miss in operating income into two causes: volume, and performance at the volume achieved.\n\nThe **sales volume variance** (flexible budget minus static budget) asks whether the entity sold as many units as planned. The **flexible budget variance** (actual minus flexible budget) asks how well it priced and spent, given the units it did sell. A variance is favorable if it makes operating income higher than the benchmark.\n\n| Item | Actual | Flexible budget (22,000 units) | Static budget (20,000 units) |\n|---|---:|---:|---:|\n| Revenue | $528,000 | $550,000 | $500,000 |\n| Variable costs | $341,000 | $330,000 | $300,000 |\n| Contribution margin | $187,000 | $220,000 | $200,000 |\n| Fixed costs | $125,000 | $120,000 | $120,000 |\n| Operating income | $62,000 | $100,000 | $80,000 |\n\nSun Bear sold 2,000 more units than planned, worth $20,000 of contribution margin, a favorable sales volume variance. But at 22,000 units it earned $38,000 less than it should have: the $1 price cut cost $22,000, the extra $0.50 of variable cost per unit $11,000, and fixed costs ran $5,000 over. That $38,000 unfavorable is the flexible budget variance. [Worked Example: Polar Inc.](/bar/business-analysis-historical/variance-analysis#worked-example-polar-inc) lays out the same columns for a company that sold fewer units than planned.",
+      "text": "Flexible budgeting splits a miss in operating income into two parts:\n\n- **Sales volume variance:** flexible budget less static budget. Did the company sell as many units as planned?\n- **Flexible budget variance:** actual less flexible budget. At the volume sold, how well did it price and control cost?\n\nA variance is favorable if it raises income. Sun Bear sold more units than planned, but with its lower price and higher costs, it earned less than 22,000 units should have.\n\nSee [Worked Example: Polar Inc.](/bar/business-analysis-historical/variance-analysis#worked-example-polar-inc).",
       "followups": [
         "Why do variable costs look worse against the flexible budget?",
         "Can the two variances have opposite signs?",
         "How would standard cost variances explain the $11,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00128.mcq-steps.v1",
+      "id": "MCQ-BAR-00128.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the budgeted contribution margin per unit.** $25 - $15 = $10.\n2. **Build the flexible budget for actual volume.** 22,000 × $10 - $120,000 = $220,000 - $120,000 = $100,000.\n3. **Compute actual operating income.** Actual contribution margin per unit is $24 - $15.50 = $8.50, so 22,000 × $8.50 - $125,000 = $187,000 - $125,000 = $62,000.\n4. **Compare actual with the flexible budget.** $62,000 - $100,000 = -$38,000. Actual income is lower, so the variance is unfavorable.\n5. **Check by parts.** Price: 22,000 × $1 = $22,000 U. Variable cost: 22,000 × $0.50 = $11,000 U. Fixed costs: $125,000 - $120,000 = $5,000 U. Total: $38,000 U.\n\nThe answer is $38,000 unfavorable.\n\nOn the exam, use the actual volume in both the flexible budget and actual results, so that only prices and costs differ between them. The static budget, 20,000 × $10 - $120,000 = $80,000, then gives the volume variance as a check: $100,000 - $80,000 = $20,000 favorable.",
+      "text": "1. **Find the budgeted contribution margin per unit.** $25 price - $15 variable cost = $10.\n2. **Find flexible budget income at 22,000 units.** 22,000 × $10 - $120,000 = $100,000.\n3. **Find actual income.** 22,000 × ($24 - $15.50) - $125,000 = $62,000.\n4. **Compare the two.** $100,000 - $62,000 = **$38,000 unfavorable**.",
       "followups": [
         "What is the static budget variance in operating income?",
         "How do I compute the sales price variance alone?",
         "What if fixed costs had matched the budget?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00128.mcq-explain-choices": 1,
-    "MCQ-BAR-00128.mcq-concept": 1,
-    "MCQ-BAR-00128.mcq-steps": 1
+    "MCQ-BAR-00128.mcq-concept": 2,
+    "MCQ-BAR-00128.mcq-steps": 2
   }
 }

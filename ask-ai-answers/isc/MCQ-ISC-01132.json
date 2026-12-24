@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-01132.mcq-concept.v1",
+      "id": "MCQ-ISC-01132.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how the choice between the inclusive and carve-out methods affects the service auditor's independence.\n\nThe idea: the service auditor needs to be independent of the parties whose controls and assertions it reports on. Under the inclusive method, the subservice organization's controls become part of the examination, so the service auditor's relationship with it matters as much as its relationship with the service organization. Under the carve-out method, the subservice organization's controls stay outside.\n\nThe rule: under the inclusive method, the subservice organization's relevant controls are included in the description and tested, its management provides a written assertion, and the service auditor should be independent of it. Under the carve-out method, its controls are excluded and listed as complementary subservice organization controls (CSOCs), only the service organization's management asserts, and independence of the subservice organization is not required.\n\nApplied here: Honeycomb & Hollow is independent of Bear Co. but holds a material direct financial interest in Kingfisher. If Bear Co. carves out Kingfisher, the interest does not keep the firm from performing the examination. If Bear Co. includes Kingfisher, the firm would need to be independent of Kingfisher, so the interest would stand in the way. That makes the answer \"No; yes.\"\n\nThe exam tip under [Inclusive and Carve-Out Methods](/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods) sums it up: only the inclusive method requires the service auditor to be independent of the subservice organization.",
+      "text": "The service auditor's independence depends on whose controls are inside the examination.\n\n| Method | Subservice organization's controls | Its management's assertion | Independence from it |\n|---|---|---|---|\n| Inclusive | Described and tested | Required | Service auditor should be independent |\n| Carve-out | Excluded and listed as CSOCs (complementary subservice organization controls) | None | Not required |\n\nSo the material direct financial interest in Kingfisher does not stop the examination if Kingfisher is carved out. It would if Kingfisher were included. The answer is \"No; yes.\"\n\nSee [Inclusive and Carve-Out Methods](/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods).",
       "followups": [
         "Why is the carve-out method more common in practice?",
         "What does a carve-out description say about Kingfisher?",
         "Can one report use both methods?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-01132.mcq-explain-choices": 1,
-    "MCQ-ISC-01132.mcq-concept": 1
+    "MCQ-ISC-01132.mcq-concept": 2
   }
 }

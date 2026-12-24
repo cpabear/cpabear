@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00013",
+  "hash": "5feb6e42c549",
+  "answers": [
+    {
+      "id": "TBS-AUD-00013.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A control deficiency is classified by how likely a misstatement is and how large it could be.\n\n- **Likelihood.** Is a misstatement reasonably possible? A tested, effective compensating control may mean it is not.\n- **Magnitude.** If it is, could it be material? Look at all the amounts exposed, not only errors found. Material means a material weakness. Otherwise, under this firm's guidance, it is a significant deficiency if above the clearly trivial amount.\n- **Indicators.** Senior management fraud and a material misstatement the controls missed point to a material weakness.\n- **Design or operation.** Design means the needed control is missing or could not work. Operation means a sound control was not performed properly.\n\nWeigh each Ostrander item alone, then combine related ones. See [Evaluating Severity](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity).",
+      "followups": [
+        "What is a compensating control?",
+        "Which deficiencies must be communicated in writing?",
+        "Why combine deficiencies affecting the same account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00013.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The facts come from the Summary of Deficiencies.\n\n1. **D-1 (B2, C2).** Choose Deficiency: the tested May through year-end reconciliations caught the missed differences. The control was sound but not performed, so it is a Deficiency in operation.\n2. **D-2 (B3, C3).** Choose Deficiency, because the plant controller's tested monthly review would catch an unsupported purchase. Skipping a required approval is a Deficiency in operation.\n3. **D-3 (B4, C4).** Choose Material weakness. The team found $410,000 of misdated sales, above $300,000 materiality, that controls missed. No period-end comparison exists, so it is a Deficiency in design.\n4. **D-4 (B5, C5).** Choose Significant deficiency. A misstatement is reasonably possible, but the $180,000 of sales is below materiality and above the $15,000 trivial amount. Segregation is missing: Deficiency in design.\n5. **D-5 (B6, C6).** Choose Material weakness, because senior management fraud is an indicator, even at $9,600, and no tested control rebuts it. The CFO skipped the examination: Deficiency in operation.\n6. **D-6 and D-7 (B7).** Choose Material weakness. Neither the aging data nor the loss rates is checked, and the allowance of $1,850,000 is far above materiality.",
+      "followups": [
+        "Why doesn't the small fraud amount matter?",
+        "Would correcting the cutoff error change D-3's classification?",
+        "How is a significant deficiency different from a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00013.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Firm Guidance on Deficiencies.** Use its likelihood, magnitude, indicator, and combination steps for column B. Its opening definitions of design and operation decide column C.\n\n**Summary of Deficiencies.** Take materiality and the clearly trivial amount from the top. For each row, look for any other control that the team tested, the amounts exposed, any misstatement or fraud found, and who was involved. Ask whether the needed control exists at all or simply was not performed properly. For the combined row, check what D-6 and D-7 each leave unchecked and the size of the allowance.",
+      "followups": [
+        "What makes a misstatement reasonably possible?",
+        "What are the indicators of a material weakness?",
+        "How is magnitude estimated for a deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00013.tbs-concept": 1,
+    "TBS-AUD-00013.tbs-steps": 1,
+    "TBS-AUD-00013.tbs-exhibits": 1
+  }
+}

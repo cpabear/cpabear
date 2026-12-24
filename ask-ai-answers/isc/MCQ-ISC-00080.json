@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00080.mcq-concept.v1",
+      "id": "MCQ-ISC-00080.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests that the two recovery objectives are separate tests, each answered by a different part of the design.\n\n| Objective | Asks | Answered by | Panda |\n|---|---|---|---|\n| Recovery time objective, 36 hours | How fast must the system come back? | The recovery site and restore process | Tested at 24 hours: met |\n| Recovery point objective, 4 hours | How much data can be lost, measured in time? | How often data is backed up or replicated | Nightly: up to 24 hours lost, not met |\n\nThe RTO is the longest acceptable time to restore a function. Warm sites take hours to days, so a warm site is not automatically too slow or fast enough; it depends on the objective and on what testing shows. Panda's test showed 24 hours, inside the 36-hour RTO.\n\nThe RPO is the largest acceptable data loss, measured in time, and it sets the backup frequency. The chapter's exam tip makes the point directly: with an RPO of 1 hour, a nightly backup is not enough. With an RPO of 4 hours, it is not enough either, since a failure just before midnight loses almost a full day of sales.\n\nSo the answer is yes; no. The fix is backups or replication at least every 4 hours, not a different recovery site. See [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
+      "text": "The two objectives are separate tests, answered by different parts of the design.\n\n| Objective | Asks | Answered by |\n|---|---|---|\n| Recovery time objective (RTO) | How fast must the system be restored? | The recovery site and restore process |\n| Recovery point objective (RPO) | How much data can be lost, measured in time? | How often data is backed up or replicated |\n\nA warm site can take hours to days, so judge it by the testing: 24 hours is within 36. Nightly backups can lose almost a day of data, so a 4-hour RPO needs more frequent backups or replication.\n\nSee [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
       "followups": [
         "Why is a mismatch like this a design deficiency?",
         "Where should the more frequent backups be stored?",
         "How does maximum tolerable downtime fit in?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00080.mcq-explain-choices": 1,
-    "MCQ-ISC-00080.mcq-concept": 1,
+    "MCQ-ISC-00080.mcq-concept": 2,
     "MCQ-ISC-00080.mcq-remember": 1
   }
 }

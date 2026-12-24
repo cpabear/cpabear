@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00755.mcq-concept.v1",
+      "id": "MCQ-BAR-00755.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the buyer-lessor's accounting when a sale and leaseback qualifies as a sale but the price is off-market.\n\nThe idea: whatever one party records, the other mirrors. If the price is above fair value, part of the cash that changed hands was not for the building; it was financing Bear provided to Polar. Bear records what it actually bought, a building worth $850,000, and what it actually lent, $100,000.\n\nThe rule: if the transfer is a sale, the buyer-lessor records the purchase under the rules that normally apply to the asset and accounts for the leaseback as a lessor, usually as an operating lease. Off-market terms are adjusted on the same basis as for the seller-lessee:\n\n| Buyer-lessor pays | Adjustment |\n|---|---|\n| More than fair value | Asset at fair value; the excess is a loan receivable, financing provided to the seller-lessee |\n| Less than fair value | The shortfall is treated as rent the seller-lessee has paid in advance |\n\nBear's entry:\n\n```journal\nJan 1, Year 1\nDr. Building[a] 850,000\nDr. Loan Receivable from Polar[a] 100,000\nCr. Cash[a] 950,000\n```\n\nPolar mirrors it with a $100,000 financial liability and a gain of $850,000 - $600,000 = $250,000. See [The Buyer-Lessor's Side](/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side).",
+      "text": "If the transfer is a sale, the buyer-lessor records the asset and accounts for the leaseback as a lessor. Off-market terms are adjusted just as for the seller-lessee:\n\n| Buyer-lessor pays | Adjustment |\n|---|---|\n| More than fair value | Asset at fair value; excess is a loan receivable |\n| Less than fair value | Shortfall is rent the seller-lessee paid in advance |\n\nBear overpaid, so part of its cash was a loan. Polar mirrors it with a financial liability.\n\nSee [The Buyer-Lessor's Side](/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side).",
       "followups": [
         "Why is the leaseback usually operating for the buyer-lessor?",
         "What would Bear record in a failed sale?",
         "What if Polar could repurchase at a fixed price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00755.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00755.mcq-explain-choices": 1,
-    "MCQ-BAR-00755.mcq-concept": 1,
+    "MCQ-BAR-00755.mcq-concept": 2,
     "MCQ-BAR-00755.mcq-steps": 1
   }
 }

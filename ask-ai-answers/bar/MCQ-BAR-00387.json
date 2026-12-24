@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00387.mcq-concept.v1",
+      "id": "MCQ-BAR-00387.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the effective annual cost of factoring: what Polar pays for the money, net of what it saves, divided by the money it can actually use.\n\nFactoring sells receivables to a factor, which collects from the customers. Without recourse, the factor also bears the credit losses. So Polar pays a fee and interest, but it no longer needs a credit department and no longer suffers bad debts. The reserve the factor holds back is not a cost, because Polar gets it back as customers pay, but it does reduce the money Polar can use now.\n\n$$\\text{Effective annual cost} = \\frac{\\text{Fee} + \\text{Interest} - \\text{Savings}}{\\text{Amount advanced}}$$\n\n| Item | Annual amount |\n|---|---:|\n| Factoring fee (2% × $12,000,000 bought a year) | $240,000 |\n| Interest (9% × $1,350,000 advanced) | 121,500 |\n| Credit department costs saved | (90,000) |\n| Bad debts saved | (120,000) |\n| Net annual cost | $151,500 |\n\n$151,500 ÷ $1,350,000 = 11.22%. Note the two bases: the fee applies to all the receivables sold during the year, while the interest and the denominator use the cash advanced against the average balance. Leaving out the savings, a common error, would make factoring look far dearer than it is. Polar can then compare the 11.22% with the effective rate of a bank line. See [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
+      "text": "Factoring cost is what Polar pays, net of what it saves, divided by the cash it can use.\n\n$$\\text{Effective annual cost} = \\frac{\\text{Fee} + \\text{Interest} - \\text{Savings}}{\\text{Amount advanced}}$$\n\nWithout recourse, the factor bears credit losses, so Polar saves its bad debts and credit department costs. The reserve is not a cost, but it is not usable cash. The fee applies to all receivables sold. Interest applies only to the advance. See [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
       "followups": [
         "Why is the fee based on annual sales, not the balance?",
         "How does pledging receivables differ from factoring?",
         "When would factoring beat a cheaper bank line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00387.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00387.mcq-explain-choices": 1,
-    "MCQ-BAR-00387.mcq-concept": 1,
+    "MCQ-BAR-00387.mcq-concept": 2,
     "MCQ-BAR-00387.mcq-steps": 1
   }
 }

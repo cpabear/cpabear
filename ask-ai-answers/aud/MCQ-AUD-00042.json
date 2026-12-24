@@ -3,33 +3,33 @@
   "hash": "f9889eb139b3",
   "answers": [
     {
-      "id": "MCQ-AUD-00042.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00042.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is confirmation bias. The senior formed a belief at planning, that the new distribution agreement explains the 30% growth, and then weighed the confirmation evidence to fit it: the 37 agreeing replies are highlighted, and the 3 exceptions are explained away as timing without any investigation.\n\n**Confirmation bias.** This is the answer. Confirmation bias is seeking or favoring evidence that supports what one already believes. Exceptions that report balances well below Polar's records are the contradicting evidence that matters most here, because they could point to fictitious or overstated sales, the very risk that unusual revenue growth raises.\n\n**Anchoring bias.** Anchoring is relying too heavily on a starting point, such as last year's balance or management's estimate, and adjusting too little from it. No starting number drives the senior's behavior. The problem is how the confirmation evidence is weighed.\n\n**Availability bias.** Availability bias is overweighting information that is recent or vivid, such as a fraud in the news. Nothing in the facts suggests a memorable event is shaping the senior's view.\n\n**Overconfidence bias.** Overconfidence is overestimating one's own knowledge or accuracy, and it often shows up as skipped procedures. The senior did perform the confirmations. The failure is in dismissing the replies that contradict an earlier conclusion, which is the signature of confirmation bias.\n\nA skeptical response would investigate each exception and ask for the reconciling items behind the \"timing\" explanation. Since the bias is unconscious, a reviewer who challenges that explanation is the safeguard most likely to catch it.",
+      "text": "The answer is confirmation bias. The senior believed a new distribution agreement explained the growth, then weighed the confirmations to fit.\n\n**Confirmation bias.** This is the answer. It is favoring evidence that supports an existing belief. The 3 exceptions could signal overstated or fictitious sales, yet were dismissed without investigation.\n\n**Anchoring bias.** This is adjusting too little from a starting number. No starting number is involved.\n\n**Availability bias.** This is overweighting recent or vivid information. Nothing suggests it.\n\n**Overconfidence bias.** This is overestimating one's own knowledge, often leading to skipped procedures. The senior did send the confirmations.",
       "followups": [
         "How should the team investigate the three exceptions?",
         "What structural safeguards counter confirmation bias?",
         "Could 37 agreeing confirmations still leave sales overstated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00042.mcq-concept.v1",
+      "id": "MCQ-AUD-00042.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to recognize confirmation bias, one of the five unconscious biases the chapter covers.\n\nBiases are systematic errors in thinking that the auditor usually does not notice. Confirmation bias is seeking or favoring evidence that supports what you already believe. It is especially dangerous in an audit because the auditor often forms an expectation early, at planning, and then has to evaluate evidence against it.\n\nTo tell the five apart, ask what the error is attached to:\n\n| Bias | The error is attached to | Fits the senior? |\n|---|---|---|\n| Confirmation | An existing belief, which shapes how evidence is weighed | Yes |\n| Anchoring | A starting number, adjusted too little | No |\n| Availability | Recent or vivid information | No |\n| Overconfidence | One's own knowledge, often leading to skipped work | No |\n| Automation | Output from systems, analytics, or AI tools | No |\n\nThe senior concluded at planning that the distribution agreement explains Polar's growth. When 3 of 40 confirmations came back well below Polar's records, that was contradicting evidence, and it bears on the very risk that 30% growth raises: overstated or fictitious sales. Calling the differences timing without investigating them, while highlighting the 37 that agreed, is favoring evidence that fits the belief.\n\nBecause biases are unconscious, telling the senior to be less biased will not fix it. Structure does, such as review by someone who challenges the \"timing\" explanation and asks for the reconciling items. See [Unconscious Biases](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases).",
+      "text": "Unconscious biases are thinking errors the auditor usually does not notice:\n\n- **Confirmation:** favoring evidence for an existing belief.\n- **Anchoring:** adjusting too little from a starting number.\n- **Availability:** overweighting vivid or recent information.\n- **Overconfidence:** overrating one's own knowledge.\n- **Automation:** over-relying on system output.\n\nHighlighting the 37 agreements and dismissing 3 exceptions is confirmation bias. Structure counters it, such as a reviewer who challenges the \"timing\" explanation. See [Unconscious Biases](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases).",
       "followups": [
         "How does anchoring bias show up with estimates?",
         "Why doesn't telling auditors to avoid bias work?",
         "When does a confirmation exception suggest fictitious sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00042.mcq-explain-choices": 1,
-    "MCQ-AUD-00042.mcq-concept": 1,
+    "MCQ-AUD-00042.mcq-explain-choices": 2,
+    "MCQ-AUD-00042.mcq-concept": 2,
     "MCQ-AUD-00042.mcq-remember": 1
   }
 }

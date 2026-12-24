@@ -3,28 +3,28 @@
   "hash": "25af630d5c6a",
   "answers": [
     {
-      "id": "MCQ-FAR-01093.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01093.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,880,000. Under the indirect method, operating cash flow starts with net income, adds back noncash expenses, and adjusts for changes in working capital; payments to or for owners belong in financing.\n\n**$2,560,000.** This subtracts the $160,000 increase in accounts payable instead of adding it. A rising payable means Grizzly recorded costs it has not yet paid, so cash is higher than net income suggests, and the increase is added.\n\n**$2,600,000.** This leaves out the $280,000 of share-based compensation. The expense reduced net income, but Grizzly paid it with shares, not cash, so it is added back, like depreciation. Apple adds back $13.8 billion of it.\n\n**$2,790,000.** This subtracts the $90,000 paid to taxing authorities for withheld shares as if it were compensation. Withholding shares and paying the tax in cash is in substance a repurchase of the withheld shares, so the payment is a financing outflow, the first financing line on Apple's statement.\n\n**$2,880,000.** This is the answer: $2,400,000 + $350,000 + $280,000 - $190,000 - $120,000 + $160,000.\n\nThe $500,000 repurchase of common stock is a financing outflow too and does not touch operating activities.\n\n| Item | Effect |\n|---|---:|\n| Net income | $2,400,000 |\n| Depreciation and amortization | +350,000 |\n| Share-based compensation | +280,000 |\n| Increase in accounts receivable | -190,000 |\n| Increase in inventories | -120,000 |\n| Increase in accounts payable | +160,000 |\n| Net cash provided by operating activities | $2,880,000 |",
+      "text": "The answer is $2,880,000. Start with net income, add back the noncash expenses, and adjust for working capital. That is $2,400,000 + $350,000 + $280,000 - $190,000 - $120,000 + $160,000.\n\n**$2,560,000.** This subtracts the $160,000 rise in accounts payable. Unpaid bills save cash, so it is added.\n\n**$2,600,000.** This leaves out the $280,000 of share-based compensation. It is paid in shares, so it is added back like depreciation.\n\n**$2,790,000.** This subtracts the $90,000 paid to tax authorities for withheld shares. That is in substance a share repurchase, a financing outflow.\n\n**$2,880,000.** This is the answer. The $500,000 stock repurchase is also financing and is left out.",
       "followups": [
         "What would Grizzly report in financing activities?",
         "Why is share-based compensation added back?",
         "How would a decrease in inventories change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01093.mcq-concept.v1",
+      "id": "MCQ-FAR-01093.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the indirect method of reporting operating cash flows, with two items that Apple's statement makes prominent: share-based compensation and payments for shares withheld from employees' awards.\n\nNet income is measured on the accrual basis, so it includes expenses that used no cash and leaves out cash that has not yet been collected or paid. The indirect method starts with net income and adjusts it to the cash that operations actually produced.\n\nThe rules:\n\n- Add back noncash expenses, such as depreciation, amortization, and share-based compensation, which is paid in shares rather than cash.\n- Subtract increases in operating assets (receivables, inventories) and add increases in operating liabilities (payables).\n- Leave out cash paid to or for owners. Cash paid to a taxing authority for shares withheld from an employee's award is in substance a repurchase of those shares, so it is a financing outflow, like a share repurchase.\n\nApplied to Grizzly: $2,400,000 + $350,000 + $280,000 - $190,000 - $120,000 + $160,000 = $2,880,000. The $90,000 paid for withheld shares and the $500,000 repurchase go to financing.\n\nApple's statement shows both items: $13.8 billion of share-based compensation added back in operating activities, and payments for taxes related to net share settlement as its first financing line. See [Apple](/far/financial-statement-presentation/sample-financial-statements#apple).",
+      "text": "The indirect method turns accrual net income into operating cash:\n\n- Add back noncash expenses, such as depreciation, amortization, and share-based compensation.\n- Subtract increases in operating assets, and add increases in operating liabilities.\n- Leave out payments to owners. Tax paid on shares withheld from employees is in substance a repurchase, so it is financing.\n\nSo the $90,000 and the $500,000 repurchase go to financing. See [Apple](/far/financial-statement-presentation/sample-financial-statements#apple).",
       "followups": [
         "Why does Apple show beginning cash at the top?",
         "What other noncash expenses are added back?",
         "Why does Apple show services revenue separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01093.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01093.mcq-explain-choices": 1,
-    "MCQ-FAR-01093.mcq-concept": 1,
+    "MCQ-FAR-01093.mcq-explain-choices": 2,
+    "MCQ-FAR-01093.mcq-concept": 2,
     "MCQ-FAR-01093.mcq-steps": 1
   }
 }

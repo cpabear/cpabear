@@ -3,16 +3,16 @@
   "hash": "3e02e289cf5b",
   "answers": [
     {
-      "id": "MCQ-TCP-01204.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01204.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $75,000. Unrecaptured §1250 gain is the lesser of the building's gain or its depreciation, but it can never exceed the net §1231 gain.\n\n**$55,000.** This subtracts the $45,000 equipment loss from the $100,000 of depreciation. The net §1231 gain caps the 25% layer; it does not reduce it dollar for dollar. Here the cap is $75,000, so the loss reduces the layer by only $25,000.\n\n**$75,000.** This is the answer. The building's gain is §1231 gain, because straight-line depreciation leaves no §1250 recapture, and the equipment loss is a §1231 loss. They net to $75,000. The lesser of the building's gain or its depreciation is $100,000, which is more than the net §1231 gain, so unrecaptured §1250 gain is $75,000.\n\n**$100,000.** This stops at the lesser of the building's gain or its depreciation. That is where the computation starts, but the result is limited to the net §1231 gain, which the equipment loss reduced.\n\n**$120,000.** This treats the building's whole gain as unrecaptured §1250 gain. Only the part that reflects depreciation is taxed at up to 25%, and the net §1231 gain limits even that.\n\nAll of Hayden's $75,000 net long-term capital gain is in the 25% layer, and none is left for the lower rates. The equipment loss came out of the lower-rate gain first: had the loss been $15,000, the net §1231 gain would have been $105,000, and the 25% layer would still have been $100,000.",
+      "text": "The answer is $75,000. Unrecaptured §1250 gain is the lesser of the building's gain or its depreciation, capped at the net §1231 gain.\n\n**$55,000.** This subtracts the $45,000 loss from the $100,000 of depreciation. The loss matters only through the cap, not dollar for dollar.\n\n**$75,000.** This is the answer. The $120,000 building gain less the $45,000 equipment loss is a $75,000 net §1231 gain. That is below the $100,000 of depreciation, so it caps the 25% layer.\n\n**$100,000.** This stops at the depreciation and ignores the net §1231 gain limit.\n\n**$120,000.** This treats the building's whole gain as unrecaptured, ignoring both the depreciation limit and the cap.",
       "followups": [
         "What if Hayden also had a nonrecaptured §1231 loss?",
         "How would a current-year capital loss affect the 25% layer?",
         "Where is unrecaptured §1250 gain reported on Schedule D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01204.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01204.mcq-explain-choices": 2,
+    "MCQ-TCP-01204.mcq-explain-choices": 3,
     "MCQ-TCP-01204.mcq-concept": 2,
     "MCQ-TCP-01204.mcq-steps": 2
   }

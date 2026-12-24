@@ -3,33 +3,33 @@
   "hash": "67d29b6781af",
   "answers": [
     {
-      "id": "MCQ-ISC-00373.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00373.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the members, HHS, and prominent media outlets in Ohio. The breach affects 620 members in all, which calls for notice to HHS at the same time as the members, and 540 Ohio residents, which is more than 500 in one state and calls for media notice there.\n\n**No one, because the disclosures were unintentional.** Being unintentional is not enough. The exception for unintentional access covers a workforce member or other person acting under Bear's authority who acquires, accesses, or uses PHI in good faith within the scope of that authority, with nothing going further. Mailing PHI to other members is a disclosure outside Bear, so it is presumed to be a breach, and Bear's risk assessment cannot rebut the presumption.\n\n**The members and HHS only.** This gets the first two notices right: all 620 members, and HHS at the same time because 500 or more people are affected. But it misses the media notice that more than 500 affected residents of one state require. Ohio has 540.\n\n**The members, HHS, and prominent media outlets in Ohio.** This is the answer. Bear notifies all 620 members without unreasonable delay and within 60 days of discovery. Because 620 is 500 or more, it notifies HHS at the same time. Because 540 Ohio residents are affected, more than 500, it also notifies prominent media outlets serving Ohio.\n\n**The members, HHS, and prominent media outlets in both states.** Media notice is counted state by state. Kentucky's 80 affected residents fall well short of the more-than-500 threshold, so no media notice is needed there, even though the breach as a whole is large.",
+      "text": "The answer is the members, HHS, and prominent media outlets in Ohio. The breach affects 620 members, and 540 of them live in Ohio.\n\n**No one, because the disclosures were unintentional.** The unintentional-access exception covers good-faith access or use, within the scope of authority, by someone working under Bear's authority, with nothing going further. Mailing PHI to other members is a disclosure outside Bear, so it is presumed a breach.\n\n**The members and HHS only.** This misses the media notice required when more than 500 residents of one state are affected.\n\n**The members, HHS, and prominent media outlets in Ohio.** This is the answer. All 620 members get notice within 60 days of discovery, without unreasonable delay. HHS is told at the same time, since 620 is at least 500. Ohio's 540 residents exceed 500, so its media are told too.\n\n**The members, HHS, and prominent media outlets in both states.** Media notice is counted state by state. Kentucky has only 80 affected residents.",
       "followups": [
         "What if 499 Ohio residents had been affected?",
         "How would a letter returned unopened change the analysis?",
         "Does the 60 days run from mailing or from discovery?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00373.mcq-concept.v1",
+      "id": "MCQ-ISC-00373.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two steps of the Breach Notification Rule: deciding whether an event is a breach, and then deciding whom to notify.\n\n**Is it a breach?** A breach is an acquisition, access, use, or disclosure of PHI that the Privacy Rule does not permit, which compromises the PHI. An impermissible disclosure is presumed to be a breach unless a risk assessment shows a low probability of compromise, or one of three exceptions applies. Bear's letters went to other members, outside Bear's workforce, and were opened and read. No exception fits, and Bear's risk assessment cannot show a low probability of compromise, so it is a breach.\n\n**Whom to notify?** The notices scale with the count, and two different counts matter:\n\n| Notice | Count that decides it | Bear's count | Required? |\n|---|---|---|---|\n| Affected individuals | Any breach of unsecured PHI | 620 | Yes, within 60 days of discovery |\n| HHS at the same time | 500 or more affected in total | 620 | Yes |\n| Media in a state or jurisdiction | More than 500 affected residents of that state | Ohio 540; Kentucky 80 | Ohio only |\n\nHHS looks at the whole breach; the media notice looks at each state separately. Ohio's 540 cross the line, and Kentucky's 80 do not, even though the total is well over 500.\n\nSo Bear notifies the members, HHS, and prominent media outlets in Ohio. See [The Three HIPAA Rules](/isc/regulations-standards-and-frameworks/#the-three-hipaa-rules).",
+      "text": "First ask whether this is a **breach**: an impermissible use or disclosure of PHI is presumed one unless a risk assessment shows a low probability of compromise or an exception applies. Neither helps Bear.\n\nThen decide whom to notify:\n\n| Notice | Count that decides it | Bear | Required? |\n|---|---|---|---|\n| Individuals | Any breach of unsecured PHI | 620 | Yes, within 60 days |\n| HHS at the same time | 500 or more in total | 620 | Yes |\n| Media in a state | More than 500 residents of that state | Ohio 540; Kentucky 80 | Ohio only |\n\nHHS looks at the total; the media notice looks at each state separately. See [The Three HIPAA Rules](/isc/regulations-standards-and-frameworks/#the-three-hipaa-rules).",
       "followups": [
         "What four factors would Bear's risk assessment weigh?",
         "When could Bear report to HHS in a year-end log?",
         "Is the 60-day limit a safe harbor for slow notice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00373.mcq-explain-choices": 1,
-    "MCQ-ISC-00373.mcq-concept": 1,
+    "MCQ-ISC-00373.mcq-explain-choices": 2,
+    "MCQ-ISC-00373.mcq-concept": 2,
     "MCQ-ISC-00373.mcq-remember": 1
   }
 }

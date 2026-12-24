@@ -3,16 +3,16 @@
   "hash": "ef8c27c67c06",
   "answers": [
     {
-      "id": "MCQ-TCP-01090.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01090.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $155,000. A throwback rule pulls sales into the shipping state only when the destination state cannot tax the seller, so becoming taxable in State Z ends the throwback and lets each state tax its own share at its own rate.\n\n**$80,000.** This is State X's tax alone: 8% × 20% × $5,000,000. It leaves out State Z, which taxes Panda once the office gives it nexus there: 5% × 30% × $5,000,000 = $75,000.\n\n**$155,000.** This is the answer. State X's share falls to its own customers' sales, $2,000,000 ÷ $10,000,000 = 20%, for a tax of $80,000. State Z's share is $3,000,000 ÷ $10,000,000 = 30%, for a tax of $75,000. Together they are $155,000.\n\n**$200,000.** This applies State X's 8% rate to State Z's share: $80,000 + 8% × $1,500,000 = $200,000. State Z taxes its share at its own 5% rate. The total happens to equal Panda's State X tax today, with throwback.\n\n**$275,000.** This keeps throwing the State Z sales back to State X, so State X's tax stays at $200,000, and then adds State Z's $75,000. Throwback applies only to sales into a state that cannot tax the seller, so once Panda is taxable in State Z, State X drops those sales from its numerator.\n\nA closing note: Panda pays $200,000 to State X today, so opening the office saves $45,000 a year, because $1,500,000 of income moves from an 8% rate to a 5% rate.",
+      "text": "The answer is $155,000. Once State Z can tax Panda, those sales are no longer thrown back, and each state taxes its own share at its own rate.\n\n**$80,000.** This is State X's tax alone: 8% × 20% × $5,000,000. State Z would tax Panda too.\n\n**$155,000.** This is the answer. State X's share is $2,000,000 ÷ $10,000,000 = 20%, an $80,000 tax. State Z's share is 30%, and 5% × 30% × $5,000,000 = $75,000. Together they are $155,000.\n\n**$200,000.** This taxes State Z's share at State X's 8% rate, giving $200,000 in all. State Z's rate is 5%.\n\n**$275,000.** This still throws State Z's sales back, leaving State X at $200,000, and adds $75,000. Throwback ends once Panda is taxable in State Z.",
       "followups": [
         "What would a throwout rule do to State X's share?",
         "How are service receipts sourced for the sales factor?",
         "Could shipping from another state avoid the throwback?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01090.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01090.mcq-explain-choices": 1,
+    "MCQ-TCP-01090.mcq-explain-choices": 2,
     "MCQ-TCP-01090.mcq-concept": 1,
     "MCQ-TCP-01090.mcq-steps": 1
   }

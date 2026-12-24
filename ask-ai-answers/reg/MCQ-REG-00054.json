@@ -3,33 +3,33 @@
   "hash": "3d15684f2594",
   "answers": [
     {
-      "id": "MCQ-REG-00054.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00054.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 1, 2031. A refund claim is due within 3 years of the date the return was filed or 2 years of the date the tax was paid, whichever is later. Polar filed on September 15, 2027, and paid the $30,000 on March 1, 2029, so the two deadlines are September 15, 2030, and March 1, 2031. The later one controls.\n\n**April 15, 2030.** This counts 3 years from the original due date. Only a return filed early is treated as filed on its due date. Polar filed after April 15, so its 3 years run from September 15, 2027, and the 2-year rule gives even more time.\n\n**September 15, 2030.** This applies the 3-year rule correctly, from the actual filing date, but stops there. The 2-year rule, measured from the March 1, 2029, payment, ends later, and the taxpayer gets whichever deadline is later.\n\n**October 15, 2030.** This counts 3 years from the extended due date. The 3-year period runs from the date the return was actually filed, not from the last day the extension allowed, and here the 2-year rule ends later in any case.\n\n**March 1, 2031.** This is the answer. Two years after the March 1, 2029, payment is later than 3 years after the September 15, 2027, filing. A claim that relies on the 2-year rule can recover only tax paid in the 2 years before the claim, and that covers the $30,000 Polar paid on March 1, 2029.",
+      "text": "The answer is March 1, 2031. A refund claim is due by the later of 3 years after the return was filed or 2 years after the tax was paid.\n\n**April 15, 2030.** This counts 3 years from the original due date. Only an early return is treated as filed on the due date. Polar filed on September 15, 2027.\n\n**September 15, 2030.** This is the 3-year deadline, counted correctly from filing. But the 2-year deadline, counted from the March 1, 2029, payment, is later.\n\n**October 15, 2030.** This counts 3 years from the extended due date. The 3 years run from the actual filing date, and the 2-year deadline is later anyway.\n\n**March 1, 2031.** This is the answer. It is 2 years after the $30,000 was paid. A claim under the 2-year rule recovers only tax paid in the prior 2 years, which covers this payment.",
       "followups": [
         "What if Polar had paid the $30,000 in 2027?",
         "How long is the refund period for worthless securities?",
         "What if Polar filed its claim on April 1, 2031?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00054.mcq-concept.v1",
+      "id": "MCQ-REG-00054.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the deadline for a refund claim, the taxpayer's side of the statute of limitations.\n\nIn plain English, a taxpayer gets two clocks, and whichever runs out later is the real deadline. One clock starts when the return is filed; the other starts when the tax is paid. The second clock matters when tax is paid long after filing, as it is after an audit.\n\nThe rule: a claim for refund must be filed within **3 years** of the date the return was filed or **2 years** of the date the tax was paid, whichever is later. A claim that relies on the 2-year rule can recover only the tax paid in the 2 years before the claim. (For bad debts and worthless securities, the period is 7 years.)\n\n| Clock | Starts | Ends |\n|---|---|---|\n| 3 years from filing | September 15, 2027 | September 15, 2030 |\n| 2 years from payment | March 1, 2029 | March 1, 2031 |\n\nPolar's extended return was filed on September 15, 2027, so the 3-year clock starts on that date, not on the April 15 due date or the October 15 extended due date. The additional tax was paid on March 1, 2029, after the examination. The later deadline, March 1, 2031, controls, and a claim filed by then reaches the $30,000 because it was paid within the 2 years before. See [Statute of Limitations](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations).",
+      "text": "A taxpayer has two refund deadlines and gets whichever is later: **3 years** from the date the return was filed, or **2 years** from the date the tax was paid. A claim that relies on the 2-year rule can recover only tax paid in the 2 years before the claim. (Bad debts and worthless securities get 7 years.)\n\n| Clock | Starts | Ends |\n|---|---|---|\n| 3 years from filing | September 15, 2027 | September 15, 2030 |\n| 2 years from payment | March 1, 2029 | March 1, 2031 |\n\nPolar's extended return was filed September 15, 2027, so the 3 years start then. The 2-year deadline matters here because the $30,000 was paid long after filing, after an examination. See [Statute of Limitations](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations).",
       "followups": [
         "What if Polar files its claim in December 2030?",
         "How long does the IRS have to assess more tax?",
         "Can Polar sue in court once the claim is denied?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00054.mcq-explain-choices": 1,
-    "MCQ-REG-00054.mcq-concept": 1,
+    "MCQ-REG-00054.mcq-explain-choices": 2,
+    "MCQ-REG-00054.mcq-concept": 2,
     "MCQ-REG-00054.mcq-remember": 1
   }
 }

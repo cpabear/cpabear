@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00927.mcq-concept.v1",
+      "id": "MCQ-BAR-00927.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a pension plan, as opposed to the employer, presents as required supplementary information.\n\nThe idea: the plan and the employer look at the same pension from different sides. The plan reports what it holds and how its funding and investments are doing. The employer reports its own cost, pension expense, and its obligation. Each presents information about its own side.\n\nUnder GASB 67, a single-employer plan presents these 10-year RSI schedules:\n\n1. Changes in the net pension liability.\n2. The components of the net pension liability and related ratios, including the net pension liability as a percentage of covered payroll.\n3. Actual contributions compared with actuarially determined contributions, when those are calculated.\n4. The annual money-weighted rate of return on plan investments, net of investment expense.\n\n| Choice | Where it belongs |\n|---|---|\n| Employer's pension expense | Bear City as employer, in its own statements |\n| Budgetary comparison | The general fund and major special revenue funds with legally adopted annual budgets |\n| Investments at historical cost | Nowhere: plan investments are generally reported at fair value |\n| Money-weighted investment returns | The plan's RSI |\n\nSo the plan presents a 10-year schedule of money-weighted investment returns. See [The Plan's Net Pension Liability](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#the-plans-net-pension-liability).",
+      "text": "The plan and the employer each report their own side of the same pension. The plan reports its funding and investments. The employer reports its pension expense and obligation.\n\nUnder GASB 67, a single-employer plan presents these 10-year RSI schedules:\n\n1. Changes in the net pension liability.\n2. Components of the net pension liability and related ratios, including it as a percentage of covered payroll.\n3. Actual versus actuarially determined contributions, when those are calculated.\n4. Annual money-weighted rate of return on investments, net of investment expense.\n\nSee [The Plan's Net Pension Liability](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#the-plans-net-pension-liability).",
       "followups": [
         "What does the plan disclose in its notes?",
         "How does the plan measure fiduciary net position?",
         "Who reports the net pension liability on the face of statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00927.mcq-explain-choices": 1,
-    "MCQ-BAR-00927.mcq-concept": 1,
+    "MCQ-BAR-00927.mcq-concept": 2,
     "MCQ-BAR-00927.mcq-remember": 1
   }
 }

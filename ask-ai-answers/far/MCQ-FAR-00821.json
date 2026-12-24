@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00821.mcq-steps.v1",
+      "id": "MCQ-FAR-00821.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the form.** The question is about a quarterly report for the quarter ended March 31, so it is a Form 10-Q, not the 10-K. That rules out any deadline counted from fiscal year-end, such as 75 days.\n2. **Identify the filer category.** Polar is an accelerated filer.\n3. **Find the 10-Q deadline.** Large accelerated and accelerated filers have 40 days after quarter-end; non-accelerated filers have 45. Polar has 40 days.\n4. **Find the auditor's involvement.** 10-Q financial statements are unaudited, but the independent auditor reviews them. Only the annual statements in the 10-K are audited.\n5. **Answer in the order asked.** Deadline first, then the auditor's role: 40 days after quarter-end; a review.\n\nOn the exam, keep the two sets of deadlines apart. For the 10-K, every category has its own number (60, 75, 90). For the 10-Q, the two accelerated categories share 40 days, and only non-accelerated filers get 45.",
+      "text": "1. **Identify the form.** A report for the quarter ended March 31 is a Form 10-Q.\n2. **Find the deadline.** Large accelerated and accelerated filers have 40 days after quarter-end. Non-accelerated filers have 45. Polar has 40.\n3. **Find the auditor's role.** The statements are reviewed, not audited.\n4. **Answer:** **40 days after quarter-end; a review**.",
       "followups": [
         "What if Polar were a non-accelerated filer?",
         "What is Polar's deadline for its annual 10-K?",
         "What does Part II of the 10-Q cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00821.mcq-explain-choices": 1,
     "MCQ-FAR-00821.mcq-concept": 1,
-    "MCQ-FAR-00821.mcq-steps": 1
+    "MCQ-FAR-00821.mcq-steps": 2
   }
 }

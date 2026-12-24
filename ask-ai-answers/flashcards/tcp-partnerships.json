@@ -570,9 +570,9 @@
       "hash": "af910d050083",
       "answers": [
         {
-          "id": "tcp-partnerships.required-tax-year.card-plain.v1",
+          "id": "tcp-partnerships.required-tax-year.card-plain.v2",
           "preset": "card-plain",
-          "text": "Partners report partnership income in the year in which the partnership's year ends. If a partnership could choose any year-end, it would pick one just after the partners' own, and they would put off tax on most of a year's income.\n\nSo the law ties the partnership to its partners. If partners with more than half the profits and capital share a year, that is the year. If not, look at all the sizable partners, and if they agree, use theirs. If they do not, use the year-end that puts off the least income overall. Most partnerships with individual partners end up on the calendar year.",
+          "text": "Partners report partnership income in their year in which the partnership's year ends. A free choice of year-end would let them delay tax. So the partnership usually follows partners holding more than half of profits and capital, then all 5% partners, then the year-end that defers the least income.",
           "followups": [
             "What is least aggregate deferral, in practice?",
             "How can a partnership use a different year?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "tcp-partnerships.required-tax-year.card-plain": 1,
+        "tcp-partnerships.required-tax-year.card-plain": 2,
         "tcp-partnerships.required-tax-year.card-example": 1,
         "tcp-partnerships.required-tax-year.card-matters": 1
       }
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-matters.v1",
+          "id": "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Getting the hat wrong puts income in the wrong year. Treat a partner's outside fee as a guaranteed payment, and it may be reported a year late. Do the reverse, and tax is paid a year early.\n\nIt also invites a disguise. A partnership may give a partner a share of profit and a matching cash distribution for what is really an outside job. That way, a fee it would have had to capitalize, for designing a building, say, lowers the other partners' income at once. The law treats that as a payment to a nonpartner: when the paperwork says one thing and the work another, the work decides.",
+          "text": "The wrong label puts income in the wrong year. It can also hide a fee. A partnership that pays a partner for outside work, such as design it must capitalize, through a special profit share and distribution would cut others' income at once. The law treats it as a payment to a nonpartner.",
           "followups": [
             "What is a disguised payment for services?",
             "How should an engagement letter support an outside fee?",
@@ -1032,7 +1032,7 @@
       "versions": {
         "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-plain": 1,
         "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-example": 1,
-        "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-matters": 1
+        "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-matters": 2
       }
     },
     {
@@ -1663,9 +1663,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-partnerships.basis-decrease-among-properties.card-steps.v1",
+          "id": "tcp-partnerships.basis-decrease-among-properties.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start from the partnership's basis.** A $60,000 + B $30,000 = $90,000.\n2. **Find the decrease.** $90,000 - $60,000 = $30,000.\n3. **Take it first from property worth less than its basis.** Only A qualifies: $60,000 - $45,000 = $15,000. A is now $45,000, and $15,000 of the decrease is left.\n4. **Spread the rest by the bases as reduced.** They are $45,000 and $30,000, $75,000 in all. A: $15,000 × 45/75 = $9,000. B: $15,000 × 30/75 = $6,000.\n5. **Final bases.** A: $45,000 - $9,000 = **$36,000**. B: $30,000 - $6,000 = **$24,000**.\n\nCheck: $36,000 + $24,000 = $60,000. The slip is to use the original 60:30 in step 4, which gives $35,000 and $25,000.",
+          "text": "1. **Find the decrease:** the parcels' bases of $60,000 + $30,000 = $90,000, and $90,000 - $60,000 = $30,000.\n2. **Cut A to FMV first:** $60,000 - $45,000 = $15,000, leaving $45,000.\n3. **Split the other $15,000** by bases of $45,000 and $30,000: A $9,000, B $6,000.\n4. **Final bases:** A **$36,000**, B **$24,000**.\n\nUse the reduced bases, not 60:30, in step 3.",
           "followups": [
             "What if the partner's basis were $80,000?",
             "What gain results if both parcels are sold?",
@@ -1689,7 +1689,7 @@
       ],
       "versions": {
         "tcp-partnerships.basis-decrease-among-properties.card-plain": 1,
-        "tcp-partnerships.basis-decrease-among-properties.card-steps": 1,
+        "tcp-partnerships.basis-decrease-among-properties.card-steps": 2,
         "tcp-partnerships.basis-decrease-among-properties.card-matters": 1
       }
     },

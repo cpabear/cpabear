@@ -3,16 +3,16 @@
   "hash": "bf8dad4a394e",
   "answers": [
     {
-      "id": "MCQ-FAR-01242.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01242.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $300,000. A liquidating dividend returns part of the stockholders' investment, so it is charged to paid-in capital, usually APIC. A dividend is liquidating to the extent it exceeds retained earnings, or when the board declares it a return of capital.\n\n**$0.** This charges the whole $800,000 to retained earnings because the $2,400,000 balance could absorb it. Exceeding retained earnings is only one trigger. Kodiak's board declared $300,000 a return of capital, which makes that part liquidating even though retained earnings is ample.\n\n**$300,000.** This is the answer. The part equal to depletion is the return of capital the board announced, and it is charged to APIC. The rest distributes earnings.\n\n**$500,000.** This is the part of the dividend equal to Year 2 net income, which distributes earnings and is charged to retained earnings. It is the other half of the entry, not the APIC debit.\n\n**$800,000.** This charges the whole dividend to APIC, as if any dividend from a mining company returned capital. Only the part based on depletion does; the part equal to net income is an ordinary dividend.\n\n```journal\nDr. Retained Earnings[e] 500,000\nDr. Additional Paid-in Capital[e] 300,000\n    Cr. Dividends Payable[l] 800,000\n```\n\nEither way, total stockholders' equity falls by the full $800,000. The split tells stockholders how much of what they received was their own capital coming back.",
+      "text": "The answer is $300,000. A liquidating dividend returns stockholders' investment, so it is charged to paid-in capital. A dividend is liquidating if it exceeds retained earnings or the board declares it a return of capital.\n\n**$0.** Retained earnings is large enough, but the board declared $300,000 a return of capital. That part is still liquidating.\n\n**$300,000.** This is the answer: the declared return of capital, equal to depletion.\n\n**$500,000.** This is the earnings part, which is debited to retained earnings.\n\n**$800,000.** A mining company's dividend is not all return of capital. The part equal to net income is an ordinary dividend.",
       "followups": [
         "What if retained earnings had been only $600,000?",
         "Must Kodiak tell stockholders the liquidating amount?",
         "Does the liquidating part change total stockholders' equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01242.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01242.mcq-explain-choices": 1,
+    "MCQ-FAR-01242.mcq-explain-choices": 2,
     "MCQ-FAR-01242.mcq-concept": 1,
     "MCQ-FAR-01242.mcq-steps": 1
   }

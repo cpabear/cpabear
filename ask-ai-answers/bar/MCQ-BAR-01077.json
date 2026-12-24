@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01077.mcq-concept.v1",
+      "id": "MCQ-BAR-01077.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the five fund balance classifications translate into the components of net position.\n\nThe idea: fund balance and net position sort resources by different questions. Fund balance asks how firmly an amount is tied up, including by the government's own decisions and by the form of the asset. Restricted net position asks a narrower question: did someone outside the government's governing body, or the law, impose the limit?\n\nThe rule: net position is restricted when external parties (creditors, grantors, contributors, other governments' laws) or constitutional provisions or enabling legislation constrain its use. Committed and assigned amounts are self-imposed, so they are unrestricted net position. Restricted net position is narrower than restricted, committed, and assigned fund balance combined.\n\n| Fund balance | Source of the constraint | Net position |\n|---|---|---|\n| Nonspendable: inventories, $150,000 | The form of the asset | Unrestricted |\n| Nonspendable: permanent fund principal, $1,000,000 | Donor | Restricted, nonexpendable |\n| Restricted: road grant, $400,000 | Grantor | Restricted, expendable |\n| Committed: park, $300,000 | Council ordinance | Unrestricted |\n| Assigned: budget gap, $200,000 | Intent | Unrestricted |\n\nSo restricted net position is $1,000,000 + $400,000 = $1,400,000. Notice that the nonspendable category splits: what matters is why the amount cannot be spent. See [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position).",
+      "text": "Fund balance asks how firmly an amount is tied up, including by the government's own decisions or the asset's form. Restricted net position asks something narrower: did an external party, a constitution, or enabling legislation impose the limit?\n\nSo committed and assigned amounts are unrestricted net position. Nonspendable amounts depend on why they cannot be spent. A donor's requirement is a restriction; the form of inventory is not. See [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position).",
       "followups": [
         "Why can the council's ordinance not create restricted net position?",
         "When does enabling legislation count as a restriction?",
         "What makes up unrestricted net position here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01077.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01077.mcq-explain-choices": 1,
-    "MCQ-BAR-01077.mcq-concept": 1,
+    "MCQ-BAR-01077.mcq-concept": 2,
     "MCQ-BAR-01077.mcq-steps": 1
   }
 }

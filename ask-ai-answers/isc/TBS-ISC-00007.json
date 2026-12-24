@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00007",
+  "hash": "83881df6922d",
+  "answers": [
+    {
+      "id": "TBS-ISC-00007.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each kind of test answers a different question, and test results are only as good as the controls around them.\n\n- **Unit, integration, system.** One component, components working together, then the whole system against its specifications.\n- **Regression.** Old tests rerun to show nothing broke.\n- **User acceptance.** The business checks the change against criteria agreed before it was built.\n- **Conversion.** Parallel runs old and new side by side. Pilot uses the new one for one group first.\n- **Environments.** Test should mirror production, mask sensitive data, and keep developers from changing production directly.\n\nHere, label each step by what it checks, and test each memo item against these safeguards. See [Types of Testing](/isc/information-systems/change-management#types-of-testing).",
+      "followups": [
+        "How do integration and system testing differ?",
+        "When should acceptance criteria be written?",
+        "Why should production data be masked in testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00007.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Step 1 (first table, B2).** In the Release R-14 Test Plan, the developer tests the rebate calculation alone, so it is Unit testing.\n2. **Step 2 (B3).** It follows a rebate from billing into receivables and the ledger: Integration testing.\n3. **Step 3 (B4).** The full billing cycle is checked against the functional specification: System testing.\n4. **Step 4 (B5).** Old cases are rerun to confirm existing billing still works: Regression testing.\n5. **Step 5 (B6).** The business owner and billing clerks run acceptance cases: User acceptance testing.\n6. **Step 6 (B7).** Spreadsheet and module both calculate, then are compared: Parallel conversion.\n7. **Memo item 1 (second table, B2).** The IT Environment Notes say a script masks sensitive fields before loading, so there is No weakness.\n8. **Memo item 2 (B3).** Staging runs version 11 and production 12: The test environment does not mirror production.\n9. **Memo item 3 (B4).** Senior developers hold standing update rights to live data: Developers can change production directly.\n10. **Memo item 4 (B5).** The criteria were written September 30, after the September 25 build, from the module's own results: Acceptance criteria were set after the change was built.\n11. **Memo item 5 (B6).** A non-developer deploys the same package that passed staging: No weakness.",
+      "followups": [
+        "Why isn't step 6 a pilot conversion?",
+        "What should developers use for urgent production fixes?",
+        "Why does a version mismatch weaken test results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00007.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Release R-14 Test Plan.** Classify each step by what is tested, who performs it, and what the results are compared with. For step 6, note whether old and new methods both run, and for whom. The change request and build dates also matter for the memo.\n\n**IT Environment Notes.** Each of the first five numbered items is one row of the second table. Check each against who can change production, what data reaches staging, how staging compares with production, and when and by whom acceptance criteria were set. Item 6 has no row, so you can skip it.",
+      "followups": [
+        "What is user acceptance testing?",
+        "How should test and production environments compare?",
+        "Who should move changes into production?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00007.tbs-concept": 1,
+    "TBS-ISC-00007.tbs-steps": 1,
+    "TBS-ISC-00007.tbs-exhibits": 1
+  }
+}

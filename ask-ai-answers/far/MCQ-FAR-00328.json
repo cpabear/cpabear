@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00328.mcq-concept.v1",
+      "id": "MCQ-FAR-00328.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests accrued wages, the most common accrued liability.\n\nIn plain English: employees earn wages every day they work, but they are paid only every other Friday. When the fiscal year ends between paydays, the company owes for the days already worked. That amount is an expense of the year just ended and a liability at year-end.\n\nThe rule: accrued liabilities are expenses that have been incurred but not yet paid. For wages, find the share of the pay period that falls on or before the balance sheet date:\n\nAccrued wages = Payroll for the period × Working days before year-end / Working days in the period\n\nApplied to Polar: the pay period runs Monday, September 28, through Friday, October 9, ten working days. Three of them, September 28 through 30, fall in the fiscal year ending September 30, Year 2. So accrued wages are $150,000 × 3/10 = $45,000.\n\n```journal\nSep 30, Year 2\nDr. Wages expense[x] 45,000\nCr. Wages payable[l] 45,000\n```\n\nWhen Polar pays on October 9, the other seven days, $105,000, are wages expense of the new fiscal year:\n\n```journal\nOct 9, Year 2\nDr. Wages payable[l] 45,000\nDr. Wages expense[x] 105,000\nCr. Cash[a] 150,000\n```\n\nSee [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
+      "text": "Employees earn wages every day, but are paid every other Friday. If year-end falls between paydays, the company owes for the days already worked. That is an accrued liability: an expense incurred but not yet paid.\n\nAccrued wages = Payroll for the period × Working days before year-end / Working days in the period\n\nThe September 25 payroll already covered the earlier period.\n\nSee [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
       "followups": [
         "How are accrued bonuses handled differently?",
         "Why use the next payroll rather than the last one?",
         "What other expenses are commonly accrued at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00328.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00328.mcq-explain-choices": 1,
-    "MCQ-FAR-00328.mcq-concept": 1,
+    "MCQ-FAR-00328.mcq-concept": 2,
     "MCQ-FAR-00328.mcq-steps": 1
   }
 }

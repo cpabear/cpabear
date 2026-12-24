@@ -3,33 +3,33 @@
   "hash": "a51d4cd7165e",
   "answers": [
     {
-      "id": "MCQ-REG-00180.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00180.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Withhold nothing, because Ben is treated as self-employed.\" A licensed real estate agent paid for his sales, under a written contract saying he will not be treated as an employee for federal tax purposes, is a statutory nonemployee, whatever the control test would say.\n\n**Withhold income tax and FICA, because Kodiak controls how Ben works.** Under the common law test, Kodiak's training, set office hours, and required meetings might well make Ben an employee. But for statutory nonemployees, the Internal Revenue Code settles the question by statute, so the control test never gets a say.\n\n**Withhold FICA but not income tax, because Ben is a statutory employee.** This uses the wrong statutory category. Statutory employees are certain drivers, full-time life insurance agents, traveling or city salespeople, and home workers. A real estate agent paid by sales under such a contract is a statutory nonemployee.\n\n**Pay FUTA on the first $7,000, but withhold nothing.** FUTA, like FICA, applies only to wages paid to employees. A statutory nonemployee is treated as self-employed, so Kodiak owes no FUTA either.\n\n**Withhold nothing, because Ben is treated as self-employed.** This is the answer. Ben is a licensed real estate agent, his $90,000 of commissions is based entirely on the homes he sells rather than his hours, and the written contract says he is not an employee for federal tax purposes. Kodiak withholds no income tax or FICA and owes no FICA or FUTA of its own. Ben pays self-employment tax on his commissions.\n\nKodiak's training, set hours, and weekly meetings are there to distract. They point toward the control test, which does not decide this question.",
+      "text": "The answer is \"Withhold nothing, because Ben is treated as self-employed.\" He is a licensed real estate agent, paid for sales, under a contract saying he is not an employee for federal tax purposes. That makes him a statutory nonemployee.\n\n**Withhold income tax and FICA, because Kodiak controls how Ben works.** Its training and set hours would matter under the control test. But the statute settles his status, so that test does not apply.\n\n**Withhold FICA but not income tax, because Ben is a statutory employee.** Statutory employees are certain drivers, traveling or city salespeople, life insurance agents, and home workers. Ben is not one.\n\n**Pay FUTA on the first $7,000, but withhold nothing.** FUTA, like FICA, applies only to employees' wages. Ben is not treated as an employee.\n\n**Withhold nothing, because Ben is treated as self-employed.** This is the answer. Kodiak also owes no FICA or FUTA of its own, and Ben pays self-employment tax.",
       "followups": [
         "What if Ben were paid by the hour instead?",
         "What if there were no written contract?",
         "Who besides real estate agents is a statutory nonemployee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00180.mcq-concept.v1",
+      "id": "MCQ-REG-00180.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests statutory nonemployees, one of the cases where the Internal Revenue Code settles a worker's status by statute instead of leaving it to the common law control test.\n\nNormally, whether a worker is an employee depends on whether the business has the right to control what work is done and how. For a few kinds of workers, Congress decided the answer directly. Statutory nonemployees are treated as self-employed whatever the control test would say. There are two groups:\n\n- **Licensed real estate agents**\n- **Direct sellers**, such as people who sell consumer products in homes rather than in a permanent retail store\n\nEach must meet two conditions: pay tied to sales or output rather than hours, and a written contract providing that the worker will not be treated as an employee for federal tax purposes.\n\nThe consequences are those of any self-employed worker. The business withholds nothing and owes no FICA or FUTA, and the worker pays self-employment tax.\n\nBen is a licensed real estate agent, his commissions depend entirely on his sales, and his contract says he is not an employee for federal tax purposes. He is a statutory nonemployee, so Kodiak's training, set hours, and required meetings do not matter, and Kodiak withholds nothing. See [Statutory Employees and Statutory Nonemployees](/reg/business-law/government-regulation-of-business#statutory-employees-and-statutory-nonemployees).",
+      "text": "For a few workers, Congress decided status by statute, so the control test does not apply. **Statutory nonemployees** are treated as self-employed. They are:\n\n- **Licensed real estate agents**\n- **Direct sellers**, such as people who sell consumer products in homes rather than in a permanent retail store\n\nEach needs pay tied to sales or output rather than hours, and a written contract saying the worker is not an employee for federal tax purposes. The business then withholds nothing and owes no FICA or FUTA.\n\nBen meets both conditions, so Kodiak's control over him does not matter. See [Statutory Employees and Statutory Nonemployees](/reg/business-law/government-regulation-of-business#statutory-employees-and-statutory-nonemployees).",
       "followups": [
         "What does a statutory employee's Form W-2 show?",
         "Are direct sellers in a retail store statutory nonemployees?",
         "Would Kodiak's control matter if Ben were unlicensed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00180.mcq-explain-choices": 1,
-    "MCQ-REG-00180.mcq-concept": 1,
+    "MCQ-REG-00180.mcq-explain-choices": 2,
+    "MCQ-REG-00180.mcq-concept": 2,
     "MCQ-REG-00180.mcq-remember": 1
   }
 }

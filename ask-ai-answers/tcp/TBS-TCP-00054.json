@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00054",
+  "hash": "2ee3910cc632",
+  "answers": [
+    {
+      "id": "TBS-TCP-00054.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A partnership's tax choices follow set rules, both for its own year and elections and for distributions to partners.\n\n- **Tax year.** Use the majority interest year, then the principal partners' year, then the least aggregate deferral year.\n- **Start-up and organization costs.** Deduct up to $5,000 of each, reduced above $50,000, and amortize the rest over 180 months. Syndication costs are never deducted.\n- **Distributions.** A partner has gain only when cash exceeds outside basis. With a §754 election, §734(b) adjusts the partnership's remaining property.\n\nQuillmont needs the first two, and Ashby Creek needs the third. See [Optional Basis Adjustment (§754)](/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754).",
+      "followups": [
+        "What counts as a principal partner?",
+        "How does a §743(b) adjustment differ from §734(b)?",
+        "Which elections do partners make themselves?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00054.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **December 31 deferral (first table, B2).** Dunmere's year ends 3 months later, and Corbray's 9 months: 3 × 35% + 9 × 30% = 3.75. The December members add nothing.\n2. **Required year (B3).** No same-year group holds over 50%, and principal partners' years differ. September 30 gives the least deferral, 6 × 35% + 3 × 35% = 3.15, against 4.95 for March 31.\n3. **Organization costs (second table, B2).** The agreement, filing, and accounting fees total $23,000. Deduct $5,000, then amortize $18,000 for the six months from April: $18,000 × 6 ÷ 180 = $600. Enter $5,600. The offering memorandum is syndication cost.\n4. **Start-up costs (B3).** The study, training wages, and advertising total $52,400, so the $5,000 falls by $2,400 to $2,600. Amortize the other $49,800 for six months, $1,660. Enter $4,260.\n5. **Dunmere's gain (third table, B2).** The $55,000 of cash exceeds Dunmere's $40,000 basis, so the excess of $15,000 is gain.\n6. **Parcel C basis (B3).** The cash used up all outside basis, so Parcel C takes a basis of 0.\n7. **§734(b) increase (B4).** Add the $15,000 gain to the $30,000 basis Dunmere could not take over: $45,000.\n8. **Where it goes (fourth table).** It goes to the remaining land parcels, which are capital gain property like Parcel C.\n9. **§754 election (last table, B2).** The partnership makes it, because it affects how partnership income is computed.\n10. **Other elections (B3, B4).** Each partner chooses on its own return whether to deduct or credit foreign taxes. The choice to capitalize organization costs belongs to the partnership.",
+      "followups": [
+        "Why is the September 30 year chosen?",
+        "Why is Parcel C's basis zero?",
+        "Who benefits from the §734(b) increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00054.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Quillmont Ownership Summary.** Use the members' shares and year-ends for the tax year table. Check which members share a year-end and who owns 5% or more. The April 1 start date tells you when amortization begins. The last sentence rules out a business purpose year or a §444 election.\n\n**Costs Paid Before Opening.** Sort each cost into organization, start-up, syndication, or equipment. Only some of them belong in the second table. The note that Quillmont will not elect to capitalize matters too.\n\n**Email from Dunmere's Tax Director.** Use the Ashby Creek facts for the third table: the cash, Parcel C's basis and value, and Dunmere's prior basis. Note the lack of liabilities, receivables, inventory, and contributed property.",
+      "followups": [
+        "How are organization costs different from start-up costs?",
+        "What is the least aggregate deferral test?",
+        "How does a partner's basis change after a distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00054.tbs-concept": 1,
+    "TBS-TCP-00054.tbs-steps": 1,
+    "TBS-TCP-00054.tbs-exhibits": 1
+  }
+}

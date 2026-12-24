@@ -3,33 +3,33 @@
   "hash": "198677b0a444",
   "answers": [
     {
-      "id": "MCQ-AUD-00274.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00274.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is those charged with governance, in addition to management. Fraud involving management must be communicated to those charged with governance whatever the amount, as well as to an appropriate level of management.\n\n**Only an appropriate level of management, because the amount is immaterial.** Size matters only for fraud by people outside management and outside significant control roles. The sales manager is a member of management, so the matter goes to those charged with governance even though $9,000 ÷ $350,000 is only about 2.6% of overall materiality.\n\n**Those charged with governance, in addition to management.** This is the answer. Grizzly has an audit committee, so the auditor communicates the sales manager's fraud to it, as well as on a timely basis to an appropriate level of management, usually at least one level above the people involved. Charging personal travel to the company is misappropriation of assets by management, and the auditor also evaluates what it says about management's integrity and its representations.\n\n**The relevant taxing authority, because personal costs were deducted.** The auditor's duty of confidentiality ordinarily prevents reporting to outside parties, and no legal or regulatory requirement described here creates an exception.\n\n**The sales manager alone, so that he can repay the company before year-end.** Fraud is communicated to an appropriate level of management, usually at least one level above the people involved, not only to the person who committed it.\n\nThat Grizzly's controls over expense reports otherwise appear effective does not change who must be told.",
+      "text": "The answer is those charged with governance, in addition to management. Fraud involving management goes to them whatever the amount.\n\n**Only an appropriate level of management, because the amount is immaterial.** Materiality matters only for fraud by people outside management and significant control roles. The sales manager is management.\n\n**Those charged with governance, in addition to management.** This is the answer. Here that includes Grizzly's audit committee.\n\n**The relevant taxing authority, because personal costs were deducted.** Confidentiality ordinarily prevents reporting outside, and no exception applies here.\n\n**The sales manager alone, so that he can repay the company before year-end.** Fraud goes to an appropriate level of management, usually at least one level above those involved.",
       "followups": [
         "When can the auditor report fraud outside the entity?",
         "What if a clerk had made the same charges?",
         "Can the auditor still rely on management's representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00274.mcq-concept.v1",
+      "id": "MCQ-AUD-00274.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two parts of the chapter: the types of fraud and the auditor's duty to communicate.\n\nFirst, the type. Charging personal travel to the company is misuse of the entity's assets, so it is misappropriation, even though a member of management did it. Misappropriation can be committed by employees at any level.\n\nSecond, who must be told. AU-C 240 sets the audience by who was involved and how large the effect is:\n\n| Who committed the fraud | An appropriate level of management | Those charged with governance |\n|---|---|---|\n| Management | Yes | Yes, whatever the amount |\n| An employee with a significant role in internal control | Yes | Yes |\n| Anyone else | Yes | Only if it causes a material misstatement |\n\nOutside the entity, confidentiality ordinarily prevents reporting, unless a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, or government audit requirements call for it.\n\nGrizzly's sales manager is a member of management. The $9,000 is about 2.6% of the $350,000 materiality, but for fraud involving management the amount does not decide who hears about it. The auditor communicates the matter to an appropriate level of management and to those charged with governance, here Grizzly's audit committee. It also evaluates what the fraud says about management's integrity and the reliability of its representations. See [7. Communicate](/aud/audit-planning-and-risk-assessment/fraud-risk#7-communicate).",
+      "text": "Charging personal travel to the company is misappropriation of assets, even when a manager does it. AU-C 240 sets who must hear:\n\n| Who committed it | Management | Those charged with governance |\n|---|---|---|\n| Management | Yes | Yes, whatever the amount |\n| Employee with a significant control role | Yes | Yes |\n| Anyone else | Yes | Only if it causes material misstatement |\n\nOutside reporting is ordinarily barred by confidentiality. The auditor also considers what the fraud says about management's integrity and representations.\n\nSee [7. Communicate](/aud/audit-planning-and-risk-assessment/fraud-risk#7-communicate).",
       "followups": [
         "What control weakness allows unreviewed travel charges?",
         "Who is an appropriate level of management here?",
         "Does a subpoena change the confidentiality rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00274.mcq-explain-choices": 1,
-    "MCQ-AUD-00274.mcq-concept": 1,
+    "MCQ-AUD-00274.mcq-explain-choices": 2,
+    "MCQ-AUD-00274.mcq-concept": 2,
     "MCQ-AUD-00274.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00167.mcq-concept.v1",
+      "id": "MCQ-TCP-00167.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the 3-year rule for gift tax paid, the backstop to the gift tax's tax-exclusive advantage.\n\nThe gift tax is figured only on what the donee receives, so the dollars used to pay it escape transfer tax. The estate tax is figured on everything, including the dollars that pay it. A donor near death could use that gap by making large taxable gifts and paying the tax, shrinking the estate by the tax paid. Section 2035(b) closes the gap: **gift tax paid on a gift made within 3 years of death is added to the gross estate**.\n\nThe gift and the tax then follow separate tracks:\n\n| Item | Where it goes | Amount |\n|---|---|---:|\n| Property Kim owned at death | Gross estate | $6,000,000 |\n| Gift tax paid within 3 years of death | Gross estate | 800,000 |\n| Gross estate | | $6,800,000 |\n| The stock given on June 1, 2026 | Adjusted taxable gift, at its gift-date value | $2,000,000 |\n\nKim died on March 1, 2029, inside the 3 years, so the $800,000 is added. The stock is not; it counts only as an adjusted taxable gift, so any growth in it after June 1, 2026, stays out of the estate tax base. See [Paying Gift Tax Instead of Estate Tax](/tcp/gift-taxation/#paying-gift-tax-instead-of-estate-tax).",
+      "text": "Gift tax is figured only on what the recipient gets, but estate tax also taxes the money used to pay it. A dying donor could exploit that by making big gifts and paying the tax.\n\nSo **gift tax paid on a gift made within 3 years of death is added to the gross estate** (§2035(b)).\n\nThe given property itself is not added. It enters the estate tax calculation as an adjusted taxable gift, at its gift-date value, so later growth stays out.\n\nSee [Paying Gift Tax Instead of Estate Tax](/tcp/gift-taxation/#paying-gift-tax-instead-of-estate-tax).",
       "followups": [
         "Does Kim's estate get credit for the $800,000 paid?",
         "What if Kim had made the gift in January 2026?",
         "Is the stock valued at Kim's death or at the gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00167.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00167.mcq-explain-choices": 1,
-    "MCQ-TCP-00167.mcq-concept": 1,
+    "MCQ-TCP-00167.mcq-concept": 2,
     "MCQ-TCP-00167.mcq-steps": 1
   }
 }

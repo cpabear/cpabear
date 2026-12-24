@@ -3,16 +3,16 @@
   "hash": "a74960397dfd",
   "answers": [
     {
-      "id": "MCQ-REG-00556.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00556.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,100. The $2,500 American opportunity credit splits into a $1,500 nonrefundable part, which wipes out the $890 tax, and a $1,000 refundable part, which is paid out along with the $1,100 withheld.\n\n**$1,100.** This treats the whole AOTC as nonrefundable: it erases the $890 tax and nothing more, so the refund is just the withholding. Forty percent of the AOTC, $1,000, is refundable and is paid out even with no tax left.\n\n**$1,210.** This applies the refundable $1,000 against the tax first: $1,000 - $890 leaves $110 to refund, plus the $1,100 withheld, and the nonrefundable $1,500 then has no tax to offset. The order runs the other way. Nonrefundable credits come off the tax first; refundable credits are treated like payments, alongside withholding.\n\n**$2,100.** This is the answer. The AOTC is 100% × $2,000 + 25% × $2,000 = $2,500. The nonrefundable 60%, $1,500, reduces the $890 tax to zero, and the unused $610 is lost. The refundable $1,000 and the $1,100 withheld are then payments against a tax of zero: $1,000 + $1,100 = $2,100.\n\n**$2,710.** This treats the whole $2,500 as refundable: $2,500 + $1,100 - $890 = $2,710. Only 40% of the AOTC is refundable; the $610 of the nonrefundable part above the tax is lost.\n\nVic's AGI of $25,000 is far below the $80,000 start of the single phase-out, so the credit is not reduced.",
+      "text": "The answer is $2,100. The $2,500 American opportunity credit is $1,500 nonrefundable, which wipes out the $890 tax, and $1,000 refundable. The $1,000 is paid along with the $1,100 withheld.\n\n**$1,100.** This treats the whole credit as nonrefundable. 40% of it, $1,000, is refundable.\n\n**$1,210.** This applies the refundable $1,000 to the tax first: $1,000 - $890 + $1,100. Nonrefundable credits come first.\n\n**$2,100.** This is the answer: the tax is zero, so $1,000 + $1,100 = $2,100. The unused $610 is lost.\n\n**$2,710.** This treats all $2,500 as refundable: $2,500 + $1,100 - $890.",
       "followups": [
         "What if Vic's tax before credits were $2,000?",
         "Does the lost $610 carry forward to next year?",
         "Would the lifetime learning credit help Vic more?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00556.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00556.mcq-explain-choices": 1,
+    "MCQ-REG-00556.mcq-explain-choices": 2,
     "MCQ-REG-00556.mcq-concept": 1,
     "MCQ-REG-00556.mcq-steps": 1
   }

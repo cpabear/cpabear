@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00064",
+  "hash": "b098b3463b05",
+  "answers": [
+    {
+      "id": "TBS-AUD-00064.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The auditor sizes an estimate's risk by how uncertain, complex, and subjective it is, then responds to that risk. This firm measures the range of reasonably possible outcomes against materiality.\n\n- **Inherent risk.** A wider range places the estimate higher on the spectrum. Above overall materiality, it is a significant risk.\n- **Response.** Use later events if the estimate settles before the report date. Otherwise, test management's process, or build your own range.\n- **Retrospective review.** Comparing last year's estimate with its outcome can reveal bias.\n\nApply these to each of Vickery's four estimates separately. See [Estimates That Are Significant Risks](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#estimates-that-are-significant-risks).",
+      "followups": [
+        "What is estimation uncertainty?",
+        "What signals management bias in estimates?",
+        "When is an auditor's own range needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00064.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "In the first table:\n\n1. **Warranty shortfall (B2).** The Retrospective Review shows claims paid of $331,000 against a $268,000 reserve: $331,000 - $268,000 = $63,000.\n2. **Warranty width (B3).** Using each line's low and high claim rates, legacy claims are 7,500 × 2.2% × $1,200 = $198,000 at the low rate and $234,000 at 2.6%. Series 9 claims run from $62,400 at 1.0% to $249,600 at 4.0%. Totals are $260,400 and $483,600, so the width is $223,200.\n3. **Allowance width (B4).** At the low rates, the three aging categories total $16,000 + $27,000 + $96,000 = $139,000. At the high rates, they total $32,000 + $45,000 + $192,000 = $269,000. The width is $130,000.\n\nIn the second table:\n\n4. **E-1 (B2).** The $223,200 width exceeds overall materiality of $150,000: Significant risk, at the upper end.\n5. **E-2 (B3).** The $130,000 width lies between performance materiality of $112,500 and $150,000: Higher on the spectrum, but not a significant risk.\n6. **E-3 (B4) and E-4 (B5).** The rebate width, $450,000 - $410,000 = $40,000, and depreciation's $30,000 are both below $112,500. Both are estimates at the lower end of the spectrum.\n\nIn the third table:\n\n7. **E-1 (B2).** Management ignored contrary field claims, and last year's reserve fell short. Develop an auditor's point estimate or range.\n8. **E-2 (B3).** Data controls are tested, history is solid, and last year's $188,000 was close to $179,000. Test how management made the estimate: method, assumptions and data.\n9. **E-3 (B4).** Payment on February 15 precedes the March 12 report. Obtain evidence from events up to the report date.",
+      "followups": [
+        "Why is depreciation still an accounting estimate?",
+        "What if Vickery revised the Series 9 rate?",
+        "Does a shortfall last year prove bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00064.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Firm Methodology Excerpt.** This sets the rules for every part. Use step 1 for the widths, step 2 for where each estimate falls, and step 3 for the approach.\n\n**Significant Estimates.** For E-1 and E-2, use the amounts, units, rates, and claim cost, and use the reasonably possible rates, not management's, for the widths. Note the CFO's response to the Series 9 field claims. For E-3, note the range and payment date. Compare both materiality levels and the report date.\n\n**Retrospective Review.** Use the warranty row for the shortfall, and both rows to judge whether management's past estimates leaned one way. The sales growth and single shift change no answer.",
+      "followups": [
+        "What is performance materiality used for here?",
+        "How do later events help audit an estimate?",
+        "What does a retrospective review test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00064.tbs-concept": 1,
+    "TBS-AUD-00064.tbs-steps": 1,
+    "TBS-AUD-00064.tbs-exhibits": 1
+  }
+}

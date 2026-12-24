@@ -3,33 +3,33 @@
   "hash": "99b1969ec0b1",
   "answers": [
     {
-      "id": "MCQ-ISC-00679.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00679.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Each quarter, the security manager disables accounts not on HR's staff list.\" It is the only statement that says who performs the control, what it is applied to, how it works, and when, which is what DC5 asks of each control.\n\n**Access to customer data is restricted using industry best practices and strong tools.** \"Industry best practices\" and \"strong tools\" say nothing about who does what, or when. There is no procedure here for the service auditor to inspect or test, and a phrase like \"best practices\" cannot be objectively evaluated.\n\n**Each quarter, the security manager disables accounts not on HR's staff list.** This is the answer. Who: the security manager. What: user accounts. How: by comparing them with HR's staff list and disabling those not on it. When: each quarter. With all four, the service auditor can determine whether the control was implemented and, in a Type 2 examination, select quarters and test whether it operated.\n\n**Polar is committed to ensuring that only authorized users can access its systems.** A statement of commitment or intent is not a control. It says what Polar wants, not what Polar does to restrict access.\n\n**Access is reviewed periodically by appropriate personnel to confirm it is needed.** This one sounds like a control, and it is closer than the others, but \"periodically\" and \"appropriate personnel\" leave out when it operates and who performs it. The service auditor cannot tell how often it should have happened or whose review to look for, so the statement does not show how the control works.",
+      "text": "The answer is \"Each quarter, the security manager disables accounts not on HR's staff list.\" It alone says who performs the control, what it applies to, how, and when, as DC5 asks.\n\n**Access to customer data is restricted using industry best practices and strong tools.** These phrases say nothing about who does what or when, and \"best practices\" cannot be objectively evaluated.\n\n**Each quarter, the security manager disables accounts not on HR's staff list.** This is the answer. The service auditor can determine whether it was implemented and, in a Type 2 examination, test selected quarters.\n\n**Polar is committed to ensuring that only authorized users can access its systems.** A statement of intent is not a control. It says what Polar wants, not what it does.\n\n**Access is reviewed periodically by appropriate personnel to confirm it is needed.** \"Periodically\" and \"appropriate personnel\" leave out how often and who, so it cannot be tested well.",
       "followups": [
         "How would the service auditor test the quarterly control?",
         "Could a vague control description lead to a modified opinion?",
         "Which criteria does DC5 ask the controls to address?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00679.mcq-concept.v1",
+      "id": "MCQ-ISC-00679.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how DC5 expects each control to be described.\n\nThe idea: a control description is a claim the service auditor has to test and users have to rely on. If it does not say exactly what happens, neither can do their job. The service auditor cannot design a test for \"periodically\" or for \"best practices,\" and a user cannot judge whether the control covers its risk.\n\nThe rule: DC5 asks for the applicable Trust Services Criteria and the controls designed to meet them. Only controls actually implemented belong in the description, and each is described well enough to show:\n\n- **who** performs it,\n- **what** it is applied to,\n- **how** it works, and\n- **when** it operates.\n\nVague terms and statements of intent fail that standard:\n\n| Polar's statement | Who | What | How | When |\n|---|---|---|---|---|\n| Industry best practices and strong tools | No | Partly | No | No |\n| Security manager disables accounts not on HR's list each quarter | Yes | Yes | Yes | Yes |\n| Committed to allowing only authorized users | No | No | No | No |\n| Reviewed periodically by appropriate personnel | No | Yes | Partly | No |\n\nOnly the quarterly account review answers all four, so it is the statement the service auditor can evaluate and test. See [DC5 and DC6: Controls and CUECs](/isc/soc-engagements/the-system-description#dc5-and-dc6-controls-and-cuecs).",
+      "text": "A control description is a claim the service auditor tests and users rely on, so it must say exactly what happens.\n\nDC5 asks for the applicable Trust Services Criteria and the controls designed to meet them. Only implemented controls belong, each described to show:\n\n- **who** performs it,\n- **what** it is applied to,\n- **how** it works, and\n- **when** it operates.\n\nVague terms and statements of intent fail. Only the quarterly account review answers all four questions.\n\nSee [DC5 and DC6: Controls and CUECs](/isc/soc-engagements/the-system-description#dc5-and-dc6-controls-and-cuecs).",
       "followups": [
         "How would Polar rewrite the periodic review statement?",
         "Can a description list controls that are planned?",
         "Which DC criterion covers controls performed at a vendor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00679.mcq-explain-choices": 1,
-    "MCQ-ISC-00679.mcq-concept": 1,
+    "MCQ-ISC-00679.mcq-explain-choices": 2,
+    "MCQ-ISC-00679.mcq-concept": 2,
     "MCQ-ISC-00679.mcq-remember": 1
   }
 }

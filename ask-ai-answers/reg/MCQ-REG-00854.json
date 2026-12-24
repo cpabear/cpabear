@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00854.mcq-steps.v2",
+      "id": "MCQ-REG-00854.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Sort the payments.** $20,000 of dues to a §501(c)(6) business league; $5,000 to a §527 political action committee.\n2. **Ask the charitable question.** Neither recipient is a §501(c)(3) organization or another listed recipient, so neither payment is a charitable contribution.\n3. **Ask the business expense question for the dues.** Dues to a business league are an ordinary and necessary business expense, except for the share spent on lobbying.\n4. **Compute the lobbying share.** 25% × $20,000 = $5,000.\n5. **Compute the deductible dues.** $20,000 - $5,000 = $15,000.\n6. **Ask the business expense question for the PAC.** Political contributions are never deductible: $0.\n7. **Add them up.** $15,000 + $0 = $15,000.\n\nThe answer is $15,000.\n\nOn the exam, test each payment twice: is it a charitable contribution, and is it a business expense? A \"no\" to the first question does not settle the second.",
+      "text": "1. **Check for a charitable gift.** Neither the business league (§501(c)(6)) nor the political action committee is a qualifying charity, so neither payment is a contribution.\n2. **Test the dues as a business expense.** Dues are ordinary and necessary, except the lobbying share: 25% × $20,000 = $5,000.\n3. **Find the deductible dues.** $20,000 - $5,000 = $15,000.\n4. **Test the PAC payment.** Political contributions are never deductible: $0.\n\nThe answer is $15,000.",
       "followups": [
         "What if the association spent 40% of dues on lobbying?",
         "What if Grizzly gave the $5,000 to a §501(c)(3) charity?",
         "What if the association reported no lobbying at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00854.mcq-explain-choices": 2,
     "MCQ-REG-00854.mcq-concept": 2,
-    "MCQ-REG-00854.mcq-steps": 2
+    "MCQ-REG-00854.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "04780821b4c6",
   "answers": [
     {
-      "id": "MCQ-ISC-00723.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00723.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the objectives are incomplete; a tax objective must be added. Panda calculates, deposits, and files payroll taxes for 720 of its 900 clients, 80%, and that service creates liabilities and expense those clients record.\n\n**The objectives are incomplete; a tax objective must be added.** This is the answer. A SOC 1® description must cover the services likely to be relevant to user entities' internal control over financial reporting, and management's control objectives must be reasonable in the circumstances. Payroll taxes produce liabilities and expense in most clients' financial statements, so leaving the service out makes the description incomplete and the objectives not reasonable. Panda should describe the tax service and add an objective such as \"Controls provide reasonable assurance that payroll taxes are calculated, deposited, and filed accurately and on time,\" with related controls for the service auditor to evaluate and test.\n\n**The omission is acceptable, since taxes are a separate service line.** How management organizes its business does not decide the scope. The test is relevance to clients' financial reporting, and payroll taxes meet it.\n\n**The tax service belongs in a separate SOC 2® examination.** Payroll taxes affect user entities' financial statements, the subject of a SOC 1® report. A SOC 2® report addresses the trust services categories, such as security and availability, not controls over financial reporting.\n\n**The omission is acceptable if the clients' auditors are told of it.** Telling user auditors privately does not fix the report. The description itself must cover the service, or the opinion on fair presentation is modified.\n\nIf Panda refused to add the service and objective, the service auditor would modify the opinion on fair presentation, as it would have for Bear Co. in the chapter's comparison.",
+      "text": "The answer is that the objectives are incomplete; a tax objective must be added. Panda's tax service for 720 of its 900 clients creates liabilities and expense they record.\n\n**The objectives are incomplete; a tax objective must be added.** This is the answer. A SOC 1® description must cover services relevant to clients' financial reporting, with objectives reasonable in the circumstances. Panda should describe the service and add an objective on accurate, timely tax calculation, deposit, and filing.\n\n**The omission is acceptable, since taxes are a separate service line.** How management organizes its business does not decide scope. Relevance to financial reporting does.\n\n**The tax service belongs in a separate SOC 2® examination.** A SOC 2® report covers trust services categories such as security, not controls over financial reporting.\n\n**The omission is acceptable if the clients' auditors are told of it.** A private notice does not fix the report. The description must cover the service, or the opinion is modified.",
       "followups": [
         "How would the service auditor test the new tax objective?",
         "Would describing the service without an objective be enough?",
         "Who writes the control objectives in a SOC 1 report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00723.mcq-concept.v1",
+      "id": "MCQ-ISC-00723.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the judgment a SOC 1® comparison needs that a SOC 2® comparison does not: whether management's own control objectives fit the services.\n\nThe idea: in a SOC 1® engagement, management chooses the control objectives. The service auditor does not simply accept them. It asks whether they are reasonable in the circumstances, which means they must cover every service that produces amounts in clients' financial statements. A service left out of the description takes its control objective with it, and user auditors are left with no assurance about it.\n\nThe rule: a SOC 1® examination addresses controls likely to be relevant to user entities' internal control over financial reporting. The description must cover the services that feed clients' financial statements and the records behind them, and the objectives must be reasonable in the circumstances.\n\n| Panda's service | Affects clients' financial statements? | Needs an objective? |\n|---|---|---|\n| Payroll processing (900 clients) | Yes: wages and related records | Covered by five objectives |\n| Payroll tax calculation, deposit, and filing (720 clients) | Yes: payroll tax liabilities and expense | Yes, missing |\n\nThe chapter's Bear Co. comparison has the same facts in different numbers: Bear handled payroll taxes for 544 of 640 clients (85.0%), its six objectives had none for taxes, and the conclusion was \"not reasonable in the circumstances.\" Panda's 80% is the same finding. \"A separate service line\" is an internal label, not a reason to leave out a service that creates liabilities clients record. See [A Shorter SOC 1® Comparison: Bear Co.](/isc/soc-engagements/evaluating-the-system-description#a-shorter-soc-1-comparison-bear-co)",
+      "text": "In a SOC 1® engagement, management chooses the control objectives, but the service auditor asks whether they are reasonable in the circumstances. They must cover every service that produces amounts in clients' financial statements. Otherwise user auditors get no assurance about it.\n\nPanda's five objectives cover payroll processing. None covers payroll taxes, though Panda handles them for 80% of its clients, creating liabilities and expense clients record. \"A separate service line\" is only an internal label.\n\nSee [A Shorter SOC 1® Comparison: Bear Co.](/isc/soc-engagements/evaluating-the-system-description#a-shorter-soc-1-comparison-bear-co)",
       "followups": [
         "What other gaps did Bear Co.'s SOC 1 comparison find?",
         "Why doesn't a SOC 1 comparison check incidents?",
         "When could a service line stay out of the description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00723.mcq-explain-choices": 1,
-    "MCQ-ISC-00723.mcq-concept": 1,
+    "MCQ-ISC-00723.mcq-explain-choices": 2,
+    "MCQ-ISC-00723.mcq-concept": 2,
     "MCQ-ISC-00723.mcq-remember": 1
   }
 }

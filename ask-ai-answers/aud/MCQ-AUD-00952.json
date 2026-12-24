@@ -3,33 +3,33 @@
   "hash": "8ebf9f2a60b9",
   "answers": [
     {
-      "id": "MCQ-AUD-00952.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00952.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to explain them, without any requirement to quantify them. AU-C 265's written communication describes each significant deficiency or material weakness and explains its potential effects, but the auditor need not put a dollar amount on those effects.\n\n**Quantify them, because the letter must state their dollar amount.** AU-C 265 requires an explanation of the potential effects, not a quantification. The controller's request is understandable, but nothing in the standard makes a dollar estimate part of the letter.\n\n**Explain them, without any requirement to quantify them.** This is the answer. Potential effects are what the deficiency could let happen: here, mispriced inventory that could misstate inventory and cost of sales without being prevented, or detected and corrected, on a timely basis. The letter describes that exposure in words, as the sample does for its vendor master file deficiency, which explains that an employee could create a fictitious vendor and approve payments to it without giving any dollar estimate.\n\n**Omit them, because the audit found no misstatement from the deficiency.** The letter must explain the potential effects of each deficiency it reports. Severity turns on the reasonable possibility that a control will fail and on how large the resulting misstatement could be, not on whether a misstatement actually occurred, so finding none removes nothing from the letter.\n\n**Leave them for an oral discussion, because they cannot be measured.** A significant deficiency, with its potential effects, is communicated in writing. That the exposure is hard to measure in dollars is the reason quantification is not required, not a reason to move the explanation out of the letter.",
+      "text": "The answer is to explain them, without any requirement to quantify them. AU-C 265 requires the letter to explain potential effects, not put a dollar figure on them.\n\n**Quantify them, because the letter must state their dollar amount.** The standard asks only for an explanation, so no dollar estimate is required.\n\n**Explain them, without any requirement to quantify them.** This is the answer. Here: weak pricing controls could let mispriced inventory misstate inventory and cost of sales.\n\n**Omit them, because the audit found no misstatement from the deficiency.** Severity depends on what could go wrong, not on whether it did.\n\n**Leave them for an oral discussion, because they cannot be measured.** The effects must be in writing. Hard-to-measure effects are why no amount is required.",
       "followups": [
         "Why did the sample letter mention $1,150,000 of misstatements?",
         "What makes this deficiency significant if nothing was misstated?",
         "Who receives Polar's written communication?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00952.mcq-concept.v1",
+      "id": "MCQ-AUD-00952.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what \"potential effects\" means in the written communication of control deficiencies.\n\nThe idea: a control deficiency matters because of what it could allow, not only because of what it did. So the letter tells management and those charged with governance what could go wrong, in terms they can act on.\n\nThe rule under AU-C 265 is that the written communication includes a description of each significant deficiency or material weakness and an explanation of its potential effects. The chapter adds three points:\n\n- **What potential effects are:** the kinds of misstatements that might occur and not be prevented, or detected and corrected, on a timely basis, and the accounts or processes they could reach.\n- **No quantification required:** the auditor need not put a dollar amount on them. That exposure often cannot be measured in dollars.\n- **Severity does not depend on actual misstatements:** it turns on whether there is a reasonable possibility that controls will fail and how large the misstatement could be.\n\nThe sample letter shows both sides. It mentions the $1,150,000 of misstatements its reconciliation failure let through, because they show that failure mattered, but the vendor master file deficiency is described only in words, and the letter is complete without a dollar estimate.\n\nFor Polar, the letter should explain that weak controls over inventory pricing could let mispriced inventory misstate inventory and cost of sales. The controller's request for a dollar figure does not change the requirement, the absence of an actual misstatement does not remove the explanation, and it belongs in writing. See [Explaining Potential Effects](/aud/completing-the-audit-and-reporting/sample-audit-letters#explaining-potential-effects).",
+      "text": "A deficiency matters for what it could allow, not only what it did. So AU-C 265 requires the letter to describe each significant deficiency or material weakness and explain its potential effects.\n\nPotential effects are the misstatements that might not be prevented, or detected and corrected, in time, and the accounts they reach. No dollar amount is needed, and no actual misstatement is needed.\n\nSo Polar's letter explains the pricing risk in words. See [Explaining Potential Effects](/aud/completing-the-audit-and-reporting/sample-audit-letters#explaining-potential-effects).",
       "followups": [
         "How is a significant deficiency different from a material weakness?",
         "When must Polar's letter be sent?",
         "May the auditor choose to quantify effects anyway?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00952.mcq-explain-choices": 1,
-    "MCQ-AUD-00952.mcq-concept": 1,
+    "MCQ-AUD-00952.mcq-explain-choices": 2,
+    "MCQ-AUD-00952.mcq-concept": 2,
     "MCQ-AUD-00952.mcq-remember": 1
   }
 }

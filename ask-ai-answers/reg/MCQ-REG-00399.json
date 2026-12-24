@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00399.mcq-steps.v1",
+      "id": "MCQ-REG-00399.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount excluded from each payment.** 62.5% × $8,000 = $5,000, as the question also says. The other $8,000 - $5,000 = $3,000 of each payment was taxable.\n2. **Count the payments received.** 2020 through 2025: 6 payments.\n3. **Compute the investment recovered.** 6 × $5,000 = $30,000.\n4. **Compute the unrecovered investment.** $52,000 - $30,000 = $22,000.\n5. **Confirm nothing more is payable.** The annuity has no refund feature and payments stop at death, so the $22,000 is deductible on Sol's 2026 final return.\n6. **Check.** Of the 6 × $8,000 = $48,000 Sol received, $30,000 was excluded and 6 × $3,000 = $18,000 was taxed. The $30,000 excluded plus the $22,000 deduction equals his $52,000 investment, so in the end all of it comes back tax free.\n\nOn the exam, count the payments carefully: \"2020 through 2025\" is six years, not five.",
+      "text": "1. **Find the excluded amount.** 62.5% × $8,000 = $5,000 per payment.\n2. **Count payments.** 2020 through 2025 is six, not five.\n3. **Find the investment recovered.** 6 × $5,000 = $30,000.\n4. **Find what is left.** $52,000 - $30,000 = $22,000.\n5. **Deduct it.** The annuity has no refund feature and ends at death, so $22,000 is deductible on Sol's final return.",
       "followups": [
         "What if Sol had died after ten payments?",
         "What if the 2026 payment had arrived before he died?",
         "What if Sol had lived to receive twelve payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00399.mcq-explain-choices": 1,
     "MCQ-REG-00399.mcq-concept": 1,
-    "MCQ-REG-00399.mcq-steps": 1
+    "MCQ-REG-00399.mcq-steps": 2
   }
 }

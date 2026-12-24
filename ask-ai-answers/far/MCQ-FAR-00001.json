@@ -3,33 +3,33 @@
   "hash": "84a0aca8a66a",
   "answers": [
     {
-      "id": "MCQ-FAR-00001.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00001.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Grizzly appears liquid, but its heavy debt raises solvency concerns.\" The question asks you to judge two things separately: liquidity, the ability to meet obligations due in about the next year, and solvency, the ability to meet obligations over the long term.\n\n**Grizzly appears liquid, but its heavy debt raises solvency concerns.** This is the answer. Current assets of $800,000 cover current liabilities of $200,000 four times over, so the near-term bills are well covered. But total liabilities are $200,000 + $3,800,000 = $4,000,000, more than six times the $600,000 of equity. A lender looking years ahead would worry about Grizzly's ability to service that debt.\n\n**Grizzly appears solvent, but it may not meet its near-term obligations.** This reverses the two ideas. The near term is Grizzly's strength, and its capital structure is the weakness.\n\n**Grizzly lacks liquidity, because its long-term debt exceeds its current assets.** This measures liquidity against the wrong liabilities. The long-term debt is not due until Years 6 through 10, so it does not draw on current assets in the near term. Liquidity compares current assets with current liabilities.\n\n**Grizzly is liquid and solvent, because current assets far exceed current liabilities.** A strong current position supports liquidity only. Solvency depends on the mix of debt and equity, and Grizzly's debt is heavy.\n\nThe $90,000 of net income is there to distract: neither test uses it, and it does not change either conclusion.",
+      "text": "The answer is \"Grizzly appears liquid, but its heavy debt raises solvency concerns.\" Liquidity is about paying bills due in the next year or so. Solvency is about meeting obligations over the long term.\n\n**Grizzly appears liquid, but its heavy debt raises solvency concerns.** This is the answer. Current assets of $800,000 cover current liabilities of $200,000 four times. But total liabilities, $200,000 + $3,800,000 = $4,000,000, are more than six times the $600,000 of equity.\n\n**Grizzly appears solvent, but it may not meet its near-term obligations.** This is backward. The near term is Grizzly's strength, and its heavy debt is its weakness.\n\n**Grizzly lacks liquidity, because its long-term debt exceeds its current assets.** The long-term debt is not due until Years 6 through 10. Liquidity compares current assets with current liabilities.\n\n**Grizzly is liquid and solvent, because current assets far exceed current liabilities.** That supports liquidity only. Solvency depends on the mix of debt and equity.",
       "followups": [
         "Why doesn't net income change the conclusion?",
         "When does long-term debt become a current liability?",
         "Which ratios measure liquidity and solvency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00001.mcq-concept.v1",
+      "id": "MCQ-FAR-00001.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between liquidity and solvency, two judgments that financial statements help lenders and investors make.\n\n**Liquidity** is the ability to meet obligations as they come due in the near term, roughly the next year. It depends on how quickly assets turn into cash, so users compare current assets with current liabilities and look at cash flows from operations.\n\n**Solvency** is the ability to meet obligations over the long term, including paying interest and repaying debt as it matures. It depends on the capital structure, meaning how much of the assets are financed with debt rather than equity, and on the ability to generate cash year after year.\n\nThe two can point in opposite directions, and Grizzly shows exactly that:\n\n| Test | Grizzly's figures | Conclusion |\n|---|---|---|\n| Liquidity | $800,000 of current assets against $200,000 of current liabilities, four times over | Strong |\n| Solvency | $4,000,000 of total liabilities against $600,000 of equity, more than six times | Weak |\n\nGrizzly can pay this year's bills easily, yet a lender considering long-term credit would worry about the $3,800,000 due in Years 6 through 10. That is why the answer is that Grizzly appears liquid, but its heavy debt raises solvency concerns. The chapter's Polar Co. example in [Liquidity and Solvency](/far/introduction-and-conceptual-framework/introduction#liquidity-and-solvency) has the same pattern.",
+      "text": "**Liquidity** is the ability to meet obligations due in the near term, roughly the next year. Users compare current assets with current liabilities and look at operating cash flows.\n\n**Solvency** is the ability to meet obligations over the long term, including interest and repayment of debt. It depends on how much of the assets are financed with debt rather than equity, and on the ability to keep generating cash.\n\nThe two can point in opposite directions. Grizzly has current assets four times its current liabilities, but total liabilities more than six times its equity. So it looks liquid, while its solvency is a concern.\n\nSee [Liquidity and Solvency](/far/introduction-and-conceptual-framework/introduction#liquidity-and-solvency).",
       "followups": [
         "Can a company be solvent but not liquid?",
         "How do operating cash flows show liquidity?",
         "What does capital structure mean, exactly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00001.mcq-explain-choices": 1,
-    "MCQ-FAR-00001.mcq-concept": 1,
+    "MCQ-FAR-00001.mcq-explain-choices": 2,
+    "MCQ-FAR-00001.mcq-concept": 2,
     "MCQ-FAR-00001.mcq-remember": 1
   }
 }

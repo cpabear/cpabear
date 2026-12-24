@@ -3,16 +3,16 @@
   "hash": "d5963f593c3a",
   "answers": [
     {
-      "id": "MCQ-BAR-01794.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01794.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $755,000. A purchased capital asset is recorded at historical cost: the price plus the charges needed to place it in its intended location and condition for use.\n\n**$755,000.** The purchase price of $700,000, the $15,000 of legal fees and title search, and the $40,000 to demolish the old warehouse. Legal fees are professional fees, and the demolition is site preparation for the park, so both are part of the land's cost: $700,000 + $15,000 + $40,000 = $755,000.\n\n**$760,000.** This uses the appraiser's estimate of what land with equivalent service potential would cost. That is acquisition value, the measure for donated capital assets. Polar bought this land, so it records historical cost.\n\n**$767,000.** This adds the $12,000 of mowing and grounds maintenance to the correct $755,000. Those costs arise after the park is open and keep it running from day to day. They are operating expenses of the period, not costs of getting the land ready for use.\n\n**$780,000.** This adds the $25,000 of interest on the note to the correct $755,000. Interest is the cost of borrowing, not of the land. Under GASB 89, a government does not capitalize interest at all; it reports it as an expense in the government-wide statements. Businesses following FASB capitalize interest in some cases, which is where this mistake comes from.\n\n| Cost | Capitalized? |\n|---|---|\n| Purchase price | Yes |\n| Legal fees and title search | Yes |\n| Demolition to prepare the site | Yes |\n| Interest on the note | No, expense |\n| Mowing and maintenance | No, expense |",
+      "text": "The answer is $755,000. Purchased land is recorded at historical cost: the price plus the charges to get it ready for use.\n\n**$755,000.** This is the answer: $700,000 price + $15,000 legal fees and title search + $40,000 demolition to prepare the site.\n\n**$760,000.** This is the appraisal, an acquisition value. That measure is for donated assets, and Polar bought this land.\n\n**$767,000.** This adds the $12,000 of mowing, an operating expense after the park opened.\n\n**$780,000.** This adds the $25,000 of interest. Under GASB 89, a government expenses interest and never capitalizes it.",
       "followups": [
         "When is acquisition value used instead of historical cost?",
         "Would freight on purchased equipment be capitalized?",
         "How is the land purchase recorded in the General Fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01794.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01794.mcq-steps.v1",
+      "id": "MCQ-BAR-01794.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the measurement basis.** The land was purchased, so it is recorded at historical cost, not acquisition value.\n2. **Start with the price.** $700,000.\n3. **Add charges needed to make the land ready for use.** Legal fees and title search ($15,000) and demolition of the old warehouse as site preparation ($40,000): $700,000 + $15,000 + $40,000 = $755,000.\n4. **Exclude financing costs.** The $25,000 of interest is an expense under GASB 89.\n5. **Exclude costs after the asset is in use.** The $12,000 of mowing and maintenance is an operating expense.\n6. **Ignore the appraisal.** The $760,000 estimate is acquisition value, used only for donated assets.\n\nLand is $755,000. On the exam, ask of each cost: did it get the asset ready for use, or did it come after or pay for borrowing?",
+      "text": "1. **Start with the price.** The land was bought, so use historical cost: $700,000.\n2. **Add charges to prepare it.** $700,000 + $15,000 legal and title + $40,000 demolition = $755,000.\n3. **Leave out the rest.** The $25,000 of interest and $12,000 of mowing are expenses. The $760,000 appraisal matters only for donations.\n\nLand is $755,000.",
       "followups": [
         "What if the developer had donated the land instead?",
         "Where does the interest appear in the statement of activities?",
         "Would a survey of the parcel be capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01794.mcq-explain-choices": 1,
+    "MCQ-BAR-01794.mcq-explain-choices": 2,
     "MCQ-BAR-01794.mcq-concept": 1,
-    "MCQ-BAR-01794.mcq-steps": 1
+    "MCQ-BAR-01794.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00010.mcq-steps.v1",
+      "id": "MCQ-FAR-00010.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the declaration date.** December 20, Year 1. Declaring a cash dividend creates a liability and reduces retained earnings right then.\n2. **Find the effect on retained earnings for Year 1.** The declaration falls in Year 1, so retained earnings fall by $30,000 in the Year 1 statement of changes in stockholders' equity.\n3. **Find the payment date.** January 15, Year 2. Cash flows are reported when the cash moves.\n4. **Find the cash flow for Year 1.** No cash left in Year 1, so the outflow is $0. The $30,000 is a Year 2 financing outflow.\n5. **Set aside the distractors.** The record date, January 5, Year 2, and the $210,000 of net income change neither amount.\n6. **Answer in the order asked.** Retained earnings, then the cash flow: $30,000; $0.",
+      "text": "1. **Record the declaration.** It is in Year 1, so Year 1 retained earnings fall by $30,000.\n2. **Check the payment date.** January 15, Year 2, so the Year 1 financing outflow is $0.\n3. **Answer in the order asked.** Retained earnings, then cash flow: **$30,000; $0**.\n\nThe record date changes neither amount.",
       "followups": [
         "What does the Year 1 balance sheet show for the dividend?",
         "What entry records the payment on January 15?",
         "What if Polar had paid on December 28?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00010.mcq-explain-choices": 1,
     "MCQ-FAR-00010.mcq-concept": 1,
-    "MCQ-FAR-00010.mcq-steps": 1
+    "MCQ-FAR-00010.mcq-steps": 2
   }
 }

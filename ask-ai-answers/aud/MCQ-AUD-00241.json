@@ -3,33 +3,33 @@
   "hash": "0b6eed704389",
   "answers": [
     {
-      "id": "MCQ-AUD-00241.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00241.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is near the upper end, given the possible size. SAS 145 has the auditor place inherent risk on a spectrum by considering likelihood and magnitude together, and both do not have to be high.\n\n**Near the lower end, given the low likelihood.** This looks at likelihood alone. A fairly unlikely misstatement is not automatically a low risk when it would be several times materiality if it occurred.\n\n**Near the upper end, given the possible size.** This is the answer. Grizzly's standard terms make a cutoff error fairly unlikely, but the contract is worth several times materiality, so recording it in the wrong period would be a very large misstatement. A misstatement that is fairly unlikely but would be very large can be assessed near the top of the spectrum.\n\n**Near the upper end only if the likelihood is high.** This requires both dimensions to be high. The chapter says they need not be: a very large potential magnitude can place a fairly unlikely risk near the top.\n\n**Near the middle, after allowing for revenue controls.** This lets Grizzly's controls pull the assessment down. Inherent risk is assessed before considering any related controls, and SAS 145 requires control risk to be assessed separately.\n\nNote the word \"may\" in the question. Placing a risk on the spectrum is a judgment, and the question asks where the auditor may assess it, not where it must.",
+      "text": "The answer is near the upper end, given the possible size. SAS 145 weighs likelihood and magnitude together, and both do not have to be high.\n\n**Near the lower end, given the low likelihood.** This ignores magnitude. A misstatement several times materiality is not automatically low risk because it is unlikely.\n\n**Near the upper end, given the possible size.** This is the answer. A cutoff error is fairly unlikely, but it would be very large. That can place the risk near the top.\n\n**Near the upper end only if the likelihood is high.** High likelihood is not required. A very large magnitude can be enough.\n\n**Near the middle, after allowing for revenue controls.** Inherent risk is assessed before considering controls. Controls belong to control risk, which is assessed separately.",
       "followups": [
         "Would this cutoff risk be a significant risk?",
         "When is a possible misstatement too remote to be identified?",
         "How is control risk assessed for this contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00241.mcq-concept.v1",
+      "id": "MCQ-AUD-00241.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the spectrum of inherent risk. Under SAS 145, inherent risk is not simply high or low: the auditor places each risk somewhere on a spectrum from lower to higher, by considering two things together:\n\n- **Likelihood:** how probable a misstatement is\n- **Magnitude:** how large it could be if it occurred\n\nThe two are weighed together, and both do not have to be high. A risk that is quite likely and potentially large sits near the top. So can one that is fairly unlikely but would be very large if it occurred, in the way a house fire is unlikely in any given year but serious enough that no one ignores it.\n\nInherent risk is also assessed before considering any related controls. Controls come in through control risk, which SAS 145 requires the auditor to assess separately.\n\nGrizzly's contract shows the combination. Its standard terms make a cutoff error fairly unlikely, but the contract is worth several times materiality, so recording it in the wrong period would be very large. The magnitude can carry the assessment toward the top, so the auditor may assess this risk near the upper end, given the possible size. Where a risk falls matters: one close to the upper end is a significant risk, with extra requirements. See [Inherent Risk and the Inherent Risk Factors](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inherent-risk-and-the-inherent-risk-factors).",
+      "text": "Under SAS 145, inherent risk sits on a spectrum from lower to higher. The auditor places each risk by weighing two things together:\n\n- **Likelihood:** how probable a misstatement is\n- **Magnitude:** how large it could be if it occurred\n\nBoth need not be high. A fairly unlikely misstatement that would be very large can still sit near the top. Controls are ignored at this stage.\n\nA risk close to the upper end, as Grizzly's contract may be, is a significant risk with extra requirements.\n\nSee [Inherent Risk and the Inherent Risk Factors](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inherent-risk-and-the-inherent-risk-factors).",
       "followups": [
         "What extra work does a significant risk require?",
         "Why are controls left out of inherent risk?",
         "How do the inherent risk factors affect likelihood?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00241.mcq-explain-choices": 1,
-    "MCQ-AUD-00241.mcq-concept": 1,
+    "MCQ-AUD-00241.mcq-explain-choices": 2,
+    "MCQ-AUD-00241.mcq-concept": 2,
     "MCQ-AUD-00241.mcq-remember": 1
   }
 }

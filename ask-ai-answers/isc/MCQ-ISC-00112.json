@@ -3,33 +3,33 @@
   "hash": "2d984a5ba43b",
   "answers": [
     {
-      "id": "MCQ-ISC-00112.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00112.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is review of the code by someone other than the programmer. Tests confirm that a change does what it is supposed to do; they rarely reveal something extra it also does, especially when the extra effect is designed to stay below notice. A reviewer reading the code can see lines that have nothing to do with the requested interest calculation.\n\n**Acceptance criteria agreed in advance with the business owner.** Acceptance criteria say what the change must do, and the change met them: the business owner signed the acceptance. The hidden lines do something no criterion asks about, so testing against the criteria cannot reveal them.\n\n**Restriction of production access to the release manager.** Access restrictions stop unauthorized deployment, not unauthorized code inside an approved change. The release manager would deploy the change exactly as approved, hidden lines and all.\n\n**Monitoring of the application's logs after deployment.** Monitoring watches the system once the change is live, so by definition it cannot detect the code before deployment. And the transfers are built to look routine: fractions of a cent per customer would not stand out in normal logs.\n\n**Review of the code by someone other than the programmer.** This is the answer. An independent code review reads what the code actually does, so it can find logic no test was designed to look for. A reviewer comparing the change with the request (a new interest calculation) would ask why it also moves amounts to an account the programmer controls. That is why change control policies include code review by someone other than the developer.\n\nNotice how much passed: unit, integration, system, regression, and acceptance testing, plus the business owner's sign-off. The stem lists all of that to show what tests cannot do.",
+      "text": "The answer is review of the code by someone other than the programmer. Tests confirm that a change does what it should. They rarely reveal something extra it also does, especially when that is built to go unnoticed.\n\n**Acceptance criteria agreed in advance with the business owner.** Criteria say what the change must do, and it did that. No criterion asks about hidden transfers, so testing against them misses the code.\n\n**Restriction of production access to the release manager.** This stops unauthorized deployment, not bad code inside an approved change. The release manager would deploy the hidden lines with the rest.\n\n**Monitoring of the application's logs after deployment.** Monitoring starts after the change is live, so it cannot catch code before deployment.\n\n**Review of the code by someone other than the programmer.** This is the answer. A reviewer reads what the code actually does. They would ask why an interest calculation moves money to the programmer's account.",
       "followups": [
         "Why didn't regression testing catch the extra lines?",
         "Who should perform the code review?",
         "What would CI/CD use to require code review before merge?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00112.mcq-concept.v1",
+      "id": "MCQ-ISC-00112.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why code review is a separate change control policy, distinct from testing.\n\nThe idea in plain English: testing and review look at a change from opposite sides. Tests feed in inputs and check that the outputs are what the requirements expect. They answer, \"Does the change do what it should?\" A review reads the change itself. It answers, \"What does this code actually do, and does all of it belong?\" A change can pass every test and still contain logic that no one asked for, as long as that logic does not disturb the outputs the tests check.\n\nThe rule: among the change control policies the auditor tests, code review asks, \"Does someone other than the developer review the code?\"\n\n| Policy | What it addresses |\n|---|---|\n| Acceptance criteria | Whether the change meets the business's defined needs |\n| Code review | Whether the code contains anything that should not be there |\n| Access restrictions | Who can change production |\n| Logging and monitoring | What happens after deployment |\n\nApplied to Grizzly, the interest change passed every level of testing and the business owner accepted it. The added lines skim fractions of a cent from each customer's interest, amounts too small for the tests to flag. Acceptance criteria cannot catch what they do not ask about, access restrictions control who deploys rather than what is deployed, and monitoring works only after deployment. Only an independent review of the code, before deployment, reads the lines themselves and can spot logic unrelated to the request. See [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
+      "text": "Testing and code review look at a change from opposite sides. A test feeds in inputs and checks the outputs, asking \"Does the change do what it should?\" A review reads the code itself, asking \"What does this code do, and does all of it belong?\"\n\nSo a change can pass every test and still hold logic nobody asked for. That is why the auditor checks that someone other than the developer reviews the code. Grizzly's skimming amounts were too small for tests to flag, but the added lines are visible to a reviewer before deployment. See [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
       "followups": [
         "How would an auditor test the code review policy?",
         "Does code review replace segregation of duties?",
         "What evidence shows a code review happened?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00112.mcq-explain-choices": 1,
-    "MCQ-ISC-00112.mcq-concept": 1,
+    "MCQ-ISC-00112.mcq-explain-choices": 2,
+    "MCQ-ISC-00112.mcq-concept": 2,
     "MCQ-ISC-00112.mcq-remember": 1
   }
 }

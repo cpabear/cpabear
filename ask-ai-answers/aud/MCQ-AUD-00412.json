@@ -3,33 +3,33 @@
   "hash": "29d335aa1c0c",
   "answers": [
     {
-      "id": "MCQ-AUD-00412.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00412.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the control is not effectively designed, since unapproved credits exceed materiality. Credit memos that need no approval reached $450,000 in nine months, and $450,000 ÷ $300,000 = 1.5 times materiality. Even operating exactly as configured, the control leaves a material amount of credits authorized by no one.\n\n**It is not effectively designed, since unapproved credits exceed materiality.** This is the answer. The threshold leaves 810 of 900 credit memos (90%) and $450,000 of $1,000,000 (45%) unapproved. That is a design deficiency affecting the occurrence and accuracy of credit memos, and so of net revenue, with an opportunity for fraud through a stream of small credits.\n\n**It is effectively designed, because each unapproved credit memo is immaterial.** Small items add up. Whether a control is precise enough is judged against what it could let through in total, not one credit memo at a time.\n\n**It is effectively designed but has not operated as designed during the year.** The ERP enforces the threshold exactly as configured, and every credit memo over $1,000 shows the sales manager's approval. Nothing failed to operate; the weakness is the design.\n\n**It has not been implemented, because most credit memos were never approved.** The approval step exists and is used for every credit memo over $1,000, so it is implemented. Implementing a deficient design does not cure it.\n\nWith control risk at the maximum, the auditor analyzes credit memos by clerk, customer, and amount, looking for clusters just under $1,000.",
+      "text": "The answer is that the control is not effectively designed, since unapproved credits exceed materiality. Credits of $1,000 or less total $450,000, above materiality of $300,000.\n\n**It is not effectively designed, since unapproved credits exceed materiality.** This is the answer. Even working as configured, the control lets a material total post with no approval.\n\n**It is effectively designed, because each unapproved credit memo is immaterial.** Small items add up. Precision is judged by the total that can slip through.\n\n**It is effectively designed but has not operated as designed during the year.** Every credit memo over $1,000 was approved. The ERP did what it was set to do; the setting is the flaw.\n\n**It has not been implemented, because most credit memos were never approved.** The approval step exists and is used above $1,000, so it is implemented.",
       "followups": [
         "Why look for credit memos just under $1,000?",
         "How does this compare with Bear Co.'s $2,500 threshold?",
         "Which design question does this threshold fail?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00412.mcq-concept.v1",
+      "id": "MCQ-AUD-00412.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests precision measured in total: a threshold can make a control deficient even when every item below it is small.\n\nA control is effectively designed only if, operated as prescribed, it can prevent or detect a material misstatement. Precision asks whether it would catch a misstatement that matters, and the measure is what the control could let through in total, not item by item. A review threshold is a deliberate gap in the control's reach, so the question is how much passes through that gap.\n\nKodiak's numbers for January through September:\n\n| Credit memos | Count | Amount |\n|---|---:|---:|\n| $1,000 or less, posted without approval | 810 (90%) | $450,000 (45%) |\n| Over $1,000, approved by the sales manager | 90 | $550,000 |\n| Total | 900 | $1,000,000 |\n\nThe unapproved $450,000 is already 1.5 times materiality of $300,000, with three months still to go. So even operating exactly as configured, the control leaves a material amount of credits unauthorized. That is a design deficiency. It is not a deficiency in operation, since every credit over $1,000 was approved, and not a failure of implementation, since the approval step exists and is used.\n\nThe effect falls on the occurrence and accuracy of credit memos, and so of net revenue, and the threshold invites fraud through many small credits. Control risk stays at the maximum, and the auditor analyzes credit memos by clerk, customer, and amount. The credit memo threshold in the Bear Co. case's control C3 raises the same problem at $2,500. See [Walkthrough Notes: Sales Order SO-48213](/aud/internal-control/controls-in-business-processes#walkthrough-notes-sales-order-so-48213).",
+      "text": "A control is effectively designed only if it can prevent or detect a material misstatement. A review threshold is a deliberate gap. Judge it by the **total** that can pass through, not item by item.\n\nAt Kodiak, 810 memos, 90% of the count and $450,000 of the dollars, needed no approval in nine months. That is 1.5 times materiality, so this is a design deficiency affecting occurrence and accuracy of credits and net revenue. It also invites fraud through many small credits.\n\nSee [Walkthrough Notes: Sales Order SO-48213](/aud/internal-control/controls-in-business-processes#walkthrough-notes-sales-order-so-48213).",
       "followups": [
         "How does a threshold invite fraud through small credits?",
         "What substantive procedures respond to this deficiency?",
         "Is this a significant deficiency or a material weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00412.mcq-explain-choices": 1,
-    "MCQ-AUD-00412.mcq-concept": 1,
+    "MCQ-AUD-00412.mcq-explain-choices": 2,
+    "MCQ-AUD-00412.mcq-concept": 2,
     "MCQ-AUD-00412.mcq-remember": 1
   }
 }

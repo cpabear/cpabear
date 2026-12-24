@@ -3,16 +3,16 @@
   "hash": "241c51ed51f0",
   "answers": [
     {
-      "id": "MCQ-TCP-00924.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00924.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $450,000; $900,000. Only Jordan's half of the community property is included in his gross estate, but both halves take a new basis equal to their value at his death.\n\n**$0; $900,000.** This mixes up inclusion with the marital deduction. Jordan's half passes to Casey, so it qualifies for the marital deduction and bears no estate tax, but it is still included in his gross estate first. Inclusion is also what gives it a new basis.\n\n**$450,000; $600,000.** This applies the rule for spouses who hold property as joint tenants with right of survivorship: the decedent's half steps up to $450,000, and the survivor's half keeps its $150,000 cost. Community property gets a better result.\n\n**$450,000; $900,000.** This is the answer. Half of the $900,000 value, $450,000, is included in Jordan's estate. Both halves of community property step up, so Casey's basis is $450,000 for Jordan's half plus $450,000 for her own half, or $900,000.\n\n**$900,000; $900,000.** This includes the whole value in Jordan's estate, as if both halves could step up only if both were included. Casey owned half of the community property herself, so only Jordan's half is included, even though both halves step up.\n\n| | Community property | Spousal joint tenancy |\n|---|---:|---:|\n| Included in Jordan's gross estate | $450,000 | $450,000 |\n| Basis of Jordan's half | $450,000 | $450,000 |\n| Basis of Casey's own half | $450,000 | $150,000 |\n| Casey's total basis | $900,000 | $600,000 |",
+      "text": "The answer is $450,000; $900,000. Only Jordan's half of the community property is in the gross estate, but both halves step up to value at death.\n\n**$0; $900,000.** This confuses inclusion with the marital deduction. Jordan's half is included, then deducted because it passes to Casey.\n\n**$450,000; $600,000.** This uses the rule for spousal joint tenancy, where the survivor's half keeps its $150,000 cost.\n\n**$450,000; $900,000.** This is the answer. Half of $900,000 is included. Casey's basis is $450,000 for each half.\n\n**$900,000; $900,000.** This includes the whole value. Casey already owned half.",
       "followups": [
         "What if they held the stock as tenants by the entirety?",
         "Does the marital deduction affect Casey's basis?",
         "What if the stock had fallen in value instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00924.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00924.mcq-explain-choices": 1,
+    "MCQ-TCP-00924.mcq-explain-choices": 2,
     "MCQ-TCP-00924.mcq-concept": 1,
     "MCQ-TCP-00924.mcq-steps": 1
   }

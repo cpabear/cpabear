@@ -3,33 +3,33 @@
   "hash": "998fb99f953c",
   "answers": [
     {
-      "id": "MCQ-AUD-00709.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00709.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is unmodified; qualified. Opening inventory feeds this year's cost of sales and net income, not the year-end balance sheet, which the auditor supported in full. The possible effects are material but not pervasive, so only the opinion on results of operations and cash flows is qualified.\n\n**Unmodified; qualified.** This is the answer. The year-end balance sheet rests on the December 31, Year 1, count the auditor observed, so the opinion on financial position is unmodified. The unsupported opening inventory leaves Year 1 cost of sales, net income, and cash flows in doubt, so the opinion on results of operations and cash flows is qualified for the scope limitation.\n\n**Qualified; unmodified.** This reverses the effect. The balance sheet is the part the auditor has evidence for; the gap is in the statements that report the year's activity.\n\n**Qualified; qualified.** This qualifies the balance sheet as well. The scope limitation reaches only the statements that report the year's activity, and the auditor has sufficient appropriate evidence for every amount in the year-end balance sheet, so the opinion on financial position stays unmodified.\n\n**Unmodified; adverse.** An adverse opinion is for statements the auditor has found to be materially and pervasively misstated. Here the auditor lacks evidence, which is a scope limitation: a qualified opinion when the possible effects are material but not pervasive, and a disclaimer if they were pervasive.",
+      "text": "The answer is unmodified; qualified. Opening inventory affects this year's cost of sales and net income, not the year-end balance sheet.\n\n**Unmodified; qualified.** This is the answer. The observed year-end count supports the balance sheet. Results of operations and cash flows carry a material, not pervasive, scope limitation.\n\n**Qualified; unmodified.** This reverses it. The gap is in results of operations and cash flows, not the balance sheet.\n\n**Qualified; qualified.** The balance sheet is fully supported, so it needs no qualification.\n\n**Unmodified; adverse.** Adverse means a misstatement the auditor found that is material and pervasive. Missing evidence gives a qualified opinion, or a disclaimer if pervasive.",
       "followups": [
         "What if the possible effects were pervasive?",
         "How is \"pervasive\" different from \"material\" here?",
         "Could a current count reconciled back have avoided this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00709.mcq-concept.v1",
+      "id": "MCQ-AUD-00709.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a scope limitation on opening inventory affects the auditor's opinions. Two ideas combine.\n\n**Which statements are affected.** Cost of sales is beginning inventory plus purchases minus ending inventory, so unsupported opening inventory leaves this year's cost of sales, net income, and cash flows in doubt. It does not touch the year-end balance sheet, which rests on the year-end count the auditor observed. So the auditor can give different opinions on different statements.\n\n**How severe the modification is.** A lack of evidence is a scope limitation, so the choice is between a qualified opinion and a disclaimer, depending on whether the possible effects are pervasive. An adverse opinion is for a misstatement the auditor has found, not for missing evidence.\n\n| Possible effects | Financial position | Results of operations and cash flows |\n|---|---|---|\n| Material, not pervasive | Unmodified | Qualified |\n| Pervasive | Can still be unmodified | Disclaimer |\n\nPolar's new auditor could not get evidence about opening inventory from the predecessor or from Polar's records, but it observed the year-end count and supported every year-end balance sheet amount. The possible effects are material but not pervasive, confined to particular items rather than the statements as a whole. So the opinion is unmodified on financial position and qualified on results of operations and cash flows. See [Opening Inventory in a First-Year Audit](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#opening-inventory-in-a-first-year-audit).",
+      "text": "Unsupported opening inventory leaves this year's cost of sales, net income, and cash flows in doubt, but not the year-end balance sheet, which rests on the observed count. So the opinions can differ.\n\nMissing evidence is a scope limitation: qualified or disclaimed, depending on pervasiveness. An adverse opinion is for a found misstatement.\n\n| Possible effects | Financial position | Results of operations and cash flows |\n|---|---|---|\n| Material, not pervasive | Unmodified | Qualified |\n| Pervasive | Can still be unmodified | Disclaimer |\n\nPolar's possible effects are material but not pervasive: unmodified on financial position, qualified on results and cash flows. See [Opening Inventory in a First-Year Audit](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#opening-inventory-in-a-first-year-audit).",
       "followups": [
         "Why isn't an adverse opinion used for missing evidence?",
         "What sources could have supported the opening inventory?",
         "Does the balance sheet ever share the qualification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00709.mcq-explain-choices": 1,
-    "MCQ-AUD-00709.mcq-concept": 1,
+    "MCQ-AUD-00709.mcq-explain-choices": 2,
+    "MCQ-AUD-00709.mcq-concept": 2,
     "MCQ-AUD-00709.mcq-remember": 1
   }
 }

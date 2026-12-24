@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00088.mcq-concept.v1",
+      "id": "MCQ-BAR-00088.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests equivalent units of production, the tool process costing uses to count partly finished units.\n\nAt the end of a period, some units are only partly done. Counting them as whole units would overstate the work, and ignoring them would understate it. So process costing converts them to **equivalent units**: the number of whole units the work done would have completed. Two thousand units that are 30% converted represent the same conversion work as 600 finished units.\n\nMaterials and conversion are counted separately, because they are often added at different points:\n\n| | Materials (added at the start) | Conversion (added evenly) |\n|---|---:|---:|\n| Completed and transferred out | 10,000 | 10,000 |\n| Ending work in process, 2,000 units | 2,000 × 100% = 2,000 | 2,000 × 30% = 600 |\n| **Equivalent units** | **12,000** | **10,600** |\n\nEvery unit in process has all of its materials, since they go in at the start, but only 30% of its conversion.\n\nThe Tinting Department opened in March, so it had no beginning work in process. That is why the weighted average and FIFO methods agree here: they differ only in how they treat beginning inventory. Equivalent units of conversion are 10,600. See [Process Costing](/bar/business-analysis-historical/costing-methods#process-costing).",
+      "text": "**Equivalent units** restate partly finished units as whole units of work. So 2,000 units that are 30% converted equal 600 finished units.\n\nMaterials and conversion are counted separately, because they are added at different times:\n\n| | Materials | Conversion |\n|---|---:|---:|\n| Completed | 10,000 | 10,000 |\n| Ending work in process | 2,000 | 600 |\n| Equivalent units | 12,000 | 10,600 |\n\nWith no beginning work in process, weighted average and FIFO give the same result.\n\nSee [Process Costing](/bar/business-analysis-historical/costing-methods#process-costing).",
       "followups": [
         "How is a cost per equivalent unit computed?",
         "Why do the two methods differ with beginning inventory?",
         "When is process costing used instead of job order?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00088.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00088.mcq-explain-choices": 1,
-    "MCQ-BAR-00088.mcq-concept": 1,
+    "MCQ-BAR-00088.mcq-concept": 2,
     "MCQ-BAR-00088.mcq-steps": 1
   }
 }

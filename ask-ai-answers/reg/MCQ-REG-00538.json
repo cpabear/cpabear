@@ -3,33 +3,33 @@
   "hash": "eb70a64e7ee6",
   "answers": [
     {
-      "id": "MCQ-REG-00538.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00538.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Cy, whose wife buys Polar Co. stock in her own account on November 20. The wash sale rule looks beyond the taxpayer's own account: a purchase of substantially identical stock by the taxpayer's spouse, or by a corporation the taxpayer controls, triggers it just as the taxpayer's own purchase does. Cy's wife bought 10 days after his sale, inside the window, so his loss is disallowed.\n\n**Ana, who buys Polar stock on December 20.** December 20 is 40 days after November 10. The window closes 30 days after the sale, on December 10, so Ana's loss is allowed.\n\n**Ben, who buys Bear Co. stock on November 12.** Stock of a different company is ordinarily not substantially identical, even a competitor's in the same industry. Ben can sell Polar at a loss, buy Bear right away, and still deduct the loss.\n\n**Cy, whose wife buys Polar stock on November 20.** This is the answer. A spouse's purchase counts as Cy's own.\n\n**Di, who had bought more Polar shares on September 25.** The window also reaches back 30 days, to October 11. September 25 is 46 days before the sale, outside it, so the earlier purchase does not make a wash sale.\n\nThe window for a November 10, 2026, sale runs from October 11 through December 10, 2026. Ana and Di bought identical stock outside the window, Ben bought inside the window but not identical stock, and only Cy's household bought identical stock inside it.",
+      "text": "The answer is Cy, whose wife buys Polar Co. stock in her own account on November 20. A purchase by the spouse counts as the taxpayer's own, and hers came 10 days after the sale.\n\n**Ana, who buys Polar stock on December 20.** That is 40 days after the sale. The window closes on December 10.\n\n**Ben, who buys Bear Co. stock on November 12.** A different company's stock is ordinarily not substantially identical.\n\n**Cy, whose wife buys Polar stock on November 20.** This is the answer. It is identical stock, bought inside the window by his spouse.\n\n**Di, who had bought more Polar shares on September 25.** The window reaches back only to October 11. September 25 is 46 days before the sale.",
       "followups": [
         "What if Ana had bought on December 10 instead?",
         "Would a purchase by Cy's controlled corporation count?",
         "What if Cy's wife bought fewer shares than Cy sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00538.mcq-concept.v1",
+      "id": "MCQ-REG-00538.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who and what the wash sale rule reaches.\n\nThe idea is that a taxpayer should not claim a loss while his household keeps the same investment. So a loss on stock is disallowed when substantially identical stock is acquired within 30 days before or after the sale, and the rule counts purchases by the taxpayer's spouse, or by a corporation the taxpayer controls, as the taxpayer's own. It also reaches purchases inside the taxpayer's IRA.\n\nTwo limits keep the rule from going too far:\n\n- **Timing.** Only purchases within the 61-day window count. For a November 10, 2026, sale, that is October 11 through December 10.\n- **Identity.** Only substantially identical stock counts. Stock of a different company ordinarily is not, even a competitor's in the same industry.\n\n| Taxpayer | Purchase | Inside window? | Substantially identical? | Loss |\n|---|---|---|---|---|\n| Ana | Polar, December 20 | No (40 days after) | Yes | Allowed |\n| Ben | Bear Co., November 12 | Yes | No | Allowed |\n| Cy | Polar, by his wife, November 20 | Yes | Yes | Disallowed |\n| Di | Polar, September 25 | No (46 days before) | Yes | Allowed |\n\nOnly Cy's loss is disallowed. See [Partial Replacements and Purchases by a Spouse](/reg/taxation-of-individuals/loss-limitations#partial-replacements-and-purchases-by-a-spouse).",
+      "text": "A loss on stock is disallowed when substantially identical stock is acquired within 30 days before or after the sale. Purchases by the taxpayer's spouse, a corporation the taxpayer controls, or the taxpayer's IRA count too.\n\nTwo things limit the rule:\n\n- **Timing.** For a November 10 sale, the window is October 11 through December 10.\n- **Identity.** A different company's stock is ordinarily not substantially identical.\n\nOnly Cy's household bought identical stock inside the window. See [Partial Replacements and Purchases by a Spouse](/reg/taxation-of-individuals/loss-limitations#partial-replacements-and-purchases-by-a-spouse).",
       "followups": [
         "What happens when the replacement is bought inside an IRA?",
         "Is Cy's disallowed loss lost for good?",
         "How is the window counted across a year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00538.mcq-explain-choices": 1,
-    "MCQ-REG-00538.mcq-concept": 1,
+    "MCQ-REG-00538.mcq-explain-choices": 2,
+    "MCQ-REG-00538.mcq-concept": 2,
     "MCQ-REG-00538.mcq-remember": 1
   }
 }

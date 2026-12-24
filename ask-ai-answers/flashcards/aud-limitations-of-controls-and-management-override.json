@@ -6,9 +6,9 @@
       "hash": "e858a8b6cfd9",
       "answers": [
         {
-          "id": "aud-limitations-of-controls-and-management-override.inherent-limitations.card-plain.v1",
+          "id": "aud-limitations-of-controls-and-management-override.inherent-limitations.card-plain.v2",
           "preset": "card-plain",
-          "text": "Any rule that people carry out can fail the way people fail. They misjudge. They get tired and misread. Two of them can agree to cheat. The boss can say, \"Just this once.\" And nobody will pay a guard $40,000 a year to protect a box of pens.\n\n\"Inherent\" means built in. Buying better software or writing a longer manual does not make these go away, because each comes from people or from the plain fact that money is limited. The best a company can do is to make failures rare and catch them early, and that is why controls give reasonable assurance and no more.",
+          "text": "\"Inherent\" means built in. People misjudge and make mistakes. Two can team up to cheat. A boss can override a rule. And no company spends more on a control than the risk is worth.\n\nBetter design cannot remove these, so controls give only reasonable assurance.",
           "followups": [
             "Which limitation does segregation of duties not solve?",
             "How do small companies cope with these limits?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-limitations-of-controls-and-management-override.inherent-limitations.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.inherent-limitations.card-plain": 2,
         "aud-limitations-of-controls-and-management-override.inherent-limitations.card-example": 1,
         "aud-limitations-of-controls-and-management-override.inherent-limitations.card-matters": 1
       }
@@ -77,9 +77,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-matters.v1",
+          "id": "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each limitation leaves a different gap, so naming the wrong one leads to the wrong repair. After a theft by two employees, adding a third signature may help, while retraining the staff will not. After a misread report, training or a clearer screen helps, while an investigation only frightens people.\n\nFor an auditor, the label changes how far the doubt spreads. A misread report is one mistake. A vice president who skips approvals has shown what they are willing to do, and every estimate and entry that person touched needs a second look. Treating that as \"an error\" would leave the bank relying on the rest of their work.",
+          "text": "The wrong label leads to the wrong fix. A third signature may help against collusion, while training helps a misreading. It also changes how far doubt spreads for the auditor. A vice president who skips approvals raises questions about every estimate and entry that person touched.",
           "followups": [
             "What does override say about management's integrity?",
             "How can rotation of duties help with collusion?",
@@ -92,7 +92,7 @@
       "versions": {
         "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-example": 1,
-        "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-matters": 1
+        "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-matters": 2
       }
     },
     {
@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.owner-manager-review.card-matters.v1",
+          "id": "aud-limitations-of-controls-and-management-override.owner-manager-review.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"The owner checks everything\" is the sentence auditors of small businesses hear most, and it is easy to write it down as a strength and move on.\n\nThe person most likely to be misled by a small company's statements is its banker, and the person with the most to gain from misleading the banker is the owner. An auditor who counts only the good side may skip the very work that would find held invoices or personal expenses charged to the business. The report then backs up the owner's version of events, and the loan is priced on profits that were moved from one year to the next.",
+          "text": "It is tempting to list owner review as a strength and stop there. But the owner gains most from misleading a lender. An auditor who sees only the benefit may skip work that finds held invoices or personal expenses, and the bank lends on shifted profits.",
           "followups": [
             "Which procedures address the owner's ability to override?",
             "What evidence comes from outside a small company?",
@@ -139,7 +139,7 @@
       "versions": {
         "aud-limitations-of-controls-and-management-override.owner-manager-review.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.owner-manager-review.card-example": 1,
-        "aud-limitations-of-controls-and-management-override.owner-manager-review.card-matters": 1
+        "aud-limitations-of-controls-and-management-override.owner-manager-review.card-matters": 2
       }
     },
     {
@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.level-of-risk.card-matters.v1",
+          "id": "aud-limitations-of-controls-and-management-override.level-of-risk.card-matters.v2",
           "preset": "card-matters",
-          "text": "The level decides the size of the response. Treat a corrupt tone at the top as a problem with one account, and the auditor adds 20 invoices to the revenue sample while the same executives shave the bad debt estimate and leave a lawsuit out of the notes.\n\nThe opposite mistake wastes money. If a weak split of duties in one sales office leads the auditor to test everything more heavily, the client pays for weeks of extra work and the sales office still gets no special attention. People who rely on the statements are protected when broad risks get broad answers and narrow ones get aimed answers.",
+          "text": "The level decides the response. A weak tone at the top treated as a one-account problem gets a bigger revenue sample while estimates and lawsuit notes go unchecked. A narrow weakness treated as broad wastes hours everywhere and may still miss the sales office that needs attention.",
           "followups": [
             "What makes a weakness pervasive?",
             "How does the auditor judge how significant a weakness is?",
@@ -186,7 +186,7 @@
       "versions": {
         "aud-limitations-of-controls-and-management-override.level-of-risk.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.level-of-risk.card-example": 1,
-        "aud-limitations-of-controls-and-management-override.level-of-risk.card-matters": 1
+        "aud-limitations-of-controls-and-management-override.level-of-risk.card-matters": 2
       }
     },
     {
@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.override-always-present.card-example.v1",
+          "id": "aud-limitations-of-controls-and-management-override.override-always-present.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Trust owns a parking garage and rents all of it to the city for $50,000 a month. The auditor concludes that the presumed fraud risk in revenue does not apply and writes down why.\n\nA new team member asks, \"Then can we drop the override work too? The manager has been there 30 years without a problem.\"\n\nThe answer is no. The manager could still charge personal repairs to the trust or set aside too little for a bill it knows is coming. So the team tests year-end entries, compares last year's estimates with what happened, and asks about any odd transaction. With a low level of risk the work may be brief, but it is done.",
+          "text": "Koala Trust rents a garage to the city for $50,000 a month, so the auditor rebuts the presumed revenue fraud risk and documents why.\n\nOverride cannot be dropped, even though the manager has 30 clean years. The team still tests year-end entries, checks estimates for bias, and asks about unusual transactions. Low risk means less work, not none.",
           "followups": [
             "How does low risk affect the extent of the work?",
             "What entries would the auditor pick at Koala?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.override-always-present.card-plain": 1,
-        "aud-limitations-of-controls-and-management-override.override-always-present.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.override-always-present.card-example": 2,
         "aud-limitations-of-controls-and-management-override.override-always-present.card-matters": 1
       }
     },
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-matters.v1",
+          "id": "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-matters.v2",
           "preset": "card-matters",
-          "text": "Calling an override a deficiency lets the wrong person off. The report says \"strengthen the vendor process,\" the staff get training, and the CEO signs off on the training plan.\n\nSeeing it for what it is changes how much of the audit can be trusted. The auditor stops leaning on anything that depends on that executive's word and looks for evidence from outside. Mistaking it the other way has a cost too: treating a vacant position as a sign of fraud sets off suspicion and expense when all that was needed was a job posting. A lender would want to know which of the two it is dealing with.",
+          "text": "Calling an override a deficiency leads to staff training while the executive who bypassed the control goes unchallenged. Seeing an override means the auditor cannot rely on that person's word and needs outside evidence. The reverse mistake also costs: treating a vacant position as fraud raises needless suspicion.",
           "followups": [
             "What is management intervention?",
             "When does a deficiency become a material weakness?",
@@ -327,7 +327,7 @@
       "versions": {
         "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-example": 1,
-        "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-matters": 1
+        "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-matters": 2
       }
     },
     {
@@ -476,9 +476,9 @@
       "hash": "eef1f466cc0b",
       "answers": [
         {
-          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-plain.v1",
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-plain.v2",
           "preset": "card-plain",
-          "text": "Suppose a friend offers to sell you a car through three companies, asks you not to mention it to your spouse, talks only about how it will look on your tax return, and it turns out that the seller is his cousin. You would keep your wallet closed.\n\nEach sign here is the same. A real deal is usually as simple as it can be, gets discussed, is about the thing being bought, and has a real party on the other side. When it is tangled, quiet, all about the accounting, and done with a relative or an empty shell, the reason for it is probably one that nobody wants to state.",
+          "text": "A normal deal is fairly simple, openly discussed, done for its business value, and made with a real outside party.\n\nBe wary when it is needlessly complex, barely discussed with the board, focused on how it looks in the accounts, or with a related party or empty shell. It may hide its real purpose.",
           "followups": [
             "What makes a counterparty lack substance?",
             "Can an unusual transaction be legitimate?",
@@ -513,7 +513,7 @@
         }
       ],
       "versions": {
-        "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-plain": 2,
         "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-example": 1,
         "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-matters": 1
       }
@@ -535,9 +535,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.held-invoices.card-example.v1",
+          "id": "aud-limitations-of-controls-and-management-override.held-invoices.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. closes its books on December 31, Year 1. Its owner tells the clerk to leave a $15,000 legal bill for November in the drawer. Cub reports pretax income of $140,000 for Year 1 and $125,000 for Year 2, when the bill is paid and expensed.\n\nPut the bill where it belongs:\n\n- Year 1: $140,000 - $15,000 = **$125,000**\n- Year 2: $125,000 + $15,000 = **$140,000**\n\nCub's statements showed profit slipping from Year 1 to Year 2, when it was really growing. The total, $265,000, never changed, yet the trend was backward. The auditor finds the bill by reading payments made in January and asking what period each was for.",
+          "text": "Cub Co. holds a $15,000 legal bill for November, Year 1, until Year 2. It reports pretax income of $140,000 for Year 1 and $125,000 for Year 2.\n\nCorrected, Year 1 is $140,000 - $15,000 = **$125,000**, and Year 2 is $125,000 + $15,000 = **$140,000**. Profit was actually rising, not falling. Reviewing January payments finds bills like this.",
           "followups": [
             "What correcting entry would Year 1 need?",
             "What if the bill had been estimated and accrued?",
@@ -561,7 +561,7 @@
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.held-invoices.card-plain": 1,
-        "aud-limitations-of-controls-and-management-override.held-invoices.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.held-invoices.card-example": 2,
         "aud-limitations-of-controls-and-management-override.held-invoices.card-matters": 1
       }
     },
@@ -664,9 +664,9 @@
       "hash": "e6afb2716734",
       "answers": [
         {
-          "id": "aud-limitations-of-controls-and-management-override.suspicious-entries.card-plain.v1",
+          "id": "aud-limitations-of-controls-and-management-override.suspicious-entries.card-plain.v2",
           "preset": "card-plain",
-          "text": "A forged note often gives itself away by small things: odd paper, the wrong ink, a signature too careful to be real. False entries have habits too.\n\nThey go into accounts nobody watches. They come from someone who has no business making entries, such as the CFO. They appear late, with a description like \"adjust.\" Their amounts are too neat, since invented numbers tend to be round and real ones rarely are. And they sometimes lack an account number, because the person did not know where to put them. Most entries with one of these signs are innocent. An entry with four of them deserves a conversation.",
+          "text": "False entries often look odd. They hit rarely used accounts, come from people who do not usually enter them (such as the CFO), appear at period-end with vague descriptions, use neat round numbers, or lack account numbers.\n\nOne sign alone is usually innocent. Several together deserve follow-up.",
           "followups": [
             "How do auditors search for these signs?",
             "What does the auditor do with a flagged entry?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "aud-limitations-of-controls-and-management-override.suspicious-entries.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.suspicious-entries.card-plain": 2,
         "aud-limitations-of-controls-and-management-override.suspicious-entries.card-example": 1,
         "aud-limitations-of-controls-and-management-override.suspicious-entries.card-matters": 1
       }
@@ -770,9 +770,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps.v1",
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start with the opening balance:** $500,000, which the auditor agrees to last year's closing figure.\n2. **Add the listed activity** to see what balance the listing supports: $500,000 + $2,300,000 = $2,800,000.\n3. **Compare with the trial balance:** $2,950,000 - $2,800,000 = **$150,000** that the listing does not explain.\n4. **Read the direction.** The trial balance is higher, so the listing may be missing entries that net to a $150,000 increase, or it may include decreases that never posted.\n\nThe auditor resolves this before selecting anything. The slip to avoid is going ahead with the listing and treating the $150,000 as something to look at later, since the missing entries could be the ones that matter most.",
+          "text": "1. **Start with the opening balance:** $500,000, agreed to last year's closing figure.\n2. **Add listed activity:** $500,000 + $2,300,000 = $2,800,000.\n3. **Compare with the trial balance:** $2,950,000 - $2,800,000 = **$150,000** unexplained.\n4. **Read the direction:** the listing may be missing net increases, or include decreases that never posted.\n\nResolve the gap before choosing entries to test, because the missing ones may matter most.",
           "followups": [
             "What if the trial balance had been lower?",
             "How would the auditor track down the missing entries?",
@@ -796,7 +796,7 @@
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-plain": 1,
-        "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps": 1,
+        "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps": 2,
         "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-matters": 1
       }
     },
@@ -911,9 +911,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-example.v1",
+          "id": "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. set aside $90,000 for bad debts last year and lost $125,000. The main reason was a customer whose plant burned down in August, long after the statements were issued. No one could have known. Last year's statements were **not misstated**, and the extra $35,000 is a cost of this year.\n\nBear Co. also set aside $90,000 and lost $125,000. But a letter in its files shows that the customer had filed for bankruptcy before the statements were issued, and the credit manager had told the CFO.\n\nThe numbers are the same. Bear's estimate ignored known facts, so last year's statements may well have been wrong, and the auditor has a bigger question about the CFO.",
+          "text": "Polar Inc. reserved $90,000 for bad debts and lost $125,000 because a customer's plant burned after the statements were issued. No one could have known, so last year was not misstated.\n\nBear Co. had the same figures, but its files showed the customer had already filed for bankruptcy. Ignoring known facts suggests last year was wrong.",
           "followups": [
             "What would Bear have to do about last year's statements?",
             "What if the CFO had never seen the letter?",
@@ -937,7 +937,7 @@
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-plain": 1,
-        "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-example": 2,
         "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-matters": 1
       }
     },
@@ -993,9 +993,9 @@
       "hash": "9bdc08b8123c",
       "answers": [
         {
-          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-plain.v1",
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-plain.v2",
           "preset": "card-plain",
-          "text": "Management will have a story about why Bear sold the plant. The story is where the auditor starts, but it comes from the people who would benefit from the gain, so it needs checking three ways.\n\nDoes the contract say the same thing as the story? Did the people whose approval was required really give it? And can the buyer pay? The last question matters because Bear got a promise, not cash. If the buyer has nothing except the plant it just bought, the \"sale\" is little more than handing over the keys and hoping. In that case, there may be no real sale and no real gain.",
+          "text": "Management's explanation comes from people who benefit from the gain, so check it three ways. Do the documents match the story? Did the right people approve? Can the buyer pay?\n\nThe last matters most here, since Bear got only a promise. A buyer with no means to pay suggests no real sale.",
           "followups": [
             "What makes a buyer unable to pay?",
             "What if the board approved the sale afterward?",
@@ -1030,7 +1030,7 @@
         }
       ],
       "versions": {
-        "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-plain": 2,
         "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-example": 1,
         "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-matters": 1
       }
@@ -1111,9 +1111,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.heightened-override-response.card-matters.v1",
+          "id": "aud-limitations-of-controls-and-management-override.heightened-override-response.card-matters.v2",
           "preset": "card-matters",
-          "text": "Doing more of the same is the usual mistake. If the founder can direct what goes into the files, then 70 invoices from the files say no more than 20 did. The kind of evidence has to change, not just the amount.\n\nTiming matters for a plain reason. A receivable confirmed in October tells nobody about a sale invented in December. An auditor who raises the risk on paper and keeps the old procedures has written down a warning and ignored it. When the growth turns out to be false, investors will ask why someone who knew there was a danger looked in the same place as before.",
+          "text": "Doing more of the same is the usual mistake. If a founder can control what goes into the files, more invoices from those files prove little. The evidence must change in kind, such as outside confirmations, and in timing, since work done in October misses a sale faked in December.",
           "followups": [
             "What makes procedures unpredictable?",
             "How does higher risk affect the review of estimates?",
@@ -1126,7 +1126,7 @@
       "versions": {
         "aud-limitations-of-controls-and-management-override.heightened-override-response.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.heightened-override-response.card-example": 1,
-        "aud-limitations-of-controls-and-management-override.heightened-override-response.card-matters": 1
+        "aud-limitations-of-controls-and-management-override.heightened-override-response.card-matters": 2
       }
     },
     {
@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.fraud-documentation.card-example.v1",
+          "id": "aud-limitations-of-controls-and-management-override.fraud-documentation.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' audit file on fraud has five short parts.\n\n- The team met on October 3 and **decided** that year-end sales to dealers were the main worry.\n- **Risks:** dealer sales recorded early, and management override.\n- **Responses:** for the first, read shipping papers for 40 late December sales; for the second, test entries and review estimates and unusual deals.\n- **Results:** entries were chosen by three filters, listed in the file. Thirty-one were tested, and one, for $22,000, lacked support and was reversed.\n- **Communications:** the $22,000 was discussed with the controller on February 2 and the audit committee on February 11.\n\nSomeone who never met the team could repeat the work.",
+          "text": "Panda Industries' file records that the team worried about early dealer sales. It lists the fraud risks: early sales and management override. It links each to a response, such as reading shipping papers. It shows how journal entries were picked and what testing found, including an unsupported $22,000 entry. It records telling the controller and audit committee.\n\nSomeone new could follow the work.",
           "followups": [
             "What if no fraud risks beyond override were identified?",
             "Should the file explain why the entry lacked support?",
@@ -1158,9 +1158,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.fraud-documentation.card-matters.v1",
+          "id": "aud-limitations-of-controls-and-management-override.fraud-documentation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Years may pass before anyone asks. By then, the senior who picked the entries has left, and the partner remembers only that \"we looked at that.\" If the file does not say which entries were chosen and why, a reviewer, a regulator, or a court will tend to conclude that the work was not done.\n\nWriting it down improves the audit while it is happening, too. A manager who has to write the response next to each risk notices when one is blank. That blank is where a misstatement would have passed through to investors, and it can still be filled in February. After the report is out, it cannot.",
+          "text": "Years later, the people who picked the entries may be gone. If the file does not show what was done and why, a reviewer or court may conclude it was not done. Writing responses beside each risk also exposes a blank one while there is still time to fill it.",
           "followups": [
             "What does linking responses to risks mean in practice?",
             "Which communications about fraud are documented?",
@@ -1172,8 +1172,8 @@
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.fraud-documentation.card-plain": 1,
-        "aud-limitations-of-controls-and-management-override.fraud-documentation.card-example": 1,
-        "aud-limitations-of-controls-and-management-override.fraud-documentation.card-matters": 1
+        "aud-limitations-of-controls-and-management-override.fraud-documentation.card-example": 2,
+        "aud-limitations-of-controls-and-management-override.fraud-documentation.card-matters": 2
       }
     }
   ]

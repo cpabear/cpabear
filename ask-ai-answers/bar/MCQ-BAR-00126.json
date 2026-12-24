@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00126.mcq-concept.v1",
+      "id": "MCQ-BAR-00126.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question combines process costing with variable costing. The costing method decides which costs go into each equivalent unit, and process costing decides how many equivalent units the ending work in process holds.\n\n**What goes into conversion cost.** Variable costing inventories only variable manufacturing costs, so Freezing's conversion cost is direct labor plus variable overhead: ($70,000 + $30,000) ÷ 20,000 = $5.00 per equivalent unit. The $50,000 of fixed overhead is a period cost, expensed in September.\n\n**How much is in ending work in process.** Transferred-in cost is treated like a material added at the start, so each gallon in process has all of it. Conversion is only 50% done.\n\n| Ending work in process | Equivalent units | Cost per unit | Amount |\n|---|---:|---:|---:|\n| Transferred in | 4,000 | $15.00 | $60,000 |\n| Conversion | 2,000 | 5.00 | 10,000 |\n| Total | | | $70,000 |\n\nUnder absorption costing, conversion would include the fixed overhead, ($70,000 + $30,000 + $50,000) ÷ 20,000 = $7.50 per equivalent unit, and ending work in process would be $60,000 + $15,000 = $75,000. The $5,000 difference is the fixed overhead that absorption costing would carry in the unfinished gallons. See [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing).",
+      "text": "The costing method decides which costs go into each unit. Process costing decides how many equivalent units the ending work in process holds.\n\nVariable costing inventories only variable manufacturing costs, here direct labor and variable overhead. Fixed overhead is a period cost. Transferred-in cost is like a material added at the start, so every gallon in process has all of it. Conversion counts only as far as the work is done.\n\nSee [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing).",
       "followups": [
         "Does variable costing change the equivalent unit counts?",
         "Why can Polar use variable costing only internally?",
         "Is the transferred-in cost also variable costs only?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00126.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00126.mcq-explain-choices": 1,
-    "MCQ-BAR-00126.mcq-concept": 1,
+    "MCQ-BAR-00126.mcq-concept": 2,
     "MCQ-BAR-00126.mcq-steps": 1
   }
 }

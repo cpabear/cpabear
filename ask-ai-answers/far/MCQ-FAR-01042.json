@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01042.mcq-concept.v1",
+      "id": "MCQ-FAR-01042.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what belongs in current assets and at what amount.\n\n**The idea.** Current assets are the resources a company can draw on to pay its bills over the coming year. Lenders read the total as a measure of liquidity, so it should hold only items that will really be available, at the amounts the company expects to realize.\n\n**The rule.** Current assets are expected to be converted to cash, sold, or consumed within one year (or the operating cycle, if longer), and they are listed in order of liquidity: cash and cash equivalents, short-term investments such as trading securities, accounts receivable net of the allowance for credit losses, inventories, and prepaid expenses. Cash restricted for a long-term purpose is not a current asset, even though it is cash.\n\n**Applied here.** Grizzly's current assets are:\n\n| Item | Amount |\n|---|---:|\n| Cash in checking | $95,000 |\n| Trading securities | 45,000 |\n| Accounts receivable, net ($230,000 - $14,000) | 216,000 |\n| Inventories | 260,000 |\n| Prepaid rent | 18,000 |\n| Total current assets | $634,000 |\n\nThe $150,000 restricted for the plant is noncurrent because it cannot be spent on current operations, and the equipment is property, plant, and equipment.\n\nSee [Current Assets](/far/financial-statement-presentation/balance-sheet#current-assets).",
+      "text": "Current assets are resources expected to be converted to cash, sold, or used up within one year, or the operating cycle if longer. They are listed by liquidity and shown at the amount expected to be realized: cash, short-term investments such as trading securities, receivables net of the allowance, inventories, and prepaid expenses.\n\nCash restricted for a long-term purpose is not current, even though it is cash. So Grizzly's $150,000 for the plant is excluded, as is the equipment, which is property, plant, and equipment.\n\nSee [Current Assets](/far/financial-statement-presentation/balance-sheet#current-assets).",
       "followups": [
         "How are cash equivalents different from short-term investments?",
         "Is a bond sinking fund ever a current asset?",
         "Where is prepaid rent for Year 4 reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01042.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01042.mcq-explain-choices": 1,
-    "MCQ-FAR-01042.mcq-concept": 1,
+    "MCQ-FAR-01042.mcq-concept": 2,
     "MCQ-FAR-01042.mcq-steps": 1
   }
 }

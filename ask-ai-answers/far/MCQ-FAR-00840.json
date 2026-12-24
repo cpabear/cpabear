@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00840.mcq-concept.v1",
+      "id": "MCQ-FAR-00840.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests ASC 270's view that each quarter is an **integral part of the year**, applied to two costs: an annual property tax and income tax.\n\n**The idea.** A quarter is not a stand-alone period. Most revenues and expenses are recognized just as in the annual statements, but some items are measured with the whole year in mind, so one quarter does not carry costs or rates that belong to all four.\n\n**Costs that benefit the whole year**, such as an annual property tax bill, may be spread across the quarters. Paying the bill in January does not make it a January expense. Polar's $120,000 covers all of Year 2:\n\n```journal\nMar 31, Year 2\nDr. Property tax expense[x] 30,000\nCr. Prepaid property tax[a] 30,000\n```\n\nThat entry follows the January payment, which Polar recorded as a prepaid asset. The first quarter bears $30,000, so pretax income is $530,000 - $30,000 = $500,000.\n\n**Income tax expense** applies the **estimated annual effective tax rate** to year-to-date pretax income. That rate is the company's best estimate for the full year, including state taxes and permanent differences, not the statutory federal rate. Polar's estimate is 25%, so first-quarter income tax expense is $500,000 × 25% = $125,000. See [Form 10-Q (Quarterly Report)](/far/specialized-reporting/public-company-reporting#form-10-q-quarterly-report).",
+      "text": "ASC 270 treats each quarter as an **integral part of the year**, not a stand-alone period.\n\n- A cost that benefits the whole year, such as annual property tax, may be spread across the quarters. Paying it in January does not make it a January expense. The unused part is prepaid.\n- Income tax expense applies the **estimated annual effective tax rate** to year-to-date pretax income. That rate includes state taxes and permanent differences, so it is not the statutory rate.\n\nSo Polar deducts $30,000 of property tax first, then applies 25%. See [Form 10-Q (Quarterly Report)](/far/specialized-reporting/public-company-reporting#form-10-q-quarterly-report).",
       "followups": [
         "Which balance sheets will Polar's first-quarter 10-Q show?",
         "How are inventory declines treated in a quarter?",
         "Are the first-quarter statements audited?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00840.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00840.mcq-explain-choices": 1,
-    "MCQ-FAR-00840.mcq-concept": 1,
+    "MCQ-FAR-00840.mcq-concept": 2,
     "MCQ-FAR-00840.mcq-steps": 1
   }
 }

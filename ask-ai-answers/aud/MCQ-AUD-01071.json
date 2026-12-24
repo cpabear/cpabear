@@ -3,33 +3,33 @@
   "hash": "ed9954da0087",
   "answers": [
     {
-      "id": "MCQ-AUD-01071.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01071.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion, because management has not justified the change. A voluntary change in accounting principle that management cannot justify as preferable is a reason to modify the opinion, and with a material but not pervasive effect, the opinion is qualified.\n\n**Unmodified, with an emphasis-of-matter paragraph on the change.** That is the report for a change that meets every criterion. Kodiak's change is generally accepted, applied retrospectively, and fully disclosed, but a voluntary change also requires management to justify the new principle as preferable, and Kodiak has not.\n\n**Adverse, because the change was made to increase reported income.** An adverse opinion requires effects that are material and pervasive. Management's motive is a reason the change fails, but it does not make a material but not pervasive effect pervasive.\n\n**Disclaimer, because preferability cannot be verified.** A disclaimer answers an inability to obtain sufficient appropriate evidence. The auditor asked for management's justification and got its answer; there is no missing evidence. The problem is that the answer does not justify the change.\n\n**Qualified, because management has not justified the change.** This is the answer. Increasing reported income and helping Kodiak meet a loan covenant are reasons the change benefits Kodiak, not reasons first-in, first-out is a preferable method. The change is unjustified, its effect is material but not pervasive, and the opinion is qualified.",
+      "text": "The answer is a qualified opinion. A voluntary change that management cannot justify as preferable is a reason to modify, and the effect is material but not pervasive.\n\n**Unmodified, with an emphasis-of-matter paragraph on the change.** That is for a change that meets every test. This one lacks a justification of preferability.\n\n**Adverse, because the change was made to increase reported income.** Adverse needs a pervasive effect. A bad motive does not make it pervasive.\n\n**Disclaimer, because preferability cannot be verified.** There is no missing evidence. Management answered, and the answer does not justify the change.\n\n**Qualified, because management has not justified the change.** This is the answer. Raising income and meeting a covenant show why it helps Kodiak, not why first-in, first-out is preferable.",
       "followups": [
         "What would a valid preferability justification look like?",
         "When would an unjustified change lead to an adverse opinion?",
         "Does the qualified report still mention the change's disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01071.mcq-concept.v1",
+      "id": "MCQ-AUD-01071.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a change in accounting principle leads to a modified opinion.\n\nNormally a change in principle does not modify the opinion at all. If the change is appropriate and its effect material, the report includes an emphasis-of-matter paragraph that describes the change, refers to the note, and states that the opinion is not modified. The opinion itself is modified only if something is wrong with the change:\n\n| What can go wrong | Kodiak |\n|---|---|\n| The new principle is not generally accepted | No: FIFO is generally accepted |\n| The method of accounting for the change is inappropriate | No: applied retrospectively |\n| Management cannot justify a voluntary change as preferable | Yes |\n| The disclosure is inadequate | No: fully disclosed |\n\nIf the effect is material, any of these leads to a qualified or adverse opinion, depending on pervasiveness.\n\nKodiak's change is voluntary, so management must justify FIFO as preferable. Its only reasons are that the change will raise reported income and help meet a loan covenant. Those say why the change is good for Kodiak, not why FIFO is a better method of accounting for its inventory, so the change is not justified. The effect is material but not pervasive, so the opinion is qualified. Had management justified the change, the opinion would have been unmodified, with an emphasis-of-matter paragraph. See [Reporting a Consistency Matter](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter).",
+      "text": "A proper, material change in principle does not modify the opinion; it gets an emphasis-of-matter paragraph. The opinion is modified only if something is wrong with the change:\n\n| What can go wrong | Kodiak |\n|---|---|\n| The new principle is not generally accepted | No: FIFO is generally accepted |\n| The method of accounting for the change is inappropriate | No: applied retrospectively |\n| Management cannot justify a voluntary change as preferable | Yes |\n| The disclosure is inadequate | No: fully disclosed |\n\nA material effect then leads to a qualified or adverse opinion, depending on pervasiveness.\n\nManagement's reasons, higher income and a met covenant, do not show FIFO is a better method. The effect is material but not pervasive, so the opinion is qualified. See [Reporting a Consistency Matter](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter).",
       "followups": [
         "How does a required change establish preferability?",
         "What makes an effect pervasive rather than confined?",
         "Would the covenant motive raise other audit concerns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01071.mcq-explain-choices": 1,
-    "MCQ-AUD-01071.mcq-concept": 1,
+    "MCQ-AUD-01071.mcq-explain-choices": 2,
+    "MCQ-AUD-01071.mcq-concept": 2,
     "MCQ-AUD-01071.mcq-remember": 1
   }
 }

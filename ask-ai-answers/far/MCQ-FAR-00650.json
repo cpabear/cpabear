@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00650.mcq-concept.v1",
+      "id": "MCQ-FAR-00650.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The consolidated statement of cash flows explains the change in the group's cash. When Bear buys control of Polar, two things happen to that cash at once: $900,000 goes out to Polar's former owners, and Polar's own $60,000 comes into the group, because from now on it is reported in the consolidated balance sheet.\n\nThe rule: cash paid to obtain control of a subsidiary is an **investing** outflow, reported **net of the subsidiary's cash acquired**. Only the subsidiary's post-acquisition cash flows are included from then on, and intercompany cash flows are eliminated.\n\nApplied here:\n\n| Item | Amount |\n|---|---:|\n| Cash paid for 70% of Polar | $900,000 |\n| Less: Polar's cash at July 1, Year 1 | (60,000) |\n| Investing outflow for the acquisition | $840,000 |\n\nThe other facts go elsewhere. The $20,000 of legal fees is an acquisition-related cost, expensed, so its payment is an operating outflow. The $360,000 fair value of the noncontrolling interest affects goodwill and equity, but it involves no cash, so it is not in the statement of cash flows at all.\n\nThis is different from buying more shares of a subsidiary Bear already controls. Paying cash to obtain control is investing; buying shares from the noncontrolling shareholders after that is a transaction between owners, a financing activity. See [Presenting the Consolidated Statements](/far/special-topics-and-transactions/consolidated-financial-statements#presenting-the-consolidated-statements).",
+      "text": "When Bear obtains control, cash goes to Polar's former owners, and Polar's cash comes into the group. So the outflow is **investing**, reported **net of the cash acquired**.\n\nThe legal fees are expensed, so their payment is operating. The noncontrolling interest's fair value involves no cash.\n\nOnce Bear has control, buying more shares from the noncontrolling shareholders is different: that is financing.\n\nSee [Presenting the Consolidated Statements](/far/special-topics-and-transactions/consolidated-financial-statements#presenting-the-consolidated-statements).",
       "followups": [
         "Why is the full $60,000 deducted when Bear owns 70%?",
         "How are dividends paid to noncontrolling shareholders classified?",
         "Are cash flows between Bear and Polar reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00650.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00650.mcq-explain-choices": 1,
-    "MCQ-FAR-00650.mcq-concept": 1,
+    "MCQ-FAR-00650.mcq-concept": 2,
     "MCQ-FAR-00650.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "956d7bfbc03b",
   "answers": [
     {
-      "id": "MCQ-TCP-00805.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00805.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that §483 treats part of the $200,000 as interest. A seller-financed sale with too little interest is recast whatever the price; the $250,000 line decides only which section does it.\n\n**Section 483 treats part of the $200,000 as interest.** This is the answer. The price is $250,000 or less, so §1274 does not apply, but §483 imputes interest in much the same way on payments due more than 6 months after the sale, when some payment is due more than one year after it. Avery's single payment is due December 31, 2029, 3 years after the sale. Part of it is interest, computed at the 4% short-term AFR because the note's term is 3 years or less, and only the rest is the selling price that enters her gain.\n\n**Section 1274 treats part of the $200,000 as original issue discount.** This has the right idea but the wrong section. Section 1274 applies only when the selling price is more than $250,000; below that line, §483 does the work.\n\n**No interest is imputed, because the price is not over $250,000.** This reads the $250,000 line as an exemption. It only divides §483 from §1274. Interest is still imputed here, because the payment is due more than one year after the sale.\n\n**Section 7872 treats the forgone interest as a contribution to capital.** That is the treatment of a below-market loan of money from a shareholder to her corporation. Avery owns Polar entirely, so the relationship fits, but she did not lend money: she sold land and took a note. A note given for property is recast under §483 or §1274, not §7872.\n\nAvery's $80,000 basis does not affect which rule applies. It matters only when her gain is computed from the reduced selling price.",
+      "text": "The answer is that part of the $200,000 is treated as interest, under §483. The $250,000 line only decides which section imputes it.\n\n**Part of the $200,000 is treated as interest.** This is the answer. At $250,000 or less, §483 imputes interest on payments due over 6 months after the sale, when a payment is due more than a year after it. Avery's is due in 3 years, so part of it is interest at the 4% short-term AFR.\n\n**Part of the $200,000 is treated as original issue discount.** Right idea, wrong section: §1274 applies only when the price exceeds $250,000, and Avery's is $200,000.\n\n**No interest is imputed, because the price is not over $250,000.** This reads the line as an exemption. It only divides §483 from §1274, and interest is still imputed.\n\n**The forgone interest is treated as a contribution to capital.** That is for a below-market money loan from a shareholder under §7872. Avery sold land for a note.",
       "followups": [
         "What if the price had been $300,000?",
         "Does Polar deduct the interest part of the payment?",
         "What is Polar's basis in the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00805.mcq-concept.v3",
+      "id": "MCQ-TCP-00805.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests how the Code imputes interest on a seller-financed sale, and which section does the work.\n\nIn plain English, a seller who finances a sale can shift value from interest to price: raise the price, drop the interest, and the buyer pays the same total. That turns ordinary interest income into capital gain for the seller and inflates the buyer's basis. The imputed interest rules undo the shift by treating part of the deferred payments as interest at the AFR, whatever the note says.\n\nWhich section applies depends on the price:\n\n| Selling price | Rule |\n|---|---|\n| More than $250,000 | §1274 recasts part of the price as original issue discount if the stated rate is below the AFR |\n| $250,000 or less | §1274 does not apply, but §483 imputes interest in much the same way on payments due more than 6 months after the sale, when some payment is due more than one year after it |\n\nSection 7872, the below-market loan rule, is for loans of money. A note received in exchange for property falls under §483 or §1274 instead.\n\nAvery's price is $200,000, below the line, and her only payment is due 3 years after the sale, so §483 applies. Part of the $200,000 is interest at the 4% short-term AFR, the rate for a term of 3 years or less, and only the rest is the selling price that enters Avery's gain on the land. See [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274).",
+      "text": "The imputed interest rules stop a seller from shifting interest into price, which would turn ordinary income into capital gain and inflate the buyer's basis. Part of the deferred payments is treated as interest at the AFR.\n\n| Selling price | Rule |\n|---|---|\n| Over $250,000 | §1274: OID if the stated rate is below the AFR |\n| $250,000 or less | §483: interest on payments due over 6 months after the sale, when one is due over a year after it |\n\n§7872 covers money loans, not notes for property. Avery's price is $200,000 and payment is 3 years out, so §483 treats part of the payment as interest at the short-term AFR. Only the rest enters Avery's gain. See [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274).",
       "followups": [
         "How do I compute the interest part of the payment?",
         "Can Avery report her gain on the installment method?",
         "Why does a 3-year note use the short-term AFR?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00805.mcq-explain-choices": 3,
-    "MCQ-TCP-00805.mcq-concept": 3,
+    "MCQ-TCP-00805.mcq-explain-choices": 4,
+    "MCQ-TCP-00805.mcq-concept": 4,
     "MCQ-TCP-00805.mcq-remember": 2
   }
 }

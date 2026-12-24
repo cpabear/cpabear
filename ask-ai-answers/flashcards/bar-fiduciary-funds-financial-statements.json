@@ -6,9 +6,9 @@
       "hash": "f05b260aeea1",
       "answers": [
         {
-          "id": "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-plain.v1",
+          "id": "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-plain.v2",
           "preset": "card-plain",
-          "text": "Suppose you are the treasurer of a school trip. The money is in your account, but it is the families' money. Two things make you a keeper and not an owner: you have it in your hands, and it is for somebody else.\n\nA government asks the same two things about any pot of money. If it has no hold on the money, there is nothing for it to report. If it has hold of the money and may use it for its own programs, the money is simply its own.\n\nOnly when it holds the money and must pass it on or keep it for others is it acting as a fiduciary.",
+          "text": "Think of a school trip treasurer: the money is in your account, but it belongs to the families. A government asks the same two things. Does it control the money, by holding it or directing its use? Is it really for someone else? If both are yes, it is a fiduciary. Money it may spend on its own programs is simply its own.",
           "followups": [
             "What counts as controlling the assets?",
             "Can money from the government's own taxes be fiduciary?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-plain": 2,
         "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-example": 1,
         "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-matters": 1
       }
@@ -53,9 +53,9 @@
       "hash": "a2b7462a85c3",
       "answers": [
         {
-          "id": "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-plain.v1",
+          "id": "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each fund answers \"whose money are we holding, and why?\"\n\nIt may be for workers who will retire: a pension trust. It may be other governments' savings, which this one invests along with its own: an investment trust. It may be for some other person or group under a trust: a private-purpose trust. Or it may just be passing through, like taxes collected for the school district, and that is a custodial fund.\n\nThe first three depend on a formal trust, a legal wall that keeps the money from being used for anything else. If there is no trust, the custodial fund is where a fiduciary activity goes.",
+          "text": "Each fund says whose money is held and why. Retirees' money goes in a pension trust. Other governments' invested savings go in an investment trust. Other people's money held in trust goes in a private-purpose trust. Money just passing through, like school district taxes, goes in a custodial fund. The first three need a qualifying trust.",
           "followups": [
             "What did custodial funds replace?",
             "What makes a trust qualify?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-plain": 2,
         "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-example": 1,
         "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-matters": 1
       }
@@ -100,9 +100,9 @@
       "hash": "c511d8456f8d",
       "answers": [
         {
-          "id": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-plain.v1",
+          "id": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-plain.v2",
           "preset": "card-plain",
-          "text": "Go by who the owner is and whether there is a trust.\n\nTaxes collected for schools are only passing through. The county takes them in and hands them over, with no trust, so it is a custodian.\n\nUnclaimed property belongs to people who have not turned up yet, and here it is kept in a trust for them. They are private owners, so the fund is a private-purpose trust.\n\nIn the pool, towns or schools have handed over money to be invested. \"External portion\" means the part that belongs to them, not to the government running the pool, and a trust for investors is an investment trust.",
+          "text": "Ask whose money it is and whether there is a trust. School taxes only pass through the county, with no trust, so they go in a custodial fund. Unclaimed property held in trust belongs to private owners, so it is a private-purpose trust. Outside governments' share of an investment pool in trust is an investment trust.",
           "followups": [
             "Where is the government's own share of the pool reported?",
             "What if the unclaimed property were not in a trust?",
@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-matters.v1",
+          "id": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-matters.v2",
           "preset": "card-matters",
-          "text": "The fund's name tells owners how well protected they are. Money in a trust fund is dedicated to them by law. Money in a custodial fund is being held for them, but often without that wall. Someone deciding whether to leave $5 million in a county's investment pool should be able to see which it is.\n\nThe choice also decides whether a loss can be noticed. If the pool's outside investors were mixed with taxes passing through, a bad year of investing would be lost among large sums coming and going. In a fund of its own, the pool's result is plain to the towns whose money is at stake.",
+          "text": "The fund type shows owners how protected their money is: trust fund assets are legally dedicated to them, while custodial assets are often not. It also keeps results clear. Mix outside investors' money with passing tax collections, and an investment loss could be hidden among large flows.",
           "followups": [
             "What statements do all of these funds present?",
             "What is escheat property?",
@@ -137,9 +137,9 @@
         }
       ],
       "versions": {
-        "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-plain": 2,
         "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-example": 1,
-        "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-matters": 1
+        "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-matters": 2
       }
     },
     {

@@ -6,9 +6,9 @@
       "hash": "2a196b985bf9",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-plain.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-plain.v2",
           "preset": "card-plain",
-          "text": "Losing land to a lender counts as selling it to the lender. The price is the debt that goes away.\n\nIf the lender could only ever take the land (nonrecourse), then handing over the land settles everything, so the whole $310,000 debt is the price. If the owner was personally on the hook (recourse), two things happen. The land pays off as much debt as it is worth, $240,000. Then the lender lets the owner off the other $70,000, and being forgiven a debt is income, much like being handed the money. The owner comes out $110,000 ahead either way. What changes is the kind of income.",
+          "text": "A foreclosure is treated as a sale to the lender. If nonrecourse, giving up the land settles the whole $310,000 debt, so that is the price. If recourse, the land pays $240,000 and the lender forgives $70,000, which is ordinary income. Total income is $110,000 either way. Only its kind differs.",
           "followups": [
             "What if the lender does not forgive the $70,000?",
             "Which form tells the client about the foreclosure?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-plain": 1,
+        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-plain": 2,
         "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-steps": 1,
         "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-matters": 1
       }
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-matters.v2",
           "preset": "card-matters",
-          "text": "A building placed on the \"sold\" list without a date can keep its full $24,000 for the year, $7,000 more than allowed. If the reviewer misses it, the client has deducted too much against rent and has to give it back when the return is examined.\n\nThe error also reaches the sale. Depreciation for the last year is part of the total that decides how much gain an individual pays up to 25% on, or how much a C corporation reports as ordinary. So the $17,000 has to be right before anything else on the building can be. Checking the closing date against the depreciation report takes only a moment.",
+          "text": "Missing the sale month can leave the full $24,000 deducted, $7,000 too much. The error also spreads to the sale, because depreciation sets how much of an individual's gain is taxed at up to 25% and how much a C corporation reports as ordinary. So check the closing date first.",
           "followups": [
             "Which document gives the closing date?",
             "How much of a building's gain is taxed at 25%?",
@@ -233,7 +233,7 @@
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-plain": 1,
         "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-matters": 2
       }
     },
     {
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "Claiming $50,000 instead of $10,000 overstates the deduction by $40,000. At a 24% rate, that is $9,600 the client must repay with interest once the IRS asks what the house was worth when it became a rental.\n\nThat question is the weak point. The value on the conversion date is easy to establish at the time and hard to rebuild ten years later. A client who starts renting out a former home should get an appraisal then, for the depreciation as much as for the eventual sale. A preparer who sees a rental loss measured from the original purchase price should ask whether the client ever lived there.",
+          "text": "Claiming a $50,000 loss instead of $10,000 overstates the deduction by $40,000, or $9,600 of tax at 24%, plus interest. The weak point is proving the value when the home became a rental. So get an appraisal then, and ask about prior home use when a rental loss starts from purchase price.",
           "followups": [
             "How does this affect yearly depreciation?",
             "Can the home sale exclusion apply to a gain?",
@@ -327,7 +327,7 @@
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-plain": 1,
         "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-steps": 1,
-        "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-matters": 2
       }
     },
     {
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-example.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-example.v2",
           "preset": "card-example",
-          "text": "Dana sells a bakery, run for 8 years as a sole proprietorship, for $300,000. The buyer takes no cash or receivables.\n\n| Class | Asset | Price | Dana's gain |\n|---|---|---:|---|\n| IV | Inventory | $20,000 | None, basis $20,000 |\n| V | Equipment (basis $40,000) | $130,000 | $90,000 ordinary recapture |\n| VI | Covenant not to compete | $50,000 | $50,000 ordinary |\n| VII | Goodwill, self-created | $100,000 | $100,000 capital gain |\n\nThe equipment originally cost more than $130,000, so its whole gain is recapture. Goodwill is the leftover: $300,000 - $20,000 - $130,000 - $50,000 = $100,000. A draft showing one $240,000 capital gain would mislabel **$140,000** of ordinary income.",
+          "text": "Dana sells a sole-proprietor bakery, run for 8 years, for $300,000. The buyer takes no cash or receivables.\n\n| Class | Asset | Price | Dana's gain |\n|---|---|---:|---|\n| IV | Inventory | $20,000 | None, basis $20,000 |\n| V | Equipment (basis $40,000) | $130,000 | $90,000 ordinary recapture |\n| VI | Covenant not to compete | $50,000 | $50,000 ordinary |\n| VII | Goodwill, self-created | $100,000 | $100,000 capital gain |\n\nGoodwill is the leftover after the other three. The equipment originally cost more than $130,000, so its gain is all recapture. Showing one $240,000 capital gain would mislabel **$140,000** of ordinary income.",
           "followups": [
             "What if Dana had bought the goodwill from someone?",
             "How would the buyer recover the $100,000?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-example": 1,
+        "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-example": 2,
         "tcp-how-to-review-asset-disposition-schedules.residual-method-allocation.card-matters": 1
       }
     },
@@ -429,9 +429,9 @@
       "hash": "b48d0c5a8ea1",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-plain.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-plain.v2",
           "preset": "card-plain",
-          "text": "A warning from tax software is like a smoke alarm. It tells you to go and look. It does not tell you what is burning, or whether someone just made toast.\n\nSo you go to the paper behind the number, such as the closing statement or the ledger, and decide what the law says. If an input was wrong, fix the input and let the software recompute, so every form that depends on it changes too. If the number was right all along, leave it and write down why. Typing over a result just to silence the alarm hides the problem and leaves the cause in place.",
+          "text": "A software warning tells you to look, not what is wrong. Check the source paper, such as a closing statement, and decide what the law says. If an input was wrong, fix it so every related form updates. If it was right, leave it and note why. Never type over a result.",
           "followups": [
             "Which errors never raise a message?",
             "What is the difference between a validation check and a diagnostic?",
@@ -453,9 +453,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-matters.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-matters.v2",
           "preset": "card-matters",
-          "text": "An override clears the screen and breaks the return. The one box you typed over no longer follows the facts, so a later correction elsewhere passes it by, and next year's file may inherit the wrong figure. The client signs a return whose forms disagree, and the preparer cannot explain the number when the IRS asks.\n\nChanging a correct number does harm as well. If the software questions a price that includes an assumed mortgage and the preparer \"fixes\" it, hundreds of thousands of dollars of income can disappear from a return that was right. A short note costs a minute and shows the next reviewer that someone looked.",
+          "text": "An override silences the message but breaks the return. The typed figure stops following the facts, so later corrections miss it and forms disagree. \"Fixing\" a correct number is just as harmful: it can delete real income. A short note costs a minute and shows someone checked.",
           "followups": [
             "Why can a clean diagnostic report still hide errors?",
             "Can software tell that a buyer is related?",
@@ -466,9 +466,9 @@
         }
       ],
       "versions": {
-        "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-plain": 1,
+        "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-plain": 2,
         "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-example": 1,
-        "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-matters": 1
+        "tcp-how-to-review-asset-disposition-schedules.resolving-a-software-message.card-matters": 2
       }
     },
     {
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-example.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-example.v2",
           "preset": "card-example",
-          "text": "Ava, a sole proprietor, has three events this year, all with business property held for years:\n\n- a lot sold at a $50,000 gain,\n- a strip of land condemned at a $20,000 loss, and\n- an uninsured truck stolen at a $12,000 loss.\n\nThe theft goes through Form 4684. The net loss of **$12,000** is ordinary and stops there. The sale and the condemnation meet in the main netting: $50,000 - $20,000 = **$30,000**, a long-term capital gain if there is no lookback.\n\nA draft that treated the condemnation as a casualty would deduct $32,000 as ordinary and report a $50,000 capital gain. The total is the same, but the deduction is $20,000 too good.",
+          "text": "Ava, a sole proprietor, has three events with long-held business property: a lot sold at a $50,000 gain, land condemned at a $20,000 loss, and an uninsured truck stolen at a $12,000 loss.\n\nThe theft goes to Form 4684, an ordinary loss of **$12,000**. The sale and condemnation net together: $50,000 - $20,000 = **$30,000**, long-term capital gain if there is no lookback.",
           "followups": [
             "What if the truck had been insured above its basis?",
             "What if the condemnation had been a gain?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-example": 1,
+        "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-example": 2,
         "tcp-how-to-review-asset-disposition-schedules.condemnation-vs-casualty-netting.card-matters": 1
       }
     },

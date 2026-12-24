@@ -53,9 +53,9 @@
       "hash": "b4be7026f69f",
       "answers": [
         {
-          "id": "aud-soc-reports.degree-of-interaction.card-plain.v1",
+          "id": "aud-soc-reports.degree-of-interaction.card-plain.v2",
           "preset": "card-plain",
-          "text": "The question is whether the customer is in a position to catch the provider's mistakes.\n\nWith payroll, the company knows who works there, sets the pay rates, and can compare the register that comes back with what it sent. If the processor slips, someone can notice. That is high interaction.\n\nA manager with full discretion decides what to buy and sell, then reports what it did. The client had no part in the decision and may have no other record to compare. If the manager's statement is wrong, the client has little to check it against. That is low interaction, so any protection has to come from the manager's own controls.",
+          "text": "Can the customer catch the provider's mistakes?\n\nWith payroll, the company knows its staff and pay rates and can check the results: high interaction. With a manager who decides trades alone, the client may have nothing to compare the statement against: low interaction. Then protection must come from the manager's controls.",
           "followups": [
             "Can a client choose to raise the degree of interaction?",
             "Does low interaction always require a Type 2 report?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "aud-soc-reports.degree-of-interaction.card-plain": 1,
+        "aud-soc-reports.degree-of-interaction.card-plain": 2,
         "aud-soc-reports.degree-of-interaction.card-example": 1,
         "aud-soc-reports.degree-of-interaction.card-matters": 1
       }
@@ -147,9 +147,9 @@
       "hash": "dc39e73a27a7",
       "answers": [
         {
-          "id": "aud-soc-reports.soc-1-subject.card-plain.v1",
+          "id": "aud-soc-reports.soc-1-subject.card-plain.v2",
           "preset": "card-plain",
-          "text": "A payroll company may serve thousands of businesses, and its work ends up in all of their financial statements. Each of those businesses has an auditor who wants to know the same thing: can the numbers this company sends back be relied on? Rather than let every auditor visit, the provider hires one CPA to examine the controls and shares the result.\n\nThat is a SOC 1 report. It sticks to controls that could make a customer's financial statements wrong. The provider's cafeteria, marketing, and even much of its cybersecurity are outside it. And because it takes some background to read, it goes only to the provider, its customers, and their auditors.",
+          "text": "A payroll company's work feeds many businesses' financial statements. Instead of every customer's auditor visiting, one CPA examines the provider's controls and shares the report.\n\nSOC 1 covers only controls that could affect customers' financial reporting. Use is restricted to the provider's management, customers, and their auditors.",
           "followups": [
             "What is a control objective in a SOC 1?",
             "Why can't a potential customer simply be given one?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "aud-soc-reports.soc-1-subject.card-plain": 1,
+        "aud-soc-reports.soc-1-subject.card-plain": 2,
         "aud-soc-reports.soc-1-subject.card-example": 1,
         "aud-soc-reports.soc-1-subject.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "47247f9040f0",
       "answers": [
         {
-          "id": "aud-soc-reports.soc-2-categories.card-plain.v1",
+          "id": "aud-soc-reports.soc-2-categories.card-plain.v2",
           "preset": "card-plain",
-          "text": "Imagine renting a storage unit. You care that nobody breaks in, that you can get in when you need to, that things put away come back as they were, that the owner does not tell others what you keep there, and that your personal details are handled properly. Those five worries match the five categories: security, availability, processing integrity, confidentiality, and privacy.\n\nBreak-ins come first because the others lean on it. If strangers can get into a system, nothing in it is dependable, private, or sure to be there. So security is always examined, and a provider adds the others when its promises to customers make them relevant.",
+          "text": "Think of a storage unit. You want no break-ins (**security**), access when needed (**availability**), correct handling (**processing integrity**), secrets kept (**confidentiality**), and personal data treated properly (**privacy**).\n\nSecurity is always covered, since the rest depend on it. The others are added when relevant to the service.",
           "followups": [
             "How do confidentiality and privacy differ?",
             "Who picks which optional categories to include?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "aud-soc-reports.soc-2-categories.card-plain": 1,
+        "aud-soc-reports.soc-2-categories.card-plain": 2,
         "aud-soc-reports.soc-2-categories.card-example": 1,
         "aud-soc-reports.soc-2-categories.card-matters": 1
       }
@@ -523,9 +523,9 @@
       "hash": "908a97039727",
       "answers": [
         {
-          "id": "aud-soc-reports.evaluating-service-auditor.card-plain.v1",
+          "id": "aud-soc-reports.evaluating-service-auditor.card-plain.v2",
           "preset": "card-plain",
-          "text": "Before you act on an expert's letter, you want to know three things. Does this person know the field? Do they have a reason to be kind to the one paying them? And did they follow recognized rules, or make up their own?\n\nThe same goes here. The user auditor is about to rest part of its opinion on work it did not see, done by a firm it did not choose. It cannot redo the examination, so it judges the examiner. If the firm is capable, has no ties to the provider beyond the engagement, and worked under proper standards, its report is worth using.",
+          "text": "The user auditor is relying on work it did not see, so it checks who did it. Is the service auditor competent? Is it independent of the service organization? Were adequate standards followed?\n\nIf the answers are yes, the report is worth using.",
           "followups": [
             "How does the auditor check a firm's competence?",
             "Must the service auditor be independent of Bear Co.?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "aud-soc-reports.evaluating-service-auditor.card-plain": 1,
+        "aud-soc-reports.evaluating-service-auditor.card-plain": 2,
         "aud-soc-reports.evaluating-service-auditor.card-example": 1,
         "aud-soc-reports.evaluating-service-auditor.card-matters": 1
       }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01232.mcq-concept.v1",
+      "id": "MCQ-BAR-01232.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the budgetary accounts are closed at year-end.\n\nThe idea: the budgetary accounts hold the year's plan, not anything that happened. Once the year is over, the plan has served its purpose, so the government takes it off the books by reversing it. Whatever was credited in the budget entries is debited, and the reverse, so every budgetary account ends at zero. Because the plan includes every amendment, the reversal uses the final amounts.\n\nThe rule: at year-end, close the budgetary accounts by reversing the original budget and all amendments. Actual revenues and expenditures are closed separately to fund balance. Open purchase orders are handled through the encumbrance accounts.\n\nGrizzly's budgetary accounts at year-end:\n\n| Account | Original | Amendment | Final balance |\n|---|--:|--:|--:|\n| Estimated Revenues (debit) | $7,800,000 | $0 | $7,800,000 |\n| Appropriations (credit) | 7,200,000 | 300,000 | 7,500,000 |\n| Budgetary Fund Balance (credit) | 600,000 | (300,000) | 300,000 |\n\nThe closing entry reverses each final balance:\n\n```journal\nDec 31, Year 2\nDr. Appropriations[bud] 7,500,000\nDr. Budgetary Fund Balance[bud] 300,000\nCr. Estimated Revenues[bud] 7,800,000\n```\n\nAppropriations is debited $7,500,000. Actual expenditures of $7,350,000 never enter this entry. See [Closing the Budgetary Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-budgetary-accounts).",
+      "text": "Budgetary accounts hold the plan, not actual events. At year-end, the government reverses the original budget **and all amendments**, so each budgetary account ends at zero.\n\nActual revenues and expenditures are closed separately to fund balance, and open orders are handled through the encumbrance accounts.\n\nSo Grizzly debits Appropriations for its final amount, including the midyear increase. See [Closing the Budgetary Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-budgetary-accounts).",
       "followups": [
         "Does this closing entry change reported fund balance?",
         "How was the $300,000 amendment recorded?",
         "What if the budget had a planned deficit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01232.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01232.mcq-explain-choices": 1,
-    "MCQ-BAR-01232.mcq-concept": 1,
+    "MCQ-BAR-01232.mcq-concept": 2,
     "MCQ-BAR-01232.mcq-steps": 1
   }
 }

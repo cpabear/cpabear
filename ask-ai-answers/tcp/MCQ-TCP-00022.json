@@ -3,33 +3,33 @@
   "hash": "cd25ae699071",
   "answers": [
     {
-      "id": "MCQ-TCP-00022.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00022.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the excluded earnings are still subject to self-employment tax. The foreign earned income exclusion removes up to $137,300 of Avery's consulting income from income tax, and does nothing else.\n\n**The excluded earnings are still subject to self-employment tax.** This is the answer. The exclusion is an income tax rule only. Self-employment tax is figured on all $160,000 of Avery's net earnings, including the $137,300 excluded from income. Relief from it would come from a social security (totalization) agreement, under which a self-employed person generally pays social security tax only to the country where the person lives. The United States has no such agreement with Country X, so nothing exempts Avery's earnings, and Avery may owe social security tax to both countries.\n\n**The $4,000 of interest is also excluded from gross income.** The exclusion covers earned income only: wages, salaries, and self-employment income. Interest from a Country X bank is investment income, so it stays fully taxable, wherever it was earned.\n\n**The $22,700 of taxable earnings is taxed starting at the 10% rate.** The $160,000 - $137,300 = $22,700 is taxable, but not from the bottom of the rate schedule. Under the stacking rule, it is taxed at the rates that would apply if the excluded $137,300 were still included, the rates for income above $137,300.\n\n**Country X tax on the excluded earnings is eligible for the credit.** No foreign tax credit is allowed for foreign tax on income that has been excluded; that would relieve the same income twice. Only Country X tax on income Avery does not exclude, such as the tax on the $22,700, can be credited.",
+      "text": "The answer is that the excluded earnings are still subject to self-employment tax. The foreign earned income exclusion removes up to $137,300 from income tax only.\n\n**The excluded earnings are still subject to self-employment tax.** This is the answer. The tax applies to all $160,000 of net earnings. Only a social security (totalization) agreement could give relief, and there is none with Country X.\n\n**The $4,000 of interest is also excluded from gross income.** Only earned income, such as wages and self-employment income, qualifies. Interest stays taxable.\n\n**The $22,700 of taxable earnings is taxed starting at the 10% rate.** The $22,700 is taxable, but at the rates that apply above the excluded $137,300. This is called the stacking rule.\n\n**Country X tax on the excluded earnings is eligible for the credit.** No credit is allowed for tax on excluded income, which would relieve the same income twice.",
       "followups": [
         "What if the United States had a totalization agreement with Country X?",
         "Can Avery also exclude a foreign housing amount?",
         "What does the physical presence test require?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00022.mcq-concept.v2",
+      "id": "MCQ-TCP-00022.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests what the foreign earned income exclusion (FEIE) does, and the four things it does not do.\n\nU.S. citizens are taxed on worldwide income, so Avery's consulting income earned in Country X belongs on the U.S. return. The FEIE, under §911, softens that: a taxpayer with a foreign tax home who meets the bona fide residence test or the physical presence test can exclude earned income up to an indexed maximum, $137,300 for 2027. But it is a narrow exclusion from the income tax base, not a general exemption.\n\n| Question | Rule |\n|---|---|\n| Which income? | Earned income only: wages, salaries, self-employment income. Not interest, dividends, or pensions |\n| At what rates is the rest taxed? | Stacking rule: at the rates that would apply if the excluded income were still included |\n| Foreign tax credit too? | No credit for foreign tax on excluded income |\n| Self-employment tax? | Still due on excluded self-employment income; relief comes only from a totalization agreement |\n\nFor Avery, $137,300 of the $160,000 is excluded from income tax. The remaining $22,700 is taxed starting at the rates for income above $137,300, the $4,000 of interest is fully taxable, and Country X tax on the excluded part cannot be credited. Because there is no totalization agreement, self-employment tax applies to all $160,000 of net earnings. That is why the statement about self-employment tax is the correct one. See [Income Earned Outside the U.S.](/tcp/individual-compliance-and-tax-planning/#income-earned-outside-the-us).",
+      "text": "The foreign earned income exclusion lets a qualifying U.S. citizen abroad leave earned income out of the income tax base, up to $137,300 for 2027. It is narrow:\n\n- It covers earned income only, not interest, dividends, or pensions.\n- Income above the limit is taxed at stacked rates, as if the excluded income were still there.\n- No foreign tax credit is allowed for tax on excluded income.\n- Self-employment tax still applies unless a totalization agreement gives relief.\n\nThe last point decides this question, since Country X has no agreement with the United States.\n\nSee [Income Earned Outside the U.S.](/tcp/individual-compliance-and-tax-planning/#income-earned-outside-the-us).",
       "followups": [
         "How is the exclusion prorated for a partial qualifying year?",
         "When is the foreign tax credit better than the exclusion?",
         "Do self-employed taxpayers exclude or deduct the housing amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00022.mcq-explain-choices": 2,
-    "MCQ-TCP-00022.mcq-concept": 2,
+    "MCQ-TCP-00022.mcq-explain-choices": 3,
+    "MCQ-TCP-00022.mcq-concept": 3,
     "MCQ-TCP-00022.mcq-remember": 2
   }
 }

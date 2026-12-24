@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00192.mcq-concept.v1",
+      "id": "MCQ-TCP-00192.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the annual limit on K-12 expenses paid from a 529 plan, and how the part above it is taxed.\n\nIn plain English, 529 plans were built for college, but they can also pay for elementary and secondary school, up to a yearly cap. Anything above the cap is treated like money spent on something unqualified: the contributions inside it still come back tax-free, and only its share of the account's earnings is taxed.\n\nThe rules from the chapter:\n\n1. K-12 expenses qualify up to **$20,000 a year starting in 2026** (it was $10,000).\n2. Every distribution is part contributions and part earnings, in the same proportion as the whole account.\n3. The earnings portion of a nonqualified distribution is ordinary income plus a 10% additional tax.\n\n| Harper's 2026 withdrawal | Amount |\n|---|---:|\n| Withdrawn for high school tuition | $26,000 |\n| K-12 limit | (20,000) |\n| Nonqualified excess | $6,000 |\n| Earnings share ($40,000 ÷ $100,000) | 40% |\n| Included in gross income ($6,000 × 40%) | $2,400 |\n| Tax-free return of contributions | $3,600 |\n\nSo the answer is $2,400, which also bears a $240 additional tax. See [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning/#qualified-tuition-programs-529-plans).",
+      "text": "A 529 plan can pay elementary and secondary school costs, but only up to **$20,000 a year starting in 2026** (it was $10,000).\n\nAnything above the cap is nonqualified. Every distribution is part contributions and part earnings, in the same proportion as the whole account. So only the earnings share of the excess is income, with a 10% additional tax. The contributions come back tax-free.\n\nHarper's excess is $26,000 - $20,000 = $6,000, and earnings are 40% of the account.\n\nSee [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning/#qualified-tuition-programs-529-plans).",
       "followups": [
         "Which K-12 costs qualify since July 2025?",
         "Can 529 money pay for a credential program?",
         "What can a family do with unused 529 money?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00192.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00192.mcq-explain-choices": 1,
-    "MCQ-TCP-00192.mcq-concept": 1,
+    "MCQ-TCP-00192.mcq-concept": 2,
     "MCQ-TCP-00192.mcq-steps": 1
   }
 }

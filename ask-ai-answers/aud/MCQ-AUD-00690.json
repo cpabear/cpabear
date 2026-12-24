@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00690.mcq-concept.v1",
+      "id": "MCQ-AUD-00690.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests matching the procedure to the assertion. Each procedure on receivables is good evidence of something, but only some of them speak to valuation, whether the balance will be collected.\n\nThe allowance for credit losses is an accounting estimate, and the chapter lists the typical procedures for it: testing the aging schedule, examining cash collected after year-end, evaluating management's loss rates against collection history and forecasts of economic conditions, reviewing large past-due accounts with the credit manager and reading customers' credit files, and comparing last year's allowance with the write-offs that followed. Of these, cash collected after year-end is described as direct evidence that a balance was collectible.\n\n| Procedure | What it best supports |\n|---|---|\n| Cash collected after year-end | Valuation: the balance was collectible |\n| Confirmation | Existence: the customer owes the amount |\n| Vouching invoices and shipping documents | Occurrence: the sale happened |\n| Testing the aging | The age categories used to estimate the allowance |\n\nFor Kodiak, the question is collectibility of one specific past-due balance with no allowance against it. Grizzly's payment after year-end answers that directly, so it is the most persuasive evidence. See [The Allowance for Credit Losses](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#the-allowance-for-credit-losses).",
+      "text": "Different procedures support different assertions. Collectibility is a valuation question, and the allowance is an accounting estimate. For it, auditors test the aging, loss rates, past-due accounts, and cash collected after year-end.\n\n| Procedure | What it best supports |\n|---|---|\n| Cash collected after year-end | Valuation: the balance was collectible |\n| Confirmation | Existence: the customer owes the amount |\n| Vouching invoices and shipping documents | Occurrence: the sale happened |\n| Testing the aging | The age categories used to estimate the allowance |\n\nCash received after year-end is direct evidence that a balance was collectible. Grizzly's payment answers that for this past-due balance. See [The Allowance for Credit Losses](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#the-allowance-for-credit-losses).",
       "followups": [
         "How is the aging schedule tested?",
         "What does comparing last year's allowance to write-offs show?",
         "Why is a confirmation weak evidence of collectibility?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00690.mcq-explain-choices": 1,
-    "MCQ-AUD-00690.mcq-concept": 1,
+    "MCQ-AUD-00690.mcq-concept": 2,
     "MCQ-AUD-00690.mcq-remember": 1
   }
 }

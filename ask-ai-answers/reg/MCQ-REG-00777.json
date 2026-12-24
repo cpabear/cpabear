@@ -3,33 +3,33 @@
   "hash": "d7b87bd3fe83",
   "answers": [
     {
-      "id": "MCQ-REG-00777.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00777.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is April 15, 2027. Kodiak's first tax year began on February 1, 2027, the earliest of the three starting events, and the election is timely if filed within 2 months and 15 days of that date.\n\n**March 15, 2027.** This is the deadline for an existing calendar-year corporation, 2 months and 15 days after January 1. A new corporation's window runs from the day its first tax year begins, and Kodiak's did not begin on January 1.\n\n**March 24, 2027.** This counts from January 10, the date of incorporation: 2 months run through March 9, and 15 more days end on March 24. Incorporating alone does not start the tax year. It starts when the corporation first has shareholders, acquires assets, or begins business.\n\n**April 15, 2027.** This is the answer. On February 1, Kodiak issued stock to its first shareholders and acquired its first assets, so its first tax year began that day. Two months run through March 31, and 15 more days end on April 15.\n\n**May 17, 2027.** This counts from March 3, when Kodiak began business: 2 months run through May 2, and 15 more days end on May 17. The tax year starts on the earliest of the three events, and Kodiak had shareholders and assets a month before it began business.\n\nA filing after April 15, 2027, would make the election effective for 2028, unless the IRS granted relief for a late election.",
+      "text": "The answer is April 15, 2027. The first tax year began February 1, and Form 2553 is due within 2 months and 15 days of that date.\n\n**March 15, 2027.** That is for an existing calendar-year corporation. Kodiak's year did not start January 1.\n\n**March 24, 2027.** This counts from incorporation on January 10. Incorporating alone does not start the tax year.\n\n**April 15, 2027.** This is the answer. On February 1, Kodiak had shareholders and assets. Two months end March 31, and 15 more days end April 15.\n\n**May 17, 2027.** This counts from March 3, when business began. The year starts on the earliest event.",
       "followups": [
         "What if Kodiak had acquired assets on January 20?",
         "When can an existing corporation file for next year?",
         "Who must sign the consent on Form 2553?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00777.mcq-concept.v1",
+      "id": "MCQ-REG-00777.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a new corporation's S election window opens. An election is effective for the current year only if Form 2553 is filed within 2 months and 15 days after the year begins (or at any time during the preceding year). For an existing calendar-year corporation, that means by March 15. A new corporation has no preceding year, so the question becomes: when does its first tax year begin?\n\nThe rule: a new corporation's first tax year starts on the earliest of three dates:\n\n- the date it first has shareholders,\n- the date it first acquires assets, or\n- the date it begins business.\n\nIncorporation alone is not on the list: a corporation with no shareholders, no assets, and no business has not begun its first tax year.\n\nFor Kodiak, the three dates are February 1 (shareholders), February 1 (assets), and March 3 (business). The earliest is February 1, 2027. Counting 2 months from February 1 ends on March 31, and 15 more days end on April 15, 2027. A late filing would take effect for the following year, 2028, unless the IRS granted relief for reasonable cause. That is why April 15, 2027, is the last timely day. See [Filing Form 2553](/reg/taxation-of-entities/s-corporation#filing-form-2553).",
+      "text": "An S election is effective for the current year only if Form 2553 is filed within 2 months and 15 days after the year begins (or during the prior year). A new corporation's first year starts on the earliest of:\n\n- the date it first has shareholders,\n- the date it first acquires assets, or\n- the date it begins business.\n\nIncorporating alone does not count. For Kodiak, that is February 1. A late filing takes effect the next year, unless the IRS grants relief. See [Filing Form 2553](/reg/taxation-of-entities/s-corporation#filing-form-2553).",
       "followups": [
         "Is March 15 the deadline for every calendar-year corporation?",
         "What if Kodiak filed Form 2553 on May 1, 2027?",
         "What if Kodiak had begun business on January 15?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00777.mcq-explain-choices": 1,
-    "MCQ-REG-00777.mcq-concept": 1,
+    "MCQ-REG-00777.mcq-explain-choices": 2,
+    "MCQ-REG-00777.mcq-concept": 2,
     "MCQ-REG-00777.mcq-remember": 1
   }
 }

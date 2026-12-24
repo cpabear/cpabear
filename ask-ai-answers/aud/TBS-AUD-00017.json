@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00017",
+  "hash": "b200f4b814a5",
+  "answers": [
+    {
+      "id": "TBS-AUD-00017.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A fraud risk factor is a condition linked to one side of the fraud triangle. Once a risk is assessed, the response must aim at it directly.\n\n- **Incentive or pressure.** A reason to misstate or steal, such as a bonus target or a tight loan covenant.\n- **Opportunity.** Circumstances that let fraud happen, such as weak segregation of duties or unreviewed entries.\n- **Attitude or rationalization.** A mindset or story that justifies it.\n- **Not a factor.** Strong, independent oversight reduces risk.\n\nPellham has pressures on reporting and chances to steal, so sort each matter before choosing procedures that reach the specific risk. See [The Fraud Triangle](/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle).",
+      "followups": [
+        "What are examples of opportunity for misappropriation?",
+        "Why is journal entry testing required in every audit?",
+        "Why is revenue recognition a presumed fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00017.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The matters come from the Fraud Risk Discussion Notes.\n\n1. **Bonus and covenant (first table, B2 and B3).** Both are reasons to misstate results: the bonus target and a ratio barely above 1.50. Each is Incentive or pressure.\n2. **CFO and clerk access (B4, B5).** Unreviewed entries and combined vendor duties let fraud happen, so each is Opportunity.\n3. **Controller and supervisor (B6, B7).** Dismissing standards and saying the company \"owes him\" justify wrongdoing: Attitude or rationalization.\n4. **Audit committee (B8).** Independent oversight reduces risk, so choose Not a fraud risk factor.\n5. **Side agreements (second table, B2).** Choose Confirm with customers the terms of December sales, including any rights of return or side agreements, since Pellham's records would not show them.\n6. **CFO's entries (B3).** Choose Select journal entries posted by the CFO, particularly near year end, and examine their support. Asking the CFO would rely on the person in question.\n7. **Pigment theft (B4).** Choose Observe the year-end count at the Tulsa plant, without announcing the visit in advance, which checks that recorded drums exist.\n8. **Fictitious vendor (B5).** Choose Match the addresses and bank accounts in the vendor master file with those in the employee master file, to find an insider being paid.",
+      "followups": [
+        "Why is a confirmation of September balances not enough?",
+        "How does an unannounced count add unpredictability?",
+        "Who can override controls in a company like Pellham?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00017.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Fraud Risk Discussion Notes.** Sort each matter in the first table. Ask whether it gives a reason to act, a chance to act, a way to justify acting, or a safeguard. Note who is involved and what they can access.\n\n**Planning Observations.** The December sales spike and January returns bear on the revenue response. The Tulsa plant facts bear on the theft response. Revenue forecast, materiality, customer count, and the tested costing system change no choice.",
+      "followups": [
+        "How do I tell pressure from rationalization?",
+        "What responses address management override?",
+        "What makes an audit procedure unpredictable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00017.tbs-concept": 1,
+    "TBS-AUD-00017.tbs-steps": 1,
+    "TBS-AUD-00017.tbs-exhibits": 1
+  }
+}

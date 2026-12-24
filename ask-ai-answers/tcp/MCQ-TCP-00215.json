@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00215.mcq-concept.v1",
+      "id": "MCQ-TCP-00215.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how loans and withdrawals from a modified endowment contract (MEC) are taxed.\n\nIn plain English, permanent life insurance gets favorable treatment during the owner's life: withdrawals return premiums first, and policy loans are not taxed. To keep people from using heavily prepaid policies as tax-favored savings accounts, a policy paid up too quickly to meet the Code's seven-pay test becomes a MEC and loses those breaks. Its loans and withdrawals are taxed like an annuity's.\n\nThe rules from the chapter:\n\n| Policy | Loans | Withdrawals | Additional tax before 59½ |\n|---|---|---|---|\n| Not a MEC | Not taxable unless the policy lapses with a loan outstanding | Basis first | None |\n| MEC | Treated as distributions, earnings first | Earnings first | 10% on the taxable part |\n\nBoth kinds pay a tax-free death benefit.\n\n| Taylor's MEC | Amount |\n|---|---:|\n| Cash value | $100,000 |\n| Premiums paid (basis) | (60,000) |\n| Earnings in the policy | $40,000 |\n| Loan, all from earnings | $25,000 |\n| 10% additional tax (Taylor is 50) | $2,500 |\n\nSo the answer is $25,000; $2,500. Had the policy not been a MEC, the loan would not have been taxable. See [Life Insurance](/tcp/personal-financial-planning/#life-insurance).",
+      "text": "Life insurance gets breaks during the owner's life. A policy funded too quickly, failing the seven-pay test, becomes a MEC and loses them.\n\n| Policy | Loans | Withdrawals | Additional tax before 59½ |\n|---|---|---|---|\n| Not a MEC | Not taxable unless the policy lapses with a loan outstanding | Basis first | None |\n| MEC | Treated as distributions, earnings first | Earnings first | 10% on the taxable part |\n\nBoth kinds pay a tax-free death benefit.\n\nTaylor's policy is a MEC, so the loan is taxed as coming out of the policy's earnings first, with the additional tax because of Taylor's age. See [Life Insurance](/tcp/personal-financial-planning/#life-insurance).",
       "followups": [
         "What is the seven-pay test for?",
         "When does a regular policy loan become taxable?",
         "How is a MEC like an annuity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00215.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00215.mcq-explain-choices": 1,
-    "MCQ-TCP-00215.mcq-concept": 1,
+    "MCQ-TCP-00215.mcq-concept": 2,
     "MCQ-TCP-00215.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "166ac5af7270",
   "answers": [
     {
-      "id": "MCQ-BAR-00831.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00831.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a liability to external parties. The pension trust fund is a fiduciary fund, which the government-wide statements leave out, so the general fund's $300,000 payable has no partner inside those statements. Governmental activities report it as a payable to an outside party.\n\n**As internal balances, offset by the trust fund's receivable.** Internal balances are amounts owed between governmental and business-type activities, both of which appear in the statements and offset to zero in the total column. The $120,000 owed to the water utility is an internal balance. The pension trust fund's $300,000 receivable is reported only in the fiduciary fund statements, so nothing offsets the payable.\n\n**Eliminated, because both funds belong to Bear City.** Elimination removes balances between two funds inside the same activity column, such as two governmental funds. Belonging to the same government is not enough. The pension trust fund is in no column, so the payable is not internal, and it stays.\n\n**Reported only in the pension trust fund's statements.** That is true of the other side: the receivable appears only in the fiduciary fund statements. But the payable is the general fund's obligation, and the general fund is part of governmental activities, so the government-wide statements report it.\n\n**As a liability to external parties.** This is the answer. The pension trust fund's resources belong to the plan's members and sit outside the government-wide statements. From the government-wide point of view, the $300,000 of June contributions is owed to an outside party, much like a bill from a vendor, and it is not eliminated.\n\nThe $120,000 owed to the water utility is there as a contrast: both sides of it are in the statements, so it is an internal balance.",
+      "text": "The answer is as a liability to external parties. The pension trust fund is a fiduciary fund, which the government-wide statements leave out. So the general fund's payable has no partner there.\n\n**As internal balances, offset by the trust fund's receivable.** Internal balances are between governmental and business-type activities, such as the $120,000 owed to the water utility. The trust fund is in neither.\n\n**Eliminated, because both funds belong to Bear City.** Elimination removes balances between funds in the same activity column. The trust fund is in no column.\n\n**Reported only in the pension trust fund's statements.** That is true of the receivable, but the payable belongs to governmental activities.\n\n**As a liability to external parties.** This is the answer. The city owes the $300,000 to an outside party, like a vendor bill.",
       "followups": [
         "What if a custodial fund owed the general fund a fee?",
         "How does the $120,000 appear in the total column?",
         "How does the general fund itself report the $300,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00831.mcq-concept.v1",
+      "id": "MCQ-BAR-00831.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens to a balance with a fiduciary fund when the fund statements are turned into government-wide statements.\n\nThe idea: the government-wide statements report the government's own activities and leave out fiduciary activities, whose resources belong to others. A balance between one of the government's funds and a fiduciary fund therefore has only one side inside those statements. With no partner to offset it, it is treated like a balance with anyone outside the government.\n\n| Balance | Fund statements | Government-wide statement of net position |\n|---|---|---|\n| General fund owes the water utility (an enterprise fund) $120,000 | Due to other funds | Internal balances, offsetting to zero in the total column |\n| General fund owes the pension trust fund $300,000 | Due to other funds | Payable to external parties, reported by governmental activities |\n\nA balance between two governmental funds would be eliminated entirely, since both sides sit in the same column.\n\nBear City's general fund owes June's employer contributions to its employees' pension trust fund, and the trust fund's $300,000 receivable is reported only in the fiduciary fund statements. So governmental activities report the $300,000 as a liability to external parties. It is not an internal balance, and it is not eliminated. See [Balances With Fiduciary Funds](/bar/governmental-financial-statements/government-wide-financial-statements#balances-with-fiduciary-funds).",
+      "text": "The government-wide statements leave out fiduciary activities, whose resources belong to others. So a balance owed to a fiduciary fund is treated like a balance owed to an outsider.\n\n| Balance | Fund statements | Government-wide statement of net position |\n|---|---|---|\n| General fund owes the water utility (an enterprise fund) $120,000 | Due to other funds | Internal balances, offsetting to zero in the total column |\n| General fund owes the pension trust fund $300,000 | Due to other funds | Payable to external parties, reported by governmental activities |\n\nA balance between two governmental funds would be eliminated, since both sit in the same column.\n\nSee [Balances With Fiduciary Funds](/bar/governmental-financial-statements/government-wide-financial-statements#balances-with-fiduciary-funds).",
       "followups": [
         "Which funds are classified as fiduciary?",
         "Why do internal balances net to zero in the total column?",
         "What if the pension fund owed the general fund instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00831.mcq-explain-choices": 1,
-    "MCQ-BAR-00831.mcq-concept": 1,
+    "MCQ-BAR-00831.mcq-explain-choices": 2,
+    "MCQ-BAR-00831.mcq-concept": 2,
     "MCQ-BAR-00831.mcq-remember": 1
   }
 }

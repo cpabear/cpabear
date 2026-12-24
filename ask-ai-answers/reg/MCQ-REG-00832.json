@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00832.mcq-concept.v2",
+      "id": "MCQ-REG-00832.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests what goes on Schedule K, line 14a, for a general partner: net earnings from self-employment.\n\nIn plain English, self-employment tax falls on earnings from work. A general partner's share of the business's operating income counts, and so does pay for the partner's services. Investment income and gains on business property do not, even though they reach the partner on the same K-1.\n\nThe rule: a general partner's net earnings from self-employment are his or her share of ordinary business income plus guaranteed payments for services. (A limited partner reports only guaranteed payments for services.)\n\n| Item on Kodiak's Schedule K | Self-employment income? | Jordan |\n|---|---|---:|\n| Ordinary business income, $200,000 | Yes, his 25% share | $50,000 |\n| Guaranteed payment to Jordan, $40,000 | Yes, all to Jordan | 40,000 |\n| Interest income, $8,000 | No | 0 |\n| Net §1231 gain, $12,000 | No | 0 |\n| Tax-exempt interest, $10,000 | No | 0 |\n| Total | | $90,000 |\n\nThe guaranteed payment appears in three places by design: deducted on page 1, reported as Jordan's income on Schedule K, line 4a, and included in his self-employment earnings on line 14a. That is not double counting. At the partnership level the deduction and the income offset, and what remains is Jordan's compensation on top of his share of ordinary business income. See [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution-1).",
+      "text": "Self-employment tax falls on earnings from work. A general partner's net earnings from self-employment are:\n\n- the share of **ordinary business income**, plus\n- **guaranteed payments for services**.\n\nA limited partner reports only the guaranteed payments. Interest, §1231 gains, and tax-exempt interest are excluded.\n\nSo Jordan has 25% of $200,000, or $50,000, plus the $40,000 payment. The payment is deducted on page 1 and still counted for him, which is not double counting. See [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution-1).",
       "followups": [
         "Is Jordan's guaranteed payment part of QBI?",
         "Why is the §1231 gain not self-employment income?",
         "How are the partners' draws reported on the K-1s?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00832.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00832.mcq-explain-choices": 2,
-    "MCQ-REG-00832.mcq-concept": 2,
+    "MCQ-REG-00832.mcq-concept": 3,
     "MCQ-REG-00832.mcq-steps": 2
   }
 }

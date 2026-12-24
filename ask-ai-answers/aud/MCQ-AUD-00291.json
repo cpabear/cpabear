@@ -3,33 +3,33 @@
   "hash": "6208c4958c34",
   "answers": [
     {
-      "id": "MCQ-AUD-00291.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00291.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no step beyond informing management and the audit committee. Section 10A escalates past that first step only when remedial action is not taken, and Polar's senior management and board took timely and appropriate remedial action.\n\n**Report its conclusions directly to Polar's full board.** The auditor reports to the board only if three conditions all hold: the act is material, senior management and the board fail to take timely and appropriate remedial action, and that failure is expected to lead to a modified report or the auditor's resignation. The act is material, but the second condition fails, so the third never arises.\n\n**Furnish a report on the illegal act to the SEC within one business day.** The auditor reports to the SEC only at the end of the chain: after reporting to the board and receiving no copy of the board's notice to the SEC within one business day. That chain never starts here.\n\n**Resign from the engagement and explain the reasons to the SEC.** Resignation is a possible consequence when remedial action is not taken. Polar's timely remedial action removes the reason for it.\n\n**No step beyond informing management and the audit committee.** This is the answer. The auditor has already done what the first step requires. It still evaluates the effect on the financial statements, which here properly reflect the matter.",
+      "text": "The answer is no step beyond informing management and the audit committee. Section 10A goes further only when timely, appropriate remedial action is not taken. Polar took it.\n\n**Report its conclusions directly to Polar's full board.** This needs a material act, no timely and appropriate remedial action, and an expected modified report or resignation. Remedial action was taken.\n\n**Furnish a report on the illegal act to the SEC within one business day.** This happens only after a report to the board, when the auditor gets no copy of the board's SEC notice within one business day.\n\n**Resign from the engagement and explain the reasons to the SEC.** Resignation may follow when remedial action is not taken. Here it was.\n\n**No step beyond informing management and the audit committee.** This is the answer. The auditor still evaluates the effect on the statements, which properly reflect the matter.",
       "followups": [
         "What if Polar's remedial action had come too late?",
         "Does AS 2405 still govern this issuer audit?",
         "Would the auditor's opinion be modified here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00291.mcq-concept.v1",
+      "id": "MCQ-AUD-00291.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what triggers the Section 10A escalation in an audit of an issuer, and where it stops.\n\nUnder Section 10A of the Securities Exchange Act of 1934, an illegal act reaches the board and the SEC only when the company fails to deal with it. The first step is always the same: the auditor informs management and the audit committee, unless the act is clearly inconsequential. Every later step depends on the company not acting.\n\n| Step | When it happens |\n|---|---|\n| Inform management and the audit committee | Any illegal act that is not clearly inconsequential |\n| Report directly to the board | The act is material, senior management and the board fail to take timely and appropriate remedial action, and the failure is expected to lead to a modified report or resignation |\n| Board notifies the SEC within one business day | The auditor has reported to the board |\n| Auditor furnishes its report to the SEC | No copy of the board's notice within one business day |\n\nThe conditions for reporting to the board are cumulative. Polar's improper payments are material, so the first condition holds. But senior management and the board took timely and appropriate remedial action, so the second fails, and the escalation stops at the first step. The auditor still evaluates the effect on the statements, which here properly reflect the matter.\n\nSo Section 10A requires no step beyond informing management and the audit committee. See [Section 10A for Issuer Audits](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#section-10a-for-issuer-audits).",
+      "text": "Under Section 10A, an illegal act reaches the board and SEC only if the company fails to act.\n\n| Step | When it happens |\n|---|---|\n| Inform management and the audit committee | Any illegal act that is not clearly inconsequential |\n| Report directly to the board | The act is material, senior management and the board fail to take timely and appropriate remedial action, and the failure is expected to lead to a modified report or resignation |\n| Board notifies the SEC within one business day | The auditor has reported to the board |\n| Auditor furnishes its report to the SEC | No copy of the board's notice within one business day |\n\nThe board-reporting conditions must all hold. Polar took remedial action, so the steps stop at the first. See [Section 10A for Issuer Audits](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#section-10a-for-issuer-audits).",
       "followups": [
         "Is an inconsequential illegal act reported to the audit committee?",
         "How quickly must the board notify the SEC?",
         "How would a nonissuer's auditor handle the same payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00291.mcq-explain-choices": 1,
-    "MCQ-AUD-00291.mcq-concept": 1,
+    "MCQ-AUD-00291.mcq-explain-choices": 2,
+    "MCQ-AUD-00291.mcq-concept": 2,
     "MCQ-AUD-00291.mcq-remember": 1
   }
 }

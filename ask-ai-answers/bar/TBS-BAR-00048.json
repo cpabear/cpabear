@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00048",
+  "hash": "30dce0bad87a",
+  "answers": [
+    {
+      "id": "TBS-BAR-00048.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Government-wide net position is split into three components according to what limits the use of the resources.\n\n- **Net investment in capital assets.** Capital assets, less the debt and deferred amounts attributable to them. Debt for unspent proceeds or for noncapital purposes is not deducted here.\n- **Restricted.** Limits set by creditors, grantors, donors, outside laws or enabling legislation. Liabilities payable from restricted assets reduce it. Permanent principal is shown as nonexpendable.\n- **Unrestricted.** The remainder, which may be a deficit. A council's own set-aside stays here.\n\nBriarwood's task is to trace each debt to what it financed and each asset to who limits it. See [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position).",
+      "followups": [
+        "What is enabling legislation?",
+        "Why can unrestricted net position be a deficit?",
+        "How are unspent bond proceeds handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00048.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Net investment in capital assets (B2).** Start with $57,500,000 of capital assets. From the Long-Term Debt Schedule, subtract capital debt: $4,800,000 spent from the Year 3 bonds, $12,800,000 of refunding debt, $4,000,000 (80% of Year 1 bonds) and $1,150,000 of leases. Add the $450,000 refunding loss, giving $35,200,000.\n2. **Transportation (B3).** Net the $750,000 grant cash against $130,000 of road bills, then add $420,000 of fuel taxes: $1,040,000.\n3. **Debt service (B4).** The bond covenants restrict the debt service account, and the accrued interest paid from it reduces the amount: $900,000 - $160,000 = $740,000.\n4. **Tourism and projects (B5, B6).** The hotel tax ordinance restricts $280,000. The $3,200,000 of unspent bond cash is offset by its debt, so capital projects is 0.\n5. **Cemetery (B7, B8).** The permanent principal is nonexpendable, $1,500,000. Its spendable earnings are expendable, $95,000.\n6. **Total net position (B10).** Assets are $79,170,000 and deferred outflows $3,850,000. Subtract $50,490,000 of liabilities and $6,800,000 of deferred inflows: $25,730,000.\n7. **Unrestricted (B9).** Subtract the other components from the total: $25,730,000 - $35,200,000 - $1,040,000 - $740,000 - $280,000 - $1,500,000 - $95,000 = -$13,125,000. The council's park set-aside stays in here.",
+      "followups": [
+        "Why do pension obligation bonds stay unrestricted?",
+        "Why does the refunding debt count as capital debt?",
+        "Why is the council's park money not restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00048.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Governmental Activities Balances.** Use every line for total net position, watching which are deferred outflows or inflows. Capital assets also start the first component.\n\n**Memo from Finance Director.** For each pool of cash, identify who imposed the limit and whether it can be lifted. Note which payables and interest will be paid from restricted money. The construction and lease assets are already within the capital assets figure.\n\n**Long-Term Debt Schedule.** For each debt, decide whether it financed capital assets, is still unspent, or paid for something else. The note below the table gives the split for the Year 1 bonds and explains the deferred loss.",
+      "followups": [
+        "Which limits make a resource restricted?",
+        "What counts as capital-related debt?",
+        "How are deferred outflows treated in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00048.tbs-concept": 1,
+    "TBS-BAR-00048.tbs-steps": 1,
+    "TBS-BAR-00048.tbs-exhibits": 1
+  }
+}

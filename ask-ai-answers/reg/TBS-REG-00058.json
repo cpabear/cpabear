@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00058",
+  "hash": "eb6657767c1c",
+  "answers": [
+    {
+      "id": "TBS-REG-00058.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A state may tax income only if it has nexus and federal law allows it. A state with that power then taxes its share of business income, found by a formula.\n\n- **Nexus.** Enough sales in a state can create it without any physical presence.\n- **P.L. 86-272.** It blocks net income tax when the only activity is soliciting orders for tangible goods, approved and shipped from outside. It does not cover services or sales tax.\n- **Apportionment.** Business income is split using property, payroll, and sales factors.\n- **Throwback and allocation.** Under a throwback rule, goods shipped to a state that cannot tax the seller count as the origin state's sales. Nonbusiness income is assigned to one state.\n\nBrightwater's activities must be tested state by state. See [Nexus](/reg/taxation-of-entities/state-and-local-taxation#nexus).",
+      "followups": [
+        "What activities go beyond soliciting orders?",
+        "How does a throwback rule work?",
+        "What makes income nonbusiness income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00058.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **State B (first table, B2).** The representative only solicits pump orders, approved and shipped from State A. P.L. 86-272 protects Brightwater despite $2,000,000 of sales.\n2. **State C (B3).** Collecting accounts and repairing from a rented shop go beyond solicitation, so it is taxable.\n3. **State D (B4).** Ridgeline serves several principals, so it is an independent contractor. Its work and office do not remove Brightwater's protection.\n4. **State E (B5).** Design services are not tangible goods, and $800,000 exceeds the $500,000 threshold. Taxable.\n5. **State B sales tax (second table, B2).** Sales exceed $100,000 and are not for resale. Brightwater must register and collect.\n6. **Property factor (third table, B2).** Leave out the investment land, and value the rented shop at 8 × $30,000 = $240,000. State A's share is $7,680,000 ÷ $8,000,000 = 96%.\n7. **Sales factor (B3).** Throw back the State B and State D pumps to State A: $5,000,000 + $2,000,000 + $1,400,000 = $8,400,000. Divided by $14,000,000 of total sales, that is 60%.\n8. **Apportionment (B4).** Payroll is $3,600,000 ÷ $4,000,000 = 90%, leaving out commissions. Weighting the factors gives (25% × 96%) + (25% × 90%) + (50% × 60%) = 76.5%.\n9. **Apportioned income (B5).** Business income is federal taxable income without the nonbusiness interest and rent: $5,010,000 - $150,000 - $60,000 = $4,800,000. Then $4,800,000 × 76.5% = $3,672,000.\n10. **Taxable income (B6).** State A is the commercial domicile, so add back the interest: $3,672,000 + $150,000 = $3,822,000. The rent belongs to State C.",
+      "followups": [
+        "Why aren't Ridgeline's commissions in the payroll factor?",
+        "What would change if State B could tax Brightwater?",
+        "Why is the investment land left out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00058.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Operations by State.** Use each state's bullet for the first table. Note who is there, what they do, what is sold, and where orders are approved. The State B bullet and the customers' use of pumps also feed the sales tax row. You can skip the federal income tax paid and next year's office plan.\n\n**Factor and Income Data.** These figures feed the third table. Decide which property, pay, and sales belong in each factor and which State they count for. The paragraph below the table identifies the nonbusiness income.\n\n**Statutes and State Rules.** Use P.L. 86-272 and the nexus standards for the first two tables, including what counts beyond solicitation. The State A rules give the weights, rented property treatment, throwback, sales of services, and where nonbusiness income goes.",
+      "followups": [
+        "What is an independent contractor under P.L. 86-272?",
+        "How is rented property valued in the property factor?",
+        "Where is nonbusiness rent allocated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00058.tbs-concept": 1,
+    "TBS-REG-00058.tbs-steps": 1,
+    "TBS-REG-00058.tbs-exhibits": 1
+  }
+}

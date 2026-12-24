@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01150.mcq-concept.v1",
+      "id": "MCQ-AUD-01150.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an examination of prospective financial information reports on. A forecast looks forward, so it cannot be judged the way historical statements are, against GAAP. Instead, an examination under AT-C 305 answers two questions:\n\n1. Is the forecast presented in conformity with the **AICPA presentation guidelines**?\n2. Do the underlying **assumptions provide a reasonable basis** for the forecast? (For a projection, the question is asked given the hypothetical assumptions.)\n\nThe report also warns that actual results will usually differ from the forecast and that the differences may be material, because no one can promise the future.\n\n| Statement | In a forecast examination report? |\n|---|---|\n| The assumptions provide a reasonable basis | Yes |\n| Presented fairly in accordance with GAAP | No: GAAP is for historical statements |\n| The results will be achieved | No: the report warns that actual results usually differ |\n| Restricted to parties negotiating directly | No: that is for a projection |\n\nPanda's forecast assumes 6% sales growth under current market conditions, the conditions it expects, so it is a forecast and is suitable for general use in a public offering. The examination report states that the assumptions provide a reasonable basis for the forecast. See [Prospective Financial Statements](/aud/attestation-and-review-engagements/attestation-engagements#prospective-financial-statements).",
+      "text": "A forecast looks forward, so it cannot be judged against GAAP the way historical statements are. An examination under AT-C 305 asks two questions:\n\n1. Is the forecast presented in conformity with the **AICPA presentation guidelines**?\n2. Do the **assumptions provide a reasonable basis** for it? (For a projection, this is asked given the hypothetical assumptions.)\n\nThe report also warns that actual results will usually differ and that the differences may be material. So it never promises results.\n\nPanda's forecast assumes the conditions it expects, so it is suitable for general use, with no restriction. The report states that the assumptions provide a reasonable basis. See [Prospective Financial Statements](/aud/attestation-and-review-engagements/attestation-engagements#prospective-financial-statements).",
       "followups": [
         "How does the opinion change for a projection?",
         "Who may receive a forecast examination report?",
         "Must the CPA be independent to examine the forecast?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01150.mcq-explain-choices": 1,
-    "MCQ-AUD-01150.mcq-concept": 1,
+    "MCQ-AUD-01150.mcq-concept": 2,
     "MCQ-AUD-01150.mcq-remember": 1
   }
 }

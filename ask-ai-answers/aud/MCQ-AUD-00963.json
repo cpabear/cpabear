@@ -3,33 +3,33 @@
   "hash": "f1f81aa106a2",
   "answers": [
     {
-      "id": "MCQ-AUD-00963.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00963.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclaim an opinion or withdraw from the engagement. Item 2 is one of the representations about management's responsibilities that AU-C 580 requires on every audit, and when management does not provide them, the auditor disclaims an opinion or withdraws.\n\n**Accept the CEO's oral representation in place of a written one.** Representations about management's responsibilities must be in writing. The whole purpose of the letter is to put them in writing, so an oral statement does not meet the requirement, especially from a CEO who refuses to sign the same words.\n\n**Express an unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter that is appropriately presented or disclosed in the financial statements. It cannot make up for a missing required representation, and an unmodified opinion would claim a basis the auditor does not have.\n\n**Express a qualified opinion for the missing representation.** A qualification works when a problem is confined to particular amounts or disclosures. The representations about management's responsibilities underpin the whole audit, because the audit is conducted on the premise that management acknowledges them. Their absence is not a limited problem that a qualification could address.\n\n**Disclaim an opinion or withdraw from the engagement.** This is the answer. The engagement letter Bear's CEO signed stated that the audit would be conducted on the basis that management acknowledges responsibility for internal control relevant to the financial statements. Items 1, 2, 9, and 10 confirm that premise in writing at the end of the audit. Without item 2, the premise is missing, so the auditor disclaims an opinion or withdraws.\n\nThat she signed every other item does not help. One missing responsibility representation is enough.",
+      "text": "The answer is to disclaim an opinion or withdraw from the engagement. Item 2 is a management responsibility representation that AU-C 580 requires, and without it the auditor disclaims or withdraws.\n\n**Accept the CEO's oral representation in place of a written one.** These representations must be in writing, so a spoken statement does not meet the requirement.\n\n**Express an unmodified opinion with an emphasis-of-matter paragraph.** Such a paragraph highlights a properly presented matter. It cannot fill a missing representation.\n\n**Express a qualified opinion for the missing representation.** A qualification is for limited problems. This goes to the premise of the whole audit.\n\n**Disclaim an opinion or withdraw from the engagement.** This is the answer. Signing the other items does not help.",
       "followups": [
         "Which other items concern management's responsibilities?",
         "What if the auditor doubts the reliability of those representations?",
         "Why did the engagement letter mention internal control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00963.mcq-concept.v1",
+      "id": "MCQ-AUD-00963.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why the representations about management's responsibilities are treated differently from other representations.\n\nEvery audit rests on a premise: management acknowledges and understands that it is responsible for the financial statements, for internal control relevant to them, and for giving the auditor access to information and people. The engagement letter states that premise at the start. The representation letter confirms it in writing at the end.\n\nThe rule: AU-C 580 requires the representations about management's responsibilities on every audit. In the sample, they are:\n\n- **Item 1:** management has fulfilled its responsibility for preparing and fairly presenting the statements.\n- **Item 2:** management acknowledges its responsibility for internal control relevant to the statements.\n- **Item 9:** management has provided access to information and people.\n- **Item 10:** all transactions have been recorded and are reflected in the statements.\n\nIf management does not provide them, or the auditor concludes they are unreliable, the auditor **disclaims an opinion or withdraws** from the engagement. The audit's foundation is gone, so neither a qualified opinion, which addresses a limited problem, nor an emphasis-of-matter paragraph, which points to something properly presented, fits. And the representations must be written; an oral statement does not count.\n\nBear's CEO signed an engagement letter describing her responsibility for internal control, then refused to sign item 2 at the end. That removes part of the premise on which Honeycomb & Hollow conducted the audit. So the firm disclaims an opinion or withdraws. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
+      "text": "An audit rests on a premise: management accepts responsibility for the statements, for internal control, and for giving access. The engagement letter states it, and the representation letter confirms it in writing.\n\nAU-C 580 requires those representations (items 1, 2, 9, and 10 in the sample). If management does not give them, or they are unreliable, the auditor **disclaims an opinion or withdraws**. A qualified opinion does not fit a problem that goes to the audit's foundation. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
       "followups": [
         "What does the auditor do when the delay is reluctance?",
         "Who must sign the representation letter for Bear?",
         "Does refusing item 2 raise doubts about management's integrity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00963.mcq-explain-choices": 1,
-    "MCQ-AUD-00963.mcq-concept": 1,
+    "MCQ-AUD-00963.mcq-explain-choices": 2,
+    "MCQ-AUD-00963.mcq-concept": 2,
     "MCQ-AUD-00963.mcq-remember": 1
   }
 }

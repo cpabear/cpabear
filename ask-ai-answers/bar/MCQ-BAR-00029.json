@@ -3,33 +3,33 @@
   "hash": "5ea7059ac577",
   "answers": [
     {
-      "id": "MCQ-BAR-00029.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00029.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an increase in accounts receivable. It is the only item that lowers cash flow from operating activities while leaving EBITDA untouched.\n\n**An increase in accounts receivable.** This is the answer. When Bear sells on account, the sale is revenue right away, so it raises net income and EBITDA. The cash has not come in, though, so under the indirect method the increase in receivables is subtracted in operating activities. EBITDA starts from net income and adds back only interest, taxes, depreciation, and amortization. It makes no adjustment for working capital, so it keeps the uncollected revenue.\n\n**A cash purchase of factory equipment.** This reduces cash, but in investing activities, not operating activities. Buying equipment is not an expense either, so EBITDA does not change. It reduces neither measure the question asks about, though it does reduce free cash flow.\n\n**A cash payment for advertising.** Advertising is an operating expense. It lowers net income, and EBITDA does not add it back, so it reduces EBITDA as well as operating cash flow. The question wants an item that hits only one of the two.\n\n**A repayment of bank loan principal.** Repaying principal is a financing cash outflow, and principal is not an expense. It reduces neither operating cash flow nor EBITDA. Interest paid on the loan would be a different matter: under GAAP it is an operating outflow that EBITDA adds back, but the question names principal.\n\nThe net income of $240,000 and EBITDA of $390,000 are there to distract. The question turns on which items each measure picks up, not on the amounts.",
+      "text": "The answer is an increase in accounts receivable. It lowers operating cash flow but leaves EBITDA unchanged.\n\n**An increase in accounts receivable.** This is the answer. A sale on account raises EBITDA before any cash arrives. Operating cash flow subtracts the uncollected amount, but EBITDA does not adjust for working capital.\n\n**A cash purchase of factory equipment.** This is an investing outflow. It reduces neither measure.\n\n**A cash payment for advertising.** Advertising is an operating expense, so it reduces both.\n\n**A repayment of bank loan principal.** This is a financing outflow. It reduces neither measure.",
       "followups": [
         "Would a decrease in inventory work the same way, in reverse?",
         "Why do lenders still use EBITDA if it misses working capital?",
         "How does free cash flow treat the equipment purchase?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00029.mcq-concept.v1",
+      "id": "MCQ-BAR-00029.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why EBITDA is not a substitute for operating cash flow, even though lenders often treat it as a rough measure of cash generation.\n\nEBITDA is built entirely from the income statement: net income plus interest, income taxes, depreciation, and amortization. It moves only when revenues or other expenses move. Cash flow from operations starts from the same net income but also adjusts for changes in working capital, and under GAAP it includes the cash paid for interest and taxes. So the two part ways whenever earnings and cash do not arrive at the same time.\n\n| Item | Reduces EBITDA? | Reduces operating cash flow? |\n|---|---|---|\n| Increase in accounts receivable | No | Yes |\n| Cash paid for advertising | Yes | Yes |\n| Interest and income taxes paid | No | Yes |\n| Equipment bought for cash | No | No (investing) |\n| Loan principal repaid | No | No (financing) |\n\nA rise in receivables means Bear recorded revenue it has not collected. EBITDA counts that revenue in full, while operating cash flow subtracts the increase in receivables, so operating cash flow falls short of what EBITDA suggests. That is why an increase in accounts receivable is the answer.\n\nThe chapter's exam tip makes the same point: EBITDA ignores working capital, capital expenditures, and debt repayments, so trace it back to the nearest GAAP measure. See [EBITDA](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda).",
+      "text": "EBITDA is net income plus interest, income taxes, depreciation, and amortization. It moves only with revenues and other expenses.\n\nOperating cash flow also adjusts for working capital, and under GAAP it includes interest and taxes paid. So EBITDA is not a substitute for cash flow.\n\n| Item | Lowers EBITDA? | Lowers operating cash flow? |\n|---|---|---|\n| Receivables increase | No | Yes |\n| Advertising paid | Yes | Yes |\n| Interest and taxes paid | No | Yes |\n| Equipment bought or principal repaid | No | No |\n\nSee [EBITDA](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda).",
       "followups": [
         "What other working capital changes make EBITDA overstate cash?",
         "How would I convert EBITDA to operating cash flow?",
         "Why does EBITDA add back taxes if they are paid in cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00029.mcq-explain-choices": 1,
-    "MCQ-BAR-00029.mcq-concept": 1,
+    "MCQ-BAR-00029.mcq-explain-choices": 2,
+    "MCQ-BAR-00029.mcq-concept": 2,
     "MCQ-BAR-00029.mcq-remember": 1
   }
 }

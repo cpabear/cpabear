@@ -3,33 +3,33 @@
   "hash": "617d992919e8",
   "answers": [
     {
-      "id": "MCQ-ISC-00632.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00632.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an internal policy that every database be replicated to a second data center. Service commitments are declarations made to user entities and others; system requirements are specifications, set in the organization's own policies, procedures, and system designs, of how the system should function to meet those commitments.\n\n**A promise of 99.95% monthly uptime in the published service level agreement.** A declaration made to user entities in a service level agreement is a service commitment. The chapter uses a 99.95% uptime promise as its own example of one.\n\n**A statement in Polar's published security practices that customer data is encrypted.** A published statement to customers about the system, such as a security practices statement, is a service commitment. Encryption sounds technical, but here it is something Polar has told its customers, which makes it a commitment.\n\n**A clause in the subscription agreement to report breaches within 72 hours.** A promise made to user entities in a contract is a service commitment.\n\n**An internal policy that every database be replicated to a second data center.** This is the answer. It is a specification, in Polar's own policies, of how the system must work, and replication is part of how Polar meets its uptime commitment. That makes it a system requirement.\n\nIn a SOC 2® engagement, achieving both the commitments and the requirements is what the Trust Services Criteria call the entity's objectives.",
+      "text": "The answer is an internal policy that every database be replicated to a second data center. Commitments are promises to users. Requirements are specifications for how the system must work to keep them.\n\n**A promise of 99.95% monthly uptime in the published service level agreement.** A declaration to users in an agreement is a service commitment.\n\n**A statement in Polar's published security practices that customer data is encrypted.** A published statement to customers is a commitment, even though encryption sounds technical.\n\n**A clause in the subscription agreement to report breaches within 72 hours.** This is a promise made to users in a contract, so it is a commitment rather than a system specification.\n\n**An internal policy that every database be replicated to a second data center.** This is the answer. Polar's own policy sets how the system works, partly to meet its uptime promise.",
       "followups": [
         "Why do the Trust Services Criteria refer to \"the entity's objectives\"?",
         "Can system requirements come from laws and regulations?",
         "How do commitments to vendors fit into system requirements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00632.mcq-concept.v1",
+      "id": "MCQ-ISC-00632.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between service commitments and system requirements, the objectives a SOC 2® engagement evaluates controls against.\n\nIn plain English: a commitment is what the service organization promises; a requirement is what it demands of its own system so the promise can be kept.\n\n| | Service commitments | System requirements |\n|---|---|---|\n| What they are | Declarations management makes to user entities and others about the system | Specifications of how the system should function |\n| Where they appear | Contracts, service level agreements, published statements such as a security practices statement | Policies, procedures, and system designs |\n| What they serve | Telling users what to expect | Meeting the commitments, meeting commitments to vendors and business partners, complying with laws and regulations, achieving other objectives |\n\nThe Trust Services Criteria refer throughout to the \"entity's objectives.\" In a SOC 2® engagement, those objectives are achieving the service commitments and system requirements, so every criterion is evaluated against them.\n\nPolar's uptime promise in the published service level agreement, its published statement on encryption, and its contract clause on breach notice are all addressed to customers, so all three are service commitments. The internal policy that every database be replicated to a second data center is Polar telling its own system how to work, in part to keep the uptime promise. That is a system requirement. See [Service Commitments and System Requirements](/isc/soc-engagements/planning-and-performing-soc-engagements#service-commitments-and-system-requirements).",
+      "text": "A commitment is what the service organization promises. A requirement is what it demands of its own system so the promise can be kept.\n\n| | Service commitments | System requirements |\n|---|---|---|\n| What they are | Declarations management makes to user entities and others about the system | Specifications of how the system should function |\n| Where they appear | Contracts, service level agreements, published statements such as a security practices statement | Policies, procedures, and system designs |\n| What they serve | Telling users what to expect | Meeting the commitments, meeting commitments to vendors and business partners, complying with laws and regulations, achieving other objectives |\n\nIn a SOC 2® engagement, \"the entity's objectives\" means achieving both, so every criterion is evaluated against them. See [Service Commitments and System Requirements](/isc/soc-engagements/planning-and-performing-soc-engagements#service-commitments-and-system-requirements).",
       "followups": [
         "What system requirements support Polar's 99.95% uptime promise?",
         "Which criteria apply to an availability commitment?",
         "How do SOC 1® control objectives differ from these objectives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00632.mcq-explain-choices": 1,
-    "MCQ-ISC-00632.mcq-concept": 1,
+    "MCQ-ISC-00632.mcq-explain-choices": 2,
+    "MCQ-ISC-00632.mcq-concept": 2,
     "MCQ-ISC-00632.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "d807e25a2213",
   "answers": [
     {
-      "id": "MCQ-ISC-00457.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00457.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is hacktivists; distributed denial of service. The group attacks to stop a mining project, a political or social cause, and it floods Polar's website with traffic from thousands of compromised computers.\n\n**Hacktivists; ransomware.** The actor is right, but ransomware encrypts the victim's data and demands payment for the key. Nothing was encrypted, no data was taken, and the group demands no money; it demands that Polar cancel a project.\n\n**Nation-state actors; distributed denial of service.** The attack is right, but the group announced a cause of its own and rented its botnet from a criminal service. Nothing in the facts points to a government behind it.\n\n**Organized crime; distributed denial of service.** The attack is right, and the botnet did come from criminals. But the attacker is the group that rented the botnet, and the group acts for a cause, not for money. Renting tools from criminals does not change who the attacker is or why it acts.\n\n**Hacktivists; distributed denial of service.** This is the answer. Hacktivists attack to promote a political or social cause, and this group wants a mine near a national park stopped. A flood of traffic from thousands of compromised computers that keeps users from the site is a DDoS attack, aimed at availability.\n\nThe criminal botnet service is the distraction. It makes organized crime look like the actor, but threat actors are told apart mainly by motivation, and this group's is ideology.",
+      "text": "The answer is hacktivists; distributed denial of service. The group acts for a cause and floods Polar's website with traffic from thousands of computers.\n\n**Hacktivists; ransomware.** Ransomware encrypts data and demands payment. Nothing was encrypted, and no money was asked.\n\n**Nation-state actors; distributed denial of service.** Nothing points to a government. The group announced its own cause.\n\n**Organized crime; distributed denial of service.** The botnet was rented from criminals, but the group that rented it acts for a cause, not money.\n\n**Hacktivists; distributed denial of service.** This is the answer. Hacktivists pursue political or social causes, and a flood that keeps users out is a DDoS attack on availability.",
       "followups": [
         "Can hacktivists also be insiders?",
         "Why are nation-state actors rated very high in sophistication?",
         "How do DDoS attacks use botnets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00457.mcq-concept.v1",
+      "id": "MCQ-ISC-00457.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two parts of the chapter: classifying threat actors by motivation, and naming the attack by its method.\n\n**The actor.** The chapter's table of threat actors sorts them mainly by why they attack:\n\n| Actor | Typical motivation |\n|---|---|\n| Hacktivists | Ideology: a political or social cause |\n| Organized crime | Money: fraud, extortion, data theft |\n| Nation-state actors | A government's ends: espionage, sabotage, political advantage |\n| Competitors | Trade secrets, competitive advantage |\n\nMotivation decides the label, not the tools. A hacktivist group that rents a botnet from criminals is still a hacktivist group.\n\n**The attack.** A distributed denial of service attack floods a server, application, or network with traffic from many sources at once, usually a botnet of compromised machines, so legitimate users cannot reach it. It targets availability and does not take or change data. Ransomware also denies access, but by encrypting data and demanding payment.\n\nApplied to Polar: the group opposes a mine near a national park and says it will keep the website down until Polar cancels the project. That is a cause, so the group is hacktivist. Its demand is a policy change, not money, which rules out organized crime, and nothing points to a government. The attack, traffic from thousands of rented compromised computers overwhelming the website with nothing encrypted or taken, is a DDoS attack. So the answer is hacktivists; distributed denial of service. See [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
+      "text": "Threat actors are sorted mainly by why they attack, not by their tools:\n\n| Actor | Typical motivation |\n|---|---|\n| Hacktivists | Ideology: a political or social cause |\n| Organized crime | Money: fraud, extortion, data theft |\n| Nation-state actors | A government's ends: espionage, sabotage, political advantage |\n| Competitors | Trade secrets, competitive advantage |\n\nA DDoS attack floods a target with traffic from many sources, usually a botnet, so real users cannot reach it. It takes and changes no data, whereas ransomware encrypts data and demands payment.\n\nPolar's attackers oppose a mine and want it cancelled, so they are hacktivists, even though they rented criminals' botnet.\n\nSee [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
       "followups": [
         "What sets an APT apart from other threat actors?",
         "Why do attackers sometimes use DDoS as a distraction?",
         "How sophisticated are hacktivists usually?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00457.mcq-explain-choices": 1,
-    "MCQ-ISC-00457.mcq-concept": 1,
+    "MCQ-ISC-00457.mcq-explain-choices": 2,
+    "MCQ-ISC-00457.mcq-concept": 2,
     "MCQ-ISC-00457.mcq-remember": 1
   }
 }

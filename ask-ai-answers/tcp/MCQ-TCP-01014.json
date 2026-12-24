@@ -3,16 +3,16 @@
   "hash": "8d0d074a0d18",
   "answers": [
     {
-      "id": "MCQ-TCP-01014.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01014.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Schedule E, Supplemental Income and Loss. A basis correction is traced to the place on the return where the changed amount is reported, and an S corporation shareholder deducts his share of the corporation's loss on Schedule E.\n\n**Form 6198.** Form 6198 applies the at-risk limit, which sees only the loss that cleared the basis limit. Sam's whole investment is at risk, so the at-risk limit does not bind, and the $5,000 the basis limit now suspends never reaches it.\n\n**Form 8582.** Form 8582 applies the passive activity limit. Sam materially participates in Grizzly's business, so his loss is nonpassive and does not pass through it.\n\n**Form 8949.** This is where the other correction goes. Rebuilt in the right order, the distribution exceeds stock basis by $3,000, and that excess is capital gain reported on Form 8949 and Schedule D. It is not where the loss is reported.\n\n**Schedule E.** This is the answer. The loss Sam deducts from Grizzly falls by $5,000 on Schedule E, and the $5,000 is carried forward on Form 7203, treated as a loss of 2027.\n\n| Correction | Where it goes |\n|---|---|\n| $3,000 distribution in excess of stock basis | Capital gain on Form 8949 and Schedule D |\n| $5,000 less loss allowed | Smaller loss on Schedule E |\n| $5,000 suspended loss | Carryforward on Form 7203 |",
+      "text": "The answer is Schedule E, Supplemental Income and Loss. A corrected amount is traced to where it is reported, and an S corporation shareholder deducts the corporation's loss on Schedule E.\n\n**Form 6198.** This applies the at-risk limit. Sam's investment is all at risk, and the newly suspended $5,000 is stopped earlier, by basis.\n\n**Form 8582.** This applies the passive limit. Sam materially participates, so his loss is not passive.\n\n**Form 8949.** The other correction, the $3,000 distribution above basis, is capital gain reported here and on Schedule D. The loss is not.\n\n**Schedule E.** This is the answer. Sam's deductible loss falls by $5,000 there, and Form 7203 carries the $5,000 forward.",
       "followups": [
         "Why do distributions reduce stock basis before losses?",
         "When would Form 6198 change too?",
         "How is the suspended $5,000 used next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01014.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01014.mcq-explain-choices": 1,
+    "MCQ-TCP-01014.mcq-explain-choices": 2,
     "MCQ-TCP-01014.mcq-concept": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "628539bb56b7",
   "answers": [
     {
-      "id": "MCQ-TCP-00060.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00060.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is waiting until January 2, 2027, to send the invoices. A cash-method taxpayer has income when payment is actually or constructively received, so Quinn can move the income only by controlling when payment becomes available.\n\n**Holding December checks until January.** A check received in December is income in December. Under the cash method, receipt is what counts, not the deposit, so leaving the checks in a drawer changes nothing.\n\n**Asking customers who offer to pay to wait.** This runs into constructive receipt: income that is available to Quinn without restriction is taxed when it becomes available. A customer offering to pay in December makes the money available, and Quinn cannot turn it down to move the income.\n\n**Having customers pay Quinn's bookkeeper.** Payment to an agent is payment to the principal. The bookkeeper receives the money for Quinn in December, so Quinn has the income in December, whenever it reaches the bank.\n\n**Waiting until January 2, 2027, to send the invoices.** This is the answer. A cash-method taxpayer may choose when to bill. Customers who have not been billed have nothing to pay in December, so no payment is available to Quinn until 2027, and the income is received then.\n\nThe common thread: Quinn controls timing only before payment is available. Once a customer pays or offers to pay, the income belongs to that year. Because Quinn expects a lower rate in 2027, the January billing also moves the $30,000 into the cheaper year.",
+      "text": "The answer is waiting until January 2, 2027, to send the invoices. A cash-method taxpayer has income when payment is received or made available, so Quinn must act before customers can pay.\n\n**Holding December checks until January.** A check is income when received, not when deposited.\n\n**Asking customers who offer to pay to wait.** Money offered without restriction is constructively received. Turning it down does not move it.\n\n**Having customers pay Quinn's bookkeeper.** Payment to Quinn's agent is payment to Quinn, so it is December income, even if deposited in January.\n\n**Waiting until January 2, 2027, to send the invoices.** This is the answer. Customers without a bill have nothing to pay in December, so Quinn gets the income in 2027.",
       "followups": [
         "Can Quinn deduct December expenses charged to a credit card?",
         "When would Quinn want this income in 2026 instead?",
         "Does an installment sale defer income the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00060.mcq-concept.v1",
+      "id": "MCQ-TCP-00060.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the cash method's timing rule and the constructive receipt doctrine that limits it.\n\nIn plain English: a cash-method taxpayer reports income when the money arrives, so the taxpayer can shift income into next year only by arranging for it to arrive next year. What the taxpayer cannot do is leave money that is already on offer until January. Income is treated as received when it is available without restriction, whether or not the taxpayer takes it.\n\nThe rules:\n\n- Income is taxed when **actually or constructively received**.\n- A check is received when Quinn gets it, not when it is deposited.\n- Payment to Quinn's **agent**, such as a bookkeeper, is payment to Quinn.\n- A payment offered without restriction is **constructively received**, even if Quinn declines it.\n- A taxpayer **may choose when to bill**. Until a bill goes out, customers have nothing to pay, so no payment is available.\n\nThree of the steps try to delay income after the payment is already in hand or on offer, and each fails. Only delaying the invoices acts before any payment becomes available, so only that step moves the $30,000 into 2027, the lower-rate year. See [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
+      "text": "A cash-method taxpayer reports income when it is **actually or constructively received**. Constructive receipt means money is available without restriction, whether or not the taxpayer takes it.\n\n- A check counts when received.\n- Payment to an agent counts when the agent gets it.\n- A taxpayer may choose when to bill.\n\nSo income can be deferred only before payment is available. Delaying the bills does that, which moves the $30,000 into Quinn's lower-rate year.\n\nSee [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
       "followups": [
         "How does the cash method time deductions at year end?",
         "When should a client accelerate income instead?",
         "Is a December state estimate deductible this year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00060.mcq-explain-choices": 1,
-    "MCQ-TCP-00060.mcq-concept": 1,
+    "MCQ-TCP-00060.mcq-explain-choices": 2,
+    "MCQ-TCP-00060.mcq-concept": 2,
     "MCQ-TCP-00060.mcq-remember": 1
   }
 }

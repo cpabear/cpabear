@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00728.mcq-concept.v1",
+      "id": "MCQ-BAR-00728.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how AOCI moves through the life of a cash flow hedge of variable-rate debt.\n\nGrizzly's pay-fixed, receive-SOFR swap fixes its interest at 5%. When SOFR rose to 6%, the swap became an asset: Grizzly will receive 1% more than it pays in Years 2 and 3. In a cash flow hedge:\n\n1. The swap is carried at fair value.\n2. Each change in its fair value goes to OCI and accumulates in AOCI.\n3. When the hedged interest payment affects earnings, the matching amount is reclassified from AOCI into interest expense.\n\nAOCI through Year 2:\n\n| | Amount |\n|---|--:|\n| AOCI, December 31, Year 1 | $73,000 |\n| Increase in the swap's fair value, $78,000 - $73,000 | 5,000 |\n| Reclassified to interest expense | (40,000) |\n| AOCI, December 31, Year 2 | $38,000 |\n\nThe settlement and the reclassification:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 40,000\nCr. Interest Rate Swap[a] 40,000\n```\n\n```journal\nDec 31, Year 2\nDr. Other Comprehensive Income[oci] 40,000\nCr. Interest Expense[x] 40,000\n```\n\nInterest expense for Year 2 is $4,000,000 × 6% = $240,000 less $40,000, or $200,000: 5%, the fixed rate Grizzly locked in. AOCI equals the swap's $38,000 fair value, because every change in its value went through OCI and only settled amounts have left. See [Example: Polar Inc. Hedges Variable-Rate Debt](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt).",
+      "text": "In a cash flow hedge of variable-rate debt:\n\n1. The swap is carried at fair value.\n2. Each change in value goes to OCI and accumulates in AOCI.\n3. When the hedged interest affects earnings, the matching amount is reclassified from AOCI into interest expense.\n\nSo with no excluded components, AOCI equals the swap's fair value: what has been settled has left, and what remains is still to come. Net interest stays at the 5% fixed rate. See [Example: Polar Inc. Hedges Variable-Rate Debt](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt).",
       "followups": [
         "What if SOFR had fallen to 4% instead?",
         "Could Grizzly credit the settlement directly to interest expense?",
         "What entries did Grizzly record at the end of Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00728.mcq-steps.v1",
+      "id": "MCQ-BAR-00728.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the opening balance.** AOCI at December 31, Year 1, equals the swap's fair value then, $73,000, since the swap started at zero and all of its change went through OCI.\n2. **Find the swap's value just before settlement.** $38,000 after settlement + $40,000 received = $78,000.\n3. **Record the Year 2 change in fair value.** $78,000 - $73,000 = $5,000 increase, to OCI.\n4. **Compute the settlement.** (6% - 5%) × $4,000,000 = $40,000, received by Grizzly.\n5. **Reclassify.** The Year 2 interest payment affects earnings, so $40,000 moves from AOCI to interest expense.\n6. **Compute AOCI.** $73,000 + $5,000 - $40,000 = $38,000.\n\nThe answer is $38,000.\n\nCheck: AOCI equals the swap's year-end fair value, $38,000. On the exam, when every change in a cash flow hedge's value has gone through OCI and there are no excluded components, AOCI should match the swap's carrying amount.",
+      "text": "1. **Start with opening AOCI,** the swap's value at the end of Year 1: $73,000.\n2. **Compute the Year 2 settlement.** (6% - 5%) × $4,000,000 = $40,000 received.\n3. **Find the swap's value just before settlement.** $38,000 + $40,000 = $78,000, so $78,000 - $73,000 = $5,000 more goes to OCI.\n4. **Compute AOCI.** The settlement moves to interest expense: $73,000 + $5,000 - $40,000 = **$38,000**.",
       "followups": [
         "Why does AOCI equal the swap's fair value?",
         "What entries record the Year 2 settlement?",
         "How much is reclassified in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00728.mcq-explain-choices": 1,
-    "MCQ-BAR-00728.mcq-concept": 1,
-    "MCQ-BAR-00728.mcq-steps": 1
+    "MCQ-BAR-00728.mcq-concept": 2,
+    "MCQ-BAR-00728.mcq-steps": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00746.mcq-concept.v1",
+      "id": "MCQ-BAR-00746.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an operating lessor measures income from a lease with uneven payments and an initial direct cost.\n\nThe idea: in an operating lease, the lessor has not given up the asset in substance. It is renting the building out, so it reports rent as earned, evenly over time, and the costs of owning and leasing it alongside.\n\nThe rules:\n\n- The lessor keeps the asset on its balance sheet and keeps depreciating it.\n- Lease income is recognized on a straight-line basis over the lease term, even if the payments are uneven, such as a rent-free first year.\n- Initial direct costs, such as a leasing commission, are deferred and expensed over the lease term.\n\n| Year 1 item | Calculation | Amount |\n|---|---|--:|\n| Lease income | (4 × $50,000) ÷ 5 | $40,000 |\n| Depreciation | $480,000 ÷ 30 | (16,000) |\n| Commission | $5,000 ÷ 5 | (1,000) |\n| Net effect | | $23,000 |\n\nThe Year 1 lease income, with no cash received:\n\n```journal\nDec 31, Year 1\nDr. Deferred Rent Receivable[a] 40,000\nCr. Lease Income[r] 40,000\n```\n\nThe rent-free year earns income like any other, because Sloth has the building for all five years and the $200,000 pays for all five. See [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
+      "text": "In an operating lease, the lessor keeps the asset and reports rent evenly over time.\n\n- It keeps depreciating the asset.\n- Lease income is straight-line over the lease term, even with a rent-free year.\n- Initial direct costs, such as a commission, are deferred and expensed over the term.\n\nSo Year 1 shows income although Sloth pays nothing, with a receivable for the accrued rent. Depreciation and part of the commission are charged against it.\n\nSee [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
       "followups": [
         "How does the receivable reverse in Years 2 through 5?",
         "What entry records the commission when it is paid?",
         "Would a sales-type lease treat the commission differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00746.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00746.mcq-explain-choices": 1,
-    "MCQ-BAR-00746.mcq-concept": 1,
+    "MCQ-BAR-00746.mcq-concept": 2,
     "MCQ-BAR-00746.mcq-steps": 1
   }
 }

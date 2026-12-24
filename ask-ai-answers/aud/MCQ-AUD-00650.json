@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00650.mcq-concept.v1",
+      "id": "MCQ-AUD-00650.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why auditors stratify a population before sampling. In classical variables sampling, the sample size depends heavily on the population's variability, measured by its standard deviation. Accounts that run from $100 to $750,000 are extremely variable, so one sample drawn from all of them would have to be large to give a precise estimate.\n\nStratification divides the population into groups of similar items, usually by dollar size, and samples each group separately. Within each group the items are more alike, so variability falls, and the total sample needed for the same precision is smaller. It brings two other benefits:\n\n- It guarantees attention to the large items, which can be tested in full.\n- It lets the auditor apply different approaches to different strata.\n\nWhat it does not do is remove sampling risk from the strata that are sampled, excuse the auditor from testing the small items, or remove the need to project. Each sampled stratum's misstatements are projected to that stratum.\n\nSloth Security's plan shows these benefits: the accounts over $100,000 are tested in full, and the other two strata are sampled separately. The main benefit, though, is the one that drives classical sample sizes: less variability, so a smaller total sample. That is why stratification matters most for classical variables sampling, while PPS stratifies automatically, because large items dominate its sample. See [Stratification](/aud/audit-sampling/sampling-for-substantive-tests#stratification).",
+      "text": "In classical variables sampling, sample size depends heavily on variability, measured by the standard deviation. Accounts from $100 to $750,000 vary widely, so one sample from all of them would need to be large.\n\nStratification splits the population into groups of similar items, usually by size, and samples each separately. Items within a group are more alike, so the total sample for the same precision is smaller. It also lets the auditor test large items in full and treat strata differently.\n\nIt does not remove sampling risk, excuse testing small items, or remove the need to project. So the main benefit for Sloth is a smaller total sample. See [Stratification](/aud/audit-sampling/sampling-for-substantive-tests#stratification).",
       "followups": [
         "Is the stratum tested in full free of sampling risk?",
         "Can different strata use different sampling approaches?",
         "How does variability drive a classical sample's size?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00650.mcq-explain-choices": 1,
-    "MCQ-AUD-00650.mcq-concept": 1,
+    "MCQ-AUD-00650.mcq-concept": 2,
     "MCQ-AUD-00650.mcq-remember": 1
   }
 }

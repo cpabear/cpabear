@@ -3,6 +3,7 @@ import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import type { Props } from "@theme/PaginatorNavLink";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { withCodes } from "@site/src/components/SectionCode";
 import styles from "./styles.module.css";
 
 // Swizzled (ejected) Previous and Next links at the bottom of each page. It
@@ -34,7 +35,7 @@ export default function PaginatorNavLink(props: Props): React.JSX.Element {
           {isNext && chevron}
         </div>
       )}
-      <div className="pagination-nav__label">{title}</div>
+      <div className="pagination-nav__label">{typeof title === "string" ? withCodes(title) : title}</div>
     </Link>
   );
 }

@@ -3,33 +3,33 @@
   "hash": "1001eeb8c796",
   "answers": [
     {
-      "id": "MCQ-ISC-00614.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00614.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the control that tests and approves each production change before it is deployed. Change management is criterion CC8, one of the supplemental criteria, CC6 through CC9.\n\n**Each production change is tested and approved before deployment.** This is the answer. COSO's 17 principles do not spell out how a system's changes should be managed. The supplemental criteria add that kind of security detail: CC6 for logical and physical access, CC7 for system operations, CC8 for change management, and CC9 for risk mitigation. Kodiak's change control maps to CC8.\n\n**The audit committee meets quarterly to oversee internal control.** Board oversight of the system of internal control is one of COSO's control environment principles, restated in criterion CC1.2. It belongs to the COSO-based criteria, CC1 through CC5.\n\n**Management assesses the potential for fraud when it identifies risks.** Considering the potential for fraud is one of COSO's risk assessment principles, restated as criterion CC3.3.\n\n**Internal audit performs separate evaluations of controls.** Ongoing and separate evaluations are one of COSO's monitoring principles, restated as criterion CC4.1.\n\nA quick test for this kind of question: if the control carries out one of COSO's general themes (integrity, board oversight, risk and fraud assessment, communication, monitoring), it usually maps to CC1 through CC5. If it is about the mechanics of protecting a system (who gets access, how operations are watched, how changes reach production, how disruption and vendor risk are handled), it maps to CC6 through CC9.",
+      "text": "The answer is the control that tests and approves each production change before it is deployed. Change management is CC8, a supplemental criterion.\n\n**Each production change is tested and approved before deployment.** This is the answer. The supplemental criteria add security detail beyond COSO: access (CC6), system operations (CC7), change management (CC8), and risk mitigation (CC9).\n\n**The audit committee meets quarterly to oversee internal control.** Board oversight is a COSO control environment principle, restated in CC1.2.\n\n**Management assesses the potential for fraud when it identifies risks.** Considering fraud is a COSO risk assessment principle, restated in CC3.3.\n\n**Internal audit performs separate evaluations of controls.** Separate evaluations are a COSO monitoring principle, restated in CC4.1.",
       "followups": [
         "What does CC9 on risk mitigation cover?",
         "Where would a quarterly user access review map?",
         "Why were supplemental criteria added to COSO's principles?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00614.mcq-concept.v1",
+      "id": "MCQ-ISC-00614.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two parts of the common criteria: the criteria that restate COSO's principles and the supplemental criteria that add security detail.\n\nThe common criteria start from the COSO *Internal Control - Integrated Framework* (2013). Each of COSO's 17 principles appears as a criterion, grouped by COSO's five components. COSO is written for internal control in general, though, so it does not spell out the security matters a SOC 2® examination needs. The supplemental criteria cover those.\n\n| Criteria | Source | Topics |\n|---|---|---|\n| CC1 | COSO control environment | Integrity and ethics, board oversight, structure, competence, accountability |\n| CC2 | COSO information and communication | Quality information, internal and external communication |\n| CC3 | COSO risk assessment | Objectives, risk identification, fraud risk, significant changes |\n| CC4 | COSO monitoring activities | Ongoing and separate evaluations, communicating deficiencies |\n| CC5 | COSO control activities | Selecting control activities, general controls over technology, policies |\n| CC6-CC9 | Supplemental | Logical and physical access, system operations, change management, risk mitigation |\n\nApplied to Kodiak: the quarterly audit committee meeting is board oversight (CC1.2), the fraud risk assessment is CC3.3, and internal audit's separate evaluations are CC4.1. All three restate COSO principles. Testing and approving each production change before deployment is change management, CC8, a supplemental criterion, so that is the answer.",
+      "text": "The common criteria start from the COSO *Internal Control - Integrated Framework* (2013). Each of COSO's 17 principles appears as a criterion, in CC1 through CC5. COSO is written for internal control in general, so the supplemental criteria, CC6 through CC9, add the security matters a SOC 2® examination needs.\n\nThemes such as oversight, fraud risk, and monitoring usually map to CC1 through CC5. The mechanics of protecting a system, such as how changes reach production, map to CC6 through CC9.",
       "followups": [
         "Which criterion covers general controls over technology?",
         "What does CC7 on system operations include?",
         "Are points of focus part of the criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00614.mcq-explain-choices": 1,
-    "MCQ-ISC-00614.mcq-concept": 1,
+    "MCQ-ISC-00614.mcq-explain-choices": 2,
+    "MCQ-ISC-00614.mcq-concept": 2,
     "MCQ-ISC-00614.mcq-remember": 1
   }
 }

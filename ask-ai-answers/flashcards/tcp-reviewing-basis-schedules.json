@@ -147,9 +147,9 @@
       "hash": "9822ad9346e2",
       "answers": [
         {
-          "id": "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-plain.v1",
+          "id": "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-plain.v2",
           "preset": "card-plain",
-          "text": "Land that has gone up in value carries an untaxed gain. When it leaves the business, somebody has to be taxed on that gain, and the two kinds of entity pick different moments.\n\nAn S corporation is treated as if it sold the land that day. The gain is taxed now, through the owner's K-1, so the owner gets the land with a clean slate: today's value and a new clock.\n\nA partnership treats the move as a change of pockets. Nobody is taxed yet, so the old cost and the old holding period travel with the land, and the gain waits until the owner sells.",
+          "text": "Appreciated land carries untaxed gain. An S corporation is treated as selling it when it leaves, so the gain is taxed now through the owner, who gets a basis equal to the land's value and a new holding period. A partnership usually taxes nobody yet, so basis and holding period carry over.",
           "followups": [
             "What if outside basis is less than the partnership's basis?",
             "How are distributed marketable securities treated?",
@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-matters.v1",
+          "id": "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-matters.v2",
           "preset": "card-matters",
-          "text": "Owners who put real estate in an S corporation often learn this on the way out. Taking out land with a $30,000 gain costs $30,000 × 15% = $4,500 at a 15% rate, and no sale has produced the cash to pay it. In a partnership the same step can be free of tax for now.\n\nThe reviewer's stake is the owner's basis in the land. Give a partner fair market value, and the $30,000 is never taxed when the land is sold. Give an S corporation shareholder the corporation's old basis, and the same $30,000 is taxed twice. The first question is always which entity the property came from.",
+          "text": "Taking land with a $30,000 gain out of an S corporation costs $4,500 at 15%, with no cash from a sale. A reviewer must use the right basis. Giving a partner a fair market value basis leaves the gain untaxed forever. Giving an S shareholder the corporation's old basis taxes it twice.",
           "followups": [
             "Why does an S corporation recognize gain on a distribution?",
             "Which K-1 amount shows the property's value?",
@@ -184,9 +184,9 @@
         }
       ],
       "versions": {
-        "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-plain": 1,
+        "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-plain": 2,
         "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-example": 1,
-        "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-matters": 1
+        "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-matters": 2
       }
     },
     {
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-matters.v1",
+          "id": "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-matters.v2",
           "preset": "card-matters",
-          "text": "A refinancing can create taxable income without a dollar changing hands between the partnership and the partner. If this partner's basis is $60,000, the $72,000 deemed distribution produces a $12,000 gain, and there is no cash from the deal to pay the tax.\n\nLeave the entry out, and basis stays $72,000 too high. Losses that should wait are deducted, and later distributions look tax-free when they are not. The other partners are affected in the opposite direction: their shares rise by the same $72,000, which can free losses they had suspended. A partner who hears about the refinancing before the closing can still offer to guarantee the new loan, or add capital.",
+          "text": "A refinancing can create income with no cash. With $60,000 of basis, the $72,000 deemed distribution makes a $12,000 gain. Miss it, and basis stays $72,000 too high. The partner can still guarantee the new loan or add capital if warned before closing.",
           "followups": [
             "How would a guarantee change the shares?",
             "Is the gain on excess deemed cash capital?",
@@ -233,7 +233,7 @@
       "versions": {
         "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-plain": 1,
         "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-steps": 1,
-        "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-matters": 1
+        "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-matters": 2
       }
     },
     {
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.gains-off-the-k1.card-matters.v1",
+          "id": "tcp-reviewing-basis-schedules.gains-off-the-k1.card-matters.v2",
           "preset": "card-matters",
-          "text": "A preparer who enters the K-1 perfectly can still leave a five-figure gain off the return. No box holds it, and the software may raise no message, so nothing on the screen looks incomplete. A missed $15,000 gain at a 15% rate is $2,250 of unpaid tax, and the client pays it later with interest and possibly a penalty.\n\nThe clues are in the events, not in the form: property came in with a mortgage, a shareholder's loan was paid down, a partner's debt share dropped, or cash went back to a partner who had just contributed property. Asking about those four each year is how the gains get found.",
+          "text": "These gains appear in no K-1 box, so software may stay silent. A missed $15,000 gain at 15% is $2,250 of tax, plus interest and maybe a penalty. Ask each year about mortgaged property contributed, shareholder loans repaid, debt shares dropped, and cash paid to a contributing partner.",
           "followups": [
             "What makes a contribution and distribution a disguised sale?",
             "How much gain arises when a reduced-basis loan is repaid?",
@@ -421,7 +421,7 @@
       "versions": {
         "tcp-reviewing-basis-schedules.gains-off-the-k1.card-plain": 1,
         "tcp-reviewing-basis-schedules.gains-off-the-k1.card-example": 1,
-        "tcp-reviewing-basis-schedules.gains-off-the-k1.card-matters": 1
+        "tcp-reviewing-basis-schedules.gains-off-the-k1.card-matters": 2
       }
     }
   ]

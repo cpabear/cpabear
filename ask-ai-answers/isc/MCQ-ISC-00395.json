@@ -3,33 +3,33 @@
   "hash": "11cf33fe4a5c",
   "answers": [
     {
-      "id": "MCQ-ISC-00395.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00395.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is avoiding the risk. Polar decided that the risks to shoppers outweigh about $200,000 a year of revenue and canceled the sale, and the Privacy Framework describes forgoing or ending the processing as avoiding the risk.\n\n**Accepting the risk.** Accepting means going ahead because problems for individuals are minimal or unlikely, so the benefits outweigh the risks and further mitigation is not needed. Polar's assessment found the opposite: the sale would let others track where shoppers go.\n\n**Mitigating the risk.** Mitigating applies technical or policy measures that reduce the risk to an acceptable level, so the processing can go ahead. Polar might have tried selling only aggregated data, for example. But it is not going ahead with any sale.\n\n**Transferring or sharing the risk.** Transferring or sharing uses contracts with other organizations, or privacy notices and consent mechanisms with individuals. The brokers' refusal to accept limits on their use of the data closes off the contract route, and Polar did not shift the risk to anyone. It stopped the processing.\n\n**Avoiding the risk.** This is the answer. Polar weighed the benefits of the processing against the risks, found the risks greater, and dropped the sale entirely. Deciding that the risks outweigh the benefits and forgoing the processing is avoidance.\n\nThe $200,000 figure is there to show the benefit Polar weighed and gave up. It does not change the response: any amount forgone for the same reason would still be avoidance.",
+      "text": "The answer is avoiding the risk. Polar found the risks outweigh the revenue and canceled the sale, and forgoing or ending processing is avoidance.\n\n**Accepting the risk.** Accepting means going ahead because problems are minimal or unlikely. Polar found that the sale would let others track shoppers.\n\n**Mitigating the risk.** Mitigating uses technical or policy measures so the processing can continue. Polar is not going ahead at all.\n\n**Transferring or sharing the risk.** This uses contracts, or notices and consent, to shift or share risk. The brokers refused limits, and Polar shifted nothing.\n\n**Avoiding the risk.** This is the answer. Polar weighed the benefit against the risk and dropped the sale.",
       "followups": [
         "How could Polar have mitigated the risk instead?",
         "What would sharing the risk with shoppers look like?",
         "What makes the sale a problematic data action?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00395.mcq-concept.v1",
+      "id": "MCQ-ISC-00395.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the four ways the NIST Privacy Framework describes responding to privacy risk.\n\nThe idea: once a privacy risk assessment has found problematic data actions and estimated how likely and serious the problems would be, the organization weighs the benefits of the processing against those risks and decides what to do.\n\n| Response | What it means |\n|---|---|\n| **Mitigate** | Apply technical or policy measures that reduce the risk to an acceptable level |\n| **Transfer or share** | Use contracts with other organizations, or notices and consent with individuals |\n| **Avoid** | Decide the risks outweigh the benefits, and forgo or end the processing |\n| **Accept** | Decide problems for individuals are minimal or unlikely, so no further mitigation is needed |\n\nThe chapter's Grizzly example shows the choices side by side. Grizzly could mitigate a risky inference by showing offers only inside password-protected accounts, share it by explaining the inference and asking customers to opt in, or avoid it by dropping the plan.\n\nPolar's case is the last of those. The assessment found that selling location histories would let others track shoppers, and the brokers would not agree to limits, which rules out a contract that shares or limits the risk. Polar's managers concluded the risks outweighed about $200,000 a year of revenue and canceled the sale. Forgoing the processing is avoiding the risk. See [Privacy Risk Assessment](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#privacy-risk-assessment).",
+      "text": "After a privacy risk assessment, the organization weighs the benefits of processing against its risks and picks a response:\n\n| Response | What it means |\n|---|---|\n| **Mitigate** | Technical or policy measures reduce risk to an acceptable level |\n| **Transfer or share** | Contracts, or notices and consent |\n| **Avoid** | Risks outweigh benefits, so forgo or end the processing |\n| **Accept** | Problems are minimal or unlikely, so nothing more is needed |\n\nPolar canceled the sale, so it avoided the risk. See [Privacy Risk Assessment](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#privacy-risk-assessment).",
       "followups": [
         "How is privacy risk defined in the framework?",
         "Could Polar mitigate by selling aggregated data?",
         "When would accepting the risk be reasonable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00395.mcq-explain-choices": 1,
-    "MCQ-ISC-00395.mcq-concept": 1,
+    "MCQ-ISC-00395.mcq-explain-choices": 2,
+    "MCQ-ISC-00395.mcq-concept": 2,
     "MCQ-ISC-00395.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00070",
+  "hash": "6dcaac213ea5",
+  "answers": [
+    {
+      "id": "TBS-BAR-00070.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Governmental activities in the government-wide statements use full accrual, so the conversion starts from fund balances and adjusts for what funds leave out.\n\n- **Add** capital assets net of depreciation, revenue deferred only because it was not available, and pension deferred outflows.\n- **Subtract** long-term debt, accrued interest, unrecorded compensated absences, pension liability, and pension deferred inflows.\n- **Internal service funds** serving mainly governmental departments join governmental activities.\n- **Leave out** enterprise and fiduciary funds, and eliminate balances between governmental funds.\n\nVelloway's memo and table apply these adjustments to one city. See [Step 1: Convert to Full Accrual](/bar/governmental-financial-statements/government-wide-financial-statements#step-1-convert-to-full-accrual).",
+      "followups": [
+        "What is the difference between the two accounting bases?",
+        "Why do property taxes levied for next year stay deferred?",
+        "Where are enterprise funds reported government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00070.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Add $81,900,000 of capital assets\".** Add $85,000,000, net of accumulated depreciation, including land and library construction in progress, which are reported though not depreciated.\n2. **\"Subtract the $1,570,000\".** Add the $1,570,000 of unavailable property taxes and grants instead, because accrual accounting has no availability test.\n3. **\"The $680,000 of property taxes levied\".** Keep the original text: it stays a deferred inflow until fiscal Year 3.\n4. **\"Add the $300,000\".** Delete the text, because both funds are governmental and the balances eliminate.\n5. **\"No accrued interest\".** Subtract the $320,000 of interest incurred but not yet due, for the four months from March 1 to June 30: $24,000,000 × 4% × 4/12.\n6. **\"Subtract the full compensated absences\".** Subtract $3,140,000, the $3,400,000 total less the $260,000 matured that the funds already report.\n7. **\"Subtract the net pension liability\".** Keep the original text: liability and deferred inflows lower net position, and deferred outflows raise it.\n8. **\"The Fleet Services Fund's net position\".** Add the $4,600,000, because the fund serves only governmental departments.\n9. **\"Add the Water Utility Fund's\".** Delete the text, since an enterprise fund belongs to business-type activities.\n10. **Capital assets (B2).** The table also takes in the Fleet Services Fund, so add its vehicles of $3,800,000 to the $85,000,000: $88,800,000.\n11. **Total liabilities (B3).** Add accounts payable $2,330,000, payroll $1,050,000, Fleet liabilities $700,000, interest $320,000, bonds $24,000,000, premium $900,000, absences $3,140,000, and pension $18,600,000: $51,040,000.\n12. **Deferred inflows (B4).** Only two deferrals remain government-wide, pensions of $1,900,000 and next year's taxes of $680,000, for $2,580,000.\n13. **Net position (B5).** Start with fund balances of $9,070,000. Add capital assets $85,000,000, unavailable revenue $1,570,000, deferred outflows $4,200,000, and the Fleet fund $4,600,000. Subtract bonds $24,000,000, premium $900,000, interest $320,000, absences $3,140,000, pension liability $18,600,000, and pension inflows $1,900,000. The result is $55,580,000.",
+      "followups": [
+        "Why aren't the Fleet vehicles added separately in the memo?",
+        "How is accrued interest computed at year-end?",
+        "Why is matured leave already in the funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00070.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Governmental Funds Balance Sheet.** Check the memo's starting figure, the unavailable revenue and next year's tax lines, and the due to and due from lines against it. The note about leave and grants matters for the compensated absences and revenue passages. It also supplies liabilities for the table.\n\n**Year-End Information from the Finance Office.** Test the capital assets, bonds and interest, compensated absences, and pension passages against this. Note which interest dates fall around June 30, and that the September 1 payment is unrecorded.\n\n**Other Funds of the City.** Check the Fleet Services Fund and Water Utility Fund passages here. Decide which column each fund belongs in, including the custodial fund, and use the Fleet figures where they enter the table.",
+      "followups": [
+        "Which adjustments turn fund balance into net position?",
+        "How is an internal service fund reported government-wide?",
+        "What goes in fiduciary fund statements only?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00070.tbs-concept": 1,
+    "TBS-BAR-00070.tbs-steps": 1,
+    "TBS-BAR-00070.tbs-exhibits": 1
+  }
+}

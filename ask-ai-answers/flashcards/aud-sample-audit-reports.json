@@ -100,9 +100,9 @@
       "hash": "874e094848eb",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-plain.v1",
+          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-plain.v2",
           "preset": "card-plain",
-          "text": "GAAP asks for a full set of statements, and one of them is missing. What the company did show may be perfectly right, so the auditor does not condemn it. The opinion says, in effect: these pages are fair, but the set is incomplete.\n\nWhy not just add the missing page? Because the statements belong to management. For a small gap, such as an undisclosed amount sitting in the company's records, the auditor fills it in the report when that is practicable. Building an entire statement of cash flows is a different thing: the auditor would be preparing the statements it is supposed to be checking.",
+          "text": "GAAP requires a full set of statements, and one is missing. The statements shown may be fine, so the opinion is qualified: fair, except the presentation is incomplete.\n\nThe statements are management's. Preparing a whole cash flow statement would make the auditor the preparer of what it checks.",
           "followups": [
             "When must the auditor supply omitted information?",
             "What does the explanatory paragraph say here?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "aud-sample-audit-reports.missing-cash-flow-statement.card-plain": 1,
+        "aud-sample-audit-reports.missing-cash-flow-statement.card-plain": 2,
         "aud-sample-audit-reports.missing-cash-flow-statement.card-example": 1,
         "aud-sample-audit-reports.missing-cash-flow-statement.card-matters": 1
       }
@@ -241,9 +241,9 @@
       "hash": "66a39815a5e4",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.adverse-opinion-wording.card-plain.v1",
+          "id": "aud-sample-audit-reports.adverse-opinion-wording.card-plain.v2",
           "preset": "card-plain",
-          "text": "Both changes come from turning a yes into a no.\n\n\"In all material respects\" is a cushion: fair, give or take small things. Once the auditor says the statements are not fair, there is nothing left to cushion, so the phrase goes.\n\n\"And\" has to become \"or\" because of how \"not\" works in English. \"I do not like the soup and the salad\" could mean that I like one of them. \"I do not like the soup or the salad\" rules out both. The auditor means that none of the three is fairly presented: not the financial position, not the results of operations, not the cash flows.",
+          "text": "\"In all material respects\" means fair apart from small things. An adverse opinion says the statements are not fair, so that softener is dropped.\n\n\"And\" becomes \"or\" so none of the three, position, results, or cash flows, reads as fairly presented. \"Not X or Y\" rules out both.",
           "followups": [
             "What stays the same in an adverse report?",
             "Does an adverse report include critical audit matters?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "aud-sample-audit-reports.adverse-opinion-wording.card-plain": 1,
+        "aud-sample-audit-reports.adverse-opinion-wording.card-plain": 2,
         "aud-sample-audit-reports.adverse-opinion-wording.card-example": 1,
         "aud-sample-audit-reports.adverse-opinion-wording.card-matters": 1
       }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00648.mcq-concept.v1",
+      "id": "MCQ-AUD-00648.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to choose among the variables sampling methods. Each method makes an assumption about the misstatements or the records, and the right one is the method whose assumption matches the facts.\n\n| Method | Uses each item's recorded value? | Works best when |\n|---|---|---|\n| Mean-per-unit | No | Records are unreliable |\n| Ratio estimation | Yes | Misstatements are proportional to item size |\n| Difference estimation | Yes | Misstatements are similar in dollar amount |\n\nRatio and difference estimation also need a reasonable number of misstatements in the sample. PPS sits apart from all three: it is the efficient choice when few misstatements are expected, and it grows large and conservative when many are.\n\nPanda's facts line up in three steps. The records are reliable, so the methods that use recorded values are open, and mean-per-unit, which would need a larger sample, is not needed. Many errors are expected, which favors the classical methods over PPS and gives ratio or difference estimation enough misstatements to work with. And the errors have been proportional to recorded cost, which is ratio estimation's assumption, not difference estimation's. So ratio estimation is most appropriate. See [Difference Estimation](/aud/audit-sampling/sampling-for-substantive-tests#difference-estimation).",
+      "text": "Choose the method whose assumption matches the facts.\n\n| Method | Uses recorded values? | Works best when |\n|---|---|---|\n| Mean-per-unit | No | Records are unreliable |\n| Ratio estimation | Yes | Misstatements are proportional to item size |\n| Difference estimation | Yes | Misstatements are similar in dollar amount |\n\nRatio and difference estimation also need a reasonable number of misstatements in the sample. PPS is efficient when few misstatements are expected.\n\nPanda's records are reliable, many errors are expected, and the errors are proportional to cost. That points to ratio estimation. See [Difference Estimation](/aud/audit-sampling/sampling-for-substantive-tests#difference-estimation).",
       "followups": [
         "How is a ratio estimate computed from a sample?",
         "What if few misstatements were expected instead?",
         "Why does mean-per-unit need the largest sample?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00648.mcq-explain-choices": 1,
-    "MCQ-AUD-00648.mcq-concept": 1,
+    "MCQ-AUD-00648.mcq-concept": 2,
     "MCQ-AUD-00648.mcq-remember": 1
   }
 }

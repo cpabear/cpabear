@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00020",
+  "hash": "1b87abcfd185",
+  "answers": [
+    {
+      "id": "TBS-BAR-00020.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A regression predicts an outcome from drivers. Its output shows how well it fits, and which drivers matter.\n\n- **Coefficient.** The change in the outcome for one more unit of a driver, holding the others constant. Watch the units.\n- **R Square.** The share of the variation explained. It is not a hit rate or proof of cause.\n- **P-value.** Below 0.05, a driver is statistically significant.\n- **Rough 95% range.** The prediction plus or minus two standard errors.\n- **Extrapolation.** Predictions outside the data's ranges are unreliable.\n\nPinecrest's memo and site predictions turn on these limits. See [Reading Regression Output](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output).",
+      "followups": [
+        "Why is adjusted R Square below R Square?",
+        "What does a t statistic tell me?",
+        "Why is extrapolation risky?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00020.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Brookside (B2).** Using the Regression Output, with units in thousands: 850 + 62.0 × 45 + 18.5 × 80 - 140.0 × 2 + 12.0 × 6 = 4,912.\n2. **Range (B3, B4).** Two standard errors are 2 × 410 = 820, so the range runs from 4,092 to 5,732.\n3. **Elm Street (B5).** Only selling area changes, by 5 thousand square feet: 5 × 62.0 = 310.\n4. **\"The model explains\".** Keep it, because R Square of 0.860 is the share of variation explained.\n5. **\"Each additional 1,000\".** Keep it, because a coefficient of 62.0 means about $62,000 per 1,000 square feet.\n6. **\"Manager tenure\".** Replace it: tenure is not significant, with a p-value of 0.429, so there is no basis to expect more sales.\n7. **\"The intercept tells us\".** Replace it: the intercept has no business meaning on its own, because no store has zero area or households.\n8. **\"Using the same equation\".** Replace it: Westfield's 90,000 square feet and 150,000 households are outside the data, so the prediction is an extrapolation.\n9. **\"Because adjusted R Square\".** Delete it. Adjusted R Square is always lower because it penalizes each driver, so the gap signals no error.",
+      "followups": [
+        "How would I predict sales for another site?",
+        "Why does the intercept have no meaning here?",
+        "What makes a driver statistically significant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00020.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Regression Output.** Take the coefficients for the predictions and the standard error of the estimate for the range. Check the memo's claims about fit against R Square and adjusted R Square, and about each driver against its coefficient and p-value. Watch that sales are in thousands.\n\n**Data Ranges.** Before trusting any prediction, compare each site's values with the minimum and maximum here. This also matters for the intercept passage. The means are not needed.\n\n**Proposed Sites.** Use the Brookside row for the first three amounts, the Elm Street note for the expansion, and Westfield for the memo passage about it. Convert square feet and households to thousands.",
+      "followups": [
+        "How do I enter square feet into the equation?",
+        "What does the standard error of the estimate measure?",
+        "How do I read a p-value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00020.tbs-concept": 1,
+    "TBS-BAR-00020.tbs-steps": 1,
+    "TBS-BAR-00020.tbs-exhibits": 1
+  }
+}

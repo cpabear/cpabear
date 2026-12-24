@@ -3,33 +3,33 @@
   "hash": "cf99f9a14889",
   "answers": [
     {
-      "id": "MCQ-REG-00441.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00441.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is head of household, because Casey moved out before July 1. Robin is married, but a married taxpayer is considered unmarried for head of household if the spouse did not live in the home at any time during the last six months of the year and the other tests are met. Casey left on May 10 and has not returned.\n\n**Married filing separately, because Robin released the dependency claim.** The considered-unmarried test requires a child whom the taxpayer can claim as a dependent, or could claim except for releasing the claim to the other parent. Signing Form 8332 therefore does not cost Robin head of household status. The custodial parent keeps head of household after a release.\n\n**Married filing separately, because they have no separation decree.** No decree is needed. A decree of separate maintenance would make Robin unmarried outright, but even without one, the considered-unmarried rules can treat Robin as unmarried for head of household.\n\n**Single, because Robin and Casey lived apart for most of the year.** Robin is still married on December 31, and living apart does not make a married taxpayer single. Being considered unmarried opens head of household, not single status.\n\n**Head of household, because Casey moved out before July 1.** This is the answer. Robin files a separate return, paid all the costs of the home, Casey was not in the home at any time from July through December, and their son lived there all year and is a child Robin could claim but for the release. Every test is met.\n\nCasey's claiming the child tax credit is consistent with this result: the release moves the dependency claim for the credit, while the custodial parent keeps head of household.",
+      "text": "The answer is head of household, because Casey moved out before July 1. A married taxpayer counts as unmarried for head of household if the spouse did not live in the home in the last six months of the year and the other tests are met.\n\n**Married filing separately, because Robin released the dependency claim.** The child test is still met when the claim is released to the other parent on Form 8332. The custodial parent keeps head of household.\n\n**Married filing separately, because they have no separation decree.** No decree is needed. The considered-unmarried rule works without one.\n\n**Single, because Robin and Casey lived apart for most of the year.** Robin is still married on December 31. Being considered unmarried opens head of household, not single.\n\n**Head of household, because Casey moved out before July 1.** This is the answer. Robin files separately, paid all the home costs, Casey was gone from July on, and their son lived there all year.",
       "followups": [
         "Could Robin and Casey file a joint return instead?",
         "Does Robin also keep the earned income credit?",
         "What if their son lived with Robin only five months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00441.mcq-concept.v1",
+      "id": "MCQ-REG-00441.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the considered-unmarried rule, which lets a married parent who keeps up the home alone file as head of household.\n\nMarital status is fixed on December 31, and Robin and Casey are still married then, with no decree. On that basis alone, Robin could file only jointly or separately. But a married taxpayer is treated as unmarried for head of household if all five of these are true:\n\n| Requirement | Robin |\n|---|---|\n| Files a separate return | Yes |\n| Paid more than half the cost of keeping up the home for the year | Yes, all of it |\n| Spouse did not live in the home at any time during the last six months of the year | Yes, Casey left May 10 |\n| Home was the main home of the taxpayer's child, stepchild, or foster child for more than half the year | Yes, all year |\n| Taxpayer can claim the child as a dependent, or could except for releasing the claim to the other parent | Yes, the claim was released on Form 8332 |\n\nTwo details decide this question. First, the last six months are July through December, so a spouse who leaves by June 30 satisfies the test, and Casey left on May 10. Second, the last requirement is written to protect a custodial parent who signs Form 8332: the release gives Casey the child tax credit, but Robin keeps head of household.\n\nSo Robin is considered unmarried and files as head of household. Had Casey moved out on August 15, Robin would file as married filing separately, or jointly if both agreed. See [Common Exam Scenarios and Traps](/reg/taxation-of-individuals/filing-status#common-exam-scenarios-and-traps).",
+      "text": "Robin is still married on December 31. But a married taxpayer counts as unmarried for head of household if all of these are true: they file separately, pay over half the home's costs, live apart from the spouse for the last six months, and have their child, stepchild, or foster child living there over half the year whom they can claim (or could, but for releasing the claim).\n\nCasey left on May 10, before July. Releasing the claim on Form 8332 gives Casey the child tax credit, but Robin keeps head of household. See [Common Exam Scenarios and Traps](/reg/taxation-of-individuals/filing-status#common-exam-scenarios-and-traps).",
       "followups": [
         "What would a decree of separate maintenance change?",
         "Does a foster child count for this rule?",
         "Which benefits does Casey get from the release?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00441.mcq-explain-choices": 1,
-    "MCQ-REG-00441.mcq-concept": 1,
+    "MCQ-REG-00441.mcq-explain-choices": 2,
+    "MCQ-REG-00441.mcq-concept": 2,
     "MCQ-REG-00441.mcq-remember": 1
   }
 }

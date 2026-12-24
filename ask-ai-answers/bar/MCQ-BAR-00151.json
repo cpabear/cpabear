@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00151.mcq-concept.v1",
+      "id": "MCQ-BAR-00151.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a flexible budget is built for a batch-level cost, such as setups.\n\nSetup costs do not move with units or labor hours; they move with the number of batches. So an activity-based flexible budget starts from batches:\n\n1. Actual output ÷ budgeted batch size = the batches the output should have needed.\n2. Those batches × setup hours per batch = the setup hours allowed.\n\nThe variances then mirror the variable overhead variances:\n\n- **Setup efficiency variance** = (actual setup hours - setup hours allowed) × budgeted rate.\n- **Setup spending variance** = actual setup cost - (actual setup hours × budgeted rate).\n\nFor Kodiak:\n\n| Step | Computation | Result |\n|---|---|---:|\n| Batches allowed | 12,000 ÷ 400 | 30 |\n| Setup hours allowed | 30 × 3 | 90 |\n| Efficiency variance | (126 - 90) × $60 | $2,160 U |\n| Spending variance | $7,434 - 126 × $60 | $126 F |\n\nCounting the 40 batches actually run would hide the main problem: the 10 extra, smaller batches account for 30 of the 36 extra hours. Before asking whether the setup crew worked well, a manager should ask why production ran smaller batches, which is usually a scheduling decision. See [Variances for Batch-Level Costs](/bar/business-analysis-historical/variance-analysis#variances-for-batch-level-costs).",
+      "text": "Setup costs move with the number of batches, not units. So the flexible budget works in two steps:\n\n1. Actual output ÷ budgeted batch size = batches allowed.\n2. Batches allowed × setup hours per batch = hours allowed.\n\n**Efficiency variance** = (actual hours - hours allowed) × budgeted rate. **Spending variance** = actual cost - (actual hours × budgeted rate).\n\nUsing the batches actually run would hide the hours caused by running smaller batches than planned.\n\nSee [Variances for Batch-Level Costs](/bar/business-analysis-historical/variance-analysis#variances-for-batch-level-costs).",
       "followups": [
         "How much of the variance came from slow setups?",
         "What would the flexible budget be for 40 batches?",
         "Why is setup cost a batch-level cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00151.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00151.mcq-explain-choices": 1,
-    "MCQ-BAR-00151.mcq-concept": 1,
+    "MCQ-BAR-00151.mcq-concept": 2,
     "MCQ-BAR-00151.mcq-steps": 1
   }
 }

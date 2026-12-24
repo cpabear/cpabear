@@ -3,16 +3,16 @@
   "hash": "865a272ecfbd",
   "answers": [
     {
-      "id": "MCQ-TCP-00906.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00906.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is April 1, 2036. RMDs from a traditional IRA must begin by April 1 of the year after the owner reaches the applicable age, and the applicable age is 75 for anyone born in 1960 or later.\n\n**April 1, 2034.** This uses an applicable age of 73, which applies to owners born from 1951 through 1959. Sam was born in 1960, so his applicable age is 75, and using 73 puts his first RMD two years too early.\n\n**December 31, 2035.** Sam reaches 75 in 2035, and his first RMD is the one for 2035. But the first RMD gets extra time: it may be taken as late as April 1 of the following year. Every later RMD is due by December 31 of its own year, so waiting until April 1, 2036, means taking two RMDs in 2036.\n\n**April 1, 2036.** This is the answer: 1960 + 75 = 2035, and the first RMD is due by April 1 of the next year.\n\n**April 1 of the year after Sam retires.** This borrows the still-working delay from employer plans. An employee who is not a 5% owner can delay RMDs from the current employer's plan until retiring, so Sam's Kodiak 401(k) can wait. The delay never reaches an IRA, so Sam's job does not change his IRA's date.\n\nThe facts about Sam's job are there to tempt the still-working rule. For the IRA, only his birth year matters.",
+      "text": "The answer is April 1, 2036. Required minimum distributions (RMDs) from a traditional IRA begin by April 1 after the year the owner reaches the applicable age. For those born in 1960 or later, that age is 75.\n\n**April 1, 2034.** This uses age 73, which is for people born from 1951 through 1959.\n\n**December 31, 2035.** Sam turns 75 in 2035, but the first RMD may wait until April 1 of the next year. Later RMDs are due by December 31.\n\n**April 1, 2036.** This is the answer: 1960 + 75 = 2035, and the first RMD is due April 1 of the next year.\n\n**April 1 of the year after Sam retires.** This applies the still-working delay. It covers only the current employer's plan, such as Sam's Kodiak 401(k), and never an IRA.",
       "followups": [
         "When must Sam start RMDs from his Kodiak 401(k)?",
         "What if Sam had been born in 1958?",
         "Does a Roth IRA require RMDs during the owner's life?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00906.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00906.mcq-explain-choices": 1,
+    "MCQ-TCP-00906.mcq-explain-choices": 2,
     "MCQ-TCP-00906.mcq-concept": 1
   }
 }

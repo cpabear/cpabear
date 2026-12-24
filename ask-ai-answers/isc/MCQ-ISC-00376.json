@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00376.mcq-concept.v1",
+      "id": "MCQ-ISC-00376.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the GDPR's special categories of personal data.\n\nThe idea: all personal data is protected, but some kinds of data can do particular harm if misused, because they expose who a person is at the deepest level or invite discrimination. The GDPR singles these out as **special categories** and allows them to be processed only under narrow conditions.\n\nThe special categories are:\n\n- health data;\n- genetic data;\n- biometric data used to identify a person uniquely;\n- racial or ethnic origin;\n- political opinions;\n- religious or philosophical beliefs;\n- trade union membership; and\n- sex life or sexual orientation.\n\nEverything else that relates to an identified or identifiable person is ordinary **personal data**: still protected by the principles and the data subject rights, but without the special category's extra restrictions.\n\n| Sun Bear's employee data | Category |\n|---|---|\n| Bank account numbers | Ordinary personal data |\n| Fingerprint templates used to identify staff at the door | Special category: biometric data |\n| Home addresses and mobile numbers | Ordinary personal data |\n| Salaries and performance ratings | Ordinary personal data |\n\nOnly the fingerprint templates fall in a special category. See [Key Concepts](/isc/regulations-standards-and-frameworks/#key-concepts).",
+      "text": "All personal data is protected, but some kinds can do particular harm if misused or invite discrimination. The GDPR calls these **special categories** and allows them to be processed only under narrow conditions:\n\n- health data;\n- genetic data;\n- biometric data used to identify a person uniquely;\n- racial or ethnic origin;\n- political opinions;\n- religious or philosophical beliefs;\n- trade union membership; and\n- sex life or sexual orientation.\n\nFingerprint templates that identify staff at the door are biometric data. Bank numbers, addresses, phone numbers, salaries, and ratings are ordinary personal data. See [Key Concepts](/isc/regulations-standards-and-frameworks/#key-concepts).",
       "followups": [
         "Is pseudonymized data still personal data?",
         "How does the GDPR define personal data?",
         "Would a staff member's religion recorded for holidays be special?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00376.mcq-explain-choices": 1,
-    "MCQ-ISC-00376.mcq-concept": 1,
+    "MCQ-ISC-00376.mcq-concept": 2,
     "MCQ-ISC-00376.mcq-remember": 1
   }
 }

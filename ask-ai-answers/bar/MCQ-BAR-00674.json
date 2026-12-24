@@ -3,33 +3,33 @@
   "hash": "4d355e83435f",
   "answers": [
     {
-      "id": "MCQ-BAR-00674.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00674.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"No effect; loss.\" Grizzly Canada's indicators make the Canadian dollar its functional currency, so its statements are translated, and the exchange effect goes to OCI, not net income.\n\n**Gain; loss.** This reports a remeasurement gain on the net monetary liabilities and a translation loss on the net assets. Only one method applies to a subsidiary's statements. With the Canadian dollar as the functional currency, they are translated, and no part of the exchange effect goes to net income.\n\n**Gain; no effect.** This remeasures the statements, as if the U.S. dollar were the functional currency: net monetary liabilities in a weakening currency would give a remeasurement gain in net income. But the local sales market, local prices, local costs, and local financing all point to the Canadian dollar, so the statements are translated.\n\n**No effect; gain.** This gets the method right but measures the exposure by the net monetary liabilities, as remeasurement does. Translation applies the current rate to every asset and liability, so the exposure is the net assets. Grizzly Canada's net assets are positive, and a weaker Canadian dollar reduces their value in U.S. dollars.\n\n**No effect; loss.** This is the answer. Translation leaves net income alone, and the fall in the U.S. dollar value of Grizzly Canada's positive net assets is a translation loss in OCI.\n\nThe fact that monetary liabilities exceed monetary assets is the distractor. It would decide the direction of the effect only under remeasurement.",
+      "text": "The answer is \"No effect; loss.\" Grizzly Canada's indicators make the Canadian dollar its functional currency, so it is translated and the effect goes to OCI.\n\n**Gain; loss.** This mixes both methods. Only one applies, and translation puts nothing in net income.\n\n**Gain; no effect.** This remeasures the statements, which needs a U.S. dollar functional currency. Local prices, costs, and financing point to the Canadian dollar.\n\n**No effect; gain.** Translation exposes net assets, not net monetary liabilities. Positive net assets lose value when the currency weakens.\n\n**No effect; loss.** This is the answer. The fall in net asset value is a translation loss in OCI.",
       "followups": [
         "When would Grizzly Canada's statements be remeasured instead?",
         "What if the Canadian dollar strengthened during Year 2?",
         "Where does the translation loss accumulate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00674.mcq-concept.v1",
+      "id": "MCQ-BAR-00674.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules: the functional currency picks the method, and the method decides both the exposure and where the effect is reported.\n\n**Step one: the functional currency.** Grizzly Canada sells mainly in Canada at prices set by local competition, buys its labor and materials locally, and borrows from Canadian banks. Every indicator points to the local currency, so the Canadian dollar is its functional currency, and its statements are translated under the current rate method.\n\n**Step two: what the method exposes.**\n\n| | Translation (current rate method) | Remeasurement (temporal method) |\n|---|---|---|\n| Used when the functional currency is | The local currency | The parent's currency, or in a highly inflationary economy |\n| Items at the current rate | All assets and liabilities | Monetary items |\n| Exposure | Net assets | Net monetary position |\n| Effect reported in | OCI | Net income |\n| Grizzly Canada, Canadian dollar weakens | Positive net assets lose value: a loss in OCI | Net monetary liabilities shrink: a gain in net income |\n\nTranslation puts equipment and inventory at the current rate too, so the whole net investment is exposed, and with positive net assets, a weaker Canadian dollar means a loss. That loss is reported in OCI, because it is an unrealized effect on a long-term investment. Net income is not affected.\n\nThe right-hand column is what candidates confuse it with. It would apply only if the indicators pointed to the U.S. dollar. See [Functional Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#functional-currency).",
+      "text": "First find the functional currency; it picks the method. Every indicator here is local, so it is the Canadian dollar.\n\n| | Translation | Remeasurement |\n|---|---|---|\n| Used when the functional currency is | The local currency | The parent's currency, or a highly inflationary economy |\n| At the current rate | All assets and liabilities | Monetary items |\n| Exposure | Net assets | Net monetary position |\n| Effect reported in | OCI | Net income |\n\nTranslation exposes positive net assets, so a weaker Canadian dollar is an OCI loss. See [Functional Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#functional-currency).",
       "followups": [
         "Which indicators would make the U.S. dollar functional?",
         "Why are equipment and inventory exposed under translation?",
         "Could both methods ever apply to one subsidiary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00674.mcq-explain-choices": 1,
-    "MCQ-BAR-00674.mcq-concept": 1,
+    "MCQ-BAR-00674.mcq-explain-choices": 2,
+    "MCQ-BAR-00674.mcq-concept": 2,
     "MCQ-BAR-00674.mcq-remember": 1
   }
 }

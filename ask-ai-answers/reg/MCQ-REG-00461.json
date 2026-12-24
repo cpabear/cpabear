@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00461.mcq-concept.v1",
+      "id": "MCQ-REG-00461.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the SEP contribution limit for a self-employed owner, and why it is 20% rather than 25%.\n\nA SEP allows contributions of up to 25% of compensation. For a sole proprietor, the owner's compensation is net self-employment earnings after two reductions: the deduction for half of SE tax, and the SEP contribution itself. Because the contribution comes out of its own base, the rate circles back on itself. If the contribution is 25% of what remains after it, then 1.25 × the contribution = 25% of the earnings before it, so the contribution is 20% of those earnings.\n\nThat gives the rule to know: the limit is 20% of net self-employment earnings after subtracting the deduction for half of SE tax.\n\n| Step | Amount |\n|---|---:|\n| Net profit | $80,000 |\n| Less: deduction for half of SE tax | (5,652) |\n| Base | $74,348 |\n| SEP limit: 20% × $74,348 | $14,870 |\n\nThe check works: 25% × ($74,348 - $14,870) = 25% × $59,478 = $14,869.50, the same contribution after rounding. Felix deducts it as an adjustment. The $3,000 of interest is not earnings from the business, so it plays no part. See [Self-Employed Adjustments](/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments).",
+      "text": "A SEP allows up to 25% of compensation. For a sole proprietor, compensation is net self-employment earnings after subtracting half of SE tax and the SEP contribution itself. Because the contribution reduces its own base, the rate works out to 20% of earnings after the half-SE-tax deduction.\n\nSo the base is $80,000 - $5,652 = $74,348, and 20% × $74,348 = $14,870. The interest income is not business earnings and plays no part. See [Self-Employed Adjustments](/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments).",
       "followups": [
         "Do the SEP dollar limits change each year?",
         "What if Felix's net profit were $150,000?",
         "Can Felix also deduct his health insurance premiums?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00461.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00461.mcq-explain-choices": 1,
-    "MCQ-REG-00461.mcq-concept": 1,
+    "MCQ-REG-00461.mcq-concept": 2,
     "MCQ-REG-00461.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ab48b3030832",
   "answers": [
     {
-      "id": "MCQ-AUD-00736.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00736.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is matching vendor addresses and bank accounts to employee records. An employee who sets up a fictitious vendor often uses his or her own address or bank account, so comparing the vendor master file with the employee master file can flag the fake vendor.\n\n**Scanning disbursements for matching vendor, amount, and invoice number.** This test finds duplicate payments of the same invoice, which is a different problem. A fictitious vendor's invoices are each new, with new numbers, so they would not repeat and the scan would pass them.\n\n**Comparing each month's expenses with the prior year and the budget.** This is an analytical procedure, and it can flag an unexplained fluctuation. But steady payments to a fictitious vendor can blend in with normal spending, especially if they continued from the prior year, and even a flagged fluctuation does not point to a particular vendor.\n\n**Recalculating rent expense from the terms of Panda's leases.** Recalculation suits predictable expenses such as rent and depreciation. It tests whether that one expense is computed correctly and says nothing about payments to other vendors.\n\n**Matching vendor addresses and bank accounts to employee records.** This is the answer. The payments have to go somewhere the employee can reach, and the vendor master file records where. A vendor that shares an address or a bank account with an employee is a common sign of fictitious vendor fraud.\n\nThe stem's mention of electronic access to the master files and all the disbursement records is what makes the test practical: data analytics lets the auditor compare every vendor and every disbursement rather than a sample.",
+      "text": "The answer is matching vendor addresses and bank accounts to employee records. A fictitious vendor often uses the employee's own address or account.\n\n**Scanning disbursements for matching vendor, amount, and invoice number.** This finds duplicate payments. Fake vendor invoices have new numbers.\n\n**Comparing each month's expenses with the prior year and the budget.** Steady fake payments can blend in, and a fluctuation points to no particular vendor.\n\n**Recalculating rent expense from the terms of Panda's leases.** This tests only whether rent is computed correctly. It says nothing about payments to other vendors.\n\n**Matching vendor addresses and bank accounts to employee records.** This is the answer. The money has to reach the employee somehow.",
       "followups": [
         "Why does a fake vendor often share an employee's address?",
         "How does segregation of duties limit fictitious vendor fraud?",
         "Why can analytics test every disbursement instead of a sample?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00736.mcq-concept.v1",
+      "id": "MCQ-AUD-00736.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how data analytics strengthens expenditure testing, and why each analytic test has to be aimed at a specific scheme.\n\nMost expense accounts are tested with a mix of analytical procedures and tests of details. Analytics adds something new: the auditor can test every disbursement and every vendor for the year, not a sample. But a test only finds what it is designed to look for, and the chapter names two:\n\n| Scheme | What it leaves behind | Analytic test |\n|---|---|---|\n| Duplicate payment | Two payments with the same vendor, amount, and invoice number | Scan all disbursements for that match |\n| Fictitious vendor | A vendor whose address or bank account belongs to an employee | Compare the vendor master file with the employee master file |\n\nA fictitious vendor scheme works because the vendor looks real on paper: it is in the master file, it sends invoices, and it gets paid. What gives it away is where the money goes. The employee who set it up needs the checks or transfers to reach him or her, so the vendor's address or bank account often matches the employee's.\n\nPanda's auditor suspects exactly this scheme and has electronic access to both master files. Matching vendor addresses and bank accounts to employee records is the test built for it. The other choices are aimed at duplicate invoices, overall fluctuations, or one predictable expense. See [Testing Expenses](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#testing-expenses).",
+      "text": "Analytics lets the auditor test every vendor and disbursement, not a sample. But each test must aim at a particular scheme.\n\n| Scheme | What it leaves behind | Analytic test |\n|---|---|---|\n| Duplicate payment | Two payments with the same vendor, amount, and invoice number | Scan all disbursements for that match |\n| Fictitious vendor | A vendor whose address or bank account belongs to an employee | Compare the vendor master file with the employee master file |\n\nA fictitious vendor looks real: it is in the master file, invoices, and gets paid. What gives it away is where the money goes.\n\nPanda's auditor suspects this and has both master files, so matching vendor and employee addresses and accounts fits. See [Testing Expenses](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#testing-expenses).",
       "followups": [
         "How are predictable expenses like depreciation tested?",
         "Why is a fictitious vendor hard to spot in a sample?",
         "How does the auditor follow up on large or unusual entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00736.mcq-explain-choices": 1,
-    "MCQ-AUD-00736.mcq-concept": 1,
+    "MCQ-AUD-00736.mcq-explain-choices": 2,
+    "MCQ-AUD-00736.mcq-concept": 2,
     "MCQ-AUD-00736.mcq-remember": 1
   }
 }

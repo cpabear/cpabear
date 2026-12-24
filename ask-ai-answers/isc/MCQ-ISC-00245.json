@@ -3,33 +3,33 @@
   "hash": "b1bdf25d1ba1",
   "answers": [
     {
-      "id": "MCQ-ISC-00245.mcq-explain-choices.v3",
+      "id": "MCQ-ISC-00245.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is `SELECT CustomerID, Status, SUM(Amount) FROM Invoices GROUP BY CustomerID`. Status is neither grouped nor inside an aggregate, so a group whose invoices carry different statuses has no single status to show, and standard SQL rejects the query.\n\n**`SELECT CustomerID, Status, SUM(Amount) ... GROUP BY CustomerID`.** This is the answer. Grouping by CustomerID gives one result row per customer. Customer 101's invoices are 5001 (Paid) and 5003 (Open), and customer 103's are 5004 (Disputed) and 5008 (Open), so the database cannot choose one status for those rows. Every column in the `SELECT` list must be in the `GROUP BY` or inside an aggregate function, and Status is neither.\n\n**`SELECT Status, COUNT(*) ... GROUP BY Status`.** Valid. Status is the grouping column, so each group has exactly one status, and `COUNT(*)` is an aggregate. The result has three rows: Paid 1, Open 6, and Disputed 1.\n\n**`SELECT COUNT(*), SUM(Amount) ... WHERE Amount > 10000`.** Valid. A query may use aggregates with no `GROUP BY`; the rows that survive `WHERE` form one group, and the result is one row. Invoices 5001, 5002, 5003, and 5005 exceed $10,000, so it returns 4 invoices totaling $12,000 + $45,000 + $18,000 + $30,000 = $105,000.\n\n**`SELECT CustomerID, SUM(Amount) ... WHERE Status = 'Open' GROUP BY CustomerID`.** Valid. CustomerID is grouped and Amount is summed. The `WHERE` clause filters rows before grouping, as it may, so the totals are open invoices only.\n\nSome products, such as SQLite, and MySQL with its `ONLY_FULL_GROUP_BY` setting turned off, would run the query that selects Status anyway and show the status of any one row in each group. That result looks valid but is not, which is why the rule matters when you review a query. Adding Status to the `GROUP BY` would fix it, with one row for each combination of customer and status.",
+      "text": "The answer is `SELECT CustomerID, Status, SUM(Amount) FROM Invoices GROUP BY CustomerID`. Status is neither grouped nor inside an aggregate function.\n\n**`SELECT CustomerID, Status, SUM(Amount) ... GROUP BY CustomerID`.** This is the answer. Customer 101 has a Paid and an Open invoice, so its row has no single status.\n\n**`SELECT Status, COUNT(*) ... GROUP BY Status`.** Valid. Status is grouped, and `COUNT` is an aggregate.\n\n**`SELECT COUNT(*), SUM(Amount) ... WHERE Amount > 10000`.** Valid. Without `GROUP BY`, the filtered rows form one group.\n\n**`SELECT CustomerID, SUM(Amount) ... WHERE Status = 'Open' GROUP BY CustomerID`.** Valid. CustomerID is grouped, and `WHERE` may filter first.",
       "followups": [
         "What would the query return with Status in the GROUP BY?",
         "Why can an aggregate run with no GROUP BY at all?",
         "Could MAX(Status) make the Status query valid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00245.mcq-concept.v3",
+      "id": "MCQ-ISC-00245.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests the rule that governs every grouped query's `SELECT` list.\n\nThe idea: `GROUP BY` collapses many rows into one result row per group. Each output column then needs exactly one value for that row. A column can supply one value in only two ways:\n\n- **It is in the `GROUP BY`**, so every row in the group shares the same value.\n- **It sits inside an aggregate function**, such as `SUM`, `COUNT`, or `MAX`, which turns the group's many values into one.\n\nStandard SQL rejects a query with a column that does neither.\n\nApplied to Bear Co.'s Invoices table, the query that groups by CustomerID but also selects Status breaks the rule. The customers with more than one invoice show why:\n\n| CustomerID | Invoices in the group | Statuses |\n|---:|---|---|\n| 101 | 5001, 5003 | Paid, Open |\n| 102 | 5002, 5005 | Open, Open |\n| 103 | 5004, 5008 | Disputed, Open |\n\nCustomers 101 and 103 have two different statuses, so their rows have no single status to show. The other three queries pass: one groups by the column it shows, one uses aggregates over the whole filtered table as a single group, and one filters with `WHERE` before grouping, which the processing order allows.\n\nThe rule protects reviewers too. A database that relaxes it, such as SQLite, shows a status from an arbitrary row, and the output looks like real data. When you review a grouped query, check each `SELECT` column against the `GROUP BY` before trusting the result. See [GROUP BY and HAVING](/isc/data-management/sql-queries#group-by-and-having).",
+      "text": "`GROUP BY` collapses many rows into one row per group. So every selected column needs one value per group:\n\n- it is in the `GROUP BY`, or\n- it is inside an aggregate such as `SUM`, `COUNT`, or `MAX`.\n\nStandard SQL rejects any other column. Customers 101 and 103 each have two statuses, so Status has no single value for their rows.\n\nSome products, such as SQLite, run it anyway and show an arbitrary status. That output looks real, so check every grouped query's columns. See [GROUP BY and HAVING](/isc/data-management/sql-queries#group-by-and-having).",
       "followups": [
         "Why can't WHERE test a SUM?",
         "How do HAVING and WHERE differ in a grouped query?",
         "What does the invoice total by customer look like?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00245.mcq-explain-choices": 3,
-    "MCQ-ISC-00245.mcq-concept": 3,
+    "MCQ-ISC-00245.mcq-explain-choices": 4,
+    "MCQ-ISC-00245.mcq-concept": 4,
     "MCQ-ISC-00245.mcq-remember": 3
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00103.mcq-concept.v1",
+      "id": "MCQ-AUD-00103.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the successor must do before accepting an engagement from a client that is changing auditors. The predecessor has seen the client up close, so the standards require the successor to ask what it knows before deciding.\n\nThe communication runs in a set order, and its timing is the key:\n\n**Before acceptance (required):**\n- The successor asks the client to authorize the predecessor to respond fully.\n- The successor initiates the inquiry, covering information bearing on management's integrity; disagreements with management; communications to those charged with governance about fraud, noncompliance, and internal control deficiencies; related parties and significant unusual transactions; and the predecessor's understanding of why the entity is changing auditors.\n- The successor documents the inquiries and the responses.\n\n**After acceptance (optional):**\n- The successor may ask to review the predecessor's audit documentation, which helps with opening balances, consistency, and planning.\n\nPanda has authorized the predecessor to respond, and Honeycomb has confirmed it can staff the audit. The next required step is the inquiry, and of the four choices, only asking why Panda is changing auditors is part of it. The workpaper review belongs to the after-acceptance stage, the successor does not wait to be contacted, and the predecessor's consent to the change is not part of the process. See [Communicating With the Predecessor Auditor](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor).",
+      "text": "The predecessor knows the client, so the successor must ask what it knows before deciding.\n\n**Before acceptance (required):**\n\n- Ask the client to authorize the predecessor to respond fully.\n- Inquire about management's integrity; disagreements with management; communications to those charged with governance about fraud, noncompliance, and internal control deficiencies; related parties and significant unusual transactions; and the reasons for the change.\n- Document the inquiries and responses.\n\n**After acceptance (optional):** ask to review the predecessor's audit documentation, which helps with opening balances, consistency, and planning.\n\nOnly asking why Panda is changing belongs to the required step.\n\nSee [Communicating With the Predecessor Auditor](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor).",
       "followups": [
         "Why does the reason for the change matter?",
         "Must the predecessor answer every inquiry?",
         "Does the same inquiry apply to issuer audits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00103.mcq-explain-choices": 1,
-    "MCQ-AUD-00103.mcq-concept": 1,
+    "MCQ-AUD-00103.mcq-concept": 2,
     "MCQ-AUD-00103.mcq-remember": 1
   }
 }

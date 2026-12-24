@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00688.mcq-concept.v1",
+      "id": "MCQ-REG-00688.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question reviews four Schedule C rules from the chapter: the simplified home office method, the meals and entertainment rules, the gift limit, and the list of expenses that are never deductible.\n\n| Item | Rule | Deducted |\n|---|---|---:|\n| Home office, 250 square feet, simplified method | $5 per square foot, up to 300 square feet | $1,250 |\n| Meals with clients, $2,000 | 50% | 1,000 |\n| Basketball tickets for clients, $1,500 | Entertainment: 0% | 0 |\n| Gift baskets, 12 clients at $50 | $25 per recipient per year | 300 |\n| Professional association dues, $400 | Ordinary and necessary | 400 |\n| Country club dues, $1,200 | Specifically disallowed | 0 |\n| Total | | $2,950 |\n\nTwo contrasts carry the question. Meals with clients and tickets to a game both entertain clients, but meals are 50% deductible and entertainment is not deductible at all. And two kinds of dues look alike, but only club dues, country or social, are on the list of expenses disallowed whatever their business use.\n\nThe home office is the simplest item: 250 square feet is under the 300-square-foot cap, so 250 × $5 = $1,250, and the business's income is far above its expenses, so the income limit does not apply. See [Business Meals and Entertainment](/reg/taxation-of-entities/sole-proprietorship#business-meals-and-entertainment).",
+      "text": "Four Schedule C rules decide this.\n\n- The simplified home office method allows $5 per square foot, up to 300 square feet: 250 × $5 = $1,250.\n- Client meals are 50% deductible ($1,000), but entertainment such as tickets is not deductible.\n- Business gifts are limited to $25 per recipient per year: 12 × $25 = $300.\n- Professional association dues ($400) are deductible, but country and social club dues never are.\n\nThe total is $2,950. See [Business Meals and Entertainment](/reg/taxation-of-entities/sole-proprietorship#business-meals-and-entertainment).",
       "followups": [
         "Do incidental gift costs like shipping count toward $25?",
         "Are imprinted pens handed to clients treated as gifts?",
         "Are meals at an employee holiday party fully deductible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00688.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00688.mcq-explain-choices": 1,
-    "MCQ-REG-00688.mcq-concept": 1,
+    "MCQ-REG-00688.mcq-concept": 2,
     "MCQ-REG-00688.mcq-steps": 1
   }
 }

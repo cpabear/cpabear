@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00004",
+  "hash": "a796c8001f59",
+  "answers": [
+    {
+      "id": "TBS-FAR-00004.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Comprehensive income is net income plus other comprehensive income (OCI), and OCI items build up in accumulated other comprehensive income (AOCI).\n\n- **Debt securities.** Unrealized gains and losses on available-for-sale debt securities go to OCI. Changes in equity securities' fair value go to net income.\n- **Reclassification.** When an item already in OCI reaches net income, remove it from OCI so it is not counted twice.\n- **Pensions.** New actuarial gains and losses go to OCI. Amortization into pension cost is reclassified out of AOCI.\n- **Translation.** Foreign subsidiary translation adjustments are OCI.\n\nWexford needs each of these net of tax, then rolled into year-end AOCI. See [Reclassification Adjustments](/far/financial-statement-presentation/comprehensive-income#reclassification-adjustments).",
+      "followups": [
+        "How does OCI differ from AOCI?",
+        "Which items go to other comprehensive income?",
+        "Why are equity securities treated differently from debt securities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00004.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Holding gains arising (B3).** From the Investment Schedule, Arden rose $6,000 up to its sale, Bexley rose $13,000, and Calder fell $4,000 below cost. The net gain is $15,000, and after tax it is $15,000 × 75% = 11,250.\n2. **Reclassification (B4).** The whole $18,000 Arden gain is now in net income. Remove it from OCI, net of tax, so it is not counted twice: $18,000 × 75% = $13,500, entered as -13,500.\n3. **Actuarial loss (B5).** The Pension Report shows a $28,000 actuarial loss that arose this year. It goes to OCI net of tax: $28,000 × 75% = $21,000, entered as -21,000.\n4. **Prior service cost (B6).** Amortization moves this cost out of AOCI into pension cost, which raises OCI. Net of tax, the increase is $16,000 × 75% = 12,000.\n5. **Translation (B7).** The subsidiary's earnings are indefinitely reinvested, so no tax applies to the translation loss: -22,000.\n6. **Comprehensive income (B8).** First add up the OCI items: $11,250 + $12,000 - $13,500 - $21,000 - $22,000 = -$33,250. Then take that loss from net income: $480,000 - $33,250 = 446,750.\n7. **AFS balance (second table, B2).** Start with the opening balance in the AOCI Workpaper. Add the holding gain and subtract the reclassification: $22,500 + $11,250 - $13,500 = 20,250.\n8. **Pension balance (second table, B3).** The opening balance is a $90,000 loss. Add this year's amortization and subtract the new actuarial loss: $12,000 - $90,000 - $21,000 = -99,000.\n9. **Total AOCI (second table, B4).** Start with the opening total, -$53,500, and include this year's OCI of -$33,250. The year-end total is -86,750.",
+      "followups": [
+        "Why is the Arden gain removed from OCI?",
+        "Why is no actuarial loss amortized this year?",
+        "How would a credit loss on Calder be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00004.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Income Statement.** Net income starts the first table. The gain on sale of debt securities points to the reclassification. The unrealized gain on equity securities is already in net income.\n\n**Investment Schedule.** Use each issue's fair values, and Arden's sale price, for the debt securities rows. Calder was bought during the year, so compare it with its cost. The note on Calder rules out a credit loss.\n\n**Pension Report.** For the pension rows, pick the amounts that pass through OCI this year. Check the note on the corridor. You can skip the employer contributions.\n\n**AOCI Workpaper.** These opening balances start the second table and are already net of tax. The paragraph below gives the tax rate and the translation adjustment's tax treatment.",
+      "followups": [
+        "What is a reclassification adjustment?",
+        "How are pension amounts in AOCI amortized?",
+        "How is a foreign currency translation adjustment taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00004.tbs-concept": 1,
+    "TBS-FAR-00004.tbs-steps": 1,
+    "TBS-FAR-00004.tbs-exhibits": 1
+  }
+}

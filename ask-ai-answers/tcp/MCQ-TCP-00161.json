@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00161.mcq-concept.v1",
+      "id": "MCQ-TCP-00161.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the donee's basis when the donor pays gift tax on appreciated property.\n\nA donee generally takes over the donor's basis, a **carryover basis**, so the built-in gain moves with the gift. When the donor pays gift tax, part of that tax was charged on appreciation the donee will be taxed on again at a sale, so the law adds that part to basis:\n\nIncrease = gift tax paid × net appreciation ÷ amount of the gift\n\nNet appreciation is FMV less the donor's basis. The amount of the gift is FMV less the annual exclusion and any marital or charitable deduction, the same amount the tax was charged on.\n\n| Item | Amount |\n|---|---:|\n| FMV | $1,000,000 |\n| Morgan's basis | (400,000) |\n| Net appreciation | $600,000 |\n| Amount of the gift ($1,000,000 - $19,000) | $981,000 |\n| Increase ($392,400 × $600,000 ÷ $981,000) | $240,000 |\n| Daughter's basis ($400,000 + $240,000) | $640,000 |\n\nSince $392,400 ÷ $981,000 is exactly 40%, the increase is 40% of the $600,000 appreciation. The gift moves future growth out of Morgan's estate, but the daughter still carries $360,000 of built-in gain. See [Giving Appreciated Property](/tcp/gift-taxation/#giving-appreciated-property).",
+      "text": "A recipient of a gift usually takes the donor's basis, so the built-in gain goes with the property.\n\nIf the donor pays gift tax, part of that tax was charged on the appreciation. That part is added to the basis:\n\nIncrease = gift tax paid × net appreciation ÷ amount of the gift\n\nNet appreciation is value minus the donor's basis. The amount of the gift is value minus the annual exclusion and any marital or charitable deduction.\n\nSo Morgan's daughter gets only part of the tax in her basis.\n\nSee [Giving Appreciated Property](/tcp/gift-taxation/#giving-appreciated-property).",
       "followups": [
         "Why use the gift amount after the annual exclusion?",
         "What basis would the daughter get if Morgan died instead?",
         "Why is only part of the gift tax added to basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00161.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00161.mcq-explain-choices": 1,
-    "MCQ-TCP-00161.mcq-concept": 1,
+    "MCQ-TCP-00161.mcq-concept": 2,
     "MCQ-TCP-00161.mcq-steps": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00059",
+  "hash": "e9d12bef287e",
+  "answers": [
+    {
+      "id": "TBS-BAR-00059.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A nonexchange revenue's class decides when it is recognized, and the basis of accounting decides whether it must also be collected in time.\n\n- **Derived tax.** Recognized when the underlying transaction occurs.\n- **Imposed.** Property taxes are revenue for the year they are levied for, and fines follow the government's claim.\n- **Mandated and voluntary grants.** Recognized when eligibility requirements, such as incurring allowable costs or a time requirement, are met.\n- **Modified accrual.** Revenue also must be available. Unavailable amounts are deferred inflows.\n\nHere, you apply each rule, using the county's 60-day availability period. See [The Four Classes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-four-classes).",
+      "followups": [
+        "What makes a revenue \"available\" under modified accrual?",
+        "How do time requirements create deferred inflows?",
+        "When is advance grant cash a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00059.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Classes (B2, B3).** Sales tax is derived, because it comes from retailers' sales. Fines are imposed on individuals.\n2. **Juvenile program and grant (B4, B5).** State law requires the juvenile program, so it is a government-mandated nonexchange transaction. The county chose to apply for the federal grant, so it is a voluntary nonexchange transaction.\n3. **Donated land (B6).** The developer gave the land willingly for nothing equal in return, so it is also a voluntary nonexchange transaction.\n4. **Property taxes (second table, B2, C2).** The general fund counts collections for the Year 2 levy within the period: $18,700,000 + $600,000 = $19,300,000. Government-wide, take the levy less 2% uncollectible: $20,000,000 - $400,000 = $19,600,000.\n5. **Sales tax (B3, C3).** The general fund counts $7,200,000 + $700,000 = $7,900,000, because April 30 is too late. Government-wide adds the $150,000, for $8,050,000. The $40,000 prepayment is for later sales, so it is a liability.\n6. **Workforce grant (B4, C4).** Both statements report revenue as allowable costs are incurred: $500,000. The unspent $300,000 of the advance is a liability.\n7. **General fund deferred inflows (third table, B2).** Add unavailable property tax $300,000, early Year 3 levy $250,000, unavailable sales tax $150,000, the state's unavailable $300,000 for the juvenile program, and the $400,000 library grant: $1,400,000.\n8. **Government-wide deferred inflows (B3).** Availability does not apply, so only the time requirements remain: $250,000 + $400,000 = $650,000.",
+      "followups": [
+        "Why aren't unspent grant advances deferred inflows?",
+        "When is the Year 3 levy recognized as revenue?",
+        "How is donated land reported in governmental funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00059.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Tax Revenue Schedule.** For property taxes, separate the Year 2 levy from the Year 3 levy, and date each collection against the county's availability period. Note the uncollectible estimate. For sales tax, look for when the sales happened and when each amount arrived, including any prepayment.\n\n**Other Revenue Sources.** Item by item, ask who imposed or chose the arrangement, which sets the class. For the grants, check what must happen before revenue is earned, such as costs or a year of use, and when the cash came. The note below states the 60-day rule and which resources sit outside the general fund.",
+      "followups": [
+        "How are the four nonexchange classes different?",
+        "What is a time requirement on a grant?",
+        "How does modified accrual differ from accrual here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00059.tbs-concept": 1,
+    "TBS-BAR-00059.tbs-steps": 1,
+    "TBS-BAR-00059.tbs-exhibits": 1
+  }
+}

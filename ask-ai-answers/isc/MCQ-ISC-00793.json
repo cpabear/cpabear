@@ -3,33 +3,33 @@
   "hash": "15494fc262eb",
   "answers": [
     {
-      "id": "MCQ-ISC-00793.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00793.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to qualify the opinion on the description for the omission. Kodiak's description leaves out a significant change and the controls that operated through June, so it is misstated, and an emphasis paragraph cannot fix that.\n\n**Agree, and add an emphasis paragraph on the change.** An emphasis-of-matter paragraph may point only to a matter that is appropriately presented or disclosed in the description or the assertion. The change is missing from the description, so there is nothing appropriate to point to. Mentioning it in the service auditor's report would not cure the description; it would only paper over a misstatement.\n\n**Add an other-matter paragraph, since the change is undisclosed.** An other-matter paragraph addresses matters relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report. It is not a way for the service auditor to supply what management's description should have said.\n\n**Qualify the opinion on the description for the omission.** This is the answer. The description criteria require disclosure of significant changes during the period. By presenting the pipeline as if it had operated all year, the description also leaves out the change advisory board that operated through June. That omission is material, and the service auditor judged it confined to change management, so the opinion on the description is qualified, with a paragraph before the opinion explaining the matter.\n\n**Disclaim an opinion, since management declined to revise.** A disclaimer is for a scope limitation with pervasive possible effects. Management's refusal to revise is not a lack of evidence: the service auditor has the evidence, and it shows a misstatement confined to one area.\n\nThe service auditor also considers separately what its tests of the board's approvals through June mean for the opinions on design and operating effectiveness.",
+      "text": "The answer is to qualify the opinion on the description for the omission. Leaving out a significant change and the earlier controls misstates it, and emphasis cannot fix that.\n\n**Agree, and add an emphasis paragraph on the change.** Emphasis may point only to a matter appropriately disclosed. The change is missing from the description.\n\n**Add an other-matter paragraph, since the change is undisclosed.** Other-matter paragraphs cover matters relevant to understanding the engagement or report. They cannot supply what management's description should say.\n\n**Qualify the opinion on the description for the omission.** This is the answer. The description criteria require disclosure of significant changes during the period. Omitting the change advisory board that ran through June is material but confined to change management. A paragraph before the opinion explains it.\n\n**Disclaim an opinion, since management declined to revise.** A disclaimer is for a pervasive lack of evidence. The service auditor has the evidence.",
       "followups": [
         "What if the omission had been material and pervasive?",
         "How would the description need to change to avoid modification?",
         "Why can't an other-matter paragraph supply the missing disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00793.mcq-concept.v1",
+      "id": "MCQ-ISC-00793.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the limit on emphasis-of-matter paragraphs: they can point to a disclosure, but they cannot replace one.\n\nThe idea in plain English: the description is management's account of the system, and the opinion says whether that account meets the description criteria. If the account leaves out something the criteria require, the account is wrong. A sentence from the service auditor drawing attention to the missing fact does not make management's account right; it just tells users the account is incomplete while the opinion says it is fine.\n\nThe rule: an emphasis-of-matter paragraph draws attention only to a matter that is appropriately presented or disclosed. If the description omits or misstates a matter that the criteria require, the description is misstated, and the remedy is a modified opinion, qualified or adverse depending on pervasiveness.\n\n| Situation | Response |\n|---|---|\n| The change is disclosed properly and fundamental to users | Emphasis paragraph may be added; opinion unmodified |\n| The change is omitted and the omission is material but confined | Qualified opinion on the description |\n| The omission is material and pervasive | Adverse opinion on the description |\n\nKodiak replaced its change advisory board with an automated pipeline in June, Year 2, but its description presents only the pipeline, as if it had run all year, and management will not add the earlier process or the change. The description criteria require significant changes during the period to be disclosed, so the description is misstated. The service auditor judged the omission material but confined to change management, which puts it in the middle row: qualify the opinion on the description. See [Emphasis-of-Matter Paragraphs](/isc/soc-engagements/reporting-on-soc-engagements#emphasis-of-matter-paragraphs).",
+      "text": "An emphasis-of-matter paragraph can point to a disclosure, but it cannot replace one. The description is management's account of the system. If it omits something the criteria require, it is misstated.\n\n| Situation | Response |\n|---|---|\n| Change properly disclosed and fundamental to users | Emphasis paragraph may be added; unmodified |\n| Omission material but confined | Qualified opinion on the description |\n| Omission material and pervasive | Adverse opinion on the description |\n\nKodiak's description presents only the new pipeline, though the change board ran until June. The omission is confined to change management, so it falls in the middle row.\n\nSee [Emphasis-of-Matter Paragraphs](/isc/soc-engagements/reporting-on-soc-engagements#emphasis-of-matter-paragraphs).",
       "followups": [
         "What would a properly disclosed change look like?",
         "Where does the qualification's explanation appear in the report?",
         "Does the omission affect the operating effectiveness opinion too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00793.mcq-explain-choices": 1,
-    "MCQ-ISC-00793.mcq-concept": 1,
+    "MCQ-ISC-00793.mcq-explain-choices": 2,
+    "MCQ-ISC-00793.mcq-concept": 2,
     "MCQ-ISC-00793.mcq-remember": 1
   }
 }

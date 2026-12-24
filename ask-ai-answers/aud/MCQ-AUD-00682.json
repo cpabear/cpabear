@@ -3,33 +3,33 @@
   "hash": "f14fb2edb3ae",
   "answers": [
     {
-      "id": "MCQ-AUD-00682.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00682.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is treasurer's office approval of each write-off before posting. The scheme works because one employee can both reach the cash and remove the customer's balance from the records. An approver who handles neither cash receipts nor the receivables records takes away the second half: the employee cannot clear a balance alone.\n\n**Treasurer's office approval of each write-off.** This is the answer. Without an unauthorized write-off, a stolen payment would leave the customer's balance open, and the theft would surface when the customer is billed again and objects.\n\n**Reconciling the subsidiary ledger to the general ledger.** The write-off is posted to both the customer's account and the general ledger control account, so the two still agree. The reconciliation catches posting errors, not an improper write-off.\n\n**Independent mailing of monthly statements.** The customer paid and now sees a zero balance, which is exactly what it expects, so it has nothing to complain about. Independent statements help expose lapping, where a payment reaches the customer's account late, but not a write-off that clears the balance.\n\n**Credit approval before shipment.** Credit approval reduces sales to customers who cannot pay. It does nothing to stop an employee from writing off an account the customer has already paid.\n\nAn even stronger fix is to segregate the duties themselves: someone outside accounts receivable opens the mail and lists the payments, so the receivables employee never touches the cash.",
+      "text": "The answer is treasurer's office approval of each write-off. The theft works only if the employee can also erase the customer's balance. An approver who handles neither cash nor receivables records blocks that.\n\n**Treasurer's office approval of each write-off.** This is the answer. Without the write-off, the balance stays open, and the theft surfaces when the customer is billed again.\n\n**Reconciling the subsidiary ledger to the general ledger.** A write-off is posted to both, so they still agree.\n\n**Independent mailing of monthly statements.** The customer sees the zero balance it expects and does not complain. Statements help expose lapping, not this.\n\n**Credit approval before shipment.** This limits sales to customers who cannot pay. It does not stop an improper write-off.",
       "followups": [
         "Why do customer statements catch lapping but not this?",
         "Who should open the mail and list the payments?",
         "How does the auditor test write-offs in the rollforward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00682.mcq-concept.v1",
+      "id": "MCQ-AUD-00682.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests segregation of duties in the revenue cycle, applied to write-offs. A well-controlled revenue cycle splits the work so that no one person can both create a sale and hide its effects, and the same logic covers cash and the accounts that record what customers owe.\n\nThe chapter's rule: writing off an uncollectible account should be approved by someone independent of both cash receipts and accounts receivable, typically in the treasurer's office. Otherwise an accounts receivable clerk could write off a customer's balance, pocket the customer's payment, and no one would notice the missing cash.\n\nThe scheme has two steps, and each has its own control:\n\n| Step in the scheme | What stops it |\n|---|---|\n| The employee takes a customer's payment | Someone outside receivables opens the mail and lists payments |\n| The employee writes off the paid customer's balance | Independent approval of each write-off |\n\nAt Polar, one employee opens the mail and maintains the subsidiary ledger, including recording write-offs. Of the controls offered, only independent approval of write-offs blocks the cover-up. The ledger reconciliation does not, since both ledgers carry the write-off; customer statements do not, since the customer sees the zero balance it expects; and credit approval addresses a different risk. See [Controls in the Revenue Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#controls-in-the-revenue-cycle).",
+      "text": "Segregation of duties means no one person can both take an asset and hide the loss. Here the theft has two steps: take a customer's payment, then write off the paid balance.\n\nSo write-offs should be approved by someone independent of both cash receipts and accounts receivable, typically in the treasurer's office. Having someone outside receivables open the mail and list payments also protects the cash.\n\nPolar's employee opens the mail and records write-offs. Of the choices, only independent approval blocks the cover-up. See [Controls in the Revenue Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#controls-in-the-revenue-cycle).",
       "followups": [
         "What does the remittance list do in the revenue cycle?",
         "Why should cash be deposited intact each day?",
         "How would the auditor test write-off approvals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00682.mcq-explain-choices": 1,
-    "MCQ-AUD-00682.mcq-concept": 1,
+    "MCQ-AUD-00682.mcq-explain-choices": 2,
+    "MCQ-AUD-00682.mcq-concept": 2,
     "MCQ-AUD-00682.mcq-remember": 1
   }
 }

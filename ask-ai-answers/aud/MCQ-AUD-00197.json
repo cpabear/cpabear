@@ -3,33 +3,33 @@
   "hash": "fca071b90af2",
   "answers": [
     {
-      "id": "MCQ-AUD-00197.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00197.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is developing expectations for analytical procedures. The auditor turns two business facts, a 6% price increase and flat unit volume, into a prediction that revenue should be about 6% higher, then compares that prediction with recorded revenue. Forming an expectation and comparing it with a recorded amount is the core of an analytical procedure.\n\n**Designing responses to the assessed risks.** Responses are the further audit procedures the auditor chooses after it has assessed the risks. Here the auditor is not choosing procedures in reaction to a risk; it is forming a prediction to compare with a recorded amount.\n\n**Evaluating management's accounting estimates.** Revenue from units sold at known prices is not an accounting estimate. Estimates involve management's judgments and assumptions, such as an allowance or a fair value. The auditor here is predicting a recorded amount from business facts.\n\n**Developing expectations for analytical procedures.** This is the answer. Knowing the price increase and the steady volume lets the auditor form an expectation of revenue: same units at 6% higher prices means about 6% more revenue. If recorded revenue came in far from that, the gap would point to a possible misstatement and call for investigation.\n\n**Recognizing conditions that suggest going concern doubts.** Nothing in the facts suggests financial difficulty. Higher prices with steady volume point to higher revenue, not to doubt about Kodiak's survival.\n\nThe 3% rise in payroll costs is there to distract. Payroll does not bear on the revenue expectation.",
+      "text": "The answer is developing expectations for analytical procedures. The auditor predicts revenue from business facts and compares the prediction with recorded revenue.\n\n**Designing responses to the assessed risks.** Responses are further audit procedures chosen after risks are assessed. Here the auditor is predicting an amount.\n\n**Evaluating management's accounting estimates.** Revenue from units sold at known prices is not an estimate. Estimates involve judgment, such as an allowance or a fair value.\n\n**Developing expectations for analytical procedures.** This is the answer. The same units at 6% higher prices should give about 6% more revenue. A large gap would need investigation.\n\n**Recognizing conditions that suggest going concern doubts.** Nothing suggests financial difficulty. Higher prices with steady volume point to higher revenue.",
       "followups": [
         "What if recorded revenue rose much more than 6%?",
         "How else does the understanding help with estimates?",
         "Why must the understanding come before assessing risks?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00197.mcq-concept.v1",
+      "id": "MCQ-AUD-00197.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why the auditor needs to understand the entity in the first place. The understanding of the entity is the auditor's frame of reference for the whole audit. AU-C 315, as revised by SAS 145, and PCAOB AS 2110 require it in every audit. The chapter lists five uses:\n\n- **Identify and assess risks** of material misstatement at the financial statement and assertion levels\n- **Design responses** to those risks\n- **Develop expectations** for analytical procedures\n- **Evaluate estimates** and management's judgments\n- **Recognize** conditions that suggest fraud or going concern problems, and exercise professional skepticism\n\nDeveloping expectations is the use that turns knowledge of the business into numbers. An analytical procedure compares a recorded amount with what the auditor expects it to be, and the expectation is only as good as the auditor's understanding of what drives the amount. An auditor who knows prices and volumes can predict revenue; one who does not has nothing to compare against.\n\nAt Kodiak, prices rose 6% on January 1, Year 2, and units sold stayed about the same. Revenue is price times units, so the auditor expects Year 2 revenue to be about 6% higher than Year 1 and compares that with recorded revenue. That is developing an expectation for an analytical procedure, not designing a response to a risk already assessed, evaluating an estimate, or spotting going concern doubts. The payroll increase plays no part in the revenue expectation. See [Why the Understanding Matters](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#why-the-understanding-matters).",
+      "text": "The understanding of the entity is the auditor's frame of reference for the whole audit. AU-C 315 (SAS 145) and PCAOB AS 2110 require it. The auditor uses it to:\n\n- **Identify and assess risks** of material misstatement\n- **Design responses** to those risks\n- **Develop expectations** for analytical procedures\n- **Evaluate estimates** and management's judgments\n- **Recognize** signs of fraud or going concern problems, and stay skeptical\n\nAn analytical procedure compares a recorded amount with an expected one. Knowing prices rose 6% and volume held lets the auditor expect about 6% more revenue. See [Why the Understanding Matters](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#why-the-understanding-matters).",
       "followups": [
         "How does the understanding help the auditor spot fraud risks?",
         "Does the PCAOB require the same understanding for issuers?",
         "Which external factors could change a revenue expectation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00197.mcq-explain-choices": 1,
-    "MCQ-AUD-00197.mcq-concept": 1,
+    "MCQ-AUD-00197.mcq-explain-choices": 2,
+    "MCQ-AUD-00197.mcq-concept": 2,
     "MCQ-AUD-00197.mcq-remember": 1
   }
 }

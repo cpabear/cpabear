@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00041",
+  "hash": "42a7ab75f4db",
+  "answers": [
+    {
+      "id": "TBS-AUD-00041.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "When substantial doubt about going concern remains but the disclosure is adequate, the opinion stays unmodified. The auditor adds a separate section to draw attention to the doubt.\n\n- **Section.** It is headed \"Substantial Doubt About the Company's Ability to Continue as a Going Concern\" and states the conclusion without conditional wording such as \"may be unable\".\n- **Look-ahead period.** For a nonissuer under U.S. GAAP, it runs one year from the date the statements are available to be issued.\n- **Misstatement.** Inadequate disclosure would instead lead to a qualified or adverse opinion.\n\nFor Marrowfield, check each draft passage against the doubt that remains and against what Note 2 discloses. See [When Substantial Doubt Remains and Disclosure Is Adequate](/aud/completing-the-audit-and-reporting/going-concern#when-substantial-doubt-remains-and-disclosure-is-adequate).",
+      "followups": [
+        "When do management's plans alleviate substantial doubt?",
+        "What if Note 2 had been inadequate?",
+        "How does the issuer look-ahead period differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00041.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Report of Independent Registered.\"** Marrowfield is a nonissuer audited under GAAS, so change the title to \"Independent Auditor's Report\". The draft's title is for issuers.\n2. **\"except for the effects.\"** The memo says Note 2 is adequate, so nothing is misstated. Use \"the accompanying financial statements present fairly\".\n3. **\"Emphasis of Matter.\"** Use the heading \"Substantial Doubt About the Company's Ability to Continue as a Going Concern\", which AU-C 570 requires as a separate section.\n4. **\"may be unable.\"** Conditional language is not allowed. Say the Company \"has stated that substantial doubt exists about the Company's ability to continue as a going concern.\"\n5. **\"do not include any adjustments.\"** Keep this sentence. It belongs in the section, and the statements stay on the going concern basis.\n6. **\"opinion is not modified.\"** Keep it, because adequate disclosure leaves the opinion unmodified.\n7. **\"within one year.\"** Keep the period that starts when the statements are available to be issued, which is the U.S. GAAP rule for a nonissuer.\n8. **\"express an opinion.\"** The audit considers internal control only to design procedures. Choose the wording that says so and that no opinion on its effectiveness is expressed.\n9. **\"Key Audit Matters.\"** Delete the paragraph. A nonissuer's auditor reports these only when engaged to, and Marrowfield did not engage the firm.\n10. **Report date.** Use March 12, Year 3, when the statements were approved, the representation letter was signed, and the documentation review was complete. March 20 is only the delivery date.",
+      "followups": [
+        "Why can't the section say \"may be unable\"?",
+        "When may a nonissuer's report include key audit matters?",
+        "What must happen before the auditor dates the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00041.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Completion Memo.** Check whether Marrowfield is an issuer, which drives the report title, the look-ahead period, and the key audit matters paragraph. For the opinion and the going concern wording, use the management plans, the team's view of substantial doubt, and its conclusion on Note 2. The note that the firm was not engaged for key audit matters settles that paragraph. You can skip the loss amounts, the materiality figure, and the inventory counts.\n\n**Completion Timeline.** This is only for the report date. For each date, decide whether the statements and representations were final and the documentation had been reviewed by then. Compare each event with what an auditor needs before dating a report.",
+      "followups": [
+        "What goes in a going concern section?",
+        "Does going concern doubt always modify the opinion?",
+        "How does an auditor choose the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00041.tbs-concept": 1,
+    "TBS-AUD-00041.tbs-steps": 1,
+    "TBS-AUD-00041.tbs-exhibits": 1
+  }
+}

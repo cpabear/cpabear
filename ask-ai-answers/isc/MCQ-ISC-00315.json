@@ -3,33 +3,33 @@
   "hash": "30ec926b721b",
   "answers": [
     {
-      "id": "MCQ-ISC-00315.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00315.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the approval control has been implemented. One approved order traced through the ERP shows that the approval step exists and is used, and nothing more.\n\n**The approval control operated effectively all year.** One order says nothing about the other 599 orders over $25,000. Concluding on the whole year takes testing a sample of large orders from across the period, or, if the ERP itself blocks unapproved orders, testing that configuration along with the IT general controls that keep it from changing.\n\n**The approval control is suitably designed but was bypassed.** Nothing in the walkthrough shows a bypass. The one order traced, $40,000, carried the purchasing manager's approval in the ERP before it was issued, exactly as the narrative requires for orders over $25,000.\n\n**The approval control has been implemented.** This is the answer. A walkthrough shows how a process works and whether a control is in place. Seeing the approval recorded in the system before the order went out shows the approval step exists in practice, not only in the narrative.\n\n**The approval control needs no further testing this year.** Implementation is only the first question. Relying on the control still requires evidence that it operated throughout the period, which a single order cannot give.\n\nThe count of about 600 large orders is the population the auditor would sample from in the next step. It does not change what one walkthrough can prove.",
+      "text": "The answer is that the approval control has been implemented. One approved order traced through the ERP shows the step exists and is used, nothing more.\n\n**The approval control operated effectively all year.** One order says nothing about the other 599 orders over $25,000. That takes sampling across the year, or testing a system block and its IT general controls.\n\n**The approval control is suitably designed but was bypassed.** Nothing shows a bypass. The $40,000 order was approved before it was issued, as required.\n\n**The approval control has been implemented.** This is the answer. The recorded approval shows the control exists in practice, not only in the narrative.\n\n**The approval control needs no further testing this year.** Relying on the control still requires evidence it operated all period.",
       "followups": [
         "How would the auditor test the approval over the year?",
         "What if the ERP blocks unapproved orders automatically?",
         "What would one unapproved order have shown instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00315.mcq-concept.v1",
+      "id": "MCQ-ISC-00315.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the limit of a walkthrough: it shows implementation, not operating effectiveness over a period.\n\nThe idea in plain English: a walkthrough is a close look at one transaction on each path. It is excellent for seeing how a process really runs and whether each documented control exists in practice. But a control can exist and still be skipped on other days, by other people, or in busy months. One good order cannot speak for the rest.\n\nThe rule, as the chapter states it: a walkthrough shows how a process works and whether a control has been implemented. It does not show that the control operated throughout a period. That takes either testing a sample over the period, or, for an automated control, testing it along with the IT general controls that keep it from changing.\n\n| What the auditor wants to know | Evidence that answers it |\n|---|---|\n| Does the approval control exist in practice? | A walkthrough of one order over $25,000 |\n| Did it operate for all of the year's orders over $25,000? | A sample of large orders from across the year, or tests of a system block and its IT general controls |\n\nApplied to Bear Co., the auditor saw a $40,000 order approved in the ERP before it was issued. That shows the approval step has been implemented. To conclude that it worked all year, the auditor tests a sample drawn from the roughly 600 large orders issued during the year. Had the walkthrough found an unapproved order, it would already show the control failed at least once. See [What a Walkthrough Does Not Show](/isc/data-management/reconciling-and-improving-processes#what-a-walkthrough-does-not-show).",
+      "text": "A walkthrough shows how a process works and whether a control has been implemented. It does not show that the control operated throughout a period, since it can be skipped on other days or by other people.\n\nProving that takes testing a sample across the period or, for an automated control, testing it along with the IT general controls that keep it from changing.\n\nBear's auditor saw one $40,000 order approved, which shows implementation. To conclude on all year, sample from the roughly 600 large orders.\n\nSee [What a Walkthrough Does Not Show](/isc/data-management/reconciling-and-improving-processes#what-a-walkthrough-does-not-show).",
       "followups": [
         "Why test IT general controls for an automated block?",
         "What if Bear's manager approved some orders by email?",
         "How does process mining help test the whole population?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00315.mcq-explain-choices": 1,
-    "MCQ-ISC-00315.mcq-concept": 1,
+    "MCQ-ISC-00315.mcq-explain-choices": 2,
+    "MCQ-ISC-00315.mcq-concept": 2,
     "MCQ-ISC-00315.mcq-remember": 1
   }
 }

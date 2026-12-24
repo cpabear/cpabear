@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00529.mcq-concept.v1",
+      "id": "MCQ-BAR-00529.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a cutoff error distorts days sales outstanding, and how to correct both.\n\nThe idea: DSO compares what customers owe at year-end with a year of sales. A sale billed in the last days of the year lands almost entirely in receivables, because no one has had time to pay it, while it adds only a little to annual revenue. So a premature year-end sale pushes DSO up sharply, which is why a rising DSO is a signal worth tracing.\n\nThe rule:\n\n$$\\text{DSO} = \\frac{\\text{Accounts receivable}}{\\text{Revenue for the period}} \\times \\text{Days in the period}$$\n\nRevenue belongs in the period control passes. Grizzly's contract passes control on shipment, January 4, Year 3, and the customer owes nothing until delivery. So the December 30 billing and revenue were both early, and the correction removes the sale from each.\n\n| | Recorded | Correction | Corrected |\n|---|--:|--:|--:|\n| Accounts receivable | $1,365,000 | (365,000) | $1,000,000 |\n| Revenue | $7,665,000 | (365,000) | $7,300,000 |\n| DSO (× 365 days) | 65.0 days | | 50.0 days |\n\nYear 1 DSO was 48 days, so the cutoff error accounts for 15 of the 17 days added. That is the workflow the chapter teaches for data questions: identify the anomaly, form a hypothesis, trace it to source documents, correct it, and recompute. The corrected DSO is 50.0 days. See [Using Data Analytics to Detect Revenue Errors](/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors).",
+      "text": "$$\\text{DSO} = \\frac{\\text{Accounts receivable}}{\\text{Revenue for the period}} \\times \\text{Days in the period}$$\n\nA sale billed in the last days of the year sits almost entirely in receivables but barely raises annual revenue, so it pushes DSO up sharply.\n\nRevenue belongs in the period control passes. Here that is shipment, January 4, Year 3, so the correction removes the sale from both figures. DSO falls from 65.0 to 50.0 days, explaining 15 of the 17-day rise since Year 1's 48.\n\nSee [Using Data Analytics to Detect Revenue Errors](/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors).",
       "followups": [
         "How would quarterly DSO be computed?",
         "What other errors make DSO rise while revenue grows?",
         "What source documents would confirm the shipping date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00529.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00529.mcq-explain-choices": 1,
-    "MCQ-BAR-00529.mcq-concept": 1,
+    "MCQ-BAR-00529.mcq-concept": 2,
     "MCQ-BAR-00529.mcq-steps": 1
   }
 }

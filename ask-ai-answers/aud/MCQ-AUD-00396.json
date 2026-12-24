@@ -3,33 +3,33 @@
   "hash": "6e9ce975ceb5",
   "answers": [
     {
-      "id": "MCQ-AUD-00396.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00396.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to describe the control as it actually operates, for entries over $50,000, and evaluate the gap. The matrix is the record that the auditor's conclusions and tests are made against, so it must show what the control really does.\n\n**As it actually operates, for entries over $50,000, and evaluate the gap.** This is the answer. Each control in the matrix is described as it operates, not as the policy manual says. The ERP routes only entries over $50,000 to the controller, so that is the control. Entries of $50,000 or less post without review, and the auditor evaluates whether that leaves a risk unaddressed, a possible deficiency.\n\n**As the policy manual states it, with the walkthrough findings in a separate memo.** Describing the control as written would overstate its reach in the very document the conclusions and tests are recorded against. Finding the difference between policy and practice is what the walkthrough is for, and the matrix should reflect it.\n\n**As covering all entries, since every large entry is approved by the controller.** Smaller entries can add up to a material amount, and override often uses entries kept under a review threshold. The matrix must show what the control does not reach.\n\n**Leave it out of the matrix until Kodiak brings practice in line with its policy.** The control exists, with a narrower reach than documented. It belongs in the matrix with an accurate description; leaving it out would hide both the control and the gap.",
+      "text": "The answer is to describe the control as it actually operates, for entries over $50,000, and evaluate the gap. The matrix must show what really happens.\n\n**As it actually operates, for entries over $50,000, and evaluate the gap.** This is the answer. Entries of $50,000 or less post without review, so the auditor evaluates whether that leaves a risk unaddressed.\n\n**As the policy manual states it, with the walkthrough findings in a separate memo.** This overstates the control's reach in the record that conclusions and tests are based on.\n\n**As covering all entries, since every large entry is approved by the controller.** Smaller entries can add up to a material amount, and management override can stay below a review threshold.\n\n**Leave it out of the matrix until Kodiak brings practice in line with its policy.** The control exists, only more narrowly. Omitting it hides both the control and the gap.",
       "followups": [
         "Could unreviewed small entries add up to a material misstatement?",
         "What does the auditor do after finding the gap?",
         "Must the auditor always identify controls over journal entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00396.mcq-concept.v1",
+      "id": "MCQ-AUD-00396.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the second habit of a useful risk and control matrix: describe each control as it actually operates.\n\nA matrix links each risk and assertion to the control that addresses it, described well enough to evaluate and test: who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. The conclusions on design and implementation, and any later tests of operating effectiveness, are recorded against each row. If a row describes a control the entity does not actually run, everything recorded against it rests on a fiction.\n\nPolicy manuals describe how controls should work; walkthroughs show how they do. Finding the difference is what the walkthrough is for.\n\n| Source | What it says about Kodiak's control |\n|---|---|\n| Policy manual | The controller approves every manual journal entry |\n| Walkthrough | The ERP routes only entries over $50,000 to the controller; smaller entries post unreviewed |\n\nThe matrix takes the walkthrough's version. The control is real and belongs in the matrix, but its reach is narrower than the policy says, and that gap needs evaluating: smaller entries can add up to a material amount, and override often uses entries kept under a review threshold. So the auditor describes the approval as covering entries over $50,000 and evaluates whether the unreviewed entries leave a risk unaddressed. See [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).",
+      "text": "A risk and control matrix describes each control **as it actually operates**, not as the policy manual says. Conclusions and tests are recorded against that description, so a wrong one makes them unreliable.\n\nWalkthroughs reveal the difference. At Kodiak, the manual says the controller approves every manual entry, but the ERP sends only entries over $50,000. The matrix records the narrower control, and the auditor evaluates the unreviewed entries as a gap.\n\nSee [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).",
       "followups": [
         "What should a matrix row say about each control?",
         "Is the $50,000 threshold a design or an operating problem?",
         "How might someone use entries kept under a threshold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00396.mcq-explain-choices": 1,
-    "MCQ-AUD-00396.mcq-concept": 1,
+    "MCQ-AUD-00396.mcq-explain-choices": 2,
+    "MCQ-AUD-00396.mcq-concept": 2,
     "MCQ-AUD-00396.mcq-remember": 1
   }
 }

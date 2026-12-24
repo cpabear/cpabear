@@ -547,9 +547,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-matters.v1",
+          "id": "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppliers do not always mention that they were paid twice, so the money can sit with them for good. If the bill was for an expense, it was probably recorded twice as well, and profit is too low.\n\nMatching on too few fields buries the real cases under rent and other regular payments, until the reviewer gives up. Matching on all three gives a short list that is worth reading. A repeat may also be no accident: an employee who works with a supplier can send a real bill through a second time and share the proceeds. Either way, the owner gets the money back only if someone looks.",
+          "text": "A supplier paid twice may never mention it, so the money is lost, and an expense may be overstated too. A repeat can also be fraud by an employee working with the supplier. Matching all three fields gives a short list worth reviewing. Fewer fields bury real cases under rent and other regular payments.",
           "followups": [
             "What other fraud can data analytics reveal?",
             "Why test all payments instead of a sample?",
@@ -562,7 +562,7 @@
       "versions": {
         "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-plain": 1,
         "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-example": 1,
-        "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-matters": 1
+        "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-matters": 2
       }
     },
     {

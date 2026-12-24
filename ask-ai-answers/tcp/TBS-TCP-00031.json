@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00031",
+  "hash": "c921df43ac92",
+  "answers": [
+    {
+      "id": "TBS-TCP-00031.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A partnership splits its results into ordinary business income and separately stated items. An item is stated separately when its tax effect can differ from partner to partner.\n\n- **Separately stated.** Portfolio income, capital and §1231 gains, the §179 deduction, contributions, tax-exempt interest, and nondeductible expenses.\n- **Guaranteed payments.** Pay for a partner's services, fixed without regard to income, is deducted on page 1.\n- **Capital and outside basis.** Both rise with income and contributions (property at adjusted basis) and fall with distributions, losses, deductions, and nondeductible expenses. Outside basis also includes the partner's share of liabilities.\n\nFernbrook's statement mixes all of these, so each line has to be sorted first. See [What Changes Outside Basis](/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
+      "followups": [
+        "Why is the section 179 deduction separately stated?",
+        "How does a guaranteed payment differ from a distribution?",
+        "Why do partnership liabilities add to outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00031.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Delivery van (B2).** The Bookkeeper's Notes give an adjusted basis of $38,000 - $30,000 = $8,000, so the gain is $19,000 - $8,000 = $11,000. The gain is less than the depreciation taken, so all of it is §1245 recapture, which is ordinary business income.\n2. **Parking lot (B3).** The Bookkeeper's Notes show unimproved business land held more than one year. It gives §1231 gain with no recapture. Each partner nets that gain personally, so it is separately stated.\n3. **Section 179 (B4).** The section 179 limits apply again to each partner, so the deduction is separately stated.\n4. **Vega's premiums (B5).** The Bookkeeper's Notes say $8,000 covers Vega, a partner. Such premiums are a guaranteed payment, deducted on page 1 and reported to Vega.\n5. **Ordinary business income (second table, B2).** From the Statement of Income, start with $510,000 gross profit and add the $11,000 van gain. Subtract wages $142,000, guaranteed payments $74,000 ($66,000 salary plus $8,000 premiums), employee insurance $20,000, rent $48,000, depreciation $37,000, interest $9,000, half the meals $3,000, and other expenses $29,500. The result is $158,500.\n6. **Nondeductible expenses (B3).** Half the customer meals, $3,000, and the $1,500 government fine cannot be deducted. Together they are $4,500.\n7. **Vega's capital (B4).** Tax-basis net income is the Statement of Income's $165,000. Using Partner Data, start with $130,000, add Vega's 60% share of $99,000, and subtract $70,000 distributed: $159,000. Guaranteed payments do not change capital here.\n8. **Anand's capital (B5).** Partner Data shows a contributed lot. Count its $18,000 basis, not its $30,000 value: $88,000 + $18,000 + $66,000 income share - $45,000 = $127,000.\n9. **Vega's outside basis (B6).** Outside basis also includes a partner's share of partnership debt. Add the $114,000 from Partner Data to Vega's capital: $159,000 + $114,000 = $273,000.",
+      "followups": [
+        "Why isn't the van gain separately stated?",
+        "Why does Anand's lot count at adjusted basis?",
+        "Do nondeductible expenses reduce a partner's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00031.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Statement of Income.** It feeds ordinary business income. Sort each line: page 1, separately stated, or nondeductible. The net income line also helps with the capital accounts, since the books follow the income tax basis.\n\n**Bookkeeper's Notes.** Use the van's cost, depreciation, and price, and the nature of the parking lot. Split the health premiums between employees and Vega. The partner salary's terms tell you what kind of payment it is. The equipment note separates depreciation from section 179.\n\n**Partner Data.** Use it for both capital accounts and Vega's outside basis: profit share, beginning capital, contributions, distributions, and liability share. Decide which figure for Anand's lot to use. Anand's liability share affects no answer.",
+      "followups": [
+        "Which partnership items are separately stated?",
+        "What goes into a partner's tax-basis capital account?",
+        "How does capital differ from outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00031.tbs-concept": 1,
+    "TBS-TCP-00031.tbs-steps": 1,
+    "TBS-TCP-00031.tbs-exhibits": 1
+  }
+}

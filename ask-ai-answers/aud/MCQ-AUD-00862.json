@@ -3,33 +3,33 @@
   "hash": "97bad078a01b",
   "answers": [
     {
-      "id": "MCQ-AUD-00862.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00862.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the March 5 letter and a March 19 representation on Note 11. Written representations are dated to match the auditor's report, and this report has two dates: March 5 for the report as a whole and March 19 for Note 11 alone.\n\n**A new letter dated March 19 that covers every representation.** A full letter as of March 19 would fit a report redated March 19 as a whole, where the auditor extends its subsequent events procedures to the new date. Honeycomb & Hollow dual dated the report instead, which limits its responsibility for events after March 5 to the matter in Note 11. A full new letter asks for more than the report as dated needs.\n\n**The March 5 letter and a March 19 representation on Note 11.** This is the answer. The March 5 letter, signed by Panda's CEO and CFO, still matches the report's main date and covers everything the auditor looked at through March 5. The lawsuit was filed on March 15, after that letter, and Note 11 carries the later date of March 19. An additional representation about the lawsuit and Note 11, as of March 19, supports that second date.\n\n**The March 5 letter only, since its date still governs the report.** The March 5 date governs everything except Note 11. The letter says nothing about a suit filed ten days later, so the later date on Note 11 would have no representation behind it.\n\n**A new letter dated March 15, when the lawsuit was filed.** Representations are dated to match the dates in the auditor's report, not the date of the event. March 15 matches neither March 5 nor March 19, so a letter dated then would leave a gap before the Note 11 date and would add nothing to the March 5 date.",
+      "text": "The answer is the March 5 letter and a March 19 representation on Note 11. The letter's date follows the report's dates, and this report is dual dated.\n\n**A new letter dated March 19 that covers every representation.** That would fit a report redated to March 19 as a whole, with subsequent events procedures extended to then. Dual dating limits the later work to Note 11.\n\n**The March 5 letter and a March 19 representation on Note 11.** This is the answer. The March 5 letter supports the report's main date. The added representation covers the lawsuit and supports Note 11's later date.\n\n**The March 5 letter only, since its date still governs the report.** It governs everything except Note 11. The letter says nothing about a suit filed on March 15.\n\n**A new letter dated March 15, when the lawsuit was filed.** The letter follows report dates, not event dates. March 15 would leave a gap before March 19.",
       "followups": [
         "What would redating the whole report require of the auditor?",
         "Who should sign the additional March 19 representation?",
         "Does dual dating change the auditor's work on other notes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00862.mcq-concept.v2",
+      "id": "MCQ-AUD-00862.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas: how a representation letter is dated, and what dual dating does to the auditor's report.\n\n**Dating the letter.** The representation letter is dated as of the date of the auditor's report, the date through which the auditor performs subsequent events procedures. That way management's representations cover the same period as the auditor's work.\n\n**Dual dating.** When an event that requires disclosure comes to light after the report date but before the report is released, the auditor can dual date the report: the original date for everything, except the note on the new event, which carries a later date. The auditor's responsibility after the original date is then limited to that note. The alternative is to date the whole report later, which means extending the subsequent events procedures to the new date.\n\nThe representations follow whichever choice the auditor makes:\n\n| How the report is dated | Auditor's work after March 5 | Representations needed |\n|---|---|---|\n| Dual dated: March 5, except Note 11 as of March 19 | Limited to the lawsuit in Note 11 | The March 5 letter, plus a representation on Note 11 as of March 19 |\n| Redated March 19 as a whole | Subsequent events procedures extended to March 19 | A new letter as of March 19 covering everything |\n\nPanda's report is dual dated. The March 5 letter supports the March 5 date, and because the auditor dual dates the report for a later event, it needs an additional representation about that event as of the later date. So the best support is the March 5 letter and a March 19 representation on Note 11. See [Date and Periods Covered](/aud/completing-the-audit-and-reporting/written-representations#date-and-periods-covered).",
+      "text": "The representation letter is dated as of the auditor's report date, so management's representations cover the same period as the auditor's work.\n\nIf an event needing disclosure comes to light after the report date but before release, the auditor has two choices:\n\n| How the report is dated | Representations needed |\n|---|---|\n| Dual dated: original date, except the new note | Original letter, plus a representation on that event as of the later date |\n| Redated as a whole, with procedures extended | A new letter covering everything |\n\nDual dating limits the auditor's responsibility after March 5 to the lawsuit in Note 11. So the March 5 letter stands, with a March 19 representation added. See [Date and Periods Covered](/aud/completing-the-audit-and-reporting/written-representations#date-and-periods-covered).",
       "followups": [
         "What subsequent events representation is in every letter?",
         "Why would an auditor dual date rather than redate?",
         "Do representations cover every period in the report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00862.mcq-explain-choices": 2,
-    "MCQ-AUD-00862.mcq-concept": 2,
+    "MCQ-AUD-00862.mcq-explain-choices": 3,
+    "MCQ-AUD-00862.mcq-concept": 3,
     "MCQ-AUD-00862.mcq-remember": 2
   }
 }

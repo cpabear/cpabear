@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01070.mcq-concept.v1",
+      "id": "MCQ-REG-01070.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the vehicle rules in the chapter's quick reference: which caps apply to which vehicles, and how Section 179 combines with MACRS.\n\nThe idea: the tax law limits deductions for vehicles that lend themselves to personal use. Passenger automobiles have annual dollar caps on depreciation. Heavier sport utility vehicles fall outside those caps, but they have a separate ceiling on how much of their cost can be expensed under Section 179.\n\nThe rule: a sport utility vehicle with a gross vehicle weight rating over 6,000 pounds is not a passenger automobile, so the annual caps do not apply. Its Section 179 expense is limited to $32,000 for 2026. When more than one provision applies to the same asset, Section 179 comes first, then bonus depreciation on the remaining basis, then regular MACRS on whatever is left.\n\nApplied here: Panda's SUV is rated 6,800 pounds and used 100% for business. Panda expenses $32,000 under Section 179. It elected out of bonus depreciation for 5-year property, so the remaining $38,000 goes to MACRS. As the year's only addition, placed in service in April, the SUV uses the half-year convention: $38,000 × 20% = $7,600. The total is $39,600.\n\nSee [Recovery Periods and Eligibility](/reg/property-transactions/how-to-review-a-depreciation-schedule#recovery-periods-and-eligibility) for the indexed amounts and the eligibility table.",
+      "text": "Vehicles that invite personal use have limits. A sport utility vehicle with a gross vehicle weight rating over 6,000 pounds is not a passenger automobile, so the annual caps do not apply. But its Section 179 expense is limited to $32,000 for 2026.\n\nSection 179 comes first, then bonus depreciation, then regular MACRS on what is left.\n\nPanda expenses $32,000. It elected out of bonus, so the other $38,000 takes MACRS under the half-year convention: $38,000 × 20% = $7,600. The total is $39,600.\n\nSee [Recovery Periods and Eligibility](/reg/property-transactions/how-to-review-a-depreciation-schedule#recovery-periods-and-eligibility).",
       "followups": [
         "What are the 2026 passenger automobile caps?",
         "Can a land improvement be expensed under Section 179?",
         "How is the bonus rate set for 2026 property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01070.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01070.mcq-explain-choices": 1,
-    "MCQ-REG-01070.mcq-concept": 1,
+    "MCQ-REG-01070.mcq-concept": 2,
     "MCQ-REG-01070.mcq-steps": 1
   }
 }

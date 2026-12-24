@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00015",
+  "hash": "a9fb4701e1b0",
+  "answers": [
+    {
+      "id": "TBS-FAR-00015.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A government's fund type decides what each fund measures and when it records transactions.\n\n- **Governmental funds.** They track current financial resources on the modified accrual basis. Buying equipment is an expenditure, and unmatured long-term debts wait. Revenue must be measurable and available; until it is available, a receivable is offset by a deferred inflow of resources.\n- **Proprietary funds.** They track all economic resources on the accrual basis, like a business. They capitalize assets, record expenses when incurred, and recognize revenue when earned.\n- **Fiduciary funds.** These hold money for others and also use economic resources and accrual.\n\nFirst place each city fund in a category, then apply that category's rules to the transactions. See [Measurement Focus and Basis of Accounting](/far/specialized-reporting/governmental-accounting#measurement-focus-and-basis-of-accounting).",
+      "followups": [
+        "What makes revenue available in a governmental fund?",
+        "Which funds are fiduciary funds?",
+        "Where do governmental funds' capital assets appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00015.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Motor fuel and cemetery (first table, B2, B3).** The Fund Descriptions show a restricted tax, a special revenue fund, and gifts held permanently for a city purpose, a permanent fund. Both are governmental, so choose Current financial resources; modified accrual.\n2. **Garage and county taxes (B4, B5).** The garage is an internal service fund, a proprietary fund. The county taxes are held in a custodial fund, a fiduciary fund. Choose Economic resources; accrual for both.\n3. **Equipment (second table, B2, C2).** Per the Year 2 Transactions, the General Fund spends current resources, so B2 is Expenditure. The Water Utility Fund keeps the equipment on its books, so C2 is Capital asset.\n4. **Vacation leave (B3, C3).** The General Fund's $46,000 had not come due, so choose Not reported in the fund. The water fund accrues its $12,000 as employees earn it: Expense and liability.\n5. **December billings (B4, C4).** April collection is past the 60-day availability period, so the General Fund's $38,000 is a Deferred inflow of resources. The water fund has no availability test, so its $210,000 is Revenue.",
+      "followups": [
+        "Why can a fund holding an endowment be governmental?",
+        "When would the General Fund record the vacation leave?",
+        "What if the ambulance fees were collected in February?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00015.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Fund Descriptions.** These drive the first table and the two columns of the second. For each fund, note where its money comes from, any legal or donor limit, who benefits, and whether it charges for services. That tells you its fund category, and the category sets its measurement focus and basis.\n\n**Year 2 Transactions.** Each numbered item matches a row of the second table. For the equipment, note that both funds paid cash. For the vacation leave, check whether any of it was due at year-end. For the December billings, compare the April collection date with the availability period stated below the list. The equipment's useful life matters only to how a fund treats it afterward.",
+      "followups": [
+        "What are the categories of governmental funds?",
+        "How do governmental funds treat capital purchases?",
+        "What is the modified accrual basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00015.tbs-concept": 1,
+    "TBS-FAR-00015.tbs-steps": 1,
+    "TBS-FAR-00015.tbs-exhibits": 1
+  }
+}

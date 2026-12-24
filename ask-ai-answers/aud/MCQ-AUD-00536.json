@@ -3,33 +3,33 @@
   "hash": "a7b47338feed",
   "answers": [
     {
-      "id": "MCQ-AUD-00536.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00536.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is not acceptable, since tests of details are required for the risk. Kodiak is an issuer, and PCAOB standards require tests of details for every significant risk, so an analytical procedure, however precise, cannot be the only substantive response.\n\n**Acceptable, since the auditor will rely on effective controls.** This reasoning borrows the AICPA rule. Under AICPA standards, tests of details are required for a significant risk when the auditor responds with substantive procedures only, so control reliance changes the analysis there. PCAOB standards go further: tests of details are required for every significant risk, with or without reliance on controls.\n\n**Acceptable, since the expectation uses disaggregated, tested data.** Tested shipping data broken down by product line and by month make the expectation more precise. But precision does not replace the tests of details that a significant risk requires in an audit of an issuer.\n\n**Not acceptable, since tests of details are required for the risk.** This is the answer. The auditor must add tests of details, for example by matching recorded sales near year-end to the contracts and shipping documents. The analytical procedure may still supplement them.\n\n**Not acceptable, since analytical procedures cannot be substantive evidence.** The right conclusion for the wrong reason. Substantive analytical procedures can provide evidence about an assertion, alone or with tests of details. The problem here is the significant risk, not analytical procedures as such.",
+      "text": "The answer is not acceptable, since tests of details are required for the risk. Kodiak is an issuer, and PCAOB standards require tests of details for every significant risk.\n\n**Acceptable, since the auditor will rely on effective controls.** This borrows the AICPA rule, which requires tests of details only when the response is substantive procedures alone. PCAOB standards require them with or without control reliance.\n\n**Acceptable, since the expectation uses disaggregated, tested data.** Good data make the analytic more precise, but precision cannot replace tests of details.\n\n**Not acceptable, since tests of details are required for the risk.** This is the answer. The auditor must add tests, such as matching sales near year-end to contracts and shipping documents. The analytic may stay as a supplement.\n\n**Not acceptable, since analytical procedures cannot be substantive evidence.** The conclusion is right but the reason is wrong. Analytics can be substantive evidence. The problem is the significant risk.",
       "followups": [
         "Would the plan be acceptable for a nonissuer audit?",
         "Which tests of details fit large year-end sales contracts?",
         "Does an issuer audit also require revenue analytics in planning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00536.mcq-concept.v1",
+      "id": "MCQ-AUD-00536.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how far analytical procedures can go for a significant risk, and how the AICPA and PCAOB rules differ.\n\nIn plain English: a significant risk calls for persuasive evidence, and analytical procedures alone are rarely enough. An expectation shows that totals are plausible; tests of details look at the transactions behind the risk, here the large contracts recorded near year-end.\n\nThe two standard setters draw the line in different places:\n\n| | AICPA (nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| When are tests of details required for a significant risk? | When the response is substantive procedures only | Always |\n| Does relying on effective controls change that? | Yes, the requirement is triggered only by a substantive-only response | No |\n\nKodiak is an issuer, so the PCAOB column applies. The auditor's plan has two strengths, effective controls it will rely on and an expectation built from tested, disaggregated shipping data, and neither one matters to this requirement. The substantive response must include tests of details, such as matching recorded sales near year-end to the contracts and shipping documents. The analytical procedure can stay in the plan as a supplement.\n\nSo the plan is not acceptable, because tests of details are required for the risk. See [Step 1: Determine Suitability](/aud/audit-evidence-and-procedures/analytical-procedures#step-1-determine-suitability).",
+      "text": "A significant risk calls for persuasive evidence. An analytic shows that totals are plausible, while tests of details look at the transactions behind the risk.\n\n| | AICPA (nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| When are tests of details required for a significant risk? | When the response is substantive procedures only | Always |\n| Does relying on effective controls change that? | Yes, the requirement is triggered only by a substantive-only response | No |\n\nKodiak is an issuer, so the PCAOB column applies. Its effective controls and its detailed expectation from tested shipping data do not change the requirement. Tests of details must be added, and the analytic can remain as a supplement.\n\nSee [Step 1: Determine Suitability](/aud/audit-evidence-and-procedures/analytical-procedures#step-1-determine-suitability).",
       "followups": [
         "Why are analytical procedures rarely enough for a significant risk?",
         "What makes revenue analytics precise enough to supplement tests?",
         "How would the auditor test sales cutoff here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00536.mcq-explain-choices": 1,
-    "MCQ-AUD-00536.mcq-concept": 1,
+    "MCQ-AUD-00536.mcq-explain-choices": 2,
+    "MCQ-AUD-00536.mcq-concept": 2,
     "MCQ-AUD-00536.mcq-remember": 1
   }
 }

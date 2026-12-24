@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00011",
+  "hash": "d102e95ff2b6",
+  "answers": [
+    {
+      "id": "TBS-REG-00011.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A principal is bound by an agent's contract if the agent had authority, or if the principal later ratifies it.\n\n- **Actual authority.** The principal gives it to the agent, either in words (express) or as what is reasonably necessary to carry out those words (implied).\n- **Apparent authority.** The principal's own conduct leads a third party reasonably to believe the agent has authority. The agent's claims never create it.\n- **Ratification.** A principal who knows all the terms approves the contract, by words or by accepting its benefit. The third party may withdraw before that happens.\n- **Lingering apparent authority.** After an agency ends, past dealers need actual notice. Others who knew of the agency need only constructive notice, such as a trade journal notice.\n\nFor each Harwick order, compare the signer's authority on that date with what the supplier knew. See [Types of Authority](/reg/business-law/agency#types-of-authority).",
+      "followups": [
+        "What is the difference between implied and apparent authority?",
+        "How can a principal ratify a contract?",
+        "Who is liable when an agent has no authority?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00011.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Resin order (B2).** The Board Resolution lets Ruiz buy resin, and the CFO memo lowers her limit to $25,000. This $18,500 order is within it, so Harwick is bound by express actual authority.\n2. **Freight (B3).** The resolution does not mention freight. Hauling the resin is reasonably necessary to carry out the purchase, so the authority is implied actual authority.\n3. **Calder order (B4).** The $42,000 order exceeds Ruiz's $25,000 limit. Harwick had paid Calder's large orders for years and never told Calder about the new limit. Harwick is bound by apparent authority.\n4. **Granulator (B5).** Only the CEO may buy equipment, and Ostby had no reason from Harwick to think otherwise. The CEO read the contract and put the machine to use. Accepting its benefit is ratification.\n5. **Box truck (B6).** Ruiz had no authority to buy a vehicle. Fenner withdrew on May 26, before the CEO's May 28 ratification. A third party may withdraw until then, so Harwick is not bound.\n6. **Cartons (B7).** Pike is a warehouse clerk. His own claim and homemade card create no apparent authority, and Harwick did not ratify. Harwick is not bound.\n7. **Kellerman order (B8).** Price left April 30, but Kellerman had dealt with him in 2025. The Email from Human Resources shows that letters went only to this year's suppliers. Kellerman got no actual notice, so apparent authority binds Harwick.\n8. **Norvale order (B9).** Norvale knew of Price but had never dealt with him. The May 8 trade journal notice is enough for such a party, even unread, so Harwick is not bound.",
+      "followups": [
+        "Why did the published notice not protect Harwick against Kellerman?",
+        "Would Fenner be bound if ratification had come first?",
+        "What must a principal know before ratifying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00011.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Board Resolution.** This is each person's starting authority. Note who may buy which goods, the dollar limit per order, and who alone may buy equipment, vehicles, or real property. Check each April to June transaction against it. You can skip the credit line renewal.\n\n**Memo from CFO.** Use this for Ruiz's transactions. Note the effective date, the new limit per order, and whether suppliers were to be told. That matters for what a supplier could reasonably believe.\n\n**Email from Human Resources.** This is for Price's two orders. Note the date he left, who was sent a letter, and where the notice was published. Then compare each supplier's history with him: had it dealt with him before, and in which year?",
+      "followups": [
+        "What limits can a principal put on an agent's authority?",
+        "When does an agent's actual authority end?",
+        "What notice ends an agent's apparent authority?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00011.tbs-concept": 1,
+    "TBS-REG-00011.tbs-steps": 1,
+    "TBS-REG-00011.tbs-exhibits": 1
+  }
+}

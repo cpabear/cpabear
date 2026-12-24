@@ -3,16 +3,16 @@
   "hash": "f510220d2a1e",
   "answers": [
     {
-      "id": "MCQ-REG-01319.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01319.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is §501(c)(4); no. A social welfare organization may lobby without limit as long as its primary activity is promoting social welfare, but gifts to it are generally not charitable contributions.\n\n**§501(c)(4); no.** This is the answer. The Alliance's primary activity is promoting social welfare, which is what a §501(c)(4) organization does, and its heavy lobbying does not disqualify it. Contributions to §501(c)(4) organizations are generally not deductible as charitable contributions.\n\n**§501(c)(4); yes.** This places the Alliance correctly but treats gifts to it as deductible. The charitable deduction is available for gifts to §501(c)(3) organizations and a few others, such as governmental units and veterans' organizations, and social welfare organizations are not among them.\n\n**§501(c)(3); yes.** A §501(c)(3) organization may lobby only if lobbying is not a substantial part of its activities. With about 40% of its spending on lobbying, the Alliance cannot qualify as a charity, so its donors cannot deduct their gifts.\n\n**§527; no.** A §527 political organization is operated primarily to influence the selection, nomination, election, or appointment of individuals to public office. Lobbying for legislation is not campaign activity, and the Alliance supports and opposes no candidates.\n\n| Status | Lobbying | Campaigns | Gifts deductible? |\n|---|---|---|---|\n| §501(c)(3) | Only if insubstantial | Prohibited | Yes |\n| §501(c)(4) | Without limit | Allowed if not its primary activity | Generally no |",
+      "text": "The answer is §501(c)(4); no. A social welfare organization may lobby without limit if its primary activity is promoting social welfare, but gifts to it are generally not charitable contributions.\n\n**§501(c)(4); no.** This is the answer. Heavy lobbying does not disqualify the Alliance, and donors generally get no charitable deduction.\n\n**§501(c)(4); yes.** The section is right, but social welfare organizations are not on the deductible list, which includes §501(c)(3) charities, governments, and veterans' groups.\n\n**§501(c)(3); yes.** A charity's lobbying may not be a substantial part of its activities. Spending about 40% on it rules that out.\n\n**§527; no.** A political organization mainly works to get people elected or appointed to office. Lobbying on laws is not that, and the Alliance backs no candidates.",
       "followups": [
         "Could the Alliance spend money supporting a candidate?",
         "Are dues paid to a business league deductible?",
         "What if a charity's lobbying becomes substantial?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01319.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01319.mcq-explain-choices": 2,
+    "MCQ-REG-01319.mcq-explain-choices": 3,
     "MCQ-REG-01319.mcq-concept": 2
   }
 }

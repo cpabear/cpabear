@@ -3,33 +3,33 @@
   "hash": "78bee82240ee",
   "answers": [
     {
-      "id": "MCQ-ISC-00687.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00687.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the description presents the new software, with no DC9 disclosure of the change. A Type 1 description presents the system as designed and implemented as of a specified date, here June 30, Year 2, and DC9 applies only to the period a Type 2 description covers.\n\n**It gives the date of the change and how backups worked before and after.** This is what DC9 asks for, but only in a Type 2 description, which covers a period during which the system changed. A Type 1 description covers a single date, so there is no \"before\" within its scope to describe.\n\n**It presents the new software, with no DC9 disclosure of the change.** This is the answer. On June 30, Year 2, the new backup software was in operation, so it is simply part of the system the description presents. A change made before the date of a Type 1 description appears as part of the system, not as a change.\n\n**It discloses the change as a system incident under DC4.** Replacing software is a change, not an incident. A system incident is an event that required management's action and either resulted from a control failure or caused a significant failure to meet a commitment or requirement. Nothing in the facts suggests either.\n\n**It presents the old software, which operated for most of the half year.** A Type 1 description is a snapshot as of its date, not an average of the months before it. On June 30 the old software was gone, so describing it would present a component that no longer exists.\n\nThe March 1 date is a distractor in a Type 1 setting. It would matter in a Type 2 description for a period that included it.",
+      "text": "The answer is that the description presents the new software, with no DC9 disclosure of the change. A Type 1 description shows the system as of one date, and DC9 applies only to Type 2 periods.\n\n**It gives the date of the change and how backups worked before and after.** This is DC9's content, but only for a Type 2 description.\n\n**It presents the new software, with no DC9 disclosure of the change.** This is the answer. On June 30, Year 2, the new software is simply part of the system.\n\n**It discloses the change as a system incident under DC4.** A software replacement is a change, not an event that required management action because of a failure.\n\n**It presents the old software, which operated for most of the half year.** A Type 1 description is a snapshot, and the old software was gone on June 30.",
       "followups": [
         "What would a Type 2 description for Year 2 disclose?",
         "What kinds of changes does DC9 give as examples?",
         "Does a Type 1 description disclose incidents under DC4?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00687.mcq-concept.v1",
+      "id": "MCQ-ISC-00687.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a description's type decides whether DC9 applies.\n\nThe idea: a Type 1 and a Type 2 description answer different questions. A Type 1 description shows the system at one moment, like a photograph. A Type 2 description shows the system over a period, like a video, and if the system changed during the video, users need to know when and how, because the controls tested before the change differ from those tested after.\n\nThe rule: DC9 applies to Type 2 reports. It asks for the relevant details of significant changes to the system and controls during the period, including the **date** of each and how the system differed **before and after**. A Type 1 description has no DC9 disclosures: it presents the system as designed and implemented as of a specified date, so a change made before that date simply appears as part of the system.\n\n| | Type 1 as of June 30, Year 2 | Type 2 covering a period that includes March 1, Year 2 |\n|---|---|---|\n| What the description shows | The system on June 30, with the new backup software | The system across the period |\n| DC9 disclosure of the March 1 change | None | Date of the change, and backups before and after |\n\nBear Co.'s description is Type 1 as of June 30, Year 2, when the new backup software was in operation. So it presents the new software as part of the system, with no DC9 disclosure of the change. See [DC8 and DC9: Criteria Not Relevant and Significant Changes](/isc/soc-engagements/the-system-description#dc8-and-dc9-criteria-not-relevant-and-significant-changes).",
+      "text": "A Type 1 description is like a photograph of the system on one date. A Type 2 description is like a video over a period, where changes matter because the controls before and after differ.\n\nDC9 applies to Type 2 reports. It asks for significant changes to the system and controls during the period, including the date of each and how things differed before and after. A Type 1 description has no DC9 disclosures.\n\nSo the March 1 change simply shows up as the new software in operation on June 30.\n\nSee [DC8 and DC9: Criteria Not Relevant and Significant Changes](/isc/soc-engagements/the-system-description#dc8-and-dc9-criteria-not-relevant-and-significant-changes).",
       "followups": [
         "Why does a Type 2 description need the before and after?",
         "How might the service auditor find changes management missed?",
         "Does SOC 1® also require changes in a Type 2 description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00687.mcq-explain-choices": 1,
-    "MCQ-ISC-00687.mcq-concept": 1,
+    "MCQ-ISC-00687.mcq-explain-choices": 2,
+    "MCQ-ISC-00687.mcq-concept": 2,
     "MCQ-ISC-00687.mcq-remember": 1
   }
 }

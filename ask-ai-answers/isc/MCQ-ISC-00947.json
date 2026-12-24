@@ -3,28 +3,28 @@
   "hash": "92bfb98e1ce8",
   "answers": [
     {
-      "id": "MCQ-ISC-00947.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00947.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $35,500. `UNION` removes rows that repeat in every selected column, and payment IDs that each division numbers from 1 do not make the rows unique across both tables.\n\n**$20,500.** This removes both copies of the repeated row. `UNION` behaves like `DISTINCT`: it keeps one copy of each distinct row, so one $15,000 payment to vendor 302 survives. $50,500 - $15,000 - $15,000 = $20,500 is one $15,000 too few.\n\n**$27,300.** This is what `UNION` would return if only VendorID and Amount were selected: one row for 302 at $15,000, one for 301 at $8,200, and one for 305 at $4,100. But PaymentID is selected too. North's two $8,200 payments carry IDs 2 and 3, so they differ and both stay.\n\n**$35,500.** This is the answer. North's row (1, 302, $15,000) and South's row (1, 302, $15,000) match in every column, so one goes. The other four rows differ: $15,000 + $8,200 + $8,200 + $4,100 = $35,500.\n\n**$50,500.** This is the `UNION ALL` total, which keeps all five payments. It assumes the payment IDs keep every row apart, but both divisions start numbering at 1, so the two Den Builders payments are identical rows.\n\n| Row | In North? | In South? | Kept by UNION |\n|---|---|---|---|\n| 1, 302, $15,000 | Yes | Yes | Once |\n| 2, 301, $8,200 | Yes | No | Yes |\n| 3, 301, $8,200 | Yes | No | Yes |\n| 2, 305, $4,100 | No | Yes | Yes |\n\nThe fix is `UNION ALL`, or a column naming the division, and a check that the combined count equals 3 + 2 = 5.",
+      "text": "The answer is $35,500. `UNION` removes rows that match in every selected column, and payment IDs numbered from 1 in each division do not keep them apart.\n\n**$20,500.** This removes both copies of the repeated row. `UNION` keeps one.\n\n**$27,300.** This is the result if only VendorID and Amount were selected. PaymentID is selected too, so North's two $8,200 payments stay apart.\n\n**$35,500.** This is the answer. Payment 1 for $15,000 appears in both and is kept once: $15,000 + $8,200 + $8,200 + $4,100 = $35,500.\n\n**$50,500.** This is the `UNION ALL` total of all five payments.",
       "followups": [
         "When is plain UNION safe for a population?",
         "How are UNION columns matched between the two queries?",
         "How would adding a Division column change the result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00947.mcq-concept.v1",
+      "id": "MCQ-ISC-00947.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the difference between `UNION` and `UNION ALL`, and what it takes for `UNION` to keep every real transaction.\n\n`UNION` stacks the results of two queries one above the other. Plain `UNION` then removes duplicate rows from the combined result, as `DISTINCT` does, comparing every selected column. `UNION ALL` keeps every row. The chapter's rule: removing duplicates is harmless when each row carries a unique identifier, but it drops real transactions when the selected columns do not identify them.\n\nThe trap here is that an identifier is only unique within its own source. Each division numbers its payments from 1, so North's payment 1 and South's payment 1, both $15,000 to Den Builders (vendor 302), match in every selected column: PaymentID, VendorID, and Amount. `UNION` keeps one of them. North's two $8,200 payments to vendor 301 have different IDs, 2 and 3, so both stay. The result has four rows totaling $35,500, while the divisions made five payments totaling $50,500.\n\nFor a population, use `UNION ALL`, or select a column that names the division so the rows stay unique, and reconcile the combined record count to the sum of the two sources' counts, 3 + 2 = 5. See [Stacking Results with UNION](/isc/data-management/sql-joins-and-query-review#stacking-results-with-union).",
+      "text": "`UNION` removes duplicate rows from the combined result, comparing every selected column. `UNION ALL` keeps every row. Removing duplicates is harmless only if each row has a unique identifier.\n\nAn ID is often unique only within its own system. North's and South's payment 1, both $15,000 to vendor 302, match in every column, so one is lost. The result totals $35,500, although five payments totaled $50,500. Use `UNION ALL`, or add a column naming the division, and reconcile the count: 3 + 2 = 5. See [Stacking Results with UNION](/isc/data-management/sql-joins-and-query-review#stacking-results-with-union).",
       "followups": [
         "What happens if the queries list columns in different orders?",
         "Does UNION also remove duplicates within one table?",
         "How do I reconcile a stacked population's record count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00947.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00947.mcq-explain-choices": 1,
-    "MCQ-ISC-00947.mcq-concept": 1,
+    "MCQ-ISC-00947.mcq-explain-choices": 2,
+    "MCQ-ISC-00947.mcq-concept": 2,
     "MCQ-ISC-00947.mcq-steps": 1
   }
 }

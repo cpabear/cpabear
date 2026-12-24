@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00232.mcq-concept.v1",
+      "id": "MCQ-AUD-00232.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how performance materiality works with a materiality level for a particular item. Two layers combine.\n\nFirst, when users would be influenced by smaller misstatements of particular items, the auditor sets a lower materiality level for those items. Sloth's shareholders pay close attention to dealings with officers, so related party transactions and their disclosure get a level of $50,000, far below overall materiality of $600,000.\n\nSecond, every materiality level gets a performance materiality below it, for the same reason overall materiality does. If procedures were designed to catch only misstatements as large as the level itself, smaller misstatements could slip through and add up past it. Performance materiality leaves a cushion for what the auditor does not detect.\n\n| Level | Materiality | Performance materiality (70%) |\n|---|---:|---:|\n| Financial statements as a whole | $600,000 | $420,000 |\n| Related party transactions | $50,000 | $35,000 |\n\nThe procedures on related party transactions are designed around $35,000, the second row's performance materiality. The $15,000 difference between $50,000 and $35,000 is the cushion, not a threshold for designing work, and the first row's amounts are for the statements as a whole.\n\nSo the answer is $35,000. See [Materiality for Particular Items](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-particular-items).",
+      "text": "When users care about an item at a smaller amount than the statements as a whole, the auditor sets a **lower materiality level** for it. Each level also gets a **performance materiality** below it, to leave a cushion for misstatements the audit does not detect.\n\n| Level | Materiality | Performance materiality (70%) |\n|---|---:|---:|\n| Statements as a whole | $600,000 | $420,000 |\n| Related party transactions | $50,000 | $35,000 |\n\nProcedures on related party transactions are designed around the second row. See [Materiality for Particular Items](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-particular-items).",
       "followups": [
         "What other items might get their own materiality level?",
         "How did the chapter's Grizzly example use a $40,000 level?",
         "Is a particular-item level documented in the working papers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00232.mcq-steps.v1",
+      "id": "MCQ-AUD-00232.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the materiality level that applies to the item.** Related party transactions have their own level of $50,000, because Sloth's shareholders care about them at a smaller amount. The overall $600,000 is not the starting point for these procedures.\n2. **Apply the performance materiality percentage to that level.** 70% × $50,000 = $35,000.\n3. **Check the other choices.** $50,000 is the level itself, with no cushion. $50,000 - $35,000 = $15,000 is the cushion, not the performance materiality. 70% × $600,000 = $420,000 is performance materiality for the statements as a whole.\n\nThe auditor designs its procedures on related party transactions around $35,000.\n\nOn the exam, match the amount to the item first: for an item with its own materiality level, every later step, including performance materiality, starts from that level.",
+      "text": "1. **Use the level for this item.** Related party transactions have their own level of $50,000, so start there, not at $600,000.\n2. **Apply the 70%:** 70% × $50,000 = **$35,000**.\n\nThe $420,000 is performance materiality for the statements as a whole.",
       "followups": [
         "Why isn't overall performance materiality enough here?",
         "What does the $15,000 cushion protect against?",
         "Would tolerable misstatement for a related party sample differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00232.mcq-explain-choices": 1,
-    "MCQ-AUD-00232.mcq-concept": 1,
-    "MCQ-AUD-00232.mcq-steps": 1
+    "MCQ-AUD-00232.mcq-concept": 2,
+    "MCQ-AUD-00232.mcq-steps": 2
   }
 }

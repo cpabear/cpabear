@@ -3,33 +3,33 @@
   "hash": "f956f36d94a1",
   "answers": [
     {
-      "id": "MCQ-AUD-01014.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01014.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclaim an opinion on the information about corrective actions. When management's report on ICFR includes additional information, such as corrective actions taken after year-end, AS 2201 requires the auditor to disclaim an opinion on that information. The adverse opinion on ICFR stands.\n\n**Express an opinion that the corrective actions are effective.** The corrective actions came in January, Year 3, after December 31, Year 2, the date the audit of ICFR addresses. The auditor did not audit them, and AS 2201 does not call for an opinion on them.\n\n**Change the ICFR opinion to unqualified, since the weakness was fixed.** The opinion speaks as of December 31, Year 2, when the material weakness existed. A fix in January cannot reach back to that date. Only a replacement control in place before year-end, and tested by the auditor, could have changed the year-end conclusion.\n\n**Say nothing, since management may add information to its report.** Management may add the information, but silence would leave readers free to think the auditor's opinion covers it. The auditor's report has to make clear that its opinion does not extend to the corrective actions.\n\n**Disclaim an opinion on the information about corrective actions.** This is the answer. The disclaimer is one of the modifications AS 2201 requires beyond a material weakness: management's report says more than the auditor audited, so the auditor says plainly that it gives no opinion on the extra part.",
+      "text": "The answer is to disclaim an opinion on the information about corrective actions. AS 2201 requires this when management's report includes additional information. The adverse opinion stands.\n\n**Express an opinion that the corrective actions are effective.** The actions came in January, Year 3, after the date audited, and the auditor did not audit them.\n\n**Change the ICFR opinion to unqualified, since the weakness was fixed.** The opinion speaks as of December 31, Year 2, when the weakness existed.\n\n**Say nothing, since management may add information to its report.** Management may add it, but silence could suggest the auditor's opinion covers it.\n\n**Disclaim an opinion on the information about corrective actions.** This is the answer. It says plainly that the opinion does not extend to the added material.",
       "followups": [
         "What other situations require modifying the ICFR report?",
         "Does the adverse report have to describe the material weakness?",
         "Can management say ICFR is effective now that it's fixed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01014.mcq-concept.v1",
+      "id": "MCQ-AUD-01014.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a modification to the ICFR report that has nothing to do with whether controls work: management's report says more than the auditor audited.\n\nThe idea is that readers see management's report and the auditor's report side by side. If management adds information the auditor did not audit, the auditor has to make clear its opinion does not cover it, so no one mistakes management's claims for audited ones.\n\nA material weakness is not the only reason to change the ICFR report. AS 2201 also requires a modification when, for example:\n\n- elements of management's report are incomplete or improperly presented;\n- the scope of the engagement is restricted;\n- the auditor relies on and refers to another auditor's report for part of the company; or\n- management's report includes additional information, such as the corrective actions it has taken since year-end. In that case the auditor disclaims an opinion on the additional information.\n\nGrizzly had a material weakness in its inventory controls at December 31, Year 2, so the opinion on ICFR is adverse. Management's description of the January, Year 3, corrective actions is additional information, after the date the opinion speaks to. The auditor disclaims an opinion on it, and the adverse opinion remains, because the weakness existed at year-end. See [What the Report Contains](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#what-the-report-contains).",
+      "text": "Readers see management's report and the auditor's side by side. If management adds information the auditor did not audit, the auditor must say its opinion does not cover it.\n\nAS 2201 requires a modified ICFR report in cases beyond a material weakness, such as:\n\n- incomplete or improperly presented elements in management's report;\n- a restriction on the scope of the engagement;\n- reliance on and reference to another auditor's report; and\n- additional information in management's report, such as corrective actions taken after year-end, which the auditor disclaims.\n\nGrizzly's January, Year 3, actions fall in the last group.\n\nSee [What the Report Contains](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#what-the-report-contains).",
       "followups": [
         "What sections does the ICFR report contain?",
         "Must management's report disclose the inventory weakness?",
         "Would a fix in November have changed the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01014.mcq-explain-choices": 1,
-    "MCQ-AUD-01014.mcq-concept": 1,
+    "MCQ-AUD-01014.mcq-explain-choices": 2,
+    "MCQ-AUD-01014.mcq-concept": 2,
     "MCQ-AUD-01014.mcq-remember": 1
   }
 }

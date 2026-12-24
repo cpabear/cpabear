@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-00789.mcq-concept.v2",
+      "id": "MCQ-FAR-00789.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the line between a permanent fund and a private-purpose trust fund, one of the two contrasts the chapter says trip up candidates. Both can hold resources whose principal must be preserved. They differ in whose resources they are.\n\nTwo questions sort out the fund:\n\n1. **Whose resources are they?** A gift the government receives is its own resource, from a voluntary nonexchange transaction, and GASB 84 excludes those from fiduciary activities. So a gift goes in a governmental fund. A **private-purpose trust fund**, a fiduciary fund, holds resources the government keeps in trust for others, such as unclaimed property held for its owners.\n2. **May the principal be spent?** If only the earnings may be spent, the gift goes in a **permanent fund**. If the gift itself may be spent on its purpose, it goes in a special revenue fund.\n\n| Resources | Whose | Fund |\n|---|---|---|\n| Gift; earnings maintain a public cemetery | The government's | Permanent fund |\n| Gift; earnings buy books for the city's library | The government's | Permanent fund |\n| Gift; earnings pay scholarships to local students | The government's | Permanent fund |\n| Escheat property held in trust for its owners | Others' | Private-purpose trust fund |\n\nOlder materials gave a scholarship trust as the classic private-purpose trust, but under GASB 84 a donated scholarship fund is the government's own. Bear City must keep the $1,500,000 principal intact and may spend only the earnings, so the gift is reported in a permanent fund. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
+      "text": "Ask two questions.\n\n1. **Whose resources are they?** A gift to the government is its own (GASB 84), so it goes in a governmental fund. A private-purpose trust holds resources for others.\n2. **May the principal be spent?** If only the earnings may be spent, use a **permanent fund**. If the gift itself may be spent on an operating purpose like this one, use a special revenue fund.\n\nSo a gift for the city's library with principal kept intact is a permanent fund. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
       "followups": [
         "Why is a private-purpose trust fund excluded government-wide?",
         "What is the other contrast that trips up candidates?",
         "Would a fully spendable gift go in a special revenue fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00789.mcq-explain-choices": 2,
-    "MCQ-FAR-00789.mcq-concept": 2,
+    "MCQ-FAR-00789.mcq-concept": 3,
     "MCQ-FAR-00789.mcq-remember": 2
   }
 }

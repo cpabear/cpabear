@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01398.mcq-concept.v1",
+      "id": "MCQ-BAR-01398.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the profitability index, which measures value per dollar invested rather than in total. It answers the question: how much present value does each dollar of investment buy?\n\nThe rule: PI = present value of future cash flows ÷ initial investment. A PI above 1.0 means the present value of the inflows exceeds the cost, the same as a positive NPV; below 1.0 means a negative NPV. Because NPV = present value of inflows - investment, you can also find PI as 1 + NPV ÷ investment.\n\nApplied to Panda: the question gives the NPV, $40,000, not the present value of the inflows. Add it back to the investment: $250,000 + $40,000 = $290,000. Then PI = $290,000 ÷ $250,000 = 1.16, or 1 + $40,000 ÷ $250,000 = 1.16. The $360,000 of undiscounted inflows and the 3.4-year payback are not inputs to the index.\n\nPI is most useful under capital rationing, when a company has more positive-NPV projects than it can fund and must rank them. The highest-PI projects give the most present value per dollar of a limited budget, though when projects cannot be split, the goal is the combination with the largest total NPV.\n\nThe chapter's section on [Profitability Index (PI)](/bar/business-analysis-prospective/investment-alternatives#profitability-index-pi) shows the formula and the capital rationing approach.",
+      "text": "The **profitability index** (PI) is the present value per dollar invested:\n\n$$PI = \\frac{\\text{PV of future cash flows}}{\\text{Initial investment}}$$\n\nAbove 1.0 means a positive NPV, and below 1.0 a negative one. Since NPV is that present value less the investment, add NPV back to the investment to get it.\n\nPI is most useful under capital rationing, to rank projects for a limited budget. See [Profitability Index (PI)](/bar/business-analysis-prospective/investment-alternatives#profitability-index-pi).",
       "followups": [
         "When should I use PI instead of NPV?",
         "Can a project have a high PI but low NPV?",
         "What does a PI below 1.0 tell me?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01398.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01398.mcq-explain-choices": 1,
-    "MCQ-BAR-01398.mcq-concept": 1,
+    "MCQ-BAR-01398.mcq-concept": 2,
     "MCQ-BAR-01398.mcq-steps": 1
   }
 }

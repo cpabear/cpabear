@@ -3,33 +3,33 @@
   "hash": "c34fa244ca6c",
   "answers": [
     {
-      "id": "MCQ-AUD-00262.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00262.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate the implications for management's integrity and its representations. The controller recorded the entry to reach a bonus and first denied it, so the misstatement is intentional, and a fraud is unlikely to be an isolated event.\n\n**Record the $15,000 on the summary of uncorrected misstatements and take no other action.** Accumulating the misstatement is necessary but not enough. A misstatement that may be intentional calls for evaluating its implications, whatever its size.\n\n**Withdraw from the engagement at once, because the controller committed fraud.** The auditor considers withdrawal when a fraud raises doubts about whether the audit can continue, for example because management will not take appropriate action. It is not the automatic response to a fraud found.\n\n**Evaluate the implications for management's integrity and its representations.** This is the answer. When a misstatement may be intentional, the auditor evaluates its implications, especially for management's integrity and the reliability of its representations. That evaluation may lead the auditor to reassess the fraud risks and change its procedures. Fraud involving management is also communicated to those charged with governance.\n\n**Disregard the misstatement, because it is less than 4% of overall materiality.** The arithmetic is right, $15,000 ÷ $400,000 = 3.75%, but size is not the test. An intentional misstatement by a member of management matters for what it says about management, even when it is immaterial.\n\nThe controller's first denial matters too. It is itself a warning about the reliability of what management tells the auditor.",
+      "text": "The answer is to evaluate the implications for management's integrity and its representations. The misstatement is intentional, and a fraud is unlikely to be isolated.\n\n**Record the $15,000 on the summary of uncorrected misstatements and take no other action.** Accumulating it is not enough. An intentional misstatement must be evaluated, whatever its size.\n\n**Withdraw from the engagement at once, because the controller committed fraud.** Withdrawal is considered only if the fraud raises doubts about continuing the audit.\n\n**Evaluate the implications for management's integrity and its representations.** This is the answer. It may change the fraud risk assessment and procedures.\n\n**Disregard the misstatement, because it is less than 4% of overall materiality.** $15,000 ÷ $400,000 = 3.75%, but size is not the test for fraud.",
       "followups": [
         "Who must hear about fraud involving management?",
         "When would withdrawal be the right response?",
         "How might the fraud risk assessment change after this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00262.mcq-concept.v1",
+      "id": "MCQ-AUD-00262.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor evaluates evidence once a misstatement may be intentional.\n\nMost misstatements are evaluated by amount: accumulated, then compared with materiality. An intentional one is different, because it tells the auditor something about the people who prepare the statements. A fraud is unlikely to be an isolated event. Someone who misstated one entry to reach a bonus may have done it elsewhere, and may not be truthful in what they tell the auditor.\n\nSo AU-C 240 has the auditor:\n\n1. Consider whether a misstatement it finds may be intentional.\n2. If it may be, evaluate the implications, especially for management's integrity and the reliability of its representations, whatever the amount.\n3. Consider withdrawal only if the fraud raises doubts about whether the audit can continue, for example because management will not take appropriate action.\n\nFraud involving management is also communicated to those charged with governance.\n\nAt Bear Co., the controller recorded the same $15,000 accrual reversal twice, first denied the second entry, then admitted recording it to reach a bonus threshold. That is intentional. The amount is $15,000 ÷ $400,000 = 3.75% of overall materiality, but size is not the test here. The auditor should evaluate the implications for management's integrity and its representations, which may lead it to reassess the fraud risks and change its procedures. See [6. Evaluate the Evidence](/aud/audit-planning-and-risk-assessment/fraud-risk#6-evaluate-the-evidence).",
+      "text": "An intentional misstatement says something about the people who prepare the statements. It is unlikely to be an isolated event. So AU-C 240 has the auditor:\n\n1. Consider whether a misstatement may be intentional.\n2. If so, evaluate the implications, especially for management's integrity and the reliability of its representations, whatever the amount.\n3. Consider withdrawal if the fraud raises doubts about whether the audit can continue.\n\nFraud involving management also goes to those charged with governance. Bear's controller admitted a deliberate entry, so this applies.\n\nSee [6. Evaluate the Evidence](/aud/audit-planning-and-risk-assessment/fraud-risk#6-evaluate-the-evidence).",
       "followups": [
         "Why is a fraud unlikely to be an isolated event?",
         "Do analytical procedures near the end of the audit matter here?",
         "Can the auditor still rely on the controller's representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00262.mcq-explain-choices": 1,
-    "MCQ-AUD-00262.mcq-concept": 1,
+    "MCQ-AUD-00262.mcq-explain-choices": 2,
+    "MCQ-AUD-00262.mcq-concept": 2,
     "MCQ-AUD-00262.mcq-remember": 1
   }
 }

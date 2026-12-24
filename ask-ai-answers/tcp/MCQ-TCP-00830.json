@@ -3,16 +3,16 @@
   "hash": "ab498ef9d8e8",
   "answers": [
     {
-      "id": "MCQ-TCP-00830.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00830.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000. Under §7872, the lender on a below-market loan reports interest at the applicable federal rate and is treated as transferring the forgone interest to the borrower. Whether the lender can deduct that transfer depends on the relationship: compensation is deductible, a dividend is not.\n\n**$0.** This deducts both deemed transfers, as if both borrowers were employees. Lane is a shareholder who does not work for Grizzly, so the transfer to Lane is a dividend, and a corporation cannot deduct dividends.\n\n**$4,000.** This switches the two deductions. It deducts the $6,000 deemed dividend to Lane and not the $4,000 of deemed compensation to Kai, so it takes $10,000 of interest less $6,000. The deduction belongs to the compensation, not the dividend.\n\n**$6,000.** This is the answer. Kai's loan gives Grizzly $4,000 of interest income and a $4,000 compensation deduction, which cancel. Lane's loan gives $6,000 of interest income with no deduction.\n\n**$10,000.** This counts the interest income on both loans but forgets the deduction for the compensation to Kai. A deemed payment of compensation is deductible like any other wages.\n\n| Loan | Deemed transfer | Interest income | Deduction | Net effect |\n|---|---|---|---|---|\n| Kai, $100,000 | Compensation | $4,000 | $4,000 | $0 |\n| Lane, $150,000 | Dividend | $6,000 | $0 | $6,000 |\n| Total | | $10,000 | $4,000 | $6,000 |\n\nThe borrowers' use of the money does not affect Grizzly. It decides only whether Kai and Lane can deduct the deemed interest they pay, and personal interest is not deductible.",
+      "text": "The answer is $6,000. Under §7872, Grizzly reports interest at the applicable federal rate on both loans. It can deduct deemed compensation but not a deemed dividend.\n\n**$0.** This deducts both transfers. Lane is a shareholder who does not work there, so that transfer is a nondeductible dividend.\n\n**$4,000.** This swaps the deductions, deducting the $6,000 dividend to Lane. The deduction belongs to Kai's $4,000 of compensation.\n\n**$6,000.** This is the answer. Kai's $4,000 of interest is offset by a $4,000 deduction. Lane's $6,000 of interest has none.\n\n**$10,000.** This counts $4,000 + $6,000 of interest and forgets the deduction for Kai's compensation.",
       "followups": [
         "How do Kai and Lane report the imputed amounts?",
         "What if Grizzly charged 2% interest instead?",
         "How would a parent's loan to a child differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00830.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00830.mcq-explain-choices": 1,
+    "MCQ-TCP-00830.mcq-explain-choices": 2,
     "MCQ-TCP-00830.mcq-concept": 1,
     "MCQ-TCP-00830.mcq-steps": 1
   }

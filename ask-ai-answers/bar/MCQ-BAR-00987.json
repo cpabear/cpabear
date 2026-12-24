@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00987.mcq-concept.v1",
+      "id": "MCQ-BAR-00987.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how GASB defines the original budget, which is not simply the budget as it stood on the first day of the year.\n\nThe idea: the original budget is meant to show what the legislative body authorized going into the year. So it captures everything that was in place when the year began, whether it came from the main budget vote, a later vote before the year started, or a law that carries money forward on its own. Anything authorized for the year after it starts goes to the final budget.\n\nThe rule: the original budget is the first complete appropriated budget. It includes reserves, transfers, allocations, supplemental appropriations, and other legally authorized changes made before the fiscal year begins, and appropriations that a law carries over automatically from prior years. The final budget adds all legally authorized changes applicable to the year, whenever they are made.\n\n| Appropriations | Original budget | Final budget |\n|---|---:|---:|\n| Adopted in June, Year 1 | $20,000,000 | $20,000,000 |\n| Supplemental appropriation before July 1 | 400,000 | 400,000 |\n| Automatic carryover for prior-year encumbrances | 250,000 | 250,000 |\n| Added during the year for public safety | | 600,000 |\n| Total | $20,650,000 | $21,250,000 |\n\nThe original-to-final variance column shows the $600,000 increase. That is why the answer is $20,650,000. See [Original and Final Budget Amounts](/bar/governmental-financial-statements/budgetary-comparison-reporting#original-and-final-budget-amounts).",
+      "text": "The original budget shows what was authorized going into the year. Under GASB, it is the first complete appropriated budget, including:\n\n- Supplemental appropriations, transfers, and other legally authorized changes made before the fiscal year begins\n- Appropriations that law carries over automatically from prior years\n\nThe final budget adds all legally authorized changes that apply to the year, whenever made. So the pre-July supplement and the carryover are original, and the $600,000 added during the year is final only. See [Original and Final Budget Amounts](/bar/governmental-financial-statements/budgetary-comparison-reporting#original-and-final-budget-amounts).",
       "followups": [
         "What if the carryover needed a separate council vote?",
         "What if the $400,000 had been approved in August, Year 1?",
         "Where does Bear City explain the $600,000 change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00987.mcq-steps.v1",
+      "id": "MCQ-BAR-00987.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Recall the definition.** The original budget is the first complete appropriated budget, plus legally authorized changes made before the fiscal year begins and appropriations carried over automatically by law.\n2. **Start with the adopted budget.** $20,000,000, adopted in June, Year 1.\n3. **Add the change made before the year began.** The $400,000 supplemental appropriation was approved before July 1, Year 1: $20,000,000 + $400,000 = $20,400,000.\n4. **Add the automatic carryover.** City law carried forward $250,000 for prior-year encumbrances: $20,400,000 + $250,000 = $20,650,000.\n5. **Set aside what belongs elsewhere.** The $600,000 added during the year goes to the final budget, $20,650,000 + $600,000 = $21,250,000. The $21,100,000 of actual spending belongs in the actual column.\n\nThe answer is $20,650,000.\n\nOn the exam, sort each change by when it was authorized: before the year begins, or carried over by law, means original; during or after the year, if it applies to that year, means final.",
+      "text": "1. **Start with the adopted budget.** $20,000,000.\n2. **Add the change made before July 1.** $20,000,000 + $400,000 = $20,400,000.\n3. **Add the automatic carryover.** $20,400,000 + $250,000 = $20,650,000.\n4. **Leave out later items.** The $600,000 goes to the final budget, $20,650,000 + $600,000 = $21,250,000. The $21,100,000 of spending is in the actual column.\n\nThe answer is **$20,650,000**.",
       "followups": [
         "Why isn't actual spending compared with the original budget?",
         "Is a favorable expenditure variance under or over budget?",
         "Would a mid-year transfer between functions change the original budget?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00987.mcq-explain-choices": 1,
-    "MCQ-BAR-00987.mcq-concept": 1,
-    "MCQ-BAR-00987.mcq-steps": 1
+    "MCQ-BAR-00987.mcq-concept": 2,
+    "MCQ-BAR-00987.mcq-steps": 2
   }
 }

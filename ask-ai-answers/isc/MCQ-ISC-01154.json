@@ -3,16 +3,16 @@
   "hash": "c0d508b5c9a9",
   "answers": [
     {
-      "id": "MCQ-ISC-01154.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-01154.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the common criteria and the additional criteria for availability. DC5 asks for the applicable Trust Services Criteria, which are the common criteria plus the criteria for any other category in scope.\n\n**The common criteria only, since security is always in scope.** The common criteria do make up the security category, and they apply in every SOC 2® examination. But Grizzly's examination also covers availability, whose additional criteria must be presented as well.\n\n**The availability criteria only, since the commitments concern uptime.** Availability adds its own criteria to the common criteria; it does not replace them. The common criteria apply in every SOC 2® examination, whatever else is in scope.\n\n**The criteria of all five categories, with those out of scope not relevant.** This confuses scope with relevance. Categories outside the examination are not presented at all. DC8, the disclosure of criteria that are not relevant, applies only to criteria within the categories in scope.\n\n**The common criteria and the additional criteria for availability.** This is the answer. The examination covers security and availability, so the applicable criteria are the common criteria and the availability criteria. Each is presented with the controls designed to meet it, and each control is described well enough to show who performs it, what it is applied to, how it works, and when.\n\nThe 120 employees and the 99.9% commitment do not affect the answer.",
+      "text": "The answer is the common criteria and the additional criteria for availability. DC5 asks for the applicable Trust Services Criteria.\n\n**The common criteria only, since security is always in scope.** The common criteria form the security category, but availability is also in scope.\n\n**The availability criteria only, since the commitments concern uptime.** Availability adds to the common criteria and does not replace them.\n\n**The criteria of all five categories, with those out of scope not relevant.** Categories out of scope are not presented. DC8's \"not relevant\" applies only within categories in scope.\n\n**The common criteria and the additional criteria for availability.** This is the answer. Each is presented with its controls, showing who, what, how, and when.",
       "followups": [
         "How specifically must each control be described under DC5?",
         "Can the description include controls not yet implemented?",
         "When may a criterion be disclosed as not relevant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-01154.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-01154.mcq-explain-choices": 1,
+    "MCQ-ISC-01154.mcq-explain-choices": 2,
     "MCQ-ISC-01154.mcq-concept": 1
   }
 }

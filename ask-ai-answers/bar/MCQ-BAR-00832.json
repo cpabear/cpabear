@@ -3,33 +3,33 @@
   "hash": "31de4fb0877d",
   "answers": [
     {
-      "id": "MCQ-BAR-00832.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00832.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is other financing source; liability. The same bond issue looks different in the two sets of statements because they measure different things: the capital projects fund measures current financial resources, and the government-wide statements measure economic resources.\n\n**Other financing source; liability.** This is the answer. The capital projects fund reports no long-term debt, so it records the $6,000,000 of cash with an other financing source, which raises its fund balance. Government-wide, governmental activities report the $6,000,000 of bonds as a liability, as a business would.\n\n**Liability; liability.** This gives the fund statements the government-wide treatment. A governmental fund uses the current financial resources focus and the modified accrual basis, so long-term debt stays out of it. The proceeds are an other financing source.\n\n**Revenue; liability.** Borrowed money is not revenue in either set of statements. In a governmental fund, bond proceeds are an other financing source, reported after revenues and expenditures, which changes fund balance without being earned.\n\n**Other financing source; other financing source.** This gives the government-wide statements the fund treatment. On the economic resources focus and full accrual basis there are no other financing sources: borrowing brings in cash and creates a liability of the same amount.\n\nThe $2,000,000 spent by year-end is there to distract. It does not change how the issue is reported in either set of statements. Government-wide, it decides only how much of the debt reduces net investment in capital assets: the $2,000,000 whose proceeds went into the fire station does, and the $4,000,000 attributable to unspent proceeds does not.",
+      "text": "The answer is other financing source; liability. A capital projects fund measures current financial resources. The government-wide statements measure everything owned and owed.\n\n**Other financing source; liability.** This is the answer. The fund reports no long-term debt, so the $6,000,000 of cash raises fund balance as an other financing source. Government-wide, the bonds are a liability.\n\n**Liability; liability.** This gives the fund the government-wide treatment. A governmental fund does not report long-term debt.\n\n**Revenue; liability.** This treats borrowing as income. Money that must be repaid is not revenue.\n\n**Other financing source; other financing source.** This gives the government-wide statements the fund treatment. They have no other financing sources, so borrowing creates a liability.\n\nThe $2,000,000 spent does not change how the issue is reported.",
       "followups": [
         "How does the fund report the $2,000,000 it spent?",
         "Where do the unspent proceeds go in net position?",
         "How is a principal payment reported in each set?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00832.mcq-concept.v1",
+      "id": "MCQ-BAR-00832.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between the two measurement focuses, seen through one transaction.\n\nThe idea: a governmental fund asks what current financial resources came in and went out this year. Long-term debt is not a current financial resource, so the fund never reports it. The government-wide statements ask what the government owns and owes, and they answer the way a business would, so long-term debt is a liability.\n\n| Item | Government-wide | Governmental fund |\n|---|---|---|\n| Bond issuance | Liability | Other financing source |\n| Bond principal payment | Reduces the liability | Expenditure |\n| Capital asset purchase | Capitalize and depreciate | Expenditure |\n\nThe capital projects fund records the issue as:\n\n```journal\nDr. Cash[a] 6,000,000\nCr. Other Financing Sources: Bond Proceeds[ofs] 6,000,000\n```\n\nTo prepare the government-wide statements, a worksheet entry turns that credit into debt:\n\n```journal\nDr. Other Financing Sources: Bond Proceeds[ofs] 6,000,000\nCr. Bonds Payable[l] 6,000,000\n```\n\nSo Bear City reports an other financing source in its governmental fund statements and a $6,000,000 liability in its government-wide statements. The $2,000,000 spent on the fire station is a capital outlay expenditure in the fund and a capital asset government-wide, but it does not change how the bonds are reported. See [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/government-wide-financial-statements#measurement-focus-and-basis-of-accounting).",
+      "text": "A governmental fund asks what current financial resources came in and went out. Long-term debt is not one, so the fund never reports it. Government-wide statements ask what the government owns and owes, so debt is a liability.\n\n| Item | Government-wide | Governmental fund |\n|---|---|---|\n| Bond issuance | Liability | Other financing source |\n| Bond principal payment | Reduces the liability | Expenditure |\n| Capital asset purchase | Capitalize and depreciate | Expenditure |\n\nThe fund's entry, then the worksheet entry that turns it into debt:\n\n```journal\nDr. Cash[a] 6,000,000\nCr. Other Financing Sources: Bond Proceeds[ofs] 6,000,000\n```\n\n```journal\nDr. Other Financing Sources: Bond Proceeds[ofs] 6,000,000\nCr. Bonds Payable[l] 6,000,000\n```\n\nSee [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/government-wide-financial-statements#measurement-focus-and-basis-of-accounting).",
       "followups": [
         "Why don't governmental funds report long-term debt?",
         "How is accrued interest treated in each set of statements?",
         "What worksheet entry capitalizes the fire station spending?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00832.mcq-explain-choices": 1,
-    "MCQ-BAR-00832.mcq-concept": 1,
+    "MCQ-BAR-00832.mcq-explain-choices": 2,
+    "MCQ-BAR-00832.mcq-concept": 2,
     "MCQ-BAR-00832.mcq-remember": 1
   }
 }

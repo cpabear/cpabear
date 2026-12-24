@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00995.mcq-concept.v1",
+      "id": "MCQ-BAR-00995.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a government does when its budget does not follow its fund structure.\n\nThe idea: a budgetary comparison tests compliance with the budget the legislative body actually adopted. If the council adopts the budget by program, and programs cut across the general fund and special revenue funds, there is no general fund budget to compare with. Inventing one by allocation would test compliance with a budget nobody voted on. So the comparison follows the budget's own shape.\n\nThe rule: when perspective differences are so large that a government cannot present comparisons for the general fund and each major special revenue fund, it presents its budgetary comparison schedules as RSI based on the fund, organization, or program structure it uses for its legally adopted budget. Everything else about the schedule stays the same.\n\n| Feature | Usual case | Bear City, budget adopted by program |\n|---|---|---|\n| Structure | General fund and each major special revenue fund | Each program in the adopted budget |\n| Location | RSI | RSI |\n| Columns | Original, final, actual on the budgetary basis, two variances | The same |\n\nThat is why the answer is RSI schedules based on the program structure of its budget. See [Types of Budget-to-GAAP Differences](/bar/governmental-financial-statements/budgetary-comparison-reporting#types-of-budget-to-gaap-differences).",
+      "text": "A budgetary comparison tests compliance with the budget actually adopted. If programs cut across funds, there is no general fund budget, and allocating one would test a budget nobody voted on.\n\nSo when perspective differences are so large that a government cannot present comparisons for the general fund and each major special revenue fund, it presents RSI schedules based on the fund, organization, or program structure of its legally adopted budget. The columns stay the same. See [Types of Budget-to-GAAP Differences](/bar/governmental-financial-statements/budgetary-comparison-reporting#types-of-budget-to-gaap-differences).",
       "followups": [
         "How does a perspective difference differ from an entity difference?",
         "Is a program-based schedule covered by the audit opinion?",
         "What other kinds of budget-to-GAAP differences are there?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00995.mcq-explain-choices": 1,
-    "MCQ-BAR-00995.mcq-concept": 1,
+    "MCQ-BAR-00995.mcq-concept": 2,
     "MCQ-BAR-00995.mcq-remember": 1
   }
 }

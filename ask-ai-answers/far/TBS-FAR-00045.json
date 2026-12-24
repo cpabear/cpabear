@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00045",
+  "hash": "205827af18c6",
+  "answers": [
+    {
+      "id": "TBS-FAR-00045.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A lessee classifies each lease, then measures a liability and a right-of-use asset at commencement.\n\n- **Finance lease.** Any one criterion is enough: title transfer, a reasonably certain purchase option, a major part of the asset's life, substantially all its fair value, or a specialized asset.\n- **Liability.** The present value of unpaid payments, at the implicit rate, or else the incremental borrowing rate.\n- **Asset.** The liability, plus payments at or before commencement and initial direct costs, less incentives.\n- **Cost.** Finance leases show interest plus amortization. Operating leases show one straight-line cost.\n\nOsprey's two leases must be tested separately. See [Classification: Finance vs. Operating Lease (OWNES)](/far/special-topics-and-transactions/lease-accounting#classification-finance-vs-operating-lease-ownes).",
+      "followups": [
+        "What counts as an initial direct cost?",
+        "Why does payment timing change the present value?",
+        "When is the short-term lease exception available?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00045.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Classification (B2, C2).** The tractor term is 5 of 6 years, or 83%, above the 75% guideline, so it is a finance lease. The warehouse meets no criterion, so it is an operating lease.\n2. **Liability (B3, C3).** Use the 6% borrowing rate, since the implicit rate is unknown. Both leave four year-spaced payments, an ordinary annuity. Tractors: $60,000 × 3.465106 = $207,906. Warehouse: $40,000 × 3.465106 = $138,604.\n3. **Tractor asset (B4).** Add the first payment and the broker commission: $207,906 + $60,000 + $4,000 = $271,906. Legal fees are expensed.\n4. **Warehouse asset (C4).** Start with the liability and subtract the lessor's incentive: $138,604 - $8,000 = $130,604.\n5. **Tractor cost (B5).** Interest is $207,906 × 6% = $12,474. Amortization over the 5-year term is $271,906 ÷ 5 = $54,381. The total is $66,855.\n6. **Warehouse cost (C5).** The total cost is all four payments less the incentive, spread evenly over the term: ($160,000 - $8,000) ÷ 4 = $38,000.\n7. **Tractor asset, year-end (B6).** Take the asset at commencement and subtract the Year 1 amortization: $271,906 - $54,381 = $217,525.\n8. **Warehouse asset, year-end (C6).** Interest is $138,604 × 6% = $8,316. Amortization is the rest of the straight-line cost, $38,000 - $8,316 = $29,684. The asset is $130,604 - $29,684 = $100,920.",
+      "followups": [
+        "Why isn't the sales brochure's 5% rate used?",
+        "How is operating lease amortization worked out?",
+        "Why are the legal fees left out of the asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00045.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Lease Abstract: Tractors.** Use the term, economic life, fair value, and title terms to classify the lease. The payment amount and timing drive the liability. Decide which of the two costs belongs in the asset.\n\n**Lease Abstract: Warehouse.** Check the same classification facts, and whether the renewal counts toward the term. Note that payments fall at year-end, and that the lessor paid Osprey money at the start. That matters for the asset and the yearly cost.\n\n**Discount Rates and Factors.** First decide which rate applies. Then match the number of periods and the type of annuity to the payments still unpaid at commencement in each lease.",
+      "followups": [
+        "How is a lease's discount rate chosen?",
+        "What is the difference between the two annuity types?",
+        "Which criteria make a lease a finance lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00045.tbs-concept": 1,
+    "TBS-FAR-00045.tbs-steps": 1,
+    "TBS-FAR-00045.tbs-exhibits": 1
+  }
+}

@@ -3,33 +3,33 @@
   "hash": "044d810d6b13",
   "answers": [
     {
-      "id": "MCQ-FAR-00749.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00749.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The amount of each class of net assets and of total net assets.\" Every choice describes something an NFP reports, but only this one has a fixed place on the face of the statement. The others may go on the face or in the notes.\n\n**The amount of each class of net assets and of total net assets.** This is the answer. The statement of financial position focuses on the organization as a whole, so it must report total assets, total liabilities, and total net assets, and it must split net assets into the two classes: without donor restrictions and with donor restrictions. These amounts cannot be moved to the notes.\n\n**A classification of its assets and liabilities as current and noncurrent.** This treats one way of showing liquidity as the only way. Liquidity information is required, but most NFPs sequence assets by nearness to cash and liabilities by nearness to payment instead, and some give the information in the notes. Classifying is optional.\n\n**The amounts of net assets its board has designated for specific uses.** Designations may be shown on the face, as Grizzly shows its land reserve, or disclosed in the notes. Wherever they appear, they stay in net assets without donor restrictions, because the board can reverse its own decision.\n\n**The nature and amount of each type of donor restriction on net assets.** This detail is required, but it may be presented on the face or in the notes. The face needs only the total with donor restrictions; the breakdown by purpose, time, and perpetual endowment can be a note, like Grizzly's table of the restrictions behind its $518,704.",
+      "text": "The answer is \"The amount of each class of net assets and of total net assets.\" This must be on the face. The other items may be on the face or in the notes.\n\n**The amount of each class of net assets and of total net assets.** This is the answer. The classes are net assets with and without donor restrictions.\n\n**A classification of its assets and liabilities as current and noncurrent.** This is optional. An NFP may instead order items by liquidity or explain liquidity in notes.\n\n**The amounts of net assets its board has designated for specific uses.** These may go in the notes. They remain without donor restrictions.\n\n**The nature and amount of each type of donor restriction on net assets.** This is required, but it may go in the notes.",
       "followups": [
         "Why is a current and noncurrent classification optional for NFPs?",
         "How do board designations appear on Grizzly's statement?",
         "What does the liquidity note have to disclose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00749.mcq-concept.v1",
+      "id": "MCQ-FAR-00749.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an NFP's statement of financial position must show and what it may leave to the notes.\n\nIn plain English, the statement is a business balance sheet with equity replaced by **net assets**, split by whether donors have restricted them. Its purpose is to tell donors, grantors, and creditors about the NFP's liquidity, its financial flexibility, and the relationship between its assets and liabilities, for the organization as a whole.\n\nThe rule (ASC 958-210) fixes only a few amounts on the face. Everything else must be reported but can go in either place:\n\n| Item | Where it goes |\n|---|---|\n| Total assets, total liabilities, total net assets | Face |\n| Net assets without donor restrictions and with donor restrictions | Face |\n| Nature and amounts of donor restrictions | Face or notes |\n| Board designations | Face or notes, always within net assets without donor restrictions |\n| Liquidity information | Sequencing on the face, a current and noncurrent classification, or the notes |\n\nSo the only choice that must be on the face is the amount of each class of net assets and of total net assets. The other three are real requirements with a choice of location, which is what makes them tempting. See [What the Statement Must Show](/far/specialized-reporting/nfp-statement-of-financial-position#what-the-statement-must-show).",
+      "text": "The statement of financial position shows the NFP as a whole. ASC 958-210 requires only a few amounts on its face:\n\n- total assets, total liabilities, and total net assets,\n- net assets **without** donor restrictions and **with** donor restrictions.\n\nOther required information, such as the types of donor restrictions, board designations, and liquidity, can be shown on the face or in the notes.\n\nSee [What the Statement Must Show](/far/specialized-reporting/nfp-statement-of-financial-position#what-the-statement-must-show).",
       "followups": [
         "What does sequencing assets by nearness to cash mean?",
         "Can an NFP still choose a current and noncurrent classification?",
         "How does this statement differ from a business balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00749.mcq-explain-choices": 1,
-    "MCQ-FAR-00749.mcq-concept": 1,
+    "MCQ-FAR-00749.mcq-explain-choices": 2,
+    "MCQ-FAR-00749.mcq-concept": 2,
     "MCQ-FAR-00749.mcq-remember": 1
   }
 }

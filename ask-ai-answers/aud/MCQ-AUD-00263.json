@@ -3,33 +3,33 @@
   "hash": "cab0c695685c",
   "answers": [
     {
-      "id": "MCQ-AUD-00263.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00263.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to communicate the theft on a timely basis to an appropriate level of management. Any identified fraud, whatever its size, goes to management, so that those primarily responsible for preventing and detecting fraud can act.\n\n**Communicate the theft on a timely basis to an appropriate level of management.** This is the answer. When the auditor identifies fraud, or has information indicating that fraud may exist, it brings the matter to the attention of an appropriate level of management on a timely basis, usually at least one level above the people involved. A $3,000 theft by a clerk is no exception.\n\n**Communicate the theft to those charged with governance, as for every fraud found.** Communication to those charged with governance is required for fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement. A clerk with no significant control role, stealing $3,000 against materiality of $400,000, meets none of these. The auditor may agree with those charged with governance to report smaller matters as well, but the standard does not require it here.\n\n**Report the theft to law enforcement, because the clerk committed a crime.** The auditor's duty of confidentiality ordinarily prevents reporting outside the entity, and deciding whether a crime occurred is a legal determination, not the auditor's.\n\n**Take no further action, because the theft is clearly immaterial to the statements.** Immaterial fraud still has to be communicated to management. It also says something about the controls over inventory, which the auditor considers in its evaluation.",
+      "text": "The answer is to communicate the theft on a timely basis to an appropriate level of management. Any identified fraud, whatever its size, goes to management.\n\n**Communicate the theft on a timely basis to an appropriate level of management.** This is the answer. The appropriate level is usually at least one level above the people involved.\n\n**Communicate the theft to those charged with governance, as for every fraud found.** This is required only for fraud involving management or employees with significant control roles, or fraud causing material misstatement.\n\n**Report the theft to law enforcement, because the clerk committed a crime.** The duty of confidentiality ordinarily prevents reporting outside the entity, even when a crime seems clear.\n\n**Take no further action, because the theft is clearly immaterial to the statements.** Immaterial fraud still goes to management, and it says something about inventory controls.",
       "followups": [
         "When can the auditor report fraud outside the entity?",
         "What if the clerk had a key control role?",
         "Why tell someone above the people involved?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00263.mcq-concept.v1",
+      "id": "MCQ-AUD-00263.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests whom the auditor must tell about fraud it finds. AU-C 240 sets up layers, and the facts decide how far a matter goes.\n\n| Who must hear | When |\n|---|---|\n| An appropriate level of management, on a timely basis | Any identified fraud, or information indicating that fraud may exist, whatever its size |\n| Those charged with governance | Fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement |\n| Parties outside the entity | Ordinarily no one, because of confidentiality, unless a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, or government audit requirements call for it |\n\nThe first layer catches everything, because management is primarily responsible for preventing and detecting fraud and needs to know in order to act. The appropriate level is usually at least one level above the people involved. The second layer is for fraud that says something about the people at the top or about the controls, or that matters to the statements.\n\nPolar's warehouse clerk stole $3,000 of inventory, has no significant role in internal control, and the theft is far below the $400,000 materiality. So the first layer applies and the second does not: the auditor must communicate the theft on a timely basis to an appropriate level of management. See [7. Communicate](/aud/audit-planning-and-risk-assessment/fraud-risk#7-communicate).",
+      "text": "AU-C 240 sets layers of communication for fraud:\n\n| Who must hear | When |\n|---|---|\n| Appropriate level of management, timely | Any identified fraud, or information that fraud may exist |\n| Those charged with governance | Fraud involving management or employees with significant control roles, or others' fraud causing material misstatement |\n| Outside parties | Ordinarily none, unless law or regulation, a subpoena, a successor auditor's inquiries, or government audit rules require it |\n\nA $3,000 theft by a clerk with no significant control role reaches only the first layer.\n\nSee [7. Communicate](/aud/audit-planning-and-risk-assessment/fraud-risk#7-communicate).",
       "followups": [
         "Who is an appropriate level of management here?",
         "Can the auditor tell the audit committee anyway?",
         "Does a successor auditor's inquiry override confidentiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00263.mcq-explain-choices": 1,
-    "MCQ-AUD-00263.mcq-concept": 1,
+    "MCQ-AUD-00263.mcq-explain-choices": 2,
+    "MCQ-AUD-00263.mcq-concept": 2,
     "MCQ-AUD-00263.mcq-remember": 1
   }
 }

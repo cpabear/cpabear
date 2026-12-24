@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00374.mcq-concept.v1",
+      "id": "MCQ-BAR-00374.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests concentration banking and how to value the cash it frees.\n\nThe idea: a company that collects through many regional banks ends each day with idle money scattered across them. Concentration banking sweeps those balances, by automated transfer, into one central account each day. The regional accounts keep only what they need, and the treasurer gets one balance to invest and one to borrow against.\n\nThe value takes two steps. First, cash freed = idle balances now - balances still needed: 5 × $120,000 - $100,000 = $500,000. Second, the yearly benefit is that cash times the rate it will actually earn or save, less the yearly cost.\n\nWhich rate applies depends on what Polar does with the cash:\n\n| Use of freed cash | Rate | Applies to Polar? |\n|---|---|---|\n| Repay borrowing | Borrowing rate, 7% | No, nothing is drawn on the line |\n| Invest | Treasury bill rate, 4% | Yes |\n\nSo the benefit is $500,000 × 4% = $20,000 a year, less $7,500 for the transfers, or $12,500.\n\nThe chapter's Panda example works the same way: four regional accounts with $600,000 of idle balances in total, run with $100,000, free $500,000, worth $20,000 a year at a 4% Treasury bill rate. That is why the answer is $12,500. See [Concentration Banking and Zero-Balance Accounts](/bar/business-analysis-prospective/working-capital-management#concentration-banking-and-zero-balance-accounts).",
+      "text": "Concentration banking sweeps balances at regional banks into one central account each day. The treasurer gets one balance to invest or borrow against.\n\nCash freed = idle balances now - balances still needed. Multiply it by the rate it will actually earn or save, then subtract the yearly cost. Use the borrowing rate only if the cash repays debt. Polar has nothing drawn, so use the 4% Treasury bill rate. See [Concentration Banking and Zero-Balance Accounts](/bar/business-analysis-prospective/working-capital-management#concentration-banking-and-zero-balance-accounts).",
       "followups": [
         "What if Polar had $500,000 drawn on its line?",
         "Is concentration banking on the collection or the payment side?",
         "What transfer cost would wipe out the benefit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00374.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00374.mcq-explain-choices": 1,
-    "MCQ-BAR-00374.mcq-concept": 1,
+    "MCQ-BAR-00374.mcq-concept": 2,
     "MCQ-BAR-00374.mcq-steps": 1
   }
 }

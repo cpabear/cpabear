@@ -3,33 +3,33 @@
   "hash": "544815a8f822",
   "answers": [
     {
-      "id": "MCQ-ISC-00226.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00226.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it returns an error, because no totals exist when `WHERE` runs. The database rejects an aggregate function such as `SUM` in a `WHERE` clause.\n\n**It returns customers 101 and 102.** This is what the analyst wanted, and their totals, $30,000 and $75,000, do exceed $20,000. But that result needs `HAVING SUM(Amount) > 20000` written after the `GROUP BY`. The query as written never gets that far.\n\n**It returns customer 102.** This is the result of `WHERE Amount > 20000`, which tests each invoice's own amount: invoices 5002 ($45,000) and 5005 ($30,000) both belong to customer 102. `SUM(Amount)` is not a row's amount, so the query cannot be read that way.\n\n**It returns all five customers.** This reads `SUM(Amount)` in `WHERE` as the total of the whole table, $131,500, which would make the condition true for every row. The database does not evaluate it that way; it refuses the query.\n\n**It returns an error.** This is the answer. `WHERE` is step 2 of the processing order, and it keeps or discards one row at a time. The groups are not formed until step 3, `GROUP BY`, so at step 2 there is no total to test.\n\nThe fix is to move the condition to `HAVING`, which runs at step 4, after the groups exist:\n\n```sql\nSELECT CustomerID, SUM(Amount) AS Total\nFROM Invoices\nGROUP BY CustomerID\nHAVING SUM(Amount) > 20000\n```\n\nThat returns customers 101 ($30,000) and 102 ($75,000).",
+      "text": "The answer is that it returns an error, because no totals exist when `WHERE` runs. `SUM` is not allowed in a `WHERE` clause.\n\n**It returns customers 101 and 102.** That would need `HAVING SUM(Amount) > 20000` after `GROUP BY`. This query never runs.\n\n**It returns customer 102.** That is what `WHERE Amount > 20000` would do. `SUM(Amount)` is not one row's amount.\n\n**It returns all five customers.** The database does not treat `SUM` in `WHERE` as the table total. It rejects the query.\n\n**It returns an error.** This is the answer. `WHERE` tests single rows before any groups are formed.",
       "followups": [
         "Can WHERE and HAVING appear in the same query?",
         "Why can HAVING test a total when WHERE cannot?",
         "What would WHERE Amount > 20000 return here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00226.mcq-concept.v1",
+      "id": "MCQ-ISC-00226.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why `WHERE` cannot filter on a total. The answer lies in the order a query runs.\n\nA query is written in one order but processed in another:\n\n| Step | Clause | What happens |\n|---:|---|---|\n| 1 | `FROM` | The table is read |\n| 2 | `WHERE` | Individual rows are kept or discarded |\n| 3 | `GROUP BY` | The remaining rows are collected into groups |\n| 4 | `HAVING` | Whole groups are kept or discarded |\n| 5 | `SELECT` | The output columns, including totals, are computed |\n\n`WHERE` looks at one row at a time, so it can test only values in that row, such as an invoice's Amount or Status. A total belongs to a group, and no groups exist at step 2. An aggregate function in `WHERE` asks about something that does not exist yet, so the database rejects the query with an error. `HAVING` exists for exactly this job: it runs after grouping and keeps or discards whole groups on their totals. The chapter's rule of thumb is that `WHERE` filters rows and `HAVING` filters totals.\n\nThe analyst's query puts `SUM(Amount) > 20000` in `WHERE`, so it fails rather than returning anything. Rewritten with `HAVING SUM(Amount) > 20000` after the `GROUP BY`, it returns customers 101 ($30,000) and 102 ($75,000), the result the analyst wanted. That is why the answer is an error, because no totals exist when `WHERE` runs. See [The Order a Query Runs In](/isc/data-management/sql-queries#the-order-a-query-runs-in).",
+      "text": "A query is processed in this order:\n\n| Step | Clause | What happens |\n|---:|---|---|\n| 1 | `FROM` | Table is read |\n| 2 | `WHERE` | Single rows are filtered |\n| 3 | `GROUP BY` | Rows are grouped |\n| 4 | `HAVING` | Whole groups are filtered |\n| 5 | `SELECT` | Output and totals are computed |\n\nSo `WHERE` filters rows and `HAVING` filters totals. A total belongs to a group, which does not exist at step 2. See [The Order a Query Runs In](/isc/data-management/sql-queries#the-order-a-query-runs-in).",
       "followups": [
         "In which steps can a query lose rows?",
         "How do WHERE and HAVING work together in one query?",
         "Why can ORDER BY use an alias but WHERE cannot?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00226.mcq-explain-choices": 1,
-    "MCQ-ISC-00226.mcq-concept": 1,
+    "MCQ-ISC-00226.mcq-explain-choices": 2,
+    "MCQ-ISC-00226.mcq-concept": 2,
     "MCQ-ISC-00226.mcq-remember": 1
   }
 }

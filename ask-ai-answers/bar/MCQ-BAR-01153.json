@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01153.mcq-steps.v1",
+      "id": "MCQ-BAR-01153.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Subtract the fiduciary net position from the total pension liability.** $800,000,000 - $850,000,000 = -$50,000,000.\n2. **Read the sign.** A negative result means the plan holds more than the benefits attributed to past service: a collective net pension asset of $50,000,000.\n3. **Apply Bear's proportion.** As a cost-sharing employer, Bear reports its share: $50,000,000 × 3% = $1,500,000.\n4. **Label it.** Bear reports a $1,500,000 net pension asset in its government-wide statement of net position.\n\nThe answer is $1,500,000 net pension asset.\n\nAs a check, Bear's share of each balance is $800,000,000 × 3% = $24,000,000 and $850,000,000 × 3% = $25,500,000, and the larger fiduciary share leaves a $1,500,000 asset. On the exam, when an asset and a liability are offered at the same amount, decide the label before the number.",
+      "text": "1. **Subtract.** $800,000,000 - $850,000,000 = -$50,000,000.\n2. **Read the sign.** Negative means the plan holds more than it owes: a collective net pension asset of $50,000,000.\n3. **Take Bear's share.** $50,000,000 × 3% = $1,500,000.\n\nThe answer is a $1,500,000 net pension asset.",
       "followups": [
         "Would a deferred outflow still arise for later contributions?",
         "What would Bear report if its share were 5%?",
         "Is a net pension asset part of total indebtedness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01153.mcq-explain-choices": 1,
     "MCQ-BAR-01153.mcq-concept": 1,
-    "MCQ-BAR-01153.mcq-steps": 1
+    "MCQ-BAR-01153.mcq-steps": 2
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00274.mcq-concept.v1",
+      "id": "MCQ-REG-00274.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests income in respect of a decedent (IRD), the main exception to the rule that inherited property takes a basis equal to its value at death.\n\nThe step-up suits property such as a home or stock, whose appreciation was never income to the decedent. IRD is different: amounts the decedent earned or was entitled to but had not yet included in income, such as traditional IRA and 401(k) balances, unpaid wages, and installment sale receivables. If IRD took a basis equal to its value at death, that income would never be taxed to anyone. So:\n\n- The heir takes the decedent's basis, often zero for a pre-tax retirement account.\n- The heir reports the income as it is received, with the same character it would have had for the decedent.\n- If the IRD also bore estate tax, the heir may deduct the estate tax attributable to it.\n\n| What the daughter inherited | Her basis | Result |\n|---|---|---|\n| Traditional IRA | $0 (Lee's basis) | All $310,000 withdrawn is ordinary income |\n| Home | $450,000 (value at death) | No income from inheriting it |\n\nThe $120,000 of estate tax on the IRA gives the daughter a deduction, but it does not reduce what she includes in gross income, so she includes $310,000. See [Income in Respect of a Decedent](/reg/property-transactions/determination-of-basis#income-in-respect-of-a-decedent).",
+      "text": "**Income in respect of a decedent (IRD)** is income the decedent was entitled to but had not yet included, such as traditional IRA and 401(k) balances or unpaid wages. It is the main exception to basis equal to value at death, since that would leave the income untaxed.\n\nSo the heir takes the decedent's basis, reports the income when received with the same character, and may deduct any estate tax on the IRD.\n\n| What the daughter inherited | Her basis | Result |\n|---|---|---|\n| Traditional IRA | $0 (Lee's basis) | All $310,000 withdrawn is ordinary income |\n| Home | $450,000 (value at death) | No income from inheriting it |\n\nThat is why all $310,000 is income here. See [Income in Respect of a Decedent](/reg/property-transactions/determination-of-basis#income-in-respect-of-a-decedent).",
       "followups": [
         "Are wages paid after a worker's death also IRD?",
         "Why may the daughter deduct the estate tax on the IRA?",
         "What if she had withdrawn only $100,000 in 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00274.mcq-steps.v1",
+      "id": "MCQ-REG-00274.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the IRA.** A traditional IRA funded with deductible contributions and earnings is income in respect of a decedent.\n2. **Find the daughter's basis.** IRD keeps the decedent's basis. Lee's basis was zero, so hers is zero; the $300,000 value at death does not become basis.\n3. **Compute the income.** $310,000 withdrawn - $0 basis = $310,000, ordinary income, the character it would have had for Lee.\n4. **Handle the estate tax separately.** The $120,000 of estate tax attributable to the IRA is a deduction for the daughter. It does not reduce the $310,000 included in gross income.\n5. **Set the home aside.** It takes a $450,000 basis at Lee's death and produces no income here.\n\nOn the exam, notice when a question asks for gross income. A deduction, such as the estate tax on IRD, never reduces it.",
+      "text": "1. **Classify the IRA.** It is income in respect of a decedent.\n2. **Set the basis.** She takes Lee's zero basis, not the $300,000 value at death.\n3. **Compute the income.** $310,000 - $0 = **$310,000**, ordinary income.\n4. **Treat the estate tax separately.** The $120,000 is a deduction. It does not reduce gross income.\n\nThe home takes a $450,000 basis and produces no income here.",
       "followups": [
         "What if Lee's IRA had held nondeductible contributions?",
         "Is the daughter's $310,000 ordinary income or capital gain?",
         "How is an installment receivable inherited from Lee taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00274.mcq-explain-choices": 1,
-    "MCQ-REG-00274.mcq-concept": 1,
-    "MCQ-REG-00274.mcq-steps": 1
+    "MCQ-REG-00274.mcq-concept": 2,
+    "MCQ-REG-00274.mcq-steps": 2
   }
 }

@@ -3,16 +3,16 @@
   "hash": "ac12fabd9056",
   "answers": [
     {
-      "id": "MCQ-AUD-01316.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01316.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Notes showing her preliminary thinking on the warranty reserve.\" The final file need not keep material that only shows the path to a conclusion, such as preliminary notes, superseded drafts, corrected earlier copies, and duplicates. It must keep the evidence and the record of significant matters.\n\n**Replies to the confirmation requests.** These are audit evidence for receivables. The file must document the results of procedures and the evidence obtained, so the replies stay.\n\n**Notes showing her preliminary thinking.** This is the answer. Notes that reflect incomplete or preliminary thinking are on the chapter's list of material the final file need not include. Once the final conclusion on the reserve is documented, the notes add nothing an experienced auditor needs, and assembly is the time to remove them.\n\n**Memo on how inconsistent evidence was resolved.** The reserve involved a significant risk, so it is a significant matter. When the auditor identifies information inconsistent with the final conclusion on a significant matter, the file must show how the inconsistency was addressed. Discarding the memo would remove exactly that record.\n\n**Record of the audit committee meeting.** The auditor documents discussions of significant findings or issues with management, those charged with governance, and others, including what was discussed, when, and with whom. The meeting record is that documentation.\n\n| Item | Keep? | Why |\n|---|---|---|\n| Confirmation replies | Yes | Evidence |\n| Preliminary notes | No | Preliminary thinking |\n| Inconsistency memo | Yes | Shows how the inconsistency was addressed |\n| Audit committee meeting record | Yes | Discussion of a significant matter |",
+      "text": "The answer is \"Notes showing her preliminary thinking on the warranty reserve.\" The final file need not keep preliminary notes, superseded drafts, corrected earlier copies, or duplicates. It must keep evidence and records of significant matters.\n\n**Replies to the confirmation requests.** These are audit evidence for receivables, so they stay in the file.\n\n**Notes showing her preliminary thinking.** This is the answer. With the final conclusion documented, the notes add nothing.\n\n**Memo on how inconsistent evidence was resolved.** The reserve is a significant matter, so the file must show how the inconsistency was addressed.\n\n**Record of the audit committee meeting.** Discussions of significant findings must be documented, including what was discussed, when, and with whom.",
       "followups": [
         "May she discard the notes after the documentation completion date?",
         "Does the file need a checklist showing compliance with each requirement?",
         "Can the auditor keep copies of Polar's contracts in the file?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01316.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01316.mcq-explain-choices": 1,
+    "MCQ-AUD-01316.mcq-explain-choices": 2,
     "MCQ-AUD-01316.mcq-concept": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "a34c1e866d10",
   "answers": [
     {
-      "id": "MCQ-AUD-00485.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00485.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Test the year-end output of the new version, or develop an expectation.\" The first-quarter tests showed how the earlier version of the model worked. A new version installed in August without testing or approval means the logic that produced the year-end estimate may be different, so the auditor cannot carry those tests forward.\n\n**Rely on the tool for the year, because the first-quarter tests found it accurate.** The first-quarter recalculations tested the old model. Program change controls exist to keep processing logic from changing without testing, and here they failed: the model the auditor tested is not the model that produced the year-end reserve.\n\n**Rely on the tool, because the model was developed by an outside software vendor.** The estimate is Polar's, produced by Polar's use of the tool, and Polar's own IT staff installed the new version without testing it. Who wrote the software does not make the output reliable.\n\n**Disclaim an opinion, because the estimate can no longer be audited.** Deficient change controls limit reliance on the tool, not the audit. The auditor can still test the current version or develop its own expectation, so no scope limitation arises.\n\n**Test the year-end output of the new version, or develop an expectation.** This is the answer. The auditor can recalculate the new version's output for a sample of products, or compare it with known outcomes, or build its own expectation of the warranty reserve. The deficiency is also evaluated for communication, but that does not replace the extra work.\n\nThe timing is the key fact: the tests came before the change, and the estimate that matters came after it.",
+      "text": "The answer is \"Test the year-end output of the new version, or develop an expectation.\" The first-quarter tests covered the old version, and the new one is untested.\n\n**Rely on the tool for the year, because the first-quarter tests found it accurate.** Those tests cannot carry forward past an untested change to the model.\n\n**Rely on the tool, because the model was developed by an outside software vendor.** Polar installed it without testing. The vendor's name proves nothing.\n\n**Disclaim an opinion, because the estimate can no longer be audited.** Weak change controls limit reliance on the tool, not the audit.\n\n**Test the year-end output of the new version, or develop an expectation.** This is the answer. The auditor can recalculate sample products or estimate the reserve itself.",
       "followups": [
         "What does comparing output with known outcomes involve?",
         "What controls should govern a new model version?",
         "Must the change management deficiency be communicated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00485.mcq-concept.v1",
+      "id": "MCQ-AUD-00485.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two parts of the chapter: **IT general controls**, in particular program change management, and the procedures for **information generated using technology**.\n\nThe idea in plain English: a test of a system's logic tells you how that logic worked when you tested it. If the logic can change afterward without anyone testing or approving the change, the earlier test no longer describes the system that produced the numbers you care about. That is why program change management matters for data reliability: it keeps system changes from corrupting data or altering processing logic. For technology tools, it covers models and their settings.\n\n| What the auditor knows | What it shows |\n|---|---|\n| First-quarter recalculations of the tool's output were accurate | The earlier model worked |\n| A new model version went in during August, untested and unapproved | The year-end estimate came from logic the auditor has not tested |\n\nWhen ITGCs are deficient, the auditor relies less on the affected output and gets evidence another way. For a technology tool, the typical procedures include testing the processing (recalculating or reperforming what the tool does) and comparing the output with independent expectations or known outcomes.\n\nSo Polar's auditor tests the new version's year-end output, for example by recalculating it for a sample of products, or develops its own expectation of the reserve. Neither the old tests nor the vendor's name carries the weight, and a disclaimer would overreact. See [IT General Controls Over Data-Generating Systems](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#it-general-controls-over-data-generating-systems).",
+      "text": "A test of a system's logic shows how it worked when tested. If someone then changes it without testing or approval, the earlier test no longer describes the system that produced the numbers. That is why program change controls, part of IT general controls, matter. They cover models and their settings.\n\nWhen these controls are deficient, the auditor relies less on the affected output and gets evidence another way. For Polar, the August change makes the first-quarter recalculations outdated. So the auditor tests the new version's year-end output or develops its own expectation of the warranty reserve. No disclaimer is needed.\n\nSee [IT General Controls Over Data-Generating Systems](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#it-general-controls-over-data-generating-systems).",
       "followups": [
         "Which ITGC area covers installing a new model version?",
         "What are the typical procedures for AI-generated estimates?",
         "How do effective controls let the auditor test less?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00485.mcq-explain-choices": 1,
-    "MCQ-AUD-00485.mcq-concept": 1,
+    "MCQ-AUD-00485.mcq-explain-choices": 2,
+    "MCQ-AUD-00485.mcq-concept": 2,
     "MCQ-AUD-00485.mcq-remember": 1
   }
 }

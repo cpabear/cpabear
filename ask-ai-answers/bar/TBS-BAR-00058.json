@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00058",
+  "hash": "0210d7bbac6d",
+  "answers": [
+    {
+      "id": "TBS-BAR-00058.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Interfund activity is classified by whether something is given in return or must be repaid. That classification sets the fund entry and the government-wide treatment.\n\n- **Loans.** Repayment is required. Any part not expected to be repaid becomes a transfer.\n- **Services provided and used.** A sale at a price creates revenue and expenditure or expense.\n- **Transfers.** Nothing is given in return and no repayment is required.\n- **Reimbursements.** One fund repays another's cost, so the expenditure moves.\n- **Government-wide.** Activity within governmental activities is generally eliminated. Activity with business-type activities shows as internal balances or transfers, except services at external prices.\n\nHere, you apply these rules to the city's log. See [Four Kinds of Interfund Activity](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#four-kinds-of-interfund-activity).",
+      "followups": [
+        "Why is an internal service fund usually in governmental activities?",
+        "When are interfund services not eliminated?",
+        "How does a reimbursement differ from a transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00058.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Advance (B2, C2).** The $400,000 still expected back is an interfund loan. It crosses from a governmental to an enterprise fund, so it is reported as internal balances.\n2. **Water billings (B3, C3).** Departments paid standard rates, so these are services provided and used. They stay as revenue and expense.\n3. **Fleet billings (B4, C4).** These are also services provided and used. The internal service fund mainly serves governmental departments, so eliminate them.\n4. **Utility payment (B5, C5).** It balances the budget with nothing in return, so it is a transfer, reported on the transfers line.\n5. **Forgiven advance (entry 1).** The General Fund removes $200,000 from its receivable as a transfer out.\n\n```journal\nDr. Transfer Out to Water Utility Fund[ofu] 200,000\nCr. Advance to Water Utility Fund[a] 200,000\n```\n\n6. **Library repayment (entry 2).** It is a reimbursement, so reduce the General Fund's expenditures.\n\n```journal\nDr. Cash[a] 36,000\nCr. Expenditures[xp] 36,000\n```\n\n7. **Water billings in the utility (entry 3).** The utility records the full $84,000 of billings as revenue. It collected $70,000 in cash, and the other $14,000 is still due from the General Fund.\n\n```journal\nDr. Cash[a] 70,000\nDr. Due from General Fund[a] 14,000\nCr. Charges for Services[r] 84,000\n```\n\n8. **Internal balances (second table, B2).** The $400,000 advance receivable is offset by the $14,000 the General Fund owes, giving a net receivable of $386,000.\n9. **Transfers (B3).** Take the $250,000 from the utility, less the $200,000 transfer to it: $50,000 net in. Transfers among governmental funds are eliminated.",
+      "followups": [
+        "Why isn't the forgiven advance a bad debt?",
+        "Why does the reimbursement avoid revenue?",
+        "What would make the utility payment a service charge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00058.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**List of Funds.** Check each fund's type, to see which activities are governmental and which business-type. Note whom the Fleet Services Fund mainly serves.\n\n**Interfund Activity Log.** For each item, look for whether repayment is required, whether goods or services are given, and on what terms. Items 1, 2, 3, and 5 are the first table. Items 7, 6, and 2 are the three entries. For the second table, decide which items cross between governmental and business-type activities, and what remains unpaid or forgiven at year-end.",
+      "followups": [
+        "What are the four kinds of interfund activity?",
+        "Which interfund balances does the government-wide statement keep?",
+        "How are interfund loans reported in funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00058.tbs-concept": 1,
+    "TBS-BAR-00058.tbs-steps": 1,
+    "TBS-BAR-00058.tbs-exhibits": 1
+  }
+}

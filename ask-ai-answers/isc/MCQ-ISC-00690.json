@@ -3,33 +3,33 @@
   "hash": "0ef81525d271",
   "answers": [
     {
-      "id": "MCQ-ISC-00690.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00690.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Bear Co. performing the review as one of its controls over Kingfisher. Bear Co. is Kingfisher's customer, so the CUECs in Kingfisher's report are controls Bear Co. itself must perform for Kingfisher's physical access controls to work as Bear Co. assumes.\n\n**Bear Co.'s description listing the review as a CUEC for Bear Co.'s own clients.** Bear Co.'s clients have no role at Kingfisher's data center and no staff authorized to enter it. Kingfisher's CUEC falls on Kingfisher's customer, which is Bear Co., not on Bear Co.'s customers.\n\n**Bear Co. performing the review as one of its controls over Kingfisher.** This is the answer. Kingfisher can control who enters its data center, but only Bear Co. knows which of its own staff still need to be on the list. If Bear Co. does not review the list monthly and ask for removals, Kingfisher's physical access controls may admit people Bear Co. no longer trusts. The service auditor looks for the review among Bear Co.'s controls for monitoring Kingfisher.\n\n**Evidence that Kingfisher's own staff perform the monthly review.** The review is not Kingfisher's control: Kingfisher's design assumes its customers perform it. And under the carve-out method, Kingfisher's controls are not tested in Bear Co.'s examination anyway.\n\n**Nothing, since Kingfisher's report is outside Bear Co.'s examination.** Kingfisher's controls are carved out, but Bear Co.'s own controls are not, including the ones Kingfisher's design assumes Bear Co. performs. Reading Kingfisher's report is part of how the service auditor understands Bear Co.'s system.",
+      "text": "The answer is Bear Co. performing the review as one of its controls over Kingfisher. Bear Co. is Kingfisher's customer, so Kingfisher's CUECs are Bear Co.'s to perform.\n\n**Bear Co.'s description listing the review as a CUEC for Bear Co.'s own clients.** Bear Co.'s clients have no staff or role at Kingfisher's data center.\n\n**Bear Co. performing the review as one of its controls over Kingfisher.** This is the answer. Only Bear Co. knows which of its staff still need access.\n\n**Evidence that Kingfisher's own staff perform the monthly review.** Kingfisher assumes its customers do it, and under carve-out its controls are not tested.\n\n**Nothing, since Kingfisher's report is outside Bear Co.'s examination.** Bear Co.'s own controls are not carved out, including those Kingfisher's design assumes.",
       "followups": [
         "What else does Kingfisher's report tell the service auditor?",
         "How should Bear Co. describe its review of Kingfisher's report?",
         "What if Bear Co. never performs the monthly review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00690.mcq-concept.v1",
+      "id": "MCQ-ISC-00690.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a subservice organization's own SOC report means for the service organization that relies on it.\n\nThe idea: CUECs run down a chain. Bear Co.'s clients rely on Bear Co., and Bear Co. lists CUECs that its clients must perform. Bear Co. in turn relies on Kingfisher, and Kingfisher's report lists CUECs that its customers must perform. In that second link, Bear Co. is the customer, so Kingfisher's CUECs land on Bear Co.\n\n| Relationship | Service organization | User entity | Whose CUECs fall on whom |\n|---|---|---|---|\n| Bear Co.'s service | Bear Co. | Bear Co.'s clients | Bear Co.'s CUECs fall on its clients |\n| Hosting | Kingfisher | Bear Co. | Kingfisher's CUECs fall on Bear Co. |\n\nThe rule: reading a subservice organization's SOC report helps the service auditor understand the system in two ways. It shows whether the CSOCs the service organization assumes are covered there, and it lists the provider's own CUECs. Because the service organization is the provider's user entity, those CUECs fall on it: if it does not perform them, the provider's controls may not work as it assumes. The service auditor looks for them among the service organization's controls for monitoring the provider.\n\nSo, having read Kingfisher's report, the service auditor expects Bear Co. to perform the monthly review of who may enter the data center, as one of its controls over Kingfisher. See [Understanding the System and Its Boundaries](/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries).",
+      "text": "CUECs run down a chain. Bear Co.'s clients must perform Bear Co.'s CUECs. Bear Co., as Kingfisher's customer (user entity), must perform Kingfisher's.\n\nReading a subservice organization's SOC report shows whether the CSOCs assumed there are covered, and lists the provider's CUECs. If the service organization does not perform them, the provider's controls may not work as assumed. The service auditor looks for them among the organization's monitoring controls.\n\nSo it expects Bear Co. to perform the monthly review.\n\nSee [Understanding the System and Its Boundaries](/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries).",
       "followups": [
         "Which DC criterion covers Bear Co.'s controls over Kingfisher?",
         "What should a review of Kingfisher's report confirm?",
         "Are Kingfisher's CSOCs tested in Bear Co.'s examination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00690.mcq-explain-choices": 1,
-    "MCQ-ISC-00690.mcq-concept": 1,
+    "MCQ-ISC-00690.mcq-explain-choices": 2,
+    "MCQ-ISC-00690.mcq-concept": 2,
     "MCQ-ISC-00690.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "1afa37c0007b",
   "answers": [
     {
-      "id": "MCQ-AUD-00672.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00672.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a binding December 31 quote from an unaffiliated dealer that makes a market in such bonds. A broker quote is most persuasive when it is timely (as of the measurement date), binding on the broker, free of disclaimers, and from an unaffiliated market maker that trades that type of security. Each wrong choice changes one of those features.\n\n**A binding December 31 quote from an unaffiliated market maker.** This is the answer. It is as of the measurement date, it commits the dealer to trade at that price, and it comes from an independent dealer that makes a market in this kind of bond. It passes every test.\n\n**A nonbinding, indicative December 31 quote.** This fails the binding test. An indicative quote is the dealer's view of value, not a price at which it will trade, so it is weaker evidence, and the auditor would usually look for another pricing source.\n\n**A binding February 15 quote.** This fails the timing test. Fair value is measured as of December 31, and a February price reflects market conditions after year-end, so it is less relevant than an otherwise identical December 31 quote.\n\n**A binding December 31 quote from a broker-dealer owned by Bear's CEO.** This fails the independence test. A broker owned by Bear's chief executive officer is not independent of management, which may be able to influence the price, so the relationship makes the quote less reliable.\n\nBecause the bond has not traded for months, management is relying on a quote, which makes the quality of the quote matter all the more.",
+      "text": "The answer is a binding December 31 quote from an unaffiliated dealer that makes a market in such bonds. The best broker quote is timely, binding, free of disclaimers, and from an unaffiliated market maker.\n\n**A binding December 31 quote from an unaffiliated market maker.** This is the answer. It meets every test.\n\n**A nonbinding, indicative December 31 quote.** The dealer does not commit to trade at it, so it is weaker.\n\n**A binding February 15 quote.** It reflects conditions after the December 31 measurement date.\n\n**A binding December 31 quote from a broker-dealer owned by Bear's CEO.** It is not independent, since management may influence the price.",
       "followups": [
         "What should the auditor do if only an indicative quote exists?",
         "How does the auditor evaluate a pricing service instead?",
         "Does a quote with a disclaimer carry less weight?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00672.mcq-concept.v1",
+      "id": "MCQ-AUD-00672.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes a price from an outside source good evidence. A quote is not automatically reliable just because it comes from outside the entity. AU-C 540 (in an appendix added by SAS 144) and, for issuers, PCAOB AS 2501 (in its Appendix A) ask the same questions about it.\n\nFor a broker quote, the chapter gives four features that make it most persuasive:\n\n1. **Timely:** as of the measurement date.\n2. **Binding:** the broker commits to trade at that price.\n3. **Free of disclaimers.**\n4. **From an unaffiliated market maker** that trades that type of security.\n\nAn indicative, nonbinding quote is weaker, and the auditor often looks for another pricing source. When the only available quote is weak, the auditor can also evaluate how the price was developed.\n\nFor Bear's thinly traded bond, the four choices differ one feature at a time. The indicative quote is not binding, the February 15 quote is not as of December 31, and the quote from the broker-dealer owned by Bear's CEO is not from an unaffiliated source. Only the binding December 31 quote from an unaffiliated dealer that makes a market in such bonds meets every test, so it is the most persuasive. See [Pricing Services and Broker Quotes](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#pricing-services-and-broker-quotes).",
+      "text": "A quote from outside is not automatically reliable. AU-C 540 (in an appendix added by SAS 144) and, for issuers, PCAOB AS 2501 (Appendix A) ask the same questions about it. A broker quote is most persuasive when it is:\n\n1. **Timely:** as of the measurement date.\n2. **Binding:** the broker commits to trade at that price.\n3. **Free of disclaimers.**\n4. **From an unaffiliated market maker** in that type of security.\n\nWhen only a weak quote is available, the auditor can look for another source or evaluate how the price was developed.\n\nFor Bear, only the first choice meets all four. See [Pricing Services and Broker Quotes](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#pricing-services-and-broker-quotes).",
       "followups": [
         "What makes a pricing service's price reliable?",
         "How are trades of similar securities weighed as evidence?",
         "What if management adjusts the broker's quote?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00672.mcq-explain-choices": 1,
-    "MCQ-AUD-00672.mcq-concept": 1,
+    "MCQ-AUD-00672.mcq-explain-choices": 2,
+    "MCQ-AUD-00672.mcq-concept": 2,
     "MCQ-AUD-00672.mcq-remember": 1
   }
 }

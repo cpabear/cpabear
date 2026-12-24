@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00271.mcq-concept.v1",
+      "id": "MCQ-AUD-00271.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between fraud and error, and the two types of fraud.\n\nFraud is an intentional act by one or more individuals among management, those charged with governance, employees, or third parties, involving the use of deception that results in a misstatement. Intent is what distinguishes it from error. The same misstatement can be either one: an accountant who misreads a contract and recognizes revenue too early makes an error, while a CFO who knowingly books revenue early commits fraud.\n\nFraud itself comes in two types:\n\n| Type | What it is | Kodiak's examples |\n|---|---|---|\n| Fraudulent financial reporting | An intentional misstatement or omission designed to deceive users | The CFO delaying a known loss; the controller omitting a guarantee |\n| Misappropriation of assets | Theft or misuse of the entity's assets, often hidden by false records | The clerk paying a vendor he secretly controls |\n\nAn omission counts. Intentionally leaving significant information out of the notes is fraudulent financial reporting even when no amount changes.\n\nThe auditor's responsibility covers both fraud and error: reasonable assurance that the statements are free of material misstatement, whether caused by fraud or error. The auditor does not make legal determinations of whether fraud occurred.\n\nThe accountant who misreads a contract had no intent to deceive, so that misstatement results from error rather than fraud. See [What Fraud Is](/aud/audit-planning-and-risk-assessment/fraud-risk#what-fraud-is).",
+      "text": "Fraud is an intentional act involving deception that results in a misstatement. Error is unintentional. The same misstatement can be either, depending on intent.\n\nFraud has two types:\n\n- **Fraudulent financial reporting:** intentional misstatement or omission to deceive users. An omitted note counts, even if no amount changes.\n- **Misappropriation of assets:** theft or misuse of the entity's assets.\n\nThe auditor gives reasonable assurance against material misstatement from either cause, but does not make legal findings of fraud. A misread contract has no intent, so it is error.\n\nSee [What Fraud Is](/aud/audit-planning-and-risk-assessment/fraud-risk#what-fraud-is).",
       "followups": [
         "Why is management fraud harder to detect?",
         "What if the accountant had understood the contract?",
         "Is reasonable assurance the same for fraud and error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00271.mcq-explain-choices": 1,
-    "MCQ-AUD-00271.mcq-concept": 1,
+    "MCQ-AUD-00271.mcq-concept": 2,
     "MCQ-AUD-00271.mcq-remember": 1
   }
 }

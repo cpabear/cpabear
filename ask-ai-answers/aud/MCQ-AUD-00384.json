@@ -3,33 +3,33 @@
   "hash": "376cd369eb47",
   "answers": [
     {
-      "id": "MCQ-AUD-00384.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00384.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the credit manager releasing an order held over the credit limit. Releasing a held order approves the sale on credit, and credit approval is the authorization stage of order to cash.\n\n**A customer emails a purchase order for 120 tents.** The customer's order is the event that starts the transaction, which is initiation. At this point nobody at Bear has agreed to anything.\n\n**The credit manager releases an order held over the credit limit.** This is the answer. Authorization is the step at which someone with the authority decides that the entity will accept the transaction. The ERP held the order because it exceeded the customer's credit limit, and the credit manager's release is the decision to extend credit for it. An authorization step guards against transactions the entity should not accept, such as sales to customers who may not pay.\n\n**A clerk enters the order as a sales order in the ERP.** Entering the order in the system is recording the transaction. It creates the record that the later stages work from, but it does not approve anything.\n\n**The ERP prices the order, posts the invoice, and summarizes the day's sales.** Pricing, posting, and summarizing are processing: the system's work on a transaction that has already been authorized and recorded. Its arrival in the general ledger and the financial statements would be the last stage, reporting.\n\nNaming the stage matters because it tells the auditor what could go wrong at that step. At authorization, the risk is a sale the entity should have refused.",
+      "text": "The answer is the credit manager releasing an order held over the credit limit. That is the decision to accept the sale on credit.\n\n**A customer emails a purchase order for 120 tents.** This is initiation: the event starts, but nothing is approved.\n\n**The credit manager releases an order held over the credit limit.** This is the answer. Someone with authority decides that Bear will accept the transaction.\n\n**A clerk enters the order as a sales order in the ERP.** This is recording. It creates a record but approves nothing.\n\n**The ERP prices the order, posts the invoice, and summarizes the day's sales.** This is processing an already approved and recorded transaction.",
       "followups": [
         "Is the ERP's credit hold an information-processing control?",
         "What does an auditor do in a walkthrough of this process?",
         "What could go wrong at the recording stage of a sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00384.mcq-concept.v2",
+      "id": "MCQ-AUD-00384.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the stages every business process shares. A business process is the set of activities that turns an economic event into recorded information, and whatever the process, the transaction moves through the same five stages:\n\n| Stage | What happens | In Bear's order to cash |\n|---|---|---|\n| Initiated | The event starts | A customer places an order |\n| Authorized | Someone approves it | Credit is approved |\n| Recorded | It is entered | A sales order and an invoice are entered |\n| Processed | The system works on it | Pricing, posting, summarizing, and correcting errors |\n| Reported | It reaches the outputs | The general ledger, the financial statements, and the disclosures |\n\nAU-C 315 (as revised by SAS 145) requires the auditor to understand this flow, and the accounting records and IT that support it, for each significant class of transactions, account balance, and disclosure. PCAOB AS 2110 asks the same of an issuer's auditor. The point of naming each stage is that each one has its own risks: at every step, the auditor asks what could go wrong that would misstate the statements, and the controls inside the flow are the answers to those risks.\n\nIn Bear's process, the customer's emailed order initiates the sale, the clerk's entry records it, and the ERP's pricing, posting, and summarizing process it. The credit manager's release of an order held over the credit limit is the decision to accept the sale on credit, which makes it the authorization stage. That step protects Bear against sales it should not make. See [What a Business Process Is to the Auditor](/aud/internal-control/business-processes-and-walkthroughs#what-a-business-process-is-to-the-auditor).",
+      "text": "Every business process turns an event into recorded information through five stages:\n\n| Stage | What happens | In Bear's order to cash |\n|---|---|---|\n| Initiated | The event starts | A customer places an order |\n| Authorized | Someone approves it | Credit is approved |\n| Recorded | It is entered | A sales order and an invoice are entered |\n| Processed | The system works on it | Pricing, posting, summarizing, and correcting errors |\n| Reported | It reaches the outputs | The general ledger, the financial statements, and the disclosures |\n\nThe auditor understands this flow for each significant class of transactions, balance, and disclosure. Each stage has its own risks, and controls answer them. Authorization guards against accepting transactions the entity should not, such as sales to customers who may not pay. See [What a Business Process Is to the Auditor](/aud/internal-control/business-processes-and-walkthroughs#what-a-business-process-is-to-the-auditor).",
       "followups": [
         "How do entity-level controls differ from process controls?",
         "How does the auditor document the order-to-cash flow?",
         "Why is the financial close process always significant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00384.mcq-explain-choices": 2,
-    "MCQ-AUD-00384.mcq-concept": 2,
+    "MCQ-AUD-00384.mcq-explain-choices": 3,
+    "MCQ-AUD-00384.mcq-concept": 3,
     "MCQ-AUD-00384.mcq-remember": 2
   }
 }

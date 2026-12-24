@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00049",
+  "hash": "1c1022687999",
+  "answers": [
+    {
+      "id": "TBS-FAR-00049.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Revenue follows control: who has it, and when it passes.\n\n- **Principal or agent.** A seller that controls goods before the customer gets them reports the gross price. An agent reports only its commission.\n- **Consignment.** Shipping to a dealer that need not pay until it sells is not a sale.\n- **Bill-and-hold.** Revenue comes before delivery only with a substantive reason, goods identified as the customer's and ready, and no use for others.\n- **Returns.** Record revenue only for what you expect to keep, a refund liability for the rest, and an asset for goods coming back.\n\nEach Alder Ridge arrangement asks who controls the goods. See [Principal vs. Agent](/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent).",
+      "followups": [
+        "What shows that a seller is a principal?",
+        "What are the bill-and-hold criteria?",
+        "How is a right of return accounted for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00049.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Marketplace (B2).** Vendors set prices and hold the goods, so Alder Ridge is an agent. Revenue is the commission: $500,000 × 12% = $60,000.\n2. **Pinnacle tents (B3).** Alder Ridge sets prices and bears credit and return risk, so it is principal. Report the full $240,000.\n3. **Kayaks (B4).** Unsold kayaks stay Alder Ridge's. Count the 25 sold at full price: 25 × $1,200 = $30,000. The dealer's commission is an expense.\n4. **Knives (B5).** Forgewell keeps control, so Alder Ridge earns only its share: $18,000 × 20% = $3,600.\n5. **Held goods (B6, B7).** Trailhead's bikes meet the bill-and-hold criteria, so record 200 × $500 = $100,000. Ridgeline's tents are not set aside, so record 0.\n6. **Footwear sale (entry 1).** Revenue is the 94% expected to be kept. The 6% expected back is a refund liability.\n\n```journal\nDr. Accounts receivable[a] 800,000\nCr. Sales revenue[r] 752,000\nCr. Refund liability[l] 48,000\n```\n\n7. **Footwear cost (entry 2).** Cost is $800,000 × 55% = $440,000. The returns asset is $48,000 × 55% = $26,400. The rest is cost of goods sold.\n\n```journal\nDr. Cost of goods sold[x] 413,600\nDr. Right of return asset[a] 26,400\nCr. Inventory[a] 440,000\n```",
+      "followups": [
+        "Why is Bayside's commission an expense?",
+        "Why don't November's returns appear in December's entries?",
+        "Why can revenue be recorded before the bikes ship?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00049.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Marketplace Report.** This is for the marketplace row. Note who sets prices, holds the goods, ships them, and handles returns. Use the sales and commission figures once you decide the role. Alder Ridge's share and the vendors' share are shown separately.\n\n**Memo on Sales Arrangements.** Each numbered arrangement matches one of the other revenue rows. Look for who controls the goods, who bears the risks, and whether goods are identified as the customer's. Note the quantities, prices, and commission rates.\n\n**Footwear Sales and Returns.** This is for the two entries. Use the sales total, the expected return rate, and the cost percentage. The resale condition of returned pairs bears on the returns asset. Decide whether the November returns received in December belong in either entry.",
+      "followups": [
+        "How does a consignee record its sales?",
+        "What is a refund liability?",
+        "When does a customer obtain control of goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00049.tbs-concept": 1,
+    "TBS-FAR-00049.tbs-steps": 1,
+    "TBS-FAR-00049.tbs-exhibits": 1
+  }
+}

@@ -6,9 +6,9 @@
       "hash": "fa55627e5057",
       "answers": [
         {
-          "id": "bar-nonexchange-revenue-transactions.four-classes.card-plain.v1",
+          "id": "bar-nonexchange-revenue-transactions.four-classes.card-plain.v2",
           "preset": "card-plain",
-          "text": "Most of a government's money does not come from selling things. People and other governments hand it over without getting something of equal value back. The four classes sort that money by why it was handed over.\n\nEither somebody else made a deal and the government takes a slice (sales tax). Or the government simply orders payment because you own a house or parked badly (property tax, a fine). Or a higher government says \"you must run this program, and here is the money\". Or someone gives by choice, as with a grant or a gift.\n\nThe reason matters because it tells you which event makes the money the government's own.",
+          "text": "Governments often get money without giving equal value back. Ask why it came. A tax on others' deals, like sales tax, is derived. A charge the government imposes, like property tax or a fine, is imposed. A program a higher government requires and funds is government-mandated. A chosen grant or gift is voluntary.",
           "followups": [
             "When is revenue recognized for each class?",
             "Is a water bill a nonexchange transaction?",
@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.four-classes.card-example.v1",
+          "id": "bar-nonexchange-revenue-transactions.four-classes.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City collects five things in a week:\n\n- $40,000 of hotel tax, a percentage of what guests paid their hotels: **derived tax revenue**.\n- $900 of parking fines: **imposed**.\n- $75,000 from the state for a recycling program that every city is required to run: **government-mandated**.\n- $20,000 from a resident for new park benches: **voluntary**.\n- $6,000 in water bills: **none of the four**. The customers got water worth about what they paid, so it is an exchange.\n\nThe hotel tax and the parking fine both come from people who had no choice. The difference is that the tax rides on a sale between two other parties, and the fine does not.",
+          "text": "Bear City collects:\n\n- $40,000 of hotel tax on guests' bills: **derived tax revenue**.\n- $900 of parking fines: **imposed**.\n- $75,000 from the state for a recycling program every city must run: **government-mandated**.\n- $20,000 from a resident for park benches: **voluntary**.\n- $6,000 of water bills: **none**, because customers got water of about equal value.",
           "followups": [
             "When is the hotel tax revenue?",
             "What if the resident's gift had conditions?",
@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.four-classes.card-matters.v1",
+          "id": "bar-nonexchange-revenue-transactions.four-classes.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put an item in the wrong class, and it lands in the wrong year. Sales tax belongs to the period in which people shopped, property tax to the year it was levied for, a grant to the moment its conditions are met. Apply the property tax rule to a grant, and a city might report millions before it has any right to keep them.\n\nIf the council then spends that money, a grantor can ask for it back. The class also tells a budget officer what could go wrong: sales tax falls when shoppers stay home, while a mandated program's cost stays even if the state is late in paying.",
+          "text": "The class decides the year. Sales tax follows the shoppers' period, property tax the levy year, and a grant its conditions. Treat a grant like property tax and a city may report, and spend, money the grantor can still demand back.",
           "followups": [
             "Which classes use eligibility requirements?",
             "What does modified accrual add to these rules?",
@@ -43,9 +43,9 @@
         }
       ],
       "versions": {
-        "bar-nonexchange-revenue-transactions.four-classes.card-plain": 1,
-        "bar-nonexchange-revenue-transactions.four-classes.card-example": 1,
-        "bar-nonexchange-revenue-transactions.four-classes.card-matters": 1
+        "bar-nonexchange-revenue-transactions.four-classes.card-plain": 2,
+        "bar-nonexchange-revenue-transactions.four-classes.card-example": 2,
+        "bar-nonexchange-revenue-transactions.four-classes.card-matters": 2
       }
     },
     {
@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-example.v1",
+          "id": "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-example.v2",
           "preset": "card-example",
-          "text": "Polar City's year ends December 31.\n\n- In December of Year 1, a homeowner pays $4,000 of property tax **levied for Year 2**. It is a deferred inflow at year-end and revenue in Year 2.\n- On December 10, Year 1, a court orders a factory to pay a $25,000 fine. The factory pays on March 20, Year 2. The city had an enforceable claim in December, so it is **Year 1 revenue** on the accrual basis.\n\nThe cash that came first belongs to the later year, and the cash that came last belongs to the earlier one. In the General Fund, the $25,000 would also have to be available, and with a 60-day period, March 20 is too late.",
+          "text": "Polar City's year ends December 31.\n\n- In December, Year 1, a homeowner pays $4,000 of property tax **levied for Year 2**. It is revenue in Year 2.\n- On December 10, Year 1, a court fines a factory $25,000, paid March 20, Year 2. On the accrual basis it is **Year 1 revenue**.\n\nIn the General Fund, the fine would also need to be available, and March 20 misses a 60-day window.",
           "followups": [
             "What if part of the fine will never be collected?",
             "What is the entry for the early $4,000?",
@@ -138,7 +138,7 @@
       ],
       "versions": {
         "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-plain": 1,
-        "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-example": 1,
+        "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-example": 2,
         "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-matters": 1
       }
     },
@@ -147,9 +147,9 @@
       "hash": "ff9be154499c",
       "answers": [
         {
-          "id": "bar-nonexchange-revenue-transactions.eligibility-requirements.card-plain.v1",
+          "id": "bar-nonexchange-revenue-transactions.eligibility-requirements.card-plain.v2",
           "preset": "card-plain",
-          "text": "Before a grant is truly yours, you may have to pass some gates. The rules name four.\n\nAre you the kind of recipient it is for? Is it the right time to use the money? If the grantor pays only for costs already incurred, have you incurred them? If it said \"first do this\", have you done it?\n\nUntil every gate that applies is open, any money you hold is not yours yet. Once they are all open, it is revenue, even if you have not spent it.\n\nWhat the money must be spent on is not a gate. It says how to use the grant, not whether you have earned it.",
+          "text": "Before a grant is yours, four gates may apply. Are you the right kind of recipient? Is it the right time? If the grantor pays only after costs, have you incurred them? If you had to do something first, did you? Rules on how to spend it are not a gate.",
           "followups": [
             "Why do contingencies apply only to voluntary transactions?",
             "What is recorded if cash comes before a gate opens?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "bar-nonexchange-revenue-transactions.eligibility-requirements.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.eligibility-requirements.card-plain": 2,
         "bar-nonexchange-revenue-transactions.eligibility-requirements.card-example": 1,
         "bar-nonexchange-revenue-transactions.eligibility-requirements.card-matters": 1
       }

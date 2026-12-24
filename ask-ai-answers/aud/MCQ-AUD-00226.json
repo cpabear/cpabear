@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00226.mcq-steps.v1",
+      "id": "MCQ-AUD-00226.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount that sorts misstatements.** Of the three amounts, the clearly trivial threshold, $20,000, decides what is accumulated. Overall materiality ($500,000) is for evaluating the total at the end, and performance materiality ($350,000) is for designing procedures.\n2. **Drop the misstatements below it.** $8,000 and $15,000 are below $20,000, so they are clearly trivial and are not accumulated.\n3. **Keep the rest at their full amounts.** $45,000 and $70,000 are above $20,000. Each is accumulated in full, with nothing subtracted for the threshold.\n4. **Add them.** $45,000 + $70,000 = $115,000.\n\nHoneycomb accumulates $115,000 and, at the end of the audit, evaluates the uncorrected misstatements against overall materiality of $500,000.\n\nOn the exam, when a stem gives three amounts, sort them by job before you calculate: one plans the work, one sorts the misstatements, and one judges the total.",
+      "text": "1. **Pick the sorting amount.** The clearly trivial threshold of $20,000 decides what is collected.\n2. **Leave out those below it:** $8,000 and $15,000.\n3. **Keep the rest in full:** $45,000 and $70,000, with nothing subtracted.\n4. **Add them:** $45,000 + $70,000 = **$115,000**.\n\nHoneycomb later judges whatever stays uncorrected against overall materiality of $500,000.",
       "followups": [
         "Would a deliberate $8,000 misstatement be accumulated?",
         "Why isn't performance materiality used to sort misstatements?",
         "Where does tolerable misstatement fit in a sample?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00226.mcq-explain-choices": 1,
     "MCQ-AUD-00226.mcq-concept": 1,
-    "MCQ-AUD-00226.mcq-steps": 1
+    "MCQ-AUD-00226.mcq-steps": 2
   }
 }

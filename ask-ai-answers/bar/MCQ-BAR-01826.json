@@ -3,16 +3,16 @@
   "hash": "ab6cae923af3",
   "answers": [
     {
-      "id": "MCQ-BAR-01826.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01826.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $680,000; $4,920,000. A reimbursement repays the fund that paid a cost belonging to another fund. It is not reported as interfund activity: the paying fund reduces its expenditures, and the responsible fund records the cost as its own.\n\n**$600,000; $4,920,000.** This takes the $80,000 out of the general fund but never puts it in the special revenue fund, so the salaries vanish from both funds. When the special revenue fund repays, it records an expenditure, because the salaries were for its program.\n\n**$600,000; $5,000,000.** This treats the repayment as a transfer: a transfer out of the special revenue fund and a transfer in to the general fund. A transfer has no equivalent flow in return, but here the special revenue fund is paying for its own costs. Reimbursements use no transfer accounts.\n\n**$680,000; $4,920,000.** This is the answer. The general fund reverses its $80,000 expenditure, and the special revenue fund reports $600,000 + $80,000 = $680,000.\n\n**$680,000; $5,000,000.** This has the special revenue fund record the salaries but has the general fund report the repayment as revenue instead of reducing its expenditures. The $80,000 would then appear as an expenditure in both funds.\n\nThe $150,000 transfer is an other financing use of the general fund and an other financing source of the special revenue fund, so it changes neither fund's expenditures.\n\nGeneral fund:\n\n```journal\nDr. Cash[a] 80,000\nCr. Expenditures[xp] 80,000\n```\n\nSpecial revenue fund:\n\n```journal\nDr. Expenditures[xp] 80,000\nCr. Cash[a] 80,000\n```",
+      "text": "The answer is $680,000; $4,920,000. A reimbursement moves a cost: the paying fund reduces its expenditures, and the responsible fund records them.\n\n**$600,000; $4,920,000.** This removes the $80,000 from the general fund but never records it in the special revenue fund.\n\n**$600,000; $5,000,000.** This treats the repayment as a transfer. The special revenue fund is paying its own cost.\n\n**$680,000; $4,920,000.** This is the answer: $600,000 + $80,000 = $680,000, and $5,000,000 - $80,000 = $4,920,000.\n\n**$680,000; $5,000,000.** This has the general fund report the repayment as revenue. The $80,000 would be an expenditure in both funds.\n\nThe $150,000 transfer is an other financing item, not an expenditure.",
       "followups": [
         "How would an enterprise fund record its side of a reimbursement?",
         "Are reimbursements eliminated in the government-wide statements?",
         "What if the general fund billed at market rates instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01826.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01826.mcq-explain-choices": 1,
+    "MCQ-BAR-01826.mcq-explain-choices": 2,
     "MCQ-BAR-01826.mcq-concept": 1,
     "MCQ-BAR-01826.mcq-steps": 1
   }

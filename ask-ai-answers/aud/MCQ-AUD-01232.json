@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01232.mcq-concept.v1",
+      "id": "MCQ-AUD-01232.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which AICPA standards govern the compliance audit in a single audit. A single audit stacks three layers of requirements that apply at the same time:\n\n1. **GAAS** (the AICPA's auditing standards) for the financial statement audit, plus **AU-C 935** for the compliance audit\n2. **Government Auditing Standards** (the Yellow Book), which add ethics, competence, quality management, and the GAGAS reports on internal control and compliance\n3. The **Uniform Guidance**, which adds major program determination, compliance testing of each major program, the SEFA, and the schedule of findings and questioned costs\n\nThe Uniform Guidance says which programs must be tested and what must be reported, but the AICPA requirements for performing the compliance audit come from GAAS, through AU-C 935. That is why the audit of compliance with each major program follows the GAAS requirements for compliance audits.\n\nThe other choices name AICPA standards for other engagements: AU-C 806 for a negative-assurance report on compliance with contracts or regulations, given with audited financial statements; the attestation standards (the SSAEs) for compliance examinations performed as attestation engagements; and the SSARSs for reviews of financial statements. None is the standard for the single audit's opinion on each major program.\n\nSo the answer is the GAAS requirements for compliance audits. See [Layers of Standards](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#layers-of-standards).",
+      "text": "A single audit applies three layers of requirements at once:\n\n1. **GAAS** for the financial statement audit, with **AU-C 935** for the compliance audit\n2. **Government Auditing Standards**, which add requirements such as the GAGAS report\n3. The **Uniform Guidance**, which adds major program determination, the schedule of expenditures of federal awards, and the schedule of findings and questioned costs\n\nThe Uniform Guidance says what must be tested and reported. The AICPA requirements for performing the compliance audit come from GAAS, through AU-C 935.\n\nThe other choices are standards for other work: AU-C 806 for negative assurance on contract compliance, the SSAEs for compliance examinations, and the SSARSs for reviews of financial statements. See [Layers of Standards](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#layers-of-standards).",
       "followups": [
         "Which layer requires the risk-based selection of major programs?",
         "What reports does a single audit produce?",
         "How does an AU-C 806 report differ from a compliance audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01232.mcq-explain-choices": 1,
-    "MCQ-AUD-01232.mcq-concept": 1,
+    "MCQ-AUD-01232.mcq-concept": 2,
     "MCQ-AUD-01232.mcq-remember": 1
   }
 }

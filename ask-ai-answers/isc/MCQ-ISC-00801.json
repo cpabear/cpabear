@@ -3,33 +3,33 @@
   "hash": "19451a2cbf72",
   "answers": [
     {
-      "id": "MCQ-ISC-00801.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00801.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a SOC 2® report that adds the matrix as additional criteria. A SOC 2® examination can be expanded to cover additional criteria such as the Cloud Controls Matrix, a report often called SOC 2+, so Panda's customers get one report.\n\n**A SOC 1® report with control objectives taken from the matrix.** A SOC 1® report addresses controls relevant to user entities' financial reporting, measured against control objectives tied to that purpose. Panda's customers want assurance about security, measured against the Trust Services Criteria and the matrix. That is SOC 2® territory. The fact that Panda already receives a SOC 1® report each year is there to distract: it does not change what these customers need.\n\n**Two separate reports, since a report cannot combine criteria.** The premise is wrong. Additional criteria can be addressed in the same SOC 2® report, so management's preference for a single report can be met without arranging a separate engagement.\n\n**A SOC 2® report that adds the matrix as additional criteria.** This is the answer. The expansion runs through the whole report: the description shows how Panda's controls relate to the matrix, management's assertion addresses it, and the service auditor's procedures, tests, results, and opinion extend to it. The matrix must be suitable and available to users, like any criteria.\n\n**Nothing, since a SOC 2® report may use only the Trust Services Criteria.** A SOC 2® report always uses the Trust Services Criteria, and they apply in full: the common criteria and the criteria for each category in scope. But \"always uses\" is not \"only uses.\" The examination can also address additional subject matter and additional criteria.",
+      "text": "The answer is a SOC 2® report that adds the matrix as additional criteria, often called SOC 2+.\n\n**A SOC 1® report with control objectives taken from the matrix.** SOC 1® reports address controls relevant to users' financial reporting. Customers here want security assurance. Panda's existing SOC 1® does not change that.\n\n**Two separate reports, since a report cannot combine criteria.** Additional criteria can be addressed in the same SOC 2® report.\n\n**A SOC 2® report that adds the matrix as additional criteria.** This is the answer. The description, assertion, tests, results, and opinion extend to the matrix, which must be suitable and available to users.\n\n**Nothing, since a SOC 2® report may use only the Trust Services Criteria.** It must use them, but it may add subject matter and criteria.",
       "followups": [
         "Could Panda add the HIPAA Security Rule the same way?",
         "Do the Trust Services Criteria shrink when criteria are added?",
         "How did Polar use SOC 2+ for a health care customer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00801.mcq-concept.v1",
+      "id": "MCQ-ISC-00801.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests SOC 2+: expanding a SOC 2® examination beyond the Trust Services Criteria.\n\nThe idea in plain English: some users want assurance measured against a framework their industry relies on, such as the HIPAA Security Rule or the Cloud Security Alliance's Cloud Controls Matrix. Rather than arrange a separate engagement for each framework, the service organization can fold the extra framework into its SOC 2® examination, and users get one report.\n\nThe rule: a service organization can expand its SOC 2® examination to address **additional subject matter** or **additional criteria**. The expansion runs through every part of the report:\n\n- The description shows how the controls relate to the additional criteria.\n- Management's assertion addresses them.\n- The service auditor's procedures, tests, and results reflect them.\n- The opinion covers them.\n\nTwo limits apply. The additional criteria must be suitable and available to users, like any criteria. And the Trust Services Criteria do not change: the common criteria and the criteria for each category in scope still apply in full.\n\nPanda's customers want assurance about its controls measured against both the Trust Services Criteria for security and the Cloud Controls Matrix, and management wants one report. A SOC 1® report has the wrong purpose, financial reporting, and nothing prevents combining criteria in a SOC 2® report. So Honeycomb & Hollow can provide a SOC 2® report that adds the matrix as additional criteria. See [Additional Subject Matter and Criteria](/isc/soc-engagements/reporting-on-soc-engagements#additional-subject-matter-and-criteria).",
+      "text": "Some users want assurance against an industry framework, such as the HIPAA Security Rule or the Cloud Controls Matrix. A SOC 2® examination can be expanded to cover **additional subject matter** or **additional criteria**, giving users one report.\n\nThe description shows how controls relate to the added criteria, management's assertion addresses them, and the tests, results, and opinion cover them.\n\nThe added criteria must be suitable and available to users. The Trust Services Criteria still apply in full.\n\nA SOC 1® report has a financial reporting purpose, so it does not fit.\n\nSee [Additional Subject Matter and Criteria](/isc/soc-engagements/reporting-on-soc-engagements#additional-subject-matter-and-criteria).",
       "followups": [
         "How are Panda's controls mapped to both sets of criteria?",
         "Which Trust Services Criteria still apply in a SOC 2+ report?",
         "What is additional subject matter, as opposed to criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00801.mcq-explain-choices": 1,
-    "MCQ-ISC-00801.mcq-concept": 1,
+    "MCQ-ISC-00801.mcq-explain-choices": 2,
+    "MCQ-ISC-00801.mcq-concept": 2,
     "MCQ-ISC-00801.mcq-remember": 1
   }
 }

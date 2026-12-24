@@ -3,33 +3,33 @@
   "hash": "2629a9744f6b",
   "answers": [
     {
-      "id": "MCQ-FAR-00161.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00161.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"It buys a key chemical from the only supplier licensed to make it.\" ASC 275 requires a concentration to be disclosed when it makes the entity vulnerable to a severe near-term impact and it is at least reasonably possible that events causing that impact will occur in the near term.\n\n**Its key component comes from one supplier, but many others offer it at similar prices.** Using one supplier makes Kodiak vulnerable only if that supplier cannot readily be replaced. Here many others offer the part at similar prices, so losing the current supplier would be an inconvenience, not a severe impact.\n\n**Its customers number in the thousands, and none provides more than 1% of revenue.** This is the opposite of a concentration. Revenue spread over thousands of customers means losing any one of them would barely register.\n\n**It sells in 40 countries, and no country provides more than 5% of revenue.** Sales spread over 40 markets, none above 5%, do not leave Kodiak exposed to events in any one of them. Diversification reduces the risk the disclosure is meant to flag.\n\n**It buys a key chemical from the only supplier licensed to make it.** This is the answer. With no other licensed source, losing this supplier could halt production of anything that needs the chemical, a severe near-term impact. A sole source of a key material is the classic concentration.\n\nThe three wrong choices each describe a dependence that is spread out or easy to replace. The test is not whether Kodiak relies on someone, but whether losing that someone could hurt it severely in the near term.",
+      "text": "The answer is \"It buys a key chemical from the only supplier licensed to make it.\" A concentration is disclosed when it leaves the entity open to a severe impact in the near term, and such an event is at least reasonably possible.\n\n**Its key component comes from one supplier, but many others offer it at similar prices.** Kodiak could easily switch suppliers, so losing this one would not cause severe harm.\n\n**Its customers number in the thousands, and none provides more than 1% of revenue.** No single customer matters much, so this is not a concentration.\n\n**It sells in 40 countries, and no country provides more than 5% of revenue.** Trouble in any one country would touch only a small share of sales.\n\n**It buys a key chemical from the only supplier licensed to make it.** This is the answer. Kodiak has no other source, so losing this one could severely disrupt operations.",
       "followups": [
         "Is losing any customer always reasonably possible?",
         "What should Kodiak's concentration note say?",
         "Does a large customer always require disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00161.mcq-concept.v1",
+      "id": "MCQ-FAR-00161.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the concentrations disclosure, one of the four kinds of disclosure ASC 275 requires about risks and uncertainties.\n\nThe idea: some businesses depend heavily on one customer, one supplier, one region, or one union contract. If that one thing goes away, the business could suffer badly, and nothing in the balance sheet shows the exposure. The concentrations disclosure warns readers about it.\n\nThe rule: an entity discloses a concentration when all of these are true:\n\n1. The concentration exists at the balance sheet date.\n2. It makes the entity vulnerable to the risk of a near-term severe impact.\n3. It is at least reasonably possible that the events that could cause the severe impact will occur in the near term.\n\nCommon examples are one customer providing a large share of revenue, a single-source supplier for a key component, operations concentrated in one region, and a workforce covered by one union contract.\n\nApplied to Kodiak's four situations, only the licensed chemical fails to have a ready substitute. If the only licensed maker stops supplying it, Kodiak has nowhere else to go, so the impact could be severe. A single supplier with many alternatives at similar prices is easy to replace, and thousands of small customers or 40 small markets spread the risk instead of concentrating it. So the sole licensed supplier is the concentration to disclose. See [Risks and Uncertainties (ASC 275)](/far/financial-statement-presentation/notes-to-financial-statements#risks-and-uncertainties-asc-275).",
+      "text": "Some businesses depend heavily on one customer, supplier, region, or union contract. The balance sheet does not show that risk, so the notes do.\n\nASC 275 requires disclosure when:\n\n1. The concentration exists at the balance sheet date.\n2. It makes the entity vulnerable to a near-term severe impact.\n3. It is at least reasonably possible that the events causing the impact will occur in the near term.\n\nThe test is not just whether Kodiak relies on someone. It is whether losing them could hurt it severely. Only the sole licensed supplier cannot be replaced. See [Risks and Uncertainties (ASC 275)](/far/financial-statement-presentation/notes-to-financial-statements#risks-and-uncertainties-asc-275).",
       "followups": [
         "What are the other three ASC 275 disclosures?",
         "What does a labor concentration disclosure include?",
         "Where are concentrations of credit risk disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00161.mcq-explain-choices": 1,
-    "MCQ-FAR-00161.mcq-concept": 1,
+    "MCQ-FAR-00161.mcq-explain-choices": 2,
+    "MCQ-FAR-00161.mcq-concept": 2,
     "MCQ-FAR-00161.mcq-remember": 1
   }
 }

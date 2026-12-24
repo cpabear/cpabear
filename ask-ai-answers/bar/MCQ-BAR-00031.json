@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00031.mcq-concept.v1",
+      "id": "MCQ-BAR-00031.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests net leverage, the ratio of net debt to EBITDA.\n\nThe idea behind net debt is simple: a company could use the cash it holds to pay down debt today, so lenders often measure leverage on debt less cash. Like EBITDA, net debt has no GAAP definition. Each agreement spells it out, and the details move the ratio:\n\n- **Which debt counts.** Definitions usually include both the current and the noncurrent portions of borrowings, and some add finance lease liabilities.\n- **Which cash counts.** Many subtract only unrestricted cash, since cash set aside for a specific purpose cannot repay the loan.\n\nPolar's agreement includes all borrowings and subtracts only unrestricted cash:\n\n| Item | Amount |\n|---|---:|\n| Current portion of long-term debt | $300,000 |\n| Long-term debt, less current portion | 2,400,000 |\n| Less: unrestricted cash and cash equivalents | (450,000) |\n| Net debt | $2,250,000 |\n| EBITDA ($420,000 + $90,000 + $140,000 + $250,000) | $900,000 |\n| Net debt ÷ EBITDA | 2.50x |\n\nThe $90,000 of restricted cash stays out because the agreement subtracts only unrestricted cash. On total debt, Polar's leverage would be 3.00x, right at the limit, so the definition decides how much room Polar has. That is why the answer is 2.50x. See [Net Debt and Net Leverage](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#net-debt-and-net-leverage).",
+      "text": "Net debt is debt minus cash, since a company could use its cash to pay debt. **Net leverage** is net debt divided by EBITDA.\n\nNet debt has no GAAP definition, so read the agreement for:\n\n- **Which debt counts.** Usually both current and noncurrent borrowings.\n- **Which cash counts.** Often only unrestricted cash, because restricted cash cannot repay the loan.\n\nThese details can decide whether a company meets its limit.\n\nSee [Net Debt and Net Leverage](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#net-debt-and-net-leverage).",
       "followups": [
         "Why does holding more cash widen the gap between the ratios?",
         "What if the restricted cash were released next year?",
         "How does net leverage compare across companies with different cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00031.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00031.mcq-explain-choices": 1,
-    "MCQ-BAR-00031.mcq-concept": 1,
+    "MCQ-BAR-00031.mcq-concept": 2,
     "MCQ-BAR-00031.mcq-steps": 1
   }
 }

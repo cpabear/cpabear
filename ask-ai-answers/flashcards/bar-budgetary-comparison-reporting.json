@@ -6,9 +6,9 @@
       "hash": "be085e02aa97",
       "answers": [
         {
-          "id": "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-plain.v1",
+          "id": "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-plain.v2",
           "preset": "card-plain",
-          "text": "When a city council votes on a budget, the vote is a legal limit and not only a plan. So the report should show whether the city kept to it.\n\nBut there is something to check only where such a limit exists. The general fund always has one, and it pays for everyday services, so it is always shown.\n\nA large fund for one purpose, such as a gasoline tax for roads, is shown too if the council adopts a budget for it every year. If its money is spent under multi-year grant terms with no yearly budget vote, there is no yearly limit to compare with.",
+          "text": "A legally adopted budget limits spending, so the report shows whether it was followed. That only works where such a limit exists.\n\nThe general fund is shown. A major special revenue fund is shown only if it has an annual adopted budget. A multi-year grant fund without one is not.",
           "followups": [
             "Why is a capital projects fund left out?",
             "What makes a budget legally adopted?",
@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-example.v1",
+          "id": "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-example.v2",
           "preset": "card-example",
-          "text": "Koala City looks at five governmental funds for Year 2:\n\n- **General Fund:** needs a comparison.\n- **Street tax fund**, a major special revenue fund whose budget the council adopts each year: needs one.\n- **Housing grant fund**, a major special revenue fund that runs on a three-year grant and has no annual budget: none needed.\n- **Museum fund**, a nonmajor special revenue fund with an annual budget: none needed.\n- **City Hall construction fund**, a major capital projects fund: none needed.\n\nSo the city presents two schedules. The third and fourth funds each meet half of the test, one by being major and the other by having an annual budget, and half is not enough.",
+          "text": "Koala City's General Fund needs a comparison. So does its street tax fund, a major special revenue fund with an annual budget.\n\nA major housing grant fund with no annual budget needs none. Neither does a nonmajor museum fund with a budget, or a major capital projects fund. So Koala presents two comparisons.",
           "followups": [
             "What if the museum fund became major next year?",
             "Would a debt service fund with a budget need one?",
@@ -43,8 +43,8 @@
         }
       ],
       "versions": {
-        "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-plain": 1,
-        "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-example": 1,
+        "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-plain": 2,
+        "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-example": 2,
         "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-matters": 1
       }
     },

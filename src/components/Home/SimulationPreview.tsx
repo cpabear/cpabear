@@ -3,6 +3,7 @@ import Link from "@docusaurus/Link";
 import { ArrowRight, Check, ClipboardList, FileText, RotateCcw, X } from "lucide-react";
 import { ShimmerBorder } from "@site/src/components/magicui/shimmer-border";
 import { SectionPicker } from "./HeroInteractive";
+import SectionCode from "@site/src/components/SectionCode";
 import { SESSION_PATH } from "@site/src/components/Practice/session";
 import { SectionHeading, sectionById, useHomeContent, type SectionId } from "./shared";
 import { SIMULATIONS, type Simulation } from "./simulations";
@@ -219,7 +220,7 @@ export default function SimulationPreview() {
         >
           <ClipboardList size={18} aria-hidden="true" />
           <span>
-            Practice {simulations[section]} {section.toUpperCase()} simulations
+            Practice {simulations[section]} <SectionCode>{section.toUpperCase()}</SectionCode> simulations
           </span>
           <ArrowRight size={18} className={styles.connectorArrow} aria-hidden="true" />
         </Link>

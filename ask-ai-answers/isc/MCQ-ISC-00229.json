@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00229.mcq-concept.v1",
+      "id": "MCQ-ISC-00229.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what `BETWEEN` includes.\n\nIn plain English, \"between 7,000 and 18,000\" could go either way: some people mean strictly inside, others mean including the ends. SQL settles it. `BETWEEN x AND y` means greater than or equal to x **and** less than or equal to y, so both endpoints are included. It is shorthand for:\n\n```sql\nWHERE Amount >= 7000 AND Amount <= 18000\n```\n\nApplied to Bear Co.'s invoices:\n\n| Invoice | Amount | In range? |\n|---:|---:|---|\n| 5001 | $12,000 | Yes |\n| 5002 | $45,000 | No |\n| 5003 | $18,000 | Yes, the upper endpoint |\n| 5004 | $9,500 | Yes |\n| 5005 | $30,000 | No |\n| 5006 | $7,000 | Yes, the lower endpoint |\n| 5007 | $4,000 | No |\n| 5008 | $6,000 | No |\n\nFour invoices total $12,000 + $18,000 + $9,500 + $7,000 = $46,500, which is why that is the answer. The query has no status test, so paid invoice 5001 counts.\n\nThe same inclusiveness has another side on dates. If a date column stores a time, `BETWEEN '2026-12-01' AND '2026-12-31'` ends at the first instant of December 31, so an invoice stamped 2:30 p.m. that day is dropped. That is why the chapter recommends the half-open form, `InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'`, for date ranges. See [IN, BETWEEN, and LIKE](/isc/data-management/sql-queries#in-between-and-like).",
+      "text": "`BETWEEN x AND y` means `>= x AND <= y`, so **both ends are included**.\n\nHere the query has no status test, so the paid invoice 5001 counts too.\n\nThe same rule can trap you on dates that store a time. `BETWEEN '2026-12-01' AND '2026-12-31'` stops at the start of December 31. The safer form is `>= '2026-12-01' AND < '2027-01-01'`. See [IN, BETWEEN, and LIKE](/isc/data-management/sql-queries#in-between-and-like).",
       "followups": [
         "Would invoice 5006 drop out if dates carried times?",
         "How is IN different from BETWEEN?",
         "What does LIKE match that BETWEEN cannot?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00229.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-ISC-00229.mcq-explain-choices": 1,
-    "MCQ-ISC-00229.mcq-concept": 1,
+    "MCQ-ISC-00229.mcq-concept": 2,
     "MCQ-ISC-00229.mcq-steps": 1
   }
 }

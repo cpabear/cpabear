@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00563.mcq-concept.v1",
+      "id": "MCQ-TCP-00563.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from the chapter: the 80% limit on NOL deductions and the required annual payment for estimated tax.\n\nIn plain English, estimated tax must cover the lesser of this year's tax and last year's tax, for a corporation that is not large. To know this year's tax, first work out how much the NOL can actually shelter. A post-2017 NOL never shelters all of a year's income, so some tax remains to be paid in installments.\n\nThe rules:\n\n- An NOL that arose after 2017 can offset at most 80% of taxable income before the NOL deduction.\n- The required annual payment is the lesser of 100% of the current year's tax or 100% of the prior year's tax, if the prior year was a full 12-month year with a positive tax. Each installment is 25% of it.\n\n| Polar's 2026 | Amount |\n|---|---:|\n| Taxable income before the NOL | $500,000 |\n| NOL deduction (80%) | (400,000) |\n| Taxable income | $100,000 |\n| Current-year tax at 21% | $21,000 |\n| Prior-year tax | 30,000 |\n| Required annual payment (the lesser) | 21,000 |\n| Each quarterly installment | $5,250 |\n\nWhen an NOL makes this year's tax lower than last year's, the current year sets the installments. See [Required Installments](/tcp/entity-tax-planning/tax-planning-for-c-corporations#required-installments).",
+      "text": "For a corporation that is not large, the required annual payment is the lesser of this year's tax or last year's (from a full 12-month year with tax due), paid in four installments of 25%.\n\nTo find this year's tax, first apply the NOL. A post-2017 NOL offsets at most 80% of taxable income, so here it shelters $400,000 and leaves $100,000. The $21,000 tax on that is less than last year's $30,000, so it sets the installments. See [Required Installments](/tcp/entity-tax-planning/tax-planning-for-c-corporations#required-installments).",
       "followups": [
         "Why does a large NOL still leave some tax?",
         "How long will Polar take to use the rest of its NOL?",
         "Could the annualized method lower Polar's early installments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00563.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00563.mcq-explain-choices": 1,
-    "MCQ-TCP-00563.mcq-concept": 1,
+    "MCQ-TCP-00563.mcq-concept": 2,
     "MCQ-TCP-00563.mcq-steps": 1
   }
 }

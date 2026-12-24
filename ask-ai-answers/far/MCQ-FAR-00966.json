@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00966.mcq-concept.v1",
+      "id": "MCQ-FAR-00966.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a point from the review checklist: a journal total is not always a rollforward line. Each line of a rollforward comes from its own source, and when a journal mixes transactions, its total is split into the parts that affect the account.\n\nKodiak's purchases journal records every purchase on account, $742,000. That total feeds the accounts payable rollforward in full, because every item in it created a payable. But only part of it is inventory:\n\n| Purchase | Payables rollforward | Inventory rollforward |\n|---|---:|---:|\n| Merchandise | $700,000 | $700,000 |\n| Office supplies | 12,000 | |\n| Delivery van | 30,000 | |\n| **Total** | **$742,000** | **$700,000** |\n\nThe supplies go to supplies or expense, and the van to equipment, where it would show up in the PP&E rollforward as an addition.\n\nThe inventory rollforward then runs:\n\n| Inventory | Amount |\n|---|---:|\n| Balance, January 1 | $95,000 |\n| Add: merchandise purchases | 700,000 |\n| Less: returns to vendors | (9,000) |\n| Less: cost of goods sold | (676,000) |\n| Balance, December 31 | $110,000 |\n\nCost of goods sold is the only unknown, and the ending balance is supported by the records and a well-controlled count, so it comes to $676,000. See [Review Checklist](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
+      "text": "A journal total is not always a rollforward line. When a journal mixes transactions, use only the part that affects the account you are rolling forward.\n\nAll $742,000 of purchases created accounts payable, but only the merchandise is inventory:\n\n| Purchase | Payables rollforward | Inventory rollforward |\n|---|---:|---:|\n| Merchandise | $700,000 | $700,000 |\n| Office supplies | 12,000 | |\n| Delivery van | 30,000 | |\n| **Total** | **$742,000** | **$700,000** |\n\nSo inventory goes up by $700,000 and down by returns and cost of goods sold. The count and records support the ending balance, which leaves cost of goods sold as the only unknown. See [Review Checklist](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
       "followups": [
         "Why must every rollforward line come from a source?",
         "How would the van appear in the PP&E rollforward?",
         "What if the count had been $2,000 below the records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00966.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00966.mcq-explain-choices": 1,
-    "MCQ-FAR-00966.mcq-concept": 1,
+    "MCQ-FAR-00966.mcq-concept": 2,
     "MCQ-FAR-00966.mcq-steps": 1
   }
 }

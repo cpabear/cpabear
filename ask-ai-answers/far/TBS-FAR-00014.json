@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00014",
+  "hash": "7a698042d69f",
+  "answers": [
+    {
+      "id": "TBS-FAR-00014.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A not-for-profit classifies cash flows like a business, except that gifts donors restrict to long-term purposes are financing inflows.\n\n- **Long-term restrictions.** Cash for an endowment or for buying long-lived assets is financing. Buying the asset is still investing.\n- **Other gifts.** Unrestricted gifts, gifts restricted to programs, and board-designated gifts are operating.\n- **Donated securities.** If the gift has no donor restriction and the securities are sold almost immediately, with no limits of its own on selling, the cash is operating.\n- **Noncash gifts.** A donated building is disclosed, not shown as a cash flow.\n\nUnder the indirect method, operating cash starts from the change in net assets and removes noncash items and financing gifts. Here, each gift's donor terms decide its class. See [Statement of Cash Flows](/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows).",
+      "followups": [
+        "How do board designations affect cash flow classification?",
+        "Why are donated buildings disclosed rather than reported as cash?",
+        "Where is interest paid reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00014.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Endowment and pianos (first table, B2, B4).** The Controller's Notes show donors restricted the Lindgren gift to an endowment and the Ellery gift to pianos. Both are Financing activities.\n2. **Whitley and Hargrove (B3, B6).** Whitley limits cash to a program season, and only the board set Hargrove's gift aside. Both are Operating activities.\n3. **Piano purchase (B5).** Buying equipment is Investing activities, even though a restricted gift paid for it.\n4. **Annex (B7).** No cash moved: Noncash investing and financing activity (disclosed).\n5. **Donated shares (B8).** They were unrestricted and sold within days, so the cash is Operating activities.\n6. **Operating cash (second table, B2).** Start with the $1,180,000 change in net assets and add $145,000 depreciation. Remove the noncash gains, $62,000 and $18,000. Remove the gifts that are financing or noncash: $250,000, $120,000, and $600,000. Then subtract the $25,000 receivable increase, and add the $12,000 payables increase, $4,000 prepaid decrease, and $9,000 advance tuition increase. The result is $275,000.\n7. **Financing cash (B3).** Add the two long-term gifts and subtract mortgage principal: $250,000 + $120,000 - $80,000 = $290,000.\n8. **Cash for current use (B4).** From total cash, remove the endowment gift and the unspent piano money: $750,000 - $250,000 - $25,000 = $475,000.",
+      "followups": [
+        "Why is the realized gain subtracted in operating activities?",
+        "Why does the Whitley cash stay in cash equivalents?",
+        "Why is the donated building subtracted in operating activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00014.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Statement of Activities.** Take the change in net assets as your starting point for operating cash. The note below it separates cash investment income from gains and gives depreciation and interest paid. Decide which of those involve no cash or belong outside operations.\n\n**Controller's Notes.** Each dated item matches a row in the first table. For every gift, ask whether a donor, or only the board, limited it, and to what purpose. For the donated shares, note how soon they were sold and any limits on selling. The August sale, the purchases, and the principal payments help you place items in the right section.\n\n**Selected Balances.** Use the changes in receivables, prepaids, payables, and advance tuition for operating cash. The cash line is where the last amount starts. Investments and equipment balances can be skipped.",
+      "followups": [
+        "Which restrictions make a gift a financing inflow?",
+        "How does the indirect method treat noncash gifts?",
+        "What cash is shown apart from cash equivalents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00014.tbs-concept": 1,
+    "TBS-FAR-00014.tbs-steps": 1,
+    "TBS-FAR-00014.tbs-exhibits": 1
+  }
+}

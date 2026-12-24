@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00343.mcq-concept.v1",
+      "id": "MCQ-BAR-00343.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes a hedge \"natural.\" A natural hedge matches revenues and expenses, or assets and liabilities, in the same foreign currency so that their changes in value offset. It uses the business itself, not a financial contract.\n\nThe idea: Kodiak's risk comes from having euro revenue but dollar costs. When the euro falls, its revenue shrinks in dollars and nothing on the cost side moves to soften the blow. If some of its costs were in euros, they would shrink too.\n\n| Setup | When the euro falls |\n|---|---|\n| Euro revenue, dollar costs | Revenue shrinks in dollars and costs do not, so the whole drop hits profit |\n| Euro revenue, some euro costs | Revenue and costs both shrink in dollars, so part of the drop is offset |\n\nThe chapter lists three currency strategies: forward contracts, currency options, and natural hedges. All three can reduce Kodiak's exposure, but only the natural hedge is built from operations; forwards and options are derivatives with a counterparty. Invoicing customers in dollars is not a hedge at all, since it shifts the risk to the customers.\n\nOf the four choices, only buying materials from European suppliers, payable in euros, creates euro outflows to set against Kodiak's euro inflows. See [Currency Risk](/bar/business-analysis-prospective/risk-management#currency-risk).",
+      "text": "A **natural hedge** matches revenues and costs, or assets and liabilities, in the same foreign currency. Their changes in value offset, with no financial contract.\n\nKodiak earns euros but pays costs in dollars. When the euro falls, revenue shrinks in dollars and costs do not. Adding euro costs means both shrink, which offsets part of the loss. See [Currency Risk](/bar/business-analysis-prospective/risk-management#currency-risk).",
       "followups": [
         "How does a currency option protect against a falling euro?",
         "Could borrowing in euros create a natural hedge?",
         "What does a forward contract lock in?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00343.mcq-explain-choices": 1,
-    "MCQ-BAR-00343.mcq-concept": 1,
+    "MCQ-BAR-00343.mcq-concept": 2,
     "MCQ-BAR-00343.mcq-remember": 1
   }
 }

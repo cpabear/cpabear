@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00066",
+  "hash": "3d164e7f4506",
+  "answers": [
+    {
+      "id": "TBS-AUD-00066.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A data analytic is only as good as its data. The auditor must get the whole population from the right source, check it is complete, and clean it without changing what it means.\n\n- **Request.** Use system data with documented query parameters, all records, the fields to join on, and text for identifiers.\n- **Completeness.** Agree the file to system control totals, and reconcile it to the ledger.\n- **Preparation.** Convert formats and remove non-records, documenting each step.\n- **Preservation.** Keep real records and meaningful blanks.\n\nYelverton's test for fictitious or former employees depends on every payment being present. See [Requesting Data](/aud/audit-evidence-and-procedures/audit-data-analytics#requesting-data).",
+      "followups": [
+        "Why must the data be reconciled to the ledger?",
+        "What is a data dictionary?",
+        "How do analytics support tests of details?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00066.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "In the request:\n\n1. **Source (B2).** Use an extract by IT from the payroll system, with parameters documented; a manager's spreadsheet can be altered.\n2. **Records (B3).** Take every Year 2 payment, including off-cycle runs, voids and reversals. Filtering could drop the suspicious ones.\n3. **Fields (B4).** Join the payroll register and HR master by employee ID, with status dates and bank accounts.\n4. **Format (B5).** Ask for delimited text with ID and bank account as text, plus a data dictionary.\n5. **Completeness (B6).** Get the system's own record count and gross pay total, using the same parameters.\n\nFor the amounts:\n\n6. **Records (B2).** The Extraction Log shows 41,318 lines, and each of the 26 pay runs adds one header line. The difference, 41,292, is the number of payment records.\n7. **Gross pay paid (B3).** Start with wages expense, remove the Year 2 ending accrual not yet paid, and add the Year 1 accrual paid in Year 2: $30,869,500 - $1,011,400 + $948,200 = $30,806,300.\n8. **Difference (B4).** Compare the implied pay with the file's gross pay: $30,806,300 - $30,746,300 = $60,000.\n\nFor the profile notes:\n\n9. **Headers (B2).** Remove the rows, document it, and agree the rest to the control totals.\n10. **IDs, dates, spaces (B3, B4, B7).** Convert or reformat so values match across files, and document each step. Otherwise joins and comparisons fail.\n11. **Negative pay (B5).** Keep the records and flag them; they are real and in the control totals.\n12. **Blank termination dates (B6).** Leave these as they are, because a blank shows the employee was still employed at year end.\n13. **Manual checks (B8).** Obtain the missing payments and add them to the population, since they carry higher risk.",
+      "followups": [
+        "Why not ask payroll to fix the file?",
+        "Why can't a small difference be ignored?",
+        "What does the shared bank account test find?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00066.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Analytic Plan.** This says what the data must support. Use its tests to choose the source, records, fields, and format, and to judge how each profile note could affect a test.\n\n**Extraction Log.** Use the line count and pay runs for the record count. Use wages expense, the two accruals, and the file's gross pay for the other amounts. The control report helps judge completeness. The note under the table explains how the accruals relate to expense.\n\n**Data Profile Notes.** Each note is one row of the third table, plus the header lines from the Extraction Log. For each, ask whether it is a format problem, a real record, meaningful, or missing data.",
+      "followups": [
+        "How do accruals change wages expense?",
+        "What should control totals match?",
+        "Why do data formats matter when joining files?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00066.tbs-concept": 1,
+    "TBS-AUD-00066.tbs-steps": 1,
+    "TBS-AUD-00066.tbs-exhibits": 1
+  }
+}

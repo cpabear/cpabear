@@ -3,33 +3,33 @@
   "hash": "b589d1927456",
   "answers": [
     {
-      "id": "MCQ-BAR-01086.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01086.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As negative unassigned fund balance.\" The library fund's spending ran past every resource restricted, committed, and assigned to library operations, and a deficit with no constraint behind it is reported as unassigned.\n\n**As negative unassigned fund balance.** This is the answer. Only the General Fund reports a positive unassigned fund balance. Any other governmental fund can report unassigned fund balance only as a negative amount, and this is exactly the case that produces one: expenditures for a purpose exceeded the resources restricted, committed, and assigned to that purpose. The fund reports zero restricted, committed, and assigned, and unassigned of negative $25,000.\n\n**As negative restricted fund balance.** The restricted resources have been spent, so restricted fund balance is zero. A restriction limits how existing resources may be used; once they are gone, there is nothing left to restrict, and the spending beyond them has no constraint behind it.\n\n**As negative assigned fund balance.** In a fund other than the General Fund, assigned serves as the residual classification, but only while the residual is positive. When the residual turns negative, it is reported as negative unassigned fund balance.\n\n**As a reduction of the General Fund's balance.** Each fund reports its own fund balance, so the deficit stays in the library fund. The General Fund's balance would change only if it transferred resources to cover the deficit.\n\nThe General Fund's $1,400,000 of unassigned fund balance is there to distract. It does not change how the library fund reports its own deficit.",
+      "text": "The answer is as negative unassigned fund balance. Spending exceeded every resource restricted, committed, and assigned to the library.\n\n**As negative unassigned fund balance.** This is the answer. Outside the General Fund, unassigned can only be negative, and overspending for a purpose causes it.\n\n**As negative restricted fund balance.** The restricted resources are gone, so restricted is zero. It cannot go negative.\n\n**As negative assigned fund balance.** Assigned is the residual in other funds only while it is positive.\n\n**As a reduction of the General Fund's balance.** Each fund reports its own balance. The General Fund changes only if it transfers resources.",
       "followups": [
         "How would a General Fund transfer eliminate the deficit?",
         "Can a capital projects fund report positive unassigned?",
         "What is assigned used for in a special revenue fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01086.mcq-concept.v1",
+      "id": "MCQ-BAR-01086.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how unassigned fund balance works differently in the General Fund and in every other governmental fund.\n\nThe idea: the General Fund is the catch-all, so money with no constraint at all naturally lives there. Every other governmental fund exists for a purpose, so whatever positive balance it holds is at least assigned to that purpose. That leaves only one way for a non-General fund to show unassigned fund balance: as a negative number, when it has spent more than it had for its purpose.\n\nThe rule:\n\n| Fund | Residual classification | Unassigned can be |\n|---|---|---|\n| General Fund | Unassigned | Positive or negative |\n| Other governmental funds | Assigned, while positive | Negative only |\n\nA deficit arises when expenditures for a purpose exceed the resources restricted, committed, and assigned to that purpose. Restricted, committed, and assigned balances cannot go below zero, because they describe constraints on resources the fund still has. The shortfall is reported as negative unassigned fund balance.\n\nPolar's library fund used up all its restricted, committed, and assigned resources and spent $25,000 more. Its balance sheet reports those three classifications at zero and unassigned fund balance of negative $25,000. The General Fund's $1,400,000 stays in the General Fund; it does not absorb another fund's deficit unless it actually transfers resources. See [Unassigned](/bar/governmental-transactions-and-items/fund-balances-and-components#unassigned).",
+      "text": "Unassigned works differently by fund:\n\n| Fund | Unassigned can be |\n|---|---|\n| General Fund | Positive or negative |\n| Other governmental funds | Negative only |\n\nOther governmental funds exist for a purpose, so a positive balance is at least assigned. A deficit arises when spending for a purpose exceeds the resources restricted, committed, and assigned to it. Those three drop to zero, and the shortfall is negative unassigned. The General Fund's own unassigned balance does not absorb this deficit. See [Unassigned](/bar/governmental-transactions-and-items/fund-balances-and-components#unassigned).",
       "followups": [
         "Why can't restricted fund balance go below zero?",
         "What other classifications can a special revenue fund use?",
         "Would the deficit appear in government-wide net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01086.mcq-explain-choices": 1,
-    "MCQ-BAR-01086.mcq-concept": 1,
+    "MCQ-BAR-01086.mcq-explain-choices": 2,
+    "MCQ-BAR-01086.mcq-concept": 2,
     "MCQ-BAR-01086.mcq-remember": 1
   }
 }

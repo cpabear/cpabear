@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00329.mcq-concept.v1",
+      "id": "MCQ-FAR-00329.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how property taxes are recognized when a company's fiscal year differs from the tax year.\n\nIn plain English: a property tax bill pays for a year of the taxing authority's calendar. Whatever month the bill is paid, its cost belongs to the months it covers. When a company's own year straddles two tax years, its expense combines part of each bill.\n\nThe rule: property taxes are accrued **ratably over the fiscal year of the taxing authority**, month by month over the period for which they are levied. A payment made before those months pass is a prepaid asset, and months that pass before payment are accrued as a liability.\n\nApplied to Panda's fiscal year ended June 30, Year 2:\n\n| Months in Panda's fiscal year | Tax bill | Share | Expense |\n|---|---:|---:|---:|\n| July to December, Year 1 | $30,000 | 6/12 | $15,000 |\n| January to June, Year 2 | 36,000 | 6/12 | 18,000 |\n| Total | | | $33,000 |\n\nPanda paid each bill on March 1. The Year 2 payment of $36,000 covers the whole calendar year, so at June 30, Year 2, the $18,000 for July through December, Year 2, is still prepaid. Property tax expense is $33,000, not the $36,000 paid. See [Property Taxes](/far/liabilities/current-liabilities-and-contingencies#property-taxes).",
+      "text": "Property taxes are accrued **ratably over the fiscal year of the taxing authority**. A payment made before those months pass is a prepaid asset. Months that pass before payment are accrued as a liability.\n\nA company whose fiscal year straddles two tax years takes part of each bill. When each bill was paid does not change the expense.\n\nSee [Property Taxes](/far/liabilities/current-liabilities-and-contingencies#property-taxes).",
       "followups": [
         "What entry records the March 1, Year 2, payment?",
         "When would Panda report property taxes payable instead?",
         "What is the monthly expense from January, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00329.mcq-steps.v1",
+      "id": "MCQ-FAR-00329.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the tax year.** Grizzly County levies for each calendar year.\n2. **Identify Panda's fiscal year.** July 1, Year 1, through June 30, Year 2: six months of calendar Year 1 and six months of calendar Year 2.\n3. **Expense the Year 1 share.** $30,000 × 6/12 = $15,000 for July through December, Year 1.\n4. **Expense the Year 2 share.** $36,000 × 6/12 = $18,000 for January through June, Year 2.\n5. **Add them.** $15,000 + $18,000 = $33,000.\n6. **Check the balance sheet.** The remaining $36,000 - $18,000 = $18,000 of the Year 2 bill is prepaid at June 30, Year 2.\n\nThe answer is $33,000. On the exam, match each month of the company's fiscal year to the tax bill that covers it. When the bill was paid does not change the expense.",
+      "text": "1. **Split Panda's fiscal year.** Six months of Year 1 and six of Year 2.\n2. **Year 1 share.** $30,000 × 6/12 = $15,000.\n3. **Year 2 share.** $36,000 × 6/12 = $18,000.\n4. **Add.** $15,000 + $18,000 = **$33,000**.\n\nThe other $18,000 of the Year 2 bill is prepaid at June 30.",
       "followups": [
         "How much was prepaid at June 30, Year 1?",
         "What if Panda paid the Year 2 bill in July?",
         "What if the county's tax year ran July to June?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00329.mcq-explain-choices": 1,
-    "MCQ-FAR-00329.mcq-concept": 1,
-    "MCQ-FAR-00329.mcq-steps": 1
+    "MCQ-FAR-00329.mcq-concept": 2,
+    "MCQ-FAR-00329.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "0d63ed68af97",
   "answers": [
     {
-      "id": "MCQ-BAR-00322.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00322.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is about 12%; $9,539. With even cash flows, the IRR is the rate whose annuity factor equals $180,000 ÷ $50,000 = 3.6, which is almost exactly the 12% factor, 3.604776. NPV is measured at the 10% required return: $50,000 × 3.790787 - $180,000 = $189,539 - $180,000 = $9,539.\n\n**About 12%; $239.** The IRR is right, but the NPV is computed at 12%: $50,000 × 3.604776 - $180,000 = $239. Discounting at roughly the IRR gives an NPV near zero, which is what the IRR means. NPV is measured at the required return, 10%.\n\n**About 12%; $9,539.** This is the answer. Both measures agree: the IRR beats the 10% required return, and the NPV is positive.\n\n**About 12%; $70,000.** This NPV adds the cash flows without discounting them: 5 × $50,000 = $250,000, less $180,000. Every cash flow must be discounted at the required return before the investment is subtracted.\n\n**About 28%; $9,539.** The NPV is right, but this IRR divides one year's cash flow by the investment: $50,000 ÷ $180,000 = 27.8%. That ratio ignores the time value of money and the fact that the investment is not recovered until the end. The IRR is the rate whose annuity factor equals 3.6.\n\nThe 14% factor is there to bracket the answer. It shows the IRR is well below 14%, since 3.433081 is far from 3.6.",
+      "text": "The answer is about 12%; $9,539. The IRR's annuity factor is $180,000 ÷ $50,000 = 3.6, close to the 12% factor. NPV uses the 10% required return: $50,000 × 3.790787 - $180,000 = $9,539.\n\n**About 12%; $239.** This computes NPV at 12%, which is near the IRR, so the result is close to zero. NPV uses the required return, 10%.\n\n**About 12%; $9,539.** This is the answer: the IRR beats 10%, and the NPV is positive.\n\n**About 12%; $70,000.** This skips discounting. It takes five receipts of $50,000, or $250,000, less the $180,000 cost.\n\n**About 28%; $9,539.** The NPV is right, but $50,000 ÷ $180,000 is not the IRR. It ignores the time value of money.",
       "followups": [
         "Why does NPV at the IRR come out near zero?",
         "What would the IRR be if the investment cost $190,000?",
         "What is the project's profitability index?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00322.mcq-concept.v1",
+      "id": "MCQ-BAR-00322.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how IRR and NPV relate, and how to find each when the cash flows are even.\n\n**NPV** discounts every cash flow at the required return and subtracts the investment. It answers \"how many dollars of value does this add?\" At Grizzly's 10%: $50,000 × 3.790787 - $180,000 = $9,539.\n\n**IRR** is the discount rate that makes NPV exactly zero. It answers \"what rate does this project earn?\" When the cash flows are an even annuity, NPV is zero when:\n\n$$\\text{Annual cash flow} \\times \\text{Annuity factor} = \\text{Investment}$$\n\nSo the IRR's annuity factor is $180,000 ÷ $50,000 = 3.6. Scan the five-period factors for the one closest to 3.6:\n\n| Rate | Five-period factor | NPV |\n|---:|---:|---:|\n| 10% | 3.790787 | $9,539 |\n| 12% | 3.604776 | $239 |\n| 14% | 3.433081 | ($8,346) |\n\nThe 12% factor is just above 3.6, so the IRR is a little over 12%, where the NPV crosses zero.\n\nThe two measures must agree on accept or reject for a project like this: an IRR above the required return goes with a positive NPV at that return. Here the IRR of about 12% exceeds 10%, and the NPV is a positive $9,539. See [Internal Rate of Return (IRR)](/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr).",
+      "text": "**NPV** is the present value of the cash flows at the required return, less the investment. It shows the dollars of value added.\n\n**IRR** is the rate that makes NPV zero. With even cash flows, find the rate whose annuity factor equals:\n\n$$\\text{Annuity factor} = \\frac{\\text{Investment}}{\\text{Annual cash flow}}$$\n\nHere that is 3.6, just below the 12% factor, so the IRR is a little over 12%. For a project like this, an IRR above the required return goes with a positive NPV. See [Internal Rate of Return (IRR)](/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr).",
       "followups": [
         "How is IRR found when cash flows are uneven?",
         "Why does a higher rate lower the NPV?",
         "When can NPV and IRR rank projects differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00322.mcq-explain-choices": 1,
-    "MCQ-BAR-00322.mcq-concept": 1,
+    "MCQ-BAR-00322.mcq-explain-choices": 2,
+    "MCQ-BAR-00322.mcq-concept": 2,
     "MCQ-BAR-00322.mcq-remember": 1
   }
 }

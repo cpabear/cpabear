@@ -3,16 +3,16 @@
   "hash": "e62c60a91bd7",
   "answers": [
     {
-      "id": "MCQ-FAR-00355.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00355.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Disclose only; disclose only.\" Neither suit is recorded: the probable gain because gain contingencies are never accrued, and the loss because it is only reasonably possible.\n\n**Recognize a receivable; disclose only.** The loss half is right, but this treats the probable gain like a probable loss. A gain contingency is not recognized, however likely, until it is realized, because recording it early could recognize income that never arrives. The $400,000 judgment stays off the balance sheet.\n\n**Neither recognize nor disclose; disclose only.** The loss half is right again, but a probable gain may be disclosed. Only remote matters go undisclosed. Polar's note must take care not to mislead readers about the likelihood of collecting.\n\n**Disclose only; accrue a liability.** The gain half is right, but a loss is accrued only when it is both probable and reasonably estimable. Counsel calls the $150,000 loss reasonably possible but not probable, so it fails the first test. Having an estimate does not make up for that.\n\n**Disclose only; disclose only.** This is the answer. Polar describes the patent suit in the notes without recording a receivable, and describes the contract suit with its $150,000 estimate without recording a liability.\n\nNote the order the question asks for: the gain contingency first, then the loss contingency. Each wrong choice gets one half right and the other half wrong.",
+      "text": "The answer is \"Disclose only; disclose only.\" A gain is never accrued, and this loss is only reasonably possible.\n\n**Recognize a receivable; disclose only.** A probable gain is still not recorded until it is realized.\n\n**Neither recognize nor disclose; disclose only.** A probable gain may be disclosed. Polar should not mislead readers about the chance of collecting.\n\n**Disclose only; accrue a liability.** A loss is accrued only if it is both probable and estimable. This one is not probable, even though it has an estimate.\n\n**Disclose only; disclose only.** This is the answer. Both suits go in the notes, with nothing recorded.",
       "followups": [
         "What if the contract suit loss were probable instead?",
         "How carefully must Polar word the gain disclosure?",
         "When would Polar finally record the patent judgment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00355.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00355.mcq-explain-choices": 1,
+    "MCQ-FAR-00355.mcq-explain-choices": 2,
     "MCQ-FAR-00355.mcq-concept": 1,
     "MCQ-FAR-00355.mcq-remember": 1
   }

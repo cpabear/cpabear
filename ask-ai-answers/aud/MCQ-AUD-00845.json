@@ -3,33 +3,33 @@
   "hash": "2bfa7203ebd2",
   "answers": [
     {
-      "id": "MCQ-AUD-00845.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00845.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no, because the new maturity falls within the look-ahead period. A plan alleviates substantial doubt only if it is probable it will be implemented and probable it will mitigate the conditions within the look-ahead period. The extension will happen, but it does not get Sloth past the end of the period.\n\n**No, because the new maturity falls within the look-ahead period.** This is the answer. Sloth is a nonissuer under U.S. GAAP, so the look-ahead period runs one year after the date the statements are available to be issued: March 15, Year 2, plus one year, or March 15, Year 3. The new maturity, January 31, Year 3, is still inside that period, about six weeks before it ends, and Sloth's forecasts show it cannot repay the $6,000,000 then. With no other plan, the condition is not mitigated, and substantial doubt remains.\n\n**Yes, because the new maturity is more than one year after the balance sheet date.** January 31, Year 3, is indeed more than one year after December 31, Year 1. But that is the AS 2415 measure for an issuer's auditor. Sloth is a nonissuer, and its period runs from the date the statements are available to be issued.\n\n**Yes, because the lender has signed the extension and Sloth meets its conditions.** The signed agreement satisfies the first half of the test: it is probable the plan will be implemented. The second half fails. The plan must also mitigate the conditions within the look-ahead period, and moving a payment Sloth cannot make from May 31, Year 2, to January 31, Year 3, only delays the problem inside the period.\n\n**No, because a debt extension can never alleviate substantial doubt.** Borrowing, refinancing, and restructuring debt are standard plans the auditor evaluates, and an extension can alleviate doubt. It works when it moves the obligation beyond the look-ahead period or otherwise lets the entity meet its obligations within it. This one does neither.\n\nThe auditor's nine years of service are there to distract.",
+      "text": "The answer is no, because the new maturity falls within the look-ahead period. A plan must be probable of implementation and of mitigating the conditions within that period.\n\n**No, because the new maturity falls within the look-ahead period.** This is the answer. The period ends March 15, Year 3, and Sloth cannot pay the $6,000,000 on January 31, Year 3.\n\n**Yes, because the new maturity is more than one year after the balance sheet date.** That is the AS 2415 measure for issuers. Sloth's period runs from the date the statements are available to be issued.\n\n**Yes, because the lender has signed the extension and Sloth meets its conditions.** This shows only that the plan will probably happen. It does not show that it solves the problem.\n\n**No, because a debt extension can never alleviate substantial doubt.** An extension can work if it moves the obligation beyond the period or lets Sloth meet it.",
       "followups": [
         "What maturity date would have alleviated the doubt?",
         "What if Sloth could repay the loan in January?",
         "What must Sloth's notes say now?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00845.mcq-concept.v1",
+      "id": "MCQ-AUD-00845.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules: the test for management's plans and the look-ahead period for a nonissuer.\n\n**The test for plans.** Under ASC 205-40 and AU-C 570, management's plans alleviate substantial doubt only if both are probable:\n\n1. the plans will be effectively implemented; and\n2. once implemented, they will mitigate the conditions within the look-ahead period.\n\n**The look-ahead period.** For a nonissuer under U.S. GAAP, it is one year after the date the statements are issued or available to be issued. (An issuer's auditor under AS 2415 uses a reasonable period not to exceed one year beyond the balance sheet date.)\n\nApply both to Sloth:\n\n| Date | Event |\n|---|---|\n| December 31, Year 1 | Balance sheet date |\n| March 15, Year 2 | Statements available to be issued |\n| May 31, Year 2 | Original maturity of the $6,000,000 loan |\n| January 31, Year 3 | Extended maturity, which Sloth still cannot meet |\n| March 15, Year 3 | End of the look-ahead period |\n\nThe lender's signed agreement, with conditions Sloth meets, passes the first test. But the second fails: the new maturity still falls before March 15, Year 3, and Sloth's forecasts show it cannot pay then. Pushing the deadline from May to January without a way to meet it does not mitigate the condition within the period. With no other plan, substantial doubt remains, and Sloth's notes must say so. See [Evaluating Management's Plans](/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans).",
+      "text": "Under ASC 205-40 and AU-C 570, plans alleviate substantial doubt only if it is probable both that they will be effectively implemented and that they will mitigate the conditions within the look-ahead period. For a nonissuer under U.S. GAAP, that period is one year after the statements are issued or available to be issued.\n\nSloth's statements are available March 15, Year 2, so the period ends March 15, Year 3. The signed extension passes the first test. But the new January 31, Year 3, maturity falls inside the period, and Sloth cannot pay then. Delay alone does not mitigate, so doubt remains.\n\nSee [Evaluating Management's Plans](/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans).",
       "followups": [
         "Would the answer differ if Sloth were an issuer?",
         "How does the auditor report if the doubt remains?",
         "Why does the period run from the available-to-be-issued date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00845.mcq-explain-choices": 1,
-    "MCQ-AUD-00845.mcq-concept": 1,
+    "MCQ-AUD-00845.mcq-explain-choices": 2,
+    "MCQ-AUD-00845.mcq-concept": 2,
     "MCQ-AUD-00845.mcq-remember": 1
   }
 }

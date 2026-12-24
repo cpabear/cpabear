@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00028",
+  "hash": "ce23f4436506",
+  "answers": [
+    {
+      "id": "TBS-BAR-00028.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "In a business combination, the buyer records the assets and liabilities acquired at acquisition-date fair value. It then compares them with what it paid.\n\n- **Consideration.** Include cash and the fair value of shares on the acquisition date. Acquisition costs are excluded.\n- **Intangibles.** Recognize them apart from goodwill if they arise from legal or contractual rights or are separable. An assembled workforce stays in goodwill.\n- **Goodwill or gain.** An excess of price over net assets is goodwill. A shortfall is a bargain purchase gain, after rechecking the measurements.\n- **Asset acquisition.** Cost is spread by relative fair values, with no goodwill or gain.\n\nHarborline's two purchases show the goodwill and bargain sides. See [The Acquisition Method](/bar/technical-accounting-combinations-and-reporting/business-combinations#the-acquisition-method).",
+      "followups": [
+        "What makes a set of assets a business?",
+        "When is a contingency recognized in a business combination?",
+        "Why is a bargain purchase gain rechecked first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00028.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Consideration (B2).** Price the shares at the July 1 closing, not the signing date: $6,000,000 + 200,000 × $25 = $11,000,000.\n2. **Intangibles (B3).** Add the contract-based customer relationships and registered trade name: $1,400,000 + $900,000 = $2,300,000. The workforce stays in goodwill.\n3. **Lawsuit (B4).** Its fair value was determined, so record $250,000 even though Pinecrest had not accrued it.\n4. **Net assets (B5).** Use fair values. Assets of $11,750,000 less liabilities of $3,450,000 leave $8,300,000.\n5. **Goodwill (B6).** Goodwill is the price paid beyond the net assets acquired, so subtract one from the other: $11,000,000 - $8,300,000 = $2,700,000.\n6. **Costs (entry 1).** Legal and advisory fees are expensed, and share issue costs reduce the share proceeds. Debit Acquisition-related expense for $380,000 and Additional paid-in capital for $90,000, and credit Cash for $470,000.\n7. **Sable Creek (entry 2).** Net assets of $3,600,000 exceed the $3,200,000 price, and the recheck changed nothing. Debit Identifiable assets acquired $4,600,000. Credit Liabilities assumed $1,000,000, Cash $3,200,000 and Gain on bargain purchase $400,000.\n8. **Asset acquisition (second table, B2).** Spread the cost over the assets by relative fair values and recognize no gain, because gains on bargain purchases belong only to business combinations.",
+      "followups": [
+        "Why do acquisition costs not increase goodwill?",
+        "Why is the signing-date share price ignored?",
+        "How would contingent consideration change the price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00028.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Pinecrest Acquisition Summary.** Use the cash, the share count and the closing date to measure consideration, choosing the right share price. The $1 par is not needed for your responses.\n\n**Pinecrest Valuation Report.** Take each amount from the right column. Decide which unrecorded items are recognized separately, using the note on contracts and registration, and how to treat the lawsuit.\n\n**Acquisition Costs Paid.** This is for entry 1. Sort the payments by what each service was for.\n\n**Sable Creek Acquisition Summary.** Use the price, the two fair values and the staff's review for entry 2. The reason for the low price helps explain the result. The last task changes one assumption: that Sable Creek is not a business.",
+      "followups": [
+        "Which intangible assets are recognized apart from goodwill?",
+        "How are share issuance costs recorded?",
+        "How does an asset acquisition differ from a business combination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00028.tbs-concept": 1,
+    "TBS-BAR-00028.tbs-steps": 1,
+    "TBS-BAR-00028.tbs-exhibits": 1
+  }
+}

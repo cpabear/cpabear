@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00048",
+  "hash": "5615239163a6",
+  "answers": [
+    {
+      "id": "TBS-FAR-00048.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Commitments and contingencies are recorded or disclosed according to what has happened and what can be measured.\n\n- **Loss contingency.** Accrue a probable, estimable loss. With no best estimate, use the range's minimum. A recovery is a separate asset.\n- **Shared liability.** Accrue your own share plus your part of any share a party cannot pay.\n- **Guarantee.** Record the fair value of standing ready, even if default is remote.\n- **Unconditional purchase obligation.** Disclose the fixed amounts if the criteria are met.\n- **Firm purchase commitment.** Recognize a loss when the market price falls, except on amounts protected by firm sales.\n\nPinecrest's facts call on each of these. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
+      "followups": [
+        "How are recoveries from insurers recorded?",
+        "When is a purchase commitment only disclosed?",
+        "What is a potentially responsible party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00048.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Remediation (B2, B3).** With no best estimate, start from the minimum in the Environmental Matter Summary. Aldine's share shifts to the others, so Pinecrest bears 30% ÷ 75% = 40%. Accrue $2,000,000 × 40% = $800,000. The top is $3,200,000 × 40% = $1,280,000, so disclose $480,000 more.\n2. **Haddon (B4, B5).** The collapse predates year-end, the loss is probable, and $650,000 is most likely. Coverage is accepted, so record a receivable net of the deductible: $650,000 - $150,000 = $500,000.\n3. **Sale gain (B6).** The guarantee takes its $45,000 fair value from the proceeds: $2,100,000 - $45,000 - $1,800,000 = $255,000.\n4. **Guarantee (B7).** Three of 60 months have passed, releasing $45,000 × 3/60 = $2,250. The balance is $42,750.\n5. **Granite (B8).** Disclose fixed base prices for Years 4 to 8, not the variable surcharge: 50,000 × ($40 + $42 + $44 + $46 + $48) = $11,000,000.\n6. **Resin (B9).** The price fell $15.00 - $11.50 = $3.50. Firm sales protect 5,000 gallons, so the loss is 15,000 × $3.50 = $52,500.",
+      "followups": [
+        "Why is the insurance not netted against the liability?",
+        "Why is the surcharge left out of the Granite amount?",
+        "Why does a sales contract shield a purchase loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00048.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Environmental Matter Summary.** It is for the two environmental rows. Use the cost range, each company's share, and Aldine's liquidation. Note whether payment timing is fixed, which bears on discounting.\n\n**Litigation and Insurance.** It is for the Haddon rows. Use counsel's likelihood and estimates, the event date, and the insurer's acceptance, deductible, and limit.\n\n**Division Sale Summary.** It is for the gain and guarantee rows. Note the cash, carrying amount, fair value of the guarantee, term, and policy. Decide what the low default risk changes.\n\n**Purchase Agreements.** For Granite, use the yearly base prices and decide which years remain and whether the surcharge counts. For resin, compare contract and market prices and note the gallons tied to firm sales contracts.",
+      "followups": [
+        "How is a shared cleanup cost allocated?",
+        "Does a remote default remove a guarantee liability?",
+        "When are purchase commitment losses recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00048.tbs-concept": 1,
+    "TBS-FAR-00048.tbs-steps": 1,
+    "TBS-FAR-00048.tbs-exhibits": 1
+  }
+}

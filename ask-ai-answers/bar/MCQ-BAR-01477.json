@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01477.mcq-concept.v1",
+      "id": "MCQ-BAR-01477.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests where goodwill and other intangible impairment losses appear in the income statement.\n\nReaders should be able to see a goodwill write-off on its own line, and they should see it beside the business it came from. When that business is reported as a discontinued operation, its goodwill loss goes with the rest of its results, so continuing operations show only what the company keeps.\n\nThe rules:\n\n| Item | Presentation |\n|---|---|\n| Goodwill | A separate line item on the balance sheet |\n| Goodwill impairment losses | A separate line item within continuing operations, unless associated with a discontinued operation |\n| Other intangible assets | Impairment losses within continuing operations |\n| Notes | Changes in goodwill by reportable segment, the facts and amounts of any impairment, indefinite-lived intangibles by major class |\n\nApplied to Bear: the retail unit continues, so its $400,000 goodwill loss is the goodwill impairment line in continuing operations. The furniture unit is a discontinued operation, so its $250,000 goodwill loss is reported within the results of discontinued operations. The $150,000 trade name loss is in continuing operations too, but as an impairment of another intangible, not on the goodwill line. The answer is $400,000.\n\nSee [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure) in the chapter.",
+      "text": "Goodwill impairment losses get their own line within continuing operations. The exception is goodwill tied to a discontinued operation, whose loss is reported with that operation's results.\n\nLosses on other intangibles, such as a trade name, are also in continuing operations, but not on the goodwill line.\n\nSo of Bear's three losses, only the retail unit's $400,000 counts. See [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure).",
       "followups": [
         "Can goodwill be combined with other intangibles on the balance sheet?",
         "What do the notes disclose about changes in goodwill?",
         "Is a goodwill impairment ever reported as an extraordinary item?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01477.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01477.mcq-explain-choices": 1,
-    "MCQ-BAR-01477.mcq-concept": 1,
+    "MCQ-BAR-01477.mcq-concept": 2,
     "MCQ-BAR-01477.mcq-steps": 1
   }
 }

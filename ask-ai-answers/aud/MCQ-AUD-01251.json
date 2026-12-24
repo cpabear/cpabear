@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01251.mcq-concept.v1",
+      "id": "MCQ-AUD-01251.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two decisions a CPA makes when an examination of compliance finds material noncompliance: what type of opinion to give, and what to give it on.\n\n**The type of opinion** follows the same logic as an audit opinion:\n\n| Situation | Opinion |\n|---|---|\n| Complied in all material respects | Unmodified |\n| Material noncompliance that is not pervasive | Qualified: \"except for the noncompliance described ..., the entity complied, in all material respects ...\" |\n| Material and pervasive noncompliance | Adverse: \"the entity did not comply ...\" |\n| Cannot obtain sufficient appropriate evidence | Qualified or disclaimer |\n\n**The object of the opinion.** In an examination, the practitioner requests a written assertion from the responsible party. When there is no material noncompliance, the report may address either compliance or the assertion. When material noncompliance exists, the practitioner reports directly on compliance, the subject matter, not on the assertion.\n\nPolar's assertion says it complied in all material respects, but one of its twelve monthly reports had understated figures, noncompliance that is material but not pervasive, and management will not change the assertion. So the opinion is qualified, and it is expressed directly on Polar's compliance. An emphasis paragraph on an unmodified opinion is no substitute for modifying it. See [Modified Opinions on Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance#modified-opinions-on-compliance).",
+      "text": "An examination that finds material noncompliance raises two questions: what opinion, and on what?\n\n| Situation | Opinion |\n|---|---|\n| Complied in all material respects | Unmodified |\n| Material, not pervasive noncompliance | Qualified (\"except for ...\") |\n| Material and pervasive noncompliance | Adverse |\n| Cannot obtain sufficient appropriate evidence | Qualified or disclaimer |\n\nA report with no material noncompliance may address either compliance or management's assertion. With material noncompliance, the practitioner reports **directly on compliance**, not the assertion. Polar's understated monthly report is material but not pervasive, so the opinion is qualified on compliance itself. An emphasis paragraph cannot replace a modification. See [Modified Opinions on Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance#modified-opinions-on-compliance).",
       "followups": [
         "What does management's written assertion state?",
         "When does a compliance examination end in an adverse opinion?",
         "How does a scope limitation change the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01251.mcq-explain-choices": 1,
-    "MCQ-AUD-01251.mcq-concept": 1,
+    "MCQ-AUD-01251.mcq-concept": 2,
     "MCQ-AUD-01251.mcq-remember": 1
   }
 }

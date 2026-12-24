@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00538.mcq-concept.v1",
+      "id": "MCQ-TCP-00538.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the corporate capital loss carryover rules, which differ from both the NOL rules and the individual capital loss rules.\n\nIn plain English, a corporation's capital losses live in their own box: they can offset only capital gains. When a year ends with a net capital loss, the corporation first looks back for capital gains it already paid tax on and claims a refund, then looks forward for gains to come.\n\nThe rules:\n\n- A net capital loss is carried **back 3 years**, to the earliest year first, then **forward 5 years**.\n- It offsets only capital gains, never ordinary income.\n- A carryforward is used as a short-term capital loss, whatever its original character.\n\n| Year | Capital gain | Loss used |\n|---|---:|---:|\n| 2023 (third year back) | $20,000 | $20,000 |\n| 2024 | 10,000 | 10,000 |\n| 2025 | 15,000 | 15,000 |\n| Total carried back | | 45,000 |\n| Carried forward ($60,000 - $45,000) | | $15,000 |\n\nThe 2022 gain is outside the 3-year window. The carryback refund is 21% × $45,000 = $9,450, and the $15,000 carryforward lasts through 2031, so Bear should plan to realize capital or §1231 gains before then. See [Capital Loss Carryovers](/tcp/entity-tax-planning/tax-planning-for-c-corporations#capital-loss-carryovers).",
+      "text": "A corporation's capital losses can offset only capital gains, never ordinary income:\n\n- A net capital loss is carried **back 3 years**, earliest year first, then **forward 5 years**.\n- A carried loss is treated as short-term, whatever its original character.\n\nFor Bear's 2026 loss, the three back years are 2023, 2024, and 2025. Their $45,000 of gains absorbs that much loss, leaving $60,000 - $45,000 = $15,000 to carry forward. The 2022 gain is too old. See [Capital Loss Carryovers](/tcp/entity-tax-planning/tax-planning-for-c-corporations#capital-loss-carryovers).",
       "followups": [
         "How would an individual treat the same $60,000 loss?",
         "Can §1231 gains absorb the carryforward?",
         "What happens to any carryforward left after 2031?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00538.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00538.mcq-explain-choices": 1,
-    "MCQ-TCP-00538.mcq-concept": 1,
+    "MCQ-TCP-00538.mcq-concept": 2,
     "MCQ-TCP-00538.mcq-steps": 1
   }
 }

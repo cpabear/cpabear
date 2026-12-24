@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00494.mcq-concept.v1",
+      "id": "MCQ-FAR-00494.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the goodwill method when the new partner pays more than the book value of the share it receives.\n\nThe idea: if a newcomer pays $160,000 for a one-third interest, the newcomer is saying the whole business is worth three times that. The bonus method ignores that signal and moves capital between partners. The goodwill method records it: it adds goodwill so that total capital equals the value the price implies, and credits that goodwill to the existing partners, whose business earned it.\n\nThe rule:\n\n1. Implied value = the new partner's contribution ÷ its share: $160,000 ÷ 1/3 = $480,000.\n2. Recorded capital after the contribution = $200,000 + $160,000 = $360,000.\n3. Goodwill = $480,000 - $360,000 = $120,000, credited to the existing partners in their profit-and-loss ratio.\n\n```journal\nDr. Goodwill[a] 120,000\nCr. Bear, Capital[e] 60,000\nCr. Polar, Capital[e] 60,000\n```\n\n```journal\nDr. Cash[a] 160,000\nCr. Grizzly, Capital[e] 160,000\n```\n\nCapital is then Bear $140,000, Polar $180,000, and Grizzly $160,000, a total of $480,000, of which Grizzly holds one-third. Because this goodwill was never purchased in a business combination, which GAAP otherwise does not allow, many accountants prefer the bonus method. On the exam, use the method the question names. See [Goodwill Method](/far/equity/partnerships#goodwill-method).",
+      "text": "Paying $160,000 for one-third suggests the business is worth three times that. The bonus method ignores this. The goodwill method records it:\n\n1. Implied value = new contribution ÷ share: $160,000 ÷ 1/3 = $480,000.\n2. Recorded capital after the contribution is $360,000.\n3. Goodwill is the difference, $120,000, credited to the old partners in their profit-and-loss ratio.\n\nMany accountants prefer the bonus method, because this goodwill was not bought in a business combination.\n\nSee [Goodwill Method](/far/equity/partnerships#goodwill-method).",
       "followups": [
         "What if Grizzly paid only $80,000 for one-third?",
         "How do I know which partner gets the goodwill?",
         "Why is goodwill shared equally rather than by capital?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00494.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00494.mcq-explain-choices": 1,
-    "MCQ-FAR-00494.mcq-concept": 1,
+    "MCQ-FAR-00494.mcq-concept": 2,
     "MCQ-FAR-00494.mcq-steps": 1
   }
 }

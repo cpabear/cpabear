@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00487.mcq-concept.v3",
+      "id": "MCQ-TCP-00487.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests the debt-financed property rules for unrelated business income.\n\nIn plain English, an exempt organization can normally collect rent on real estate free of tax, because passive rent does not compete with taxable businesses. When it borrows to buy the property, though, it is leveraging an investment the way a taxable investor would, so the Code taxes the part of the income that the debt paid for, even if that income would otherwise be excluded rent or capital gain.\n\nThe rule: the taxable share of the property's income is the **debt-financed percentage**, average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed, and the $1,000 specific deduction comes off the result.\n\n| Panda's building | Total | Debt-financed 50% |\n|---|---:|---:|\n| Rent | $240,000 | $120,000 |\n| Depreciation | (50,000) | (25,000) |\n| Mortgage interest | (46,000) | (23,000) |\n| Net | $144,000 | $72,000 |\n| Less: specific deduction | | (1,000) |\n| UBTI | | $71,000 |\n\nThe percentage is $800,000 / $1,600,000 = 50%; the building's $2,000,000 original cost plays no part. Panda is a nonprofit corporation, so its UBTI is taxed at the 21% corporate rate: $14,910. That is why the answer is $71,000. See [Debt-Financed Property](/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property).",
+      "text": "Real estate rent is normally excluded from unrelated business income. When the organization borrows to buy the property, the debt-financed part is taxed.\n\nThe taxable share is average acquisition indebtedness divided by average adjusted basis. The same share of deductions is allowed, then the $1,000 specific deduction.\n\nHere the share is $800,000 / $1,600,000 = 50%, and original cost plays no part. Net income of $240,000 - $50,000 - $46,000 = $144,000, times 50%, is $72,000. Less $1,000, it is $71,000. See [Debt-Financed Property](/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property).",
       "followups": [
         "Are dividends on stock bought with a loan taxed this way?",
         "What expenses count as directly connected deductions?",
         "What if the building were bought without any debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00487.mcq-steps.v3",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00487.mcq-explain-choices": 3,
-    "MCQ-TCP-00487.mcq-concept": 3,
+    "MCQ-TCP-00487.mcq-concept": 4,
     "MCQ-TCP-00487.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "fc4848e258ae",
   "answers": [
     {
-      "id": "MCQ-REG-00278.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00278.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it is disallowed and lost permanently. Sarah's IRA bought identical Bear Co. stock 17 days after her loss sale, within 30 days, and the wash sale rule counts purchases by the taxpayer's IRA, so the sale is a wash sale. Normally a disallowed loss is added to the basis of the replacement shares, but the IRS has ruled that a loss disallowed because of an IRA purchase is not added to the basis of the IRA's shares or to Sarah's basis in the IRA. Nothing carries it forward.\n\n**It is disallowed and lost permanently.** This is the answer, as explained above.\n\n**It is disallowed and added to the basis of the IRA's shares.** This is the usual wash sale result when the replacement shares are bought in a taxable account: had Sarah bought them in her brokerage account, her basis would have been $6,200 + $4,000 = $10,200. When the IRA buys them, the disallowed loss does not increase any basis.\n\n**It is deductible, because the IRA is a separate account.** The wash sale rule reaches purchases by the taxpayer's traditional or Roth IRA just as if the taxpayer had bought the shares directly, so buying through the IRA does not avoid it.\n\n**It is deductible, but only $3,000 for 2026.** This brings in the $3,000 limit on net capital losses. That limit applies only to a net loss left after netting, and Sarah's $15,000 of other gains would absorb an allowable $4,000 loss in full. Here, though, the loss is not allowable at all.\n\nThe $15,000 of other gains is there to distract. It matters only to the last choice, and those gains are taxed in full.",
+      "text": "The answer is It is disallowed and lost permanently. The IRA bought identical stock 17 days after the sale, and IRA purchases count for wash sales. The IRS has ruled that the loss is then not added to any basis.\n\n**It is disallowed and lost permanently.** This is the answer. Nothing carries the loss forward.\n\n**It is disallowed and added to the basis of the IRA's shares.** That happens with a taxable account: basis would be $6,200 + $4,000 = $10,200. An IRA purchase gives no basis increase.\n\n**It is deductible, because the IRA is a separate account.** The wash sale rule reaches the taxpayer's traditional and Roth IRAs.\n\n**It is deductible, but only $3,000 for 2026.** That limit applies to net capital losses. This loss is not allowable at all, and gains of $15,000 would absorb it anyway.",
       "followups": [
         "What if the IRA had bought the shares 40 days later?",
         "Does a Roth IRA purchase have the same effect?",
         "Would an IRA purchase before the sale also count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00278.mcq-concept.v1",
+      "id": "MCQ-REG-00278.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the wash sale rule treats replacement shares bought in an IRA.\n\nThe wash sale rule disallows a loss on a sale of stock when substantially identical stock is bought within 30 days before or after the sale. It looks at purchases by the taxpayer's traditional or Roth IRA as well as by the taxpayer, so moving the repurchase into an IRA does not avoid it.\n\nWhat changes is the cure. In an ordinary wash sale, the disallowed loss is added to the basis of the replacement shares, so the loss is only postponed. When the IRA buys the replacement shares, the IRS has ruled that the loss is not added to the basis of the IRA's shares or to the individual's basis in the IRA. Nothing carries the loss forward.\n\n| Who buys the replacement shares | What happens to the loss |\n|---|---|\n| Sarah, in her brokerage account | Disallowed and added to basis: $6,200 + $4,000 = $10,200 |\n| Sarah's IRA | Disallowed and lost permanently |\n\nSarah sold at a $4,000 loss on November 3, and her IRA bought 100 identical shares on November 20, 17 days later. The sale is a wash sale, and because the IRA made the purchase, the $4,000 is never deducted. Her other gains of $15,000 are taxed in full. See [Replacement Shares Bought in an IRA](/reg/property-transactions/determination-of-basis#replacement-shares-bought-in-an-ira).",
+      "text": "The wash sale rule disallows a loss when substantially identical stock is bought within 30 days before or after the sale. Purchases by the taxpayer's traditional or Roth IRA count.\n\nNormally the loss is only postponed, by adding it to the replacement shares' basis:\n\n| Who buys the replacement shares | What happens to the loss |\n|---|---|\n| Sarah, in her brokerage account | Disallowed and added to basis: $6,200 + $4,000 = $10,200 |\n| Sarah's IRA | Disallowed and lost permanently |\n\nWith an IRA, the IRS has ruled the loss is added to neither the IRA's shares nor the owner's basis in the IRA. So Sarah's $4,000 is gone, and the $15,000 of gains is taxed in full. See [Replacement Shares Bought in an IRA](/reg/property-transactions/determination-of-basis#replacement-shares-bought-in-an-ira).",
       "followups": [
         "What if the IRA had bought only 50 shares?",
         "How does an ordinary wash sale affect the holding period?",
         "Does Sarah's $15,000 of other gains change anything?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00278.mcq-explain-choices": 1,
-    "MCQ-REG-00278.mcq-concept": 1,
+    "MCQ-REG-00278.mcq-explain-choices": 2,
+    "MCQ-REG-00278.mcq-concept": 2,
     "MCQ-REG-00278.mcq-remember": 1
   }
 }

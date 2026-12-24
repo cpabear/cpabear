@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00799.mcq-concept.v1",
+      "id": "MCQ-FAR-00799.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between an **expense**, which the government-wide statements report, and an **expenditure**, which a governmental fund reports.\n\nThe government-wide statements use the economic resources focus and the accrual basis, as a business does. An expense is the cost of resources used up in providing services. Buying an asset or repaying a loan is not an expense; each only swaps one balance sheet item for another. A governmental fund uses the current financial resources focus, so an expenditure is any use of spendable resources, including buying capital assets and repaying debt. Fiduciary funds hold others' resources, so neither the General Fund nor the statement of activities reports them.\n\n| Transaction | General Fund | Statement of activities |\n|---|---|---|\n| Repay $200,000 of bond principal | Expenditure | Reduces bonds payable; not an expense |\n| Pay $900,000 for fire trucks | Capital outlay expenditure | Capital asset; not an expense |\n| Remit $500,000 of school district taxes | Not reported; custodial fund | Excluded; fiduciary fund |\n| Depreciate the trucks by $90,000 | Not reported | Expense |\n\nThe two views reverse each other on the trucks: the fund reports $900,000 up front and no depreciation, while governmental activities report $90,000 a year over the trucks' life. Bond principal follows the same pattern, an expenditure in the fund and only a reduction of the liability government-wide. Of the four transactions, the depreciation is the only one that is an expense of governmental activities. See [Government-Wide and Fund Financial Statements](/far/specialized-reporting/governmental-accounting#government-wide-and-fund-financial-statements).",
+      "text": "An **expense** is the cost of resources used up in providing services (government-wide statements, accrual). An **expenditure** is any use of spendable resources (governmental funds).\n\nSo buying an asset or repaying debt is an expenditure in a fund but not an expense government-wide, where it only swaps balance sheet items. Depreciation works the other way: an expense government-wide, never recorded in the fund. Money held for others appears in neither. See [Government-Wide and Fund Financial Statements](/far/specialized-reporting/governmental-accounting#government-wide-and-fund-financial-statements).",
       "followups": [
         "How do the two views reconcile the fire trucks?",
         "Is interest on the bonds an expense government-wide?",
         "Which funds are left out of the government-wide statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00799.mcq-explain-choices": 1,
-    "MCQ-FAR-00799.mcq-concept": 1,
+    "MCQ-FAR-00799.mcq-concept": 2,
     "MCQ-FAR-00799.mcq-remember": 1
   }
 }

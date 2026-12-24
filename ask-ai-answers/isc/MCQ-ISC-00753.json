@@ -3,33 +3,33 @@
   "hash": "67cf57c02387",
   "answers": [
     {
-      "id": "MCQ-ISC-00753.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00753.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Inspected the signed report for a sample of 25 of the 365 days.\" It names the procedure, shows that the test covered a selection rather than every day, and gives the number tested.\n\n**\"Tested the daily review and determined that it operated effectively.\"** A test description says what the service auditor did, not what it concluded. Whether the control operated effectively is a conclusion that belongs in the opinion. The entry also leaves out the procedure used and the number of days tested.\n\n**\"Inspected the signed report for a sample of 25 of the 365 days.\"** This is the answer. The test description says what the service auditor did (here, inspection) and whether it covered all items or a selection, with the number tested. All three are present.\n\n**\"Inquired of the database administrator about the daily review.\"** This describes a procedure the service auditor may well have performed, but inquiry alone cannot support operating effectiveness, and the entry leaves out the inspection that actually provided the evidence. A reader would think the result rests on the administrator's word.\n\n**\"Inspected the signed reports and noted that each was reviewed.\"** This names the procedure but not whether it covered all 365 days or a selection, or how many were tested. \"Noted that each was reviewed\" also drifts into the results column's job.\n\nWith no deviations, the results column next to this description reads \"No exceptions noted.\"",
+      "text": "The answer is \"Inspected the signed report for a sample of 25 of the 365 days.\" It names the procedure, shows a selection was tested, and gives the number.\n\n**\"Tested the daily review and determined that it operated effectively.\"** A test description says what was done. The conclusion belongs in the opinion.\n\n**\"Inspected the signed report for a sample of 25 of the 365 days.\"** This is the answer. It gives the procedure, the scope, and the count.\n\n**\"Inquired of the database administrator about the daily review.\"** Inquiry alone cannot support operating effectiveness, and this omits the inspection that gave the evidence.\n\n**\"Inspected the signed reports and noted that each was reviewed.\"** It does not say whether all days or a selection were tested, or how many.",
       "followups": [
         "How would the entry read if one day had no signature?",
         "When does a test description say \"all items\"?",
         "How is internal audit's work shown in the test description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00753.mcq-concept.v1",
+      "id": "MCQ-ISC-00753.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what goes in the test description of a SOC 2 Type 2 report, as distinct from the results and the opinion.\n\nThe idea: each row of a Type 2 report's tests and results section has separate jobs. The test description tells readers how the service auditor got its evidence, so they can judge how much it supports. The results tell them what the evidence showed. The opinion tells them what the service auditor concluded. Mixing those jobs makes the report less useful.\n\nThe rule: each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description says:\n\n- what the service auditor did: inquiry, inspection, observation, or reperformance, and\n- whether the test covered all items or a selection, with the number tested.\n\nWith no deviations, the result reads \"No exceptions noted.\" Conclusions about effectiveness belong in the opinion.\n\nApplied to Polar's daily permission-change review:\n\n| Column | Entry |\n|---|---|\n| Control | The database administrator reviews and signs a daily report of changes to database permissions |\n| Test performed | Inspected the signed report for a sample of 25 of the 365 days |\n| Results | No exceptions noted |\n\nThe choice that says the review \"operated effectively\" puts the opinion's conclusion in the test column. The inquiry entry misstates what was done. The entry that \"noted that each was reviewed\" leaves out the scope.\n\nSo the test description is \"Inspected the signed report for a sample of 25 of the 365 days.\" See [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
+      "text": "Each row of a Type 2 test section has separate jobs. The test description says how the evidence was obtained, the results say what it showed, and the opinion says what was concluded.\n\nA test description states what the service auditor did (inquiry, inspection, observation, or reperformance) and whether it covered all items or a selection, with the number tested. With no deviations, the result reads \"No exceptions noted.\"\n\nPolar's auditor inspected the signed report for 25 of 365 days, and the description says exactly that.\n\nSee [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
       "followups": [
         "Which section of the report holds the tests and results?",
         "Why can't inquiry alone support operating effectiveness?",
         "What must the results include when deviations are found?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00753.mcq-explain-choices": 1,
-    "MCQ-ISC-00753.mcq-concept": 1,
+    "MCQ-ISC-00753.mcq-explain-choices": 2,
+    "MCQ-ISC-00753.mcq-concept": 2,
     "MCQ-ISC-00753.mcq-remember": 1
   }
 }

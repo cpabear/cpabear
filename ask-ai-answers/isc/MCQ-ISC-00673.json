@@ -3,33 +3,33 @@
   "hash": "ea3357e798e9",
   "answers": [
     {
-      "id": "MCQ-ISC-00673.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00673.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is required; not required. The breach notification commitment is made to every customer, so it is a principal commitment that DC2 requires. The Canadian data promise appears in one negotiated contract, so it is not principal.\n\n**Required; required.** This treats every commitment as principal. DC2 asks only for the principal service commitments and system requirements, those that help a broad range of users understand the service and the controls. A special promise made to one customer does not meet that test, however important it is to that customer.\n\n**Required; not required.** This is the answer. The 72-hour breach notification commitment is in the standard subscription agreement that every customer signs, so it helps all users understand the service and must be presented. The promise to store one customer's data only in Canada applies to that customer alone, so DC2 does not require it.\n\n**Not required; required.** This reverses the test. A commitment made to every customer is principal; a promise in one negotiated contract is not.\n\n**Not required; not required.** The breach notification commitment is made to all 1,850 customers and bears directly on how Polar handles security, so it is principal. Leaving it out would omit a commitment every user relies on.\n\nThe test is how widely a commitment applies, not how strict it sounds. A data residency promise can feel more significant than a notification deadline, but it is still one customer's special term.",
+      "text": "The answer is required; not required. DC2 asks for principal commitments, those that help a broad range of users understand the service. The breach notification is made to all customers; the Canada requirement to just one.\n\n**Required; required.** Not every commitment is principal. A special promise to one customer does not meet the test, however important to that customer.\n\n**Required; not required.** This is the answer. The 72-hour notification is in the standard agreement every customer signs. The Canada promise is in one negotiated contract.\n\n**Not required; required.** This reverses the test: the commitment to all customers is principal, and the single contract is not.\n\n**Not required; not required.** The notification commitment is made to all 1,850 customers and bears directly on security, so it is principal.",
       "followups": [
         "Why is one customer's special promise left out?",
         "What if half the customers negotiated the Canadian term?",
         "What does DC1 add when privacy is in scope?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00673.mcq-concept.v1",
+      "id": "MCQ-ISC-00673.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what DC2 means by a **principal** service commitment.\n\nThe idea: a SOC 2® report is read by many user entities and other parties, and it is built around the service organization's commitments, since the controls are evaluated by whether they meet them. But a service organization may make hundreds of promises, some to everyone and some negotiated by one customer. The description presents the ones that help readers in general understand the service.\n\nThe rule: DC2 asks the description to present the principal service commitments and system requirements, those that help a broad range of users understand the service and the controls. The chapter's example: a 99.95% availability commitment made to every customer is principal, while a special promise in one customer's contract is not. The commitments that are principal must actually be stated in the description.\n\n| Polar's commitment | Who it applies to | Principal? | DC2 |\n|---|---|---|---|\n| Notify customers within 72 hours of a breach | All 1,850 customers, in the standard agreement | Yes | Required |\n| Store the customer's data only in Canada | One customer, in a negotiated contract | No | Not required |\n\nSo the breach notification commitment must be presented and the Canadian data commitment need not be: required; not required. See [DC1 and DC2: Services, Commitments, and Requirements](/isc/soc-engagements/the-system-description#dc1-and-dc2-services-commitments-and-requirements).",
+      "text": "A service organization may make hundreds of promises. The description presents those that help readers generally understand the service and controls.\n\nDC2 asks for the **principal** service commitments and system requirements. A commitment made to every customer is principal. A special promise in one customer's contract is not, however strict it sounds. Principal commitments must actually be stated.\n\nSo the 72-hour breach notification, made to all 1,850 customers, is required. The one customer's Canada storage term is not.\n\nSee [DC1 and DC2: Services, Commitments, and Requirements](/isc/soc-engagements/the-system-description#dc1-and-dc2-services-commitments-and-requirements).",
       "followups": [
         "Which other criteria build on the commitments in DC2?",
         "Can the description just refer readers to the contracts?",
         "What are system requirements, compared with commitments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00673.mcq-explain-choices": 1,
-    "MCQ-ISC-00673.mcq-concept": 1,
+    "MCQ-ISC-00673.mcq-explain-choices": 2,
+    "MCQ-ISC-00673.mcq-concept": 2,
     "MCQ-ISC-00673.mcq-remember": 1
   }
 }

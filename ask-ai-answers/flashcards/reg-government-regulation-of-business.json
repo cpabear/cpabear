@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-government-regulation-of-business.fica-high-earner.card-steps.v1",
+          "id": "reg-government-regulation-of-business.fica-high-earner.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Social Security, capped at the wage base.** Only the first $200,000 counts: 6.2% × $200,000 = $12,400 for each side.\n2. **Medicare, on everything.** 1.45% × $300,000 = $4,350 for each side.\n3. **Employer's total.** Its cost stops with these two: $12,400 + $4,350 = **$16,750**.\n4. **Additional Medicare tax, employee only.** It applies to wages above $200,000: 0.9% × ($300,000 - $200,000) = $900.\n5. **Total withheld.** $16,750 + $900 = **$17,650**.\n\nTwo slips are common: having the employer match the $900, and charging 6.2% on the full $300,000, which would add another $6,200 to each side. The two $200,000 figures here also mean different things. One is an assumed wage base, and the other is the fixed point where the extra withholding begins.",
+          "text": "1. **Social Security, up to the wage base:** 6.2% × $200,000 = $12,400 from each side.\n2. **Medicare, on all wages:** 1.45% × $300,000 = $4,350 from each side.\n3. **Employer total:** $12,400 + $4,350 = **$16,750**.\n4. **Additional Medicare tax, employee only, on wages over $200,000:** 0.9% × ($300,000 - $200,000) = $900.\n5. **Withheld from the employee:** $16,750 + $900 = **$17,650**.",
           "followups": [
             "How would a $250,000 salary change these totals?",
             "What would the employee owe on a joint return?",
@@ -138,7 +138,7 @@
       ],
       "versions": {
         "reg-government-regulation-of-business.fica-high-earner.card-plain": 1,
-        "reg-government-regulation-of-business.fica-high-earner.card-steps": 1,
+        "reg-government-regulation-of-business.fica-high-earner.card-steps": 2,
         "reg-government-regulation-of-business.fica-high-earner.card-matters": 1
       }
     },
@@ -923,9 +923,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-government-regulation-of-business.facilitating-payment.card-matters.v1",
+          "id": "reg-government-regulation-of-business.facilitating-payment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Congress did not want to make criminals of travelers and small exporters who meet a slow clerk at a customs desk. But the exception is narrow, and people stretch it. An employee who thinks \"it was only $50\" can expose the company to a federal bribery case, because a small sum paid for a decision is still a bribe.\n\nAn allowed payment also has to be recorded honestly. If an issuer books it as \"supplies\", it breaks the books and records rule over a payment that was legal. And the exception covers the FCPA only; the payment may still be illegal in the country where it was made.",
+          "text": "The exception is narrow and often stretched: a small payment to win a decision is still a bribe. Even an allowed payment must be recorded honestly, or an issuer breaks the books and records rule. The FCPA exception does not make it legal under local law.",
           "followups": [
             "What are the two defenses to a bribery charge?",
             "Which companies must follow the books and records rule?",
@@ -938,7 +938,7 @@
       "versions": {
         "reg-government-regulation-of-business.facilitating-payment.card-plain": 1,
         "reg-government-regulation-of-business.facilitating-payment.card-example": 1,
-        "reg-government-regulation-of-business.facilitating-payment.card-matters": 1
+        "reg-government-regulation-of-business.facilitating-payment.card-matters": 2
       }
     },
     {

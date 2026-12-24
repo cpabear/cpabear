@@ -476,9 +476,9 @@
       "hash": "d31c3041403a",
       "answers": [
         {
-          "id": "aud-coso-framework.control-environment-principles.card-plain.v1",
+          "id": "aud-coso-framework.control-environment-principles.card-plain.v2",
           "preset": "card-plain",
-          "text": "All five are about people and power, and none is about a particular transaction. Are the leaders honest, and does everyone know that they expect honesty? Is there a board that can tell the CEO no? Is it clear who reports to whom and who may approve what? Do the people in important jobs know how to do them? And does anything happen to someone who ignores a control?\n\nIf the answers are yes, the detailed rules have a fair chance of being followed. If they are no, a company can write as many rules as it likes, and people will learn which ones can be skipped.",
+          "text": "These five set the tone. Are leaders honest, and do they expect honesty? Can the board say no to the CEO? Is it clear who reports to whom and may approve what? Are people competent? Are they held to account?\n\nIf so, detailed rules are likely to be followed. If not, people learn which ones to skip.",
           "followups": [
             "Why must the board be independent of management?",
             "How can a company show commitment to competence?",
@@ -513,7 +513,7 @@
         }
       ],
       "versions": {
-        "aud-coso-framework.control-environment-principles.card-plain": 1,
+        "aud-coso-framework.control-environment-principles.card-plain": 2,
         "aud-coso-framework.control-environment-principles.card-example": 1,
         "aud-coso-framework.control-environment-principles.card-matters": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-coso-framework.risk-responses.card-matters.v1",
+          "id": "aud-coso-framework.risk-responses.card-matters.v2",
           "preset": "card-matters",
-          "text": "A risk with no decision attached has been accepted by accident. If managers list \"warehouse fire\" and move to the next item, the company is carrying the whole loss, and the owners will find out on the day of the fire that nobody chose that.\n\nNaming the response also shows where the money should go. Insuring something that better locks would solve wastes premiums, and building controls around a product that loses money anyway wastes effort when leaving would be cheaper. An auditor reads these choices too: a risk that was accepted has no control to test, so it needs more direct work if it could misstate the statements.",
+          "text": "A risk with no decision has been accepted by accident. Naming a response makes the choice deliberate and shows where money should go, for example on locks rather than insurance. For an auditor, an accepted risk has no control to test, so it may need more direct testing.",
           "followups": [
             "How do likelihood and impact guide the choice?",
             "What risk is left after a response?",
@@ -609,7 +609,7 @@
       "versions": {
         "aud-coso-framework.risk-responses.card-plain": 1,
         "aud-coso-framework.risk-responses.card-example": 1,
-        "aud-coso-framework.risk-responses.card-matters": 1
+        "aud-coso-framework.risk-responses.card-matters": 2
       }
     },
     {
@@ -958,9 +958,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-coso-framework.preventive-vs-detective.card-example.v1",
+          "id": "aud-coso-framework.preventive-vs-detective.card-example.v2",
           "preset": "card-example",
-          "text": "Sort four controls at Polar Inc.\n\n- The system refuses a sale that would take a customer over its credit limit: **preventive**, since the sale never happens.\n- Staff count the freezer stock each quarter and compare it with the records: **detective**. Any loss has already occurred.\n- A manager approves overtime before it is worked: **preventive**.\n- A manager looks over last week's overtime report: **detective**.\n\nThe last two are the same manager and the same subject. In the first case, $500 of needless overtime is never paid. In the second, it has been worked, it will have to be paid, and the best result is that it does not happen again.",
+          "text": "At Polar Inc., a manager approves overtime before it is worked. That is preventive: $500 of needless overtime is never worked or paid.\n\nThe same manager also reviews last week's overtime report. That is detective: the hours are already worked and must be paid, so the best result is that it does not happen again.",
           "followups": [
             "Can an automated control be detective?",
             "What should happen after the count finds a loss?",
@@ -984,7 +984,7 @@
       ],
       "versions": {
         "aud-coso-framework.preventive-vs-detective.card-plain": 1,
-        "aud-coso-framework.preventive-vs-detective.card-example": 1,
+        "aud-coso-framework.preventive-vs-detective.card-example": 2,
         "aud-coso-framework.preventive-vs-detective.card-matters": 1
       }
     },
@@ -1064,9 +1064,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-coso-framework.same-report-three-components.card-matters.v1",
+          "id": "aud-coso-framework.same-report-three-components.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company can do the first two for years and miss the third. Clerks correct the same kind of error every day, the numbers come out right, and everyone is satisfied, until the clerk is ill in December and $400,000 of shipments go unbilled.\n\nIt works the other way as well. Managers may study the trends and assume that somebody corrected the items on the list, when no one did. Asking which of the three is being done with each report shows whether errors are really fixed, and whether the control that lets them through is getting any better. Otherwise, missing revenue is the first anyone hears of it.",
+          "text": "Producing a report fixes nothing. Clerks might correct the same errors daily without anyone asking why they happen, until a clerk is out and $400,000 of shipments go unbilled. Or managers study trends while nobody fixes the listed items. Each of the three steps has to happen for errors to be fixed and controls to improve.",
           "followups": [
             "Which component covers fixing the broken link?",
             "How does COSO define control activities?",
@@ -1079,7 +1079,7 @@
       "versions": {
         "aud-coso-framework.same-report-three-components.card-plain": 1,
         "aud-coso-framework.same-report-three-components.card-example": 1,
-        "aud-coso-framework.same-report-three-components.card-matters": 1
+        "aud-coso-framework.same-report-three-components.card-matters": 2
       }
     },
     {
@@ -1087,9 +1087,9 @@
       "hash": "70d444e5be8e",
       "answers": [
         {
-          "id": "aud-coso-framework.information-principles.card-plain.v1",
+          "id": "aud-coso-framework.information-principles.card-plain.v2",
           "preset": "card-plain",
-          "text": "A control is only as good as what the person doing it knows. Someone approving credit needs up-to-date balances. Someone who is supposed to review a report has to be told that it is their job, and why. And someone at the company has to be listening when a customer or a regulator writes in.\n\nThose are the three: good information, talk inside, and talk outside. \"Quality\" means correct, on time, and useful for the task. Talking inside also covers bad news on its way up. Talking outside goes in both directions, so a complaint about a wrong bill can reach someone who will fix it.",
+          "text": "People cannot run a control without the right information. So the company needs accurate, timely, useful facts, such as current balances before approving credit.\n\nIt must also share them inside, telling people their duties and letting bad news travel up. And it must talk with outsiders both ways, so customer complaints reach someone who can act.",
           "followups": [
             "What makes information relevant and of good quality?",
             "How does a hotline fit into this component?",
@@ -1124,7 +1124,7 @@
         }
       ],
       "versions": {
-        "aud-coso-framework.information-principles.card-plain": 1,
+        "aud-coso-framework.information-principles.card-plain": 2,
         "aud-coso-framework.information-principles.card-example": 1,
         "aud-coso-framework.information-principles.card-matters": 1
       }
@@ -1205,9 +1205,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-coso-framework.ongoing-vs-separate.card-matters.v1",
+          "id": "aud-coso-framework.ongoing-vs-separate.card-matters.v2",
           "preset": "card-matters",
-          "text": "Relying on the yearly visit alone means that a control can fail in February and be found in November. Nine months of transactions then have to be checked again, and some of the money will not come back.\n\nRelying on the daily kind alone has a blind spot: people get used to what they see every day, or they are the problem. A manager will not report their own shortcut. Boards that cut internal audit because \"the dashboards are green\" should ask who built the dashboards. A sensible mix lets a company spend less on outside checks where daily ones have earned trust, and keep them where they have not.",
+          "text": "With only periodic reviews, a control could fail in February and not be caught until November. With only routine monitoring, people stop noticing familiar problems, or a manager hides their own shortcuts. Combining both catches failures quickly and still gives a fresh, objective look.",
           "followups": [
             "Which factors call for a deeper separate evaluation?",
             "Is a monthly bank reconciliation an ongoing evaluation?",
@@ -1220,7 +1220,7 @@
       "versions": {
         "aud-coso-framework.ongoing-vs-separate.card-plain": 1,
         "aud-coso-framework.ongoing-vs-separate.card-example": 1,
-        "aud-coso-framework.ongoing-vs-separate.card-matters": 1
+        "aud-coso-framework.ongoing-vs-separate.card-matters": 2
       }
     },
     {
@@ -1252,9 +1252,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-coso-framework.separate-evaluation-frequency.card-matters.v1",
+          "id": "aud-coso-framework.separate-evaluation-frequency.card-matters.v2",
           "preset": "card-matters",
-          "text": "Fixed rotations are easy to schedule and easy to beat. If payroll is due every third year, a weakness that starts in the month after a review has almost three years to grow.\n\nNew systems are where this hurts most. Controls that worked in the old software may not exist in the new one, and everyone is too busy learning the screens to notice. Waiting for the normal turn can leave a year of invoices billed at the wrong prices, with customers to repay and revenue to correct. Spending the same number of days where risk and change are high costs nothing extra and finds the problem while it is small.",
+          "text": "A fixed rotation can leave a weakness growing for years. New systems are a good example: old controls may be gone, and staff are too busy to notice, so invoices could go out at wrong prices for a year. Reviewing risky and changing areas sooner finds problems while they are small.",
           "followups": [
             "Can a low-risk process be skipped entirely?",
             "How does a history of problems affect the plan?",
@@ -1267,7 +1267,7 @@
       "versions": {
         "aud-coso-framework.separate-evaluation-frequency.card-plain": 1,
         "aud-coso-framework.separate-evaluation-frequency.card-example": 1,
-        "aud-coso-framework.separate-evaluation-frequency.card-matters": 1
+        "aud-coso-framework.separate-evaluation-frequency.card-matters": 2
       }
     },
     {

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00026",
+  "hash": "9960887b993b",
+  "answers": [
+    {
+      "id": "TBS-FAR-00026.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A company capitalizes some costs of getting and serving a contract, then amortizes them as it provides the services. Other costs are expensed.\n\n- **Obtaining.** Capitalize only incremental costs, those paid only because the contract was won, if recovery is expected. A one-year-or-less amortization period allows expensing.\n- **Fulfilling.** If no other guidance covers the cost, capitalize it when it relates directly to the contract, creates a resource for future performance, and is expected to be recovered.\n- **Wasted effort and owned assets.** Wasted labor is expensed. Equipment follows property and equipment rules.\n\nHere, sort each Wexford cost into one of these groups. See [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
+      "followups": [
+        "What makes a cost incremental?",
+        "Why can an expected renewal lengthen amortization?",
+        "How is a contract cost asset tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00026.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Expense shortcut (\"As a practical expedient\").** Keep the original text. Costs may be expensed when the amortization period is one year or less.\n2. **Fulfillment conditions (\"Costs to fulfill a contract\").** Keep the original text, which states all three tests.\n3. **Impairment (\"An impairment loss\").** Replace it. A loss arises when the carrying amount exceeds the remaining consideration expected, less related costs not yet expensed. It is never reversed.\n4. **Capitalized amount (\"the $36,000 commission\").** Choose the $36,000 commission alone. Legal fees were payable win or lose, and the bonus depends on total sales and a rating.\n5. **Amortization (\"we are amortizing\").** Choose six years from January 1, Year 2. A renewal is expected, and no commission is paid on it.\n6. **Setup (\"The $54,000 spent in December\").** Choose capitalized as a cost to fulfill. It relates directly to Wexford, is used to serve them, and is recoverable.\n7. **Machines (\"The $25,000 of floor-cleaning machines\").** Choose property and equipment, depreciated, because Larchmont owns them for six years and can use them elsewhere.\n8. **Rework (\"The $9,000 of overtime\").** Choose expensed as incurred. Wasted labor creates no resource and Wexford does not pay for it.\n9. **Revenue timing (\"Because the commission\").** Delete the text. Capitalizing a cost does not change when services are transferred, which is when revenue is earned.",
+      "followups": [
+        "Why are the legal fees expensed?",
+        "How much commission is amortized each year?",
+        "Why is setup not a performance obligation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00026.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Wexford Contract Summary.** Note the signing date, the term, and the expectation that Wexford will renew. Also note that commissions are paid only on new contracts. These bear on the amortization passage.\n\n**Wexford Contract Costs.** For each cost, decide whether it was paid because of winning the contract, serves future performance, or is an owned asset. Use the descriptions to check the passages on capitalized amounts, setup, machines, and overtime. You can skip the year's wages and supplies.\n\n**Email from Controller.** The statement about Wexford's payments bears on whether capitalized costs can be recovered. The landscaping contract's six-month term and its commission help you check the practical expedient passage.",
+      "followups": [
+        "What is the practical expedient for contract costs?",
+        "Which costs to fulfill are capitalized?",
+        "How are capitalized contract costs amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00026.tbs-concept": 1,
+    "TBS-FAR-00026.tbs-steps": 1,
+    "TBS-FAR-00026.tbs-exhibits": 1
+  }
+}

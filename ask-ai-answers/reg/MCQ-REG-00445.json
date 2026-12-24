@@ -3,33 +3,33 @@
   "hash": "7317e89cf96b",
   "answers": [
     {
-      "id": "MCQ-REG-00445.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00445.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that he is Tia's qualifying relative, not her qualifying child. Sam fails the qualifying child age test because he is older than Tia, but he passes every qualifying relative test: he is her brother, his $4,000 of gross income is under the $5,300 limit, and she provides more than half of his support.\n\n**He is Tia's qualifying child, because he is a full-time student under 24.** This checks only half of the age test. A qualifying child must also be younger than the taxpayer, unless permanently and totally disabled. Sam is 23 and Tia is 22.\n\n**He is not Tia's dependent, because he fails the qualifying child age test.** Failing the qualifying child tests does not end the analysis. A person who is not anyone's qualifying child can still be a qualifying relative, and Sam is.\n\n**He is not Tia's dependent, because a sibling cannot be a qualifying relative.** Siblings are among the relatives listed for the qualifying relative test. Sam would pass the relationship or household test either way, because he also lives with Tia all year.\n\n**He is Tia's qualifying relative, not her qualifying child.** This is the answer. Sam is not the qualifying child of Tia or of anyone else (their parents have died), he is a listed relative, his $4,000 of gross income is less than $5,300, and Tia provides more than half of his support.\n\nAs a related dependent who lives with Tia all year, Sam is also a qualifying person for head of household if Tia pays more than half the cost of keeping up their home.",
+      "text": "The answer is that he is Tia's qualifying relative, not her qualifying child. He is older than she is, but he passes every qualifying relative test.\n\n**He is Tia's qualifying child, because he is a full-time student under 24.** That is only half the age test. A qualifying child must also be younger than the taxpayer unless permanently and totally disabled. Sam is 23 and Tia is 22.\n\n**He is not Tia's dependent, because he fails the qualifying child age test.** Failing it does not end the matter. He can still be a qualifying relative.\n\n**He is not Tia's dependent, because a sibling cannot be a qualifying relative.** Siblings are listed relatives for that test, so Sam qualifies on relationship.\n\n**He is Tia's qualifying relative, not her qualifying child.** This is the answer. Sam is nobody's qualifying child, his $4,000 of gross income is under $5,300, and Tia provides over half his support.",
       "followups": [
         "What if Sam earned $6,000 of wages?",
         "What if Sam were permanently and totally disabled?",
         "What if Tia were 25 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00445.mcq-concept.v1",
+      "id": "MCQ-REG-00445.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two routes to dependency and the order in which to try them.\n\nA person can be a dependent as a qualifying child or as a qualifying relative. Try the qualifying child tests first. If the person fails them and is not anyone else's qualifying child, move on to the qualifying relative tests, which have no age test but add a gross income test and require the taxpayer to provide more than half of the support.\n\n**Qualifying child.** Sam is Tia's brother, a close relative, and a full-time student under 24. But the age test has a second part: the child must be younger than the taxpayer, unless permanently and totally disabled. Sam, 23, is older than Tia, 22, so he fails.\n\n**Qualifying relative.**\n\n| Test | Sam |\n|---|---|\n| Not a qualifying child of the taxpayer or anyone else | Passes: not Tia's, and their parents have died |\n| Relationship or household | Passes: a sibling is a listed relative, and he lives with Tia all year |\n| Gross income under $5,300 | Passes: $4,000 |\n| Taxpayer provides more than half of his support | Passes |\n\nSo Sam is Tia's dependent as a qualifying relative. That still matters with a zero personal exemption: it can make him Tia's qualifying person for head of household, and it can bring the $500 credit for other dependents. See [Qualifying Relative](/reg/taxation-of-individuals/filing-status#qualifying-relative).",
+      "text": "A dependent is either a qualifying child or a qualifying relative. Check the child tests first. If they fail, and the person is nobody else's qualifying child, check the relative tests. Those have no age test, but add a gross income limit and require the taxpayer to provide over half of support.\n\nSam fails as a child because he is older than Tia, even though he is a full-time student under 24.\n\nHe passes as a relative: he is her brother, his $4,000 of income is under $5,300, and Tia supports him. Their parents have died, so he is nobody's qualifying child. See [Qualifying Relative](/reg/taxation-of-individuals/filing-status#qualifying-relative).",
       "followups": [
         "Which relatives are listed for the qualifying relative test?",
         "Must a listed relative live with the taxpayer?",
         "What if Tia provided only 40% of his support?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00445.mcq-explain-choices": 1,
-    "MCQ-REG-00445.mcq-concept": 1,
+    "MCQ-REG-00445.mcq-explain-choices": 2,
+    "MCQ-REG-00445.mcq-concept": 2,
     "MCQ-REG-00445.mcq-remember": 1
   }
 }

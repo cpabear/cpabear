@@ -581,7 +581,7 @@ const relatedParties: TbsQuestion = {
         cell("Gorsefield Holdings note: evidence about the transaction itself"),
         relatedPartyResponse(
           "Read the note, evaluate its business purpose and terms, and determine whether the board authorized and approved it",
-          "A significant related party transaction outside the normal course of business, here an unsecured, demand loan at 1% to an officer's company, calls for reading the underlying agreement, evaluating its business rationale and whether its terms match management's explanation, and obtaining evidence that it was authorized and approved. The minutes do not mention it, which is itself a finding. A confirmation from the borrower, which the CFO controls, would add little.",
+          "This is a significant related party transaction outside the normal course of business: an unsecured demand loan at 1% to an officer's company. The auditor reads the agreement, evaluates its business rationale, and checks whether its terms match management's explanation. The auditor also obtains evidence that it was authorized and approved. A confirmation from the borrower, which the CFO controls, would add little.",
         ),
       ],
       [
@@ -1428,7 +1428,7 @@ const receivableConfirmations: TbsQuestion = {
         cell("Ancroft Grain Elevators"),
         confirmResult(
           "The refusal appears reasonable; consider the risk implications and perform alternative procedures",
-          "AU-C 505 has the auditor ask why, seek evidence that the reason is valid, consider the effect on assessed risks, and perform alternative procedures. Pending litigation is a reasonable reason, and the court filing corroborates it. Only an unreasonable refusal, or alternative procedures that fail, would lead to communication with those charged with governance and an effect on the opinion. The suit also raises a question of collectibility.",
+          "Pending litigation is a reasonable reason to refuse, and the court filing corroborates it. Under AU-C 505, the auditor asks for the reason, seeks evidence that it is valid, considers the effect on assessed risks, and performs alternative procedures. Only an unreasonable refusal, or alternative procedures that fail, would go to those charged with governance and affect the opinion.",
         ),
       ],
     ]),

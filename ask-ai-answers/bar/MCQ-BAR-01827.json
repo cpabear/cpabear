@@ -3,28 +3,28 @@
   "hash": "381a24e7169c",
   "answers": [
     {
-      "id": "MCQ-BAR-01827.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01827.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $300,000. GASB 38 requires the notes to disclose the amount of interfund balances not expected to be repaid within one year of the statement date. Before applying that test, the part of a loan that will never be repaid comes out of the balances, because it is reported as a transfer.\n\n**$300,000.** This is the answer: the installments due in Years 4 through 6. The $100,000 due on June 30, Year 3, and the water utility's $50,000 due in March, Year 3, will be repaid within one year, and the $200,000 is no longer a balance.\n\n**$400,000.** This is the whole advance after the transfer. It includes the $100,000 installment due on June 30, Year 3, which falls within one year of December 31, Year 2. The disclosure counts only amounts due after December 31, Year 3.\n\n**$500,000.** This keeps the $200,000 the council expects never to be repaid among the interfund balances. A loan that will not be repaid within a reasonable time is not really a loan: the balances are reduced, and the $200,000 is reported as a transfer from the general fund to the transit fund.\n\n**$650,000.** This is every interfund receivable the general fund carried before the council's determination. The notes do show interfund balances by fund, but this disclosure covers only the part not expected to be repaid within one year.\n\n| Amount | Due | Treatment |\n|---|---|---|\n| $100,000 | June 30, Year 3 | Within one year |\n| $300,000 | Years 4 through 6 | Disclosed |\n| $200,000 | Never | Transfer |\n| $50,000 (water utility) | March, Year 3 | Within one year |",
+      "text": "The answer is $300,000. Amounts that will never be repaid become a transfer and leave the balances. Then only balances not due within one year are disclosed.\n\n**$300,000.** This is the answer: the Years 4 through 6 installments. The $100,000 and the water utility's $50,000 are due by December 31, Year 3.\n\n**$400,000.** This includes the $100,000 due June 30, Year 3, which is within one year.\n\n**$500,000.** This keeps the $200,000 that will never be repaid. It is a transfer now, not a balance.\n\n**$650,000.** This is every receivable before the council's decision. The disclosure covers only amounts not expected back within a year.",
       "followups": [
         "What else must the notes say about interfund balances?",
         "How is the $200,000 transfer reported in each fund?",
         "Which transfers must the notes describe individually?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01827.mcq-concept.v1",
+      "id": "MCQ-BAR-01827.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the note disclosures for interfund balances, combined with the rule for loans that will not be repaid. The idea: the face of the statements shows only totals, so the notes explain what the funds owe one another, and in particular how much is tied up for the long term.\n\nTwo rules apply:\n\n- **Loans not expected to be repaid.** The part of an interfund loan not expected to be repaid within a reasonable time is not really a loan. The interfund balances are reduced, and that part is reported as a transfer.\n- **GASB 38 disclosures for interfund balances.** The notes show the amounts due from other funds by individual major fund, with the other funds in groups; the purpose of the balances; and the amount of any balances not expected to be repaid within one year of the statement date.\n\nApplied here: the council's determination turns the $200,000 due in Year 7 into a transfer, leaving a $400,000 advance. Of that, $100,000 is due on June 30, Year 3, within one year of December 31, Year 2. The remaining $300,000, due in Years 4 through 6, is the amount disclosed. The water utility's $50,000, due in March, Year 3, is within one year.\n\nThe chapter's section on [Nonroutine Transfers and Note Disclosures](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#nonroutine-transfers-and-note-disclosures) lists the disclosures for both balances and transfers.",
+      "text": "The statements show only totals, so GASB 38 notes explain what funds owe each other. They give balances by major fund (others grouped), their purpose, and amounts not expected to be repaid within one year of the statement date.\n\nFirst remove any part of a loan not expected to be repaid within a reasonable time. It becomes a transfer.\n\nSo the $200,000 drops out, and the Year 3 installment is too soon to count.\n\nSee [Nonroutine Transfers and Note Disclosures](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#nonroutine-transfers-and-note-disclosures).",
       "followups": [
         "Must the $200,000 transfer be described individually?",
         "How does the advance affect the general fund's fund balance?",
         "How are the remaining balances shown government-wide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01827.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01827.mcq-explain-choices": 1,
-    "MCQ-BAR-01827.mcq-concept": 1,
+    "MCQ-BAR-01827.mcq-explain-choices": 2,
+    "MCQ-BAR-01827.mcq-concept": 2,
     "MCQ-BAR-01827.mcq-steps": 1
   }
 }

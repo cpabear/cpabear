@@ -816,7 +816,7 @@ export const simulations: TbsQuestion[] = [
           cell("Item 2: take out the words about internal control in paragraph 3"),
           letterResponse(
             "Decline unless management relents: a precondition is missing",
-            "Management's acknowledgment of its responsibility for internal control relevant to the financial statements, along with its responsibility for the statements and for giving the auditor access, is a precondition for an audit. The CFO says management will not give it and that its answer has not changed, so unless management relents, the firm should not accept the engagement: no law or regulation requires Sablewood's audit. Keeping the words in a letter that management will not sign solves nothing.",
+            "As a precondition for an audit, management must acknowledge its responsibility for the financial statements, for internal control relevant to them, and for giving the auditor access. The CFO says management will not acknowledge the part about internal control, and no law or regulation requires Sablewood's audit. Unless management relents, the firm should not accept the engagement. Keeping words that management will not sign solves nothing.",
           ),
         ],
         [
@@ -830,7 +830,7 @@ export const simulations: TbsQuestion[] = [
           cell("Item 4: delete paragraph 6"),
           letterResponse(
             "Make the change: GAAS do not require the item in the letter",
-            "Arrangements with the predecessor auditor in an initial audit are among the matters a letter may include when relevant, not among the terms GAAS require. The firm can still ask Sablewood to authorize the review of Corbin Tate's documentation, which the CFO says Sablewood will do, without the paragraph. The bank has no say in the terms between the firm and Sablewood.",
+            "GAAS do not require the letter to cover arrangements with the predecessor auditor in an initial audit. They are among the matters a letter may include when relevant. Even without the paragraph, the firm can ask Sablewood to authorize the review of Corbin Tate's documentation, and the CFO says Sablewood will do so.",
           ),
         ],
       ]),
@@ -864,7 +864,7 @@ export const simulations: TbsQuestion[] = [
           ),
           recurringTerms(
             "Revise the terms and document them in a new written agreement",
-            "The terms must refer to the expected form and content of every report the auditor will issue. The covenant compliance report is a new report, required by a change in Sablewood's reporting requirements, so the terms are revised to cover it. The bank uses the reports but is not a party to the engagement, so its signature is not what is needed.",
+            "The terms must refer to the expected form and content of every report the auditor will issue. The covenant compliance report is a new one, required by a change in Sablewood's reporting requirements, so the terms are revised to cover it.",
           ),
         ],
       ]),
@@ -889,7 +889,7 @@ export const simulations: TbsQuestion[] = [
           ),
           changeResponse(
             "Refuse; if Sablewood will not let the audit continue, withdraw and inform the board",
-            "A request to change the engagement to avoid a qualified opinion or a disclaimer, after the auditor could not obtain evidence about receivables, is not reasonably justified, and the bank still needs an audit. If Sablewood will not let the audit continue, the firm withdraws where law or regulation allows, communicates the circumstances to those charged with governance (Sablewood's board), and determines whether it has any obligation to report them to others. A review conclusion modified for receivables would still rest on an unjustified change.",
+            "The CEO wants the change to avoid a qualified opinion or a disclaimer, after the auditor could not obtain evidence about receivables. That is not a reasonable justification, and the bank still needs an audit. If Sablewood will not let the audit continue, the firm withdraws where law or regulation allows. It explains the circumstances to those charged with governance (Sablewood's board) and determines whether it must report them to others.",
           ),
         ],
       ]),
@@ -1689,7 +1689,7 @@ export const simulations: TbsQuestion[] = [
           cell("Planned reliance on the two automated controls"),
           itReliance(
             "Do not rely on one test of each automated control; test the controls more extensively or obtain the evidence substantively",
-            "An automated control tested once can be relied on for the whole period only if general IT controls show that its program was not changed and the control was not bypassed. The programmers can move unapproved changes into production without detection, so the September test says nothing about the rest of the year. The weakness is pervasive within the ERP system, but it changes the evidence the team needs; it does not prevent an audit.",
+            "One test of an automated control covers the whole period only if general IT controls show that its program was not changed and the control was not bypassed. Here, the programmers can move unapproved changes into production without detection. The September test therefore says nothing about the rest of the year. The weakness changes the evidence the team needs, but it does not prevent an audit.",
           ),
         ],
       ]),
@@ -1793,7 +1793,7 @@ export const simulations: TbsQuestion[] = [
           ),
           analyticsResponse(
             "Confirm balances and terms with the two new distributors, and examine shipping documents for sales recorded in late December",
-            "Receivables rose 64% while sales rose 15%, and DSO rose from 40 to 57 days against an industry median of 42, with terms unchanged. The rise comes from December sales, 13% of the year's total against 9% in Year 2, including $3,100,000 to two new distributors that were not yet due, in a year when sales staff needed more than 12% growth for a bonus and industry demand fell 8%. That points to the occurrence and cutoff of sales and the existence of the receivables, which confirming balances and terms (including any side agreements) and examining shipping documents address.",
+            "Receivables rose 64% while sales rose 15%, so days' sales outstanding went from 40 to 57 with no change in terms. The rise comes from December sales, including $3,100,000 to two new distributors. Industry demand fell 8% that year, but sales staff needed more than 12% growth for a bonus. The risks are therefore the occurrence and cutoff of sales and the existence of the receivables. Confirming balances and terms, including any side agreements, and examining shipping documents address them.",
           ),
         ],
         [

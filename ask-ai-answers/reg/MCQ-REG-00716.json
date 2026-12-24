@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00716.mcq-concept.v1",
+      "id": "MCQ-REG-00716.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens to a partnership loss suspended for lack of basis.\n\nIn plain English, a partner cannot deduct losses beyond her outside basis, but the excess is not forfeited. It waits, indefinitely, and is treated as a loss of the next year, deductible as soon as she has basis to absorb it. Basis can come back from contributions, income allocations, or a larger share of partnership liabilities. The suspended loss is lost only if she disposes of the interest before restoring basis.\n\nThe order within the year still applies: income items and liability increases first, then distributions, then losses.\n\n| 2027 | Amount |\n|---|---:|\n| Beginning basis | $0 |\n| Share of ordinary business income | 9,000 |\n| Share of tax-exempt interest | 1,000 |\n| Increase in share of liabilities | 8,000 |\n| Cash distribution | (2,000) |\n| Basis available for losses | $16,000 |\n| Suspended 2026 loss, now deductible | (15,000) |\n| Ending basis | $1,000 |\n\nThat is why the answer is $1,000. The loss deducted in 2027 must still clear the at-risk, passive activity, and excess business loss limits, which the question does not raise. See [Limits on deducting partnership losses](/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses).",
+      "text": "A loss above outside basis is not forfeited. It carries forward indefinitely and is deducted once basis returns, through contributions, income, or a larger share of liabilities. It is lost if the interest is disposed of first.\n\nWithin the year, income and liability increases come first, then distributions, then losses.\n\nFor 2027: $0 + $9,000 + $1,000 + $8,000 - $2,000 = $16,000. Deducting the $15,000 suspended loss leaves $1,000.\n\nThe other loss limits still apply. See [Limits on deducting partnership losses](/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses).",
       "followups": [
         "How else could Jamie have restored her basis?",
         "Is the $2,000 distribution taxable to Jamie?",
         "What if her liability share had risen only $4,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00716.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00716.mcq-explain-choices": 1,
-    "MCQ-REG-00716.mcq-concept": 1,
+    "MCQ-REG-00716.mcq-concept": 2,
     "MCQ-REG-00716.mcq-steps": 1
   }
 }

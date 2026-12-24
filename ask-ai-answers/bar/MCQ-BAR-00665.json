@@ -3,33 +3,33 @@
   "hash": "9f16539e2cd1",
   "answers": [
     {
-      "id": "MCQ-BAR-00665.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00665.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"In OCI, in a separate statement right after the income statement.\" A translation adjustment is a component of other comprehensive income, and OCI must appear in a statement of comprehensive income.\n\n**Within other expenses, in arriving at net income.** That is how remeasurement and transaction gains and losses are reported. A translation adjustment bypasses net income while Bear holds the subsidiary and is reported in OCI.\n\n**In OCI, in a separate statement right after the income statement.** This is the answer. OCI may be presented in one of two ways: a single continuous statement of comprehensive income, or a separate statement of comprehensive income that immediately follows the income statement. Bear presents a separate income statement, so the $45,000 loss goes in the statement that follows it, net of tax or before tax with the tax effect on its own line.\n\n**Only in the statement of changes in stockholders' equity.** The cumulative balance sits in AOCI within equity, so it does appear there. But the year's adjustment must also be shown in a statement of comprehensive income. Presenting it only in the statement of changes in equity is not an acceptable format.\n\n**Directly in retained earnings, as an adjustment to the opening balance.** Translation adjustments are not error corrections or accounting changes. They are reported in OCI each period and accumulate in AOCI, a separate part of equity, not in retained earnings.",
+      "text": "The answer is \"In OCI, in a separate statement right after the income statement.\" A translation adjustment is OCI, which must appear in a statement of comprehensive income.\n\n**Within other expenses, in arriving at net income.** That is how remeasurement and transaction losses are reported. A translation adjustment bypasses net income.\n\n**In OCI, in a separate statement right after the income statement.** This is the answer. Bear already presents a separate income statement, so this format fits.\n\n**Only in the statement of changes in stockholders' equity.** The balance appears there in AOCI, but the year's adjustment must also be in a statement of comprehensive income.\n\n**Directly in retained earnings, as an adjustment to the opening balance.** A translation adjustment is not an error correction or accounting change. It accumulates in AOCI, not retained earnings.",
       "followups": [
         "What does a single continuous statement look like?",
         "When does the translation loss move into net income?",
         "How is the tax effect on the loss shown?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00665.mcq-concept.v1",
+      "id": "MCQ-BAR-00665.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the translation adjustment is presented.\n\nThe idea: while Bear holds its U.K. subsidiary, a fall in the pound is an unrealized loss on a long-term investment. It is real enough to report, but it should not distort net income, which measures how the business performed. So it goes to other comprehensive income each year and builds up in accumulated other comprehensive income (AOCI) within equity, where it is called the cumulative translation adjustment. It moves into net income only when Bear sells or liquidates the subsidiary.\n\nThe presentation rules:\n\n- The year's adjustment appears in a statement of comprehensive income: either one continuous statement (net income, then OCI, then comprehensive income) or a separate statement immediately after the income statement.\n- It is never shown only in the statement of changes in equity.\n- It is shown net of tax, or before tax with the tax effect on its own line.\n- The notes roll the CTA forward from its beginning to its ending balance, showing the year's adjustment, the taxes allocated to it, and any amounts reclassified into net income.\n\nThe chapter's Grizzly example shows the shape: net income of $97,600, an other comprehensive loss of $26,000 from translation, and comprehensive income of $71,600.\n\nBear presents a separate income statement, so its $45,000 loss belongs in OCI, in the statement of comprehensive income that immediately follows.",
+      "text": "A weaker pound is an unrealized loss on a long-term investment. It goes to OCI, builds up in AOCI (as the cumulative translation adjustment), and reaches net income only on sale or liquidation of the subsidiary.\n\nThe year's adjustment:\n\n- appears in a statement of comprehensive income, either continuous or a separate one right after the income statement;\n- is never shown only in the statement of changes in equity;\n- is net of tax, or before tax with the tax on its own line.\n\nThe notes also roll the adjustment forward.",
       "followups": [
         "What amounts are reclassified out of the CTA?",
         "Why is the translation adjustment kept out of net income?",
         "How does a noncontrolling interest change this presentation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00665.mcq-explain-choices": 1,
-    "MCQ-BAR-00665.mcq-concept": 1,
+    "MCQ-BAR-00665.mcq-explain-choices": 2,
+    "MCQ-BAR-00665.mcq-concept": 2,
     "MCQ-BAR-00665.mcq-remember": 1
   }
 }

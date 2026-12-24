@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00707.mcq-concept.v1",
+      "id": "MCQ-AUD-00707.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how analytical procedures on gross margin can point to an inventory misstatement. The link is the cost of sales formula:\n\n**Cost of sales = beginning inventory + purchases - ending inventory**\n\nEnding inventory enters with a minus sign, so an error in it moves cost of sales the other way, dollar for dollar. That is why much of the evidence for cost of sales comes from the inventory testing, and why the auditor adds analytical procedures: comparing gross margin by product line and by month with the prior year, budgets, and industry data, and computing inventory turnover.\n\nFor an overstated count, the chain runs:\n\n1. Ending inventory is overstated.\n2. Cost of sales is understated by the same amount.\n3. Gross profit and the gross margin are overstated.\n\nUnder Polar's periodic system, the year-end count is recorded in December, so the whole effect lands in that month. A margin steady at 29% to 31% for 11 months and then 41% in December, with prices, product mix, and suppliers unchanged, has no business explanation and fits an overstated count. The other choices would each lower the margin: understated ending inventory and early purchases raise cost of sales, and missing sales cut revenue.\n\nThe auditor would follow up with tests of the count, the pricing of the inventory, and cutoff. See [Cost of Sales](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cost-of-sales).",
+      "text": "Gross margin can point to an inventory error because of the formula: **cost of sales = beginning inventory + purchases - ending inventory**. Ending inventory is subtracted, so overstating it understates cost of sales and overstates gross margin.\n\nPolar uses a periodic system, so the year-end count affects December. A margin steady at 29% to 31% that jumps to 41%, with unchanged prices, mix, and suppliers, fits an overstated count. Understated inventory, early purchases, and missing sales would each lower the margin.\n\nThe auditor follows up with tests of the count, pricing, and cutoff. See [Cost of Sales](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cost-of-sales).",
       "followups": [
         "Why compare gross margin by month, not just by year?",
         "How does an opening inventory error affect cost of sales?",
         "How is inventory turnover computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00707.mcq-explain-choices": 1,
-    "MCQ-AUD-00707.mcq-concept": 1,
+    "MCQ-AUD-00707.mcq-concept": 2,
     "MCQ-AUD-00707.mcq-remember": 1
   }
 }

@@ -53,9 +53,9 @@
       "hash": "cf00aca906a1",
       "answers": [
         {
-          "id": "aud-reliability-of-data-and-information.internal-vs-external-data.card-plain.v1",
+          "id": "aud-reliability-of-data-and-information.internal-vs-external-data.card-plain.v2",
           "preset": "card-plain",
-          "text": "Who would you check more carefully: a student who grades their own test, or a teacher from another school who grades it? The student may be perfectly honest, but holds both the pen and the reason to use it.\n\nThe client's system belongs to the client. Its people enter the data, can change it, and gain from how it looks. A credit agency does not care whether Bear Co. has a good year. So the auditor starts out trusting the agency's figures more and does more work on the client's own report. External data still gets a look: some sources are careless, and some are paid for by the client.",
+          "text": "The ERP report comes from the client's own system. Client staff enter and can change the data, and they benefit from how it looks. A credit agency is independent and gains nothing from a good year.\n\nSo the client's report gets more testing. External data still needs some checking.",
           "followups": [
             "What if the client passes along the external data?",
             "Do strong controls close the gap?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "aud-reliability-of-data-and-information.internal-vs-external-data.card-plain": 1,
+        "aud-reliability-of-data-and-information.internal-vs-external-data.card-plain": 2,
         "aud-reliability-of-data-and-information.internal-vs-external-data.card-example": 1,
         "aud-reliability-of-data-and-information.internal-vs-external-data.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "d7f985b3fa71",
       "answers": [
         {
-          "id": "aud-reliability-of-data-and-information.validating-query-criteria.card-plain.v1",
+          "id": "aud-reliability-of-data-and-information.validating-query-criteria.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask a librarian for \"all the books on bears\" and you get what the search was set to find. If the search covered only the children's section, you get a neat stack that looks complete and is not. Nothing in the stack tells you so.\n\nA query is that search. So before studying the results, the auditor looks at the question that was asked. What did it say? Did it start and stop at the right dates? If I run it myself, do I get the same thing? And what would it have skipped? The last question matters most, because skipped items leave no trace in the results.",
+          "text": "A query returns only what it was asked for, and gives no sign of what it left out.\n\nSo the auditor checks the question first: read the SQL or filters, test the edges such as start and end dates, run it independently, and ask what it excluded. Missing items never show up in the results.",
           "followups": [
             "Which step finds a missing ledger?",
             "Does the auditor need to read SQL?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "aud-reliability-of-data-and-information.validating-query-criteria.card-plain": 1,
+        "aud-reliability-of-data-and-information.validating-query-criteria.card-plain": 2,
         "aud-reliability-of-data-and-information.validating-query-criteria.card-example": 1,
         "aud-reliability-of-data-and-information.validating-query-criteria.card-matters": 1
       }
@@ -617,9 +617,9 @@
       "hash": "978e3d6f12d5",
       "answers": [
         {
-          "id": "aud-reliability-of-data-and-information.ai-schedule-failures.card-plain.v1",
+          "id": "aud-reliability-of-data-and-information.ai-schedule-failures.card-plain.v2",
           "preset": "card-plain",
-          "text": "Give a very fast assistant 240 contracts to summarize. Four things can go wrong, and two of them are not the assistant's fault.\n\nIt may pass over the ones it cannot read, so some are **missing**. It may fill in a term that sounds right and is not there, so some are **wrong**. After it is done, someone may change its list, so the list is **no longer its work**. And the boss may keep \"correcting\" it in the same direction, so the list **leans** toward what the boss wanted.\n\nThe first two are failures of the tool. The last two are done by people, and new software does nothing to prevent them.",
+          "text": "Suppose AI summarizes 240 contracts. It may skip some (**incomplete**), or invent terms (**inaccurate**). Later, someone may edit the list (**no longer authentic**), or a boss may keep overriding it one way (**bias**).\n\nThe first two are tool failures. The last two are human, and better software does not fix them.",
           "followups": [
             "How does the auditor find skipped contracts?",
             "What do overrides in both directions suggest?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "aud-reliability-of-data-and-information.ai-schedule-failures.card-plain": 1,
+        "aud-reliability-of-data-and-information.ai-schedule-failures.card-plain": 2,
         "aud-reliability-of-data-and-information.ai-schedule-failures.card-example": 1,
         "aud-reliability-of-data-and-information.ai-schedule-failures.card-matters": 1
       }

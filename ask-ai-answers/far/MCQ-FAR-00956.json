@@ -3,33 +3,33 @@
   "hash": "47d5c99fc2da",
   "answers": [
     {
-      "id": "MCQ-FAR-00956.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00956.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"No effect; understated.\" Each check recorded reduced both cash and accounts payable by $5,500, and the void should have reversed one of them. Without the void, the ledger shows the invoice paid twice, so cash and accounts payable are each understated by $5,500.\n\n**Understated; no effect.** This sees the extra credit to cash but not the extra debit to payables. Each check recorded was a debit to accounts payable and a credit to cash, so both sides moved.\n\n**Understated; understated.** This sees that cash and payables are both understated but counts only the cash in working capital. Working capital is current assets less current liabilities, and equal understatements of both offset.\n\n**No effect; overstated.** This runs the payables effect the wrong way. A void reinstates the payable the check paid; without it, the ledger shows one invoice paid twice, so payables are too low, not too high.\n\n**No effect; understated.** This is the answer. Current assets and current liabilities are both $5,500 too low, so working capital is unchanged, and accounts payable is understated by $5,500. The correction records the void:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 5,500\nCr. Accounts payable[l] 5,500\n```\n\nBecause Grizzly's current assets exceed its current liabilities, the error does change the current ratio: shrinking both sides by the same amount makes a ratio above 1 look higher than it is. The error should also surface on the December bank reconciliation, where the stopped check either leaves a $5,500 difference or sits on the outstanding check list though payment on it was stopped.",
+      "text": "The answer is \"No effect; understated.\" Without the void, the ledger shows one invoice paid twice. Cash and accounts payable are each $5,500 too low.\n\n**Understated; no effect.** Each check reduced both cash and payables, so payables are affected too.\n\n**Understated; understated.** Working capital is current assets less current liabilities. Equal errors in both cancel.\n\n**No effect; overstated.** A void would add the payable back, so payables are now too low, not too high.\n\n**No effect; understated.** This is the answer. Current assets and liabilities are both $5,500 low, so working capital is unchanged, and accounts payable is understated.",
       "followups": [
         "How would this error show on the bank reconciliation?",
         "What would the current ratio effect be?",
         "Why was the subledger right and the ledger wrong?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00956.mcq-concept.v1",
+      "id": "MCQ-FAR-00956.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a missing void affects the ledger, and the difference between working capital and the current ratio.\n\n**What a void does.** Voiding a check reverses its entry: the cash comes back, and so does the payable it settled. Grizzly's three events should have been recorded like this:\n\n| Event | Entry | Recorded in the ledger? |\n|---|---|---|\n| Original check | Dr. Accounts payable, Cr. Cash, $5,500 | Yes |\n| Void of the original | Dr. Cash, Cr. Accounts payable, $5,500 | No |\n| Replacement check | Dr. Accounts payable, Cr. Cash, $5,500 | Yes |\n\nWithout the void, the ledger shows two payments for one invoice. Cash and accounts payable are each $5,500 too low. The payables subledger shows the void, so it is right, and the ledger needs the entry.\n\n**Working capital versus the current ratio.** Working capital is current assets minus current liabilities, so equal understatements cancel and it is unaffected. The current ratio divides one by the other, so equal changes do move it; with current assets above current liabilities, shrinking both raises the ratio.\n\nSo the effect is no effect on working capital and an understatement of accounts payable. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "text": "Voiding a check reverses its entry, restoring cash and the payable.\n\n| Event | Entry | Recorded in the ledger? |\n|---|---|---|\n| Original check | Dr. Accounts payable, Cr. Cash, $5,500 | Yes |\n| Void of the original | Dr. Cash, Cr. Accounts payable, $5,500 | No |\n| Replacement check | Dr. Accounts payable, Cr. Cash, $5,500 | Yes |\n\nWithout the void, cash and accounts payable are each $5,500 too low. The subledger shows the void, so the ledger needs the entry.\n\n**Working capital** (current assets minus current liabilities) is unaffected, because equal errors cancel. The **current ratio** does move: with current assets above current liabilities, shrinking both raises it.\n\nSee [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
       "followups": [
         "Why does shrinking both sides raise a ratio above 1?",
         "How does a stopped check appear on the bank reconciliation?",
         "What source document supports the void?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00956.mcq-explain-choices": 1,
-    "MCQ-FAR-00956.mcq-concept": 1,
+    "MCQ-FAR-00956.mcq-explain-choices": 2,
+    "MCQ-FAR-00956.mcq-concept": 2,
     "MCQ-FAR-00956.mcq-remember": 1
   }
 }

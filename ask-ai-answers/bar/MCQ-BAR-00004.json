@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00004.mcq-concept.v1",
+      "id": "MCQ-BAR-00004.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the quick (acid-test) ratio, the middle of the chapter's three liquidity ratios.\n\nThe idea: liquidity is the ability to pay short-term obligations as they come due. The current ratio counts every current asset, but some current assets take time to become cash, and some never will. Inventory must be sold and then collected; prepaid insurance will simply be used up. The quick ratio keeps only the assets that are cash or close to it.\n\nThe rule: Quick ratio = (Cash + Short-term investments + Net receivables) ÷ Current liabilities.\n\n| Ratio | Numerator for Panda | Result |\n|---|---|---:|\n| Current ratio | All current assets, $280,000 | 1.87 |\n| Quick ratio | $45,000 + $30,000 + $75,000 = $150,000 | 1.00 |\n\nThe denominator is the same for both: accounts payable of $90,000, accrued liabilities of $30,000, and the $30,000 current portion of long-term debt, $150,000 in all. The rest of the long-term debt is not current.\n\nSo the quick ratio is $150,000 ÷ $150,000 = 1.00, the answer. The comparison shows why analysts use it: a current ratio of 1.87 looks comfortable, but $130,000 of the current assets behind it is inventory and prepaid insurance. Strip those out, and Panda has just enough quick assets to cover its current liabilities. See [Liquidity Ratios](/bar/business-analysis-historical/financial-statement-analysis#liquidity-ratios).",
+      "text": "Liquidity is the ability to pay short-term debts as they come due. Some current assets take time to become cash, or never will. The quick (acid-test) ratio keeps only cash and assets close to cash.\n\n**Quick ratio = (Cash + Short-term investments + Net receivables) ÷ Current liabilities**\n\nInventory and prepaid items are left out of the top. The bottom is all current liabilities, including the current portion of long-term debt. The rest of the long-term debt is not current.\n\nSee [Liquidity Ratios](/bar/business-analysis-historical/financial-statement-analysis#liquidity-ratios).",
       "followups": [
         "When is the cash ratio more useful than the quick ratio?",
         "Why is the current portion of debt a current liability?",
         "Can a current ratio above 1.0 still signal trouble?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00004.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00004.mcq-explain-choices": 1,
-    "MCQ-BAR-00004.mcq-concept": 1,
+    "MCQ-BAR-00004.mcq-concept": 2,
     "MCQ-BAR-00004.mcq-steps": 1
   }
 }

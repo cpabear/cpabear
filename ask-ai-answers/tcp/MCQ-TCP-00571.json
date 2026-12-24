@@ -3,16 +3,16 @@
   "hash": "2ccbc70c0004",
   "answers": [
     {
-      "id": "MCQ-TCP-00571.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00571.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in 2029, when the officer reports it as income. Bear's liability is fixed at the end of 2026, but compensation paid under a nonqualified deferred compensation plan is deductible only in the year the employee includes it in income. Under §409A, the officer is taxed when the bonus is paid in January 2029, so Bear deducts it in 2029.\n\n**In 2029, when the officer reports it as income.** This is the answer. The employer's deduction is matched to the employee's inclusion.\n\n**In 2026, when the officer performs the services.** This applies the accrual rules alone: the amount is fixed on December 31, 2026, so an ordinary accrued expense would be deducted then. Deferred compensation is the exception, and this bonus is paid far more than two and a half months after year-end.\n\n**In equal parts over 2026 through 2029.** This spreads the deduction over the deferral period, as if the bonus were a prepaid expense being amortized. Deferred compensation is deducted all at once, in the year the employee includes it.\n\n**Never, because the plan is not a qualified plan.** Nonqualified means only that the plan does not meet the qualified plan rules. The employer's deduction is deferred, not lost.\n\nThe officer owns no Bear stock, so §267 plays no part; the timing comes from the deferred compensation rule alone.",
+      "text": "The answer is in 2029, when the officer reports it as income. Pay under a nonqualified deferred compensation plan is deductible only when the employee includes it in income.\n\n**In 2029, when the officer reports it as income.** This is the answer. The plan meets §409A, so the officer is taxed on payment in January 2029, and Bear deducts it then.\n\n**In 2026, when the officer performs the services.** The amount is fixed in 2026, but deferred compensation is an exception to the usual accrual rule. It is paid far more than 2½ months after year-end.\n\n**In equal parts over 2026 through 2029.** It is not amortized like a prepaid expense. The whole amount is deducted when included.\n\n**Never, because the plan is not a qualified plan.** Nonqualified only delays the employer's deduction; it does not remove it.",
       "followups": [
         "What if the bonus were paid by March 15, 2027?",
         "Is the bonus taxed to the officer in 2026?",
         "Would §267 matter if the officer owned Bear stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00571.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00571.mcq-explain-choices": 2,
+    "MCQ-TCP-00571.mcq-explain-choices": 3,
     "MCQ-TCP-00571.mcq-concept": 2,
     "MCQ-TCP-00571.mcq-remember": 1
   }

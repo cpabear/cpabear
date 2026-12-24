@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00775.mcq-concept.v1",
+      "id": "MCQ-BAR-00775.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the dividing line between Regulation S-X and Regulation S-K.\n\nThe two regulations split an SEC filing in two. Regulation S-X sets the form and content of the financial statements: which statements, for which periods, their line items, their notes, and the supporting schedules. Regulation S-K sets the requirements for the nonfinancial-statement parts of the filing, the disclosures that give context to the numbers.\n\n| Regulation S-X (the financial statements) | Regulation S-K (around them) |\n|---|---|\n| Required statements and periods (Article 3) | Description of business (Item 101) |\n| Form, order, and terminology (Article 4) | Risk factors (Item 105) |\n| Interim statements (Article 10) | MD&A (Item 303) |\n| Supporting schedules (Article 12) | Market risk (Item 305, Form 10-K Item 7A) |\n\nThe test is where an item sits, not whether it has numbers. S-K disclosures can be heavily quantitative, and market risk is the clearest example: it measures Bear's exposure to changes in rates and prices, yet it lives outside the financial statements.\n\nApplied to Bear's 10-K, the balance sheets, the notes, and the schedule of valuation and qualifying accounts are all part of the financial statements, so S-X governs them. The quantitative disclosures about market risk are the one item around the statements, which is why they are the answer.",
+      "text": "**Regulation S-X** covers the financial statements, their notes, and supporting schedules. **Regulation S-K** covers the other disclosures around them.\n\n| Regulation S-X (the financial statements) | Regulation S-K (around them) |\n|---|---|\n| Required statements and periods (Article 3) | Description of business (Item 101) |\n| Form, order, and terminology (Article 4) | Risk factors (Item 105) |\n| Interim statements (Article 10) | MD&A (Item 303) |\n| Supporting schedules (Article 12) | Market risk (Item 305, Form 10-K Item 7A) |\n\nThe test is where an item sits, not whether it has numbers. Market risk disclosures are full of figures but are outside the financial statements, so S-K governs them.",
       "followups": [
         "Does Item 305 also call for qualitative disclosures?",
         "Which S-K item covers related-person transactions?",
         "Where does executive compensation fit, S-X or S-K?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00775.mcq-explain-choices": 1,
-    "MCQ-BAR-00775.mcq-concept": 1,
+    "MCQ-BAR-00775.mcq-concept": 2,
     "MCQ-BAR-00775.mcq-remember": 1
   }
 }

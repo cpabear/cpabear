@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00881.mcq-concept.v1",
+      "id": "MCQ-AUD-00881.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas from the chapter: the auditor evaluates uncorrected misstatements in forming the opinion, and the report covers each statement, with opinions that need not match.\n\nWork it one statement at a time, asking which problems touch that statement and how severe each is:\n\n| Problem | Balance sheet, December 31, Year 2 | Income statement, Year 2 |\n|---|---|---|\n| Opening inventory not verified (scope limitation; material, not pervasive) | No effect: ending balances are supported | Affects cost of sales |\n| $140,000 uncorrected overstatement of receivables and revenue (misstatement; material, not pervasive) | Receivables overstated | Revenue overstated |\n| Opinion | Qualified | Qualified |\n\nOpening inventory flows into cost of sales but not into the ending balance sheet, which is why, alone, it would leave the balance sheet unmodified. The uncorrected misstatement is different: $140,000 is above the $100,000 materiality, and it sits in both statements, because overstating revenue on account also overstates receivables.\n\nSeverity then picks the opinion. A misstatement that is material but not pervasive calls for a qualified opinion, not an adverse one, and a scope limitation whose possible effects are material but not pervasive calls for a qualified opinion, not a disclaimer. Since neither problem is pervasive, alone or together, both opinions are qualified. See [Different Opinions on Different Statements](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#different-opinions-on-different-statements).",
+      "text": "Judge each statement on its own, since opinions need not match.\n\n| Problem (material, not pervasive) | Balance sheet | Income statement |\n|---|---|---|\n| Opening inventory unverified | No effect | Cost of sales affected |\n| $140,000 overstatement of receivables and revenue | Affected | Affected |\n\nThe misstatement exceeds $100,000 materiality and hits both statements, so each is qualified, not adverse. The scope limitation alone would qualify the income statement, not disclaim it. Neither problem, alone or together, is pervasive. So both are qualified. See [Different Opinions on Different Statements](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#different-opinions-on-different-statements).",
       "followups": [
         "Is a qualified opinion on both statements a piecemeal opinion?",
         "Why does the revenue error reach the balance sheet?",
         "How are uncorrected misstatements weighed in forming the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00881.mcq-explain-choices": 1,
-    "MCQ-AUD-00881.mcq-concept": 1,
+    "MCQ-AUD-00881.mcq-concept": 2,
     "MCQ-AUD-00881.mcq-remember": 1
   }
 }

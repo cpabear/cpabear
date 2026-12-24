@@ -3,33 +3,33 @@
   "hash": "c80a7df8bdd1",
   "answers": [
     {
-      "id": "MCQ-ISC-00121.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00121.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is star schema; faster queries with fewer joins. Each of Polar's dimensions is a single table joined directly to the fact table, and repeating the category on every product row is denormalization, the mark of a star schema. Its advantage over a snowflake schema is speed.\n\n**Snowflake schema; less redundant storage.** Less redundancy is the snowflake schema's advantage, but Polar does not use one. A snowflake schema would move the category name and manager into a category table of their own, linked from the product table. Polar keeps them on every product row.\n\n**Star schema; faster queries with fewer joins.** This is the answer. Each dimension is one table, one join away from the fact table, so a query that totals sales by category needs only the join from the fact table to the product table. Fewer tables mean fewer joins, and fewer joins mean faster queries.\n\n**Snowflake schema; faster queries with fewer joins.** Both halves miss. A snowflake schema normalizes dimensions into sub-tables, which adds joins and slows queries, and Polar's dimensions are not normalized.\n\n**Star schema; less redundant storage.** The schema is right, but the advantage is backward. Repeating the category name and manager on every product row adds redundancy. That repetition is the cost of a star schema, accepted because a controlled ETL process loads the table and users do not edit it.",
+      "text": "The answer is star schema; faster queries with fewer joins. Each dimension is one table joined directly to the fact table, and repeating the category on every product row is denormalization.\n\n**Snowflake schema; less redundant storage.** Less redundancy is the snowflake's advantage, but Polar has not split the category into its own table.\n\n**Star schema; faster queries with fewer joins.** This is the answer. Totaling sales by category needs only one join, from the fact table to the product table. Fewer joins mean faster queries.\n\n**Snowflake schema; faster queries with fewer joins.** Both parts miss. A snowflake normalizes dimensions into sub-tables, which adds joins and slows queries.\n\n**Star schema; less redundant storage.** The schema is right, but the advantage is backward. Repeating the category adds redundancy.",
       "followups": [
         "Why is repeated data acceptable in a warehouse dimension?",
         "How many joins would a snowflake design need for category totals?",
         "What do fact tables hold that dimension tables don't?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00121.mcq-concept.v1",
+      "id": "MCQ-ISC-00121.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two common warehouse designs and the trade-off between them.\n\nBoth are built around a **fact table** of measurements, such as sales amounts and quantities, and **dimension tables** that describe them, such as date, customer, store, and product. They differ in how the dimensions are stored:\n\n- In a **star schema**, each dimension is a single denormalized table joined directly to the fact table. Some data repeats, such as a category name on every product row.\n- In a **snowflake schema**, the dimensions are normalized into sub-tables. The product table links to a separate category table instead of repeating the category.\n\n| | Star | Snowflake |\n|---|---|---|\n| Dimension tables | Denormalized | Normalized into sub-tables |\n| Joins | Fewer | More |\n| Query speed | Faster | Slower |\n| Redundancy | More | Less, so more efficient storage |\n\nThe trade-off is speed against redundancy. In a warehouse, the repetition is acceptable because a controlled ETL process loads the tables and users do not edit them.\n\nPolar's product dimension is one table that repeats the category name and manager on every row, and every dimension joins directly to the fact table. That is a star schema, and its advantage over a snowflake schema is faster queries with fewer joins. See [Database Schemas](/isc/data-management/#database-schemas).",
+      "text": "Warehouses are built around a **fact table** of measurements, such as sales amounts, and **dimension tables** that describe them, such as customer or product. The two common designs differ in how dimensions are stored:\n\n| | Star | Snowflake |\n|---|---|---|\n| Dimension tables | Denormalized: one table each | Normalized into sub-tables |\n| Joins | Fewer | More |\n| Query speed | Faster | Slower |\n| Redundancy | More | Less, so more efficient storage |\n\nA star's repetition is acceptable because a controlled ETL process loads the tables and users do not edit them. Polar's one product table repeating the category makes it a star. See [Database Schemas](/isc/data-management/#database-schemas).",
       "followups": [
         "What would Polar change to make this a snowflake schema?",
         "Why are operational databases normalized instead?",
         "Which belongs in the fact table: quantity or region?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00121.mcq-explain-choices": 1,
-    "MCQ-ISC-00121.mcq-concept": 1,
+    "MCQ-ISC-00121.mcq-explain-choices": 2,
+    "MCQ-ISC-00121.mcq-concept": 2,
     "MCQ-ISC-00121.mcq-remember": 1
   }
 }

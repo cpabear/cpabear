@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00098.mcq-concept.v1",
+      "id": "MCQ-BAR-00098.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where the cost of spoiled units goes when inspection is at the end of the process.\n\nWhen units fail inspection, the cost of the work done on them does not disappear. It has to land somewhere, and process costing sends it to one of two places:\n\n- **Normal spoilage**, the level an efficient process produces anyway, is part of the cost of making good units. Its cost rides along with the good units when they are transferred out.\n- **Abnormal spoilage**, beyond that level, is not part of what a good unit should cost, so it is charged to a loss in the period.\n\nWith inspection at the end, spoiled units are complete, and units still in process have not been inspected. So all the normal spoilage cost goes to the units completed, here to Finished Goods, since Assembly is the last step.\n\n| Panda, October | Units | Cost at $15.00 |\n|---|---:|---:|\n| Good units | 12,000 | $180,000 |\n| Normal spoilage: 5% × 12,000 | 600 | 9,000 |\n| **Transferred to Finished Goods ($15.75 per good unit)** | | **$189,000** |\n| Abnormal spoilage, a loss: 800 - 600 | 200 | $3,000 |\n\n```journal\nOctober 31, Year 2\nDr. Finished Goods[a] 189,000\nDr. Loss from Abnormal Spoilage[lo] 3,000\nCr. Work in Process (Assembly)[a] 192,000\n```\n\nThe transfer to Finished Goods is $189,000. See [Spoiled Units in Process Costing](/bar/business-analysis-historical/costing-methods#spoiled-units-in-process-costing).",
+      "text": "With inspection at the end, spoiled units are complete, and their cost goes to one of two places:\n\n- **Normal spoilage** is part of the cost of making good units, so it moves out with them.\n- **Abnormal spoilage** is a loss of the period.\n\nUnits still in process have not been inspected, so they get none of it.\n\n```journal\nOctober 31, Year 2\nDr. Finished Goods[a] 189,000\nDr. Loss from Abnormal Spoilage[lo] 3,000\nCr. Work in Process (Assembly)[a] 192,000\n```\n\nSee [Spoiled Units in Process Costing](/bar/business-analysis-historical/costing-methods#spoiled-units-in-process-costing).",
       "followups": [
         "Why are units still in process given no spoilage cost?",
         "How is normal spoilage stated as a percentage?",
         "What if all 800 spoiled units were normal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00098.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00098.mcq-explain-choices": 1,
-    "MCQ-BAR-00098.mcq-concept": 1,
+    "MCQ-BAR-00098.mcq-concept": 2,
     "MCQ-BAR-00098.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "a4db5ade4cbf",
   "answers": [
     {
-      "id": "MCQ-AUD-00129.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00129.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is giving the next year's team a record of the work. Besides being the main support for the auditor's report, documentation helps the team plan and perform the audit, lets reviewers evaluate the work, provides a record of matters of continuing significance for future audits of the same entity, and supports external inspections and peer reviews.\n\n**Serving as the client's own accounting records for the year.** Documentation is not a substitute for the entity's accounting records. The file may hold copies or abstracts of significant contracts, minutes, and other records when they support the auditor's work, but the client keeps its own books and remains responsible for them.\n\n**Giving management assurance about its internal control.** A financial statement audit provides no assurance on internal control, and the audit file is the auditor's own record, not a report to management. The file contains no opinion on whether the client's controls work.\n\n**Showing users of the statements how the audit was performed.** Users of the financial statements rely on the auditor's report, not the file. The file is the auditor's confidential record, examined by reviewers, inspectors, and peer reviewers rather than by investors or lenders.\n\n**Giving the next year's team a record of the work.** This is the answer. Next year's team starts from this year's file, which shows what was done, what was found, and which matters will keep mattering.\n\nThat purpose also answers the new staff's question. Even an area where no problems were found needs complete documentation, because next year's team, reviewers, and inspectors all need to see what was done there and why it was enough.",
+      "text": "The answer is giving the next year's team a record of the work. That is one purpose of documentation besides supporting the report.\n\n**Serving as the client's own accounting records for the year.** The file does not replace the client's books, which the client keeps.\n\n**Giving management assurance about its internal control.** The audit gives no such assurance, and the file is the auditor's own record.\n\n**Showing users of the statements how the audit was performed.** Users rely on the report. The file is confidential.\n\n**Giving the next year's team a record of the work.** This is the answer. Next year's team starts from it, even for areas with no problems.",
       "followups": [
         "Who outside the firm examines audit documentation?",
         "Can the file include copies of the client's contracts?",
         "What makes documentation sufficient for an outside reviewer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00129.mcq-concept.v1",
+      "id": "MCQ-AUD-00129.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why audit documentation exists. In plain English, the file is the auditor's record of the audit, and its readers are the people who need to understand or check the audit, now and later.\n\nThe chapter lists its purposes. Documentation:\n\n- provides the **main support for the auditor's report**;\n- helps the team **plan and supervise** the work;\n- lets **reviewers and engagement quality reviewers** evaluate it;\n- provides a **record for next year's audit**; and\n- supports **external inspections and peer reviews**.\n\nThe same list explains the experienced auditor standard. Because the file is read by people who were not on the engagement, it must let an experienced auditor with no previous connection understand the procedures, evidence, and significant judgments.\n\nWhat documentation is **not** matters just as much. It is not the entity's accounting records, which the client keeps and is responsible for. It is not a source of assurance to management about internal control. And it is not distributed to the users of the financial statements, who rely on the auditor's report.\n\nAmong the choices, only a record for the next year's audit is one of the listed purposes, which is why it is the answer. See [The Experienced Auditor Standard](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-experienced-auditor-standard).",
+      "text": "Audit documentation has several purposes. It:\n\n- provides the **main support for the auditor's report**;\n- helps the team **plan and supervise** the work;\n- lets **reviewers and engagement quality reviewers** evaluate it;\n- provides a **record for next year's audit**; and\n- supports **external inspections and peer reviews**.\n\nIt is not the client's accounting records, assurance on internal control, or a report for statement users.\n\nSee [The Experienced Auditor Standard](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-experienced-auditor-standard).",
       "followups": [
         "Why must the file make sense to an outsider?",
         "How does the file help the team supervise the work?",
         "Is documentation required for areas with no exceptions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00129.mcq-explain-choices": 1,
-    "MCQ-AUD-00129.mcq-concept": 1,
+    "MCQ-AUD-00129.mcq-explain-choices": 2,
+    "MCQ-AUD-00129.mcq-concept": 2,
     "MCQ-AUD-00129.mcq-remember": 1
   }
 }

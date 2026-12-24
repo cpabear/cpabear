@@ -3,33 +3,33 @@
   "hash": "8c3346012636",
   "answers": [
     {
-      "id": "MCQ-ISC-00284.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00284.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the time cards are filed away by date. An inverted triangle is an offline file, where paper documents are kept, and the letter inside gives the filing order: A for alphabetical, N for numerical, and D for by date.\n\n**The time cards are filed away by date.** This is the answer. The approved time cards leave the flow and go into a paper file, arranged by date. For an auditor, the symbol says where the evidence of approval is kept and how it is arranged, which is where a test of time card approval would select its sample.\n\n**The time cards are destroyed after processing.** This reads the D as \"destroyed.\" Flowcharts have no symbol for destruction marked D. The letter in an offline file tells how the documents are ordered, and here it means date.\n\n**The time cards go to a decision point.** This reads the D as \"decision.\" A decision is drawn as a diamond that holds a question, such as \"Match?\" in the chapter's flowchart, and it splits the flow into paths. An inverted triangle ends the flow in a file; it does not split it.\n\n**The time cards are keyed into a database.** Keying data is a manual input, drawn as a shape with a sloped top, and a database is a cylinder. Neither is a triangle. A database holds data electronically; an offline file holds paper.",
+      "text": "The answer is that the time cards are filed away by date. An inverted triangle is an offline file of paper documents, and the letter gives the filing order: D means by date.\n\n**The time cards are filed away by date.** This is the answer. An auditor can use it to find where approval evidence is kept.\n\n**The time cards are destroyed after processing.** D does not mean destroyed. It tells how the file is ordered.\n\n**The time cards go to a decision point.** A decision is a diamond holding a question, and it splits the flow. A triangle ends the flow in a file.\n\n**The time cards are keyed into a database.** Keying is drawn as a shape with a sloped top, and a database is a cylinder.",
       "followups": [
         "What would an N in the triangle mean?",
         "How does a document flowchart differ from a system flowchart?",
         "Why does the filing order matter to an auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00284.mcq-concept.v1",
+      "id": "MCQ-ISC-00284.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests flowchart symbols, and in particular the offline file.\n\nThe idea: a flowchart uses a fixed shape for each kind of step, so a reader can tell at a glance what happens to a document or to data. Each symbol has one meaning:\n\n| Symbol | Meaning |\n|---|---|\n| Shape with a wavy bottom | Document |\n| Shape with a sloped top | Manual input: data keyed by a person |\n| Rectangle | A step performed by a computer |\n| Trapezoid | A manual operation |\n| Diamond | A decision |\n| Cylinder | A database |\n| Inverted triangle | An offline file, marked A, N, or D |\n\nThe offline file is where paper ends up. Its letter gives the filing order: A for alphabetical, N for numerical, and D for by date.\n\nApplied to Panda Industries, the approved time cards flow into an inverted triangle marked D, so they are filed on paper in date order. Nothing is destroyed, no decision is made, and nothing is keyed. The symbol matters beyond the vocabulary: it tells an auditor where the evidence of approval lives and how it is arranged, which is where a test of time card approval would pick its sample. See [Flowcharts](/isc/data-management/business-process-models#flowcharts).",
+      "text": "Each flowchart shape has one meaning:\n\n| Symbol | Meaning |\n|---|---|\n| Shape with a wavy bottom | Document |\n| Shape with a sloped top | Manual input: data keyed by a person |\n| Rectangle | A step performed by a computer |\n| Trapezoid | A manual operation |\n| Diamond | A decision |\n| Cylinder | A database |\n| Inverted triangle | An offline file, marked A, N, or D |\n\nAn **offline file** is where paper ends up. Its letter gives the order: A alphabetical, N numerical, D by date. So Panda's approved time cards are filed on paper by date. Nothing is destroyed, decided, or keyed. An auditor would select a sample of approvals from that file. See [Flowcharts](/isc/data-management/business-process-models#flowcharts).",
       "followups": [
         "Which symbol shows the start or end of a process?",
         "How would a flowchart show time cards keyed into payroll?",
         "What does a document flowchart usually put in its columns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00284.mcq-explain-choices": 1,
-    "MCQ-ISC-00284.mcq-concept": 1,
+    "MCQ-ISC-00284.mcq-explain-choices": 2,
+    "MCQ-ISC-00284.mcq-concept": 2,
     "MCQ-ISC-00284.mcq-remember": 1
   }
 }

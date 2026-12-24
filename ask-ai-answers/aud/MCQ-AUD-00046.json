@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00046.mcq-concept.v1",
+      "id": "MCQ-AUD-00046.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a firm aligns its people's incentives with audit quality.\n\nIn plain English: people tend to do what they are rewarded for. If partners are paid only for billings and client retention, the rational move is to sell more work and avoid friction with clients, which is the opposite of taking a hard position when the evidence calls for one. The chapter lists the desire to keep a profitable client among the incentives that impede skepticism and judgment.\n\nAn individual auditor cannot fix incentives that the firm creates, so SQMS No. 1 puts the responsibility on the firm. One of its quality objectives for resources concerns people: personnel must demonstrate a commitment to quality through their actions and behaviors, and they are held **accountable or recognized** through timely **evaluations, compensation, promotion, and other incentives**.\n\n| Change | Does it change what partners are paid for? |\n|---|---|\n| Nothing | No |\n| Under-budget bonuses | Yes, but toward cutting procedures |\n| A quality pledge | No |\n| Quality in evaluations and pay | Yes, toward quality |\n\nHoneycomb & Hollow's formula rewards exactly the behavior that erodes skepticism. Adding quality measures, such as inspection results, to evaluations and pay is the change that ties compensation to the commitment to quality the standard requires. The chapter's example firm does the same, alongside risk-based budgets. See [How the Firm Addresses Incentives](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-the-firm-addresses-incentives).",
+      "text": "People tend to do what they are rewarded for. Partners paid only for billings and client retention have reason to avoid friction with clients, even when the evidence calls for a hard position.\n\nAn individual cannot fix that, so SQMS No. 1 puts it on the firm. Personnel must demonstrate a commitment to quality, and are held **accountable or recognized** through timely **evaluations, compensation, promotion, and other incentives**.\n\nSo Honeycomb should make quality, such as inspection results, part of evaluations and pay. See [How the Firm Addresses Incentives](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-the-firm-addresses-incentives).",
       "followups": [
         "What other quality objectives does SQMS No. 1 include?",
         "How do incentives differ from threats as impediments?",
         "Should budgets also reflect each engagement's risks?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00046.mcq-explain-choices": 1,
-    "MCQ-AUD-00046.mcq-concept": 1,
+    "MCQ-AUD-00046.mcq-concept": 2,
     "MCQ-AUD-00046.mcq-remember": 1
   }
 }

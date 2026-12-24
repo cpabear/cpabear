@@ -3,33 +3,33 @@
   "hash": "2d6e85d571d9",
   "answers": [
     {
-      "id": "MCQ-ISC-00037.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00037.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Hashing reveals later tampering, not whether a record was accurate when entered.\" The hash links prove that old blocks have not been changed. They say nothing about whether a shipment was recorded correctly in the first place, or whether Polar's nightly import brought every record across.\n\n**Permissioned blockchains need interface controls, but public ones do not.** Public or permissioned changes who may take part, not whether data crossing an interface is complete and accurate. Polar's ERP system imports the records through an interface either way, and every interface needs controls.\n\n**The blockchain replaces Polar's inventory records.** The chapter says plainly that a blockchain does not replace the company's own books. Polar still records inventory in its general ledger and should reconcile the imported data with it.\n\n**Consensus among the nodes confirms that each recorded shipment occurred.** The consensus mechanism is the network's set of rules for agreeing which new blocks are valid. It checks that a block follows those rules, not that the goods really moved. A shipment entered wrongly by a member can still end up in a valid block.\n\n**Hashing reveals later tampering, not whether a record was accurate when entered.** This is the answer. Because each block carries a hash of the one before it, changing an old record would break the chain and be obvious. But a record that was wrong when entered stays wrong, and the import can still drop or duplicate records. Polar still needs interface controls (record counts or control totals compared on both sides, edit checks, and an error queue someone reviews), a reconciliation with its ledger, and control over the private keys that authorize its own transactions.",
+      "text": "The answer is that hashing reveals later tampering, not whether a record was accurate when entered. Hashes say nothing about whether a shipment was right to begin with, or whether Polar's import brought it across.\n\n**Permissioned blockchains need interface controls, but public ones do not.** Who may join does not change the need. Every interface needs controls.\n\n**The blockchain replaces Polar's inventory records.** It does not replace Polar's books. Polar should reconcile imported data to its ledger.\n\n**Consensus among the nodes confirms that each recorded shipment occurred.** Consensus checks that a block follows network rules, not that goods moved.\n\n**Hashing reveals later tampering, not whether a record was accurate when entered.** This is the answer. A wrong entry stays wrong, and the import can drop or duplicate records.",
       "followups": [
         "Who should control Polar's private keys, and why?",
         "How does a permissioned blockchain differ from a public one?",
         "Can a smart contract release a payment automatically?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00037.mcq-concept.v1",
+      "id": "MCQ-ISC-00037.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a blockchain does and does not guarantee, and why the data it sends to an ERP system still needs interface controls.\n\nA blockchain is a ledger shared across a network of participants, called nodes. New transactions are grouped into blocks, and each block carries a cryptographic hash, a digital fingerprint, of the block before it. Change an old record and its fingerprint no longer matches, which breaks the chain for everyone to see. A consensus mechanism sets the rules the nodes use to agree which new blocks are valid.\n\nSo a blockchain is strong on one point, that records have not been altered since they were added, and silent on two others:\n\n| Question | Does the blockchain answer it? |\n|---|---|\n| Was an old record changed later? | Yes, the hash links reveal it |\n| Was the record accurate when entered? | No |\n| Did every record reach the ERP system exactly once? | No, that depends on the interface |\n\nThe chapter's rule is that a blockchain is one more system exchanging data with the ERP system through an interface. It does not replace the company's own books, and the same interface questions apply: is the data complete and accurate, does it reconcile to the ledger, and who controls the private keys?\n\nPolar's controller is relying on the first row to answer the other two. That is why the best reply is that hashing reveals later tampering, not whether a record was accurate when entered. See [Blockchain](/isc/information-systems/enterprise-and-accounting-information-systems#blockchain).",
+      "text": "A blockchain is a shared ledger. Each block carries a hash, a digital fingerprint, of the block before it, so changing an old record breaks the chain. Consensus rules decide which new blocks are valid.\n\nThat shows records were not altered after they were added. It does not show they were right when entered, or that every record reached the ERP system exactly once.\n\nA blockchain is one more system feeding the ERP through an interface. It needs counts or totals, edit checks, a reviewed error queue, reconciliation, and control of private keys. See [Blockchain](/isc/information-systems/enterprise-and-accounting-information-systems#blockchain).",
       "followups": [
         "What interface controls should Polar's nightly import have?",
         "Why does Polar still reconcile the blockchain to its ledger?",
         "What does a consensus mechanism actually check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00037.mcq-explain-choices": 1,
-    "MCQ-ISC-00037.mcq-concept": 1,
+    "MCQ-ISC-00037.mcq-explain-choices": 2,
+    "MCQ-ISC-00037.mcq-concept": 2,
     "MCQ-ISC-00037.mcq-remember": 1
   }
 }

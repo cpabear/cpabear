@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00984.mcq-concept.v1",
+      "id": "MCQ-ISC-00984.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a finding in the reconciliation turns into action, including action on what has already happened. Recommendations usually fix the process going forward, but a control gap that has been used may already have caused a loss, and that needs follow-up now.\n\nAt Polar Inc., the narrative says AP staff have view-only access to the vendor master file, but the ERP roles were never set up that way: a control gap. The clerks used the access, making 11 of October's 38 vendor master changes, including 2 bank account changes. A clerk who can change a vendor's bank account and also record and release its invoices could redirect that vendor's payments to herself.\n\nThe recommendations work on two levels:\n\n- **Going forward:** remove vendor master rights from AP roles, route every change through the vendor master team and its callback, and have someone outside AP and Purchasing review the monthly change report.\n- **Now:** confirm each of the two bank account changes with the vendor at an independently obtained number.\n\nThe number must be independent because the same access that changed the bank account could have changed the phone number in the record. Only a number from outside the record reliably reaches the real vendor.\n\nSee [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
+      "text": "Recommendations usually fix a process going forward, but a control gap already used may have caused a loss, which needs follow-up now.\n\nPolar's ERP roles never made AP's access to the vendor master view-only, and clerks changed 2 bank accounts. A clerk who can also record and release invoices could redirect a vendor's payments.\n\nSo remove vendor master rights from AP roles and route changes through the vendor master team and its callback. Also confirm each of the two changes with the vendor at an independently obtained number. The same access could have altered the phone number in the record.\n\nSee [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
       "followups": [
         "What does the vendor master team's callback involve?",
         "How is the email approval finding classified?",
         "What compensating control could cover the gap meanwhile?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00984.mcq-explain-choices": 1,
-    "MCQ-ISC-00984.mcq-concept": 1
+    "MCQ-ISC-00984.mcq-concept": 2
   }
 }

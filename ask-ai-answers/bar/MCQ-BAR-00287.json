@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00287.mcq-concept.v1",
+      "id": "MCQ-BAR-00287.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how converting debt to equity changes the capital structure.\n\nWhen bondholders convert, part of the company's financing changes from debt to equity at once, with no cash changing hands. Debt falls and equity rises by the same amount, so the debt-to-equity ratio drops on both counts.\n\nThe rule under U.S. GAAP: a conversion under the bonds' original terms is recorded at the bonds' carrying amount. The debt is removed, and the same amount is credited to common stock and additional paid-in capital, with no gain or loss. The market value of the shares issued does not enter the entry. The question gives no par value, so one equity line shows the effect:\n\n```journal\nDr. Convertible bonds payable[l] 1,500,000\nCr. Common stock and additional paid-in capital[e] 1,500,000\n```\n\n| | Before | After |\n|---|--:|--:|\n| Debt | $5,000,000 | $3,500,000 |\n| Equity | $3,000,000 | $4,500,000 |\n| Debt-to-equity | 1.67 | 0.78 |\n\nThe shares' $1,800,000 market value (60,000 × $30) plays no part. Other measures move too: interest on the bonds stops, so times interest earned and net income rise, while EPS can move either way, because earnings are now spread over 60,000 more shares. See [Converting Debt to Equity](/bar/business-analysis-prospective/capital-structure#converting-debt-to-equity).",
+      "text": "A conversion under the original terms is recorded at the bonds' carrying amount, with no gain or loss and no cash. The market value of the shares does not enter. Debt falls and equity rises by the same amount:\n\n```journal\nDr. Convertible bonds payable[l] 1,500,000\nCr. Common stock and additional paid-in capital[e] 1,500,000\n```\n\nSo debt-to-equity drops from 1.67 to 0.78. Bond interest also stops, but EPS can move either way, since there are more shares. See [Converting Debt to Equity](/bar/business-analysis-prospective/capital-structure#converting-debt-to-equity).",
       "followups": [
         "When does conversion dilute EPS?",
         "Why is there no gain or loss on conversion?",
         "What would debt-to-total capital be after conversion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00287.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00287.mcq-explain-choices": 1,
-    "MCQ-BAR-00287.mcq-concept": 1,
+    "MCQ-BAR-00287.mcq-concept": 2,
     "MCQ-BAR-00287.mcq-steps": 1
   }
 }

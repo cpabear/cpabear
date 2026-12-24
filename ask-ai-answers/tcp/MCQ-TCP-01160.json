@@ -3,28 +3,28 @@
   "hash": "b15027d42c83",
   "answers": [
     {
-      "id": "MCQ-TCP-01160.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01160.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $25,000. A partnership reports each partner's share of its §1231 result as a separate item, and the partner nets it with his or her own §1231 gains and losses; recapture reaches the partner as ordinary income and stays out of the netting.\n\n**$25,000.** This is the answer. Morgan's $15,000 §1231 loss from the K-1 nets with the $40,000 §1231 gain on the parking lot land: $40,000 - $15,000 = $25,000. With no §1231 losses in the prior five years, all of it is long-term capital gain.\n\n**$31,000.** This adds the $6,000 gain on the investment stock: $25,000 + $6,000. Stock held as an investment is a capital asset, not §1231 property, so its gain is a capital gain outside the netting.\n\n**$40,000.** This keeps the partnership's §1231 loss apart, as if it were deducted as an ordinary loss on its own. Kodiak does not finish the §1231 analysis; it passes the loss through so that Morgan can net it with Morgan's own §1231 items. Netted, it reduces the gain rather than standing as a separate ordinary loss.\n\n**$45,000.** This adds Morgan's $20,000 share of Kodiak's §1245 recapture to the netting: $40,000 - $15,000 + $20,000. Kodiak computes recapture on its own sales, and that amount reaches Morgan as ordinary income, here inside the $50,000 of ordinary business income. Only the §1231 item enters Morgan's netting.\n\n| Item | Where it goes |\n|---|---|\n| $20,000 recapture, in ordinary business income | Ordinary income |\n| $15,000 net §1231 loss from the K-1 | Morgan's §1231 netting |\n| $40,000 gain on the parking lot land | Morgan's §1231 netting |\n| $6,000 gain on investment stock | Capital gain |",
+      "text": "The answer is $25,000. A partner nets their share of the partnership's §1231 loss with their own §1231 gains. Recapture arrives as ordinary income and stays out.\n\n**$25,000.** This is the answer. $40,000 land gain - $15,000 loss from the K-1 = $25,000.\n\n**$31,000.** This adds the $6,000 stock gain. Investment stock is a capital asset, not §1231 property.\n\n**$40,000.** This deducts Kodiak's §1231 loss on its own. It passes through so Morgan can net it against Morgan's own gain.\n\n**$45,000.** This adds the $20,000 recapture: $40,000 - $15,000 + $20,000. Recapture is already ordinary income within the $50,000.",
       "followups": [
         "What if Morgan had a §1231 loss in 2024?",
         "How would an S corporation report the same items?",
         "What if the K-1 showed a $50,000 §1231 loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01160.mcq-concept.v2",
+      "id": "MCQ-TCP-01160.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how §1231 items from a partnership or S corporation fit into an owner's own return.\n\nThe idea: pass-through entities do not finish the §1231 analysis themselves, because the answer depends on each owner's other transactions and history. The entity does the part it can do alone, recapture on its own sales, and hands the rest to the owners.\n\nThe rules:\n\n- The entity computes recapture on its own sales, and the owners receive it as ordinary income.\n- The entity reports each owner's share of its §1231 gains and losses on Schedule K-1 as a separate item.\n- Each owner nets that share with his or her own §1231 gains and losses for the year.\n- Each owner applies the lookback rule to his or her own prior §1231 losses, from any source.\n\nApplied to Morgan: the $20,000 of recapture is already ordinary income inside the $50,000 of ordinary business income. The $15,000 net §1231 loss passes through separately and nets with the $40,000 gain on Morgan's own parking lot land, for a $25,000 net §1231 gain. Morgan has no §1231 losses in the prior five years, so all of it is long-term capital gain. The investment stock is a capital asset and stays out of the netting.\n\nSee [Section 1231 Items from Partnerships and S Corporations](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1231-items-from-partnerships-and-s-corporations).",
+      "text": "A partnership or S corporation cannot finish the §1231 analysis, because the result depends on each owner's other transactions and history.\n\nThe entity computes recapture on its own sales, and owners receive it as ordinary income. It reports each owner's share of §1231 gains and losses separately on Schedule K-1. Each owner nets that share with their own §1231 items and applies the lookback to their own prior losses.\n\nSo Morgan's $15,000 loss offsets the $40,000 land gain, and the investment stock stays out. See [Section 1231 Items from Partnerships and S Corporations](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1231-items-from-partnerships-and-s-corporations).",
       "followups": [
         "Does the partnership's own loss history matter for the lookback?",
         "How does a C corporation handle its §1231 items?",
         "What if Morgan's land had been sold at a loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01160.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01160.mcq-explain-choices": 2,
-    "MCQ-TCP-01160.mcq-concept": 2,
+    "MCQ-TCP-01160.mcq-explain-choices": 3,
+    "MCQ-TCP-01160.mcq-concept": 3,
     "MCQ-TCP-01160.mcq-steps": 2
   }
 }

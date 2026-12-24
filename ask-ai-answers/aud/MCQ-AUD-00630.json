@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00630.mcq-concept.v1",
+      "id": "MCQ-AUD-00630.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor does when a test of controls fails. If the upper deviation rate exceeds the tolerable rate, the auditor cannot rely on the control as planned, and the chapter lists four responses:\n\n1. **Reassess control risk** for the related assertions at a higher level.\n2. **Expand substantive procedures** to make up for the lost reliance.\n3. **Look for other controls** that address the same risk and could be tested instead.\n4. **Evaluate the deviations as a control deficiency**, which may need to be communicated to management and those charged with governance.\n\nThe first three deal with the audit plan: how to get enough evidence without the control. The fourth deals with the control itself: the failure is a finding about Grizzly's internal control, whatever the substantive work turns up.\n\nKeep two kinds of evidence apart. A deviation means the control was not performed; it is not a dollar misstatement. Whether the unreviewed invoices were actually wrong is a question for the substantive procedures.\n\nFor Grizzly, the upper deviation rate of 9.1% is well above the 5% tolerable rate. The auditor has already raised control risk and expanded its substantive procedures for accounts payable. What remains for the deviations is to evaluate them as a possible control deficiency. See [When the Control Fails](/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails).",
+      "text": "When the upper deviation rate exceeds the tolerable rate, the auditor cannot rely on the control as planned. There are four responses:\n\n1. **Assess control risk higher** for the related assertions.\n2. **Expand substantive procedures.**\n3. **Look for other controls** that address the same risk and could be tested.\n4. **Evaluate the deviations as a control deficiency**, which may need to be communicated to management and those charged with governance.\n\nThe first three concern how to get enough audit evidence. The fourth concerns Grizzly's control itself, and it is what remains to be done here. A deviation is not a dollar misstatement. Whether any invoice was actually wrong is for substantive procedures. See [When the Control Fails](/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails).",
       "followups": [
         "Can the auditor test more invoices to rescue the control?",
         "What substantive procedures respond to a failed control?",
         "What if the upper rate had been 4.9%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00630.mcq-explain-choices": 1,
-    "MCQ-AUD-00630.mcq-concept": 1,
+    "MCQ-AUD-00630.mcq-concept": 2,
     "MCQ-AUD-00630.mcq-remember": 1
   }
 }

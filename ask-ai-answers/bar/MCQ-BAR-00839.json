@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00839.mcq-concept.v1",
+      "id": "MCQ-BAR-00839.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the net (expense) revenue format of the statement of activities, which shows what each function costs the taxpayers.\n\nThe idea: for each function, the statement starts with its expenses and subtracts the revenues the function brings in itself or receives specifically for its purposes. What is left, the net expense, is the part that taxes and other general revenues must cover.\n\nThe rule: program revenues fall in three columns. Charges for services are exchange revenues directly related to the function. Operating grants and contributions are restricted to its operating purposes, and capital grants and contributions to its capital purposes. Everything else, including every tax, is a general revenue, reported below the functions.\n\n| Public works item | Amount | Where it goes |\n|---|---:|---|\n| Expenses, including depreciation | $9,000,000 | Expenses |\n| Permits and inspections | 600,000 | Charges for services |\n| State road maintenance grant | 1,500,000 | Operating grants and contributions |\n| Federal bridge grant | 2,000,000 | Capital grants and contributions |\n| Gasoline tax | 1,800,000 | General revenues |\n\nNet expense is $9,000,000 - ($600,000 + $1,500,000 + $2,000,000) = $4,900,000. Expenses are on the full accrual basis, so the $2,000,000 of depreciation stays in. The gasoline tax, though dedicated to roads, helps cover the net expense from below, with the other general revenues. See [Net (Expense) Revenue Format](/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format).",
+      "text": "The statement of activities shows each function's net cost: its expenses less **program revenues**. The rest must be covered by general revenues.\n\nProgram revenues come in three columns:\n\n- **Charges for services:** exchange revenues directly related to the function.\n- **Operating grants and contributions:** restricted to its operating purposes.\n- **Capital grants and contributions:** restricted to its capital purposes.\n\nEverything else, including every tax, is general revenue, even a gas tax dedicated to roads. Expenses are on the full accrual basis, so depreciation is included. See [Net (Expense) Revenue Format](/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format).",
       "followups": [
         "How are fines classified in the statement of activities?",
         "What comes after general revenues on the statement?",
         "What does a function with net revenue usually look like?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00839.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00839.mcq-explain-choices": 1,
-    "MCQ-BAR-00839.mcq-concept": 1,
+    "MCQ-BAR-00839.mcq-concept": 2,
     "MCQ-BAR-00839.mcq-steps": 1
   }
 }

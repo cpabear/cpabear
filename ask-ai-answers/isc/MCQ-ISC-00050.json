@@ -3,33 +3,33 @@
   "hash": "4f60cda87166",
   "answers": [
     {
-      "id": "MCQ-ISC-00050.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00050.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that all 120 orders were billed at $40, flowing into revenue. Every order picked up its price from the product master file, and the ERP system carried that price into each invoice, receivable, and revenue posting.\n\n**Only the first order entered after the change was priced at $40.** A master record is not used once and then reset. It is used by every transaction that draws on it, so every order for the product from the change until the error was found took the $40 price.\n\n**All 120 orders were billed at $40, flowing into revenue.** This is the answer. One mistyped price acted like 120 wrong transactions. Each unit sold was billed at one-tenth of its real price, $400 - $40 = $360 short, and integration sent that price straight into invoices, receivables, revenue, and margin reports.\n\n**The orders show $40, but revenue was posted at the $400 price.** This assumes the sales module and the general ledger keep their own prices. ERP modules share one database, so the invoice and the revenue posting use the same price as the order.\n\n**No order was affected, since the change was never posted to the ledger.** A master data change is not a journal entry, so it was never going to be posted. It takes effect in every later transaction as soon as it is saved.\n\nThe controls that would have prevented or caught the error are master data controls: approval of each price change by someone other than the person entering it, and an independent review of the system's report of master data changes.",
+      "text": "The answer is that all 120 orders were billed at $40, flowing into revenue. Each order took its price from the product master file.\n\n**Only the first order entered after the change was priced at $40.** A master record is used by every transaction that draws on it, not just once.\n\n**All 120 orders were billed at $40, flowing into revenue.** This is the answer. Each unit was billed $400 - $40 = $360 short, and integration carried that price into invoices, receivables, and revenue.\n\n**The orders show $40, but revenue was posted at the $400 price.** ERP modules share one database, so revenue uses the order's price.\n\n**No order was affected, since the change was never posted to the ledger.** A master data change is not a journal entry. It takes effect in later transactions when saved.",
       "followups": [
         "Who should approve a change to a list price?",
         "What other master records act like the price list?",
         "Why is master data riskier than a single transaction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00050.mcq-concept.v1",
+      "id": "MCQ-ISC-00050.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas from the chapter: master data drives every transaction that uses it, and an ERP system's integration carries each transaction into every module it touches.\n\n**Master data** is the relatively permanent set of records that transactions draw on: customers, vendors, employees, products, prices, and the chart of accounts. A transaction does not carry its own copy of a product's price; it picks up the price from the product master file when it is entered. So one change to master data is as powerful as thousands of transactions.\n\n**Integration** means one entry updates every module it touches. A sales order becomes an invoice, a receivable, a revenue entry, and a cost of goods sold entry, all from the same data.\n\nPut them together and one keystroke spreads twice: across every order that uses the record, and through every module each order feeds.\n\n| Where | Effect of the $40 price |\n|---|---|\n| Product master file | List price changed from $400 to $40 |\n| 120 orders over two weeks | Each picks up $40 |\n| Invoices, receivables, revenue, margins | Each order carries $40 into all of them |\n\nThat is why all 120 orders were billed at $40, flowing into revenue. The fix is the master data controls the chapter describes: only a small group can change master records, each change needs approval by someone other than the person entering it, and someone independent reviews the system's report of master data changes and traces each change to its approval. See [Master Data Controls](/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls).",
+      "text": "**Master data** is the lasting records that transactions draw on, such as customers and prices. A transaction picks up the price from the master file when entered, so one mistake there spreads to every order that uses it.\n\nERP integration spreads it again: each order creates the invoice, receivable, revenue, and cost of goods sold entries from the same data.\n\nSo limit who can change master records, require approval by someone else, and have an independent person review the change report. See [Master Data Controls](/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls).",
       "followups": [
         "How did Bear's controller catch the credit limit change?",
         "Which modules does one sales order update?",
         "What does integration mean in an ERP system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00050.mcq-explain-choices": 1,
-    "MCQ-ISC-00050.mcq-concept": 1,
+    "MCQ-ISC-00050.mcq-explain-choices": 2,
+    "MCQ-ISC-00050.mcq-concept": 2,
     "MCQ-ISC-00050.mcq-remember": 1
   }
 }

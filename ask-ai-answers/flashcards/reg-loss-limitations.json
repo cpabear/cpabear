@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-loss-limitations.s-corporation-loss-basis-limit.card-matters.v1",
+          "id": "reg-loss-limitations.s-corporation-loss-basis-limit.card-matters.v2",
           "preset": "card-matters",
-          "text": "How a loan is arranged decides who gets the deduction. Had the shareholder borrowed the $40,000 personally and lent it to the corporation, basis would be $75,000 and the full $50,000 loss would clear this limit. By guaranteeing the bank's loan instead, they carry the same risk, yet $15,000 of the loss is stuck. In the 24% bracket, that is $3,600 of tax savings put off, perhaps for years.\n\nAn owner who finds this out at tax time is too late, because the loan has to be in place before the corporation's year ends. The choice between an S corporation and a partnership can turn on this point too.",
+          "text": "How the loan is arranged decides who deducts. Borrowing the $40,000 personally and lending it to the corporation would give basis of $75,000, clearing the full $50,000 loss. A guarantee adds no basis, so $15,000 is suspended, about $3,600 of tax at 24%.",
           "followups": [
             "What restores basis for a suspended loss?",
             "Do distributions reduce the basis available for losses?",
@@ -233,7 +233,7 @@
       "versions": {
         "reg-loss-limitations.s-corporation-loss-basis-limit.card-plain": 1,
         "reg-loss-limitations.s-corporation-loss-basis-limit.card-steps": 1,
-        "reg-loss-limitations.s-corporation-loss-basis-limit.card-matters": 1
+        "reg-loss-limitations.s-corporation-loss-basis-limit.card-matters": 2
       }
     },
     {
@@ -359,9 +359,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-loss-limitations.passive-activity.card-matters.v1",
+          "id": "reg-loss-limitations.passive-activity.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides whether a loss helps this year. A $25,000 loss from a business you run cuts tax by $6,000 at a 24% rate. The same loss from a business you only invested in cuts nothing until passive income comes along or you sell out.\n\nLandlords are the ones caught most often. They count their hours, pass 500, and deduct the full loss against their salary, not knowing that hours do not help with a rental. The IRS disallows the loss, and they owe the tax with interest. The label has a good side as well: a profitable passive business can use up losses that would otherwise sit idle.",
+          "text": "A $25,000 loss in a business you run saves $6,000 at 24%, but a passive one saves nothing until you have passive income or sell. Landlords are often caught: hours don't make rental losses deductible unless they are real estate professionals.",
           "followups": [
             "Is interest from a passive partnership also passive?",
             "What happens to suspended losses on a sale?",
@@ -374,7 +374,7 @@
       "versions": {
         "reg-loss-limitations.passive-activity.card-plain": 1,
         "reg-loss-limitations.passive-activity.card-example": 1,
-        "reg-loss-limitations.passive-activity.card-matters": 1
+        "reg-loss-limitations.passive-activity.card-matters": 2
       }
     },
     {

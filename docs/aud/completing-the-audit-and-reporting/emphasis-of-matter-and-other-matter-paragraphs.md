@@ -339,7 +339,7 @@ Polar Inc., a nonissuer, prepares its financial statements on the income tax bas
 - No paragraph on the basis, since Note 1 already describes it
   > The note is what the paragraph points to. AU-C 800 requires the emphasis-of-matter paragraph even though the note describes the basis.
 
-AU-C 800 requires an emphasis-of-matter paragraph whenever the statements are prepared under a special-purpose framework such as the tax basis, referring to the note that describes the framework, because readers need to know the statements are not prepared under GAAP. An alert restricting use, which goes in an other-matter paragraph, is required for contractual-basis statements and for regulatory-basis statements not intended for general use. Polar's tax-basis statements are for general use, so they need the emphasis paragraph but no alert.
+AU-C 800 requires an emphasis-of-matter paragraph for statements prepared under a special-purpose framework such as the tax basis, referring to the note that describes the framework, because readers need to know the statements are not prepared under GAAP. An alert restricting use, which goes in an other-matter paragraph, is required for contractual-basis statements and for regulatory-basis statements not intended for general use. Polar's tax-basis statements are for general use, so they need the emphasis paragraph but no alert.
 
 </MultipleChoice>
 

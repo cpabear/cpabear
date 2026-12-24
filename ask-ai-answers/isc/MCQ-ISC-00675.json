@@ -3,33 +3,33 @@
   "hash": "62ac4fdca4ba",
   "answers": [
     {
-      "id": "MCQ-ISC-00675.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00675.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to state clearly that the migration is outside the boundaries of the system. Converting new customers' data with a separate system is one of the description criteria's own examples of a function that may lie outside, and because Kodiak's customers may assume the examination covered it, the description must say that it did not.\n\n**Describe it as part of the system, since customers' data passes through it.** Data passing through a function does not by itself make the function a component of the hosting system. The migration is done by a separate team with its own tools, before the data is loaded into the hosting system. For the hosting system, the data arrives ready to process.\n\n**Present the migration team by the carve-out method, with its CSOCs.** The carve-out method is for a subservice organization, a vendor whose controls are needed, with the service organization's, to meet the commitments and requirements. Kodiak's migration team is part of Kodiak, not a vendor, so there is nothing to carve out.\n\n**State clearly that the migration is outside the boundaries of the system.** This is the answer. The boundaries are the specific aspects of the infrastructure, software, people, procedures, and data needed to provide the services. When users might be confused about whether a function belongs to the system, the description must say clearly that it does not.\n\n**Leave it out entirely, since it is outside the boundaries of the system.** Being outside is right, but silence is wrong here. The stem says Kodiak's customers may assume the examination covered the migration. Saying nothing would let them keep believing that, so the description has to name it as outside.",
+      "text": "The answer is to state clearly that the migration is outside the boundaries of the system. Converting new customers' data with a separate system may lie outside, but customers may assume it was examined.\n\n**Describe it as part of the system, since customers' data passes through it.** Data passing through does not make a function a component. The separate team converts data before it reaches the hosting system.\n\n**Present the migration team by the carve-out method, with its CSOCs.** Carve-out is for a vendor that is a subservice organization. This team is part of Kodiak.\n\n**State clearly that the migration is outside the boundaries of the system.** This is the answer. When users might be confused, the description must say the function is not part of the system.\n\n**Leave it out entirely, since it is outside the boundaries of the system.** Silence would let customers keep believing it was examined.",
       "followups": [
         "What other functions may lie outside a system's boundaries?",
         "When can a function outside the boundaries go unmentioned?",
         "Would the migration be inside if the hosting team did it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00675.mcq-concept.v1",
+      "id": "MCQ-ISC-00675.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how DC3 draws a system's boundaries and when the description must name what lies outside them.\n\nThe idea: a reader of a SOC 2® report needs to know not only what the examination covered but also what it did not. If a function looks like part of the service but was not examined, a reader may rely on the report for something it says nothing about.\n\nThe rule: the boundaries of a system are, in DC section 200's words, the specific aspects of the infrastructure, software, people, procedures, and data necessary to provide the services. Some functions may lie outside, and the criteria give three examples: invoicing user entities, converting new customers' data when a separate system does that, and receiving data in ready-to-process form. When users might be confused about whether a function belongs to the system, the description must say clearly that it does not.\n\n| Function | Treatment in the description |\n|---|---|\n| Inside the boundaries | Described as part of the system |\n| Outside, and users might assume it is covered | Named as outside the boundaries |\n| Outside, and no one would think it is covered | Can be left out |\n\nThe chapter's Bear Co. payroll example treats new-client data conversion the same way: outside, and the description says so.\n\nKodiak's migration is done by a separate team with its own tools before data is loaded, so it can lie outside the hosting system. Its customers may assume the examination covered it, which puts it in the middle row. So Kodiak states clearly that the migration is outside the boundaries. See [DC3: System Components and Boundaries](/isc/soc-engagements/the-system-description#dc3-system-components-and-boundaries).",
+      "text": "Readers need to know what the examination covered and what it did not.\n\nA system's boundaries are the infrastructure, software, people, procedures, and data needed to provide the services. Converting new customers' data with a separate system is one example that may lie outside.\n\n| Function | Treatment in the description |\n|---|---|\n| Inside the boundaries | Described as part of the system |\n| Outside, but users might assume it is covered | Named as outside |\n| Outside, and no one would think it is covered | Can be left out |\n\nKodiak's migration is the middle case.\n\nSee [DC3: System Components and Boundaries](/isc/soc-engagements/the-system-description#dc3-system-components-and-boundaries).",
       "followups": [
         "What are the five components that mark a system's boundaries?",
         "Are security tools like a SIEM inside the boundaries?",
         "How do the boundaries change when confidentiality is in scope?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00675.mcq-explain-choices": 1,
-    "MCQ-ISC-00675.mcq-concept": 1,
+    "MCQ-ISC-00675.mcq-explain-choices": 2,
+    "MCQ-ISC-00675.mcq-concept": 2,
     "MCQ-ISC-00675.mcq-remember": 1
   }
 }

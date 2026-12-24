@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00198.mcq-concept.v1",
+      "id": "MCQ-BAR-00198.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests projecting working capital with turnover ratios. The percentage-of-sales method treats every balance as a fixed share of sales. Turnover ratios are more precise, because they tie each balance to the flow that actually drives it. A projected balance is the year's flow divided by the turnover, or the flow per day times the number of days the balance represents.\n\n| Account | Driven by | Projected balance |\n|---|---|---|\n| Accounts receivable | Credit sales | Credit sales ÷ receivables turnover, or days sales outstanding × credit sales per day |\n| Inventory | Cost of goods sold | COGS ÷ inventory turnover, or days in inventory × COGS per day |\n| Accounts payable | Purchases | Purchases ÷ payables turnover, or days payable outstanding × purchases per day |\n\nThe point that catches candidates is the driver for inventory. Inventory is carried at cost, so it turns over against cost of goods sold, not sales.\n\nFor Kodiak, cost of goods sold is $5,475,000 × (1 - 40%) = $3,285,000, and inventory is $3,285,000 ÷ 5 = $657,000. Receivables, by contrast, come from sales: $5,475,000 ÷ 365 × 40 = $600,000. See [Projecting Working Capital with Turnover Ratios](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projecting-working-capital-with-turnover-ratios).",
+      "text": "Turnover ratios tie each balance to the flow that drives it.\n\n| Account | Driven by | Projected balance |\n|---|---|---|\n| Accounts receivable | Credit sales | Credit sales ÷ receivables turnover, or days sales outstanding × credit sales per day |\n| Inventory | Cost of goods sold | COGS ÷ inventory turnover, or days in inventory × COGS per day |\n| Accounts payable | Purchases | Purchases ÷ payables turnover, or days payable outstanding × purchases per day |\n\nThe key point is that inventory is carried at cost, so it turns over against COGS, not sales. The 40-day collection period projects receivables only.\n\nSee [Projecting Working Capital with Turnover Ratios](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projecting-working-capital-with-turnover-ratios).",
       "followups": [
         "Why is turnover more precise than percentage of sales?",
         "What if only half of sales were on credit?",
         "How do slower collections raise external financing needs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00198.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00198.mcq-explain-choices": 1,
-    "MCQ-BAR-00198.mcq-concept": 1,
+    "MCQ-BAR-00198.mcq-concept": 2,
     "MCQ-BAR-00198.mcq-steps": 1
   }
 }

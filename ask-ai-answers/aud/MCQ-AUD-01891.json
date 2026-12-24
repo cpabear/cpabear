@@ -3,32 +3,32 @@
   "hash": "96f0303bddf2",
   "answers": [
     {
-      "id": "MCQ-AUD-01891.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01891.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a separate section on the substantial doubt, with an unmodified conclusion. Polar is a nonissuer, so AU-C 930 governs the review. The Year 1 audit report had a going concern section, and the doubt remains, so the review report needs one too.\n\n**An exception in the conclusion, because substantial doubt exists.** An exception is for a departure from the framework. Substantial doubt is a fact about Polar, not an error in its interim information, and that information discloses it adequately. Inadequate disclosure would call for an exception.\n\n**A separate section on the substantial doubt, with an unmodified conclusion.** This is the answer. The section is required because last year's report had one, the conditions continue, and management's plans do not alleviate the doubt. The conclusion stays unmodified because the disclosure is adequate.\n\n**An emphasis-of-matter paragraph, if the auditor chooses to add one.** This makes the report optional, which fits an issuer: under PCAOB AS 4105, an added paragraph is not required when the disclosure is adequate. For a nonissuer in these facts, the section is required, and it has its own heading.\n\n**Nothing about going concern, because the interim information discloses the doubt.** Adequate disclosure settles only one question, whether the report is modified. The report must still tell readers about the continuing doubt.\n\nTwo questions sort the choices: is the disclosure adequate, and does the report need a going concern section? Here both answers are yes.",
+      "text": "The answer is a separate section on the substantial doubt, with an unmodified conclusion. Polar is a nonissuer under AU-C 930, and last year's audit report had a going concern section, and the doubt remains.\n\n**An exception in the conclusion, because substantial doubt exists.** An exception is for a framework departure. The doubt is adequately disclosed, so there is none.\n\n**A separate section on the substantial doubt, with an unmodified conclusion.** This is the answer. The doubt continues, management's plans do not alleviate it, and disclosure is adequate.\n\n**An emphasis-of-matter paragraph, if the auditor chooses to add one.** An added paragraph is optional for an issuer under AS 4105. For this nonissuer, a section is required.\n\n**Nothing about going concern, because the interim information discloses the doubt.** Adequate disclosure only avoids an exception. The report must still mention the continuing doubt.",
       "followups": [
         "What if Polar were an issuer?",
         "What if last year's report had no going concern section?",
         "How would the report change if the disclosure were inadequate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01891.mcq-concept.v1",
+      "id": "MCQ-AUD-01891.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how going concern affects the report on a review of interim financial information.\n\nThe auditor asks two separate questions.\n\n**1. Is the doubt adequately disclosed?** If it is not, that is a departure from the framework, and the report is modified with an exception. If it is, the conclusion is unmodified.\n\n**2. Does the report need to say something about the doubt?** That depends on the standards:\n\n| Situation, with adequate disclosure | Nonissuer (AU-C 930) | Issuer (AS 4105) |\n|---|---|---|\n| Last year's report had a going concern section and the doubt remains, not alleviated by management's plans | Separate section required | Paragraph optional |\n| Last year's report had none, but the framework requires the notes to state that substantial doubt exists, and they do | Separate section required | Paragraph optional |\n| Management's plans have alleviated the doubt, and the conditions are disclosed | Separate section optional | Paragraph optional |\n\nThe nonissuer's section is headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" and states the doubt plainly, without conditional wording.\n\nApplied to Polar: it is a nonissuer, its Year 1 report had a going concern section, losses have continued, new financing has not been secured, and management's plans do not alleviate the doubt. The disclosure is adequate. So the report has an unmodified conclusion and a separate going concern section.\n\nSee [Going Concern and Emphasis Paragraphs](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#going-concern-and-other-emphasis-paragraphs).",
+      "text": "Two separate questions apply.\n\n**Is the doubt adequately disclosed?** If not, the report is modified with an exception. If so, the conclusion is unmodified.\n\n**Must the report mention it?** With adequate disclosure:\n\n| Situation | Nonissuer (AU-C 930) | Issuer (AS 4105) |\n|---|---|---|\n| Last report had a going concern section, and doubt remains unalleviated | Separate section required | Paragraph optional |\n| It had none, but the framework requires notes to state substantial doubt, and they do | Separate section required | Paragraph optional |\n| Management's plans alleviate the doubt, and conditions are disclosed | Separate section optional | Paragraph optional |\n\nPolar fits the first row, so the report has a separate section and an unmodified conclusion. See [Going Concern and Emphasis Paragraphs](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#going-concern-and-other-emphasis-paragraphs).",
       "followups": [
         "What makes a going concern disclosure adequate?",
         "Why can't the section use conditional wording?",
         "Does a review test going concern the way an audit does?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01891.mcq-explain-choices": 1,
-    "MCQ-AUD-01891.mcq-concept": 1
+    "MCQ-AUD-01891.mcq-explain-choices": 2,
+    "MCQ-AUD-01891.mcq-concept": 2
   }
 }

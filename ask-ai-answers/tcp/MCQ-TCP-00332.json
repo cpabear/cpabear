@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00332.mcq-concept.v1",
+      "id": "MCQ-TCP-00332.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a contribution of property subject to a liability, when the liability is larger than the property's basis.\n\nThe idea: when a corporation takes over a shareholder's debt, the shareholder is relieved of it, which is like receiving cash. Under §351, cash received reduces the basis of the stock. But stock basis cannot fall below zero, so when the liability exceeds the property's basis, the excess is taxed instead. That is §357(c).\n\nThe §351 rules:\n\n- **Gain:** none, except to the extent of boot or liabilities in excess of basis.\n- **Stock basis added:** basis of the property - boot - liabilities assumed + gain recognized.\n- **Corporation's basis in the property:** the shareholder's basis + gain recognized.\n\n| Jordan's contribution | Amount |\n|---|---:|\n| Warehouse's adjusted basis | $90,000 |\n| Less mortgage assumed | (120,000) |\n| Plus §357(c) gain | 30,000 |\n| Added to stock basis | $0 |\n\nJordan recognizes $120,000 - $90,000 = $30,000 of gain, his stock basis stays at $40,000, and Bear Co. takes the warehouse at $90,000 + $30,000 = $120,000. The rest of the appreciation, $200,000 - $120,000 = $80,000, stays deferred in Bear Co.'s basis. The answer is $30,000; $0. See [Contributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#contributions-of-noncash-property).",
+      "text": "When a corporation assumes a shareholder's debt, the relief is like receiving cash. Under §351, it lowers stock basis, which cannot go below zero. So a liability above the property's basis is taxed (§357(c)).\n\nAdded stock basis is the property's basis, less boot and liabilities assumed, plus gain recognized. The corporation's basis is the shareholder's basis plus that gain.\n\nHere the $120,000 mortgage exceeds the $90,000 basis by $30,000. Jordan recognizes it, adds nothing to basis, and Bear Co. takes a $120,000 basis.\n\nSee [Contributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#contributions-of-noncash-property).",
       "followups": [
         "What if the warehouse's basis had been $150,000?",
         "Does the assumed mortgage give Jordan any debt basis?",
         "Does Jordan's existing $40,000 basis absorb the excess liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00332.mcq-steps.v1",
+      "id": "MCQ-TCP-00332.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm §351 applies.** Jordan owns all of Bear Co. before and after the exchange, so he has at least 80% control.\n2. **Compare the liability with the property's basis.** The mortgage Bear Co. assumes, $120,000, exceeds the warehouse's $90,000 basis.\n3. **Compute the §357(c) gain.** $120,000 - $90,000 = $30,000.\n4. **Compute the added stock basis.** Property's basis - liability assumed + gain recognized: $90,000 - $120,000 + $30,000 = $0. Jordan's stock basis stays at $40,000.\n5. **Check Bear Co.'s side.** Its basis in the warehouse is $90,000 + $30,000 = $120,000.\n6. **Answer in the order asked.** Gain first, then the increase in basis: $30,000; $0.\n\nWith a liability on contributed property, ask first whether it exceeds the property's basis. And once §351 applies, set the FMV aside; it is the usual distractor.",
+      "text": "1. **Confirm §351.** Jordan owns all of Bear Co. before and after.\n2. **Compare the mortgage with basis.** $120,000 exceeds $90,000.\n3. **Find the §357(c) gain.** $120,000 - $90,000 = $30,000.\n4. **Find the basis added.** $90,000 - $120,000 + $30,000 = $0.\n\nThe answer is **$30,000; $0**.",
       "followups": [
         "What if the mortgage had been $60,000 instead?",
         "What if Bear Co. had assumed no mortgage at all?",
         "What if Jordan owned only 50% of Bear Co. afterward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00332.mcq-explain-choices": 1,
-    "MCQ-TCP-00332.mcq-concept": 1,
-    "MCQ-TCP-00332.mcq-steps": 1
+    "MCQ-TCP-00332.mcq-concept": 2,
+    "MCQ-TCP-00332.mcq-steps": 2
   }
 }

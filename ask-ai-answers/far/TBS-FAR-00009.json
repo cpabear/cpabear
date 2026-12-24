@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00009",
+  "hash": "a3694a9fa1ac",
+  "answers": [
+    {
+      "id": "TBS-FAR-00009.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Transactions in a company's own shares move amounts within stockholders' equity and never create income or loss.\n\n- **Stock dividends.** A small one (under 20-25% of shares outstanding) moves fair value from retained earnings to common stock and additional paid-in capital. Treasury shares receive none.\n- **Treasury stock reissued below cost.** Under the cost method, charge the shortfall first to paid-in capital from treasury stock, then to retained earnings.\n- **Cash dividends.** Retained earnings falls when they are declared, not when paid.\n\nTamsin's activity is dated, so track the shares outstanding in order. See [What Changes Each Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-changes-each-column).",
+      "followups": [
+        "How is a large stock dividend recorded?",
+        "Why are no gains or losses recorded on treasury stock?",
+        "What is the difference between issued and outstanding shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00009.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Stock dividend shares.** Equity Activity for Year 2 shows the shares outstanding on June 30 are 190,000 + 4,000 + 20,000 = 214,000. A 10% dividend therefore issues 21,400 new shares.\n2. **Stock dividend (B5, C5, D5, E5).** This is a small stock dividend, so it is recorded at the $40 market price. Common stock gets the par value, 21,400 × $2 = 42,800 (B5). Additional paid-in capital gets the excess over par, 21,400 × ($40 - $2) = 813,200 (C5). Retained earnings gives up 21,400 × $40, entered as -856,000 (D5). Treasury shares are not involved, so E5 is 0.\n3. **Reissue below cost (B7, C7, D7, E7).** Reissuing changes no issued shares, so B7 is 0. Treasury stock comes off at its cost, 3,000 × $42 = 126,000 (E7). The shortfall below cost is 3,000 × ($42 - $32) = $30,000. Paid-in capital from treasury stock holds only $24,000, so C7 is -24,000. Retained earnings absorbs the other $6,000, so D7 is -6,000.\n4. **Shares outstanding (second table, B2).** Start with the shares after the stock dividend. Subtract the shares bought back and add those reissued: 214,000 + 21,400 - 6,000 + 3,000 = 232,400.\n5. **Cash dividends (D9).** The preferred dividend is $500,000 × 6% = $30,000. The common dividend is paid on the shares then outstanding, 232,400 × $0.50 = $116,200. Declaring both reduces retained earnings by $146,200, entered as -146,200.",
+      "followups": [
+        "Which paid-in capital absorbs a treasury stock shortfall?",
+        "What if preferred dividends had been in arrears?",
+        "How does a stock dividend affect total equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00009.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Stockholders' Equity at January 1.** Use the common stock's par value, the treasury shares and their cost, and the preferred stock's rate and par. The note below says which treasury method applies and that no treasury paid-in capital existed at the start.\n\n**Equity Activity for Year 2.** Go through it in date order. The share counts feed the stock dividend and the cash dividend. Each reissuance uses the cost of the specific shares sold. Check which market price applies to the stock dividend. You can skip the December 31 price and other comprehensive income.",
+      "followups": [
+        "How is a small stock dividend measured?",
+        "How does the cost method record treasury stock?",
+        "When do cash dividends reduce retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00009.tbs-concept": 1,
+    "TBS-FAR-00009.tbs-steps": 1,
+    "TBS-FAR-00009.tbs-exhibits": 1
+  }
+}

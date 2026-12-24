@@ -3,28 +3,28 @@
   "hash": "7da764aabc86",
   "answers": [
     {
-      "id": "MCQ-REG-00271.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00271.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $35,000. A transfer to a former spouse as part of a divorce is treated as a gift for income tax purposes, with no dual basis rule. Kim recognizes no loss on the transfer, and her former husband takes her $120,000 adjusted basis, built-in loss and all. His sale for $85,000 produces $85,000 - $120,000 = a $35,000 loss.\n\n**$0; $5,000.** This gets Kim's side right but gives her former husband the dual basis rule for gifts, a $90,000 basis for a loss: $85,000 - $90,000. A transfer to a spouse, or to a former spouse as part of a divorce, carries over the transferor's basis in every case, even when the property is worth less than its basis.\n\n**$0; $35,000.** This is the answer, as computed above. His loss is a capital loss, because he holds the land as an investment.\n\n**$30,000; $5,000.** This treats the transfer as a taxable sale at the $90,000 value, giving Kim a $120,000 - $90,000 = $30,000 loss and her former husband a $90,000 basis. A transfer to a former spouse as part of a divorce produces no gain or loss for the transferor.\n\n**$30,000; $35,000.** This deducts the $30,000 decline twice: once by Kim on the transfer and again by her former husband through her carried-over basis. Because Kim recognizes nothing, the whole decline stays in the basis that carries over, and only he deducts it.",
+      "text": "The answer is $0; $35,000. A transfer to a former spouse in a divorce is treated as a gift for income tax, with no dual basis rule. Kim recognizes nothing, and the former husband takes the $120,000 basis: $85,000 - $120,000 = ($35,000).\n\n**$0; $5,000.** This applies the dual basis rule, a $90,000 basis. The spousal rule carries the basis over even when value is lower.\n\n**$0; $35,000.** This is the answer. The loss is capital, since the land is an investment.\n\n**$30,000; $5,000.** This treats the transfer as a $90,000 sale. A divorce transfer produces no gain or loss.\n\n**$30,000; $35,000.** This deducts the same $30,000 decline twice, once by Kim and again through the carried-over basis.",
       "followups": [
         "What if Kim had sold the land to him for $90,000?",
         "Does Kim's holding period carry over to him too?",
         "What if Kim had given the land to her son instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00271.mcq-concept.v1",
+      "id": "MCQ-REG-00271.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the basis rule for transfers between spouses, which also covers transfers to a former spouse as part of a divorce.\n\nIn plain English, moving property between spouses, or dividing it in a divorce, is not a taxable event, and the property keeps its tax history. The rule:\n\n- The transferor recognizes no gain or loss, even if the spouse pays for the property.\n- The recipient takes the transferor's adjusted basis in every case, and the transferor's holding period tacks on.\n- There is no dual basis rule. A built-in loss carries over, and the recipient can deduct it on a later sale to someone else.\n\nThat last point is where this rule parts from an ordinary gift:\n\n| Transfer of property worth less than its basis | Recipient's basis for a loss |\n|---|---|\n| Gift to a child or anyone else | Fair market value at the date of the gift |\n| Transfer to a spouse, or former spouse as part of a divorce | Transferor's adjusted basis |\n\nKim recognizes nothing when she transfers the land. Her former husband's basis is her $120,000, so selling for $85,000 gives him a $35,000 capital loss: the land's whole decline in value, deducted once. See [Transfers Between Spouses](/reg/property-transactions/determination-of-basis#transfers-between-spouses).",
+      "text": "Transfers between spouses, including divorce transfers to a former spouse, are not taxable:\n\n- The transferor recognizes no gain or loss, even if paid.\n- The recipient takes the transferor's basis and holding period in every case.\n- There is no dual basis rule, so a built-in loss carries over.\n\nThat last point differs from an ordinary gift, where a loss is measured from the gift-date value. So Kim recognizes nothing, and the whole decline is deducted once, on the later sale. See [Transfers Between Spouses](/reg/property-transactions/determination-of-basis#transfers-between-spouses).",
       "followups": [
         "Does the rule still apply if the spouse pays cash?",
         "What if the land had gained value instead?",
         "Is the former husband's holding period his own or Kim's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00271.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00271.mcq-explain-choices": 1,
-    "MCQ-REG-00271.mcq-concept": 1,
+    "MCQ-REG-00271.mcq-explain-choices": 2,
+    "MCQ-REG-00271.mcq-concept": 2,
     "MCQ-REG-00271.mcq-steps": 1
   }
 }

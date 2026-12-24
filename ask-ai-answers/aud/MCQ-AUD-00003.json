@@ -3,33 +3,33 @@
   "hash": "5b766b24651d",
   "answers": [
     {
-      "id": "MCQ-AUD-00003.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00003.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the contracts and bank statements, within 45 days of the request. They are client-provided records, which a member must return whether or not fees are owed, as soon as practicable and, absent extenuating circumstances, no later than 45 days after the request.\n\n**The contracts and bank statements, but only once Bear pays the $12,000.** This applies the rule for records the member prepared to records the client provided. A member may hold client records it prepared, and supporting records, until fees due for that work are paid, but never what the client gave it. Withholding Bear's own documents to collect a fee is an act discreditable.\n\n**The contracts and bank statements, within 45 days of the request.** This is the answer. The signed customer contracts and the bank statements came from Bear, so they go back regardless of the unpaid $12,000, within the 45-day limit.\n\n**The contracts, the bank statements, and its Year 2 audit documentation.** The audit documentation is the firm's working papers, prepared solely for the engagement. Working papers are the member's property, and the firm need not provide them.\n\n**Nothing until Bear pays the $12,000 it owes for the Year 2 audit.** This treats every record as leverage for the fee. Records the client provided must be returned regardless of unpaid fees, so the firm cannot hold everything until it is paid.\n\nThe unpaid $12,000 is the fact meant to tempt. Unpaid fees can matter only for records the firm prepared for Bear and supporting records, and Bear asked for neither.",
+      "text": "The answer is the contracts and bank statements, within 45 days of the request. They are client-provided records, which must be returned even if fees are unpaid: as soon as practicable and, absent extenuating circumstances, within 45 days.\n\n**The contracts and bank statements, but only once Bear pays the $12,000.** Only records the member prepared and supporting records may be held until the fees due for that work are paid. Records the client provided may never be.\n\n**The contracts and bank statements, within 45 days of the request.** This is the answer. Both came from Bear, so the unpaid $12,000 does not matter.\n\n**The contracts, the bank statements, and its Year 2 audit documentation.** Audit documentation is the firm's working papers. They are the firm's property, and it need not provide them.\n\n**Nothing until Bear pays the $12,000 it owes for the Year 2 audit.** Records the client provided must be returned regardless of unpaid fees.",
       "followups": [
         "Could the firm hold a general ledger it prepared for Bear?",
         "Can the firm charge Bear for copying the records?",
         "What counts as a supporting record?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00003.mcq-concept.v1",
+      "id": "MCQ-AUD-00003.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the records requests interpretation of the Acts Discreditable Rule. The idea is simple: a member may not hold a client's records hostage to collect a fee. But the rule does not treat every document alike. It sorts what the member holds by who prepared it and why:\n\n| Kind of record | Must the member provide it? |\n|---|---|\n| Client-provided records, such as contracts, invoices, and bank statements | Yes, even if fees are unpaid |\n| Client records prepared by the member, such as a general ledger or tax returns | Yes, but the member may first require payment of fees due for that work |\n| Supporting records, such as adjusting entries needed to complete the client's books | Yes, but the member may first require payment of fees due for that work |\n| Working papers, such as audit documentation | No; they are the member's property |\n\nThe member responds as soon as practicable and, absent extenuating circumstances, no later than 45 days after the request. It may charge a reasonable fee for the time and expense of retrieving and copying the records.\n\nBear asked for two kinds of records. The signed customer contracts and bank statements are client-provided records, so the unpaid $12,000 audit fee does not let the firm keep them, and they go back within 45 days. The audit documentation is the firm's working papers, so the firm keeps it. Nothing Bear requested falls in the two middle rows, the only ones that unpaid fees affect. See [Client Records Requests](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#client-records-requests).",
+      "text": "A member may not hold a client's own records hostage to collect a fee. Other records depend on their kind:\n\n| Record | Must it be provided? |\n|---|---|\n| Client-provided | Yes, even if fees are unpaid |\n| Prepared by the member, or supporting | Yes, but fees due for that work may be required first |\n| Working papers | No; they are the member's |\n\nThe deadline is as soon as practicable and, absent extenuating circumstances, 45 days. A reasonable fee for retrieval and copying may be charged.\n\nSo Bear gets its contracts and statements, not the audit documentation. See [Client Records Requests](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#client-records-requests).",
       "followups": [
         "Why does the firm get to keep its working papers?",
         "Which Code rule does withholding client records violate?",
         "What if Bear also asked for tax returns the firm prepared?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00003.mcq-explain-choices": 1,
-    "MCQ-AUD-00003.mcq-concept": 1,
+    "MCQ-AUD-00003.mcq-explain-choices": 2,
+    "MCQ-AUD-00003.mcq-concept": 2,
     "MCQ-AUD-00003.mcq-remember": 1
   }
 }

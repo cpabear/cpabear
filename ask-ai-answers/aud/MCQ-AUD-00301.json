@@ -3,33 +3,33 @@
   "hash": "bbfc34631154",
   "answers": [
     {
-      "id": "MCQ-AUD-00301.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00301.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is share. Sharing transfers part of a risk to another party, and insurance, including a fidelity bond, is the usual example. The bond does not make a theft any less likely; it moves part of the loss to the insurer.\n\n**Accept.** Accepting a risk means taking no action on it, because the risk is tolerable or a response would cost more than it is worth. Honey has acted: it bought a policy.\n\n**Avoid.** Avoiding a risk means exiting the activity that gives rise to it, such as no longer selling tickets for cash. Honey's cashiers still handle large amounts of cash.\n\n**Reduce.** Reducing a risk means acting on the risk itself, usually through control activities such as surprise cash counts, so that a theft becomes less likely or does less damage. The bond leaves the chance of a theft unchanged. It does lower what Honey itself would lose, but only by handing part of the cost to the insurer, and COSO calls that sharing.\n\n**Share.** This is the answer. Honey still faces the theft risk, but the insurer will bear part of the cost of a loss.\n\nHoney's analysis, unlikely but costly, matches the chapter's Polar warehouse fire, which Polar shares through property insurance. Honey might pair the bond with a reduce response, such as surprise cash counts, for the part of the risk it keeps.",
+      "text": "The answer is share. Sharing transfers part of a risk to another party, and insurance such as a fidelity bond is the usual example.\n\n**Accept.** Accepting means taking no action. Honey bought a policy.\n\n**Avoid.** Avoiding means leaving the risky activity. Honey still handles cash.\n\n**Reduce.** Reducing makes a theft less likely or less damaging, for example through surprise cash counts. A bond only moves part of the cost to an insurer, which COSO calls sharing.\n\n**Share.** This is the answer. Honey still faces the theft risk, but the insurer bears part of the loss.",
       "followups": [
         "Is outsourcing also a way of sharing risk?",
         "How does a risk response link to control activities?",
         "How does management analyze likelihood and impact?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00301.mcq-concept.v1",
+      "id": "MCQ-AUD-00301.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the four ways COSO says management can respond to a risk once it has analyzed it.\n\nUnder Principle 7, management analyzes each risk it identifies by estimating how likely it is and how large its impact would be. Then it chooses a response:\n\n| Response | What management does | Example |\n|---|---|---|\n| Accept | Takes no action, because the risk is tolerable or a response would cost more than it is worth | Living with small differences in petty cash |\n| Avoid | Exits the activity that gives rise to the risk | Discontinuing a product line or leaving a market |\n| Reduce | Lowers the likelihood or impact of the risk, usually through control activities | A second approval for wire transfers |\n| Share | Transfers part of the risk to another party | Insurance, outsourcing, hedging |\n\nThe test that separates reduce from share: reduce acts on the risk itself, so the bad event becomes less likely or does less damage when it happens. Share leaves the event as it was and moves part of the cost to someone else.\n\nHoney judged cashier theft unlikely but costly and bought a fidelity bond. The bond does nothing to stop a cashier from stealing; it reimburses Honey after a theft. That is a transfer of part of the loss to the insurer, so it is sharing. The chapter's Polar example pairs the two: sprinklers and alarms reduce the fire risk, and property insurance shares what remains. See [Analyzing Risks and Choosing a Response](/aud/internal-control/coso-framework#analyzing-risks-and-choosing-a-response).",
+      "text": "Once management estimates a risk's likelihood and impact, it picks a response:\n\n| Response | What management does | Example |\n|---|---|---|\n| Accept | Takes no action, because the risk is tolerable or a response would cost more than it is worth | Living with small differences in petty cash |\n| Avoid | Exits the activity that gives rise to the risk | Discontinuing a product line or leaving a market |\n| Reduce | Lowers the likelihood or impact of the risk, usually through control activities | A second approval for wire transfers |\n| Share | Transfers part of the risk to another party | Insurance, outsourcing, hedging |\n\nReduce acts on the risk itself. Share only moves part of the cost. A fidelity bond does not stop theft; it reimburses Honey afterward. See [Analyzing Risks and Choosing a Response](/aud/internal-control/coso-framework#analyzing-risks-and-choosing-a-response).",
       "followups": [
         "Is hedging a form of sharing risk?",
         "What would a reduce response look like for Honey?",
         "Why might management accept a risk on purpose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00301.mcq-explain-choices": 1,
-    "MCQ-AUD-00301.mcq-concept": 1,
+    "MCQ-AUD-00301.mcq-explain-choices": 2,
+    "MCQ-AUD-00301.mcq-concept": 2,
     "MCQ-AUD-00301.mcq-remember": 1
   }
 }

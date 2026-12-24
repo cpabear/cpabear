@@ -3,33 +3,33 @@
   "hash": "49c7bc66f3f0",
   "answers": [
     {
-      "id": "MCQ-ISC-00637.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00637.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is CC2.3, external communication. The subscription agreement runs between Polar and its customers, who are external users, and telling external parties how to report failures, incidents, concerns, and complaints falls under CC2.3.\n\n**CC2.2, internal communication.** CC2.2 covers communication with Polar's own personnel. It is the criterion the employee handbook addresses, since the handbook tells staff to report security concerns to the security mailbox. The stem mentions the handbook so that both communication criteria are in play, but the question asks only about the agreement.\n\n**CC2.3, external communication.** This is the answer. Contractual notification procedures, procedures in customer agreements for reporting failures in either direction, are one of the reporting mechanisms the chapter lists. Polar's agreement works both ways: it tells customers how to report outages and suspected security problems to Polar, and it commits Polar to notify customers of incidents that affect their data. Both directions are communication with external parties.\n\n**CC7.3, evaluation of security events.** CC7 covers system operations, including detecting and responding to security events, and CC7.3 is about evaluating security events to decide whether they are incidents. That work starts after a report comes in. The agreement addresses how reports pass between Polar and its customers, which is communication.\n\n**CC9.2, vendor and partner risk.** CC9 covers risk mitigation, and CC9.2 deals with risks from vendors and business partners. Polar's customers are user entities, not vendors, so the agreement's reporting procedures are not vendor risk management.\n\nTo see that the procedures work, the service auditor would inspect the agreement and trace a sample of reports received from customers.",
+      "text": "The answer is CC2.3, external communication. The subscription agreement is between Polar and its customers, who are external users.\n\n**CC2.2, internal communication.** This covers Polar's own personnel. The employee handbook addresses it, but the question asks about the agreement.\n\n**CC2.3, external communication.** This is the answer. The agreement tells customers how to report problems and commits Polar to notify them.\n\n**CC7.3, evaluation of security events.** This is about deciding whether events are incidents, which happens after a report arrives.\n\n**CC9.2, vendor and partner risk.** Customers are user entities, not vendors or business partners.",
       "followups": [
         "Is a whistleblower hotline under CC2.2 or CC2.3?",
         "How would the service auditor test the employee mailbox?",
         "What does CC2.1 cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00637.mcq-concept.v1",
+      "id": "MCQ-ISC-00637.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the common criteria on communication divide by audience.\n\nThe idea: a service organization has to tell people how to raise problems, and there are two groups to tell, its own people and everyone outside. The criteria give each group its own criterion.\n\nThe rule: the communication and information component of the COSO-based common criteria has three criteria, CC2.1 for quality information, CC2.2 for internal communication, and CC2.3 for external communication. CC2.2 and CC2.3 expect the service organization to tell its personnel and its external users, respectively, how to report system failures, incidents, concerns, and other complaints. The mechanisms include a service desk or support portal, a security incident reporting channel, an ethics or whistleblower hotline, contractual notification procedures, and published policies and notices.\n\n| Polar's mechanism | Audience | Criterion |\n|---|---|---|\n| Employee handbook: report security concerns to the security mailbox | Personnel | CC2.2 |\n| Subscription agreement: how customers report outages and security problems, and Polar's promise to notify them of incidents | Customers | CC2.3 |\n\nApplied to Polar: the subscription agreement is a contractual notification procedure running between Polar and its customers in both directions. Customers are external users, so the agreement most directly addresses CC2.3, external communication. CC7.3 comes into play later, when Polar evaluates a reported event, and CC9.2 deals with vendors, not customers. See [Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints](/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints).",
+      "text": "The communication criteria split by audience: CC2.1 is about quality information, CC2.2 about internal communication, and CC2.3 about external communication. CC2.2 and CC2.3 expect the organization to tell its personnel and external users how to report failures, incidents, concerns, and complaints.\n\n| Polar's mechanism | Audience | Criterion |\n|---|---|---|\n| Employee handbook: report security concerns to the security mailbox | Personnel | CC2.2 |\n| Subscription agreement: how customers report outages and security problems, and Polar's promise to notify them of incidents | Customers | CC2.3 |\n\nThe agreement's reporting procedures run between Polar and its customers in both directions, so they address CC2.3. See [Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints](/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints).",
       "followups": [
         "Which criterion covers detecting security events?",
         "Where does vendor risk management fit in the criteria?",
         "What other mechanisms tell customers how to report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00637.mcq-explain-choices": 1,
-    "MCQ-ISC-00637.mcq-concept": 1,
+    "MCQ-ISC-00637.mcq-explain-choices": 2,
+    "MCQ-ISC-00637.mcq-concept": 2,
     "MCQ-ISC-00637.mcq-remember": 1
   }
 }

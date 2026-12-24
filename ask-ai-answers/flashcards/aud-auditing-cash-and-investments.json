@@ -53,9 +53,9 @@
       "hash": "f77f56dd90fd",
       "answers": [
         {
-          "id": "aud-auditing-cash-and-investments.standard-bank-confirmation.card-plain.v1",
+          "id": "aud-auditing-cash-and-investments.standard-bank-confirmation.card-plain.v2",
           "preset": "card-plain",
-          "text": "The standard form asks the bank two simple questions: how much does this client have on deposit, and how much does it owe you on direct loans? The bank employee looks up those accounts and fills in the blanks.\n\nIt does not ask the bank to dig through everything it knows about the client. Promises that are not a deposit or a direct loan, such as an unused credit line, a minimum balance the client agreed to keep, or a guarantee of someone else's debt, can go unmentioned. If the auditor wants to know about those, a separate letter has to ask, usually to the officer who handles the relationship.",
+          "text": "The standard form asks only what the client has on deposit and what it owes on direct loans.\n\nThe bank does not search all its records. An unused credit line, a required minimum balance, or a guarantee of someone else's debt can go unmentioned. To learn about these, the auditor sends a separate letter, usually to the bank officer who handles the client.",
           "followups": [
             "What is a compensating balance arrangement?",
             "Who at the bank should receive the separate letter?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "aud-auditing-cash-and-investments.standard-bank-confirmation.card-plain": 1,
+        "aud-auditing-cash-and-investments.standard-bank-confirmation.card-plain": 2,
         "aud-auditing-cash-and-investments.standard-bank-confirmation.card-example": 1,
         "aud-auditing-cash-and-investments.standard-bank-confirmation.card-matters": 1
       }
@@ -147,9 +147,9 @@
       "hash": "7e929a79b53e",
       "answers": [
         {
-          "id": "aud-auditing-cash-and-investments.cutoff-bank-statement.card-plain.v1",
+          "id": "aud-auditing-cash-and-investments.cutoff-bank-statement.card-plain.v2",
           "preset": "card-plain",
-          "text": "On December 31 some checks and deposits are still on their way to the bank, so the client lists them to explain why the bank and the books differ. Are those items real? The best way to find out is to look at what reached the bank in the next week or so.\n\nThat is all a cutoff statement is: an early peek at January. If a listed deposit was real, it shows up in the first days. If a listed check was mailed, it soon clears. The bank sends it straight to the auditor, so nobody at the client can remove a page or change a figure on the way.",
+          "text": "The year-end reconciliation lists checks and deposits still on their way to the bank. A cutoff statement shows whether they are real.\n\nA real deposit appears in the first days of the new year, and a mailed check soon clears. Because the bank sends the statement straight to the auditor, the client cannot change it.",
           "followups": [
             "What if a listed deposit never appears on it?",
             "Why is 7 to 10 days usually enough?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "aud-auditing-cash-and-investments.cutoff-bank-statement.card-plain": 1,
+        "aud-auditing-cash-and-investments.cutoff-bank-statement.card-plain": 2,
         "aud-auditing-cash-and-investments.cutoff-bank-statement.card-example": 1,
         "aud-auditing-cash-and-investments.cutoff-bank-statement.card-matters": 1
       }
@@ -664,9 +664,9 @@
       "hash": "d42b2b00bfa9",
       "answers": [
         {
-          "id": "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-plain.v1",
+          "id": "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-plain.v2",
           "preset": "card-plain",
-          "text": "Calling a bond \"held-to-maturity\" is a promise: we will keep this until it pays off, whatever happens to its price. In return, the company may ignore swings in market value and carry the bond at amortized cost.\n\nAn auditor cannot see a promise, so the question becomes what else would be true if management meant it. The committee that decides on investments would have said so in its minutes. The company would have kept similar bonds in the past rather than selling them when cash ran short. And management should be willing to put it in writing, which supports the other evidence but cannot replace it.",
+          "text": "\"Held-to-maturity\" is a promise to keep the bond until it is repaid. That lets the company carry it at amortized cost and ignore price swings.\n\nThe auditor checks whether management means it. Do committee minutes say so? Has the company kept such bonds before, or sold them? A written representation helps, but cannot replace other evidence.",
           "followups": [
             "What is the difference between intent and ability?",
             "What happens if a bond is sold early?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-plain": 1,
+        "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-plain": 2,
         "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-example": 1,
         "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-matters": 1
       }
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-cash-and-investments.fair-value-levels.card-matters.v1",
+          "id": "aud-auditing-cash-and-investments.fair-value-levels.card-matters.v2",
           "preset": "card-matters",
-          "text": "The same words, \"fair value\", sit beside a price anyone can verify and a number management worked out in a spreadsheet. If the auditor treats them alike, time goes to checking stock quotes while a model with a friendly discount rate slides through.\n\nSmall changes in the assumptions of a Level 3 model can move the value by a large share, usually in the direction that helps income. Investors who trust the figure may be paying for an asset that could never be sold near that amount. The level tells the auditor where to spend the hours, and the notes tell readers how much to trust each number.",
+          "text": "\"Fair value\" can mean a quoted price anyone can check, or a number from management's model. Small changes in a Level 3 model's assumptions can move the value a lot, often in the direction that helps income. The level tells the auditor where to spend time, so easy quotes do not crowd out risky models.",
           "followups": [
             "How does management bias show up in a Level 3 value?",
             "What must the notes say about Level 3 changes?",
@@ -797,7 +797,7 @@
       "versions": {
         "aud-auditing-cash-and-investments.fair-value-levels.card-plain": 1,
         "aud-auditing-cash-and-investments.fair-value-levels.card-example": 1,
-        "aud-auditing-cash-and-investments.fair-value-levels.card-matters": 1
+        "aud-auditing-cash-and-investments.fair-value-levels.card-matters": 2
       }
     },
     {
@@ -899,9 +899,9 @@
       "hash": "1f558916cd3f",
       "answers": [
         {
-          "id": "aud-auditing-cash-and-investments.afs-credit-loss.card-plain.v1",
+          "id": "aud-auditing-cash-and-investments.afs-credit-loss.card-plain.v2",
           "preset": "card-plain",
-          "text": "A bond can lose value for two different reasons. One is that the borrower may not pay everything it owes. The other is that the market has changed, for example because interest rates went up, while the borrower is as good as ever.\n\nThe first kind is real money the company will never collect, so it hits earnings now. The second tends to reverse by itself if the company keeps the bond until it is repaid, so it waits in other comprehensive income. That split makes sense only for a company that will not sell. One that plans to sell will take the whole loss, so all of it goes to earnings.",
+          "text": "A bond can lose value because the borrower may not pay in full, or because the market changed, for example when interest rates rise.\n\nThe unpaid part is a real loss, so it hits earnings now. The market part may reverse if the company holds on, so it goes to other comprehensive income. A company that plans to sell takes the whole decline to earnings.",
           "followups": [
             "What if the company intends to sell the bond?",
             "What evidence supports the expected cash flows?",
@@ -936,7 +936,7 @@
         }
       ],
       "versions": {
-        "aud-auditing-cash-and-investments.afs-credit-loss.card-plain": 1,
+        "aud-auditing-cash-and-investments.afs-credit-loss.card-plain": 2,
         "aud-auditing-cash-and-investments.afs-credit-loss.card-steps": 1,
         "aud-auditing-cash-and-investments.afs-credit-loss.card-matters": 1
       }

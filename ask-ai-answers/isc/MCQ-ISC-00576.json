@@ -3,33 +3,33 @@
   "hash": "5bb723dc6ba8",
   "answers": [
     {
-      "id": "MCQ-ISC-00576.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00576.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is first-party; third-party. Lost income from Polar's own outage is Polar's own loss, and the card brands' assessments are demands that others make against Polar.\n\n**First-party; first-party.** The first half is right: business interruption is a first-party loss. But the card brand assessments are not Polar's own loss in that sense. They are levied on Polar by outside parties, and the chapter lists payment card assessments under third-party coverage.\n\n**First-party; third-party.** This is the answer. First-party coverage pays the insured's own losses, including business interruption, so it pays the income Polar lost while online sales were halted for four days. Third-party coverage pays claims by others, such as lawsuits, regulatory defense costs and insurable fines, and payment card assessments, so it pays the card brands' assessments.\n\n**Third-party; first-party.** This reverses the two. The outage cost Polar its own income, and the assessments come from the card brands. A quick test is to ask who is out of pocket first: for lost income, Polar; for the assessments, Polar only because someone else demanded payment.\n\n**Third-party; third-party.** The second half is right, but lost income from Polar's own outage is not a claim by anyone else, so it cannot be third-party.\n\nBoth payments remain subject to the policy's limits, sub-limits, exclusions, and conditions, such as any controls the policy requires and any waiting period on business interruption.",
+      "text": "The answer is First-party; third-party. Lost income is Polar's own loss. Card brand assessments are demands others make against Polar.\n\n**First-party; first-party.** The first half is right, but payment card assessments are listed under third-party coverage.\n\n**First-party; third-party.** This is the answer. First-party coverage pays the insured's own losses, such as business interruption. Third-party coverage pays claims by others, such as lawsuits and card assessments.\n\n**Third-party; first-party.** This reverses the two, since the outage cost Polar its own income.\n\n**Third-party; third-party.** Lost income from Polar's own outage is no one else's claim.",
       "followups": [
         "Would customer lawsuits over the stolen data be third-party?",
         "How does a waiting period affect the lost income claim?",
         "Are regulatory fines always covered by third-party coverage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00576.mcq-concept.v1",
+      "id": "MCQ-ISC-00576.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the split between first-party and third-party cyber coverage.\n\nThe idea: a cyber incident costs the insured in two ways. Some costs fall on the insured directly, because its own systems, data, and business were hit. Others arrive later as demands from outsiders who say the incident harmed them. A cyber policy covers the two with different parts:\n\n| Coverage | Whose loss | Examples from the chapter |\n|---|---|---|\n| First-party | The insured's own | Forensic investigation, legal advice, notifying affected people, credit monitoring, restoring data, business interruption losses, crisis communications |\n| Third-party | Claims by others against the insured | Defending and settling lawsuits, regulatory defense costs, insurable regulatory fines, payment card assessments |\n\nThe test is where the cost comes from. If the incident itself took money out of the insured's pocket, it is first-party. If someone else is asking the insured to pay, it is third-party.\n\nPolar's four-day halt in online sales is income Polar itself lost, so business interruption under first-party coverage pays it. The card brands' assessments are demands made on Polar by outside parties because cardholder data was stolen, so third-party coverage pays them, along with any lawsuits and insurable fines. Both stay subject to the policy's limits, sub-limits, exclusions, and required controls. So the answer is first-party; third-party. See [Cyber Insurance](/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance).",
+      "text": "A cyber policy covers two kinds of cost:\n\n| Coverage | Whose loss | Examples from the chapter |\n|---|---|---|\n| First-party | The insured's own | Forensic investigation, legal advice, notifying affected people, credit monitoring, restoring data, business interruption losses, crisis communications |\n| Third-party | Claims by others against the insured | Defending and settling lawsuits, regulatory defense costs, insurable regulatory fines, payment card assessments |\n\nThe test is where the cost comes from. If the incident itself took money from the insured, it is first-party. If someone else asks the insured to pay, it is third-party.\n\nPolar's lost sales are its own loss. The card brands' assessments are outside demands. Both remain subject to limits, sub-limits, exclusions, and required controls.\n\nSee [Cyber Insurance](/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance).",
       "followups": [
         "Is paying for notification letters first-party or third-party?",
         "What exclusions could still block Polar's claim?",
         "How do sub-limits apply to the card brand assessments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00576.mcq-explain-choices": 1,
-    "MCQ-ISC-00576.mcq-concept": 1,
+    "MCQ-ISC-00576.mcq-explain-choices": 2,
+    "MCQ-ISC-00576.mcq-concept": 2,
     "MCQ-ISC-00576.mcq-remember": 1
   }
 }

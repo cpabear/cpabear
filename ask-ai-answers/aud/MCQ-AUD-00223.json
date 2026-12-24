@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00223.mcq-concept.v1",
+      "id": "MCQ-AUD-00223.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the second half of setting materiality: choosing the figure the percentage is applied to. Materiality is set during planning, before the year's results are final, so the auditor works from the relevant data it has (prior years, the year to date, budgets), adjusted so the figure reflects what users will focus on.\n\nTwo adjustments come up often:\n\n- **Annualizing.** When results cover only part of the year, the auditor scales them to a full year, or uses the budget, because materiality is for the full-year statements. For a business that is not seasonal, nine months × 12/9 gives a fair estimate.\n- **Normalizing.** When an unusual event makes earnings exceptionally high or low, the auditor may use a figure that leaves it out, such as pretax income excluding a one-time item, or an average of recent years.\n\nPolar needs both. The $600,000 gain on the building sale is a one-time item, so it comes out first: $3,000,000 - $600,000 = $2,400,000. Then the nine months are annualized: $2,400,000 ÷ 9 × 12 = $3,200,000. The order matters, because annualizing first would scale up the one-time gain as if more of it were coming.\n\nOverall materiality is 5% × $3,200,000 = $160,000, the answer. See [Normalized and Annualized Benchmarks](/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks).",
+      "text": "Materiality is set before the year ends, so the auditor adjusts the available figure to reflect what users will focus on:\n\n- **Annualizing:** scale partial-year results to a full year, or use the budget. For a non-seasonal business, nine months × 12/9 is a fair estimate.\n- **Normalizing:** leave out unusual items that make earnings exceptionally high or low.\n\nPolar needs both. Remove the one-time building gain first, or annualizing would scale it up too. See [Normalized and Annualized Benchmarks](/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks).",
       "followups": [
         "When would an average of recent years work better?",
         "What if a one-time loss had cut income instead?",
         "Does materiality change once full-year results arrive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00223.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00223.mcq-explain-choices": 1,
-    "MCQ-AUD-00223.mcq-concept": 1,
+    "MCQ-AUD-00223.mcq-concept": 2,
     "MCQ-AUD-00223.mcq-steps": 1
   }
 }

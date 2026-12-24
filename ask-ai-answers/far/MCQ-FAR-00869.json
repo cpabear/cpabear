@@ -3,33 +3,33 @@
   "hash": "6759a7abcdae",
   "answers": [
     {
-      "id": "MCQ-FAR-00869.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00869.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Selling inventory at cost for cash.\" To leave the current ratio unchanged, a transaction must swap one current asset for another of the same amount. To raise the quick ratio at the same time, the swap must move value from a current asset the quick ratio leaves out, inventory or prepaids, into a quick asset.\n\nTo see each effect, suppose Bear has current assets of $180,000, quick assets of $90,000, and current liabilities of $100,000 (ratios of 1.8 and 0.9), and each transaction is for $10,000.\n\n**Collecting accounts receivable in cash.** Cash and receivables are both quick assets, so collecting a receivable changes neither total. Both ratios stay at 1.8 and 0.9.\n\n**Paying accounts payable with cash.** Cash and current liabilities each fall by $10,000. The current ratio, above 1.0, rises to $170,000 ÷ $90,000 = 1.89, and the quick ratio, below 1.0, falls to $80,000 ÷ $90,000 = 0.89.\n\n**Purchasing inventory on credit.** Inventory and payables each rise by $10,000. The current ratio falls toward 1.0, to $190,000 ÷ $110,000 = 1.73, and the quick ratio falls to $90,000 ÷ $110,000 = 0.82, because current liabilities grow while quick assets do not.\n\n**Selling inventory at cost for cash.** This is the answer. Inventory becomes the same amount of cash, so current assets stay at $180,000 and the current ratio stays at 1.8. Quick assets rise to $100,000, because cash counts in the quick ratio and inventory does not, so the quick ratio rises to $100,000 ÷ $100,000 = 1.0.\n\n\"At cost\" matters: a sale above cost would bring in more cash than the inventory given up, raising current assets and so both ratios.",
+      "text": "The answer is \"Selling inventory at cost for cash.\" It swaps inventory, which the quick ratio leaves out, for cash, which it counts. Total current assets stay the same.\n\n**Collecting accounts receivable in cash.** Cash and receivables are both quick assets, so neither ratio changes.\n\n**Paying accounts payable with cash.** Cash and current liabilities fall equally. The current ratio, above 1.0, rises, and the quick ratio, below 1.0, falls.\n\n**Purchasing inventory on credit.** Inventory and payables rise equally, so the current ratio, above 1.0, falls. The quick ratio falls because inventory adds nothing to quick assets.\n\n**Selling inventory at cost for cash.** This is the answer. Current assets and the 1.8 current ratio stay put, while quick assets and the quick ratio rise.",
       "followups": [
         "What transaction would raise both ratios at once?",
         "How would prepaying rent with cash affect the two ratios?",
         "Why does paying payables move the two ratios apart?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00869.mcq-concept.v1",
+      "id": "MCQ-FAR-00869.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how one transaction moves the current and quick ratios, which share a denominator but not a numerator.\n\n| Ratio | Numerator | Denominator |\n|---|---|---|\n| Current ratio | All current assets | Current liabilities |\n| Quick ratio | Cash + marketable securities + net receivables | Current liabilities |\n\nThe gap between the two numerators is inventory and prepaid expenses. That gives two rules for a transaction that only moves value among current assets:\n\n- Swapping one current asset for another leaves total current assets, and so the current ratio, unchanged.\n- The quick ratio moves only when the swap crosses the line between quick assets and inventory or prepaids.\n\nSelling inventory at cost for cash meets both. Current assets do not change, so the current ratio holds at 1.8, and quick assets rise by the amount of the sale, so the quick ratio rises. With illustrative amounts of $180,000 of current assets, $90,000 of quick assets, and $100,000 of current liabilities, a $10,000 sale leaves the current ratio at 1.8 and lifts the quick ratio to $100,000 ÷ $100,000 = 1.0.\n\nThe other choices fail one test or the other. Collecting a receivable stays on the quick side of the line, so nothing moves. Paying payables and buying inventory on credit change current liabilities, so the current ratio moves too. See [Summary Reference Table](/far/specialized-reporting/financial-ratio-analysis#summary-reference-table).",
+      "text": "The current ratio and quick ratio share a denominator, current liabilities. Their numerators differ:\n\n| Ratio | Numerator | Denominator |\n|---|---|---|\n| Current ratio | All current assets | Current liabilities |\n| Quick ratio | Cash + marketable securities + net receivables | Current liabilities |\n\nThe gap is inventory and prepaid expenses. So swapping one current asset for another leaves the current ratio unchanged. The quick ratio moves only if the swap crosses between quick assets and the gap.\n\nSelling inventory at cost for cash does that: the current ratio stays at 1.8, and the quick ratio rises. At cost matters, because a profit would raise both ratios.\n\nSee [Summary Reference Table](/far/specialized-reporting/financial-ratio-analysis#summary-reference-table).",
       "followups": [
         "Does writing down inventory affect the quick ratio?",
         "Why does selling above cost raise both ratios?",
         "Which transactions lower the quick ratio but not the current ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00869.mcq-explain-choices": 1,
-    "MCQ-FAR-00869.mcq-concept": 1,
+    "MCQ-FAR-00869.mcq-explain-choices": 2,
+    "MCQ-FAR-00869.mcq-concept": 2,
     "MCQ-FAR-00869.mcq-remember": 1
   }
 }

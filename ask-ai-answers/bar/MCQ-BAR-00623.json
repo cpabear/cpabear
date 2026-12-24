@@ -3,33 +3,33 @@
   "hash": "e689b9a6335e",
   "answers": [
     {
-      "id": "MCQ-BAR-00623.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00623.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an adjustment to its additional paid-in capital. Forming a joint venture is not a business combination, because no party obtains control. Under ASC 805-60, the joint venture applies a new basis of accounting: identifiable net assets at fair value, and total net assets at the fair value of 100% of its equity. When the identifiable net assets, $5,300,000, exceed the equity's $5,000,000 fair value, the $300,000 difference is an adjustment to additional paid-in capital.\n\n**A gain on bargain purchase in its income statement.** A bargain purchase gain belongs to an acquirer in a business combination. Kodiak Ventures has no acquirer, since Grizzly and Polar control it jointly, so ASC 805-60 puts the difference in equity.\n\n**A deferred credit amortized into income over five years.** No standard defers this difference and amortizes it into income. ASC 805-60 records it directly in additional paid-in capital.\n\n**A reduction of the fair values of its noncurrent assets.** Reducing noncurrent assets was how older standards handled an excess of fair value over cost in an acquisition. A joint venture measures its identifiable net assets at fair value and puts the difference in equity.\n\n**An adjustment to its additional paid-in capital.** This is the answer.\n\nThe venturers' $4,100,000 carrying amounts are there to distract: the joint venture's new basis is fair value, so the old carrying amounts play no role.",
+      "text": "The answer is an adjustment to its additional paid-in capital. Forming a joint venture is not a business combination, since no party obtains control. Under ASC 805-60, identifiable net assets above the equity's fair value go to APIC.\n\n**A gain on bargain purchase in its income statement.** That gain belongs to an acquirer, and this venture has none.\n\n**A deferred credit amortized into income over five years.** No standard defers this difference and spreads it into income.\n\n**A reduction of the fair values of its noncurrent assets.** Older standards did this in acquisitions. Here the net assets stay at fair value.\n\n**An adjustment to its additional paid-in capital.** This is the answer: the $300,000 excess goes there.",
       "followups": [
         "What if the equity were worth $5,600,000?",
         "Which joint ventures does ASC 805-60 apply to?",
         "Why isn't forming a joint venture a business combination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00623.mcq-concept.v1",
+      "id": "MCQ-BAR-00623.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a newly formed joint venture accounts for the net assets contributed to it under ASC 805-60.\n\nThe idea: a joint venture is formed when its venturers contribute businesses or assets and control the new entity jointly. No one obtains control, so it is not a business combination and has no acquirer. Even so, ASC 805-60 (added by ASU 2023-05 for joint ventures formed on or after January 1, 2025) gives the joint venture a fresh start in its own statements: a **new basis of accounting**.\n\nThe rule:\n\n1. Measure the identifiable net assets at fair value, with the same exceptions as a business combination.\n2. Measure total net assets at the fair value of 100% of the joint venture's equity.\n3. Any excess of the equity's fair value over the identifiable net assets is goodwill.\n4. If the identifiable net assets exceed the equity's fair value, the difference is an adjustment to additional paid-in capital, not a bargain purchase gain.\n\n| Result | Business combination | Joint venture formation |\n|---|---|---|\n| Value given up exceeds identifiable net assets | Goodwill | Goodwill |\n| Identifiable net assets exceed value given up | Gain in earnings | Adjustment to APIC |\n\nFor a joint venture, the value on the left of that comparison is the fair value of 100% of its equity. Kodiak Ventures' identifiable net assets of $5,300,000 exceed its $5,000,000 equity fair value, so it records no goodwill and puts the $300,000 in additional paid-in capital. See [Related Topic: Joint Venture Formations](/bar/technical-accounting-combinations-and-reporting/business-combinations#related-topic-joint-venture-formations).",
+      "text": "A joint venture's venturers control it jointly, so no one acquires it. ASC 805-60 (added by ASU 2023-05, for ventures formed on or after January 1, 2025) still gives it a **new basis of accounting**:\n\n1. Measure identifiable net assets at fair value, with the business combination exceptions.\n2. Measure total net assets at the fair value of 100% of its equity.\n3. If equity value exceeds identifiable net assets, the excess is goodwill.\n4. If identifiable net assets exceed equity value, adjust APIC. No bargain purchase gain.\n\nKodiak's $5,300,000 of net assets exceed its $5,000,000 equity value, so $300,000 goes to APIC.\n\nSee [Related Topic: Joint Venture Formations](/bar/technical-accounting-combinations-and-reporting/business-combinations#related-topic-joint-venture-formations).",
       "followups": [
         "What exceptions to fair value apply to a joint venture?",
         "Is the $300,000 ever reclassified into income?",
         "How is this like pushdown accounting's APIC adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00623.mcq-explain-choices": 1,
-    "MCQ-BAR-00623.mcq-concept": 1,
+    "MCQ-BAR-00623.mcq-explain-choices": 2,
+    "MCQ-BAR-00623.mcq-concept": 2,
     "MCQ-BAR-00623.mcq-remember": 1
   }
 }

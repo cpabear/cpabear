@@ -3,33 +3,33 @@
   "hash": "2060bf895334",
   "answers": [
     {
-      "id": "MCQ-ISC-00033.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00033.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is requiring errors in posted entries to be fixed with new entries. Correcting with a reversing entry and a new correct entry keeps the original, the correction, and who made each visible, which is what the audit trail needs.\n\n**Letting accountants edit posted entries while the period is open.** Editing in place overwrites the original. Afterward, no one can see what was first recorded, when it changed, or who changed it. An open period does not make that safer; the trail is broken the moment the original disappears.\n\n**Letting the controller delete posted entries that contain errors.** Deleting an entry erases it from the trail, whoever does it. Limiting the right to a senior person may reduce how often it happens, but seniority does not preserve the record, and a deleted entry leaves nothing to trace.\n\n**Purging the log of data changes every 30 days to save storage.** The change log is part of the audit trail. It must be protected from alteration and kept long enough to support audits, not cleared each month. A 30-day purge would erase the record of most changes long before anyone audits them.\n\n**Requiring errors in posted entries to be fixed with new entries.** This is the answer. A sound AIS does not let a posted transaction be deleted or edited in place. An error is corrected with new entries, such as a reversing entry followed by the correct one, and each carries its own user ID and timestamp.\n\nThe 40,000 entries a month and the five-day close are there to distract. They might make editing or purging sound efficient, but the audit trail rule does not bend for volume or speed.",
+      "text": "The answer is requiring errors in posted entries to be fixed with new entries. The original, the correction, and who made each all stay visible.\n\n**Letting accountants edit posted entries while the period is open.** Editing overwrites the original, so no one can see what was first recorded or who changed it.\n\n**Letting the controller delete posted entries that contain errors.** A deleted entry leaves nothing to trace, however senior the person.\n\n**Purging the log of data changes every 30 days to save storage.** The change log is part of the audit trail and must be kept long enough to support audits.\n\n**Requiring errors in posted entries to be fixed with new entries.** This is the answer. A reversing entry and a correct one each carry a user ID and timestamp.",
       "followups": [
         "How would Kodiak correct an entry posted to the wrong account?",
         "How long must the change log be kept?",
         "Why doesn't limiting deletions to the controller help?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00033.mcq-concept.v1",
+      "id": "MCQ-ISC-00033.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an electronic audit trail is and which design choices break it.\n\nAn audit trail links every amount in the financial statements back to the transactions that make it up, and every transaction forward to where it was recorded and reported. In a paper system, the trail was the documents, journals, and ledgers themselves. In an AIS it is electronic, and it exists only if the system is built to keep it. Its elements are:\n\n- A unique identifier for each transaction, assigned by the system\n- User IDs and timestamps showing who entered and approved it, and when\n- Links between related records, such as the sales order, shipping document, invoice, and journal entry for one sale\n- Logs of any changes to data after entry\n\nThe chapter names the design choice that most often breaks the trail: letting users change or delete posted entries. A sound AIS forbids both. Errors are corrected with new entries, and logs are protected from alteration and kept long enough to support audits.\n\nAt Kodiak, three of the settings remove something from the trail: editing overwrites the original entry, deleting erases it, and purging the change log erases the record of changes. Only correcting errors with new entries leaves everything in place. In the chapter's example, a Bear Co. clerk who posts a $12,000 utility bill to rent expense records a reversing entry and then a new entry to utilities expense, and anyone tracing the bill later sees all three, each with her user ID and the time. That is why requiring errors to be fixed with new entries is the answer. See [The Audit Trail](/isc/information-systems/enterprise-and-accounting-information-systems#the-audit-trail).",
+      "text": "An audit trail lets you follow each financial statement amount back to its transactions, and each transaction forward. In an accounting system it exists only if the system keeps it.\n\nIt needs a unique ID for each transaction, user IDs and timestamps for entry and approval, links between related records, and logs of changes. So posted entries are never edited or deleted. Errors get new entries, and logs are protected and kept long enough for audits.\n\nOnly Kodiak's correction-by-new-entry setting removes nothing from the trail. See [The Audit Trail](/isc/information-systems/enterprise-and-accounting-information-systems#the-audit-trail).",
       "followups": [
         "How does a paper audit trail differ from an electronic one?",
         "What links the records of one sale together?",
         "Should anyone be able to alter the change log?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00033.mcq-explain-choices": 1,
-    "MCQ-ISC-00033.mcq-concept": 1,
+    "MCQ-ISC-00033.mcq-explain-choices": 2,
+    "MCQ-ISC-00033.mcq-concept": 2,
     "MCQ-ISC-00033.mcq-remember": 1
   }
 }

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00027",
+  "hash": "b2ce76a7303c",
+  "answers": [
+    {
+      "id": "TBS-AUD-00027.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "In a substantive analytical procedure, the auditor builds an independent expectation from reliable data and investigates any difference beyond a preset threshold.\n\n- **Expectation.** Disaggregating, such as by season or by rate period, makes it more precise.\n- **Threshold.** Set it before comparing. A difference within it needs no further investigation.\n- **Investigation.** Inquire of management, then corroborate the answer with evidence. An explanation that merely fits is not enough.\n- **Refining.** A corroborated factor left out of the expectation can be added to it.\n\nThe hotel's four accounts each have their own threshold, set by risk. See [Substantive Analytical Procedures](/aud/audit-evidence-and-procedures/analytical-procedures#substantive-analytical-procedures).",
+      "followups": [
+        "Why must the data be reliable?",
+        "What makes a threshold smaller?",
+        "Why can't management's explanation be accepted without evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00027.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Room revenue (B2, C2).** Price each season's nights at its rate: 26,010 × $180 = $4,681,800 and 25,440 × $130 = $3,307,200, totaling $7,989,000. Recorded $8,061,000 is $72,000 higher, beyond $40,000: Exceeds the threshold: inquire of management, corroborate the explanation, and perform other procedures as needed.\n2. **Housekeeping wages (B3, C3).** Price each half year: 38 × 1,040 × $18.50 = $731,120 and 38 × 1,040 × $19.75 = $780,520, totaling $1,511,640. Recorded wages are $56,760 higher, beyond $50,000, so investigate the same way.\n3. **Card fees (B4, C4).** Apply the rate: $7,450,000 × 2.6% = $193,700. The $2,400 difference is within $60,000: Within the threshold: accept the recorded amount for this procedure.\n4. **Property tax (B5, C5).** Tax is $12,800,000 ÷ $1,000 × $21.50 = $275,200. The $12,700 difference is within $60,000, so accept the recorded amount.\n5. **Refined room revenue (second table, B2).** The resort fee is corroborated, so add it: 11,040 × $6 = $66,240, for $8,055,240.\n6. **Conclusion (second table, B3).** The remaining difference, $8,061,000 - $8,055,240 = $5,760, is within $40,000, so accept the recorded amount for this procedure.",
+      "followups": [
+        "Why is an explanation alone not enough?",
+        "What if wages cannot be explained?",
+        "Why split room revenue by season?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00027.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Planning Notes.** Take each account's threshold from the table. The assessed risk explains why the thresholds differ, and performance materiality is not the comparison figure.\n\n**Data for Expectations.** Build all four expectations from here: nights and rates by season, housekeeper hours and both wage rates, card receipts and contract rate, and assessed value and tax rate. The notes on sources tell you the data are reliable.\n\n**Recorded Amounts.** Compare the Year 2 column with each expectation. The Year 1 column changes no response.\n\n**Follow-up on Room Revenue.** Use this only for the second table. Note what evidence the senior obtained, the fee per room-night, and the nights charged.",
+      "followups": [
+        "How does disaggregation improve an expectation?",
+        "What data sources are considered reliable?",
+        "When can a corroborated factor change an expectation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00027.tbs-concept": 1,
+    "TBS-AUD-00027.tbs-steps": 1,
+    "TBS-AUD-00027.tbs-exhibits": 1
+  }
+}

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00237.mcq-concept.v1",
+      "id": "MCQ-TCP-00237.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the **debt or equity** question for a shareholder's advance to her corporation.\n\nIn plain English, a shareholder can call money she puts into her corporation a loan, but the label does not decide. The IRS asks whether the arrangement looks like something an unrelated lender would accept. If it does not, the advance is treated as a contribution to capital.\n\n| Supports debt | Supports equity |\n|---|---|\n| Written note with a fixed maturity date | Repayment only when earnings permit |\n| Reasonable stated interest rate | Payments skipped without protest |\n| Repayment schedule that is followed | Thin capitalization: debt far exceeds equity |\n| Terms an outside lender would accept | Terms no outside lender would accept |\n\nThe result matters to both sides. As debt, Bear Co. deducts the interest, and repayments of principal simply return Dana's loan. As equity, the \"interest\" becomes nondeductible dividends, and the repayments become distributions, dividends to the extent of E&P.\n\nOf the four facts in the question, three sit in the equity column: repayment tied to earnings, advances fourteen times equity, and ignored defaults. Only a fixed maturity date with a market rate supports debt. See [Loans Between a Corporation and Its Shareholders](/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders).",
+      "text": "Calling an advance a loan does not make it one. The IRS asks whether an unrelated lender would accept the arrangement. If not, the advance is treated as a contribution to capital.\n\n- **Points to debt:** a fixed maturity date, a market interest rate, and a repayment schedule that is followed.\n- **Points to equity:** repayment only when earnings permit, skipped payments with no protest, and debt far above equity.\n\nAs debt, the corporation deducts interest, and principal comes back to the lender tax-free. As equity, payments are distributions: nondeductible dividends to the extent of E&P.\n\nOnly the fixed maturity date with a market rate points to debt. See [Loans Between a Corporation and Its Shareholders](/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders).",
       "followups": [
         "How are repayments taxed if the advance is equity?",
         "Does Bear Co.'s label on the books matter?",
         "What if Bear Co. fails and the loan goes bad?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00237.mcq-explain-choices": 1,
-    "MCQ-TCP-00237.mcq-concept": 1,
+    "MCQ-TCP-00237.mcq-concept": 2,
     "MCQ-TCP-00237.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f6bba0150c34",
   "answers": [
     {
-      "id": "MCQ-ISC-00160.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00160.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a DepartmentID field in Employees; required. The relationship is one-to-many, so the foreign key goes on the many side, and the business rule that every employee belongs to a department makes it `NOT NULL`.\n\n**A DepartmentID field in Employees; required.** This is the answer. Each employee belongs to exactly one department, and a department can have many employees, so each employee row carries the ID of its one department. Every employee must have a department, so the field is declared `NOT NULL`, and the database refuses an employee saved without one.\n\n**A DepartmentID field in Employees; optional.** The foreign key is in the right table, but an optional field would let an employee be saved with no department, which the business rule forbids.\n\n**An EmployeeID field in Departments; required.** A field holds one value, so an EmployeeID in Departments would give each department exactly one employee. Being required, it would also refuse a new department with no employees yet, which the rule allows. The foreign key belongs on the many side.\n\n**An EmployeeID field in Departments; optional.** Making the field optional does allow a department with no employees, which fits the \"or none\" part of the rule. But a field still holds one value, so a department could have at most one employee.\n\nThe department side's \"none while it is being set up\" needs no constraint at all. A department with no employees simply has no employee rows pointing to it, just as Bear Co.'s Sun Bear Sporting has no invoices.",
+      "text": "The answer is a DepartmentID field in Employees; required. In a one-to-many relationship, the foreign key goes on the many side. Every employee must have a department, so it is `NOT NULL`.\n\n**A DepartmentID field in Employees; required.** This is the answer. Each employee row carries its one department, and the database refuses an employee without one.\n\n**A DepartmentID field in Employees; optional.** The table is right, but an employee could be saved with no department, which the rule forbids.\n\n**An EmployeeID field in Departments; required.** A field holds one value, so each department would have exactly one employee. A new department with no employees would also be refused.\n\n**An EmployeeID field in Departments; optional.** A department could now have no employees, but still at most one.",
       "followups": [
         "How would crow's foot notation draw this relationship?",
         "Why is Invoices.CustomerID declared NOT NULL?",
         "What if an employee could work in two departments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00160.mcq-concept.v1",
+      "id": "MCQ-ISC-00160.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two separate decisions about a one-to-many relationship: where the foreign key goes, and whether it is required.\n\n**Where.** In a one-to-many relationship, the foreign key always goes in the table on the many side. Each employee has one department, so each employee row can hold that one department's ID. The reverse fails, because a field holds one value: an EmployeeID in Departments could name only one employee per department.\n\n**Whether required.** The minimum on each side is a business rule too. Entity-relationship diagrams in crow's foot notation show it with a bar (required) or a circle (optional) beside each end of the line. The schema applies it on the foreign key:\n\n| Side | Panda's rule | How it is applied |\n|---|---|---|\n| Each employee's department | Exactly one, always | DepartmentID in Employees, `NOT NULL` |\n| Each department's employees | Many, or none during setup | Nothing needed: a department with no employees has no rows pointing to it |\n\nBear Co.'s sales database makes the same two decisions. Every invoice must have a customer, so Invoices.CustomerID is `NOT NULL`, while a customer need not have invoices, as Sun Bear Sporting shows.\n\nSo the foreign key is a DepartmentID field in Employees, and it is required. The trap is a choice that gets one decision right and the other wrong.",
+      "text": "A one-to-many relationship raises two questions.\n\n**Where does the foreign key go?** In the table on the many side, because a field holds one value. Each employee has one department, so the employee row holds its ID. An EmployeeID in Departments could name only one employee per department.\n\n**Is it required?** Make it `NOT NULL` if every row on that side must have a parent. Here, every employee must have a department.\n\nA department with no employees needs no rule at all: no employee rows simply point to it.",
       "followups": [
         "Which end of an ER line gets the crow's foot?",
         "Should DepartmentID also reference the Departments table?",
         "How does a one-to-one relationship differ from this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00160.mcq-explain-choices": 1,
-    "MCQ-ISC-00160.mcq-concept": 1,
+    "MCQ-ISC-00160.mcq-explain-choices": 2,
+    "MCQ-ISC-00160.mcq-concept": 2,
     "MCQ-ISC-00160.mcq-remember": 1
   }
 }

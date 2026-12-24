@@ -3,33 +3,33 @@
   "hash": "5dfeab59a93b",
   "answers": [
     {
-      "id": "MCQ-REG-00442.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00442.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is head of household, because the decree made Jo unmarried. A taxpayer legally separated under a decree of separate maintenance on December 31 is unmarried for the whole year, and Jo paid all the costs of a home where her dependent daughter lived all year.\n\n**Married filing separately, because Ray lived in the home after June 30.** This applies the wrong rule. The six-month test is for a married taxpayer who wants to be considered unmarried. Jo does not need it, because the decree in effect on December 31 makes her unmarried for the year. Without the decree, Ray's living in the home until September 1 would leave Jo married filing separately (or filing jointly).\n\n**Head of household, because the decree made Jo unmarried.** This is the answer. Jo is unmarried on December 31, she pays all the costs of keeping up the home, and her daughter, a qualifying person, lived there all year. All three head of household requirements are met.\n\n**Married filing jointly, because they lived together for most of the year.** Marital status is determined on December 31, not by how much of the year the spouses lived together. Taxpayers who are legally separated under a decree cannot file a joint return.\n\n**Single, because the decree ended the marriage before year-end.** The decree does make Jo unmarried, but single is only for an unmarried taxpayer who does not qualify for a better status. An unmarried taxpayer who keeps up a home for a qualifying child files as head of household.",
+      "text": "The answer is head of household, because the decree made Jo unmarried. A separate maintenance decree in effect on December 31 makes her unmarried for the whole year, and her daughter lived with her all year.\n\n**Married filing separately, because Ray lived in the home after June 30.** The six-month test is only for a married person wanting to be considered unmarried. The decree makes Jo unmarried, so she does not need it.\n\n**Head of household, because the decree made Jo unmarried.** This is the answer. Jo is unmarried, pays the home costs, and has a qualifying person living with her.\n\n**Married filing jointly, because they lived together for most of the year.** Status is set on December 31. Spouses legally separated under a decree cannot file jointly.\n\n**Single, because the decree ended the marriage before year-end.** Single is only for an unmarried person who qualifies for nothing better. Jo qualifies for head of household.",
       "followups": [
         "What if the decree were entered in January 2027?",
         "Is an interlocutory decree enough to make Jo unmarried?",
         "What status does Ray use for 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00442.mcq-concept.v1",
+      "id": "MCQ-REG-00442.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules: the December 31 rule for marital status and the head of household requirements.\n\n**Marital status on December 31.** A taxpayer who is legally separated under a decree of separate maintenance is unmarried, just like one whose divorce is final. What matters is the decree in effect at year-end, not how long the spouses lived together during the year. Jo's decree was entered on November 15, so on December 31 she is unmarried for all of 2026.\n\n**Two routes to head of household for a separated parent.**\n\n| Situation on December 31 | Route to head of household | Six-month test? |\n|---|---|---|\n| Divorce final, or decree of separate maintenance | Unmarried: meet the three regular requirements | Not needed |\n| Still married, no decree | Considered unmarried: meet the five tests | Spouse out of the home for all of July through December |\n\nJo takes the first route. She is unmarried, she paid all the costs of keeping up the home, and her daughter, a qualifying child she claims as a dependent, lived with her all year. She files as head of household.\n\nThe second route would have failed. Ray lived in the home until September 1, inside the last six months of the year, so without the decree Jo would file as married filing separately or jointly. The decree is what changes the answer. See [Determining Marital Status: The December 31 Rule](/reg/taxation-of-individuals/filing-status#determining-marital-status-the-december-31-rule).",
+      "text": "Marital status is set on December 31. A spouse legally separated under a decree of separate maintenance is unmarried for the whole year, like a divorced one.\n\n| Situation on December 31 | Route to head of household | Six-month test? |\n|---|---|---|\n| Divorce final, or decree of separate maintenance | Unmarried: meet the three regular requirements | Not needed |\n| Still married, no decree | Considered unmarried: meet the five tests | Spouse out of the home for all of July through December |\n\nJo's decree was entered November 15, so she takes the first route: she paid all the home costs, and her dependent daughter lived with her all year.\n\nWithout the decree she would fail the second route, because Ray lived there until September 1. See [Determining Marital Status: The December 31 Rule](/reg/taxation-of-individuals/filing-status#determining-marital-status-the-december-31-rule).",
       "followups": [
         "What if Ray had moved out on June 1?",
         "Could Jo release the dependency claim and keep head of household?",
         "Why can't legally separated spouses file jointly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00442.mcq-explain-choices": 1,
-    "MCQ-REG-00442.mcq-concept": 1,
+    "MCQ-REG-00442.mcq-explain-choices": 2,
+    "MCQ-REG-00442.mcq-concept": 2,
     "MCQ-REG-00442.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00126.mcq-concept.v1",
+      "id": "MCQ-TCP-00126.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a suspended passive loss is assigned to activities. The assignment matters because suspended losses are released activity by activity, when a specific activity is sold.\n\nIn plain English, passive income and losses are pooled each year, and whatever loss is left is suspended. That leftover loss is then traced back to the activities that lost money, each taking a share in proportion to its loss for the year. An activity with income takes none, even though its income absorbed part of the losses.\n\nThe rule: under Reg. §1.469-1T(f)(2), the net passive loss is split among the loss activities in proportion to their losses for the year.\n\n| Activity | Result | Share of losses | Suspended loss |\n|---|---:|---:|---:|\n| A | $20,000 | None | $0 |\n| B | (45,000) | 45/60 | 30,000 |\n| C | (15,000) | 15/60 | 10,000 |\n| Net | ($40,000) | | $40,000 |\n\nActivity B carries $30,000, which is the answer. If Kerry later sells her entire interest in B to an unrelated buyer in a fully taxable sale, that $30,000 is released, while C's $10,000 waits for passive income or a disposition of C. See [Netting Passive Gains and Losses](/tcp/passive-activity-and-at-risk-loss-limitations/#netting-passive-gains-and-losses).",
+      "text": "Passive income and losses are pooled each year, and the net loss is suspended. That loss is then assigned to the activities that lost money, in proportion to their losses. An activity with income gets none.\n\nIt matters because suspended losses are released activity by activity, when an activity is sold. If Kerry sells all of B to an unrelated buyer in a fully taxable sale, B's $30,000 is freed. See [Netting Passive Gains and Losses](/tcp/passive-activity-and-at-risk-loss-limitations/#netting-passive-gains-and-losses).",
       "followups": [
         "How is the suspended loss used in a later year?",
         "What if B and C had equal losses?",
         "Can Kerry deduct any of the $40,000 against wages?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00126.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00126.mcq-explain-choices": 1,
-    "MCQ-TCP-00126.mcq-concept": 1,
+    "MCQ-TCP-00126.mcq-concept": 2,
     "MCQ-TCP-00126.mcq-steps": 1
   }
 }

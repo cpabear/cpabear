@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00874.mcq-concept.v1",
+      "id": "MCQ-BAR-00874.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a governmental fund reports a defeasance paid from resources it already has.\n\nIn a refunding, new bonds bring resources in as an other financing source, and the same resources go out to the escrow agent as an other financing use. The two offset, and no expenditure arises. A government can also defease bonds with money it already holds, by placing it in an irrevocable trust with an escrow agent that will pay the old bonds' principal and interest. No new debt comes in to offset that payment, so it is a **debt service expenditure**, just like paying the bonds directly.\n\n| Escrow deposit funded by | Governmental fund reports |\n|---|---|\n| Refunding bond proceeds | Other financing use |\n| Existing resources | Debt service expenditure |\n\nGrizzly County's debt service fund for Year 2:\n\n| Item | Classification | Amount |\n|---|---|--:|\n| Interest paid | Debt service expenditure | $900,000 |\n| Principal paid at maturity | Debt service expenditure | 1,500,000 |\n| Escrow deposit from cash on hand | Debt service expenditure | 2,100,000 |\n| Transfer in from the general fund | Other financing source | 2,600,000 |\n\nThe expenditure is the cash paid, $2,100,000, not the $2,000,000 face amount of the bonds defeased. Total debt service expenditures are $900,000 + $1,500,000 + $2,100,000 = $4,500,000. See [Refundings Paid from Existing Resources](/bar/governmental-financial-statements/governmental-funds-financial-statements#refundings-paid-from-existing-resources).",
+      "text": "In a refunding, new bonds bring in an other financing source, and paying the escrow is an offsetting use. Defeasing bonds with money already held has no new debt to offset, so it is a **debt service expenditure**.\n\n| Escrow deposit funded by | Governmental fund reports |\n|---|---|\n| Refunding bond proceeds | Other financing use |\n| Existing resources | Debt service expenditure |\n\nHere the cash was already in the fund. The expenditure is the $2,100,000 paid, not the bonds' face amount. See [Refundings Paid from Existing Resources](/bar/governmental-financial-statements/governmental-funds-financial-statements#refundings-paid-from-existing-resources).",
       "followups": [
         "What entry records the escrow deposit?",
         "Why would the deposit exceed the bonds' face amount?",
         "What happens to the defeased bonds government-wide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00874.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00874.mcq-explain-choices": 1,
-    "MCQ-BAR-00874.mcq-concept": 1,
+    "MCQ-BAR-00874.mcq-concept": 2,
     "MCQ-BAR-00874.mcq-steps": 1
   }
 }

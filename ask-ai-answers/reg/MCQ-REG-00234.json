@@ -3,33 +3,33 @@
   "hash": "76d2a67e7338",
   "answers": [
     {
-      "id": "MCQ-REG-00234.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00234.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the Ridge Mine, the contract's sole source of the ore, floods and closes for good. A seller is excused for commercial impracticability only when performance becomes impracticable because of an event whose nonoccurrence was a basic assumption of the contract.\n\n**The Ridge Mine, the contract's sole source of the ore, floods and closes for good.** This is the answer. The contract names the Ridge Mine as the only source, so both parties assumed it would keep operating. A flood that closes it permanently is the kind of unexpected event the defense covers, and Panda cannot get the ore from the one place the contract allows.\n\n**The price the Ridge Mine charges for the ore triples because of a worldwide shortage.** An increase in cost alone, even a large one, is usually not enough. Panda agreed to a fixed price, and a fixed-price seller is expected to bear ordinary market risk. The chapter's example makes the same point: a seller whose material costs merely double is not excused.\n\n**The rail line named for delivery closes, but trucks can deliver at slightly higher cost.** When an agreed method of delivery becomes unavailable, a commercially reasonable substitute must be offered and accepted if one exists. Trucks at slightly higher cost are that substitute, so Panda must switch to trucks rather than stop performing.\n\n**Panda runs short of cash and cannot pay the Ridge Mine for the ore.** A seller's own financial trouble is not an event whose nonoccurrence was a basic assumption of the contract. Panda bears that risk.",
+      "text": "The answer is that the Ridge Mine, the contract's sole source of the ore, floods and closes for good. A seller is excused when an event whose nonoccurrence both sides assumed makes performance impracticable.\n\n**The Ridge Mine, the contract's sole source of the ore, floods and closes for good.** This is the answer. Both sides assumed the only permitted source would keep operating.\n\n**The price the Ridge Mine charges for the ore triples because of a worldwide shortage.** A higher cost alone, even a large one, is usually not enough. A fixed-price seller bears market risk.\n\n**The rail line named for delivery closes, but trucks can deliver at slightly higher cost.** Trucks are a commercially reasonable substitute, so Panda must use them instead of stopping performance.\n\n**Panda runs short of cash and cannot pay the Ridge Mine for the ore.** A seller's own money trouble is its own risk.",
       "followups": [
         "What if the contract had not named a source mine?",
         "Would a government embargo on copper ore excuse Panda?",
         "Must Bear accept delivery by truck instead of rail?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00234.mcq-concept.v1",
+      "id": "MCQ-REG-00234.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests commercial impracticability, the UCC's narrow excuse for a seller who cannot reasonably perform.\n\nThe idea is that a contract rests on assumptions both sides took for granted when they signed. If an event that neither side expected destroys one of those assumptions, the seller is excused. But a seller who agrees to a fixed price is betting on the market, so a rise in costs, even a steep one, is the risk it accepted.\n\nThe rule: a seller is excused from delivering if performance becomes commercially impracticable because of an event whose nonoccurrence was a basic assumption of the contract. If only an agreed method of delivery fails, the seller must use a commercially reasonable substitute if one exists.\n\n| Event | Excused? | Why |\n|---|---|---|\n| The only source named in the contract closes for good | Yes | Both parties assumed the source would keep operating |\n| The cost of the ore triples | No | Ordinary market risk for a fixed-price seller |\n| The agreed rail line closes, and trucks are available | No | A reasonable substitute exists and must be used |\n| The seller runs short of cash | No | The seller's own financial risk |\n\nBecause Panda's contract ties it to the Ridge Mine and no other source, the mine's permanent closing goes to the basis of the deal. That makes it the event most likely to excuse Panda. See [Commercial Impracticability](/reg/business-law/sales-article-of-the-ucc#commercial-impracticability).",
+      "text": "A contract rests on assumptions both sides took for granted. A seller is excused if an event whose nonoccurrence was a basic assumption makes performance commercially impracticable. If only the agreed delivery method fails, the seller must use a reasonable substitute if one exists.\n\n| Event | Excused? | Why |\n|---|---|---|\n| The only source named in the contract closes for good | Yes | Both assumed it would keep operating |\n| The cost of the ore triples | No | Ordinary market risk for a fixed-price seller |\n| The rail line closes, and trucks are available | No | A substitute exists |\n| The seller runs short of cash | No | The seller's own financial risk |\n\nSee [Commercial Impracticability](/reg/business-law/sales-article-of-the-ucc#commercial-impracticability).",
       "followups": [
         "Is a rise in cost ever enough to excuse a seller?",
         "Why isn't Panda's own cash shortage an excuse?",
         "What makes something a basic assumption of a contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00234.mcq-explain-choices": 1,
-    "MCQ-REG-00234.mcq-concept": 1,
+    "MCQ-REG-00234.mcq-explain-choices": 2,
+    "MCQ-REG-00234.mcq-concept": 2,
     "MCQ-REG-00234.mcq-remember": 1
   }
 }

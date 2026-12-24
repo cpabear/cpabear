@@ -299,7 +299,7 @@ export const simulations: TbsQuestion[] = [
               "Give the State N board notice and pay a fee to use the practice privilege",
             ],
             "Obtain a State N license, usually by reciprocity, without retaking the CPA Exam",
-            "The practice privilege covers practice in states other than the one where the CPA's principal place of business is. Once Ana's principal place of business is in State N, the privilege no longer covers her there, so she needs a State N license. Boards grant one by reciprocity, on the strength of the license she holds, without a new exam. Under the UAA approach, the privilege itself requires no notice or fee.",
+            "The practice privilege covers practice in states other than the one where the CPA's principal place of business is. Once Ana's principal place of business is in State N, the privilege no longer covers her there, so she needs a State N license. Boards grant one by reciprocity, on the strength of the license she already holds, without a new exam.",
           ),
         ],
         [
@@ -614,7 +614,7 @@ export const simulations: TbsQuestion[] = [
           cell("Marisol Ortega"),
           worker(
             "Employee: withhold income tax and FICA; Form W-2",
-            "Kestrel controls what she does and how: it sets her shift, trained her in its methods, supplies the equipment, pays by the hour, and the relationship has no end date. Under the common law control test she is an employee, and a contract calling her an independent contractor does not change that. Kestrel must withhold, pay its share of FICA and FUTA, and issue a Form W-2.",
+            "Kestrel controls what Marisol does and how, so she is an employee under the common law control test. It sets her shift, trained her in its methods, supplies the equipment, and pays her by the hour, and the relationship has no end date. A contract that calls her an independent contractor does not change that. Kestrel must withhold, pay FUTA and its share of FICA, and issue a Form W-2.",
           ),
         ],
         [
@@ -2007,7 +2007,7 @@ export const simulations: TbsQuestion[] = [
           cell("Orsinis: 2026 charitable contribution deduction on Schedule A, before any overall limit on itemized deductions"),
           num(
             63820,
-            "Gifts to Section 501(c)(3) organizations count: $60,000 to the foundation + $5,000 to Larkhaven + the dinner tickets less the value received, $500 - (2 × $90) = $320 + $3,000 to the church = $68,320. Club dues are personal, a gift to a Section 501(c)(4) group is not a charitable contribution, the trade association dues are a business expense of Dante's business, and the value of Gina's services is never deductible. Neither the 30% limit ($270,000) nor the 60% limit is reached, and the floor is 0.5% × $900,000 = $4,500: $68,320 - $4,500 = $63,820.",
+            "Gifts to Section 501(c)(3) organizations count: $60,000 to the foundation, $5,000 to Larkhaven, and $3,000 to the church. The dinner tickets count less the value received, $500 - (2 × $90) = $320, for a total of $68,320. The floor is 0.5% × $900,000 = $4,500, so the deduction is $68,320 - $4,500 = $63,820. Neither the 30% limit ($270,000) nor the 60% limit is reached. The club dues, the Section 501(c)(4) gift, the trade association dues, and the value of Gina's services do not count.",
           ),
         ],
       ]),

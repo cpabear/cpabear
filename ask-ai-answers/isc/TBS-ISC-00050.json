@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00050",
+  "hash": "9e6e43747fdd",
+  "answers": [
+    {
+      "id": "TBS-ISC-00050.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A service auditor accepts and plans a SOC 2 examination only when management takes its responsibilities and the engagement can produce a useful report.\n\n- **Independence.** A readiness assessment is allowed if the firm takes on no management responsibilities.\n- **Preconditions.** Management must give a written assertion, and the scope must leave the report useful.\n- **Materiality.** It concerns the description and controls, largely in qualitative terms.\n- **Change and risk.** Changes during the period and a weak basis for the description call for more work.\n- **Internal audit.** Its work may affect the extent of testing but does not replace it.\n\nEach planning matter for Coalbrook turns on one of these. See [Accepting the Engagement](/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement).",
+      "followups": [
+        "What counts as a management responsibility?",
+        "Why must management give a written assertion?",
+        "What qualitative factors affect materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00050.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The facts come from the Planning Meeting Notes.\n\n1. **Readiness work (B2).** Coalbrook decided on and built the controls, so independence is not impaired.\n2. **Assertion (B3).** It is a precondition, so decline unless management agrees to give it.\n3. **Scope (B4).** Shippers ask about invoice audit and payments, so decline unless those processes are included.\n4. **Materiality (B5).** It is not a percentage of dollars. Consider it mainly qualitatively, for the description and controls.\n5. **May 4 move (B6).** The opinion covers the whole period, so test controls before and after May 4, and the controls over the move.\n6. **Internal audit (B7).** Its work cannot replace your tests. Assess the function and consider its work in setting test extent.\n7. **Old narrative (B8).** A copied narrative is likely to miss changes, so plan more work on whether incidents, vendors, and changes are complete.\n8. **Reporting errors (B9).** Show that the mechanism works: inspect the agreement and trace a sample of tickets to resolution.",
+      "followups": [
+        "When can the service auditor use internal audit's work?",
+        "Why is inquiry alone not enough for CC2.3?",
+        "What must the description say about the move?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00050.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Coalbrook Fact Sheet.** Note the services and three components, the period, and the categories. These set what shippers rely on and when a change falls. The annual volume matters only for judging the materiality draft. The customer and carrier counts can be skipped.\n\n**Planning Meeting Notes.** This drives every row, one note to each. For each, ask who did what, whether management is taking its own responsibilities, what users need, how a system change or the drafting plan affects risk, and what kind of evidence would show a control works. Note that the engagement letter is not yet signed.",
+      "followups": [
+        "What makes a SOC 2 report useful to shippers?",
+        "How does a system change affect testing?",
+        "What is a readiness assessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00050.tbs-concept": 1,
+    "TBS-ISC-00050.tbs-steps": 1,
+    "TBS-ISC-00050.tbs-exhibits": 1
+  }
+}

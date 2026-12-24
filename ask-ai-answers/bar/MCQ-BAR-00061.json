@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00061.mcq-concept.v1",
+      "id": "MCQ-BAR-00061.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the segment income statement in contribution format, which charges each segment only with the costs it causes.\n\nA segment, such as a product line, causes some costs and shares others. A **traceable fixed cost** exists because of the segment and would go away in time if the segment did, like the line's own advertising or its manager's salary. A **common fixed cost** supports several segments and would remain if any one were dropped, like headquarters costs. Segment margin subtracts only the first kind:\n\nSegment margin = Contribution margin - Traceable fixed costs\n\nFor the Outdoor line:\n\n| Outdoor line, Year 2 | Amount |\n|---|---:|\n| Sales | $900,000 |\n| Variable manufacturing costs | (420,000) |\n| Sales commissions | (60,000) |\n| Contribution margin | $420,000 |\n| Traceable fixed costs | (250,000) |\n| Segment margin | $170,000 |\n| Allocated common costs | (150,000) |\n| Operating income after allocations | $20,000 |\n\nThe $20,000 at the bottom depends on how Panda chose to spread costs it would incur anyway, so it says little about the line itself. Segment margin, $170,000, is the chapter's measure of the line's long-run profitability, because it charges the line only with costs it causes. See [Traceable and Common Fixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#traceable-and-common-fixed-costs).",
+      "text": "Segment reporting charges a segment, such as a product line, only with the costs it causes.\n\n- A **traceable fixed cost** exists because of the segment and would go away in time without it, like its manager's salary.\n- A **common fixed cost** supports several segments and stays if one is dropped, like headquarters costs.\n\n**Segment margin = contribution margin - traceable fixed costs**\n\nSo the $250,000 comes out and the allocated $150,000 does not. Segment margin shows the line's long-run profitability.\n\nSee [Traceable and Common Fixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#traceable-and-common-fixed-costs).",
       "followups": [
         "How do I tell a traceable cost from a common cost?",
         "Is a traceable fixed cost always avoidable?",
         "Why can allocated costs make a good segment look bad?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00061.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00061.mcq-explain-choices": 1,
-    "MCQ-BAR-00061.mcq-concept": 1,
+    "MCQ-BAR-00061.mcq-concept": 2,
     "MCQ-BAR-00061.mcq-steps": 1
   }
 }

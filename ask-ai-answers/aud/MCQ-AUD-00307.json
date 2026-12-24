@@ -3,33 +3,33 @@
   "hash": "f99e0835352a",
   "answers": [
     {
-      "id": "MCQ-AUD-00307.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00307.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a separate evaluation within monitoring activities. Monitoring determines whether each component of internal control is present and functioning, and separate evaluations are performed periodically by people outside the process. Internal audit's annual tests of payroll controls, by a department that performs none of those controls, fit exactly.\n\n**A separate evaluation within monitoring activities.** This is the answer. The testing is periodic (each year), done by people outside the payroll process, and aimed at whether the payroll controls work. Reporting the findings to the audit committee completes it: communicating deficiencies to those responsible for corrective action is Principle 17.\n\n**An ongoing evaluation within monitoring activities.** Ongoing evaluations are built into normal operations and performed as the work is done, such as the controller's review of payroll exception reports every pay period. An annual test by internal audit is periodic and done from outside.\n\n**A supervisory control within control activities.** A supervisory control is part of the process itself, such as a supervisor reviewing staff work as it is done. Internal audit is not part of the payroll process; it evaluates whether the payroll controls work.\n\n**An internal communication within information and communication.** Reporting findings is part of the activity, but its purpose is to evaluate whether controls are present and functioning, which is monitoring.\n\nThe stem's detail that internal audit performs none of the controls it reviews is what marks this as an evaluation by people outside the process.",
+      "text": "The answer is a separate evaluation within monitoring activities. It is done periodically by people outside the process to see whether controls work.\n\n**A separate evaluation within monitoring activities.** This is the answer. Internal audit tests yearly, performs none of the controls, and reports the findings.\n\n**An ongoing evaluation within monitoring activities.** Ongoing evaluations are built into daily operations. A yearly test is not.\n\n**A supervisory control within control activities.** A supervisory control is part of the process itself. Internal audit is outside payroll.\n\n**An internal communication within information and communication.** Reporting is only part of this. The purpose is evaluating controls, which is monitoring.",
       "followups": [
         "How often should separate evaluations be performed?",
         "What happens after internal audit reports a deficiency?",
         "What does an ongoing evaluation look like in practice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00307.mcq-concept.v1",
+      "id": "MCQ-AUD-00307.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the monitoring activities component and its two kinds of evaluation.\n\nMonitoring activities determine whether each of the five components, and the principles within them, is present and functioning. Controls can drift as people, systems, and habits change, and monitoring is how an entity finds out. Its two principles:\n\n| # | Principle |\n|---|---|\n| 16 | Select, develop, and perform ongoing and/or separate evaluations |\n| 17 | Evaluate and communicate deficiencies in a timely manner to those responsible for corrective action, including senior management and the board |\n\nThe two kinds of evaluation differ in where they sit and how often they happen:\n\n| | Ongoing evaluation | Separate evaluation |\n|---|---|---|\n| Where | Built into normal operations | Performed by people outside the process |\n| When | As the work is done | Periodically |\n| Example at Panda Records | The controller reviews payroll exception reports every pay period | Internal audit tests key financial controls once a year |\n\nPanda's internal audit department tests selected payroll controls each year, performs none of those controls itself, and reports its findings to the audit committee. Periodic, from outside the process, and aimed at whether controls work: that is a separate evaluation within monitoring. The report to the audit committee is Principle 17 at work, not a separate information and communication activity. See [Monitoring Activities](/aud/internal-control/coso-framework#monitoring-activities).",
+      "text": "Monitoring checks whether each component and principle is present and functioning. It has two kinds of evaluation:\n\n| | Ongoing evaluation | Separate evaluation |\n|---|---|---|\n| Where | Built into normal operations | Performed by people outside the process |\n| When | As the work is done | Periodically |\n| Example at Panda Records | The controller reviews payroll exception reports every pay period | Internal audit tests key financial controls once a year |\n\nPrinciple 17 then requires timely reporting of deficiencies to those who must fix them. Panda's yearly test by internal audit is a separate evaluation. See [Monitoring Activities](/aud/internal-control/coso-framework#monitoring-activities).",
       "followups": [
         "Why does monitoring need a baseline understanding first?",
         "How do ongoing evaluations reduce the need for separate ones?",
         "Is a supervisor's review monitoring or a control activity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00307.mcq-explain-choices": 1,
-    "MCQ-AUD-00307.mcq-concept": 1,
+    "MCQ-AUD-00307.mcq-explain-choices": 2,
+    "MCQ-AUD-00307.mcq-concept": 2,
     "MCQ-AUD-00307.mcq-remember": 1
   }
 }

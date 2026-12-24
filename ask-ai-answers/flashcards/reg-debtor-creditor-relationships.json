@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-debtor-creditor-relationships.undersecured-creditor.card-steps.v1",
+          "id": "reg-debtor-creditor-relationships.undersecured-creditor.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Take the secured part.** It is limited to the collateral's value, so the bank gets **$35,000** from the equipment, ahead of all others.\n2. **Find the shortfall.** $50,000 - $35,000 = **$15,000**. This becomes a general unsecured claim.\n3. **Put it in line.** The $15,000 waits behind priority claims, such as support, administrative expenses, wages, and certain taxes, and then shares with the other general creditors.\n\nSuppose general creditors end up receiving 20 cents on the dollar. The bank would get 20% × $15,000 = $3,000 more, for $35,000 + $3,000 = $38,000 in all.\n\nThe slip is to treat the whole $50,000 as secured because a lien exists. A lien is worth no more than the property under it.",
+          "text": "1. **Secured part:** limited to the collateral's value, so **$35,000** from the equipment, ahead of all others.\n2. **Shortfall:** $50,000 - $35,000 = **$15,000**, a general unsecured claim.\n3. **Rank it:** it is paid after priority claims, sharing with other general creditors.\n\nA lien is worth no more than the property under it.",
           "followups": [
             "What if the general creditors receive nothing?",
             "What if a surety had guaranteed the loan?",
@@ -1078,7 +1078,7 @@
       ],
       "versions": {
         "reg-debtor-creditor-relationships.undersecured-creditor.card-plain": 1,
-        "reg-debtor-creditor-relationships.undersecured-creditor.card-steps": 1,
+        "reg-debtor-creditor-relationships.undersecured-creditor.card-steps": 2,
         "reg-debtor-creditor-relationships.undersecured-creditor.card-matters": 1
       }
     },

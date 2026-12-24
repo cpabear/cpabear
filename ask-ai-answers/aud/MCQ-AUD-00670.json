@@ -3,33 +3,33 @@
   "hash": "03dd48621f4a",
   "answers": [
     {
-      "id": "MCQ-AUD-00670.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00670.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to accept the year-end value and evaluate whether the decline must be disclosed. The auditor evaluates fair value as of the measurement date, using conditions that existed then, and is not responsible for predicting later market moves. The February decline is a nonrecognized subsequent event: it does not change the December 31 amount, but a significant one may need disclosure.\n\n**Require remeasurement at the February fair value.** Fair value is measured as of the balance sheet date. The February decline reflects conditions that arose after year-end, so it is not recognized in the Year 1 statements.\n\n**Qualify the opinion.** The $5,000,000 was supported by closing exchange prices at the measurement date, which the auditor agreed to an independent source. A later market move does not make that value unreliable, and nothing has limited the auditor's evidence or made the statements misstated.\n\n**Accept the year-end value and evaluate disclosure.** This is the answer. The $5,000,000 stands. Because the decline happened before the report date, the auditor considers whether a drop of $5,000,000 - $3,500,000 = $1,500,000 is significant enough that the statements need to disclose it to avoid being misleading.\n\n**Take no action.** The auditor's responsibility for subsequent events runs up to the date of the auditor's report, so a decline in February, before that date, is within it. A significant decline may require disclosure, which the auditor must evaluate.",
+      "text": "The answer is to accept the year-end value and evaluate whether the decline must be disclosed. Fair value is judged at the measurement date. The February decline is a nonrecognized subsequent event.\n\n**Require remeasurement at the February fair value.** The decline arose after year-end, so it is not recognized in Year 1.\n\n**Qualify the opinion.** The $5,000,000 was supported by closing prices at year-end. A later market move does not make it unreliable.\n\n**Accept the year-end value and evaluate disclosure.** This is the answer. The drop of $5,000,000 - $3,500,000 = $1,500,000 may be significant enough to disclose.\n\n**Take no action.** The auditor's subsequent events responsibility runs to the report date, which covers February.",
       "followups": [
         "What makes a subsequent event recognized rather than nonrecognized?",
         "What would the disclosure about the decline include?",
         "What if the decline happened after the report date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00670.mcq-concept.v1",
+      "id": "MCQ-AUD-00670.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the measurement date for fair value and how an auditor treats market moves after it.\n\nFair value is a price at a point in time. The auditor's job is to evaluate it as of the measurement date, using the conditions that existed at that date, not to forecast where the market goes next. A market decline in February does not make a December 31 fair value wrong.\n\nWhat the auditor does with a later event depends on when its condition arose:\n\n| Event after year-end | Treatment in the Year 1 statements |\n|---|---|\n| Gives evidence about a condition that existed at year-end | Recognized: the amounts are adjusted |\n| Arises from a condition that came about after year-end | Not recognized: disclosed if significant enough that leaving it out would mislead |\n\nA broad market decline in February is a new condition, so it falls in the second row. And because it happened before the auditor's report date, it is within the auditor's subsequent events responsibility, so the auditor cannot ignore it.\n\nFor Kodiak, the $5,000,000 based on December 31 closing prices stands, with no adjustment and no reason to modify the opinion. The auditor then evaluates whether the $1,500,000 decline to $3,500,000 is significant enough to require disclosure. See [Fair Value: Audit Considerations](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations).",
+      "text": "Fair value is a price at one date. The auditor evaluates it using conditions at that date and need not predict the market.\n\n- A later event that gives evidence about a condition existing at year-end is **recognized**: amounts are adjusted.\n- A later event from a new condition is **not recognized**: it is disclosed if omitting it would mislead.\n\nA broad February decline is a new condition, and it came before the auditor's report date, so the auditor must consider it. Kodiak's December 31 value stands, and only disclosure is in question. See [Fair Value: Audit Considerations](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations).",
       "followups": [
         "How does the auditor test Level 1 fair values?",
         "Could evidence after year-end ever support a December value?",
         "Why is fair value treated as an accounting estimate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00670.mcq-explain-choices": 1,
-    "MCQ-AUD-00670.mcq-concept": 1,
+    "MCQ-AUD-00670.mcq-explain-choices": 2,
+    "MCQ-AUD-00670.mcq-concept": 2,
     "MCQ-AUD-00670.mcq-remember": 1
   }
 }

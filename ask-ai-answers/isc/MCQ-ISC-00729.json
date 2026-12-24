@@ -3,33 +3,33 @@
   "hash": "e430df533dc7",
   "answers": [
     {
-      "id": "MCQ-ISC-00729.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00729.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a design deficiency in the patching control. Even performed perfectly, a monthly cycle cannot meet a 7-day commitment.\n\n**A design deficiency in the patching control.** This is the answer. Design asks whether the control, operating exactly as described, would provide reasonable assurance that the commitment is met. A critical patch released the day after the second-Tuesday cycle waits for the next cycle, about four weeks later, far beyond 7 days. A control that is too infrequent for the commitment is one of the chapter's standard signs of a design deficiency, and that holds even though testing found no deviations.\n\n**An operating deviation in the patching control.** A deviation is an instance in which a suitably designed control did not operate as designed: skipped, late, done by the wrong person, or switched off. Here every cycle ran on schedule with sign-off, so the control did exactly what it was built to do. The problem is what it was built to do.\n\n**Neither, since every cycle ran on schedule with sign-off.** This answers only the second question (did the control work as described?) and skips the first (would it meet the commitment if it did?). Faithful performance does not make a control suitable. The clean test results are what make this choice tempting.\n\n**A failure of a complementary user entity control.** CUECs are controls the description assumes Polar's customers perform. Patching Polar's own servers is Polar's responsibility, so no customer control is involved.\n\nUnless another control closes the gap in time, the deficiency affects the opinion on suitability of design and, because this is a Type 2 report, the opinion on operating effectiveness for the related criterion as well.",
+      "text": "The answer is a design deficiency in the patching control. Even performed perfectly, a monthly cycle cannot meet a 7-day commitment.\n\n**A design deficiency in the patching control.** This is the answer. A critical patch released just after the second-Tuesday cycle waits about four weeks. A control too infrequent for the commitment is poorly designed, even with no deviations in testing.\n\n**An operating deviation in the patching control.** A deviation is a failure to operate as designed. Every cycle ran on time with sign-off.\n\n**Neither, since every cycle ran on schedule with sign-off.** This asks only whether the control ran as described, not whether running it would meet the commitment.\n\n**A failure of a complementary user entity control.** CUECs are controls customers perform. Patching Polar's own servers is Polar's job.",
       "followups": [
         "What if Polar also had an expedited process for critical patches?",
         "How would this finding affect a Type 1 report?",
         "What evidence does the service auditor use to judge design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00729.mcq-concept.v1",
+      "id": "MCQ-ISC-00729.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the first of the two questions the service auditor asks about every control: would it work if it were performed perfectly?\n\nThe idea: some controls fail because people do not follow them, and some fail because, followed to the letter, they still could not do the job. The second kind is a design problem, and no amount of careful performance fixes it.\n\nThe rule: a control is suitably designed if, operating as described, it would provide reasonable assurance that the service commitments and system requirements are achieved based on the applicable Trust Services Criteria. A **design deficiency** exists when a needed control is missing, or when an existing control would not provide that assurance even if it operated exactly as described. The service auditor identifies the risks to each commitment, links them to the controls, and asks whether those controls would prevent the failure, or detect and correct it, in time.\n\nApplied to Polar:\n\n| Question | Polar's patching control |\n|---|---|\n| If performed perfectly, would it meet the 7-day commitment? | No: a patch released just after a cycle waits about four weeks |\n| Did it operate as described all period? | Yes: every cycle ran on schedule with sign-off |\n\nA \"no\" to the first question makes it a design deficiency, whatever the answer to the second. In a Type 2 report, a control that could not meet the criterion even when performed perfectly cannot have operated effectively to meet it, so unless another control closes the gap in time, both the design and operating effectiveness opinions are affected. See [Suitability of Design](/isc/soc-engagements/evaluating-soc-2-controls#suitability-of-design).",
+      "text": "Some controls fail because people do not follow them. Others, followed to the letter, still could not do the job. The second is a design deficiency.\n\nA control is suitably designed if, operating as described, it would give reasonable assurance that the commitments and requirements are met based on the criteria. A deficiency exists when a needed control is missing, or would not do that even if operated exactly as described.\n\nA monthly cycle cannot meet Polar's 7-day promise, however faithfully it runs. In a Type 2 report, unless another control closes the gap, both the design and operating effectiveness opinions are affected.\n\nSee [Suitability of Design](/isc/soc-engagements/evaluating-soc-2-controls#suitability-of-design).",
       "followups": [
         "How would a weekly patch cycle fare against this commitment?",
         "Is a missing control treated the same as a slow one?",
         "When does a design deficiency lead to an adverse opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00729.mcq-explain-choices": 1,
-    "MCQ-ISC-00729.mcq-concept": 1,
+    "MCQ-ISC-00729.mcq-explain-choices": 2,
+    "MCQ-ISC-00729.mcq-concept": 2,
     "MCQ-ISC-00729.mcq-remember": 1
   }
 }

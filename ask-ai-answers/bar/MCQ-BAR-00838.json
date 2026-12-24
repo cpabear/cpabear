@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00838.mcq-concept.v1",
+      "id": "MCQ-BAR-00838.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how interfund balances are treated when fund statements become government-wide statements.\n\nThe idea: the government-wide statements report two activity columns, not individual funds. A balance between two funds in the same column is like money one pocket owes another: it disappears. A balance between the two columns is real from each column's point of view, so each reports it, and the two offset in the total column.\n\n| Balance | Same activity type? | Government-wide treatment |\n|---|---|---|\n| General fund owes the water utility $300,000 | No | Internal balance |\n| Water utility owes the general fund $80,000 | No | Internal balance, netted against the $300,000 |\n| Special revenue fund owes the general fund $200,000 | Yes, both governmental | Eliminated |\n\nOnly the net amount owed between the two activity types appears, on one line called internal balances: an asset in one column, a liability in the other. Bear City's net is $300,000 - $80,000 = $220,000 owed to business-type activities.\n\n| | Governmental activities | Business-type activities | Total |\n|---|---:|---:|---:|\n| Internal balances | ($220,000) | $220,000 | $0 |\n\nSo business-type activities report internal balances of $220,000. See [Example: Bear City Statement of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#example-bear-city-statement-of-net-position).",
+      "text": "The government-wide statements show two activity columns, not funds. A balance between funds in the same column is eliminated. A balance between the two columns is reported by each, as one net amount called **internal balances**. It is an asset in one column and a liability in the other, so the two offset in the total.\n\n| Balance | Same activity type? | Government-wide treatment |\n|---|---|---|\n| General fund owes the water utility $300,000 | No | Internal balance |\n| Water utility owes the general fund $80,000 | No | Internal balance, netted against the $300,000 |\n| Special revenue fund owes the general fund $200,000 | Yes, both governmental | Eliminated |\n\nSee [Example: Bear City Statement of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#example-bear-city-statement-of-net-position).",
       "followups": [
         "Where does an internal service fund's balance go?",
         "Are balances with fiduciary funds internal balances?",
         "Are interfund services eliminated too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00838.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00838.mcq-explain-choices": 1,
-    "MCQ-BAR-00838.mcq-concept": 1,
+    "MCQ-BAR-00838.mcq-concept": 2,
     "MCQ-BAR-00838.mcq-steps": 1
   }
 }

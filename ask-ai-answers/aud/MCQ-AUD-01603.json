@@ -3,28 +3,28 @@
   "hash": "a85d1bcdae2a",
   "answers": [
     {
-      "id": "MCQ-AUD-01603.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01603.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $90,000. Consigned goods stay in the consignor's inventory, at cost, until the dealer sells them, so the inventory understatement is the cost of the goods the dealer still held at year-end.\n\n**$30,000.** This is the cost of the goods the dealer did sell: $50,000 × 60% = $30,000. Those goods left Polar's control when the dealer sold them to its customers, so their cost properly sits in cost of goods sold. The goods that belong back in inventory are the unsold ones.\n\n**$90,000.** This is the answer. Goods priced at $200,000 - $50,000 = $150,000 were unsold. They cost $120,000 / $200,000 = 60% of their price, so their cost is $150,000 × 60% = $90,000.\n\n**$120,000.** This returns the whole shipment to inventory, as if none of it had been sold. The dealer sold $50,000 of the goods before year-end, and that part is Year 1 revenue for Polar, with its $30,000 cost in cost of goods sold.\n\n**$150,000.** This is the unsold goods at their selling price. Inventory is carried at cost, so the $150,000 has to be converted at the 60% cost ratio.\n\nThe full set of proposed adjustments: reduce revenue and receivables by $150,000, and move $90,000 from cost of goods sold back to inventory. Polar's count missed the goods because they sat at the dealer's location, which is one reason the auditor confirms with major dealers the goods they hold and the terms on which they hold them.",
+      "text": "The answer is $90,000. Consigned goods stay in the consignor's inventory, at cost, until the dealer sells them.\n\n**$30,000.** This is the cost of the goods sold: $50,000 × 60% = $30,000. It belongs in cost of goods sold.\n\n**$90,000.** This is the answer. Unsold goods are priced at $200,000 - $50,000 = $150,000. Cost is 60% of price ($120,000 / $200,000), so $150,000 × 60% = $90,000.\n\n**$120,000.** This returns the whole shipment, but the dealer sold $50,000 of it.\n\n**$150,000.** This is the unsold goods at selling price. Inventory is carried at cost.",
       "followups": [
         "Where in the records would the auditor find consignment terms?",
         "What if the dealer had to pay for all goods received?",
         "Why are January returns from dealers a warning sign?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01603.mcq-concept.v1",
+      "id": "MCQ-AUD-01603.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests consignment shipments. The idea: not every shipment is a sale. When a dealer takes goods on consignment, it holds and sells them for the consignor, but it can return what it does not sell and pays only for what it sells. The consignor keeps control.\n\nUnder ASC 606, the consignor recognizes no revenue when it ships consigned goods. It recognizes revenue when the dealer sells them to an end customer, and until then the goods stay in the consignor's inventory at cost. An entity that records consignment shipments as sales overstates revenue and receivables and understates inventory. Because consignment shipments look like sales in the shipping records, the auditor reads distribution agreements for consignment terms, confirms with major dealers the goods they hold and the terms, and watches for year-end shipments followed by January returns.\n\nApplied to Polar: the dealer pays only for goods it sells and may return the rest, so the shipment is a consignment. The dealer sold $50,000, leaving $150,000 at selling price. The cost ratio is $120,000 / $200,000 = 60%, so the unsold goods cost $90,000. Polar's inventory is understated by $90,000, revenue and receivables are overstated by $150,000, and cost of goods sold is overstated by $90,000.\n\nSee [Consignment Shipments](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#consignment-shipments).",
+      "text": "A dealer holding consigned goods can return what it does not sell and pays only for what it sells, so the consignor keeps control. Under ASC 606, the consignor records revenue only when the dealer sells to an end customer. Until then the goods stay in its inventory at cost.\n\nBooking the shipment as a sale overstates revenue and receivables and understates inventory. The auditor reads distribution agreements, confirms goods and terms with dealers, and watches for January returns.\n\nPolar's unsold goods are $150,000 at selling price and, at a 60% cost ratio, $90,000 at cost. See [Consignment Shipments](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#consignment-shipments).",
       "followups": [
         "How does a consignment differ from a bill-and-hold sale?",
         "What should the auditor confirm with a dealer?",
         "Why can a cutoff test miss a consignment shipment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01603.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01603.mcq-explain-choices": 1,
-    "MCQ-AUD-01603.mcq-concept": 1,
+    "MCQ-AUD-01603.mcq-explain-choices": 2,
+    "MCQ-AUD-01603.mcq-concept": 2,
     "MCQ-AUD-01603.mcq-steps": 1
   }
 }

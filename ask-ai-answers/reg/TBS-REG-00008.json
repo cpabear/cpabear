@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00008",
+  "hash": "4faaeb0c41fd",
+  "answers": [
+    {
+      "id": "TBS-REG-00008.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "How you get property decides its starting basis.\n\n- **Purchase.** Cost, plus the costs of acquiring title. Loan costs are not included, and a lump sum is split by relative fair market value.\n- **Gift.** The donor's basis, plus gift tax on the appreciation. If value is below that basis, losses use the value, and a price in between gives no gain or loss.\n- **Inheritance.** Value at death, or on the alternate valuation date if elected.\n- **Converted to rental.** Depreciation starts from the lower of adjusted basis and value at conversion.\n\nMatch each property here to its rule. See [Gifted Property](/reg/property-transactions/determination-of-basis#gifted-property).",
+      "followups": [
+        "When does a donee's holding period include the donor's?",
+        "What is the alternate valuation date?",
+        "Why are loan points left out of basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00008.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Office building (B2).** From the Settlement Statement, add title costs to the price: $480,000 + $2,400 + $3,900 + $2,700 = $489,000. Points and taxes for Corinne's own period are not basis. The building's share is $489,000 × $390,000 ÷ $520,000 = $366,750.\n2. **Rosalind's land (B3).** The appreciation is $250,000 - $90,000 = $160,000. Add the gift tax on it to Rosalind's $90,000 basis: $92,400 × $160,000 ÷ $231,000 = $64,000. The basis is $154,000.\n3. **Bitterroot sale (B4, B5).** Value at the gift, $30,000, was below Wendell's $42,000, so the loss basis is $30,000: $26,500 - $30,000 = -$3,500. The holding period starts at the gift, January 20, so it is a short-term capital loss.\n4. **Sale at $36,000 (B6).** The price falls between the two bases, so there is no gain or loss. Enter 0.\n5. **Ashgrove shares (B7).** The alternate date was elected, and these were distributed before six months passed. Use the September 1 value: $184,000.\n6. **Former home (B8).** The house's adjusted basis is $380,000 - $80,000 + $25,000 = $325,000. Its value of $255,000 is lower, so enter 255,000.",
+      "followups": [
+        "What would the basis be without the alternate valuation election?",
+        "Why is there neither gain nor loss at $36,000?",
+        "Which value applies when a home becomes a rental?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00008.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Settlement Statement (Buyer's Side).** This is for the office building row. Decide which charges are costs of getting title, and which relate to the loan or to Corinne's own period. The appraisal splits cost between land and building. How the price was paid does not change the basis.\n\n**Property Received from Family.** Each gift or inheritance feeds its own rows. For Rosalind's land, use her basis, value, and gift tax figures. For Wendell's shares, compare basis with value and note the gift and sale dates. For Desmond's shares, check the election and the distribution date.\n\n**Notes on Former Home.** This is for the last row. Separate land from house in cost and in value, and include improvements.",
+      "followups": [
+        "What costs are added to a property's purchase price?",
+        "How is a lump-sum price split between land and building?",
+        "How does inherited property get its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00008.tbs-concept": 1,
+    "TBS-REG-00008.tbs-steps": 1,
+    "TBS-REG-00008.tbs-exhibits": 1
+  }
+}

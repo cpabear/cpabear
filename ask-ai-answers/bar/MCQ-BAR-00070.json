@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00070.mcq-concept.v1",
+      "id": "MCQ-BAR-00070.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two classifications that are easy to merge into one. **Cost behavior** asks how a cost's total responds to activity: fixed or variable. **Traceability** asks whether a cost can be traced to a cost object economically and conveniently: direct or indirect. The two are independent, so every combination exists, and Panda's four choices fill all four boxes.\n\n| | Direct to a product line | Indirect to each line |\n|---|---|---|\n| Variable | Wood in each chair | Glue used on all products |\n| Fixed | Rent on a machine only one product uses | Plant manager's salary |\n\nThe glue sits in the box the question asks for. It increases with the number of units made, so it is variable. But it is used in small amounts across every product, and measuring how much went into each chair, table, and desk would cost more than the information is worth. The chapter's definition turns on that point: a direct cost is one that can be traced \"economically and conveniently.\" A cost that fails that test is treated as indirect and allocated with overhead, even though it is variable.\n\nMany candidates assume variable means direct and fixed means indirect. Wood and the plant manager's salary fit that assumption; the machine rent and the glue break it. See [Direct and Indirect Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#direct-and-indirect-costs).",
+      "text": "Two separate questions classify a cost:\n\n- **Behavior:** does the total change with activity (variable) or not (fixed)?\n- **Traceability:** can it be traced to a cost object economically and conveniently (direct) or not (indirect)?\n\n| | Direct to a line | Indirect to each line |\n|---|---|---|\n| Variable | Wood | Glue |\n| Fixed | One product's machine rent | Plant manager's salary |\n\nSo variable does not always mean direct. Glue rises with output, but tracing it costs more than the information is worth.\n\nSee [Direct and Indirect Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#direct-and-indirect-costs).",
       "followups": [
         "What does \"economically and conveniently\" mean in practice?",
         "Is the plant manager's salary direct to the factory?",
         "How do these classifications feed into segment margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00070.mcq-explain-choices": 1,
-    "MCQ-BAR-00070.mcq-concept": 1,
+    "MCQ-BAR-00070.mcq-concept": 2,
     "MCQ-BAR-00070.mcq-remember": 1
   }
 }

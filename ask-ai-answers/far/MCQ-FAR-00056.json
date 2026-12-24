@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00056.mcq-concept.v1",
+      "id": "MCQ-FAR-00056.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which costs belong to a discontinued component.\n\nDiscontinued operations show what the company gave up by selling the division, so readers can see what the continuing business will look like without it. A cost goes with the division if it leaves with the division, and stays in continuing operations if it does not.\n\nThe chapter's rules:\n\n- **Interest** on debt that the buyer will assume, or that must be repaid because of the sale, is allocated to discontinued operations. Allocating other interest is permitted but not required.\n- **General corporate overhead** is not allocated to discontinued operations, even if it was charged to the division before. The head office costs the same after the sale.\n- The **gain or loss on disposal** is part of discontinued operations, along with the operating results.\n\n| Grizzly's furniture division, Year 2 | Amount |\n|---|---:|\n| Revenues | $800,000 |\n| Operating expenses | (700,000) |\n| Interest on the note the buyer assumed | (30,000) |\n| Income from operations | 70,000 |\n| Gain on sale | 90,000 |\n| **Income from discontinued operations** | **$160,000** |\n\nThe $50,000 of head office costs stays in income from continuing operations. See [Depreciation, Interest, and Overhead](/far/financial-statement-presentation/income-statement#depreciation-interest-and-overhead).",
+      "text": "A cost goes into discontinued operations if it leaves with the division. It stays in continuing operations if it does not.\n\n- **Interest** on debt the buyer will assume, or that must be repaid because of the sale, is allocated to discontinued operations. Allocating other interest is permitted but not required.\n- **General corporate overhead** is not allocated, even if it was charged to the division before.\n- The **gain or loss on disposal** is included, along with the operating results.\n\nSo Grizzly includes the $30,000 of interest and the $90,000 gain, but not the $50,000 of head office costs. See [Depreciation, Interest, and Overhead](/far/financial-statement-presentation/income-statement#depreciation-interest-and-overhead).",
       "followups": [
         "What if the division had been held for sale since March?",
         "What if the sale had produced a loss?",
         "Could Grizzly allocate interest on its other debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00056.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00056.mcq-explain-choices": 1,
-    "MCQ-FAR-00056.mcq-concept": 1,
+    "MCQ-FAR-00056.mcq-concept": 2,
     "MCQ-FAR-00056.mcq-steps": 1
   }
 }

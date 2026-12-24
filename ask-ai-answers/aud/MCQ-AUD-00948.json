@@ -3,33 +3,33 @@
   "hash": "e60f8661c5aa",
   "answers": [
     {
-      "id": "MCQ-AUD-00948.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00948.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 11, Year 2. The written representations are audit evidence the opinion needs, so the report cannot be dated before them, and the evidence was not complete until the officers signed on March 11.\n\n**March 6, Year 2.** This is the date Honeycomb & Hollow planned and the date it finished every other procedure, which is what makes it tempting. But the report cannot be dated before the date of the written representations. Keeping March 6 would date the report five days before evidence the opinion depends on existed.\n\n**March 6, Year 2, dual dated March 11, Year 2, for the letter.** Dual dating is for a subsequent event disclosed in a note to the financial statements: the report keeps its original date except for that note, which carries the later date. The representation letter is not a note and not a subsequent event. It is evidence for the whole opinion, so the whole report moves.\n\n**March 11, Year 2.** This is the answer. The report is dated no earlier than the date on which the auditor has sufficient appropriate evidence for the opinion, and that evidence includes the representations signed March 11. The firm extends its procedures for subsequent events through March 11 and has the letter state the representations as of March 11, so the letter and the report again share a date.\n\n**March 14, Year 2.** This is the release date, when the firm gives Bear the report. The evidence was complete on March 11, and the report date marks that, not the day the report is handed over.\n\nThe CEO's travel is just the reason for the delay. If the delay came from management's reluctance to give a particular representation, the auditor would also discuss it with management and reevaluate management's integrity and the reliability of its other representations.",
+      "text": "The answer is March 11, Year 2. Written representations are evidence the opinion needs, so the report cannot be dated before they are signed.\n\n**March 6, Year 2.** Other procedures ended then, but the representations did not exist until March 11.\n\n**March 6, Year 2, dual dated March 11, Year 2, for the letter.** Dual dating is for a subsequent event disclosed in a note. The letter is evidence for the whole opinion, so the whole report moves.\n\n**March 11, Year 2.** This is the answer. The firm extends subsequent events procedures to March 11, and the letter speaks as of that date.\n\n**March 14, Year 2.** This is the release date, not when the evidence was complete.",
       "followups": [
         "What extra procedures does the firm perform through March 11?",
         "When is dual dating the right choice?",
         "What if the CFO refused to sign one representation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00948.mcq-concept.v1",
+      "id": "MCQ-AUD-00948.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two-way link between the date of the representation letter and the date of the auditor's report.\n\nThe idea is that the report date marks the point at which the auditor has all the evidence the opinion needs. Written representations are part of that evidence, so the report cannot come before them. And the representations, in turn, must cover the same period as the auditor's responsibility for subsequent events, which ends on the report date. The two dates have to meet.\n\nThe rule works in both directions:\n\n- The representation letter is dated as of the date of the auditor's report.\n- The auditor's report cannot be dated before the date of the representations.\n\nSo when management signs late, the report date moves to the signing date. The auditor extends its procedures for subsequent events through that new date and has the letter state the representations as of it. The planned date does not survive, even if every other procedure was finished by then, and dual dating does not apply, because dual dating handles a subsequent event disclosed in a note, not missing evidence.\n\nFor Bear, every other procedure was done on March 6, Year 2, but the CEO and CFO signed on March 11. The report moves to March 11, the firm extends its subsequent events work through March 11, and the letter speaks as of March 11. The March 14 release date does not affect the report date. So the report should bear March 11, Year 2. See [When Management Signs Late](/aud/completing-the-audit-and-reporting/sample-audit-letters#when-management-signs-late).",
+      "text": "The report date marks when the auditor has all the evidence for the opinion. Written representations are part of that evidence.\n\nSo the two dates must meet:\n\n- The representation letter is dated as of the report date.\n- The report cannot be dated before the representations.\n\nWhen management signs late, the report moves to the signing date, and the auditor extends subsequent events procedures to it. Dual dating does not apply, since this is missing evidence, not a note. Here the report should bear March 11, Year 2. See [When Management Signs Late](/aud/completing-the-audit-and-reporting/sample-audit-letters#when-management-signs-late).",
       "followups": [
         "Why must representations cover the subsequent events period?",
         "Does the lawyer's response need updating after a late signing?",
         "What does the release date control, if anything?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00948.mcq-explain-choices": 1,
-    "MCQ-AUD-00948.mcq-concept": 1,
+    "MCQ-AUD-00948.mcq-explain-choices": 2,
+    "MCQ-AUD-00948.mcq-concept": 2,
     "MCQ-AUD-00948.mcq-remember": 1
   }
 }

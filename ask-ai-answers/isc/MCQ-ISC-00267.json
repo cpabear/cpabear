@@ -3,16 +3,16 @@
   "hash": "7c3c835e74c7",
   "answers": [
     {
-      "id": "MCQ-ISC-00267.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00267.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is `WHERE AccountCode LIKE '4%' AND Amount < 0`. `'4%'` matches every code that begins with 4, and with credits stored as negative amounts, `Amount < 0` keeps the credits, the lines that record revenue.\n\n**`WHERE AccountCode LIKE '%4' AND Amount < 0`.** The sign test is right, but `'%4'` matches codes that end in 4, such as 1104, and misses revenue codes such as 4000 and 4100. The 4 must be anchored at the start, with `%` after it.\n\n**`WHERE AccountCode LIKE '4%' AND Amount < 0`.** This is the answer. Every revenue code, and no other code, begins with 4, and credits are negative in Bear Co.'s system.\n\n**`WHERE AccountCode LIKE '4%' AND Amount > 0`.** The pattern is right, but positive amounts are debits. Debits to revenue are returns, reversals, and corrections, the opposite of the lines the auditor wants. This is the mistake in the chapter's revenue journal entry example.\n\n**`WHERE AccountCode LIKE '4_' AND Amount < 0`.** `_` stands for exactly one character, so `'4_'` matches only two-character codes such as 41. Bear Co.'s codes have four digits, so nothing matches.\n\nFor a complete test of the revenue accounts, an auditor would usually drop the sign condition altogether, so that returns and reversals are tested too, and reconcile the total to the activity in those accounts in the general ledger.",
+      "text": "The answer is `WHERE AccountCode LIKE '4%' AND Amount < 0`. `'4%'` matches codes beginning with 4, and `Amount < 0` keeps the credits.\n\n**`WHERE AccountCode LIKE '%4' AND Amount < 0`.** `'%4'` matches codes that **end** in 4, such as 1104, and misses codes such as 4000.\n\n**`WHERE AccountCode LIKE '4%' AND Amount < 0`.** This is the answer. Every revenue code, and no other, begins with 4, and credits are negative.\n\n**`WHERE AccountCode LIKE '4%' AND Amount > 0`.** Positive amounts are debits, such as returns and reversals, the opposite of what is wanted.\n\n**`WHERE AccountCode LIKE '4_' AND Amount < 0`.** `_` is exactly one character, so this matches only two-character codes. Bear Co.'s have four.",
       "followups": [
         "How would '4___' with three underscores behave?",
         "Why might BETWEEN miss postings on December 31?",
         "How does the chapter's revenue example go wrong?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00267.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00267.mcq-explain-choices": 1,
+    "MCQ-ISC-00267.mcq-explain-choices": 2,
     "MCQ-ISC-00267.mcq-concept": 1,
     "MCQ-ISC-00267.mcq-remember": 1
   }

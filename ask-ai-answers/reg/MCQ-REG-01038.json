@@ -3,16 +3,16 @@
   "hash": "660dce753c61",
   "answers": [
     {
-      "id": "MCQ-REG-01038.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01038.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000. Realized gain is the amount realized minus adjusted basis, and the amount realized counts everything the seller receives, including debt the buyer assumes and services at their fair market value, less selling expenses.\n\n**($25,000).** This leaves out the $45,000 mortgage Polar assumed. When a buyer takes over the seller's debt, the seller is relieved of a liability, which is as good as receiving cash. Without it, the amount realized is $110,000 + $12,000 - $9,000 = $113,000, and $113,000 - $138,000 is a $25,000 loss.\n\n**$8,000.** This leaves out the landscaping services. Grizzly receives something of value besides cash, and services received count at their fair market value: $146,000 - $138,000 = $8,000.\n\n**$15,000.** This counts the services at the $7,000 they cost Polar to provide. What the buyer spends is the buyer's concern; the seller includes what it receives at fair market value, $12,000. Using $7,000 gives $153,000 - $138,000 = $15,000.\n\n**$20,000.** This is the answer. The amount realized is $110,000 + $45,000 + $12,000 - $9,000 = $158,000. The adjusted basis is the $120,000 cost plus the $18,000 spent to clear and grade the land, $138,000. The gain is $158,000 - $138,000 = $20,000.\n\n| Item | Amount |\n|---|---:|\n| Cash | $110,000 |\n| Mortgage assumed by Polar | 45,000 |\n| Landscaping services, at fair market value | 12,000 |\n| Less commissions and transfer taxes | (9,000) |\n| Amount realized | $158,000 |\n| Less adjusted basis ($120,000 + $18,000) | (138,000) |\n| Realized gain | $20,000 |",
+      "text": "The answer is $20,000. Gain is the amount realized, including the mortgage and services, less selling costs and adjusted basis.\n\n**($25,000).** This leaves out the $45,000 mortgage Polar assumed. Being freed of a debt counts like receiving cash.\n\n**$8,000.** This leaves out the services, which count at their $12,000 fair market value.\n\n**$15,000.** This counts the services at Polar's $7,000 cost. The seller uses the fair market value of what it receives.\n\n**$20,000.** This is the answer. Amount realized: $110,000 + $45,000 + $12,000 - $9,000 = $158,000. Basis: $120,000 + $18,000 = $138,000. Gain: $158,000 - $138,000 = $20,000.",
       "followups": [
         "Is Grizzly's gain capital or ordinary?",
         "What if Polar took the land subject to the mortgage?",
         "Would a like-kind exchange defer Grizzly's gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01038.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01038.mcq-explain-choices": 1,
+    "MCQ-REG-01038.mcq-explain-choices": 2,
     "MCQ-REG-01038.mcq-concept": 1,
     "MCQ-REG-01038.mcq-steps": 1
   }

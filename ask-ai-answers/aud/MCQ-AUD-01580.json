@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01580.mcq-concept.v1",
+      "id": "MCQ-AUD-01580.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how expected misstatement changes a PPS sample.\n\nThe idea: if the auditor expects to find some misstatement, the sample has to be large enough that, when the misstatements found are no larger than expected, the upper misstatement limit still comes in at or below tolerable misstatement. So the auditor reserves part of tolerable misstatement for the expected misstatement, scaled up by an expansion factor for the extra sampling risk those misstatements bring.\n\nThe rule: sample size = recorded balance × reliability factor ÷ (tolerable misstatement - expected misstatement × expansion factor). The reliability factor is still the one for zero misstatements. The expansion factor also depends on the confidence level: 1.6 at 95%, 1.5 at 90%, 1.4 at 85%, and 1.3 at 80%. The interval is the recorded balance divided by the sample size, which equals the reduced amount divided by the reliability factor.\n\nApplied to Kodiak: a 10% risk of incorrect acceptance means 90% confidence, so the factors are 2.31 and 1.5. The reserve is $23,000 × 1.5 = $34,500, leaving $150,000 - $34,500 = $115,500. The interval is $115,500 ÷ 2.31 = $50,000, and the sample is 60 items, up from 47 with no expected misstatement.\n\nSee [Sample Size When Misstatements Are Expected](/aud/audit-sampling/sampling-for-substantive-tests#sample-size-when-misstatements-are-expected).",
+      "text": "If the auditor expects misstatement, the sample must be large enough that the upper misstatement limit still fits within tolerable misstatement. So part of tolerable misstatement is reserved, enlarged by an expansion factor:\n\nSampling interval = (Tolerable misstatement - Expected misstatement × Expansion factor) ÷ Reliability factor\n\nThe reliability factor is the one for zero misstatements. Both factors depend on confidence.\n\nKodiak's 10% risk of incorrect acceptance means the 90% factors, 2.31 and 1.5. The reserve is $23,000 × 1.5 = $34,500, and ($150,000 - $34,500) ÷ 2.31 = $50,000. Performance materiality is not used. See [Sample Size When Misstatements Are Expected](/aud/audit-sampling/sampling-for-substantive-tests#sample-size-when-misstatements-are-expected).",
       "followups": [
         "What is the upper misstatement limit if no misstatements are found?",
         "Is the expansion factor higher at 95% confidence?",
         "How does expected misstatement affect a classical variables sample?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01580.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01580.mcq-explain-choices": 1,
-    "MCQ-AUD-01580.mcq-concept": 1,
+    "MCQ-AUD-01580.mcq-concept": 2,
     "MCQ-AUD-01580.mcq-steps": 1
   }
 }

@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-variance-analysis.disposing-of-variances.card-example.v1",
+          "id": "bar-variance-analysis.disposing-of-variances.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. ends the year with a $20,000 unfavorable materials quantity variance, a material amount. The standard materials cost of the year's output sits 10% in work in process, 30% in finished goods, and 60% in cost of goods sold.\n\n- Work in process: 10% × $20,000 = $2,000\n- Finished goods: 30% × $20,000 = $6,000\n- Cost of goods sold: 60% × $20,000 = $12,000\n\nSo $12,000 lowers this year's income, and $8,000 waits in inventory. A **price** variance recorded at purchase would be spread over Raw Materials too, because some of the overpriced material may not have been used yet. A variance of $200 would simply go to cost of goods sold.",
+          "text": "Polar Inc. has a material $20,000 unfavorable materials quantity variance. Standard materials cost sits 10% in work in process, 30% in finished goods, and 60% in cost of goods sold.\n\n- Work in process: $2,000\n- Finished goods: $6,000\n- Cost of goods sold: $12,000\n\nSo $8,000 waits in inventory. An immaterial variance would go entirely to cost of goods sold.",
           "followups": [
             "What entry records this proration?",
             "What if the variance were favorable?",
@@ -1172,7 +1172,7 @@
       ],
       "versions": {
         "bar-variance-analysis.disposing-of-variances.card-plain": 1,
-        "bar-variance-analysis.disposing-of-variances.card-example": 1,
+        "bar-variance-analysis.disposing-of-variances.card-example": 2,
         "bar-variance-analysis.disposing-of-variances.card-matters": 1
       }
     },

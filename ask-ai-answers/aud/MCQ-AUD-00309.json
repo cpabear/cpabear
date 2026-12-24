@@ -3,33 +3,33 @@
   "hash": "86d762dbcc3e",
   "answers": [
     {
-      "id": "MCQ-AUD-00309.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00309.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to identify and assess the risks of material misstatement. On every audit, under both AU-C 315 and PCAOB AS 2110, the auditor obtains an understanding of the entity's system of internal control so that it can identify and assess those risks and design further audit procedures that respond to them. That holds even when the auditor plans a fully substantive approach.\n\n**To express an opinion on the effectiveness of Bear's internal control.** An opinion on internal control is given in an integrated audit, such as for an issuer subject to SOX Section 404(b). Bear is a nonissuer, and this is a financial statement audit, so no such opinion is given.\n\n**To identify and assess the risks of material misstatement.** This is the answer. Knowing where controls are strong or weak tells the auditor where misstatements are most likely and what kind of evidence it needs, which shapes even a fully substantive audit.\n\n**To reduce substantive testing by relying on Bear's controls.** Relying on controls to reduce substantive testing requires tests of operating effectiveness, and the auditor does not plan any.\n\n**To give management a list of deficiencies to fix before year-end.** The auditor does communicate the significant deficiencies and material weaknesses it identifies, but finding deficiencies for management is not why it obtains the understanding. The auditor is not grading the client's controls.\n\nThe understanding includes evaluating the design of identified controls and determining whether they have been implemented, using procedures beyond inquiry.",
+      "text": "The answer is to identify and assess the risks of material misstatement. Every audit requires an understanding of internal control for this, even a fully substantive one.\n\n**To express an opinion on the effectiveness of Bear's internal control.** That belongs to an integrated audit. Bear is a nonissuer getting a financial statement audit.\n\n**To identify and assess the risks of material misstatement.** This is the answer. Knowing where controls are weak shows where misstatements are likely.\n\n**To reduce substantive testing by relying on Bear's controls.** Reliance requires tests of operating effectiveness, and none are planned.\n\n**To give management a list of deficiencies to fix before year-end.** The auditor reports significant deficiencies and material weaknesses it finds, but that is not why it gets the understanding.",
       "followups": [
         "What does evaluating design and implementation involve?",
         "When must the auditor test operating effectiveness?",
         "Which issuers get an opinion on internal control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00309.mcq-concept.v1",
+      "id": "MCQ-AUD-00309.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why the auditor must understand internal control on every audit, even one that will not rely on any control.\n\nThe idea: controls tell the auditor where things are likely to go wrong. Where controls are strong, misstatements are less likely; where they are weak or missing, the auditor knows to look harder. So the understanding is a tool for assessing risk, not a grade for the client.\n\nOn every audit, under both AU-C 315 and AS 2110, the auditor obtains an understanding of all five components of internal control in order to identify and assess the risks of material misstatement and to design further audit procedures that respond to them. Within control activities, it identifies the controls that address risks at the assertion level, evaluates their design, and determines whether they have been implemented.\n\nTesting whether controls worked all year is a different step:\n\n| Activity | Purpose | When required |\n|---|---|---|\n| Obtaining an understanding, including design and implementation of identified controls | Identify and assess risks; design further procedures | Every audit |\n| Testing operating effectiveness | Evidence that controls operated effectively throughout the period | When relying on controls, when substantive procedures alone are not enough, or in an integrated audit |\n\nBear's auditor is taking a substantive approach and will not test any controls, so the second row does not apply. The first row always does. The chapter's Bear Co. walkthrough shows why: finding that credit memos are issued without anyone's approval led the auditor to treat credit memos as a higher-risk area and test them extensively. So the auditor obtains the understanding to identify and assess the risks of material misstatement. See [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
+      "text": "Controls show where things are likely to go wrong. So under AU-C 315 and AS 2110, every audit requires understanding all five components, to assess risk and design procedures.\n\nFor identified controls, the auditor also evaluates design and determines implementation. Testing whether they worked all year is a separate step:\n\n| Activity | Purpose | When required |\n|---|---|---|\n| Obtaining an understanding, including design and implementation of identified controls | Identify and assess risks; design further procedures | Every audit |\n| Testing operating effectiveness | Evidence that controls operated effectively throughout the period | When relying on controls, when substantive procedures alone are not enough, or in an integrated audit |\n\nBear's auditor needs the first, not the second. See [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
       "followups": [
         "Is inquiry enough to understand a control?",
         "What does \"placed in operation\" mean?",
         "How does a missing control change substantive testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00309.mcq-explain-choices": 1,
-    "MCQ-AUD-00309.mcq-concept": 1,
+    "MCQ-AUD-00309.mcq-explain-choices": 2,
+    "MCQ-AUD-00309.mcq-concept": 2,
     "MCQ-AUD-00309.mcq-remember": 1
   }
 }

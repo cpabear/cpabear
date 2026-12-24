@@ -3,33 +3,33 @@
   "hash": "d9fffb4b8208",
   "answers": [
     {
-      "id": "MCQ-REG-00019.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00019.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to ask more questions and document the questions and answers when they are made. Under the knowledge requirement of the §6695(g) due diligence rules, a preparer who has reason to think a client's information is incorrect, inconsistent, or incomplete must make reasonable inquiries and record them, and the client's responses, at the time.\n\n**Accept Lee's description.** Good-faith reliance on a client has a limit: a preparer may not ignore what the information implies. Lee is 22, so Lee would have been about 11 when the older boy was born and about 12 when the younger was. Calling them Lee's sons is inconsistent on its face.\n\n**Ask more questions and document them when they are made.** This is the answer. Morgan should ask, for example, how the boys are related to Lee, and record the questions and Lee's answers at the time. If the answers resolve the doubt, Morgan may claim the credit.\n\n**Obtain the boys' birth certificates.** The rules require reasonable inquiries, not particular documents. Morgan may ask for records if they would help, but what the rules demand is that she ask and keep a contemporaneous record of the questions and answers.\n\n**Refuse to prepare the return.** Inconsistent information calls for questions, not refusal. Lee's answers may resolve the doubt, and the due diligence rules exist to find that out, not to turn the client away.",
+      "text": "The answer is to ask more questions and document the questions and answers when they are made. A preparer must do this when a client's information appears incorrect, inconsistent, or incomplete.\n\n**Accept Lee's description.** A preparer may usually rely on a client in good faith, but not when the facts do not fit. Lee is 22, so Lee would have been about 11 when the older boy was born.\n\n**Ask more questions and document them when they are made.** This is the answer. Morgan might ask how the boys are related to Lee. If the answers resolve the doubt, Morgan may claim the credit.\n\n**Obtain the boys' birth certificates.** The rules require reasonable questions, not particular documents. Morgan may ask for records but does not have to.\n\n**Refuse to prepare the return.** Inconsistent information calls for questions first. Lee's answers may resolve the doubt.",
       "followups": [
         "What other due diligence requirements apply to this return?",
         "How long must Morgan keep the record of her inquiries?",
         "Would the same duty apply to a head of household claim?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00019.mcq-concept.v2",
+      "id": "MCQ-REG-00019.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the knowledge requirement in the §6695(g) due diligence rules. In plain English, a preparer may usually take a client's word, but not when the client's word does not add up.\n\nThe general rule in Circular 230 is that a practitioner may rely in good faith on information the client provides, without verifying it, but may not ignore what the information implies and must ask further questions when it looks incorrect, inconsistent, or incomplete. For a return claiming the earned income credit, the child tax credit, the American Opportunity credit, or head of household status, the due diligence rules make this concrete. The preparer must not use information the preparer knows, or has reason to know, is incorrect, and when information appears incorrect, inconsistent, or incomplete, must make reasonable inquiries and **document the questions and the client's answers at the time** they are made.\n\nThe knowledge requirement is one of four, along with completing Form 8867, computing each credit on a worksheet or keeping a record of the computation, and keeping the records for 3 years.\n\nLee is 22 and describes boys aged 10 and 11 as sons. That is inconsistent on its face, so Morgan may not simply accept it. She also need not demand particular documents or turn Lee away. She must ask reasonable questions, such as how the boys are related to Lee, and record the questions and answers when she asks them. See [Due Diligence for Credits and Head of Household Status](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#due-diligence-for-credits-and-head-of-household-status).",
+      "text": "A preparer may usually take a client's word in good faith, but not when it does not add up.\n\nThe due diligence rules apply this to returns claiming the earned income credit, the child tax credit, the American Opportunity credit, or head of household status. When information appears incorrect, inconsistent, or incomplete, the preparer must make reasonable inquiries and **document the questions and the client's answers at the time**. The preparer may not use information the preparer knows, or has reason to know, is incorrect.\n\nA 22-year-old with sons aged 10 and 11 is inconsistent on its face, so Morgan must ask. See [Due Diligence for Credits and Head of Household Status](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#due-diligence-for-credits-and-head-of-household-status).",
       "followups": [
         "What is Form 8867 used for?",
         "What is the penalty if Morgan skips the inquiries?",
         "Does the knowledge requirement apply to the dependent care credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00019.mcq-explain-choices": 2,
-    "MCQ-REG-00019.mcq-concept": 2,
+    "MCQ-REG-00019.mcq-explain-choices": 3,
+    "MCQ-REG-00019.mcq-concept": 3,
     "MCQ-REG-00019.mcq-remember": 1
   }
 }

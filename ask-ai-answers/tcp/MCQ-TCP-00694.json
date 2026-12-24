@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00694.mcq-concept.v2",
+      "id": "MCQ-TCP-00694.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests §291, the corporate add-on to §1250 recapture.\n\nIn plain English, individuals pay up to 25% on the part of a building gain that reflects depreciation, a middle rate between ordinary income and regular capital gain. A C corporation has no capital gain rate preference, so that 25% layer means nothing to it. Instead, §291 converts a slice of the depreciation-related gain into ordinary income.\n\nThe rule: a C corporation treats as ordinary income **20%** of the excess of what §1245 would have recaptured (the lesser of the gain or the depreciation) over the §1250 recapture actually taken. For a straight-line building, §1250 recapture is zero, so this is simply 20% of the lesser of the gain or the depreciation. The rest of the gain is §1231 gain.\n\n| Seller | Ordinary income on a straight-line building | Rest of the gain |\n|---|---|---|\n| Individual | None | §1231 gain; depreciation portion at up to 25% |\n| C corporation | 20% of the lesser of gain or depreciation (§291) | §1231 gain |\n\nFor Grizzly: the gain is $700,000 - $400,000 = $300,000, the lesser of the gain or the $200,000 of depreciation is $200,000, and §291 income is 20% × $200,000 = $40,000. The remaining $260,000 is §1231 gain. That is why the answer is $260,000. See [Corporations: The §291 Add-On](/tcp/property-transactions/gains-and-losses-on-asset-disposition#corporations-the-291-add-on).",
+      "text": "An individual pays up to 25% on the part of a building gain that reflects depreciation. A C corporation has no capital gain rate preference, so §291 instead turns part of that gain into ordinary income.\n\n§291 income is 20% of the excess of what §1245 would have recaptured (the lesser of gain or depreciation) over the actual §1250 recapture. A straight-line building has none, so it is 20% of the lesser of gain or depreciation. The rest is §1231 gain.\n\nFor Grizzly, depreciation of $200,000 is less than the $300,000 gain, so $40,000 is ordinary. See [Corporations: The §291 Add-On](/tcp/property-transactions/gains-and-losses-on-asset-disposition#corporations-the-291-add-on).",
       "followups": [
         "Why doesn't the 25% rate apply to corporations?",
         "How would accelerated depreciation change the §291 amount?",
         "Is land ever part of the §291 computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00694.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00694.mcq-explain-choices": 2,
-    "MCQ-TCP-00694.mcq-concept": 2,
+    "MCQ-TCP-00694.mcq-concept": 3,
     "MCQ-TCP-00694.mcq-steps": 2
   }
 }

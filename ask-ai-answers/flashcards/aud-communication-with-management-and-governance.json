@@ -6,9 +6,9 @@
       "hash": "98ef84bc149c",
       "answers": [
         {
-          "id": "aud-communication-with-management-and-governance.planned-scope-contents.card-plain.v1",
+          "id": "aud-communication-with-management-and-governance.planned-scope-contents.card-plain.v2",
           "preset": "card-plain",
-          "text": "At the start of a big renovation, a sensible contractor sits down with the owner: here is what worries me about this house, here is roughly how I will go about it, here is who is coming with me, and here is when we will be done.\n\nThe auditor has the same talk with the people who oversee the company. They hear where the danger spots are, whether the auditor plans to lean on the company's controls, how it decides what is big enough to matter, which experts will help, and when the report is due. It is an overview. The exact tests stay with the auditor.",
+          "text": "Before the audit, the auditor gives those who oversee the company an overview: where the big risks are, how internal control will be approached, what size of error matters, who else will help, and when to expect the report.\n\nIt is an overview, so the exact tests stay with the auditor.",
           "followups": [
             "When should this conversation take place?",
             "Why leave out the detailed procedures?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-communication-with-management-and-governance.planned-scope-contents.card-plain": 1,
+        "aud-communication-with-management-and-governance.planned-scope-contents.card-plain": 2,
         "aud-communication-with-management-and-governance.planned-scope-contents.card-example": 1,
         "aud-communication-with-management-and-governance.planned-scope-contents.card-matters": 1
       }

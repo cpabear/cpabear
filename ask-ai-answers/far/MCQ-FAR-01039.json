@@ -3,16 +3,16 @@
   "hash": "939bd328b82e",
   "answers": [
     {
-      "id": "MCQ-FAR-01039.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01039.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Decrease; increase. When an AFS security is sold, the realized gain or loss goes to net income, and a reclassification adjustment removes the same amount from OCI so it is not counted twice. For a loss, that adjustment increases OCI.\n\n**No effect; no effect.** This treats the sale as a non-event because the $138,000 price equaled the carrying amount. The carrying amount is fair value, but the realized loss is measured from amortized cost: $138,000 - $150,000 is a $12,000 loss in net income. And the $12,000 held in AOCI has to come out.\n\n**Decrease; no effect.** This records the realized loss in net income but leaves out the reclassification adjustment. The loss was already in OCI in Year 1, when the fair value fell, so leaving it in AOCI would count it in comprehensive income twice.\n\n**Decrease; decrease.** This counts the loss in OCI again in Year 2. OCI took the loss in Year 1; in Year 2 the reclassification moves it out of AOCI and into net income, which raises OCI.\n\n**Decrease; increase.** This is the answer. Net income falls by the $12,000 realized loss, and OCI rises by the $12,000 reclassification adjustment.\n\n| Year 2 effect | Amount |\n|---|---:|\n| Net income | ($12,000) |\n| OCI | 12,000 |\n| Comprehensive income | 0 |",
+      "text": "The answer is \"Decrease; increase.\" Selling turns the loss held in AOCI into a realized loss in net income. A reclassification adjustment then takes it out of OCI.\n\n**No effect; no effect.** The price equals the carrying amount, but the loss is measured from the $150,000 cost. A $12,000 loss is realized.\n\n**Decrease; no effect.** This records the loss in net income but skips the reclassification. The loss would then be counted twice.\n\n**Decrease; decrease.** This records the loss in OCI again. OCI took it in Year 1, so removing it now raises OCI.\n\n**Decrease; increase.** This is the answer. Net income falls by $12,000 and OCI rises by $12,000.",
       "followups": [
         "What if Kodiak had sold the securities for $145,000?",
         "Why is comprehensive income unchanged by the sale?",
         "How would a sale at a gain differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01039.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01039.mcq-explain-choices": 1,
+    "MCQ-FAR-01039.mcq-explain-choices": 2,
     "MCQ-FAR-01039.mcq-concept": 1,
     "MCQ-FAR-01039.mcq-remember": 1
   }

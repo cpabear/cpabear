@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00021",
+  "hash": "6534bc85eaf3",
+  "answers": [
+    {
+      "id": "TBS-TCP-00021.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An S corporation usually pays no income tax, but a former C corporation can owe two corporate-level taxes.\n\n- **Built-in gains tax.** It reaches gain that already existed on the first day of the first S year, when recognized within the recognition period. Losses built in on that day offset it. Taxable income figured as a C corporation, and the net unrealized built-in gain not yet taxed, cap the amount.\n- **Excess net passive income tax.** It applies when the corporation has C corporation earnings and profits at year-end and passive investment income exceeds 25% of gross receipts.\n- **Termination.** The S election ends if both conditions hold for three years in a row.\n\nHere each land parcel and each kind of receipt has to be sorted under these tests. See [Built-In Gains Tax Planning](/tcp/entity-tax-planning/tax-planning-for-s-corporations#built-in-gains-tax-planning).",
+      "followups": [
+        "How long does the built-in gains recognition period last?",
+        "When is rent passive investment income for an S corporation?",
+        "How can an S corporation minimize built-in gains tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00021.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Net unrealized built-in gain (first table, B2).** Net all the assets in the Conversion-Date Appraisal: $1,510,000 value - $1,270,000 basis = $240,000.\n2. **Parcel 1 (B3).** Its gain is $390,000, but only the gain that existed at conversion is taxed: $520,000 - $210,000 = $310,000.\n3. **Parcel 2 (B4).** Only the loss that existed at conversion counts: $240,000 - $150,000 = $90,000.\n4. **Parcel 3 (B5).** Enter 0, because Harrow Ridge bought it in March 2025, after conversion.\n5. **Net gain taxed (B6).** The net is $310,000 - $90,000 = $220,000. The cap is the $240,000 net unrealized gain less the $40,000 taxed in 2024, which leaves $200,000. That is below the $612,000 taxable income limit, so enter 200,000.\n6. **Built-in gains tax (B7).** Apply the corporate rate to the taxed gain to get the tax: 21% × $200,000 = $42,000.\n7. **Gross receipts (second table, B2).** Land counts only at its capital gain net income: $390,000 - $110,000 + $20,000 = $300,000. Add equipment rents, warehouse rent, interest, and dividends: $300,000 + $250,000 + $170,000 + $50,000 + $30,000 = $800,000.\n8. **Excess net passive income (B3).** Passive income is the net-lease rent, interest, and dividends, $250,000. The equipment rents are excluded because employees provide significant services. The amount over 25% of receipts is $250,000 - $200,000 = $50,000. Net passive income is $250,000 - $30,000 = $220,000. So $220,000 × $50,000 ÷ $250,000 = $44,000, within the taxable income limit.\n9. **Passive income tax (B4).** Apply the rate to the excess net passive income: 21% × $44,000 = $9,240.\n10. **Termination date (third table, B2).** The 2024 and 2025 percentages were under 25%, so 2026 is the first bad year. After 2027 and 2028, the election ends January 1, 2029.\n11. **Preventive step (B3).** Make the §1368(e)(3) election and distribute at least $95,000 of cash. This pays out the earnings and profits first, and both the tax and termination require such earnings and profits.",
+      "followups": [
+        "What happens to built-in gain above the net unrealized cap?",
+        "How does the built-in gains tax reach the shareholders?",
+        "Why doesn't distributing AAA remove the accumulated E&P?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00021.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Conversion-Date Appraisal.** Use every asset's value and basis for net unrealized built-in gain. The Parcel 1 and Parcel 2 lines also limit what each sale counts for. The paragraph below the table rules out other adjustments and carryforwards.\n\n**2026 Land Sales.** Check each parcel's acquisition date against the start of S status. Use price and basis for the built-in gain lines. The sales also matter for gross receipts, where you must decide how much of them counts.\n\n**Email from Controller.** For each kind of rent, note what services Harrow Ridge provides, to decide whether it is passive. Use the interest, dividends, and direct expenses for the passive income tax. The taxable income figure is a limit for both taxes. The accumulated earnings and profits matter for the tax, termination, and the preventive step. The 2024 built-in gain affects this year's cap, and the earlier passive percentages affect the termination date.",
+      "followups": [
+        "Which assets enter net unrealized built-in gain?",
+        "How do land sales count toward gross receipts?",
+        "What makes rental income active instead of passive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00021.tbs-concept": 1,
+    "TBS-TCP-00021.tbs-steps": 1,
+    "TBS-TCP-00021.tbs-exhibits": 1
+  }
+}

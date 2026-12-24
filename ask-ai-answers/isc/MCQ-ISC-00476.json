@@ -3,33 +3,33 @@
   "hash": "c40cb219a183",
   "answers": [
     {
-      "id": "MCQ-ISC-00476.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00476.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is giving the scanner an account so it scans with credentials. Grizzly's scanner probes from outside each system, and a PDF reader never shows itself on the network, so only a scanner that signs in and reads the installed software can find it.\n\n**Scanning every day instead of every week.** Running more often repeats the same view from outside each system. A scanner that cannot see installed software misses the PDF reader whether it runs weekly or daily.\n\n**Giving the scanner an account so it scans with credentials.** This is the answer. A credentialed scan signs in with an account set up for the scanner and reads the installed software, patch levels, and configuration settings directly. That is how it finds vulnerable desktop applications, like the PDF reader, that never listen on the network. It also reports fewer false positives, because it reads versions instead of guessing them from outside.\n\n**Running the same scans from the internet instead.** An uncredentialed scan from the internet shows what the organization exposes to outsiders, which is even less than the internal scan sees. It would not reveal software installed on workstations.\n\n**Replacing the weekly scans with an annual penetration test.** A penetration test shows what an attacker could actually do, which is how the PDF reader was found. But it is periodic and selective, while vulnerability scanning is frequent and covers every system. One does not replace the other.\n\nOne thing comes with the fix: the scanner's account usually has broad rights on every system it scans, so Grizzly should protect it as a privileged account, with a strong password kept in a vault, use limited to the scanner, and logging.",
+      "text": "The answer is giving the scanner an account so it scans with credentials. A PDF reader never answers over the network, so a scanner must sign in to see it.\n\n**Scanning every day instead of every week.** A scanner without an account still cannot see installed software, so running more often finds nothing new.\n\n**Giving the scanner an account so it scans with credentials.** This is the answer. A credentialed scan reads installed software and patch levels directly.\n\n**Running the same scans from the internet instead.** An outside scan sees even less than the internal one.\n\n**Replacing the weekly scans with an annual penetration test.** A penetration test is periodic and selective. It does not replace frequent scans of every system.",
       "followups": [
         "Why does a credentialed scan report fewer false positives?",
         "When is an uncredentialed scan the right tool?",
         "How should Grizzly protect the scanner's account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00476.mcq-concept.v1",
+      "id": "MCQ-ISC-00476.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between credentialed and uncredentialed vulnerability scans.\n\nA vulnerability scanner can look at a system from outside or from inside:\n\n| Scan | How it works | What it sees |\n|---|---|---|\n| Uncredentialed (unauthenticated) | Probes the system over the network without signing in | Open ports, the services listening on them, and whatever those services reveal about their versions |\n| Credentialed (authenticated) | Signs in with an account set up for the scanner | Installed software, patch levels, and configuration settings, read directly |\n\nAn uncredentialed scan sees roughly what an outside attacker would see. That is useful for learning what the organization exposes, but it misses anything that does not answer over the network. Desktop applications such as browsers and PDF readers are the classic example: they run on the workstation but never listen for connections, so a probe from outside cannot tell which version is installed. The chapter's Kodiak Corp. example shows the size of the gap: nearly clean uncredentialed reports on 300 workstations, then more than 2,000 missing patches once the scanner had an account.\n\nGrizzly's scanner has no account, so its reports show few findings, and the vulnerable PDF reader on most workstations went unreported. Giving the scanner an account so it scans with credentials closes the gap, provided Grizzly protects that account as the privileged account it is. See [Credentialed and Uncredentialed Scans](/isc/security/mitigation#credentialed-and-uncredentialed-scans).",
+      "text": "An **uncredentialed scan** probes without signing in. It sees open ports and listening services, roughly what an attacker sees from outside. A **credentialed scan** signs in and reads installed software, patch levels, and settings directly.\n\nDesktop programs such as PDF readers never listen on the network, so uncredentialed scans miss them.\n\nGrizzly should give the scanner an account and protect it as a privileged account: strong password in a vault, use limited to the scanner, and logging.\n\nSee [Credentialed and Uncredentialed Scans](/isc/security/mitigation#credentialed-and-uncredentialed-scans).",
       "followups": [
         "Should Grizzly keep running uncredentialed scans too?",
         "How often should vulnerability scans run?",
         "What does a penetration test add to scanning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00476.mcq-explain-choices": 1,
-    "MCQ-ISC-00476.mcq-concept": 1,
+    "MCQ-ISC-00476.mcq-explain-choices": 2,
+    "MCQ-ISC-00476.mcq-concept": 2,
     "MCQ-ISC-00476.mcq-remember": 1
   }
 }

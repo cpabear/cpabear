@@ -3,16 +3,16 @@
   "hash": "33371d1ee76e",
   "answers": [
     {
-      "id": "MCQ-BAR-00753.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00753.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $195,000: interest of $2,000,000 × 6% = $120,000 on the financial liability, plus $75,000 of depreciation on the building Panda keeps. The leaseback runs for the building's entire remaining life, so it is a finance lease and the transfer fails as a sale.\n\n**$120,000.** This is the interest alone, as if the building had left Panda's books. In a failed sale, Panda keeps the building and keeps depreciating it, so the $75,000 of depreciation belongs in Year 1 expense too.\n\n**$174,369.** This records the payment as lease expense, as for an operating leaseback after a sale. A leaseback for the building's whole remaining economic life meets the lease-term criterion, so it is a finance lease, and the transfer is not a sale. There is no lease expense, only interest and depreciation.\n\n**$195,000.** This is the answer. The $2,000,000 Panda received is a financial liability, and the first payment covers $120,000 of interest and repays $174,369 - $120,000 = $54,369 of principal. Add the $75,000 of depreciation: $120,000 + $75,000 = $195,000.\n\n**$249,369.** This expenses the whole payment and adds depreciation: $174,369 + $75,000. Part of each payment repays the financial liability, like a loan payment, and a repayment is not an expense. Only $120,000 of the first payment is interest.\n\nThe $1,500,000 carrying amount does not enter Year 1 expense except through depreciation; with no sale, there is no gain to compute.",
+      "text": "The answer is $195,000: $120,000 of interest plus $75,000 of depreciation. The leaseback covers the building's whole remaining life, so it is a finance lease and there is no sale.\n\n**$120,000.** This is the interest only. Panda still keeps the building, so it also records depreciation.\n\n**$174,369.** This treats the payment as lease expense. When the sale fails, the payment is a loan payment, not rent.\n\n**$195,000.** This is the answer. Interest is 6% of the $2,000,000 borrowed, or $120,000. Adding $75,000 of depreciation gives $195,000.\n\n**$249,369.** This expenses the whole payment and adds depreciation. Only $120,000 of the payment is interest. The rest repays the liability.",
       "followups": [
         "What is the financial liability at the end of Year 1?",
         "What if the leaseback ran only 10 years?",
         "How does Kodiak account for its $2,000,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00753.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00753.mcq-explain-choices": 1,
+    "MCQ-BAR-00753.mcq-explain-choices": 2,
     "MCQ-BAR-00753.mcq-concept": 1,
     "MCQ-BAR-00753.mcq-steps": 1
   }

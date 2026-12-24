@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00050",
+  "hash": "c845e9c6368f",
+  "answers": [
+    {
+      "id": "TBS-TCP-00050.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Capital gains and losses are netted by holding period, and individuals and C corporations may use a net loss differently.\n\n- **Netting.** Net short-term items with each other, and long-term items with each other, then net the two results.\n- **Individuals.** Up to $3,000 of net capital loss ($1,500 if married filing separately) offsets ordinary income. The rest carries forward indefinitely and keeps its character.\n- **Personal-use property.** A loss on its sale is not deductible.\n- **C corporations.** Capital losses offset only capital gains. The excess goes back 3 years, then forward 5, as short-term.\n\nHere Theo and his corporation follow different rules. See [Capital Losses and the 25% Layer](/tcp/property-transactions/gains-and-losses-on-asset-disposition#capital-losses-and-the-25-layer).",
+      "followups": [
+        "What counts as a capital asset?",
+        "When is collectibles gain taxed at 28%?",
+        "Why can't personal-use losses be deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00050.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Short-term (first table, B2).** Arbor Biotech was held under a year. Subtract the 2025 short-term carryover from its gain: $14,000 - $6,000 = $8,000.\n2. **Long-term (B3).** Add the coin and lot gains, then subtract the Kestrel Rail loss: $12,000 + $9,000 - $40,000 = -$19,000. Leave out the personal SUV.\n3. **Deduction and carryover (B4, B5).** The net loss is $19,000 - $8,000 = $11,000. Deduct $3,000 and carry $8,000 forward.\n4. **Collectibles (B6).** With a net capital loss, no gain is left to tax at 28%, so enter 0.\n5. **Carryover character (second table, B2).** The short-term gain and the $3,000 deduction absorb long-term loss, so choose long-term.\n6. **SUV (B3).** It was personal-use property, so choose not deductible.\n7. **Corporate deduction (third table, B2).** The net loss is $60,000 - $25,000 - $10,000 = $25,000. It cannot offset ordinary income, so enter 0.\n8. **Corporate carryover (B3).** No gains existed in 2023 to 2025 for a carryback, so the whole $25,000 carries forward.\n9. **Corporate life (fourth table, B2).** A corporation's carryforward lasts 5 years and is treated as short-term. Choose the short-term loss usable through 2031.",
+      "followups": [
+        "What would change with a 2024 corporate capital gain?",
+        "Would a married-filing-separately return change the deduction?",
+        "How long can Theo carry his loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00050.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Theo Marchetti: 2026 Sales.** Sort each sale by holding period and use. Use each gain or loss for Theo's rows. The note on Kestrel Rail confirms no wash sale, and the SUV line says it was personal.\n\n**2025 Carryover Worksheet.** It shows last year's loss carried into 2026 and whether it is short-term or long-term. Use it in Theo's netting rows.\n\n**Marchetti Tile Corp.: Capital Transactions.** Use these three gains and losses and their holding periods for the corporation's rows. The note that there were no capital gains in 2023 through 2025 matters for the carryback. The $400,000 of income helps you decide whether any loss offsets it.",
+      "followups": [
+        "How long must an asset be held for long-term treatment?",
+        "How do corporations use capital losses?",
+        "What is a wash sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00050.tbs-concept": 1,
+    "TBS-TCP-00050.tbs-steps": 1,
+    "TBS-TCP-00050.tbs-exhibits": 1
+  }
+}

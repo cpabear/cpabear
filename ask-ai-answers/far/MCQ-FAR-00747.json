@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00747.mcq-concept.v1",
+      "id": "MCQ-FAR-00747.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an NFP hospital reports charity care.\n\nThe idea: charity care is service given to patients who qualify under the hospital's policy and are not expected to pay. Since the hospital never expected to be paid, there is no amount it expects to be entitled to, so there is no revenue to report, not even a gross amount that is later reduced.\n\nUnder ASC 606, patient service revenue is the amount the hospital expects to be entitled to. Three reductions from standard charges are easy to confuse:\n\n| Item | Expected to pay at the time of service? | Reported as |\n|---|---|---|\n| Charity care | No | Never revenue; disclosed at cost |\n| Implicit price concession | Only in part | A reduction of the transaction price |\n| Bad debt | Yes, but ability to pay declined later | Bad debt expense |\n\nThe disclosure uses the hospital's cost, which shows the resources it actually spent on the care, rather than the prices it would have billed.\n\nFor Bear Valley: no revenue, no receivable, and a note disclosing its charity care policy and the $350,000 cost of the care provided. The $600,000 of standard charges is not the measure. See [Industry Notes: Colleges and Health Care](/far/specialized-reporting/not-for-profit-accounting#industry-notes-colleges-and-health-care).",
+      "text": "Charity care is service to patients who qualify under the hospital's policy and are not expected to pay. So there is no revenue or receivable. The notes disclose the policy and the care provided, **at cost**.\n\nIt differs from two look-alikes:\n\n- **Implicit price concession:** some payment is expected, and the concession lowers revenue.\n- **Bad debt:** payment was expected, but the ability to pay declined later. It is an expense.\n\nSee [Industry Notes: Colleges and Health Care](/far/specialized-reporting/not-for-profit-accounting#industry-notes-colleges-and-health-care).",
       "followups": [
         "How is net patient service revenue computed?",
         "What makes a price concession implicit?",
         "Is charity care ever shown in the statement of activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00747.mcq-explain-choices": 1,
-    "MCQ-FAR-00747.mcq-concept": 1,
+    "MCQ-FAR-00747.mcq-concept": 2,
     "MCQ-FAR-00747.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00381.mcq-concept.v1",
+      "id": "MCQ-BAR-00381.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the cash conversion cycle worked backward, and which daily amount each days figure uses.\n\nThe idea: the cycle ties three figures together, so the cycle and two of the figures give the third.\n\n$$\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO}$$\n\nRearranged for inventory:\n\n$$\\text{DIO} = \\text{CCC} - \\text{DSO} + \\text{DPO} = 70 - 40 + 35 = 65 \\text{ days}$$\n\nA days figure is a balance divided by a daily amount, so the balance is the days times the daily amount. The daily amount depends on how the balance is carried:\n\n| Balance | Carried at | Daily amount | Days | Balance |\n|---|---|---:|---:|---:|\n| Receivables | Selling price | $70,000 of sales | 40 | $2,800,000 |\n| Inventory | Cost | $50,000 of cost of goods sold | 65 | $3,250,000 |\n| Payables | Cost | $50,000 of cost of goods sold | 35 | $1,750,000 |\n\nSales per day are $25,550,000 ÷ 365 = $70,000, and cost of goods sold per day is $18,250,000 ÷ 365 = $50,000.\n\nOn a timeline, Grizzly pays suppliers on day 35, sells the goods on day 65, and collects on day 65 + 40 = 105, so its own money is out from day 35 to day 105: the 70-day cycle. That is why the answer is $3,250,000. See [What Each Day Is Worth](/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth).",
+      "text": "The cycle links three figures, so the cycle and two of them give the third:\n\n$$\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO}$$\n\nA balance is its days times the daily amount. Receivables are carried at selling price, so use sales per day. Inventory and payables are carried at cost, so use cost of goods sold per day.\n\nSo DIO is 70 - 40 + 35 = 65 days, priced at cost. See [What Each Day Is Worth](/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth).",
       "followups": [
         "How much cash does Grizzly's cycle tie up in dollars?",
         "What would cutting inventory to 55 days free?",
         "How does the cash cycle differ from the operating cycle?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00381.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00381.mcq-explain-choices": 1,
-    "MCQ-BAR-00381.mcq-concept": 1,
+    "MCQ-BAR-00381.mcq-concept": 2,
     "MCQ-BAR-00381.mcq-steps": 1
   }
 }

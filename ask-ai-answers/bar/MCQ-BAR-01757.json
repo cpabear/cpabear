@@ -3,32 +3,32 @@
   "hash": "a7fc23302f3f",
   "answers": [
     {
-      "id": "MCQ-BAR-01757.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01757.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"In combining statements after the fund financial statements.\" GASB 103 requires each major component unit to be shown separately, and when separate columns would make the government-wide statements hard to read, combining statements take their place.\n\n**Condensed statements in the notes.** This was one of the options under GASB 34, which let a government present major component unit information in the government-wide statements, in combining statements, or in condensed form in the notes. GASB 103 removed the notes option, so it is no longer available.\n\n**One column with the nonmajor units, with no other detail.** Aggregating in one column is the rule for nonmajor component units only. Major units must still be shown separately, so a total column is acceptable only when combining statements of the major units support it.\n\n**Combining statements after the fund financial statements.** This is the answer. When separate columns would reduce readability, the government-wide statements show a total column for the component units, and combining statements of the major component units are presented after the fund financial statements.\n\n**Required supplementary information after the notes.** GASB 103 places major component unit information in one of two spots: separate columns in the government-wide statements, or combining statements after the fund financial statements. Required supplementary information is not one of them.\n\n| Situation | Presentation of major component units |\n|---|---|\n| Separate columns keep the statements readable | Own column for each in the government-wide statements |\n| Separate columns would reduce readability | Combining statements after the fund financial statements |\n| Either situation | No condensed information in the notes |",
+      "text": "The answer is in combining statements after the fund financial statements. GASB 103 requires this when separate columns would hurt readability.\n\n**Condensed statements in the notes.** GASB 34 allowed this, but GASB 103 removed the option.\n\n**One column with the nonmajor units, with no other detail.** Only nonmajor units are combined without detail. Major units must still be shown separately.\n\n**Combining statements after the fund financial statements.** This is the answer. The government-wide statements show a total column, supported by these statements.\n\n**Required supplementary information after the notes.** Major unit information goes in separate columns or combining statements. RSI is not an allowed place.",
       "followups": [
         "How are nonmajor component units presented under GASB 103?",
         "What makes a component unit major?",
         "Do discretely presented units ever appear in the fund statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01757.mcq-concept.v2",
+      "id": "MCQ-BAR-01757.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the **GASB 103** change to how major discretely presented component units are presented.\n\nThe idea: readers need to see each important component unit on its own, not buried in a total or squeezed into a footnote. GASB 103 makes separate presentation of major units mandatory and lets the government choose only where it happens, depending on readability.\n\nThe rule:\n\n- Each major component unit is presented in its own column in the government-wide statement of net position and statement of activities, unless doing so would reduce the readability of those statements.\n- If separate columns would reduce readability, combining statements of the major component units are presented after the fund financial statements.\n- The GASB 34 option of presenting major component unit information in condensed form in the notes is gone.\n- Nonmajor component units are aggregated in a single column.\n\nApplied to Bear City: the finance director concluded that a column for each of the three major units would make the government-wide statements hard to read. That is exactly the case GASB 103 provides for, so Bear City shows a total column for its component units in the government-wide statements, supported by combining statements of the three major units after the fund financial statements. Condensed notes and required supplementary information are not options, and grouping the major units with the nonmajor ones without combining statements is not allowed.\n\nSee [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "text": "Under GASB 103, each major component unit must be shown separately. Readability decides only where:\n\n- Normally, each gets its own column in the statement of net position and statement of activities.\n- If that would reduce readability, **combining statements** of the major units follow the fund financial statements.\n- The GASB 34 option of condensed statements in the notes is gone.\n\nNonmajor units share one column. Bear City's finance director found columns hard to read, so it uses combining statements.\n\nSee [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
       "followups": [
         "How does Bear City decide which units are major?",
         "Where do component units appear in the statement of activities?",
         "What could GASB 34 governments do that is now gone?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01757.mcq-explain-choices": 2,
-    "MCQ-BAR-01757.mcq-concept": 2
+    "MCQ-BAR-01757.mcq-explain-choices": 3,
+    "MCQ-BAR-01757.mcq-concept": 3
   }
 }

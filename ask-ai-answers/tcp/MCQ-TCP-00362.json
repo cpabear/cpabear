@@ -3,33 +3,33 @@
   "hash": "5ba3f32620f9",
   "answers": [
     {
-      "id": "MCQ-TCP-00362.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00362.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Kodiak Partners, with 40 individuals and 2 C corporations. A partnership can elect out of the centralized audit regime only if it passes two tests: it has 100 or fewer partners, and every one of them is an eligible type.\n\n**Kodiak Partners, with 40 individuals and 2 C corporations.** This is the answer. Kodiak has 40 + 2 = 42 partners, well under 100, and individuals and C corporations are both eligible types of partner. Making the election on its timely filed 2026 return satisfies the timing rule.\n\n**Bear Partners, with 120 individual partners.** Every partner is an eligible type, but the partnership fails the count. A partnership can elect out only if it has 100 or fewer partners, and 120 is too many.\n\n**Grizzly Partners, with 30 individuals and a trust.** Grizzly passes the count easily with 31 partners, but a trust is not an eligible partner. One ineligible partner keeps the whole partnership in the centralized regime, however few partners it has.\n\n**Polar Partners, with 20 individuals and another partnership.** A partnership is not an eligible partner either, so having another partnership among its partners keeps Polar from electing out, even with only 21 partners.\n\nThe gross receipts of more than $5 million are there to distract. The election depends only on the number and types of partners, so the size of a partnership's receipts does not matter.",
+      "text": "The answer is Kodiak Partners, with 40 individuals and 2 C corporations. Electing out requires 100 or fewer partners, all of an eligible type.\n\n**Kodiak Partners, with 40 individuals and 2 C corporations.** This is the answer. It has 42 partners, and both types are eligible.\n\n**Bear Partners, with 120 individual partners.** Individuals are eligible, but 120 partners is over the limit of 100.\n\n**Grizzly Partners, with 30 individuals and a trust.** A trust is not an eligible partner, and one ineligible partner disqualifies the partnership.\n\n**Polar Partners, with 20 individuals and another partnership.** It is small enough, but a partnership is not an eligible partner, so Polar cannot elect out.",
       "followups": [
         "Would an S corporation partner be eligible?",
         "Does the election out carry over to 2027 automatically?",
         "What if Grizzly's trust partner sold its interest to an individual?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00362.mcq-concept.v2",
+      "id": "MCQ-TCP-00362.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests who may elect out of the centralized partnership audit regime.\n\nUnder the centralized regime, the IRS audits a partnership as a unit, and adjustments are handled at the partnership level. A small partnership with a simple ownership structure can instead elect to be audited partner by partner, so that any adjustment is made on each partner's own return. Because this is a partnership-level election, the partnership makes it, not each partner.\n\nThe rule has two tests and a timing requirement:\n\n| Requirement | Rule |\n|---|---|\n| Number of partners | 100 or fewer |\n| Type of every partner | An individual, a C corporation (or a foreign entity that would be one if it were domestic), an S corporation, or the estate of a deceased partner |\n| Timing | Made one year at a time, on a timely filed return |\n\nA single partner of the wrong type, such as a trust or another partnership, disqualifies the partnership no matter how few partners it has. Gross receipts play no part.\n\nApplying the tests: Kodiak has 42 partners, all individuals and C corporations, so it qualifies. Bear's partners are all individuals, but there are 120 of them. Grizzly and Polar are small enough, but each has a partner of an ineligible type, a trust and a partnership. Kodiak is the only one that passes both tests, so it is the answer. See [Other Elections](/tcp/entity-tax-compliance/partnerships#other-elections).",
+      "text": "Under the centralized audit regime, the IRS audits a partnership as a unit and handles adjustments at the partnership level. An eligible partnership can elect out, so adjustments go on each partner's own return. The partnership makes the election.\n\n| Requirement | Rule |\n|---|---|\n| Number of partners | 100 or fewer |\n| Type of every partner | An individual, a C corporation (or a foreign entity that would be one if domestic), an S corporation, or a deceased partner's estate |\n| Timing | Made one year at a time, on a timely filed return |\n\nOne partner of the wrong type, such as a trust or partnership, disqualifies it. Gross receipts do not matter. Only Kodiak passes both the count and the type tests. See [Other Elections](/tcp/entity-tax-compliance/partnerships#other-elections).",
       "followups": [
         "Who makes most elections for a partnership?",
         "Can an estate of a deceased partner be a partner here?",
         "What other elections does a partnership make itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00362.mcq-explain-choices": 2,
-    "MCQ-TCP-00362.mcq-concept": 2,
+    "MCQ-TCP-00362.mcq-explain-choices": 3,
+    "MCQ-TCP-00362.mcq-concept": 3,
     "MCQ-TCP-00362.mcq-remember": 2
   }
 }

@@ -3,16 +3,16 @@
   "hash": "f0587ddcce5d",
   "answers": [
     {
-      "id": "MCQ-FAR-01423.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01423.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 278,000 shares. Basic EPS weights each block of shares by the fraction of the year it was outstanding, counting from the date of each change to year-end.\n\n**250,000.** This weights each change by the months before it rather than the months after it: 60,000 × 2/12, 24,000 × 5/12, and 12,000 × 10/12. Shares issued on March 1 are outstanding from March through December, ten months, so they count as 60,000 × 10/12 = 50,000, not 10,000.\n\n**276,000.** This weights the issuance and the treasury stock purchase correctly but leaves out the reissue: 240,000 + 50,000 - 14,000. Treasury shares sold again are outstanding from the date they are reissued, so they add 12,000 × 2/12 = 2,000.\n\n**278,000.** This is the answer: 240,000 + 50,000 - 14,000 + 2,000.\n\n**288,000.** This is the number of shares outstanding at December 31: 240,000 + 60,000 - 24,000 + 12,000. Basic EPS uses a weighted average, not the year-end count.\n\n| Date | Change | Months outstanding | Weighted |\n|---|---:|---:|---:|\n| January 1 | 240,000 | 12 | 240,000 |\n| March 1 | 60,000 | 10 | 50,000 |\n| June 1 | (24,000) | 7 | (14,000) |\n| November 1 | 12,000 | 2 | 2,000 |\n| Total | | | 278,000 |\n\nThe $35 reissue price, $5 above cost, affects equity accounts, not the share count.",
+      "text": "The answer is 278,000 shares. Weight each share change by the months from its date to year-end.\n\n**250,000.** This weights each change by the months before it. Each change counts only for the months after it happens.\n\n**276,000.** This leaves out the reissue. Resold treasury shares count again, adding 12,000 × 2/12 = 2,000.\n\n**278,000.** This is the answer. Start with 240,000, add 50,000 for the March issue, take off 14,000 for the June purchase, and add 2,000 for the reissue.\n\n**288,000.** This is the share count at December 31. EPS needs the average for the year.",
       "followups": [
         "How would a 2-for-1 split on September 1 change this?",
         "Do treasury shares count in the denominator while held?",
         "How would shares issued on December 1 be weighted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01423.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01423.mcq-explain-choices": 1,
+    "MCQ-FAR-01423.mcq-explain-choices": 2,
     "MCQ-FAR-01423.mcq-concept": 1,
     "MCQ-FAR-01423.mcq-steps": 1
   }

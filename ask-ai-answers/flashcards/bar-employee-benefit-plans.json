@@ -53,9 +53,9 @@
       "hash": "4516fd1f1b0d",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.plan-reporting-an-obligation.card-plain.v1",
+          "id": "bar-employee-benefit-plans.plan-reporting-an-obligation.card-plain.v2",
           "preset": "card-plain",
-          "text": "A plan has something to measure only if it promised something beyond the money it holds.\n\nA pension plan has told people they will receive a certain income for life. Someone has to work out what all of those future payments are worth today. An actuary does that, using guesses about how long people will live and what interest rates will be, and counting only the work they have done so far.\n\nA 401(k) plan made no such promise. Your benefit is your balance. Ask what the plan owes you, and the answer is always \"whatever is in the account,\" so there is no separate figure to report.",
+          "text": "A pension plan promises a certain income in retirement, so an actuary estimates today's value of the benefits earned so far, using assumptions such as life span and interest rates. A 401(k) promises only your account balance. There is no separate amount owed to figure out, so none is reported.",
           "followups": [
             "What assumptions go into the actuarial present value?",
             "Is the obligation a liability on the net assets statement?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "bar-employee-benefit-plans.plan-reporting-an-obligation.card-plain": 1,
+        "bar-employee-benefit-plans.plan-reporting-an-obligation.card-plain": 2,
         "bar-employee-benefit-plans.plan-reporting-an-obligation.card-example": 1,
         "bar-employee-benefit-plans.plan-reporting-an-obligation.card-matters": 1
       }
@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-employee-benefit-plans.defined-benefit-extra-information.card-matters.v1",
+          "id": "bar-employee-benefit-plans.defined-benefit-extra-information.card-matters.v2",
           "preset": "card-matters",
-          "text": "Net assets of $30 million mean nothing to a pensioner without knowing what has been promised. The obligation supplies the other half, and the list of changes explains its movement.\n\nThe explanation is where the real news is. If the obligation fell because benefits were paid, that is ordinary. If it fell because the plan switched to a higher discount rate, the promises are the same as before, and only the arithmetic got kinder. A participant who saw only the smaller total might think the pension had become safer. The sponsor's lenders could be fooled too, since they care about how much cash the plan will ask for.",
+          "text": "Net assets alone do not show whether a plan can keep its promises. The obligation shows what has been promised, and the changes show why it moved. A lower figure from paid benefits is normal. A lower figure from a higher discount rate leaves the promises unchanged, which a participant or lender should know.",
           "followups": [
             "How does a discount rate change affect the obligation?",
             "How do I compute the plan's funded status?",
@@ -186,7 +186,7 @@
       "versions": {
         "bar-employee-benefit-plans.defined-benefit-extra-information.card-plain": 1,
         "bar-employee-benefit-plans.defined-benefit-extra-information.card-example": 1,
-        "bar-employee-benefit-plans.defined-benefit-extra-information.card-matters": 1
+        "bar-employee-benefit-plans.defined-benefit-extra-information.card-matters": 2
       }
     },
     {
@@ -194,9 +194,9 @@
       "hash": "4376d6209a77",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-plain.v1",
+          "id": "bar-employee-benefit-plans.plan-cash-flow-statement.card-plain.v2",
           "preset": "card-plain",
-          "text": "For most businesses, cash flow shows whether a profit is real. A retirement plan has no profit to test. Its readers want to know whether there is enough to pay people, and the statements of net assets already say so. Where the cash came from adds little, so no plan has to show it.\n\nThere are exceptions worth telling people about. If a plan's money is tied up in office buildings, or it borrowed to buy its investments, it could be rich on paper and still short of cash on the day pensions are due. Then a cash flow statement is useful, and the standards encourage it.",
+          "text": "A plan's readers mainly want to know whether there is enough to pay benefits, and the net asset statements largely show that. So no plan must report cash flows. But if a plan holds office buildings it cannot sell quickly, or borrows to invest, it could be short of cash. Then adding the statement is encouraged.",
           "followups": [
             "What makes a full set of statements for each plan?",
             "How would borrowing appear on the net assets statement?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "bar-employee-benefit-plans.plan-cash-flow-statement.card-plain": 1,
+        "bar-employee-benefit-plans.plan-cash-flow-statement.card-plain": 2,
         "bar-employee-benefit-plans.plan-cash-flow-statement.card-example": 1,
         "bar-employee-benefit-plans.plan-cash-flow-statement.card-matters": 1
       }

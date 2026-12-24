@@ -6,9 +6,9 @@
       "hash": "0770a9361a53",
       "answers": [
         {
-          "id": "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-plain.v1",
+          "id": "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-plain.v2",
           "preset": "card-plain",
-          "text": "Someone wants something, someone says yes, someone writes it down, the system works on it, and it ends up in the statements. Nearly every business event, from a sale to a paycheck, passes through those five steps.\n\nThe stages are useful because each one is a different place for things to go wrong. A request can be made up. An approval can be skipped. An entry can be mistyped. The system can price it badly, or someone can botch the correction. And a good entry can land on the wrong line at the end. The auditor walks the stages in order and asks what guards each one.",
+          "text": "A transaction is requested, approved, written down, worked on by the system, and finally shown in the statements.\n\nEach stage is a different place for errors: a fake request, a skipped approval, a mistyped entry, wrong pricing, or a balance on the wrong line. The auditor follows the stages in order and asks what control guards each one.",
           "followups": [
             "Which stage do most controls sit in?",
             "Do journal entries go through the same stages?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-plain": 2,
         "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-example": 1,
         "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-matters": 1
       }
@@ -288,9 +288,9 @@
       "hash": "edd529bd87f6",
       "answers": [
         {
-          "id": "aud-business-processes-and-walkthroughs.estimate-inputs.card-plain.v1",
+          "id": "aud-business-processes-and-walkthroughs.estimate-inputs.card-plain.v2",
           "preset": "card-plain",
-          "text": "Say you are buying drinks for a party. You need a way to work it out (guests times glasses), a fact (how many people are coming), and a judgment (how thirsty they will be). You can get any one wrong while the other two are fine.\n\nAn accounting estimate has the same three parts. The method is the calculation. The data are facts you could look up. The assumptions are opinions about things nobody knows yet. A broken formula is a problem with the calculation, a report that leaves out customers is a problem with the facts, and old loss rates are a judgment that has gone stale.",
+          "text": "An estimate has three parts. The method is the calculation. The data are facts you can look up. The assumptions are judgments about things nobody knows yet.\n\nSo a broken formula is a calculation problem. A report that leaves out customers is a fact problem. Old loss rates are a judgment that has gone stale.",
           "followups": [
             "Which input is most open to bias?",
             "What controls protect each input?",
@@ -325,7 +325,7 @@
         }
       ],
       "versions": {
-        "aud-business-processes-and-walkthroughs.estimate-inputs.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.estimate-inputs.card-plain": 2,
         "aud-business-processes-and-walkthroughs.estimate-inputs.card-example": 1,
         "aud-business-processes-and-walkthroughs.estimate-inputs.card-matters": 1
       }
@@ -923,9 +923,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-matters.v1",
+          "id": "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-matters.v2",
           "preset": "card-matters",
-          "text": "A screen with a field called \"credit limit\" looks like a control. It may only show a warning that clerks click away, or it may have been switched off for large customers two years ago. The credit manager may honestly not know.\n\nTrying it takes two minutes and settles the question. Take the description on faith, and the auditor assumes that customers who cannot pay are being stopped. Meanwhile, the company ships them goods, receivables grow, and the losses show up long after a lender has relied on the balance. Seeing the hold work also says something only about today, which is why access and program changes come next.",
+          "text": "A \"credit limit\" field may only show a warning that clerks click past, or it may be switched off for some customers. Trusting the description could leave the company shipping to customers who cannot pay, with losses showing up later. Trying an over-limit order quickly shows whether the hold works today.",
           "followups": [
             "Which general IT controls support the credit hold?",
             "What if the system only gives a warning?",
@@ -938,7 +938,7 @@
       "versions": {
         "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-plain": 1,
         "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-example": 1,
-        "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-matters": 1
+        "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-matters": 2
       }
     },
     {
@@ -1416,9 +1416,9 @@
       "hash": "13b5c43f717f",
       "answers": [
         {
-          "id": "aud-business-processes-and-walkthroughs.unreviewed-override.card-plain.v1",
+          "id": "aud-business-processes-and-walkthroughs.unreviewed-override.card-plain.v2",
           "preset": "card-plain",
-          "text": "The company built a good gate and gave the key to the person whose work the gate is there to check. Then nobody looks at how often the key is used.\n\nThe system still compares every bill with the order and the delivery, and still stops the ones that do not fit. But a stop means little if the same clerk can wave the bill through a moment later. In effect, the clerk decides, and the computer only offers an opinion. Exceptions will always need a way through. The fix is to have someone senior open the gate, and someone else read the list of openings.",
+          "text": "The three-way match stops bills that do not agree with the order and the delivery. But if the clerk who processes bills can override a stop, and nobody checks, the clerk really makes the decision.\n\nExceptions are sometimes needed. So a supervisor should approve them, and someone independent should review the list of overrides.",
           "followups": [
             "What should an override report show?",
             "Is this a design or an operating deficiency?",
@@ -1453,7 +1453,7 @@
         }
       ],
       "versions": {
-        "aud-business-processes-and-walkthroughs.unreviewed-override.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.unreviewed-override.card-plain": 2,
         "aud-business-processes-and-walkthroughs.unreviewed-override.card-example": 1,
         "aud-business-processes-and-walkthroughs.unreviewed-override.card-matters": 1
       }
