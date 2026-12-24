@@ -115,4 +115,4 @@ When this policy changes, we will change the date at the top and note the change
 
 ## Contact
 
-Write to [privacy@cpabear.com](mailto:privacy@cpabear.com) about this policy or your data. Please do not put personal details in a GitHub issue, which anyone can read.
+Write to [info@cpabear.com](mailto:info@cpabear.com) about this policy or your data. Please do not put personal details in a GitHub issue, which anyone can read.

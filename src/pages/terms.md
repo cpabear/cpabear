@@ -87,4 +87,4 @@ If a part of these terms cannot be enforced, the rest still applies.
 
 ## Contact
 
-Write to [privacy@cpabear.com](mailto:privacy@cpabear.com) about your account or these terms. To report a mistake in the book, [open an issue on GitHub](https://github.com/cpabear/cpabear/issues).
+Write to [info@cpabear.com](mailto:info@cpabear.com) about your account or these terms. To report a mistake in the book, [open an issue on GitHub](https://github.com/cpabear/cpabear/issues).
