@@ -30,6 +30,7 @@ Most changes reload automatically while the dev server is running. Search is bui
 | `npm run build` | Build the production site into `build/` and generate the Pagefind search index |
 | `npm run serve` | Serve the production build locally |
 | `npm run typecheck` | Run TypeScript type checking |
+| `npm test` | Run the unit tests of the exam view's calculator, spreadsheet, and session |
 | `npm run check-questions` | Lint the practice questions and heading IDs |
 | `npm run clear` | Clear the Docusaurus cache |
 | `npx wrangler dev` | Serve `build/` locally with Cloudflare's routing, including redirects and 404 handling (run after a build) |
@@ -43,7 +44,10 @@ Before opening a pull request, run `npm run build && npm run typecheck`. The bui
 | `docs/<section>/` | Chapter content in Markdown (MDX), one folder per exam section |
 | `sidebars.ts` | Sidebar structure for each section |
 | `src/components/` | Custom components, including the `JournalEntry` table and the `MultipleChoice` practice question |
-| `src/pages/` | The home page, the about page, What's new (`/whats-new`), and the 2027 blueprint guide (`/blueprint/2027`) |
+| `practice/` | Practice sets: multiple-choice questions kept apart from the book, one file per chapter |
+| `simulations/` | Task-based simulations, 70 per exam section (see [its README](simulations/README.md)) |
+| `flashcards/` | Flashcard decks, one per chapter |
+| `src/pages/` | The home page, the textbook's index (`/textbook`), the about page, the changelog (`/changelog`), the account and admin pages, and the 2027 blueprint guide (`/blueprint/2027`) |
 | `src/theme/` | Swizzled theme components: `CodeBlock` (journal entries), `Mermaid` (diagram rendering and click-to-enlarge), `SearchBar` (Pagefind), and `MDXComponents` (makes `<MultipleChoice>` available on every page) |
 | `plugins/` | Local Docusaurus plugins: stable reference checks and `refs.json` (`book-refs.ts`), the book version (`book-version.ts`), and practice question checks (`remark-multiple-choice.ts`) |
 | `static/` | Images, the favicon, `_redirects` for pages that have moved, and `_headers` |

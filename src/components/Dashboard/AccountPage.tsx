@@ -39,7 +39,7 @@ export default function AccountPage(): React.JSX.Element {
     <Shell
       page="account"
       title="Account"
-      description="Your CPA Bear account: plan, sign-in methods, and reading history."
+      description="Your CPA Bear account: plan, sign-in methods, and history."
     >
       <Account />
     </Shell>
@@ -75,7 +75,7 @@ function Account(): React.JSX.Element {
 
   return (
     <>
-      <PageHeader title="Account" lead="Your sign-in details, membership, and reading history." />
+      <PageHeader title="Account" lead="Your sign-in details, membership, and history." />
 
       <div className={styles.profile}>
         <Avatar image={user.image} name={user.name || user.email} large />
@@ -182,11 +182,11 @@ function Details({ account }: { account: AccountInfo }): React.JSX.Element {
           </dd>
         </div>
         <div className={styles.row}>
-          <dt className={styles.rowLabel}>Reading history</dt>
+          <dt className={styles.rowLabel}>History</dt>
           <dd className={styles.rowValue}>
             {history.paused
               ? "Paused"
-              : `${plural(history.entries, "page")} in the last ${HISTORY.retentionDays} days`}
+              : `${plural(history.entries, "entry", "entries")} in the last ${HISTORY.retentionDays} days`}
             <Link to="/account/history" className={clsx(styles.textButton, styles.textButtonLink)}>
               View
               <ArrowRight size={14} aria-hidden />
@@ -396,7 +396,7 @@ function DeleteAccount({ account }: { account: AccountInfo }): React.JSX.Element
       </h2>
       <p className={styles.sectionLead}>
         Permanently delete your account and everything tied to it: your sign-in methods,
-        your Ask AI chats and ratings, your question counts, and your reading history. This
+        your Ask AI chats and ratings, your question counts, and your reading and practice history. This
         cannot be undone. The book stays free to read without an account.
       </p>
 

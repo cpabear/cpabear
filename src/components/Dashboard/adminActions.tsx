@@ -1,8 +1,9 @@
-import React, { useState } from "react";
+import React, { useState, type ReactNode } from "react";
 import clsx from "clsx";
+import Link from "@docusaurus/Link";
 import { Ban, ShieldCheck, Trash2, VenetianMask } from "lucide-react";
 import { auth, impersonate } from "./api";
-import { isTestEmail, type AdminUser } from "./protocol";
+import { isTestEmail, type AdminReader, type AdminUser } from "./protocol";
 import {
   Avatar,
   ConfirmDialog,
@@ -25,20 +26,53 @@ import {
 
 export function Who({ user, self }: { user: AdminUser; self: boolean }): React.JSX.Element {
   return (
+    <Reader user={user}>
+      {self ? <span className={styles.tag}>You</span> : null}
+      {isTestEmail(user.email) ? <span className={clsx(styles.tag, styles.tagNote)}>Test</span> : null}
+      {user.emailVerified ? null : (
+        <span className={clsx(styles.tag, styles.tagWarn)}>Unverified</span>
+      )}
+    </Reader>
+  );
+}
+
+/** A reader's picture, name, and email, with any tags after the name. */
+export function Reader({
+  user,
+  children,
+}: {
+  user: AdminReader;
+  children?: ReactNode;
+}): React.JSX.Element {
+  return (
     <div className={styles.who}>
       <Avatar image={user.image} name={user.name || user.email} />
       <div className={styles.whoText}>
         <span className={styles.whoName}>
           <span>{user.name || "No name"}</span>
-          {self ? <span className={styles.tag}>You</span> : null}
-          {isTestEmail(user.email) ? <span className={clsx(styles.tag, styles.tagNote)}>Test</span> : null}
-          {user.emailVerified ? null : (
-            <span className={clsx(styles.tag, styles.tagWarn)}>Unverified</span>
-          )}
+          {children}
         </span>
         <span className={styles.whoEmail}>{user.email}</span>
       </div>
     </div>
+  );
+}
+
+/** A link to one reader's history (/admin/history). */
+export function HistoryLink({
+  user,
+  children,
+}: {
+  user: AdminReader;
+  children: ReactNode;
+}): React.JSX.Element {
+  return (
+    <Link
+      to={`/admin/history?user=${encodeURIComponent(user.id)}`}
+      aria-label={`History of ${user.name || user.email}`}
+    >
+      {children}
+    </Link>
   );
 }
 

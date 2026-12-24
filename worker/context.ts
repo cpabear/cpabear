@@ -18,6 +18,7 @@ import {
   type SavedAnswer,
   type SavedAnswers,
 } from "../src/components/AskAI/saved";
+import type { PracticeCatalog } from "../src/components/Practice/session";
 import type { Env } from "./env";
 
 // The book's text for a question, read from the files the build writes under
@@ -70,6 +71,12 @@ export async function pageAtPath(
   }
   if (normalized.length > 1) normalized = normalized.replace(/\/+$/, "");
   return paths[normalized] ?? null;
+}
+
+/** Every chapter with practice questions, for naming a practice session
+ *  (plugins/practice-pages.ts writes the file). */
+export async function loadPracticeCatalog(env: Env): Promise<PracticeCatalog> {
+  return (await readAsset<PracticeCatalog>(env, "practice.json")) ?? [];
 }
 
 export async function loadPage(

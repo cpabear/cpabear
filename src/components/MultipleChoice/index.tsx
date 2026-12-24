@@ -1,17 +1,15 @@
 import React, {
-  Children,
-  isValidElement,
   useEffect,
   useId,
   useRef,
   useState,
-  type ReactElement,
   type ReactNode,
 } from "react";
 import { Check, RotateCcw, ScrollText, X } from "lucide-react";
 import AskAIButton from "@site/src/components/AskAI/AskAIButton";
 import { reportAnswer } from "@site/src/components/AskAI/store";
 import { InlinePresets } from "./AskMore";
+import { readParts, type Option } from "./parts";
 import styles from "./styles.module.css";
 
 /**
@@ -30,20 +28,11 @@ import styles from "./styles.module.css";
  * Dataslope parses a Markdown string in the browser. Here the question is
  * written as ordinary MDX children in the same syntax, and
  * plugins/remark-multiple-choice.ts splits it at build time into the parts
- * this component reads: one stem, the options (each with its note), and the
- * overall explanation, as `div`s marked with `data-mcq`. The text goes
- * through the book's own pipeline, so dollar amounts, math, tables, links,
- * and `journal` fences work as they do in the rest of the chapter. See
- * "Practice Questions" in AGENTS.md for the syntax.
+ * this component reads (parts.ts). The text goes through the book's own
+ * pipeline, so dollar amounts, math, tables, links, and `journal` fences
+ * work as they do in the rest of the chapter. See "Practice Questions" in
+ * AGENTS.md for the syntax.
  */
-
-type PartProps = {
-  "data-mcq"?: string;
-  "data-correct"?: string;
-  children?: ReactNode;
-};
-
-type Part = ReactElement<PartProps>;
 
 /** Choice verdict after the reader picks an answer. Drives each choice's
  *  color and glyph through `data-verdict` in the stylesheet. */
@@ -52,12 +41,6 @@ type Verdict =
   | "correct-missed"
   | "wrong-selected"
   | "neutral";
-
-interface Option {
-  label: ReactNode[];
-  note: ReactNode;
-  correct: boolean;
-}
 
 export interface MultipleChoiceProps {
   children?: ReactNode;
@@ -68,30 +51,12 @@ export interface MultipleChoiceProps {
    *  "Review Question 1". plugins/remark-multiple-choice.ts numbers each
    *  question on the page and passes it; defaults to "Practice Question". */
   badge?: string;
-}
-
-function isPart(child: ReactNode, kind: string): child is Part {
-  return isValidElement<PartProps>(child) && child.props["data-mcq"] === kind;
-}
-
-function partsOf(children: ReactNode, kind: string): Part[] {
-  return Children.toArray(children).filter((child): child is Part =>
-    isPart(child, kind),
-  );
-}
-
-function readOptions(children: ReactNode): Option[] {
-  return partsOf(children, "option").map((option) => {
-    const content = Children.toArray(option.props.children);
-    const note = content.find((child) => isPart(child, "note")) as
-      | Part
-      | undefined;
-    return {
-      label: content.filter((child) => !isPart(child, "note")),
-      note: note?.props.children ?? null,
-      correct: option.props["data-correct"] === "true",
-    };
-  });
+  /** The heading ID and title of the chapter section a practice set's question
+   *  tests, from plugins/remark-practice-set.ts. The exam view shows them. */
+  testsId?: string;
+  testsTitle?: string;
+  /** Called with each pick, for the reader's practice history. */
+  onAnswer?: (correct: boolean) => void;
 }
 
 function computeVerdict(
@@ -110,10 +75,9 @@ export default function MultipleChoice({
   children,
   id,
   badge = "Practice Question",
+  onAnswer,
 }: MultipleChoiceProps): React.JSX.Element {
-  const stem = partsOf(children, "stem")[0]?.props.children;
-  const options = readOptions(children);
-  const explanation = partsOf(children, "explanation")[0]?.props.children;
+  const { stem, options, explanation } = readParts(children);
 
   const [selected, setSelected] = useState<number | null>(null);
   const [submitted, setSubmitted] = useState(false);
@@ -134,6 +98,7 @@ export default function MultipleChoice({
     if (submitted) return;
     setSelected(index);
     setSubmitted(true);
+    onAnswer?.(Boolean(options[index].correct));
   };
 
   const retry = () => {

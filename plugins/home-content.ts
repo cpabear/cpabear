@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
 import { findQuestions, sectionOf } from "./question-ids";
@@ -55,6 +55,8 @@ export type HomeContent = {
   counts: {
     chapters: Record<string, number>;
     multipleChoice: number;
+    /** Task-based simulations, by exam section. */
+    simulations: Record<string, number>;
     problems: number;
     exercises: number;
     journals: number;
@@ -66,6 +68,22 @@ export type HomeContent = {
   /** Every chapter's title, exam section, and URL. */
   chapters: { section: string; title: string; url: string }[];
 };
+
+/** How many simulations each folder of simulations/ holds. */
+function countSimulations(dir: string): Record<string, number> {
+  const count = (file: string) => (readFileSync(file, "utf8").match(/^\s*id: "TBS-/gm) ?? []).length;
+  return Object.fromEntries(
+    readdirSync(dir, { withFileTypes: true })
+      .filter((entry) => entry.isDirectory())
+      .map(({ name }) => [
+        name,
+        readdirSync(path.join(dir, name)).reduce(
+          (sum, file) => sum + count(path.join(dir, name, file)),
+          0,
+        ),
+      ]),
+  );
+}
 
 type Doc = {
   id: string;
@@ -169,6 +187,7 @@ export default function homeContent(context: LoadContext): Plugin {
         counts: {
           chapters: {},
           multipleChoice: 0,
+          simulations: countSimulations(path.join(context.siteDir, "simulations")),
           problems: 0,
           exercises: 0,
           journals: 0,

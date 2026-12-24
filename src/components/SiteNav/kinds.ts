@@ -28,6 +28,9 @@ export function useCurrentSection(): { section?: string; kind?: SectionKind } {
     const section = isBrowser ? new URLSearchParams(search).get("section") : null;
     return { section: section ?? undefined, kind: "flashcards" };
   }
+  // The pages that lead to all six sections, and a practice session.
+  if (path === "/textbook") return { kind: "textbook" };
+  if (path === "/practice" || path === "/practice/session") return { kind: "practice" };
   const within = (home: string) => path === home || path.startsWith(`${home}/`);
   for (const { id, textbook, practice } of EXAM_SECTIONS) {
     if (within(practice)) return { section: id, kind: "practice" };

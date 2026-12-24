@@ -1,0 +1,3567 @@
+/*
+ * The scratch spreadsheet. Like the rest of the exam interface, dimensions are
+ * in px and were measured against the screen this follows; the cells
+ * themselves are placed by script, so that zooming can scale them.
+ *
+ * Unlayered, as exam.css is, so it wins over the site's layered styles.
+ */
+
+/* ---- The window ------------------------------------------------------- */
+
+.exam-window--sheet {
+  right: 10px;
+  bottom: 10px;
+  width: 750px;
+  height: 680px;
+  min-width: 400px;
+  min-height: 300px;
+  max-width: 100vw;
+  max-height: 100dvh;
+}
+
+.exam-window--sheet[hidden] {
+  display: none;
+}
+
+.exam .exam-window__save {
+  height: 28px;
+  margin: 7px 7px 0 0;
+  padding: 1px 9px 0;
+  background: var(--exam-orange);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 27px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.exam .exam-window__save:hover {
+  background: var(--exam-orange-deep);
+}
+
+/*
+ * The window is resized from any edge or corner, as in the exam. The edges
+ * are thin strips over the border; the lower right corner keeps its marks.
+ */
+.exam-window__sizer {
+  position: absolute;
+  z-index: 5;
+  touch-action: none;
+}
+
+.exam-window__sizer--n,
+.exam-window__sizer--s {
+  right: 8px;
+  left: 8px;
+  height: 6px;
+  cursor: ns-resize;
+}
+
+.exam-window__sizer--e,
+.exam-window__sizer--w {
+  top: 8px;
+  bottom: 8px;
+  width: 6px;
+  cursor: ew-resize;
+}
+
+.exam-window__sizer--n {
+  top: -3px;
+}
+
+.exam-window__sizer--s {
+  bottom: -3px;
+}
+
+.exam-window__sizer--e {
+  right: -3px;
+}
+
+.exam-window__sizer--w {
+  left: -3px;
+}
+
+.exam-window__sizer--ne,
+.exam-window__sizer--nw,
+.exam-window__sizer--sw {
+  width: 11px;
+  height: 11px;
+}
+
+.exam-window__sizer--ne {
+  top: -3px;
+  right: -3px;
+  cursor: nesw-resize;
+}
+
+.exam-window__sizer--nw {
+  top: -3px;
+  left: -3px;
+  cursor: nwse-resize;
+}
+
+.exam-window__sizer--sw {
+  bottom: -3px;
+  left: -3px;
+  cursor: nesw-resize;
+}
+
+.exam-window__sizer--se {
+  right: 0;
+  bottom: 0;
+  width: 16px;
+  height: 16px;
+  background:
+    linear-gradient(135deg, transparent 0 50%, rgb(255 255 255 / 0.55) 50% 58%, transparent 58% 66%,
+      rgb(255 255 255 / 0.55) 66% 74%, transparent 74% 82%, rgb(255 255 255 / 0.55) 82% 90%, transparent 90%);
+  cursor: nwse-resize;
+}
+
+/* ---- The spreadsheet -------------------------------------------------- */
+
+.ss {
+  /* Selection, active headings and tabs, focus, the picked item in a list. */
+  --ss-accent: #0e6a86;
+  /* Text and icons of the chrome. */
+  --ss-ink: #3b4a5a;
+  --ss-line: #dfe4e8;
+  --ss-edge: #d6dce1;
+  --ss-hover: #edf1f4;
+  --ss-on: #dce9ef;
+  /* The edge of a field or box in a dialog or pane. */
+  --ss-field: #cdd5db;
+
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  margin: 4px 2px 2px;
+  overflow: hidden;
+  background: #fff;
+  color: var(--ss-ink);
+  font: 13px/1.2 Roboto, Arial, sans-serif;
+  accent-color: var(--ss-accent);
+  user-select: none;
+}
+
+.ss :focus-visible {
+  outline: 1px dotted #555;
+  outline-offset: -1px;
+}
+
+.ss input,
+.ss select,
+.ss textarea {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+/* ---- Ribbon ----------------------------------------------------------- */
+
+.ss-ribbon {
+  flex: none;
+  border: 1px solid var(--ss-edge);
+  border-width: 0 0 1px;
+}
+
+.ss-ribbon__tabs {
+  display: flex;
+  height: 31px;
+  padding: 3px 0 0 5px;
+  border-bottom: 1px solid var(--ss-edge);
+  box-sizing: border-box;
+}
+
+.ss .ss-ribbon__tab {
+  height: 28px;
+  margin-right: 4px;
+  padding: 2px 12px 0;
+  border: 1px solid transparent;
+  border-bottom: 0;
+  color: var(--ss-ink);
+  font-size: 14px;
+  letter-spacing: 0.1px;
+}
+
+.ss .ss-ribbon__tab:hover {
+  color: var(--ss-accent);
+}
+
+.ss .ss-ribbon__tab--on {
+  box-shadow: inset 0 -2px var(--ss-accent);
+  color: var(--ss-accent);
+  font-weight: 500;
+}
+
+.ss-ribbon__tabs,
+.ss-ribbon__body {
+  position: relative;
+}
+
+.ss-ribbon__body {
+  height: 110px;
+}
+
+/* Wider than the window as a rule: the arrows at its ends slide it along. */
+.ss-ribbon__strip {
+  display: flex;
+  height: 100%;
+  padding-left: 1px;
+  overflow: hidden;
+}
+
+/* Room at the end, so the button that hides the ribbon never covers the last group's launcher. */
+.ss-ribbon__strip::after {
+  flex: none;
+  width: 20px;
+  content: "";
+}
+
+.ss .ss-ribbon__slide {
+  position: absolute;
+  top: 0;
+  bottom: 17px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  border: 1px solid var(--ss-edge);
+  border-width: 0 1px;
+  background: #fff;
+}
+
+.ss .ss-ribbon__slide--left {
+  left: 0;
+}
+
+.ss .ss-ribbon__slide--right {
+  right: 0;
+}
+
+.ss .ss-ribbon__fold {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 17px;
+  background: #fff;
+}
+
+.ss-ribbon__tabs .ss-ribbon__fold {
+  right: 2px;
+  bottom: 5px;
+}
+
+.ss .ss-ribbon__slide:hover,
+.ss .ss-ribbon__fold:hover {
+  background: var(--ss-hover);
+}
+
+.ss-group {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  padding: 0 5px;
+  border-right: 1px solid #e1e1e1;
+}
+
+.ss-group__body {
+  display: flex;
+  align-items: flex-start;
+  height: 92px;
+}
+
+.ss-group__label {
+  height: 18px;
+  color: #6b7a89;
+  font-size: 11px;
+  line-height: 14px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Two rows of small controls, or three, stacked beside the tall buttons. */
+.ss-rows {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  margin-top: 9px;
+}
+
+/*
+ * The gaps inside Home's groups are kept small, so that "Conditional" fits
+ * beside the arrow in a window of the usual width.
+ */
+.ss-rows + .ss-rows {
+  margin-left: 5px;
+}
+
+.ss-row {
+  display: flex;
+  align-items: center;
+  height: 39px;
+}
+
+.ss .ss-row--apart > .ss-rb + .ss-rb {
+  margin-left: 4px;
+}
+
+.ss-rows--text {
+  padding-left: 5px;
+  border-left: 1px solid #e1e1e1;
+}
+
+.ss-rows--three {
+  margin-top: 1px;
+}
+
+.ss-rows--three .ss-row {
+  height: 30px;
+}
+
+/* A hairline between two clusters of buttons in a row. */
+.ss-rule {
+  flex: none;
+  width: 1px;
+  height: 20px;
+  margin: 0 3px;
+  background: #d9d9d9;
+}
+
+.ss .ss-rb {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: #333;
+  font-size: 13px;
+  line-height: 1.15;
+  white-space: nowrap;
+  cursor: default;
+}
+
+/* The small pictures are drawn on a 16px grid and shown a little larger. */
+.ss-rb--icon > .ss-icon,
+.ss-rb--split > .ss-icon,
+.ss-rb--text > .ss-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.ss .ss-rb:hover,
+.ss .ss-rb--open {
+  background: var(--ss-hover);
+}
+
+.ss .ss-rb--on,
+.ss .ss-rb--on:hover {
+  background: var(--ss-on);
+}
+
+.ss .ss-rb--on .ss-icon {
+  color: var(--ss-accent);
+}
+
+.ss .ss-rb--icon {
+  width: 24px;
+  height: 24px;
+}
+
+.ss .ss-rb--split {
+  gap: 5px;
+  width: 38px;
+  height: 26px;
+}
+
+.ss .ss-rb--text {
+  gap: 6px;
+  height: 28px;
+  padding: 0 6px 0 5px;
+}
+
+.ss .ss-rb--lead {
+  padding-right: 4px;
+}
+
+.ss .ss-rb--tail {
+  width: 15px;
+  height: 28px;
+}
+
+.ss .ss-rb--big {
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 50px;
+  max-width: 76px;
+  height: 87px;
+  margin-top: 1px;
+  padding: 9px 5px 0;
+  text-align: center;
+  white-space: normal;
+}
+
+.ss-rb--big .ss-icon {
+  margin: 2px 0 8px;
+}
+
+.ss-rb--big .ss-rb__caret {
+  margin-top: 3px;
+}
+
+.ss .ss-rb--check {
+  gap: 6px;
+  justify-content: flex-start;
+  height: 24px;
+  padding: 0 8px 0 4px;
+  font-size: 13px;
+}
+
+.ss-rb--check input {
+  width: 13px;
+  height: 13px;
+}
+
+/* A chevron under a button that opens a menu. */
+.ss-rb__caret {
+  flex: none;
+  width: 5px;
+  height: 5px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  color: #6b7480;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.ss .ss-combo {
+  justify-content: space-between;
+  height: 26px;
+  padding: 0 6px;
+  border-color: #cdd5db;
+  background: #fff;
+}
+
+.ss .ss-combo:hover,
+.ss .ss-combo.ss-rb--open {
+  border-color: var(--ss-accent);
+  background: #fff;
+}
+
+.ss-combo > span:first-child {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-align: left;
+  text-overflow: ellipsis;
+}
+
+.ss .ss-combo--font {
+  width: 100px;
+}
+
+.ss .ss-combo--size {
+  width: 50px;
+  margin-left: -1px;
+}
+
+.ss .ss-combo--format {
+  width: 111px;
+}
+
+/* A picture over a bar of the color it will apply. */
+.ss-inked {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 16px;
+  border-bottom: 3px solid;
+  /* So that a white bar still shows as a bar. */
+  box-shadow: 0 1px 0 #c9c9c9;
+}
+
+.ss-inked .ss-icon {
+  height: 14px;
+}
+
+/* Lucide icons and the pictures drawn to match them, on a 24-unit grid. */
+.ss-icon {
+  flex: none;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  color: var(--ss-ink);
+}
+
+.ss-icon--large {
+  stroke-width: 1.5;
+}
+
+/* The border diagrams in the Border menu: hairlines on a 16-unit grid. */
+.ss-icon--diagram {
+  overflow: hidden;
+  stroke-width: 1.1;
+}
+
+.ss-icon--diagram .k {
+  stroke: var(--ss-ink);
+}
+
+/* The small marks in the chrome take the color of their button. */
+.ss .ss-ci {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+/* ---- Formula bar ------------------------------------------------------ */
+
+.ss-formula {
+  display: flex;
+  flex: none;
+  align-items: flex-start;
+  height: 42px;
+  padding: 10px 10px 0 11px;
+  box-sizing: border-box;
+}
+
+.ss .ss-namebox {
+  flex: none;
+  height: 24px;
+  padding: 0 4px;
+  border: 1px solid #c6c6c6;
+  border-radius: 3px;
+  box-sizing: border-box;
+  background: #fff;
+  font-size: 13px;
+  text-align: center;
+  user-select: text;
+}
+
+.ss .ss-namebox:focus {
+  outline: none;
+  border-color: var(--ss-accent);
+}
+
+.ss-formula__grip {
+  flex: none;
+  width: 16px;
+  height: 24px;
+  background: radial-gradient(circle, #555 1.1px, transparent 1.5px) center / 16px 5px repeat-y;
+  background-clip: content-box;
+  padding: 5px 0;
+  box-sizing: border-box;
+  cursor: ew-resize;
+  touch-action: none;
+}
+
+.ss-formula__buttons {
+  display: flex;
+  flex: none;
+  align-items: center;
+  width: 68px;
+  height: 24px;
+  margin: 0 5px 0 0;
+  padding: 0 3px;
+  border: 1px solid #c6c6c6;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+.ss .ss-formula__buttons button {
+  width: 19px;
+  height: 20px;
+  color: #444;
+}
+
+.ss .ss-formula__buttons button:disabled {
+  color: #c4c4c4;
+}
+
+.ss .ss-formula__buttons button:not(:disabled):hover {
+  background: var(--ss-hover);
+}
+
+.ss .ss-formula__buttons .ss-formula__fx {
+  color: var(--ss-accent);
+}
+
+.ss .ss-formula__fx .ss-ci {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.7;
+}
+
+/* ---- The box an entry is typed in -------------------------------------- */
+
+.ss-input {
+  position: relative;
+  box-sizing: border-box;
+  background: #fff;
+  color: #000;
+}
+
+.ss-input__mirror,
+.ss .ss-input__area {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: var(--ss-pad-top, 0) var(--ss-pad, 4px) 0;
+  border: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  font: inherit;
+  line-height: inherit;
+  letter-spacing: normal;
+  white-space: pre;
+  tab-size: 4;
+}
+
+.ss-input__mirror {
+  pointer-events: none;
+}
+
+.ss .ss-input__area {
+  display: block;
+  background: transparent;
+  color: transparent;
+  caret-color: #000;
+  outline: none;
+  resize: none;
+  user-select: text;
+}
+
+.ss-input--cell {
+  border: 2px solid var(--ss-accent);
+}
+
+.ss-input--bar {
+  flex: 1;
+  min-width: 0;
+  height: 24px;
+  border: 1px solid #c6c6c6;
+  border-radius: 3px;
+  font: 13px/22px Roboto, Arial, sans-serif;
+}
+
+.ss-input__below {
+  position: fixed;
+  z-index: 60;
+  border: 1px solid rgb(0 0 0 / 0.2);
+  background: #fff;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 0.2);
+  color: #222;
+  font: 11px Arial, sans-serif;
+}
+
+/* The syntax on a gray strip, the argument being typed picked out, and a
+   summary of the function below, as the exam shows it. */
+.ss-hint {
+  width: 320px;
+}
+
+.ss-hint p {
+  margin: 0;
+}
+
+.ss-hint__syntax {
+  padding: 2px 10px;
+  background: #f5f5f5;
+  font: 13px/15px Consolas, "Courier New", monospace;
+}
+
+.ss-hint__syntax mark {
+  padding-left: 1px;
+  background: #ffeebb;
+  color: inherit;
+}
+
+.ss-hint__about {
+  padding: 5px 10px;
+}
+
+.ss-hint__about span {
+  display: block;
+  color: #666;
+}
+
+.ss-suggest {
+  width: 300px;
+  max-height: 204px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  color: #666;
+  font: 12px/22px Arial, sans-serif;
+}
+
+.ss-suggest li {
+  padding: 2px 10px;
+  cursor: default;
+}
+
+.ss-suggest .ss-suggest__on {
+  padding: 1px 10px;
+  background: #f5f5f5;
+}
+
+.ss-suggest__name {
+  display: block;
+  margin: -2px 0;
+  color: #222;
+  font: 13px/22px Consolas, "Courier New", monospace;
+}
+
+/* What the highlighted function does, on one line under its name. */
+.ss-suggest__about {
+  display: block;
+  overflow: hidden;
+  margin: -2px 0;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---- Grid ------------------------------------------------------------- */
+
+.ss-grid {
+  display: grid;
+  flex: 1;
+  grid-template: var(--ss-out-h, 0px) var(--ss-col-head) minmax(0, 1fr) 26px / var(--ss-out-w, 0px) var(--ss-row-head) minmax(0, 1fr) 22px;
+  min-height: 0;
+  border-top: 1px solid var(--ss-edge);
+}
+
+.ss-grid--no-rows {
+  --ss-row-head: 0px !important;
+}
+
+.ss-grid--no-cols {
+  --ss-col-head: 0px !important;
+}
+
+.ss-corner {
+  grid-area: 2 / 2;
+  border-right: 1px solid var(--ss-line);
+  border-bottom: 1px solid var(--ss-line);
+  background:
+    linear-gradient(135deg, transparent 0 50%, #d0d0d0 50%) no-repeat right 3px bottom 3px / 12px 12px,
+    #f7f9fa;
+  overflow: hidden;
+}
+
+.ss-heads {
+  position: relative;
+  overflow: hidden;
+  background: #f7f9fa;
+  color: #56626e;
+  touch-action: none;
+}
+
+.ss-heads--col {
+  grid-area: 2 / 3;
+  border-bottom: 1px solid var(--ss-line);
+}
+
+.ss-heads--row {
+  grid-area: 3 / 2;
+  border-right: 1px solid var(--ss-line);
+}
+
+.ss-head {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background: #f7f9fa;
+  white-space: nowrap;
+}
+
+.ss-head--col {
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--ss-line);
+  padding-top: 1px;
+}
+
+.ss-head--row {
+  right: 0;
+  left: 0;
+  border-top: 1px solid var(--ss-line);
+  padding-top: 1px;
+}
+
+.ss-head--on {
+  background: #e1eef3;
+  color: var(--ss-accent);
+  font-weight: 600;
+}
+
+.ss-head--col.ss-head--on {
+  box-shadow: inset 0 -1px var(--ss-accent);
+  bottom: -1px;
+  padding-bottom: 1px;
+}
+
+.ss-head--row.ss-head--on {
+  box-shadow: inset -1px 0 var(--ss-accent);
+  right: -1px;
+  padding-right: 1px;
+}
+
+.ss-head--pinned {
+  z-index: 1;
+}
+
+.ss-head__grip {
+  position: absolute;
+  z-index: 2;
+}
+
+.ss-head--col .ss-head__grip {
+  top: 0;
+  right: -4px;
+  bottom: 0;
+  width: 7px;
+  cursor: col-resize;
+}
+
+.ss-head--row .ss-head__grip {
+  right: 0;
+  bottom: -4px;
+  left: 0;
+  height: 7px;
+  cursor: row-resize;
+}
+
+.ss-cells {
+  position: relative;
+  grid-area: 3 / 3;
+  overflow: hidden;
+  background: #fff;
+  color: #000;
+  cursor: cell;
+  touch-action: none;
+}
+
+.ss .ss-cells:focus,
+.ss .ss-cells:focus-visible {
+  outline: none;
+}
+
+.ss-pane {
+  position: absolute;
+  overflow: hidden;
+}
+
+.ss-pane__sheet {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.ss-pane__sheet > i,
+.ss-cells > i {
+  position: absolute;
+  display: block;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.ss-line {
+  background: var(--ss-line);
+}
+
+.ss-eraser {
+  width: 1px;
+  background: #fff;
+}
+
+.ss-text {
+  position: absolute;
+  display: flex;
+  box-sizing: border-box;
+  overflow: hidden;
+  white-space: pre;
+  pointer-events: none;
+}
+
+.ss-text--wrap {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.ss-tint {
+  background: rgb(14 106 134 / 0.13);
+}
+
+.ss-frame {
+  border: 2px solid var(--ss-accent);
+}
+
+/* The border of the selection, which moves its cells when dragged. */
+.ss-pane__sheet > .ss-edge {
+  cursor: move;
+  pointer-events: auto;
+}
+
+.ss-cells--moving,
+.ss-cells--moving i {
+  cursor: move;
+}
+
+.ss-pane__sheet > .ss-handle {
+  width: 7px;
+  height: 7px;
+  border: 1px solid #fff;
+  background: var(--ss-accent);
+  cursor: crosshair;
+  pointer-events: auto;
+}
+
+/* A range a formula refers to: a frame in its color with a small square at
+   each corner. The one being pointed at is dashed and tinted. */
+.ss-highlight {
+  border: 2px solid;
+}
+
+.ss-highlight--active {
+  border-style: dashed;
+}
+
+.ss-highlight > b {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: currentColor;
+}
+
+.ss-highlight > b:nth-child(1) {
+  top: -3.5px;
+  left: -3.5px;
+}
+
+.ss-highlight > b:nth-child(2) {
+  top: -3.5px;
+  right: -3.5px;
+}
+
+.ss-highlight > b:nth-child(3) {
+  bottom: -3.5px;
+  left: -3.5px;
+}
+
+.ss-highlight > b:nth-child(4) {
+  right: -3.5px;
+  bottom: -3.5px;
+}
+
+.ss-clip {
+  border: 2px dashed var(--ss-accent);
+  background: none;
+}
+
+.ss-preview {
+  border: 2px solid #8a8a8a;
+}
+
+/* The cells that dragging the fill handle back would clear. */
+.ss-preview--clears {
+  border-style: dashed;
+  background: rgb(120 120 120 / 0.25);
+}
+
+.ss-editor {
+  position: absolute;
+  z-index: 3;
+}
+
+.ss-freeze {
+  z-index: 2;
+  background: #000;
+}
+
+.ss-guide {
+  z-index: 4;
+  background: #6b6b6b;
+}
+
+.ss-cells--pointing {
+  cursor: cell;
+}
+
+/* Scroll bars: native ones, restyled, standing in for the grid's own. */
+@supports not selector(::-webkit-scrollbar) {
+  .ss-bar {
+    scrollbar-color: #b5b5b5 #eaeaea;
+  }
+}
+
+.ss-bar--v {
+  grid-area: 1 / 4 / 4 / 5;
+  overflow: hidden scroll;
+  border-left: 1px solid var(--ss-edge);
+  background: #f6f6f6;
+}
+
+.ss-bar--h {
+  flex: 1;
+  align-self: center;
+  min-width: 60px;
+  height: 18px;
+  margin-right: 21px;
+  overflow: scroll hidden;
+}
+
+.ss-bar::-webkit-scrollbar {
+  width: 21px;
+  height: 18px;
+  background: #f6f6f6;
+}
+
+.ss-bar::-webkit-scrollbar-track {
+  background: #eaeaea;
+  border: 3px solid #f6f6f6;
+  border-width: 0 3px;
+}
+
+.ss-bar--h::-webkit-scrollbar-track {
+  border-width: 2px 0;
+}
+
+.ss-bar::-webkit-scrollbar-thumb {
+  border: 3px solid #f6f6f6;
+  border-width: 0 3px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px #ababab;
+}
+
+.ss-bar--h::-webkit-scrollbar-thumb {
+  border-width: 2px 0;
+}
+
+.ss-bar::-webkit-scrollbar-thumb:hover {
+  background: #f0f0f0;
+}
+
+.ss-bar::-webkit-scrollbar-button:single-button {
+  width: 15px;
+  height: 17px;
+  border: 3px solid #f6f6f6;
+  border-width: 2px 3px;
+  background: #fff center / 7px no-repeat;
+  box-shadow: inset 0 0 0 1px #ababab;
+}
+
+.ss-bar--h::-webkit-scrollbar-button:single-button {
+  width: 14px;
+  border-width: 2px 0;
+}
+
+.ss-bar::-webkit-scrollbar-button:single-button:vertical:decrement {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M4 1.5 7.5 6h-7z' fill='%23555'/%3E%3C/svg%3E");
+}
+
+.ss-bar::-webkit-scrollbar-button:single-button:vertical:increment {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M4 6.5 7.5 2h-7z' fill='%23555'/%3E%3C/svg%3E");
+}
+
+.ss-bar::-webkit-scrollbar-button:single-button:horizontal:decrement {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1.5 4 6 .5v7z' fill='%23555'/%3E%3C/svg%3E");
+}
+
+.ss-bar::-webkit-scrollbar-button:single-button:horizontal:increment {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M6.5 4 2 .5v7z' fill='%23555'/%3E%3C/svg%3E");
+}
+
+/* ---- Sheet tabs ------------------------------------------------------- */
+
+.ss-bottom {
+  display: flex;
+  grid-area: 4 / 1 / 5 / 5;
+  min-width: 0;
+  border-top: 1px solid #c1c1c1;
+  background: #f3f5f7;
+}
+
+.ss-tabs {
+  display: flex;
+  flex: 0 1 345px;
+  align-items: stretch;
+  min-width: 120px;
+  padding-left: 18px;
+  box-sizing: border-box;
+}
+
+/* Three dots where the tabs give way to the scrollbar. */
+.ss-tabs::after {
+  flex: none;
+  align-self: center;
+  width: 2px;
+  height: 2px;
+  margin: 0 5px 0 auto;
+  border-radius: 50%;
+  background: #8c8c8c;
+  box-shadow:
+    0 -4px 0 #8c8c8c,
+    0 4px 0 #8c8c8c;
+  content: "";
+}
+
+.ss .ss-tabs__arrow {
+  flex: none;
+  width: 28px;
+  color: #777;
+}
+
+.ss .ss-tabs__arrow:disabled {
+  color: #cfcfcf;
+}
+
+.ss-tabs__strip {
+  display: flex;
+  min-width: 0;
+  margin-left: 18px;
+  overflow: hidden;
+}
+
+.ss .ss-tab {
+  flex: none;
+  height: 25px;
+  min-width: 69px;
+  margin-top: -1px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-bottom: 0;
+  box-sizing: border-box;
+  color: #444;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.ss .ss-tab:hover {
+  color: var(--ss-accent);
+}
+
+.ss .ss-tab--on {
+  border-color: var(--ss-edge);
+  border-top-color: transparent;
+  background: #fff;
+  box-shadow: inset 0 2px var(--ss-accent);
+  color: var(--ss-accent);
+  font-weight: 700;
+}
+
+.ss .ss-tab--naming {
+  min-width: 0;
+  padding: 0 8px;
+  outline: none;
+  text-align: center;
+  user-select: text;
+}
+
+.ss .ss-tabs__add {
+  flex: none;
+  width: 34px;
+  margin-left: 24px;
+  color: #555;
+}
+
+.ss .ss-tabs__add:hover {
+  color: var(--ss-accent);
+}
+
+.ss .ss-tabs__add .ss-ci {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.6;
+}
+
+/* ---- Status bar ------------------------------------------------------- */
+
+.ss-status {
+  display: flex;
+  flex: none;
+  align-items: center;
+  height: 24px;
+  padding: 0 22px 0 10px;
+  box-sizing: border-box;
+  background: #0d3f52;
+  color: #fff;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.ss-status__mode {
+  flex: none;
+}
+
+.ss-status__totals {
+  display: flex;
+  flex: 1;
+  justify-content: flex-end;
+  gap: 18px;
+  min-width: 0;
+  margin: 0 18px;
+  overflow: hidden;
+}
+
+.ss-status__zoom {
+  display: flex;
+  flex: none;
+  align-items: center;
+}
+
+.ss .ss-status__zoom button {
+  width: 22px;
+  height: 22px;
+  color: #fff;
+}
+
+.ss .ss-status__zoom button:disabled {
+  opacity: 0.45;
+}
+
+.ss .ss-status__zoom .ss-ci {
+  width: 12px;
+  height: 12px;
+  stroke-width: 2.2;
+}
+
+.ss .ss-status__zoom input[type="range"] {
+  width: 122px;
+  height: 22px;
+  margin: 0;
+  background: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+.ss-status__zoom input[type="range"]::-webkit-slider-runnable-track {
+  height: 1px;
+  background: #fff;
+}
+
+.ss-status__zoom input[type="range"]::-moz-range-track {
+  height: 1px;
+  background: #fff;
+}
+
+.ss-status__zoom input[type="range"]::-webkit-slider-thumb {
+  width: 10px;
+  height: 10px;
+  margin-top: -4.5px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  appearance: none;
+}
+
+.ss-status__zoom input[type="range"]::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.ss-status__percent {
+  width: 34px;
+  text-align: right;
+}
+
+/* ---- Menus ------------------------------------------------------------ */
+
+.ss-menu {
+  position: fixed;
+  z-index: 70;
+  min-width: 150px;
+  /* A list longer than the screen scrolls inside itself. */
+  max-height: calc(100dvh - 4px);
+  padding: 3px 0;
+  border: 1px solid var(--ss-edge);
+  border-radius: 3px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.26);
+  color: #333;
+  font: 13px/1.2 Roboto, Arial, sans-serif;
+  user-select: none;
+}
+
+.ss .ss-menu__item,
+.ss-menu .ss-menu__item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 27px;
+  padding: 0 14px 0 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.ss-menu .ss-menu__item:not(:disabled):hover,
+.ss-menu .ss-menu__item--open {
+  background: var(--ss-hover);
+}
+
+.ss-menu .ss-menu__item:disabled {
+  color: #a8a8a8;
+}
+
+.ss-menu__icon {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  color: var(--ss-accent);
+}
+
+.ss-menu__icon .ss-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.ss-menu__label {
+  flex: 1;
+}
+
+.ss-menu__hint {
+  margin-left: 24px;
+  color: #888;
+}
+
+.ss-menu__more {
+  margin-left: 18px;
+  font-size: 10px;
+}
+
+.ss-menu__rule {
+  height: 1px;
+  margin: 3px 0 3px 22px;
+  background: #e1e1e1;
+}
+
+.ss-menu__heading {
+  padding: 6px 10px 4px;
+  background: #f1f1f1;
+  color: #444;
+  font-weight: 700;
+}
+
+/* A menu that is one picture, not a list: the colors, the cell styles. */
+.ss-menu--plain {
+  padding: 0;
+}
+
+.ss-palette {
+  width: 226px;
+  padding-bottom: 3px;
+}
+
+.ss-palette__row {
+  display: flex;
+  gap: 3px;
+  padding: 0 9px;
+}
+
+.ss-palette__row--apart {
+  padding-top: 7px;
+  padding-bottom: 6px;
+}
+
+.ss-palette__row:has(+ .ss-menu__heading) {
+  padding-bottom: 8px;
+}
+
+.ss-menu .ss-swatch {
+  display: block;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  box-sizing: border-box;
+  border: 1px solid #c6c6c6;
+  cursor: default;
+}
+
+.ss-menu .ss-swatch:hover {
+  border-color: #fff;
+  outline: 1px solid var(--ss-accent);
+}
+
+.ss-menu .ss-swatch--none {
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(to top right, transparent 45%, #e03b3b 45% 55%, transparent 55%) #fff;
+}
+
+.ss-menu .ss-palette__none {
+  margin-top: 2px;
+}
+
+.ss-gallery {
+  width: 634px;
+  padding-bottom: 4px;
+}
+
+.ss-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+  padding: 9px 10px 10px;
+}
+
+.ss-menu .ss-gallery__item {
+  height: 24px;
+  padding: 0 5px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow:
+    0 0 0 3px #fff,
+    0 0 0 4px #e0e0e0;
+  color: #000;
+  font: 14px/1 Calibri, Carlito, Arial, sans-serif;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.ss-menu .ss-gallery__item:hover {
+  box-shadow:
+    0 0 0 3px #fff,
+    0 0 0 4px var(--ss-accent);
+}
+
+/* ---- Dialogs ---------------------------------------------------------- */
+
+.ss-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(0 0 0 / 0.1);
+}
+
+.ss-dialog {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  max-width: calc(100% - 16px);
+  max-height: calc(100% - 16px);
+  border: 1px solid var(--ss-edge);
+  border-radius: 4px;
+  background: #f7f9fa;
+  box-shadow: 0 4px 16px rgb(13 63 82 / 0.18);
+  color: #222;
+  user-select: text;
+}
+
+.ss-dialog--floating {
+  position: absolute;
+  top: 190px;
+  right: 30px;
+  z-index: 40;
+  width: 330px;
+}
+
+.ss-dialog--narrow {
+  width: 230px;
+}
+
+.ss-dialog--notice {
+  width: 330px;
+}
+
+.ss-dialog--function {
+  width: 548px;
+}
+
+.ss-dialog--sort {
+  width: 470px;
+}
+
+.ss-dialog__title {
+  position: relative;
+  flex: none;
+  padding: 10px 40px 9px 16px;
+  border-bottom: 1px solid var(--ss-edge);
+  border-radius: 4px 4px 0 0;
+  background: #fff;
+  color: var(--ss-ink);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.ss .ss-dialog__close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 3px;
+  color: #56626e;
+}
+
+.ss .ss-dialog__close:hover {
+  background: var(--ss-hover);
+  color: var(--ss-ink);
+}
+
+.ss .ss-dialog__close .ss-ci {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.75;
+}
+
+.ss-dialog__body {
+  min-height: 0;
+  padding: 14px 18px 4px;
+  overflow: auto;
+}
+
+.ss-dialog__buttons {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 14px 14px;
+}
+
+.ss-form .ss-dialog__buttons {
+  padding: 12px 0 10px;
+}
+
+.ss .ss-button {
+  min-width: 80px;
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid var(--ss-field);
+  border-radius: 3px;
+  background: #fff;
+  color: #222;
+  font-size: 14px;
+}
+
+.ss .ss-button:hover:not(:disabled) {
+  border-color: #b4bfc8;
+  background: var(--ss-hover);
+}
+
+.ss .ss-button:disabled {
+  color: #9a9a9a;
+}
+
+/* The button that carries out the dialog. */
+.ss .ss-button--primary {
+  border-color: var(--ss-accent);
+  background: var(--ss-accent);
+  color: #fff;
+}
+
+.ss .ss-button--primary:hover:not(:disabled) {
+  border-color: #0b5870;
+  background: #0b5870;
+}
+
+.ss .ss-button--primary:disabled {
+  border-color: #9fbcc6;
+  background: #9fbcc6;
+  color: #fff;
+}
+
+.ss .ss-button--primary:focus-visible {
+  outline-color: #fff;
+  outline-offset: -3px;
+}
+
+.ss .ss-button--small {
+  min-width: 0;
+  height: 26px;
+  font-size: 13px;
+}
+
+.ss-notice {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding-top: 20px;
+}
+
+.ss .ss-notice .ss-ci {
+  width: 30px;
+  height: 30px;
+  color: #b7791f;
+  stroke-width: 1.75;
+}
+
+.ss-notice p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.ss-form label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.ss-form label > span:first-child {
+  flex: none;
+  min-width: 86px;
+}
+
+.ss-form input:not([type]),
+.ss-form select {
+  flex: 1;
+  min-width: 0;
+  height: 26px;
+  padding: 0 6px;
+  border: 1px solid var(--ss-field);
+  border-radius: 3px;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+/* A field takes the accent while it has the focus, in place of the dotted line. */
+.ss-dialog :is(input:not([type="checkbox"], [type="radio"]), select, textarea):focus-visible {
+  outline: none;
+  border-color: var(--ss-accent);
+}
+
+.ss-form .ss-form__number {
+  flex: none;
+  width: 70px;
+}
+
+.ss-form .ss-check {
+  gap: 7px;
+  margin-bottom: 7px;
+}
+
+.ss-form fieldset {
+  margin: 0 0 4px;
+  padding: 0;
+  border: 0;
+}
+
+.ss-form legend {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 0;
+  background: linear-gradient(var(--ss-edge), var(--ss-edge)) no-repeat right center / calc(100% - 82px) 1px;
+}
+
+.ss-form__status,
+.ss-form__note {
+  min-height: 16px;
+  margin: 2px 0 0;
+  color: #555;
+  font-size: 12px;
+}
+
+.ss-form__note {
+  margin-bottom: 10px;
+}
+
+.ss-function {
+  display: flex;
+  gap: 10px;
+}
+
+.ss-listbox {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.ss .ss-listbox select {
+  width: 100%;
+  height: 272px;
+  padding: 0;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+}
+
+.ss-listbox option {
+  padding: 3px 6px;
+}
+
+/*
+ * The picked item in a list box, in place of the system's highlight. While the
+ * list has the focus the browser writes it in white, so it is filled solid.
+ */
+.ss-dialog select[size] option:checked {
+  background: linear-gradient(var(--ss-on), var(--ss-on));
+  color: var(--ss-accent);
+}
+
+.ss-dialog select[size]:focus option:checked {
+  background: linear-gradient(var(--ss-accent), var(--ss-accent));
+  color: #fff;
+}
+
+.ss-function__syntax {
+  margin: 14px 0 6px;
+  font-weight: 700;
+}
+
+.ss-function__about {
+  min-height: 48px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/*
+ * Function Arguments. It floats, so that the cells behind it can be clicked
+ * to pick ranges; shrunk to one box, it leaves most of the sheet in view.
+ */
+.ss-dialog--args {
+  top: 60px;
+  right: auto;
+  left: 50%;
+  width: 440px;
+  max-height: calc(100% - 70px);
+  transform: translateX(-50%);
+}
+
+.ss-dialog--args-collapsed {
+  width: 360px;
+}
+
+.ss-dialog--args-collapsed .ss-dialog__body {
+  padding-bottom: 6px;
+}
+
+.ss-args__name {
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.ss-args__none {
+  margin: 0 0 10px;
+  color: #555;
+}
+
+.ss-args__boxes {
+  max-height: 190px;
+  overflow-y: auto;
+}
+
+.ss-args__row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 7px;
+}
+
+.ss-form .ss-args__row label {
+  flex: none;
+  width: 110px;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* The arguments a function cannot do without. */
+.ss-form .ss-args__row .ss-args__required {
+  font-weight: 700;
+}
+
+.ss .ss-args__pick {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--ss-field);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--ss-ink);
+}
+
+.ss .ss-args__pick:hover {
+  background: var(--ss-hover);
+}
+
+.ss .ss-args__pick .ss-ci {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.75;
+}
+
+.ss-args__about {
+  min-height: 36px;
+  margin: 8px 0 6px;
+  line-height: 1.4;
+}
+
+.ss-args__result {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.ss-sort__level {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ss-sort__level > span {
+  flex: none;
+  width: 52px;
+}
+
+.ss-sort__options {
+  display: flex;
+  align-items: center;
+  margin-top: 4px;
+}
+
+/* ---- Filters and tables ------------------------------------------------ */
+
+.ss-filterbtn {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 1px solid #a6a6a6;
+  background: #fff;
+  cursor: default;
+  pointer-events: auto;
+}
+
+.ss-filterbtn:hover {
+  background: #e8f1ea;
+}
+
+.ss-filterbtn svg {
+  width: 100%;
+  height: 100%;
+  fill: #555;
+}
+
+.ss-filterbtn--on svg {
+  fill: var(--ss-accent);
+}
+
+.ss-head .ss-filterbtn {
+  width: 15px;
+  height: 15px;
+  z-index: 3;
+}
+
+.ss-pane__sheet > .ss-tablegrip {
+  width: 6px;
+  height: 6px;
+  border: solid #24476b;
+  border-width: 0 2px 2px 0;
+  cursor: nwse-resize;
+  pointer-events: auto;
+}
+
+.ss-filterpanel {
+  width: 239px;
+  overflow: visible;
+}
+
+.ss-filterpanel__body {
+  padding: 6px 8px 8px;
+  border-top: 1px solid #e1e1e1;
+  margin-top: 3px;
+}
+
+.ss-filterpanel__body > input {
+  width: 100%;
+  height: 24px;
+  padding: 0 6px;
+  border: 1px solid var(--ss-field);
+  box-sizing: border-box;
+  font: inherit;
+}
+
+.ss-filterpanel__all {
+  display: flex;
+  gap: 14px;
+  margin: 6px 0 4px;
+}
+
+.ss-menu .ss-filterpanel__all button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 0;
+  background: none;
+  color: #333;
+  font: inherit;
+  cursor: default;
+}
+
+.ss-menu .ss-filterpanel__all button:hover {
+  text-decoration: underline;
+}
+
+.ss-filterpanel__tick {
+  color: #2e8b3d;
+}
+
+.ss-filterpanel__cross {
+  color: #c0392b;
+}
+
+.ss-filterpanel__list {
+  height: 150px;
+  padding: 3px 0;
+  border: 1px solid var(--ss-field);
+  overflow-y: auto;
+  background: #fff;
+}
+
+.ss-filterpanel__list label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 22px;
+  padding: 0 6px;
+  white-space: nowrap;
+}
+
+.ss-filterpanel__list label:hover {
+  background: var(--ss-hover);
+}
+
+.ss-filterpanel__buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ss-menu .ss-filterpanel__buttons .ss-button {
+  min-width: 68px;
+  height: 26px;
+  padding: 0 10px;
+  border: 0;
+  background: #e1e1e1;
+  color: #111;
+  font: inherit;
+  cursor: default;
+}
+
+.ss-menu .ss-filterpanel__buttons .ss-button:hover:not(:disabled) {
+  background: #d2d2d2;
+}
+
+.ss-menu .ss-filterpanel__buttons .ss-button:disabled {
+  color: #9a9a9a;
+}
+
+.ss-tablegallery {
+  width: 442px;
+  padding-bottom: 6px;
+}
+
+.ss-tablegallery__grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px 4px;
+  padding: 7px 8px 6px;
+}
+
+.ss-menu .ss-tablegallery__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  border: 1px solid transparent;
+  background: none;
+  cursor: default;
+}
+
+.ss-menu .ss-tablegallery__item:hover,
+.ss-menu .ss-tablegallery__item--on {
+  border-color: var(--ss-accent);
+  background: var(--ss-on);
+}
+
+.ss-tablelook {
+  display: grid;
+  grid-template-columns: repeat(5, 10px);
+  grid-auto-rows: 7px;
+}
+
+.ss-tablelook i {
+  position: relative;
+  box-sizing: border-box;
+}
+
+.ss-tablelook i::after {
+  position: absolute;
+  top: 50%;
+  left: 2px;
+  width: 5px;
+  height: 1px;
+  background: currentColor;
+  content: "";
+}
+
+.ss .ss-ribbon__tab--extra {
+  color: var(--ss-accent);
+  font-weight: 500;
+}
+
+/* Narrow enough that Data's "Show Detail" fits beside the arrow too. */
+.ss .ss-rb--wide {
+  justify-content: flex-start;
+  gap: 5px;
+  height: 26px;
+  padding: 0 5px 0 4px;
+}
+
+.ss .ss-rb--wide:disabled {
+  color: #a8a8a8;
+}
+
+.ss-rb--wide > .ss-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.ss-rb__check {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 4px;
+  color: #333;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.ss-rb__check input {
+  margin: 0;
+}
+
+.ss-tabledesign__name {
+  width: 132px;
+  margin-top: 5px;
+}
+
+.ss-tabledesign__name label {
+  padding-left: 4px;
+  color: #333;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.ss-tabledesign__name input {
+  height: 24px;
+  margin: 0 4px 3px;
+  padding: 0 5px;
+  border: 1px solid var(--ss-field);
+  box-sizing: border-box;
+  font: 13px Roboto, Arial, sans-serif;
+}
+
+.ss-dialog--custom {
+  width: 520px;
+}
+
+.ss-dialog--top {
+  width: 330px;
+}
+
+.ss-dialog--table {
+  width: 250px;
+}
+
+.ss-custom__lead {
+  margin: 0 0 8px;
+}
+
+.ss-custom__column {
+  margin: 0 0 8px 12px;
+  font-weight: 700;
+}
+
+.ss-custom__line {
+  display: flex;
+  gap: 10px;
+  margin: 0 0 8px 12px;
+}
+
+.ss-custom__line select {
+  flex: 0 0 210px;
+}
+
+.ss-dialog--top .ss-custom__line select {
+  flex: 1;
+}
+
+.ss-custom__join {
+  display: flex;
+  gap: 18px;
+  margin: 0 0 8px 30px;
+}
+
+.ss-form .ss-custom__join .ss-check {
+  margin: 0;
+}
+
+/* ---- Turned text, captions and diagonal lines --------------------------- */
+
+.ss-text__stack {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: -1px;
+}
+
+.ss-text__turn {
+  position: relative;
+  flex: none;
+}
+
+.ss-text__turn > span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  white-space: pre;
+}
+
+.ss-text--dots > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ss-label {
+  padding: 0 2px;
+  line-height: 1.1;
+}
+
+.ss-pane__sheet > .ss-diagonal {
+  position: absolute;
+  pointer-events: none;
+}
+
+/* ---- Format Cells ------------------------------------------------------- */
+
+.ss-group__label {
+  position: relative;
+}
+
+.ss .ss-group__launch {
+  position: absolute;
+  right: -4px;
+  bottom: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+}
+
+.ss .ss-group__launch:hover {
+  background: var(--ss-hover);
+}
+
+.ss .ss-group__launch .ss-ci {
+  width: 11px;
+  height: 11px;
+  color: #8a94a3;
+  stroke-width: 2.2;
+}
+
+.ss .ss-group__launch:hover .ss-ci {
+  color: var(--ss-accent);
+}
+
+.ss-menu .ss-swatch--more {
+  width: 16px;
+  height: 16px;
+  background: conic-gradient(#e03b3b, #f2c230, #4caf50, #2f8fd8, #8e44ad, #e03b3b);
+}
+
+.ss .ss-colorfield {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 6px 0 4px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+}
+
+.ss-colorfield > i {
+  display: block;
+  width: 42px;
+  height: 16px;
+  border: 1px solid #c6c6c6;
+  box-sizing: border-box;
+}
+
+.ss-colorfield__none {
+  background: linear-gradient(to top right, transparent 46%, #e03b3b 46% 54%, transparent 54%) #fff !important;
+}
+
+.ss-dialog--colors {
+  width: 330px;
+}
+
+.ss-colors {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2px;
+  margin-bottom: 10px;
+}
+
+.ss .ss-colors__cell {
+  height: 18px;
+  border: 1px solid #d0d0d0;
+}
+
+.ss .ss-colors__cell:hover,
+.ss .ss-colors__cell--on {
+  border-color: #fff;
+  outline: 2px solid var(--ss-accent);
+}
+
+.ss-colors__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ss-form .ss-colors__row label {
+  flex: 1;
+  margin: 0;
+}
+
+.ss-form .ss-colors__row label > span:first-child {
+  min-width: 0;
+}
+
+.ss-colors__sample {
+  display: flex;
+  border: 1px solid var(--ss-field);
+}
+
+.ss-colors__sample i {
+  display: block;
+  width: 34px;
+  height: 24px;
+}
+
+.ss-dialog--format {
+  width: 698px;
+}
+
+/* The sample's dialog all but fills the spreadsheet's content area. */
+.ss-dialog--format .ss-fc__body {
+  height: 496px;
+}
+
+.ss-dialog--format .ss-fc__categories {
+  width: 150px;
+}
+
+.ss-dialog--format .ss-fc__categories .ss-fc__list option {
+  padding: 7px 12px;
+}
+
+.ss-fc {
+  padding-top: 8px;
+}
+
+.ss-fc__tabs {
+  display: flex;
+  border-bottom: 1px solid var(--ss-edge);
+}
+
+.ss .ss-fc__tabs button {
+  height: 28px;
+  margin-bottom: -1px;
+  padding: 0 11px;
+  border: 1px solid transparent;
+  border-bottom: 0;
+  font-size: 13px;
+}
+
+.ss .ss-fc__tabs button:hover {
+  color: var(--ss-accent);
+}
+
+.ss .ss-fc__tabs .ss-fc__tab--on {
+  box-shadow: inset 0 -2px var(--ss-accent);
+  color: var(--ss-accent);
+}
+
+.ss-fc__body {
+  height: 316px;
+  padding: 12px 2px 0;
+  overflow: auto;
+}
+
+.ss-fc__columns,
+.ss-fc__number {
+  display: flex;
+  gap: 16px;
+}
+
+.ss-fc__columns + .ss-fc__columns {
+  margin-top: 10px;
+}
+
+.ss-fc__grow,
+.ss-fc__options {
+  flex: 1;
+  min-width: 0;
+}
+
+.ss-fc__categories {
+  flex: none;
+  width: 130px;
+}
+
+.ss-fc__caption {
+  margin: 0 0 4px;
+}
+
+.ss .ss-fc__list {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 8px;
+  padding: 0;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+}
+
+.ss-fc__list option {
+  padding: 2px 6px;
+}
+
+.ss-fc__options > input {
+  width: 100%;
+  margin-bottom: 6px;
+}
+
+.ss-fc__sample {
+  height: 26px;
+  margin-bottom: 10px;
+  padding: 0 8px;
+  border: 1px solid var(--ss-field);
+  overflow: hidden;
+  background: #fff;
+  line-height: 26px;
+  white-space: nowrap;
+}
+
+.ss-fc__orientation {
+  flex: none;
+  width: 150px;
+}
+
+.ss-fc__dials {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ss .ss-fc__stack {
+  width: 30px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+  line-height: 1.5;
+}
+
+.ss .ss-fc__stack--on,
+.ss .ss-fc__toggle--on,
+.ss .ss-fc__edge--on {
+  background: var(--ss-on);
+}
+
+.ss-fc__dial {
+  width: 96px;
+  height: 170px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+  cursor: pointer;
+}
+
+.ss-fc__preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 70px;
+  border: 1px solid var(--ss-field);
+  overflow: hidden;
+  background: #fff;
+  white-space: nowrap;
+}
+
+.ss-fc__lines {
+  flex: none;
+  width: 150px;
+}
+
+.ss-fc__linelist {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+}
+
+.ss .ss-fc__linelist button {
+  height: 22px;
+  padding: 0 6px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.ss .ss-fc__linelist button:hover {
+  background: #eee;
+}
+
+.ss .ss-fc__linelist .ss-fc__line--on {
+  outline: 1px solid var(--ss-accent);
+  outline-offset: -2px;
+  background: var(--ss-on);
+}
+
+.ss-fc__linelist svg {
+  width: 100%;
+  height: 8px;
+}
+
+.ss-fc__presets {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.ss-fc__borderbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.ss-fc__edges {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ss .ss-fc__edge,
+.ss .ss-fc__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+}
+
+.ss .ss-fc__edge:disabled {
+  opacity: 0.35;
+}
+
+.ss-fc__edge svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ss-fc__borderview {
+  flex: 1;
+  height: 108px;
+  border: 1px solid var(--ss-field);
+}
+
+.ss-fc__labelfont {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 9px;
+}
+
+.ss-fc__labelfont > span:first-child {
+  min-width: 88px;
+}
+
+.ss-fc__pads {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 12px;
+}
+
+.ss-form .ss-fc__pads label > span:first-child {
+  min-width: 48px;
+}
+
+.ss-fc__padview {
+  position: relative;
+  display: flex;
+  min-height: 90px;
+  border: 1px solid var(--ss-field);
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.ss-fc__padview > span:last-child {
+  flex: 1;
+  background: var(--ss-on);
+}
+
+.ss-fc__padlabel {
+  position: absolute;
+  color: #7f7f7f;
+  font-size: 10px;
+  line-height: 1;
+}
+
+.ss-dialog--format input[type="number"] {
+  flex: none;
+  width: 64px;
+  height: 26px;
+  padding: 0 2px 0 6px;
+  border: 1px solid var(--ss-field);
+  box-sizing: border-box;
+  background: #fff;
+}
+
+/* ---- More than one range, comments and cell controls ------------------- */
+
+.ss-tint--more {
+  box-sizing: border-box;
+  border: 1px solid var(--ss-accent);
+}
+
+.ss-notemark {
+  width: 0;
+  height: 0;
+  border-top: 5px solid #e21a1a;
+  border-left: 5px solid transparent;
+  pointer-events: none;
+}
+
+.ss-pane__sheet > .ss-note {
+  position: absolute;
+  z-index: 3;
+  box-sizing: border-box;
+  min-width: 96px;
+  min-height: 56px;
+  max-width: 240px;
+  padding: 2px 4px;
+  border: 1px solid #000;
+  background: #ffffe1;
+  color: #000;
+  font: 12px/1.3 Arial, sans-serif;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  box-shadow: 1px 1px 2px rgb(0 0 0 / 0.25);
+  pointer-events: none;
+}
+
+.ss-pane__sheet > .ss-note--edit {
+  width: 120px;
+  height: 64px;
+  resize: both;
+  outline: 0;
+  pointer-events: auto;
+}
+
+.ss-pane__sheet > .ss-notearrow {
+  position: absolute;
+  z-index: 3;
+  overflow: visible;
+  fill: none;
+  stroke: #000;
+  stroke-width: 1;
+  pointer-events: none;
+}
+
+.ss-dialog--special {
+  width: 350px;
+}
+
+.ss-dialog--protect {
+  width: 270px;
+}
+
+.ss-special {
+  display: flex;
+  gap: 18px;
+}
+
+.ss-special > div {
+  flex: 1;
+}
+
+.ss-form .ss-special .ss-check {
+  margin-bottom: 4px;
+}
+
+.ss-form .ss-check--sub {
+  margin-left: 20px;
+  color: #444;
+}
+
+.ss-form__lead {
+  margin: 0 0 8px;
+}
+
+.ss-protect {
+  margin-bottom: 4px;
+  padding: 7px 9px 1px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+  overflow: auto;
+}
+
+.ss-form .ss-protect .ss-check {
+  margin-bottom: 5px;
+}
+
+.ss-form .ss-form__tall {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+}
+
+.ss-form textarea {
+  padding: 4px 6px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+  font: inherit;
+  resize: vertical;
+}
+
+/* ---- Conditional formatting ------------------------------------------ */
+
+.ss-databar {
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  pointer-events: none;
+}
+
+.ss-pane__sheet > .ss-cellicon {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+}
+
+.ss-ruleicon {
+  display: block;
+  flex: none;
+}
+
+.ss-rulegallery {
+  display: grid;
+  gap: 4px;
+  padding: 4px 10px 8px 34px;
+}
+
+.ss-rulegallery--three {
+  grid-template-columns: repeat(3, 40px);
+}
+
+.ss-rulegallery--four {
+  grid-template-columns: repeat(4, 40px);
+}
+
+.ss-rulegallery--icons {
+  grid-template-columns: repeat(2, 104px);
+  gap: 2px 6px;
+}
+
+.ss-menu .ss-rulegallery button {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 40px;
+  padding: 3px;
+  border: 1px solid transparent;
+  background: none;
+}
+
+.ss-menu .ss-rulegallery--icons button {
+  height: 26px;
+  padding: 3px 5px;
+}
+
+.ss-menu .ss-rulegallery button:hover {
+  border-color: rgb(14 106 134 / 0.4);
+  background: var(--ss-on);
+}
+
+.ss-ruleswatch {
+  display: block;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #b7b7b7;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.ss-ruleswatch--bars {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 3px;
+}
+
+.ss-ruleswatch--bars > i {
+  display: block;
+  height: 4px;
+}
+
+.ss-dialog--quickrule {
+  width: 560px;
+}
+
+.ss-dialog--rule {
+  width: 590px;
+}
+
+.ss-dialog--rules {
+  width: 720px;
+}
+
+.ss-quickrule,
+.ss-ruleform__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.ss-form .ss-quickrule > input:not([type]),
+.ss-form .ss-ruleform__row > input:not([type]) {
+  flex: 1 1 60px;
+}
+
+.ss-form .ss-ruleform__points > input:not([type]),
+.ss-form .ss-ruleform__points > select {
+  width: 100%;
+}
+
+.ss-form .ss-quickrule > select,
+.ss-form .ss-ruleform__row > select {
+  flex: 0 1 auto;
+}
+
+.ss-form .ss-ruleform__row > .ss-ruleform__wide {
+  flex: 1 1 100%;
+}
+
+.ss-form .ss-quickrule .ss-check,
+.ss-form .ss-ruleform__row .ss-check,
+.ss-form .ss-formatchoice .ss-check {
+  margin-bottom: 0;
+}
+
+.ss-formatchoice {
+  display: flex;
+  flex: 1 1 250px;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.ss-form .ss-formatchoice > select {
+  flex: none;
+}
+
+.ss-formatchoice__custom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+
+.ss-formatchoice__color {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.ss-ruletypes {
+  margin: 0 0 12px;
+  padding: 2px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+  list-style: none;
+}
+
+.ss-ruletypes > li {
+  padding: 3px 7px;
+  cursor: default;
+}
+
+.ss-ruletypes > li:hover {
+  background: #e9f5ee;
+}
+
+.ss-ruletypes > .ss-ruletypes__on {
+  background: #cce8d8;
+}
+
+.ss-ruleform {
+  min-height: 150px;
+  margin-bottom: 2px;
+  padding: 10px 12px 3px;
+  border: 1px solid var(--ss-field);
+}
+
+.ss-ruleform > b {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.ss-ruleform__points {
+  display: grid;
+  gap: 7px 10px;
+  align-items: center;
+  margin-bottom: 9px;
+}
+
+.ss-ruleform__points > b {
+  font-weight: 600;
+}
+
+.ss-rulepreview {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 150px;
+  height: 24px;
+  border: 1px solid var(--ss-field);
+  box-sizing: border-box;
+  background: #fff;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.ss-rulepreview > i {
+  align-self: stretch;
+  width: 70%;
+  margin: 2px auto 2px 2px;
+}
+
+.ss-rulepreview--icons {
+  gap: 4px;
+}
+
+.ss-rules__bar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.ss-rules__list {
+  height: 210px;
+  margin-bottom: 2px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+  overflow: auto;
+}
+
+.ss-rules__list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ss-rules__list th {
+  position: sticky;
+  top: 0;
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--ss-field);
+  background: #f1f1f1;
+  font-weight: 400;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.ss-rules__list td {
+  padding: 4px 8px;
+  border-bottom: 1px solid #e3e3e3;
+  vertical-align: middle;
+}
+
+.ss-rules__list td:last-child {
+  text-align: center;
+}
+
+.ss-rules__list .ss-rules__on > td {
+  background: #e3f3ea;
+}
+
+.ss-form .ss-rules__list input:not([type]) {
+  width: 130px;
+}
+
+/* ---- Outlines, validation and the other data tools --------------------- */
+
+.ss-outline {
+  position: relative;
+  background: #f1f1f1;
+  overflow: hidden;
+}
+
+.ss-outline--row {
+  grid-area: 3 / 1;
+  border-right: 1px solid var(--ss-line);
+}
+
+.ss-outline--col {
+  grid-area: 1 / 3;
+  border-bottom: 1px solid var(--ss-line);
+}
+
+.ss-outline__levels--row {
+  grid-area: 2 / 1;
+  border-right: 1px solid var(--ss-line);
+  border-bottom: 1px solid var(--ss-line);
+}
+
+.ss-outline__levels--col {
+  grid-area: 1 / 2;
+  border-right: 1px solid var(--ss-line);
+  border-bottom: 1px solid var(--ss-line);
+}
+
+.ss-outline__blank {
+  grid-area: 1 / 1;
+  border-right: 1px solid var(--ss-line);
+  border-bottom: 1px solid var(--ss-line);
+}
+
+.ss .ss-outline__btn {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 11px;
+  height: 11px;
+  padding: 0;
+  border: 1px solid #6b6b6b;
+  box-sizing: border-box;
+  background: #fff;
+  color: #333;
+  font: 9px/1 Arial, sans-serif;
+}
+
+.ss .ss-outline__btn:hover {
+  background: var(--ss-on);
+}
+
+.ss-outline__line {
+  position: absolute;
+  background: #6b6b6b;
+}
+
+.ss-pane__sheet > .ss-circle,
+.ss-pane__sheet > .ss-prompt,
+.ss-pane__sheet > .ss-dogear {
+  position: absolute;
+  pointer-events: none;
+}
+
+.ss-circle {
+  overflow: visible;
+}
+
+.ss-dogear {
+  width: 0;
+  height: 0;
+  border-top: 7px solid #ff0000;
+  border-right: 7px solid transparent;
+}
+
+.ss-prompt {
+  z-index: 3;
+  width: max-content;
+  max-width: 220px;
+  padding: 4px 7px;
+  border: 1px solid #8a8a8a;
+  background: #ffffe1;
+  color: #000;
+  font: 12px/1.35 Arial, sans-serif;
+  white-space: pre-wrap;
+  box-shadow: 1px 1px 3px rgb(0 0 0 / 25%);
+}
+
+.ss-prompt > b {
+  display: block;
+}
+
+.ss-dialog--validation {
+  width: 430px;
+}
+
+.ss-validation {
+  min-height: 218px;
+  padding-top: 10px;
+}
+
+.ss-form__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.ss-form__row > span:first-child {
+  flex: none;
+  min-width: 86px;
+}
+
+.ss .ss-dialog__buttons .ss-button--left {
+  margin-right: auto;
+}
+
+.ss-dialog--group {
+  width: 270px;
+}
+
+.ss-dialog--series {
+  width: 405px;
+}
+
+/* Series in, Type and Date unit sit side by side in boxes, as in the sample. */
+.ss-series__groups {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.ss-form .ss-series__groups fieldset {
+  flex: 1;
+  align-self: flex-start;
+  margin: 0;
+  padding: 6px 10px 2px;
+  border: 1px solid var(--ss-field);
+}
+
+.ss-form .ss-series__groups legend {
+  width: auto;
+  margin: 0;
+  padding: 0 3px;
+  background: none;
+}
+
+.ss-series__groups fieldset:disabled {
+  color: #a0a0a0;
+}
+
+.ss-series__values {
+  display: flex;
+  gap: 8px;
+}
+
+.ss-form .ss-series__values label {
+  flex: 1;
+  min-width: 0;
+}
+
+.ss-form .ss-series__values label > span:first-child {
+  min-width: 0;
+}
+
+.ss-dialog--subtotal {
+  width: 350px;
+}
+
+.ss-subtotal__into {
+  max-height: 96px;
+  margin-bottom: 10px;
+}
+
+.ss-dialog--split {
+  width: 560px;
+}
+
+.ss-split__preview {
+  height: 150px;
+  margin: 0 0 4px;
+  border: 1px solid var(--ss-field);
+  background: #fff;
+  overflow: auto;
+}
+
+.ss-split__raw,
+.ss-split__fixed {
+  padding: 4px 6px;
+  font: 13px/18px "Courier New", monospace;
+  white-space: pre;
+}
+
+.ss-split__preview table {
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.ss-split__preview th,
+.ss-split__preview td {
+  min-width: 44px;
+  height: 20px;
+  padding: 1px 8px;
+  border-right: 1px solid #555;
+  text-align: left;
+  white-space: pre;
+}
+
+.ss-split__preview th {
+  border-bottom: 1px solid var(--ss-field);
+  background: #f1f1f1;
+  font-weight: 400;
+  cursor: default;
+}
+
+.ss-split__preview .ss-split__on {
+  background: #1f1f1f;
+  color: #fff;
+}
+
+.ss-split__marks {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 8px;
+}
+
+.ss-split__marks > div {
+  flex: 1;
+}
+
+.ss-split__marks b {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.ss-form .ss-split__marks .ss-check {
+  margin-bottom: 5px;
+}
+
+.ss-form .ss-split__other {
+  flex: none;
+  width: 30px;
+}
+
+.ss-split__fixed span {
+  display: inline-block;
+  width: 1ch;
+  box-sizing: border-box;
+}
+
+.ss-split__ruler {
+  border-bottom: 1px solid var(--ss-field);
+  color: #666;
+  cursor: pointer;
+  user-select: none;
+}
+
+.ss-split__fixed .ss-split__break {
+  box-shadow: -1px 0 #c0392b;
+}
+
+.ss-dialog:focus {
+  outline: none;
+}
+
+/* ---- Names, rich text and the sheet tab's commands ---------------------- */
+
+.ss-work {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.ss-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.ss-body > .ss-grid {
+  min-width: 0;
+}
+
+/* A colored tab is filled with its color; in front it keeps a band of it. */
+.ss .ss-tab--colored {
+  background: var(--ss-tab-color);
+  color: var(--ss-tab-ink);
+}
+
+.ss .ss-tab--colored:hover {
+  color: var(--ss-tab-ink);
+  filter: brightness(1.08);
+}
+
+.ss .ss-tab--colored.ss-tab--on {
+  background: linear-gradient(#fff 35%, var(--ss-tab-color) 190%);
+  box-shadow: inset 0 -3px var(--ss-tab-color);
+  color: #222;
+}
+
+/* The Selection pane, docked beside the cells. */
+.ss-pane-side {
+  flex: none;
+  width: 208px;
+  padding: 10px 10px 0;
+  border-top: 1px solid var(--ss-edge);
+  border-left: 1px solid #c8c8c8;
+  box-sizing: border-box;
+  background: #fff;
+  font-size: 13px;
+}
+
+.ss-pane-side header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.ss-pane-side h2 {
+  margin: 0;
+  color: var(--ss-accent);
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.ss .ss-pane-side header button {
+  width: 22px;
+  height: 22px;
+  color: #444;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.ss-pane-side__bar {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #d6d6d6;
+}
+
+.ss-pane-side__bar span {
+  flex: 1;
+}
+
+.ss .ss-pane-side .ss-button {
+  min-width: 0;
+  height: 22px;
+  padding: 0 8px;
+  border: 1px solid var(--ss-field);
+  background: #fdfdfd;
+  font-size: 12px;
+}
+
+.ss .ss-pane-side__step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 18px;
+  border: 1px solid #ababab;
+}
+
+.ss .ss-pane-side button:disabled {
+  color: #9a9a9a;
+}
+
+.ss-pane-side__none {
+  margin: 12px 2px;
+  color: #777;
+  line-height: 1.4;
+}
+
+/* Name Manager and New Name. */
+.ss-dialog--names {
+  width: 620px;
+}
+
+.ss-names__bar {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.ss-form .ss-names__filter {
+  margin: 0 0 0 auto;
+}
+
+.ss-form .ss-names__filter > span:first-child {
+  min-width: 0;
+}
+
+.ss-form .ss-names__filter select {
+  flex: none;
+  width: 200px;
+}
+
+.ss-rules__list.ss-names__list {
+  height: 240px;
+}
+
+.ss-names__list tbody tr {
+  cursor: default;
+}
+
+.ss-rules__list.ss-names__list td:last-child {
+  text-align: left;
+}
+
+.ss-names__list td {
+  max-width: 190px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ss-dialog--name {
+  width: 390px;
+}
+
+.ss-form .ss-name__scope {
+  flex: none;
+  width: 130px;
+}
+
+.ss-form .ss-name__comment {
+  align-items: flex-start;
+}
+
+.ss-form textarea {
+  flex: 1;
+  min-width: 0;
+  height: 64px;
+  padding: 4px 6px;
+  border: 1px solid var(--ss-field);
+  box-sizing: border-box;
+  background: #fff;
+  font: inherit;
+  resize: vertical;
+}
+
+/* Rich text. */
+.ss-dialog--richtext {
+  width: 630px;
+}
+
+.ss-dialog--richtext .ss-dialog__body {
+  padding: 8px 10px 0;
+}
+
+.ss-richtext__title {
+  margin: 4px 0 6px;
+  color: #d9652b;
+  font-size: 18px;
+}
+
+.ss-richtext__bar {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  padding: 3px 4px;
+  border-bottom: 1px solid #e3e3e3;
+  background: #fff;
+}
+
+.ss-richtext__bar select {
+  height: 24px;
+  border: 0;
+  background: #fff;
+  font-size: 12px;
+}
+
+.ss-richtext__bar select:first-child {
+  width: 124px;
+}
+
+.ss .ss-richtext__bar button {
+  min-width: 26px;
+  height: 24px;
+  padding: 0 5px;
+  color: #333;
+  font-size: 13px;
+}
+
+.ss .ss-richtext__bar button:hover,
+.ss .ss-richtext__bar button[aria-pressed="true"] {
+  background: #dcdcdc;
+}
+
+.ss-richtext__bar sup,
+.ss-richtext__bar sub {
+  font-size: 9px;
+}
+
+.ss-richtext__color span {
+  border-bottom: 3px solid;
+  line-height: 1;
+}
+
+.ss-richtext__color i {
+  margin-left: 3px;
+  font-size: 9px;
+  font-style: normal;
+}
+
+.ss-richtext__box {
+  height: 190px;
+  padding: 8px 10px;
+  background: #fff;
+  outline: none;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.ss-dialog--richtext .ss-dialog__buttons {
+  padding: 10px 0 10px;
+}
+
+/* Move or Copy, Unhide. */
+.ss-dialog--movesheet {
+  width: 330px;
+}
+
+.ss-dialog--movesheet .ss-listbox {
+  align-items: stretch;
+  margin-bottom: 8px;
+}
+
+.ss .ss-dialog--movesheet .ss-listbox select {
+  height: 96px;
+}
+
+/* ---- Touch screens ---------------------------------------------------- */
+
+.ss {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+}
+
+@media (pointer: coarse) {
+  /* Room for a finger on the handles, without drawing them any larger. */
+  .ss-pane__sheet > .ss-handle {
+    width: 11px;
+    height: 11px;
+    margin: -2px 0 0 -2px;
+    border-radius: 50%;
+  }
+
+  .ss-pane__sheet > .ss-handle::after {
+    position: absolute;
+    inset: -9px;
+    content: "";
+  }
+
+  .ss-head--col .ss-head__grip {
+    right: -9px;
+    width: 18px;
+  }
+
+  .ss-head--row .ss-head__grip {
+    bottom: -5px;
+    height: 10px;
+  }
+
+  .ss .ss-ribbon__fold {
+    width: 30px;
+    height: 26px;
+  }
+
+  .ss-ribbon__tabs .ss-ribbon__fold {
+    bottom: 2px;
+  }
+
+  /* A swipe slides the commands and the sheets along. */
+  .ss-ribbon__strip {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .ss-formula {
+    height: 50px;
+    padding: 9px 8px 0;
+  }
+
+  /* 16px, or an iPad zooms in on what is being typed. */
+  .ss .ss-namebox,
+  .ss-input--bar {
+    height: 32px;
+    font: 16px/30px Roboto, Arial, sans-serif;
+  }
+
+  .ss-formula__grip {
+    height: 32px;
+  }
+
+  .ss-formula__buttons {
+    width: auto;
+    height: 32px;
+  }
+
+  .ss .ss-formula__buttons button {
+    width: 32px;
+    height: 30px;
+  }
+
+  .ss-menu .ss-menu__item {
+    min-height: 38px;
+  }
+
+  .ss-dialog :is(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+    font-size: 16px;
+  }
+}

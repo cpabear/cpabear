@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { useHistory } from "@docusaurus/router";
 import { Search } from "lucide-react";
+import { isExamShown } from "@site/src/components/Practice/settings";
 import styles from "./styles.module.css";
 
 interface PagefindResult {
@@ -72,6 +73,8 @@ export default function SearchBar(): React.ReactElement {
   // Keyboard shortcut: Ctrl+K / Cmd+K
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
+      // The exam view of a practice set covers the site, search included.
+      if (isExamShown()) return;
       if ((e.metaKey || e.ctrlKey) && e.key === "k") {
         e.preventDefault();
         setIsOpen((open) => !open);

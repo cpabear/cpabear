@@ -1,7 +1,8 @@
 // Sample task-based simulations for the home page's preview
-// (SimulationPreview.tsx). The book has no simulations yet; these show how
-// one will work: exhibits on the left, a response for each row on the right,
-// and an explanation for each answer once the reader checks them.
+// (SimulationPreview.tsx), one for each core section: exhibits on the left, a
+// response for each row on the right, and an explanation for each answer once
+// the reader checks them. They are shorter than the ones to practice with,
+// which are in simulations/ at the top of the repository.
 
 export type Exhibit = {
   title: string;

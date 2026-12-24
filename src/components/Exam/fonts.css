@@ -1,0 +1,15 @@
+/*
+ * The exam screen's typefaces, served with the site so that the screen never
+ * waits on a third-party font server. Latin only: nothing on it needs more.
+ * The spreadsheet brings Carlito for its cells (spreadsheet/ui/Spreadsheet.tsx).
+ */
+@import "@fontsource/roboto/latin-100.css";
+@import "@fontsource/roboto/latin-300.css";
+@import "@fontsource/roboto/latin-300-italic.css";
+@import "@fontsource/roboto/latin-400.css";
+@import "@fontsource/roboto/latin-500.css";
+@import "@fontsource/roboto/latin-700.css";
+@import "@fontsource/roboto/latin-900.css";
+@import "@fontsource/roboto-condensed/latin-300.css";
+@import "@fontsource/roboto-condensed/latin-400.css";
+@import "@fontsource/roboto-condensed/latin-700.css";

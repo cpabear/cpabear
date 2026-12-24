@@ -1,6 +1,6 @@
 import React from "react";
 import clsx from "clsx";
-import { useActiveDoc } from "@site/src/components/activeDoc";
+import { useIsBookPage } from "@site/src/components/activeDoc";
 import { ASK_AI_NAME, toggleAskAI, useAskAI } from "./store";
 import { useScrollEventsForHold } from "./keepPlace";
 import PanelIcon from "./PanelIcon";
@@ -22,11 +22,11 @@ export default function AskAINavbarItem({
   mobile?: boolean;
 }): React.JSX.Element | null {
   const { open } = useAskAI();
-  const activeDoc = useActiveDoc();
+  const onBookPage = useIsBookPage();
   // Opening and closing the panel holds the reader's place in the chapter,
   // which needs the page layout's scroll controller (keepPlace.ts).
   useScrollEventsForHold();
-  if (mobile || !activeDoc) return null;
+  if (mobile || !onBookPage) return null;
   const label = open ? `Close ${ASK_AI_NAME}` : ASK_AI_NAME;
   return (
     <div className={styles.navWrapper} data-ask-ai-control="">

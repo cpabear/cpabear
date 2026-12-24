@@ -15,6 +15,7 @@ type Item = { q: string; a: React.ReactNode };
 function useItems(): Item[] {
   const { counts } = useHomeContent();
   const questions = floorTo(counts.multipleChoice, 1000).toLocaleString("en-US");
+  const simulations = Object.values(counts.simulations).reduce((sum, count) => sum + count, 0);
   return [
     {
       q: "Is it really free?",
@@ -26,7 +27,7 @@ function useItems(): Item[] {
     },
     {
       q: "Do I need an account?",
-      a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to a question's suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters and practice sets you read for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
+      a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to a question's suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters you read and how your practice went for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
     },
     {
       q: "Which exam does CPA Bear follow?",
@@ -46,7 +47,7 @@ function useItems(): Item[] {
     },
     {
       q: "Are there task-based simulations?",
-      a: "Not yet. Simulations are coming to the practice environment, beside the multiple-choice questions; the preview above shows how they will work.",
+      a: `Yes, ${simulations} of them, for all six sections: cases with exhibits that ask for amounts, journal entries, choices from a list, or changes to a document. Pick Simulations as the question type on a section's practice page. When you check your answers, each response shows whether it is right and why.`,
     },
     {
       q: "Can I read it on my phone?",

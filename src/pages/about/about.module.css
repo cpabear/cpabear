@@ -1,0 +1,129 @@
+/* The About page (/about), laid out like the practice pages
+   (src/components/Practice/pages.module.css): text on the page, with each
+   section's name at the left of what it says and a faint rule between them. */
+
+.page {
+  --about-rule: color-mix(in srgb, var(--ifm-font-color-base) 9%, transparent);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 3rem 2rem 0;
+  font-family: var(--ifm-font-family-base);
+  line-height: 1.6;
+}
+
+.page p {
+  max-width: 38rem;
+  margin: 0;
+}
+
+.page p + p {
+  margin-top: 1rem;
+}
+
+.page p a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  text-decoration-color: var(--cpab-link-underline);
+}
+
+.page p a:hover {
+  text-decoration-color: currentColor;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 28rem);
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 3.5rem;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.page .lead {
+  font-size: 1.1875rem;
+  line-height: 1.55;
+}
+
+.art {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.section {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  column-gap: 3rem;
+  padding: 1.75rem 0;
+  border-top: 1px solid var(--about-rule);
+}
+
+.heading {
+  margin: 0;
+  font-size: 1rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.items {
+  display: grid;
+  gap: 1rem;
+  max-width: 38rem;
+  margin: 0;
+}
+
+.items > div {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+}
+
+.items dt {
+  font-weight: 500;
+}
+
+.items dd {
+  margin: 0;
+}
+
+@media (max-width: 996px) {
+  .page {
+    padding: 2rem 1.25rem 0;
+  }
+
+  .header {
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .section {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.75rem;
+    padding: 1.5rem 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  /* The picture first, as wide as it is on desktop at most. */
+  .art {
+    order: -1;
+    max-width: 22rem;
+  }
+}

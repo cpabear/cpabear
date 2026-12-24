@@ -45,7 +45,7 @@ SOFTWARE.
 
 ## Book content (CC BY-NC 4.0)
 
-The book's content is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/). That covers the chapters, the multiple-choice and open-ended practice questions with their answers and explanations, the review exercises, the sample financial statements, reports, and letters, and the journal entries, tables, diagrams, and figures drawn for the chapters. It also covers the text of the site's other pages, such as this one. The code that draws a diagram or sets a statement is source code under the MIT License; the diagram or statement it produces is content under this license.
+The book's content is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/). That covers the chapters, the multiple-choice and open-ended practice questions and the task-based simulations with their answers and explanations, the review exercises, the sample financial statements, reports, and letters, and the journal entries, tables, diagrams, and figures drawn for the chapters. It also covers the text of the site's other pages, such as this one. The code that draws a diagram or sets a statement is source code under the MIT License; the diagram or statement it produces is content under this license.
 
 You are free to:
 
@@ -66,7 +66,7 @@ The [full legal text of CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc
 
 **Quoted and third-party material.** The book quotes and paraphrases standards, statutes, regulations, and the AICPA's CPA Exam Blueprints. That material belongs to its publishers and keeps its own terms, and so do documents by others kept in the repository for reference, such as the blueprint PDF.
 
-**Fonts and software.** Inter and Source Serif 4 are loaded from Google Fonts under the SIL Open Font License. The site is built on open-source packages, each under its own license as published on npm, among them Docusaurus, React, KaTeX, Mermaid, Pagefind, Base UI, and Better Auth (MIT), lucide-react (ISC), and the Anthropic SDK (Apache-2.0).
+**Fonts and software.** Inter and Source Serif 4 are loaded from Google Fonts under the SIL Open Font License. The exam view of the practice sets uses Roboto, Roboto Condensed, and Carlito, under the same license. The site is built on open-source packages, each under its own license as published on npm, among them Docusaurus, React, KaTeX, Mermaid, Pagefind, Base UI, and Better Auth (MIT), lucide-react (ISC), and the Anthropic SDK (Apache-2.0).
 
 ## Questions
 

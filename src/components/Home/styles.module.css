@@ -1412,26 +1412,6 @@
   font-size: 0.875rem;
 }
 
-.tbsNotice {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.625rem 1rem;
-  border-bottom: 1px solid var(--home-hairline);
-  color: var(--land-ink-2);
-  font-size: 0.8125rem;
-}
-
-.tbsBadge {
-  padding: 0.0625rem 0.5rem;
-  border-radius: 9999px;
-  background: var(--cpab-highlight);
-  color: var(--cpab-highlight-text);
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-
 .tbsGrid {
   display: grid;
   flex: 1;

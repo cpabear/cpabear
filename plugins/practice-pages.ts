@@ -1,55 +1,47 @@
-import { readFileSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
-import { findQuestions, sectionOf } from "./question-ids";
+import { loadFreshModule } from "@docusaurus/utils";
+import type { TbsQuestion } from "../src/components/Exam/simulation/types";
+import type { Catalog } from "../src/components/ChapterPicker/picks";
+import type {
+  ChapterIndex,
+  PracticeCatalog,
+  PracticeChapter,
+  SectionIndex,
+} from "../src/components/Practice/session";
+import { ASK_AI_DIR } from "./ask-ai-context";
+import { plainText } from "./book-refs";
+import { findQuestions } from "./question-ids";
 
-// The practice pages: /practice, which lists the six exam sections, and
-// /practice/<section> (/practice/far, ...), which lists each chapter's
-// practice questions by part of the book, with a link to its review set and
-// to its practice set: the questions kept apart from the book in practice/,
-// served at /practice/<section>/... by a docs plugin of their own (see
-// "Practice Sets" in AGENTS.md). The navbar's Practice menu opens them. The
-// counts are read from the chapters and sets at build time, so they never
-// drift from them.
+// The pages to practice on:
+//
+//   /practice            the six exam sections
+//   /practice/<section>  what to practice: any chapters of the section, whole
+//                        parts, or all of it, and how
+//   /practice/session    the questions picked, as a test or a page
+//
+// The questions come from three places: the practice sets in practice/ (one
+// for each chapter, served at /practice/<section>/... by a docs plugin of
+// their own), the chapters in docs/, and the task-based simulations in
+// simulations/, each of which names the chapter that teaches its topic. See
+// "Practice Sets" in AGENTS.md. Everything here is read from them at build
+// time, so it never drifts from them.
+//
+// A session may hold a whole section, over a thousand questions, so its
+// questions reach the browser piece by piece, as generated data that
+// src/components/Practice/data.ts imports when it needs it:
+//
+//   catalog.json              every chapter, with how many questions it has
+//   index/<section>.json      the ID and the first words of each question
+//   simulations/<uid>.json    a chapter's simulations
+//   loaders.js                functions that load a chapter's page and its set's
+//
+// The build also gets a copy of the catalog, for the Worker, which checks a
+// session's address against it before it goes into a reader's history.
 
-export type PracticeChapter = {
-  title: string;
-  url: string;
-  /** Multiple-choice questions that close the chapter's sections. */
-  multipleChoice: number;
-  /** Multiple-choice questions in the chapter's review set. */
-  review: number;
-  /** Open-ended practice questions. */
-  problems: number;
-  /** Review exercises. */
-  exercises: number;
-  /** The chapter's practice set, outside the book, if it has one. */
-  set: { url: string; questions: number } | null;
-};
-
-export type PracticePart = { label: string; chapters: PracticeChapter[] };
-
-export type PracticeTotals = {
-  chapters: number;
-  multipleChoice: number;
-  review: number;
-  problems: number;
-  exercises: number;
-  /** Questions in the chapters' practice sets. */
-  sets: number;
-};
-
-export type PracticeSection = {
-  id: string;
-  parts: PracticePart[];
-  totals: PracticeTotals;
-};
-
-/** Props of the /practice/<section> pages. */
-export type PracticePageProps = { section: PracticeSection };
-
-/** Props of the /practice page. */
-export type PracticeIndexProps = { sections: PracticeSection[] };
+/** Where the build puts the Worker's copy of the catalog. */
+export const PRACTICE_CATALOG_FILE = "practice.json";
 
 type Doc = {
   id: string;
@@ -66,22 +58,9 @@ type LoadedVersion = { docs: Doc[]; sidebars: Record<string, SidebarItem[]> };
 type DocsContent = { loadedVersions: LoadedVersion[] };
 
 const SECTIONS = ["far", "aud", "reg", "bar", "isc", "tcp"];
-const REVIEW_HEADING = /^##\s+Review Questions\b/;
-
-function countQuestions(file: string): Omit<PracticeChapter, "title" | "url" | "set"> {
-  const lines = readFileSync(file, "utf8").split("\n");
-  const review = lines.findIndex((line) => REVIEW_HEADING.test(line));
-  const counts = { multipleChoice: 0, review: 0, problems: 0, exercises: 0 };
-  for (const found of findQuestions(lines)) {
-    if (found.kind === "multiple-choice") {
-      if (review >= 0 && found.line > review) counts.review++;
-      else counts.multipleChoice++;
-    }
-    if (found.kind === "problem") counts.problems++;
-    if (found.kind === "exercise") counts.exercises++;
-  }
-  return counts;
-}
+const SIMULATIONS_DIR = "simulations";
+const HEADING = /^#{2,6}\s.*\{\/\*\s*#([a-z0-9-]+)\s*\*\/\}\s*$/;
+const SUMMARY_LENGTH = 180;
 
 function docIds(items: SidebarItem[]): string[] {
   return items.flatMap((item) => {
@@ -91,9 +70,71 @@ function docIds(items: SidebarItem[]): string[] {
   });
 }
 
+/** A question's first words, on one line and without markup. */
+function summaryOf(markdown: string): string {
+  const text = plainText(markdown)
+    .replace(/(\*|__)/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (text.length <= SUMMARY_LENGTH) return text;
+  return `${text.slice(0, SUMMARY_LENGTH).replace(/\s+\S*$/, "")}...`;
+}
+
+type SourceQuestion = { id: string; summary: string };
+
+/** The multiple-choice questions of a chapter or a set, under each heading's
+ *  ID, in order. */
+function readQuestions(file: string): Map<string, SourceQuestion[]> {
+  const lines = readFileSync(file, "utf8").split("\n");
+  const found = findQuestions(lines).filter((q) => q.kind === "multiple-choice" && q.id);
+  const groups = new Map<string, SourceQuestion[]>();
+  let group: SourceQuestion[] = [];
+  let next = 0;
+  lines.forEach((line, index) => {
+    const question = found[next];
+    if (question?.line === index) {
+      const stem = lines.slice(index + 1, question.end).join("\n").trim().split(/\n\s*\n/)[0];
+      group.push({ id: question.id as string, summary: summaryOf(stem) });
+      next += 1;
+      return;
+    }
+    const id = HEADING.exec(line)?.[1];
+    if (id) groups.set(id, (group = groups.get(id) ?? []));
+  });
+  return groups;
+}
+
+/** Every simulation, in the order of its files. They are loaded afresh each
+ *  time, so the dev server picks up an edit. */
+async function loadSimulations(siteDir: string): Promise<TbsQuestion[]> {
+  const files = SECTIONS.flatMap((section) => {
+    const dir = path.join(siteDir, SIMULATIONS_DIR, section);
+    return readdirSync(dir)
+      .filter((name) => name.endsWith(".ts"))
+      .sort()
+      .map((name) => path.join(dir, name));
+  });
+  const modules = await Promise.all(
+    files.map(async (file) => (await loadFreshModule(file)) as { simulations?: TbsQuestion[] }),
+  );
+  return modules.flatMap(({ simulations }, i) => {
+    if (!Array.isArray(simulations)) throw new Error(`${files[i]} exports no simulations.`);
+    return simulations;
+  });
+}
+
+const firstText = (question: TbsQuestion): string => {
+  const block = question.body.find((b) => b.kind === "p");
+  return block?.kind === "p" ? block.text : (question.title ?? "");
+};
+
 export default function practicePages(context: LoadContext): Plugin {
+  const { siteDir } = context;
+  let catalog: PracticeCatalog = [];
   return {
     name: "practice-pages",
+
+    getPathsToWatch: () => [`${path.join(siteDir, SIMULATIONS_DIR)}/**/*.ts`],
 
     async allContentLoaded({ allContent, actions }) {
       const plugins = allContent["docusaurus-plugin-content-docs"];
@@ -102,69 +143,110 @@ export default function practicePages(context: LoadContext): Plugin {
       const docs = new Map(version.docs.map((doc) => [doc.id, doc]));
 
       // Each chapter's practice set, by the chapter's uid.
-      const sets = new Map<string, NonNullable<PracticeChapter["set"]>>();
+      const sets = new Map<string, Doc>();
       const practice = (plugins?.practice as DocsContent | undefined)?.loadedVersions[0];
       for (const doc of practice?.docs ?? []) {
         const chapter = doc.frontMatter.chapter;
-        if (typeof chapter !== "string") continue;
-        const file = path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
-        const lines = readFileSync(file, "utf8").split("\n");
-        const questions = findQuestions(lines).filter((q) => q.kind === "multiple-choice").length;
-        sets.set(chapter, { url: doc.permalink, questions });
+        if (typeof chapter === "string") sets.set(chapter, doc);
       }
 
-      const chapter = (id: string): PracticeChapter | null => {
+      // Each chapter's simulations, by the chapter's path.
+      const simulations = new Map<string, TbsQuestion[]>();
+      for (const question of await loadSimulations(siteDir)) {
+        const url = question.reference ?? "";
+        simulations.set(url, [...(simulations.get(url) ?? []), question]);
+      }
+
+      const indexes: Record<string, SectionIndex> = {};
+      const loaders: string[] = [];
+      const work: Promise<unknown>[] = [];
+      const fileOf = (doc: Doc) => path.join(siteDir, doc.source.replace(/^@site\//, ""));
+
+      // A chapter is listed once it has a practice set.
+      const chapterOf = (section: string, id: string): PracticeChapter | null => {
         const doc = docs.get(id);
-        if (!doc || id.endsWith("/index")) return null;
-        const file = path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
-        const relative = path.relative(path.join(context.siteDir, "docs"), file);
-        if (!sectionOf(relative)) return null;
-        const uid = doc.frontMatter.uid;
-        const set = typeof uid === "string" ? sets.get(uid) ?? null : null;
-        return { title: doc.title, url: doc.permalink, ...countQuestions(file), set };
+        const uid = String(doc?.frontMatter.uid);
+        const set = doc && sets.get(uid);
+        if (!doc || !set) return null;
+
+        // Heading by heading, the set's questions and then the chapter's, as
+        // the set's own page has them (src/components/Practice/textbook.tsx).
+        const own = readQuestions(fileOf(set));
+        const mcq: ChapterIndex["mcq"] = [];
+        for (const [heading, textbook] of readQuestions(fileOf(doc))) {
+          for (const { id: q, summary } of own.get(heading) ?? []) mcq.push([q, summary, 0]);
+          for (const { id: q, summary } of textbook) mcq.push([q, summary, 1]);
+        }
+        // A file named after its folder is served at the folder's own address,
+        // which Docusaurus ends with a slash.
+        const url = doc.permalink.replace(/\/$/, "");
+        const tasks = simulations.get(url) ?? [];
+        simulations.delete(url);
+        const tbs: ChapterIndex["tbs"] = tasks.map((task) => [task.id, summaryOf(firstText(task))]);
+        (indexes[section] ??= {})[uid] = { mcq, tbs };
+        work.push(actions.createData(`simulations/${uid}.json`, JSON.stringify(tasks)));
+        loaders.push(
+          `  ${JSON.stringify(uid)}: {\n` +
+            `    set: () => import(${JSON.stringify(set.source)}),\n` +
+            `    chapter: () => import(${JSON.stringify(doc.source)}),\n` +
+            `    simulations: () => import(${JSON.stringify(`./simulations/${uid}.json`)}),\n` +
+            "  },",
+        );
+        const textbook = mcq.filter(([, , fromTextbook]) => fromTextbook).length;
+        return {
+          uid,
+          title: doc.title,
+          url,
+          set: mcq.length - textbook,
+          textbook,
+          tbs: tbs.length,
+        };
       };
 
-      const sections: PracticeSection[] = SECTIONS.map((id) => {
-        const sidebar = version.sidebars[`${id}Sidebar`] ?? [];
-        const parts: PracticePart[] = [];
-        for (const item of sidebar) {
-          if (item.type !== "category") continue;
+      catalog = SECTIONS.map((id) => ({
+        id,
+        parts: (version.sidebars[`${id}Sidebar`] ?? []).flatMap((item): Catalog<PracticeChapter>[number]["parts"] => {
+          if (item.type !== "category") return [];
           const chapters = docIds(item.items as SidebarItem[])
-            .map(chapter)
+            .map((docId) => chapterOf(id, docId))
             .filter((c): c is PracticeChapter => c !== null);
-          if (chapters.length > 0) parts.push({ label: item.label as string, chapters });
-        }
-        const all = parts.flatMap((part) => part.chapters);
-        const sum = (key: keyof Omit<PracticeTotals, "chapters" | "sets">) =>
-          all.reduce((total, c) => total + c[key], 0);
-        return {
-          id,
-          parts,
-          totals: {
-            chapters: all.length,
-            multipleChoice: sum("multipleChoice"),
-            review: sum("review"),
-            problems: sum("problems"),
-            exercises: sum("exercises"),
-            sets: all.reduce((total, c) => total + (c.set?.questions ?? 0), 0),
-          },
-        };
-      });
+          return chapters.length > 0 ? [{ label: item.label as string, chapters }] : [];
+        }),
+      }));
 
-      actions.addRoute({
-        path: "/practice",
-        component: "@site/src/components/Practice/PracticeIndex.tsx",
-        exact: true,
-        props: { sections } satisfies PracticeIndexProps,
-      });
-      for (const section of sections) {
-        actions.addRoute({
-          path: `/practice/${section.id}`,
-          component: "@site/src/components/Practice/PracticeSectionPage.tsx",
-          exact: true,
-          props: { section } satisfies PracticePageProps,
-        });
+      const lost = [...simulations].map(
+        ([url, tasks]) => `${tasks.map((task) => task.id).join(", ")} (${url})`,
+      );
+      if (lost.length > 0) {
+        const message = `These simulations' reference is not the path of a chapter with a practice set: ${lost.join("; ")}`;
+        if (process.env.NODE_ENV === "production") throw new Error(message);
+        console.warn(message);
       }
+
+      for (const [section, index] of Object.entries(indexes)) {
+        work.push(actions.createData(`index/${section}.json`, JSON.stringify(index)));
+      }
+      work.push(actions.createData("loaders.js", `export default {\n${loaders.join("\n")}\n};\n`));
+      const data = await actions.createData("catalog.json", JSON.stringify(catalog));
+      await Promise.all(work);
+
+      const page = (route: string, component: string, props?: Record<string, unknown>) =>
+        actions.addRoute({
+          path: route,
+          component: `@site/src/components/Practice/${component}.tsx`,
+          exact: true,
+          modules: { catalog: data },
+          ...(props ? { props } : {}),
+        });
+      page("/practice", "PracticeIndex");
+      page("/practice/session", "SessionPage");
+      for (const id of SECTIONS) page(`/practice/${id}`, "PracticeSectionPage", { sectionId: id });
+    },
+
+    async postBuild({ outDir }) {
+      const dir = path.join(outDir, ASK_AI_DIR);
+      mkdirSync(dir, { recursive: true });
+      writeFileSync(path.join(dir, PRACTICE_CATALOG_FILE), JSON.stringify(catalog));
     },
   };
 }

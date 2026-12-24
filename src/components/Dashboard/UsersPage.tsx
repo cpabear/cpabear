@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import clsx from "clsx";
 import { RefreshCw, Search } from "lucide-react";
 import { request } from "./api";
-import { Methods, Role, Status, useUserActions, Who } from "./adminActions";
+import { HistoryLink, Methods, Role, Status, useUserActions, Who } from "./adminActions";
 import Shell, { PageHeader, useDashboard } from "./Shell";
 import {
   ADMIN_PAGE_SIZE,
@@ -11,7 +11,7 @@ import {
   type AdminUser,
   type AdminUserList,
 } from "./protocol";
-import { formatDate, Loading, Message, plural, styles, timeAgo } from "./shared";
+import { formatDate, Loading, Message, Pager, plural, styles, Tabs, timeAgo } from "./shared";
 
 // /admin: every reader's account, after Dataslope's admin Users page, but
 // on the page itself rather than in a card. Search by name or email, show
@@ -128,23 +128,15 @@ function Users(): React.JSX.Element {
       </div>
 
       <div className={styles.toolbar}>
-        <div className={styles.tabs} role="tablist" aria-label="Show">
-          {FILTERS.map((f) => (
-            <button
-              key={f.value}
-              type="button"
-              role="tab"
-              aria-selected={filter === f.value}
-              className={clsx(styles.tab, filter === f.value && styles.tabCurrent)}
-              onClick={() => {
-                setFilter(f.value);
-                setPage(0);
-              }}
-            >
-              {f.label}
-            </button>
-          ))}
-        </div>
+        <Tabs
+          label="Show"
+          options={FILTERS}
+          value={filter}
+          onChange={(next) => {
+            setFilter(next);
+            setPage(0);
+          }}
+        />
         <span className={clsx(styles.count, styles.toolbarEnd)}>{list ? countText : null}</span>
       </div>
 
@@ -194,7 +186,14 @@ function Users(): React.JSX.Element {
                       <Status user={user} />
                     </td>
                     <td className={clsx(styles.nowrap, styles.quiet)}>{formatDate(user.createdAt)}</td>
-                    <td className={clsx(styles.nowrap, styles.quiet)}>{timeAgo(user.lastActiveAt)}</td>
+                    <td className={clsx(styles.nowrap, styles.quiet)}>
+                      {timeAgo(user.lastActiveAt)}
+                      <div className={styles.historyLink}>
+                        <HistoryLink user={user}>
+                          {user.history > 0 ? plural(user.history, "entry", "entries") : "No history"}
+                        </HistoryLink>
+                      </div>
+                    </td>
                     <td className={clsx(styles.alignRight, styles.numeric)}>
                       {user.questions.toLocaleString()}
                     </td>
@@ -220,6 +219,9 @@ function Users(): React.JSX.Element {
                       : "Not active yet"}
                   </span>
                   <span>{plural(user.questions, "question")}</span>
+                  <HistoryLink user={user}>
+                    {plural(user.history, "history entry", "history entries")}
+                  </HistoryLink>
                 </span>
                 <span className={styles.actions}>
                   {actions(user)}
@@ -229,31 +231,13 @@ function Users(): React.JSX.Element {
             ))}
           </ul>
 
-          {pages > 1 ? (
-            <nav className={styles.pager} aria-label="Pages of accounts">
-              <span className={styles.count}>
-                Page {page + 1} of {pages}
-              </span>
-              <span className={styles.pagerButtons}>
-                <button
-                  type="button"
-                  className={styles.button}
-                  disabled={page === 0 || loading}
-                  onClick={() => setPage((p) => p - 1)}
-                >
-                  Previous
-                </button>
-                <button
-                  type="button"
-                  className={styles.button}
-                  disabled={page >= pages - 1 || loading}
-                  onClick={() => setPage((p) => p + 1)}
-                >
-                  Next
-                </button>
-              </span>
-            </nav>
-          ) : null}
+          <Pager
+            page={page}
+            pages={pages}
+            busy={loading}
+            label="Pages of accounts"
+            onChange={setPage}
+          />
         </div>
       )}
 

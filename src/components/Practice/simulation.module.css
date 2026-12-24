@@ -1,0 +1,410 @@
+/* A task-based simulation in the CPA Bear view (Simulation.tsx), set like the
+   book's multiple-choice questions (src/components/MultipleChoice): Inter, a
+   little smaller than chapter text, with no card or fill. Sizes are in em, so
+   they follow the reader's text size. */
+
+.simulation {
+  --sim-quiet: var(--ifm-color-emphasis-700);
+  --sim-rule: color-mix(in srgb, var(--ifm-font-color-base) 12%, transparent);
+  --sim-field: color-mix(in srgb, var(--ifm-font-color-base) 28%, transparent);
+  margin: 2.5em 0 3em;
+  font-family: var(--ifm-font-family-base);
+  font-size: calc(1em * 15.4 / 17);
+  line-height: 1.6;
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+:global([data-theme="dark"]) .simulation {
+  --sim-quiet: var(--ifm-color-gray-600);
+}
+
+.header {
+  display: flex;
+  gap: 0.75em;
+  align-items: center;
+}
+
+.badge {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  color: var(--ifm-color-primary);
+  font-size: 0.8667em; /* as a multiple-choice question's */
+  font-weight: 600;
+}
+
+.badge svg {
+  width: 1em;
+  height: 1em;
+}
+
+.rule {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, var(--cpab-link-accent), transparent);
+}
+
+/* Under the label's text, as on a multiple-choice question. */
+.simulation .id {
+  margin: 1px 0 1.25em calc(1em * 0.8667 / 0.8 + 5px);
+  color: var(--cpab-question-id);
+  font-size: 0.8em;
+  font-weight: 500;
+  user-select: all;
+}
+
+/* Exhibits fold open above the task. */
+.simulation .exhibitsLabel {
+  margin: 0 0 0.4em;
+  font-weight: 600;
+}
+
+.exhibits {
+  margin: 0 0 1.5em;
+  border-top: 1px solid var(--sim-rule);
+}
+
+.simulation .exhibit {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--sim-rule);
+  background: none;
+  color: inherit;
+}
+
+.exhibit summary {
+  display: flex;
+  gap: 0.5em;
+  align-items: center;
+  padding: 0.55em 0;
+  font-weight: 500;
+  list-style: none;
+  cursor: pointer;
+}
+
+.exhibit summary::-webkit-details-marker {
+  display: none;
+}
+
+.exhibit summary svg {
+  flex: none;
+  color: var(--sim-quiet);
+  transition: transform 150ms;
+}
+
+.exhibit[open] summary svg {
+  transform: rotate(90deg);
+}
+
+.document {
+  padding: 0.25em 0 0.75em 1.6em;
+}
+
+.paragraph {
+  margin-bottom: var(--ifm-leading);
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.15em 1em;
+  margin-bottom: var(--ifm-leading);
+}
+
+.fields dt {
+  font-weight: 600;
+}
+
+.fields dd {
+  margin: 0;
+}
+
+/* Responses */
+
+.scroll {
+  overflow-x: auto;
+  margin-bottom: var(--ifm-leading);
+}
+
+/* Over the chapters' table rules (custom.css). */
+.simulation table.grid {
+  display: table;
+  width: 100%;
+  margin: 0;
+  table-layout: fixed;
+}
+
+.numbers {
+  width: 1.8em;
+}
+
+.amount {
+  width: 8.5em;
+}
+
+.simulation .grid tr > * {
+  padding: 0.45em 0.6em;
+  border: 0;
+  border-bottom: 1px solid var(--sim-rule);
+  background: none;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.simulation .grid tr.letters > *,
+.simulation .grid td.letters {
+  padding: 0.1em 0.6em;
+  color: var(--sim-quiet);
+  font-size: 0.8em;
+}
+
+.simulation .grid td.letters {
+  padding: 0;
+}
+
+.response > span {
+  display: flex;
+  gap: 0.5em;
+  align-items: center;
+}
+
+.field {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 2.3em;
+  padding: 0 0.6em;
+  border: 1px solid var(--sim-field);
+  border-radius: 0.375em;
+  background: var(--cpab-page-background);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  text-overflow: ellipsis;
+}
+
+.number {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.field:focus-visible {
+  border-color: var(--cpab-link-accent);
+  outline: 2px solid var(--ifm-link-color);
+  outline-offset: 0;
+}
+
+.field:disabled {
+  border-color: transparent;
+  background: color-mix(in srgb, var(--ifm-font-color-base) 5%, transparent);
+  opacity: 1;
+}
+
+.mark {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 1.2em;
+  height: 1.2em;
+  border-radius: 50%;
+  vertical-align: -0.2em;
+}
+
+.mark svg {
+  width: 0.75em;
+  height: 0.75em;
+}
+
+.markRight {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.markWrong {
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
+}
+
+/* A passage of a document to revise. */
+.passage {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-bottom: 1.5px dashed var(--cpab-link-accent);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.passageDone {
+  border-bottom-style: solid;
+  font-weight: 600;
+}
+
+.passage:disabled {
+  cursor: default;
+}
+
+.passage + .mark {
+  margin-left: 0.3em;
+}
+
+.choices {
+  display: block;
+  margin: 0.5em 0 0.75em;
+  padding-left: 1em;
+  border-left: 2px solid var(--cpab-link-accent);
+}
+
+.choices label,
+.none {
+  display: flex;
+  gap: 0.6em;
+  align-items: baseline;
+  padding: 0.25em 0;
+  cursor: pointer;
+}
+
+.choices input,
+.none input {
+  flex: none;
+  accent-color: var(--cpab-link-accent);
+}
+
+.journal {
+  margin-bottom: var(--ifm-leading);
+}
+
+.journal .scroll {
+  margin-bottom: 0.5em;
+}
+
+/* Answers */
+
+.check {
+  padding: 0.55em 1.2em;
+  border: 0;
+  border-radius: 1.5em;
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-green);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .check:hover {
+    background: color-mix(in srgb, var(--cpab-link-accent) 88%, #000000);
+  }
+}
+
+.simulation .score {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 1.25em;
+  align-items: center;
+  margin: 1.5em 0 1em;
+  font-weight: 600;
+}
+
+.again {
+  display: inline-flex;
+  gap: 0.35em;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 0.9em;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.again:hover {
+  color: var(--sim-quiet);
+}
+
+.simulation .key {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.key li {
+  position: relative;
+  margin: 0;
+  padding: 0.75em 0 0.75em 2em;
+  border-top: 1px solid var(--sim-rule);
+}
+
+.key li > .mark {
+  position: absolute;
+  top: 0.95em;
+  left: 0;
+}
+
+.key p {
+  margin: 0;
+}
+
+.address,
+.original {
+  margin-right: 0.6em;
+  color: var(--sim-quiet);
+}
+
+.original {
+  display: block;
+  margin-right: 0;
+  text-decoration: line-through;
+}
+
+.simulation table.entry {
+  display: table;
+  margin: 0.5em 0;
+}
+
+.simulation .entry tr > * {
+  padding: 0.15em 1.5em 0.15em 0;
+  border: 0;
+  text-align: left;
+}
+
+.simulation .entry tr > :not(:first-child) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .document {
+    padding-left: 0;
+  }
+
+  .numbers {
+    width: 1.4em;
+  }
+
+  .amount {
+    width: 6.5em;
+  }
+
+  .simulation .grid tr > * {
+    padding: 0.4em 0.3em;
+  }
+
+  .field {
+    /* A smaller size makes a phone zoom in on the field. */
+    font-size: 16px;
+    padding: 0 0.35em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exhibit summary svg {
+    transition: none;
+  }
+}

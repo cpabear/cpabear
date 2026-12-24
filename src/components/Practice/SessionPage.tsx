@@ -1,0 +1,185 @@
+import React, {
+  Suspense,
+  lazy,
+  useCallback,
+  useEffect,
+  useMemo,
+  useState,
+} from "react";
+import { createPortal } from "react-dom";
+import Layout from "@theme/Layout";
+import Head from "@docusaurus/Head";
+import Link from "@docusaurus/Link";
+import useIsBrowser from "@docusaurus/useIsBrowser";
+import { useHistory, useLocation } from "@docusaurus/router";
+import { HtmlClassNameProvider } from "@docusaurus/theme-common";
+import { durationOf } from "@site/src/components/Exam/types";
+import { examSection } from "@site/src/components/sections";
+import { indexes } from "./data";
+import { useExamScreen } from "./examScreen";
+import { useQuestionStore } from "./questionStore";
+import { usePracticeRecord } from "./record";
+import {
+  readSession,
+  sessionExam,
+  sessionItems,
+  type PracticeCatalog,
+  type Session,
+  type SessionItem,
+} from "./session";
+import SessionBook from "./SessionBook";
+import { setPracticeView, showExam, usePracticeView } from "./settings";
+import styles from "./pages.module.css";
+
+/** The exam's screen loads with the first test the reader opens in it. */
+const ExamShell = lazy(() => import("@site/src/components/Exam/ExamShell"));
+
+/** How many questions ahead of the reader's to load. */
+const AHEAD = 4;
+
+/**
+ * /practice/session: questions drawn from the chapters its address names
+ * (session.ts), in the exam view or the CPA Bear view, as a chapter's practice
+ * set is (PracticeSet.tsx). A session can hold a whole exam section, so its
+ * questions load chapter by chapter as the reader nears them.
+ */
+export default function SessionPage({ catalog }: { catalog: PracticeCatalog }): React.JSX.Element {
+  const isBrowser = useIsBrowser();
+  const { search } = useLocation();
+  // The static page has no query, and neither may the first render over it.
+  const session = useMemo(
+    () => (isBrowser ? readSession(catalog, search) : null),
+    [catalog, isBrowser, search],
+  );
+  return (
+    // The class that marks the practice sets' pages, which the reader settings
+    // and the script in the head look for.
+    <HtmlClassNameProvider className="plugin-id-practice">
+      <Layout
+        title={session?.title ?? "Practice session"}
+        description="Practice questions for the CPA exam."
+        noFooter
+      >
+        <Head>
+          <meta name="robots" content="noindex, nofollow" />
+        </Head>
+        <main className={styles.session} data-pagefind-ignore="all">
+          {!isBrowser ? null : session ? (
+            <PracticeSession key={session.url} session={session} />
+          ) : (
+            <Nothing />
+          )}
+        </main>
+      </Layout>
+    </HtmlClassNameProvider>
+  );
+}
+
+/** An address that names no chapter, or a choice with no questions in it. */
+function Nothing(): React.JSX.Element {
+  useEffect(() => showExam(false), []);
+  return (
+    <div className={styles.message}>
+      <h1>Nothing to practice here</h1>
+      <p>
+        This address has no questions in it. <Link to="/practice">Choose what to practice</Link>.
+      </p>
+    </div>
+  );
+}
+
+function PracticeSession({ session }: { session: Session }): React.JSX.Element {
+  const history = useHistory();
+  const [items, setItems] = useState<SessionItem[] | null>(null);
+  const [lost, setLost] = useState(false);
+  useEffect(() => {
+    let current = true;
+    const exams = session.picks.map((pick) => pick.exam);
+    Promise.all(exams.map(async (exam) => [exam, await indexes.load(exam)] as const)).then(
+      (loaded) => current && setItems(sessionItems(session, new Map(loaded))),
+      () => current && setLost(true),
+    );
+    return () => {
+      current = false;
+    };
+  }, [session]);
+
+  const { questions, request, failed, reader } = useQuestionStore(session.options);
+  const exam = useMemo(
+    () =>
+      items?.length ? { title: session.title, durationSeconds: durationOf(items), items } : null,
+    [items, session.title],
+  );
+  const total = useMemo(() => {
+    if (!items?.length) return null;
+    const tbs = items.filter((item) => item.kind === "tbs").length;
+    return { mcq: items.length - tbs, tbs };
+  }, [items]);
+  const record = usePracticeRecord(session.url, total);
+
+  /** The question the page goes to, coming back from the exam view. */
+  const [target, setTarget] = useState<string | null>(null);
+  const screen = useExamScreen({
+    loading: items === null && !lost,
+    hasTest: exam !== null,
+    showQuestion: setTarget,
+  });
+  const { onQuestionChange: remember } = screen;
+  const onQuestionChange = useCallback(
+    (id: string) => {
+      remember(id);
+      const at = items?.findIndex((item) => item.id === id) ?? -1;
+      const near = items?.slice(Math.max(at - 1, 0), at + 1 + AHEAD) ?? [];
+      request(near.map((item) => item.chapter));
+    },
+    [items, remember, request],
+  );
+  const questionOf = useCallback((id: string) => questions.get(id)?.exam ?? null, [questions]);
+
+  // The page is made once the reader opens it, and stays, with its answers.
+  const view = usePracticeView();
+  const [bookOpened, setBookOpened] = useState(false);
+  if (view === "book" && !bookOpened) setBookOpened(true);
+
+  if (items?.length === 0) return <Nothing />;
+  return (
+    <>
+      {lost ? (
+        <div className={styles.message}>
+          <p role="alert">The questions could not be loaded. Try reloading the page.</p>
+        </div>
+      ) : null}
+      {bookOpened && items && total ? (
+        <SessionBook
+          session={session}
+          items={items}
+          total={total}
+          questions={questions}
+          request={request}
+          failed={failed}
+          target={target}
+          testOpened={screen.opened}
+          onResult={record}
+        />
+      ) : null}
+      {reader}
+      {screen.opened && exam
+        ? createPortal(
+            <Suspense fallback={null}>
+              <ExamShell
+                exam={exam}
+                questionOf={questionOf}
+                failed={failed}
+                visible={screen.shown}
+                onQuestionChange={onQuestionChange}
+                onResult={record}
+                onSwitchView={() => setPracticeView("book")}
+                onClose={() => history.push(examSection(sessionExam(session)).practice)}
+              />
+            </Suspense>,
+            document.body,
+          )
+        : null}
+    </>
+  );
+}

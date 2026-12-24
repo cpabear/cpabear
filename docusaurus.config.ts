@@ -13,6 +13,7 @@ import illustrationStyles from "./plugins/illustration-styles";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
 import remarkPracticeAnswers from "./plugins/remark-practice-answers";
+import remarkPracticeSet from "./plugins/remark-practice-set";
 import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
@@ -29,7 +30,9 @@ const repository = "https://github.com/cpabear/cpabear";
 // Sets" in AGENTS.md). They are docs pages like the chapters, so Ask AI
 // and the reader settings work on them, with sidebars made from the
 // book's (sidebars-practice.ts). Each question is labeled "Question 1",
-// "Question 2", ... through its set. Left out until practice/ exists.
+// "Question 2", ... through its set. remarkPracticeSet wraps the set, so it
+// can show as a test on a screen like the exam's. Left out until practice/
+// exists.
 const practiceSets: PluginConfig = [
   "@docusaurus/plugin-content-docs",
   {
@@ -43,10 +46,15 @@ const practiceSets: PluginConfig = [
       remarkMath,
       [remarkMultipleChoice, { label: "Question" }],
       remarkQuestionIds,
+      remarkPracticeSet,
     ],
     rehypePlugins: [rehypeKatex],
   },
 ];
+
+// The stylesheets of the exam view: its own, and its typefaces.
+const isExamStyle = (module: { identifier(): string }): boolean =>
+  /[\\/](components[\\/]Exam|@fontsource)[\\/]/.test(module.identifier());
 
 const config: Config = {
   title: "CPA Bear",
@@ -166,7 +174,10 @@ const config: Config = {
     // Apply the reader's saved text size, question setting, and Ask AI
     // setting before the page paints, so chapter text does not jump and
     // hidden buttons do not flash after hydration. Keep the keys and values
-    // in sync with src/components/ReaderSettings.
+    // in sync with src/components/ReaderSettings. On a practice set (its
+    // docs plugin is a class on <html>), hide the page when it is about to
+    // open in the exam view; keep that in sync with
+    // src/components/Practice/settings.ts.
     {
       tagName: "script",
       attributes: {},
@@ -180,6 +191,9 @@ const config: Config = {
         "document.documentElement.setAttribute('data-questions','hidden');}" +
         "if(localStorage.getItem('cpabear-ask-ai')==='off'){" +
         "document.documentElement.setAttribute('data-ask-ai','off');}" +
+        "if(document.documentElement.classList.contains('plugin-id-practice')&&" +
+        "localStorage.getItem('cpabear-practice-view')!=='book'){" +
+        "document.documentElement.setAttribute('data-practice-view','exam');}" +
         "}catch(e){}})();",
     },
   ],
@@ -211,6 +225,22 @@ const config: Config = {
     // /dev/illustration-styles: sample illustration styles, for choosing one
     // for the book's pictures.
     illustrationStyles,
+    // The exam view's stylesheets (src/components/Exam) load with its code.
+    // Docusaurus puts every other stylesheet in one file, which each page
+    // loads, and these would add about a quarter to it.
+    () => ({
+      name: "exam-styles",
+      configureWebpack(_config, isServer) {
+        if (isServer || process.env.NODE_ENV !== "production") return;
+        return {
+          optimization: {
+            splitChunks: {
+              cacheGroups: { styles: { test: (module: { identifier(): string }) => !isExamStyle(module) } },
+            },
+          },
+        } as object;
+      },
+    }),
     // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
     // running under `npx wrangler dev` on port 8787, and /ask-ai-context
     // (the book's text for Ask AI, from the last build), which only the
@@ -371,10 +401,12 @@ const config: Config = {
       },
       links: [
         {
-          title: "Book",
+          title: "Study",
           items: [
+            { label: "Textbook", to: "/textbook" },
+            { label: "Practice", to: "/practice" },
+            { label: "Flashcards", to: "/flashcards" },
             { label: "CPA Exam Blueprints 2027", to: "/blueprint/2027" },
-            { label: "Changelog", to: "/changelog" },
             { label: "Find a question", to: "/question" },
           ],
         },
@@ -382,6 +414,7 @@ const config: Config = {
           title: "Project",
           items: [
             { label: "About", to: "/about" },
+            { label: "Changelog", to: "/changelog" },
             { label: "License", to: "/license" },
             { label: "Brand guidelines", to: "/brand" },
             { label: "GitHub", href: repository },
