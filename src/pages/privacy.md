@@ -12,7 +12,6 @@ This policy covers cpabear.com and the services behind it, such as accounts and 
 - **You can use the book without an account.** We then keep nothing about you on our servers. Your settings stay in your browser.
 - **With an account, we save your study data:** the chapters you open, how your practice goes, and what you ask Ask AI.
 - **We use study data to run CPA Bear, to improve it, and for research** on how people study for the CPA exam. What we publish never identifies you.
-- **We do not sell your data or show ads,** and we do not track you on other sites.
 - **You are in control.** You can pause or clear your history, and delete your account and everything tied to it, from your [account page](/account).
 
 ## What we collect
