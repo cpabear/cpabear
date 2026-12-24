@@ -598,6 +598,8 @@
 /* Tables follow the chapter's rules: 1px lines in the text color between
    rows and columns, no fills, no outer side rules. Wide ones scroll. */
 .tableWrap {
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-head-background: transparent;
   margin: 0 0 0.85em;
   overflow-x: auto;
 }
@@ -638,6 +640,7 @@
 .tableWrap th {
   font-family: var(--ifm-font-family-base);
   font-weight: 600;
+  text-align: left;
   vertical-align: bottom;
 }
 
