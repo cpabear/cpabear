@@ -219,10 +219,13 @@
   position: relative;
 }
 
+/* Archivo Expanded, loaded by index.tsx. */
 .code {
-  font-size: 1.9em;
+  margin-left: -0.03em;
+  font-family: Archivo, var(--ifm-font-family-base);
+  font-size: 1.74em;
+  font-stretch: 125%;
   font-weight: 600;
-  letter-spacing: -0.01em;
   line-height: 1;
 }
 
