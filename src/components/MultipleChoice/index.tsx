@@ -8,6 +8,7 @@ import React, {
 import { Check, RotateCcw, ScrollText, X } from "lucide-react";
 import AskAIButton from "@site/src/components/AskAI/AskAIButton";
 import { reportAnswer } from "@site/src/components/AskAI/store";
+import { noteAnswer } from "@site/src/components/SiteData/collect";
 import { InlinePresets } from "./AskMore";
 import { readParts, type Option } from "./parts";
 import styles from "./styles.module.css";
@@ -98,6 +99,7 @@ export default function MultipleChoice({
     if (submitted) return;
     setSelected(index);
     setSubmitted(true);
+    if (id) noteAnswer(id, index);
     onAnswer?.(Boolean(options[index].correct));
   };
 

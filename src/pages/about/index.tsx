@@ -99,8 +99,8 @@ export default function About(): React.JSX.Element {
             Everything on CPA Bear is free today, though we may add paid features later. You can
             read every chapter and answer every question without an account. A free account
             lets you ask Ask AI your own questions and keeps a history of what you read and how your
-            practice went. We use that data, and may use data about how people without an account use
-            the site, to run and improve CPA Bear and for research; the{" "}
+            practice went. We use that data, and data about how people use the site with or without
+            an account, to run and improve CPA Bear and for research; the{" "}
             <Link to="/privacy">Privacy Policy</Link> says how.
           </p>
           <p>

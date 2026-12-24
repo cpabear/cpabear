@@ -103,7 +103,7 @@ export default function AuthPage({ mode }: { mode: AuthMode }): React.JSX.Elemen
       <Head>
         <meta name="robots" content="noindex, nofollow" />
       </Head>
-      <main className={styles.page} data-pagefind-ignore="all">
+      <main className={styles.page} data-auth-page="" data-pagefind-ignore="all">
         <div className={styles.themeToggle}>
           <ThemePill />
         </div>
@@ -137,7 +137,9 @@ export default function AuthPage({ mode }: { mode: AuthMode }): React.JSX.Elemen
               By continuing, you agree to the <Link to="/terms">Terms of Service</Link> and
               the <Link to="/privacy">Privacy Policy</Link>. We save your {ASK_AI_NAME} chats
               and your study history to run and improve CPA Bear and for research. You can
-              pause or clear your history. The book itself needs no account.
+              pause or clear your history. Your{" "}
+              <button type="button" data-privacy-choices="">privacy choices</button> cover other
+              data about how you use the site. The book itself needs no account.
             </p>
           ) : null}
         </div>

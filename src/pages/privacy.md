@@ -10,28 +10,37 @@ Last updated: December 24, 2026
 
 This policy covers cpabear.com and the services behind it, such as accounts and Ask AI. "We" is CPA Bear, the project that runs the site. The short version:
 
-- **You can use the book without an account.** We may still collect data about how you use the site, but not your name or email address.
+- **You can use the book without an account.** We still collect a little data about how you use the site, but not your name or email address. In the European Economic Area and the United Kingdom, we ask you first. Anywhere, you can turn it off in <button type="button" data-privacy-choices="">Privacy choices</button>.
 - **With an account, we save your study data:** the chapters you open, how your practice goes, and what you ask Ask AI.
 - **We use this data to run CPA Bear, to improve it, and for research** on how people study for the CPA exam. What we publish never identifies you.
 - **With an account, you are in control.** You can pause or clear your history, and delete your account and everything tied to it, from your [account page](/account).
 
 ## What we collect
 
-### If you do not have an account
+### How you use the site
 
-We may collect data about how you use the site, such as:
+Whether or not you have an account, we collect:
 
-- the chapters, practice, and flashcards you open, and how long you stay on them;
-- the questions you answer, the choices you pick, and how many you get right;
-- the Ask AI answers you read;
-- how you set up the site, such as the text size, light or dark mode, and which side the Ask AI panel is on and how wide it is;
-- your type of device and browser, and the size of your screen.
+- the textbook, practice, and flashcard pages you open, and how long you use them;
+- your first answer to each multiple-choice question during a visit, and whether it is right;
+- how you set up the site: the text size, light or dark mode, the width of your window, and whether you open the Ask AI panel, which side it is on, and how wide you make it;
+- whether you are on a phone, a tablet, or a computer.
 
-We use this data to improve CPA Bear and for research. For example, if most people make the Ask AI panel wider, we can change the width it starts with. The data does not include your name or email address, which we do not have.
+We use this data to improve CPA Bear and for research. For example, if most people make the Ask AI panel wider, we can change the width it starts with.
 
-Your browser also keeps a few things on your device: your reader settings, your practice and flashcard options, where you like the Ask AI panel and how wide, how many of its saved answers you have read today, and, until you close the tab, your chat and a practice test you stepped away from. Clearing your browser's data for cpabear.com removes them from your device.
+If you are signed in, we keep this data with your account. If you are not, it does not include your name or email address, which we do not have, and nothing in it ties one visit to the next. Either way, we do not keep your IP address or your country with it.
 
-Like any website, ours receives your IP address and browser type with each request. Our host, Cloudflare, uses them to deliver pages and block attacks.
+**You choose.** In the European Economic Area and the United Kingdom, we ask you first and collect none of this until you allow it. Elsewhere, we collect it unless you turn it off or your browser sends a [Global Privacy Control](https://globalprivacycontrol.org/) signal. Wherever you are, you can allow or decline each use, improving CPA Bear and research, at any time in <button type="button" data-privacy-choices="">Privacy choices</button>, which is also at the foot of most pages.
+
+Turning a use off also takes it off the data we collected earlier in the same visit and, if you are signed in, off all of this data that we keep with your account. We delete whatever is left with no use. Your browser keeps your choice, so make it in each browser you use. Where we ask first, we ask again after about six months. If we want to collect more than this list, we will change it here first, and ask again where we have to.
+
+To show what people agreed to, we keep a record of each choice: what you allowed, when, whether we had to ask first, and a random ID that your browser also keeps. The record is not tied to your account.
+
+### On your device, and with each request
+
+Your browser keeps a few things on your device: your reader settings, your practice and flashcard options, your privacy choices, where you like the Ask AI panel and how wide, how many of its saved answers you have read today, and, until you close the tab, your chat and a practice test you stepped away from. Clearing your browser's data for cpabear.com removes them from your device.
+
+Like any website, ours receives your IP address and browser type with each request. Our host, Cloudflare, uses them to deliver pages and block attacks. We use the country that Cloudflare works out from your IP address to tell whether we have to ask you first, and the address itself to limit how much data one address can send, and we keep neither for this.
 
 ### If you create an account
 
@@ -43,14 +52,12 @@ Like any website, ours receives your IP address and browser type with each reque
 
 While you are signed in, we save:
 
-- **Your history.** Each chapter you stay on for a few seconds, and each run of practice: the questions it drew from, how many you answered, and how many you got right. We do not save which choice you picked on each question, except as part of a question to Ask AI.
+- **Your history.** Each chapter you stay on for a few seconds, and each run of practice: the questions it drew from, how many you answered, and how many you got right. Your history does not hold which choice you picked on each question.
 - **Your Ask AI chats.** Your questions, the answers, and what came with each question so that Ask AI could answer it: the page, section, practice questions, or flashcard on your screen, and the choice you picked or the responses you entered. We also save which AI model answered, how long it took, and how much text it read and wrote.
 - **Your ratings** of answers, with any reason or comment you add.
 - **How many questions you ask each day,** for the daily limit.
 
-Your history leaves out the flashcards you study.
-
-We may also collect the same data about how you use the site as we do from people without an account.
+Your history leaves out the flashcards you study. All of this is apart from the data about how you use the site, described above, which you can turn off.
 
 ### Payments
 
@@ -66,7 +73,7 @@ These rules hold for research:
 
 - We publish only totals and statistics, or examples with everything that could identify you taken out. We never publish your name, your email address, or a history that could be traced to you.
 - We do not give researchers outside CPA Bear data that identifies you.
-- You can keep your data out of research at any time and go on using your account as before. Write to us at the address below.
+- You can keep your data out of research at any time and go on using CPA Bear as before. For the data about how you use the site, use <button type="button" data-privacy-choices="">Privacy choices</button>. For your history, chats, and ratings, write to us at the address below.
 
 We do not use your data to make decisions about you, such as whether you are ready for the exam or qualified for a job. If we ever want to use data we already have for a purpose this policy does not cover, we will ask you first.
 
@@ -85,17 +92,18 @@ We may also disclose data when the law requires it, or to protect people or the 
 
 ## Cookies
 
-We set cookies only to sign you in and keep you signed in. The site works the same way whether or not your browser sends a "Do Not Track" signal.
+We set cookies only to sign you in and keep you signed in. Your settings and your privacy choices are kept in your browser's storage instead, and we send none of them to other companies. The site does not respond to the older "Do Not Track" signal, but it does respond to Global Privacy Control, as described above.
 
 ## How long we keep it
 
 - **History:** 60 days, and no more than your latest 1,000 entries.
 - **Ask AI chats, ratings, and daily counts:** until you delete your account.
 - **Your account:** until you delete it.
-- **Data about how people use the site without an account:** for as long as it helps us improve CPA Bear or do research.
+- **Data about how you use the site:** two years, unless you turn it off or delete your account first, as described above.
+- **Records of your privacy choices:** two and a half years.
 - **Sign-in sessions:** they expire after 30 days without a visit.
 
-When you delete your account, we delete all of this at once. Copies in our database's backups go within 30 days. We may keep totals and statistics, which no longer say anything about you.
+When you delete your account, we delete everything kept with it at once. Copies in our database's backups go within 30 days. We may keep totals and statistics, which no longer say anything about you.
 
 ## Your choices
 
@@ -106,11 +114,13 @@ From your [account page](/account) and your [history](/account/history), you can
 - disconnect Google or GitHub;
 - delete your account.
 
+With or without an account, you can turn the data about how you use the site on or off in <button type="button" data-privacy-choices="">Privacy choices</button>.
+
 To get a copy of your data, correct it, delete a chat, keep your data out of research, or object to another use of it, write to us. We will answer within 30 days, and we will not treat you differently for asking. We may first ask you to show that the account is yours, usually by writing from its email address.
 
-If you use CPA Bear without an account, we usually cannot tell which data came from you, so we may not be able to find it, delete it, or keep it out of research for you.
+If you use CPA Bear without an account, we usually cannot tell which data came from you, so we may not be able to find it, delete it, or keep it out of research for you after your visit ends.
 
-Depending on where you live, such as the European Economic Area, the United Kingdom, or California, the law may give you these rights and others, including the right to complain to your data protection authority. Where the law asks for a legal basis, ours are these: we need your account and study data to provide what you signed up for, and we have a legitimate interest in keeping the site secure, improving it, and doing the research described above. Where the law requires us to ask before we collect something, we will ask you first.
+Depending on where you live, such as the European Economic Area, the United Kingdom, or California, the law may give you these rights and others, including the right to complain to your data protection authority. Where the law asks for a legal basis, ours are these: we need your account and study data to provide what you signed up for, and we have a legitimate interest in keeping the site secure, improving it, and doing the research described above. For the data about how you use the site, our basis is your consent wherever we ask you first. You can withdraw it at any time, as easily as you gave it, and that does not affect what we did with the data before.
 
 ## Where it is stored
 

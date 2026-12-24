@@ -26,7 +26,8 @@
     { "pattern": "www.cpabear.com", "custom_domain": true }
   ],
   "workers_dev": false,
-  // Sign-in accounts, chat messages, ratings, and daily question counts.
+  // Sign-in accounts, chat messages, ratings, daily question counts, history,
+  // and data about how people use the site.
   // The schema is the SQL in migrations/ (see "Ask AI" in AGENTS.md).
   "d1_databases": [
     {
@@ -48,8 +49,16 @@
     "OAUTH_PROXY_URL": "https://cpabear.com",
     // The sender of verification and password reset emails, on the domain
     // onboarded to Cloudflare Email Service.
-    "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>"
+    "EMAIL_FROM": "CPA Bear Book <no-reply@cpabear.com>",
+    // Keeps data about how people use the site (worker/siteData.ts). Previews
+    // leave it out, so that they add nothing to the shared database.
+    "SITE_DATA": "on"
   },
+  // Requests with that data from one address: at most 60 a minute. Workers in
+  // the account that share a namespace ID share its counts.
+  "ratelimits": [
+    { "name": "SITE_DATA_LIMIT", "namespace_id": "261224", "simple": { "limit": 60, "period": 60 } }
+  ],
   // Verification and password reset emails, through Cloudflare Email
   // Service (worker/email.ts). The domain is onboarded in the dashboard:
   // Compute, Email Service, Email Sending.

@@ -1144,6 +1144,30 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
   }
 }
 
+/* A button that opens the reader's privacy choices
+   (src/components/SiteData/consent.ts) reads as a link: in the footer, like
+   the links around it, and in the privacy policy, like a link in the text. */
+button[data-privacy-choices] {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.legal-page button[data-privacy-choices] {
+  color: var(--ifm-link-color);
+  text-decoration: underline;
+  text-decoration-color: var(--cpab-link-underline);
+  text-underline-offset: 0.15em;
+}
+
+.legal-page button[data-privacy-choices]:hover {
+  color: var(--ifm-link-hover-color);
+}
+
 /* The exam view of a practice set (src/components/Practice/settings.ts) fills the
    window in place of the site. Until its code has loaded, the page shows the
    bands of its screen: the ribbon, the toolbar over its rule, and the gray

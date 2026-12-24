@@ -9,6 +9,7 @@ import {
   useState,
 } from "react";
 
+import { noteAnswer } from "@site/src/components/SiteData/collect";
 import { CalculatorWindow } from "./components/Calculator";
 import { FloatingWindow } from "./components/FloatingWindow";
 import { HeaderRibbon } from "./components/HeaderRibbon";
@@ -191,6 +192,7 @@ export default function ExamShell(props: ExamShellProps) {
   const pick = (questionId: string, choiceId: string) => {
     dispatch({ type: "answer", questionId, choiceId });
     if (question?.kind === "mcq") {
+      noteAnswer(questionId, Number(choiceId));
       const correct = choiceId === question.answer ? 1 : 0;
       onResult?.({ questionId, kind: "mcq", correct, total: 1 });
     }
