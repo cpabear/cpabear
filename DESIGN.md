@@ -108,12 +108,12 @@ The six exam sections have no colors of their own. A section goes by its code, i
 
 #### Book covers
 
-The six books on `/textbook` (`src/components/Bookshelf`) are bound in one gray cloth, pale in light mode and slate in dark mode. Each cover has a pattern of its own (`CoverPattern.tsx`), quiet geometric tiles like the pattern bands', in the ink color at 5.5% opacity: quarter discs for FAR, rings for AUD, half discs for REG, triangles for BAR, arcs for ISC, and leaves for TCP.
+The six books on `/textbook` (`src/components/Bookshelf`) are bound in one gray cloth, very pale in light mode and dark slate in dark mode. The bear moves down when a name takes three lines, so it always has room above it. Each cover has a pattern of its own (`CoverPattern.tsx`), quiet geometric tiles like the pattern bands', in the ink color at 5.5% opacity: quarter discs for FAR, rings for AUD, half discs for REG, triangles for BAR, arcs for ISC, and leaves for TCP.
 
 | | Light | Dark | Variable |
 |---|---|---|---|
-| Cover | `#e8eaec` | `#5d636b` | `--cpab-cover` |
-| Shade (the back cover) | `#d0d3d7` | `#464b52` | `--cpab-cover-shade` |
+| Cover | `#f2f3f5` | `#41464d` | `--cpab-cover` |
+| Shade (the back cover) | `#dcdfe3` | `#30343a` | `--cpab-cover-shade` |
 | Ink | `#1c1e21` | `#f7f7f5` | `--cpab-cover-ink` |
 
 #### Diagram fills
@@ -188,7 +188,7 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
 | Accents on the page (shapes, not text) | 3:1 | 3.0:1 light, 7.0:1 or more dark |
 | Text and marks on an accent | 4.5:1 | 5.5:1 or more light, 7.0:1 or more dark |
-| Text on the book covers | 4.5:1 | 13.9:1 light, 5.6:1 dark |
+| Text on the book covers | 4.5:1 | 15.0:1 light, 6.5:1 dark |
 | Dark text on the highlight | 4.5:1 | 14.9:1 light, 13.2:1 dark |
 | Dark text on diagram fills | 4.5:1 | 12.2:1 or more |
 

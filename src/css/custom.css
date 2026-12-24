@@ -76,8 +76,8 @@
   /* The books' cloth covers (/textbook and the phone drawer), a neutral gray:
      the cloth, its shaded back, the lettering (5.5:1 or more on the cloth),
      and the paper inside. */
-  --cpab-cover: #e8eaec;
-  --cpab-cover-shade: #d0d3d7;
+  --cpab-cover: #f2f3f5;
+  --cpab-cover-shade: #dcdfe3;
   --cpab-cover-ink: #1c1e21;
   --cpab-paper: #fbfaf7;
 
@@ -113,8 +113,8 @@
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme="dark"] {
-  --cpab-cover: #5d636b;
-  --cpab-cover-shade: #464b52;
+  --cpab-cover: #41464d;
+  --cpab-cover-shade: #30343a;
   --cpab-cover-ink: #f7f7f5;
   /* Body text: nearer white than Infima's #e3e3e3. --land-ink and the
      AuditReport ink use the same value. */

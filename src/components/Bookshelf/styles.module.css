@@ -1,5 +1,5 @@
 /* /textbook: six books on the page, all in one gray cloth (--cpab-cover*, in
-   custom.css), pale in light mode and slate in dark mode. A book's sizes are in em, one
+   custom.css), very pale in light mode and dark slate in dark mode. A book's sizes are in em, one
    em being a twelfth of its width, so it keeps its proportions at any size. */
 
 .page {
@@ -155,7 +155,7 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  padding: 1.35em 0.9em 1.9em 1.8em;
+  padding: 1.35em 0.9em 1.3em 1.8em;
   background:
     linear-gradient(
       to right,
@@ -169,6 +169,13 @@
     var(--cpab-cover);
   color: var(--cpab-cover-ink);
   font-family: var(--cpab-font-body);
+}
+
+/* More room under the bear, which gives way when a name takes three lines, so
+   that the bear moves down from it. */
+.front::after {
+  flex: 0 1 0.6em;
+  content: "";
 }
 
 .inside {
@@ -202,12 +209,13 @@
 /* Short of the cover's right edge, so a name takes two lines. */
 .name {
   max-width: 67cqw;
-  margin-top: 0.55em;
+  margin: 0.55em 0 1.3em;
   font-size: max(0.78em, 0.75rem);
   line-height: 1.3;
 }
 
 .bear {
+  flex: none;
   width: 6.1em;
   height: 6.1em;
   margin: auto auto 0;
@@ -287,8 +295,8 @@
     display: none;
   }
 
-  .front {
-    padding-bottom: 1.6em;
+  .front::after {
+    flex-basis: 0.3em;
   }
 
   .bear {
