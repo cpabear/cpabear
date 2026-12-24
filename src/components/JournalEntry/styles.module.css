@@ -13,7 +13,8 @@
 .journalContainer {
   --journal-amount-width: 7.5em;
 
-  margin-bottom: 2rem;
+  /* As much room above as a chapter table has (1.5em of the text around it) */
+  margin: 1.7647em 0 2rem;
   color: var(--ifm-font-color-base);
   /* A ledger, so it keeps the interface font rather than the body serif */
   font-family: var(--ifm-font-family-base);

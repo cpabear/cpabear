@@ -32,7 +32,7 @@ export default function AskAIButton({
   return (
     <button
       type="button"
-      className={clsx(styles.questionButton, compact && styles.compact, className)}
+      className={clsx("cpab-tap", styles.questionButton, compact && styles.compact, className)}
       onClick={() => {
         if (getAskState().open) closeAskAI();
         else askAboutQuestion(question);

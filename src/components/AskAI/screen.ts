@@ -2,13 +2,17 @@ import { useSyncExternalStore } from "react";
 import type { ReaderWork } from "./protocol";
 import type { QuestionAttachment } from "./store";
 
-// A screen that covers the page and shows one question at a time: the exam
-// view of a practice set or session (src/components/Exam). While one is up,
-// Ask AI reads the question on it (page.ts) instead of measuring the page,
-// which is hidden underneath. The screen says what it shows and what the
-// reader has done there, so nothing here or in page.ts reads its markup.
+// A screen that shows one question at a time in place of a page of the book:
+// the exam view of a practice set or session (src/components/Exam), or the
+// flashcards (src/components/Flashcards). While one is up, Ask AI reads the
+// question on it (page.ts) instead of measuring the page. The screen says what
+// it shows and what the reader has done there, so nothing here or in page.ts
+// reads its markup.
 
 export type AskScreen = {
+  /** The exam view covers the page and has a layout of its own beside the
+   *  panel. The flashcards are a page of the site like a chapter. */
+  kind: "exam" | "flashcards";
   /** What the reader is practicing, such as "Inventory Practice Set". */
   title: string;
   /** The question on the screen, or null while it loads. */
@@ -33,14 +37,19 @@ export function getAskScreen(): AskScreen | null {
   return screen;
 }
 
-/** Whether a screen covers the page. */
-export function useIsAskScreen(): boolean {
+/** Which kind of screen is up, or null on a page of the book. */
+export function useAskScreenKind(): AskScreen["kind"] | null {
   return useSyncExternalStore(
     (listener) => {
       listeners.add(listener);
       return () => listeners.delete(listener);
     },
-    () => screen !== null,
-    () => false,
+    () => screen?.kind ?? null,
+    () => null,
   );
+}
+
+/** Whether the exam view covers the page. */
+export function useIsExam(): boolean {
+  return useAskScreenKind() === "exam";
 }

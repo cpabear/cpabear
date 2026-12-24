@@ -15,8 +15,8 @@ import type { QuestionAttachment } from "./store";
 // headings in the chapter's text carry the same IDs as the book's sections
 // (see "Stable References" in AGENTS.md), and practice questions carry their
 // question IDs, so the API can find their text from the IDs alone. In the exam
-// view, which covers the page and shows one question at a time, it is the
-// question on that screen instead (screen.ts).
+// view and the flashcards, which show one question at a time, it is the
+// question or card on that screen instead (screen.ts).
 
 const HEADINGS = "article .markdown :is(h2, h3, h4)[id]";
 
@@ -192,13 +192,14 @@ export type View = ReaderView & {
  * 3. else the section at the reading line.
  *
  * `workOn` gives what the reader has done with a question. Null outside a
- * chapter. In the exam view, it is the question on that screen alone. On phones the Ask AI sheet covers the page, but the page keeps
+ * chapter. In the exam view and the flashcards, it is the question or card on
+ * that screen alone. On phones the Ask AI sheet covers the page, but the page keeps
  * its place, so this reads what the reader saw before opening it.
  */
 export function readView(workOn: (id: string) => ReaderWork): View | null {
   const screen = getAskScreen();
   if (screen) {
-    const { question, title } = screen;
+    const { kind, question, title } = screen;
     return {
       sections: [],
       questions: question
@@ -207,7 +208,7 @@ export function readView(workOn: (id: string) => ReaderWork): View | null {
       focus: question && { kind: "question", id: question.id },
       focusLabel: question?.label ?? null,
       chapter: title,
-      exam: true,
+      ...(kind === "exam" ? { exam: true } : {}),
     };
   }
   const chapter = document.querySelector<HTMLElement>("article .markdown");

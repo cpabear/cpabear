@@ -18,8 +18,8 @@ function useItems(): Item[] {
   const simulations = Object.values(counts.simulations).reduce((sum, count) => sum + count, 0);
   return [
     {
-      q: "Is it really free?",
-      a: "Yes. The textbook and every practice question are free, with no paywall and no trial. An account is free too, and it lets you ask Ask AI your own questions.",
+      q: "Is it free?",
+      a: "Yes, everything is free today: the textbook, the practice questions and simulations, the flashcards, and an account, which lets you ask Ask AI your own questions. We may add paid features later. If we do, you will see the price before you buy, and we will charge you only for what you choose.",
     },
     {
       q: "Can I pass the exam with CPA Bear alone?",
@@ -28,6 +28,17 @@ function useItems(): Item[] {
     {
       q: "Do I need an account?",
       a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to a question's suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters you read and how your practice went for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
+    },
+    {
+      q: "What do you do with my study data?",
+      a: (
+        <>
+          We use it to run CPA Bear, to improve it, and for research on how people study for the
+          exam. With an account, that is your history and your Ask AI chats. Without one, we may
+          collect data about how you use the site, but not your name or email address. Nothing we
+          publish identifies you. The <Link to="/privacy">Privacy Policy</Link> has the details.
+        </>
+      ),
     },
     {
       q: "Which exam does CPA Bear follow?",
@@ -43,7 +54,7 @@ function useItems(): Item[] {
     },
     {
       q: "What does Ask AI do?",
-      a: `It reads the section or question on your screen and answers questions about it: why a choice is wrong, a hint, a step-by-step solution, or the idea behind a table. Without an account, you can read its answers to a practice question's suggested questions, up to ${LIMITS.guestAnswers} a day. A free account lets you ask your own, up to 10 a day.`,
+      a: `It reads the section, question, or flashcard on your screen and answers questions about it: why a choice is wrong, a hint, a step-by-step solution, or the idea behind a table. Without an account, you can read its answers to a practice question's suggested questions, up to ${LIMITS.guestAnswers} a day. A free account lets you ask your own, up to 10 a day.`,
     },
     {
       q: "Are there task-based simulations?",

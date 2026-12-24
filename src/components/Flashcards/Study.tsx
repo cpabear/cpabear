@@ -10,6 +10,7 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   Shuffle,
+  Sparkles,
   X,
 } from "lucide-react";
 import type { CardText as Sides } from "@site/plugins/flashcards";
@@ -17,8 +18,11 @@ import CardText, { settingOf } from "./CardText";
 import { chapters } from "./data";
 import Outline from "./Outline";
 import Scrubber from "./Scrubber";
+import { pageBottom } from "@site/src/components/AskAI/sheet";
+import { ASK_AI_NAME, toggleAskAI, useAskAI } from "@site/src/components/AskAI/store";
 import { number } from "@site/src/components/ChapterPicker/picks";
 import type { StudyCard } from "./session";
+import { takeTurned, useAskAi } from "./useAskAi";
 import styles from "./study.module.css";
 
 /**
@@ -29,7 +33,8 @@ import styles from "./study.module.css";
  * the dock under it. The dock also holds the progress bar (Scrubber.tsx), a
  * link to the card's place in the book, the shuffle button, and the one that
  * shows or hides the sidebar, the outline of every card (Outline.tsx). On
- * phones the outline is a bottom sheet.
+ * phones the outline is a bottom sheet. Ask AI opens from the dock too, and
+ * reads the card on screen (useAskAi.ts).
  *
  * Every card has its own address (session.ts), but a session is one step in
  * the browser's history: moving to a card replaces the address. So Back
@@ -37,7 +42,7 @@ import styles from "./study.module.css";
  * the same side up (useTurned).
  *
  * Keys: Space or Enter turns the card, and the left and right arrows move to
- * the card before or after.
+ * the card before or after, except while the reader is in the Ask AI panel.
  */
 
 /** Whether the sidebar shows, kept from one visit to the next. */
@@ -98,7 +103,10 @@ const readTurned = (): string | null => window.history.state?.[TURNED] ?? null;
 function useTurned(card: StudyCard): [boolean, () => void] {
   const history = useHistory();
   const { key: entry } = useLocation();
-  const [turned, setTurned] = useState(() => ({ entry, card: readTurned() }));
+  const [turned, setTurned] = useState(() => {
+    const kept = takeTurned();
+    return { entry, card: readTurned() ?? kept };
+  });
   if (turned.entry !== entry) {
     // Shuffling changes the entry and stays on the card, as it is.
     const kept = turned.card === card.key ? turned.card : null;
@@ -156,6 +164,7 @@ export default function Study({
   const card = order[index];
   const { sides, failed } = useSides(order, index);
   const [revealed, turn] = useTurned(card);
+  useAskAi(card, revealed);
   const [sidebar, toggleSidebar] = useSidebar();
   const [sheetOpen, setSheetOpen] = useState(false);
   const previousUrl = index > 0 ? urlOf(order[index - 1]) : null;
@@ -208,133 +217,152 @@ export default function Study({
   const sidebarLabel = sidebar ? "Hide the list of cards" : "Show the list of cards";
 
   return (
-    <div
-      className={styles.page}
-      data-sidebar={sidebar ? "" : undefined}
-      data-pagefind-ignore="all"
-    >
-      {sidebar ? (
-        <aside className={styles.sidebar}>
-          <Outline {...outline} />
-        </aside>
-      ) : null}
+    <div className={styles.frame} data-pagefind-ignore="all">
+      <div className={styles.page} data-sidebar={sidebar ? "" : undefined}>
+        {sidebar ? (
+          <aside className={styles.sidebar}>
+            <Outline {...outline} />
+          </aside>
+        ) : null}
 
-      <main className={styles.main}>
-        <div className={styles.table}>
-          <Side to={previousUrl} side="left" />
-          {sides ? (
-            <Card
-              key={card.key}
-              card={card}
-              sides={sides}
-              stage={stage}
-              position={`Card ${number(index + 1)} of ${number(order.length)}`}
-              from={move.from}
-              holder={holder}
-              revealed={revealed}
-              onTurn={turn}
-              previousUrl={previousUrl}
-              nextUrl={nextUrl}
-            />
-          ) : (
-            <p className={styles.waiting}>
-              {failed ? "This card could not be loaded. Try reloading the page." : "Loading..."}
-            </p>
-          )}
-          <Side to={nextUrl} side="right" />
-        </div>
-
-        <div className={styles.dock}>
-          <Scrubber
-            order={order}
-            index={index}
-            shuffled={shuffled}
-            onPick={(to, byKey) => {
-              if (to !== index) (byKey ? goByKey : history.replace)(urlOf(order[to]));
-            }}
-          />
-          <div className={styles.tools}>
-            <button
-              type="button"
-              className={clsx(styles.iconButton, styles.sidebarButton)}
-              aria-label={sidebarLabel}
-              title={sidebarLabel}
-              aria-expanded={sidebar}
-              onClick={toggleSidebar}
-            >
-              <SidebarIcon size={19} aria-hidden />
-            </button>
-            <Sheet
-              open={sheetOpen}
-              onOpenChange={(open) => {
-                picked.current = false;
-                setSheetOpen(open);
-              }}
-              focusAfter={() => (picked.current ? stage.current : true)}
-            >
-              <Outline
-                {...outline}
-                onPick={() => {
-                  picked.current = true;
-                  setSheetOpen(false);
-                }}
+        <main className={styles.main}>
+          <div className={styles.table}>
+            <Side to={previousUrl} side="left" />
+            {sides ? (
+              <Card
+                key={card.key}
+                card={card}
+                sides={sides}
+                stage={stage}
+                position={`Card ${number(index + 1)} of ${number(order.length)}`}
+                from={move.from}
+                holder={holder}
+                revealed={revealed}
+                onTurn={turn}
+                previousUrl={previousUrl}
+                nextUrl={nextUrl}
               />
-            </Sheet>
-            <button
-              type="button"
-              className={clsx(styles.iconButton, shuffled && styles.iconButtonOn)}
-              aria-label="Shuffle the cards"
-              aria-pressed={shuffled}
-              title={shuffled ? "Put the cards in order" : "Shuffle the cards"}
-              onClick={() => history.replace(shuffleUrl())}
-            >
-              <Shuffle size={18} aria-hidden />
-            </button>
+            ) : (
+              <p className={styles.waiting}>
+                {failed ? "This card could not be loaded. Try reloading the page." : "Loading..."}
+              </p>
+            )}
+            <Side to={nextUrl} side="right" />
           </div>
 
-          <div className={styles.moves}>
-            {previousUrl ? (
-              <Link to={previousUrl} replace rel="prev" className={styles.move} title="Left arrow key">
-                <ChevronLeft size={18} aria-hidden />
-                Previous
+          <div className={styles.dock}>
+            <Scrubber
+              order={order}
+              index={index}
+              shuffled={shuffled}
+              onPick={(to, byKey) => {
+                if (to !== index) (byKey ? goByKey : history.replace)(urlOf(order[to]));
+              }}
+            />
+            <div className={styles.tools}>
+              <button
+                type="button"
+                className={clsx(styles.iconButton, styles.sidebarButton)}
+                aria-label={sidebarLabel}
+                title={sidebarLabel}
+                aria-expanded={sidebar}
+                onClick={toggleSidebar}
+              >
+                <SidebarIcon size={19} aria-hidden />
+              </button>
+              <Sheet
+                open={sheetOpen}
+                onOpenChange={(open) => {
+                  picked.current = false;
+                  setSheetOpen(open);
+                }}
+                focusAfter={() => (picked.current ? stage.current : true)}
+              >
+                <Outline
+                  {...outline}
+                  onPick={() => {
+                    picked.current = true;
+                    setSheetOpen(false);
+                  }}
+                />
+              </Sheet>
+              <button
+                type="button"
+                className={clsx(styles.iconButton, shuffled && styles.iconButtonOn)}
+                aria-label="Shuffle the cards"
+                aria-pressed={shuffled}
+                title={shuffled ? "Put the cards in order" : "Shuffle the cards"}
+                onClick={() => history.replace(shuffleUrl())}
+              >
+                <Shuffle size={18} aria-hidden />
+              </button>
+              <AskButton />
+            </div>
+
+            <div className={styles.moves}>
+              {previousUrl ? (
+                <Link to={previousUrl} replace rel="prev" className={styles.move} title="Left arrow key">
+                  <ChevronLeft size={18} aria-hidden />
+                  Previous
+                </Link>
+              ) : (
+                <span className={styles.move} data-off="" aria-hidden>
+                  <ChevronLeft size={18} />
+                  Previous
+                </span>
+              )}
+              <button type="button" className={styles.turn} onClick={turn} title="Space bar">
+                {revealed ? "Hide answer" : "Show answer"}
+              </button>
+              {nextUrl ? (
+                <Link to={nextUrl} replace rel="next" className={styles.move} title="Right arrow key">
+                  Next
+                  <ChevronRight size={18} aria-hidden />
+                </Link>
+              ) : (
+                <Link to={pickerUrl} className={styles.move}>
+                  Finish
+                  <ChevronRight size={18} aria-hidden />
+                </Link>
+              )}
+            </div>
+
+            <p className={styles.place}>
+              <Link
+                to={place ? `${card.chapter.url}#${place}` : card.chapter.url}
+                className={styles.placeName}
+                title={`Read ${heading ?? card.chapter.title} in the book`}
+              >
+                {card.chapter.title}
               </Link>
-            ) : (
-              <span className={styles.move} data-off="" aria-hidden>
-                <ChevronLeft size={18} />
-                Previous
+              <span className={styles.placeCount}>
+                {number(index + 1)} of {number(order.length)}
               </span>
-            )}
-            <button type="button" className={styles.turn} onClick={turn} title="Space bar">
-              {revealed ? "Hide answer" : "Show answer"}
-            </button>
-            {nextUrl ? (
-              <Link to={nextUrl} replace rel="next" className={styles.move} title="Right arrow key">
-                Next
-                <ChevronRight size={18} aria-hidden />
-              </Link>
-            ) : (
-              <Link to={pickerUrl} className={styles.move}>
-                Finish
-                <ChevronRight size={18} aria-hidden />
-              </Link>
-            )}
+            </p>
           </div>
-
-          <p className={styles.place}>
-            <Link
-              to={place ? `${card.chapter.url}#${place}` : card.chapter.url}
-              className={styles.placeName}
-              title={`Read ${heading ?? card.chapter.title} in the book`}
-            >
-              {card.chapter.title}
-            </Link>
-            <span className={styles.placeCount}>
-              {number(index + 1)} of {number(order.length)}
-            </span>
-          </p>
-        </div>
-      </main>
+        </main>
+      </div>
     </div>
+  );
+}
+
+/** Opens and closes the Ask AI panel, which reads the card on screen. */
+function AskButton() {
+  const { open } = useAskAI();
+  return (
+    <button
+      type="button"
+      className={clsx("cpab-tap", styles.ask)}
+      title={open ? `Close ${ASK_AI_NAME}` : `${ASK_AI_NAME} about this card`}
+      aria-expanded={open}
+      aria-controls="ask-ai-panel"
+      data-ask-ai-control=""
+      data-ask-ai-toggle="flashcards"
+      onClick={toggleAskAI}
+    >
+      <Sparkles size={16} aria-hidden />
+      {ASK_AI_NAME}
+    </button>
   );
 }
 
@@ -400,12 +428,13 @@ function Sheet({
   );
 }
 
-/** Keys typed into a field, held down, or with a modifier are not shortcuts. */
+/** Keys typed into a field, held down, or with a modifier are not shortcuts,
+ *  and neither are keys pressed in a dialog or the Ask AI panel. */
 function ignoreKey(event: KeyboardEvent): boolean {
   if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return true;
   if (event.repeat || event.defaultPrevented) return true;
   return !!(event.target as HTMLElement | null)?.closest(
-    "input, textarea, select, [contenteditable='true'], [role='dialog']",
+    "input, textarea, select, [contenteditable='true'], [role='dialog'], #ask-ai-panel",
   );
 }
 
@@ -468,7 +497,9 @@ function Card({
         at += element.offsetTop;
         element = element.offsetParent as HTMLElement | null;
       }
-      if (at > window.innerHeight * ANSWER_LOW) top = at - window.innerHeight * ANSWER_AT;
+      // On phones, the window down to Ask AI's sheet while it is up.
+      const height = pageBottom();
+      if (at > height * ANSWER_LOW) top = at - height * ANSWER_AT;
     }
     const still = !shown.current || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     shown.current = true;

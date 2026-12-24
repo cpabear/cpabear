@@ -3,7 +3,7 @@ import { useLocation } from "@docusaurus/router";
 import { currentView, getAskState, useAskAI } from "./store";
 import { spot, type Region, type Spot } from "./spotlight";
 import type { Outline } from "./reading";
-import { useIsAskScreen } from "./screen";
+import { useIsExam } from "./screen";
 import { getAskSide } from "./side";
 import styles from "./spotlight.module.css";
 
@@ -115,7 +115,7 @@ export default function Spotlight(): React.JSX.Element | null {
     return () => query.removeEventListener("change", update);
   }, []);
 
-  const exam = useIsAskScreen();
+  const exam = useIsExam();
   const active = open && desktop && !exam;
 
   useEffect(() => {

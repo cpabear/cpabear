@@ -35,10 +35,11 @@ export default function CornerToggle(): React.JSX.Element {
 /**
  * After the panel closes on desktop, gives keyboard focus back to the toggle
  * the reader can see: the navbar's, the corner's while the navbar is
- * scrolled away, or the one on the exam's toolbar. Call it once the panel has closed, so the toggle is shown.
+ * scrolled away, or the one the exam view or the flashcards have of their
+ * own. Call it once the panel has closed, so the toggle is shown.
  */
 export function focusToggle(): void {
   const navbarHidden = document.querySelector('.navbar[class*="navbarHidden"]');
-  const toggle = getAskScreen() ? "exam" : navbarHidden ? "corner" : "navbar";
+  const toggle = getAskScreen()?.kind ?? (navbarHidden ? "corner" : "navbar");
   document.querySelector<HTMLElement>(`[data-ask-ai-toggle="${toggle}"]`)?.focus();
 }

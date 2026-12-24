@@ -1,5 +1,6 @@
 import type { FlashcardChapter, SectionOutline } from "@site/plugins/flashcards";
 import type { Pick } from "@site/src/components/ChapterPicker/picks";
+import { cardKey, STUDY_PATH } from "./address";
 
 // What the reader studies, as the pages' addresses hold it:
 //
@@ -11,7 +12,7 @@ import type { Pick } from "@site/src/components/ChapterPicker/picks";
 // one on screen.
 
 export type StudyCard = {
-  /** The card's address: its chapter's uid, a period, and its own ID. */
+  /** The card's address (address.ts). */
   key: string;
   /** Its ID in its chapter. */
   id: string;
@@ -34,7 +35,7 @@ export function cardsOf(
       const outline = outlines.get(exam)?.[chapter.uid];
       if (!outline) return [];
       return outline.cards.map(([id, title, group]) => ({
-        key: `${chapter.uid}.${id}`,
+        key: cardKey(chapter.uid, id),
         id,
         title,
         group: outline.groups[group],
@@ -50,7 +51,7 @@ export function cardsOf(
 
 export function studyUrl(deck: string, seed: number | null, card?: StudyCard | null): string {
   return [
-    `/flashcards/study?deck=${deck}`,
+    `${STUDY_PATH}?deck=${deck}`,
     seed ? `shuffle=${seed}` : null,
     card ? `card=${card.key}` : null,
   ]

@@ -74,8 +74,8 @@ export default function About(): React.JSX.Element {
               The key ideas of every chapter as short questions and answers.
             </Item>
             <Item name="Ask AI">
-              A study assistant that reads the section or question on your screen and answers
-              questions about it.
+              A study assistant that reads the section, question, or flashcard on your screen and
+              answers questions about it.
             </Item>
           </dl>
         </Section>
@@ -96,8 +96,12 @@ export default function About(): React.JSX.Element {
 
         <Section title="Free and open source">
           <p>
-            You can read every chapter and answer every question without an account. A free account
-            lets you ask Ask AI your own questions and keeps a history of what you read and how your practice went.
+            Everything on CPA Bear is free today, though we may add paid features later. You can
+            read every chapter and answer every question without an account. A free account
+            lets you ask Ask AI your own questions and keeps a history of what you read and how your
+            practice went. We use that data, and may use data about how people without an account use
+            the site, to run and improve CPA Bear and for research; the{" "}
+            <Link to="/privacy">Privacy Policy</Link> says how.
           </p>
           <p>
             The <Link href={REPOSITORY}>source is on GitHub</Link>. The code is under the MIT

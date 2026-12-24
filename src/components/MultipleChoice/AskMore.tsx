@@ -20,7 +20,8 @@ import styles from "./styles.module.css";
  * closes the panel while it is open). Under the reader's own answer, after
  * its explanation: the question's suggested questions and "Ask your own
  * question" under an "Ask AI about ..." label. All in the text color, not
- * the link color, so they sit on the answer's green or red fill.
+ * the link color, so they sit on the answer's green or red fill. The exam
+ * view shows the same (src/components/Exam/components/McqItem.tsx).
  */
 
 /** Opens Ask AI about the question and asks one of its suggested
@@ -41,10 +42,11 @@ export function InlinePresets({
   question: QuestionAttachment;
 }): React.JSX.Element {
   const { used, busy } = useAskAI();
-  // Whether the choices are amounts decides the third question; the page
-  // has the choices once it is running.
-  const [calculation, setCalculation] = useState(false);
-  useEffect(() => setCalculation(isCalculation(question.id)), [question.id]);
+  // Whether the choices are amounts decides the third question. The exam view
+  // says so itself; a chapter's page has the choices once it is running.
+  const [onPage, setOnPage] = useState(false);
+  useEffect(() => setOnPage(isCalculation(question.id)), [question.id]);
+  const calculation = question.calculation ?? onPage;
   const presets = presetsFor({ question: question.id, calculation }).slice(0, FIRST_PRESETS);
   const attached = { ...question, calculation };
   const hat = useBaseUrl("/img/ask-ai/hat.webp");

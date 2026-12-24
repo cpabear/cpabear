@@ -302,7 +302,7 @@ export default function StatsBento() {
     {
       Icon: AskAIBear,
       name: "Ask AI",
-      description: "Ask about the section or question on your screen. Free with an account.",
+      description: "Ask about the section, question, or flashcard on your screen. Free with an account.",
       className: styles.bentoNarrow,
       iconClassName: styles.bentoBearSmall,
       background: <TypingBackground />,

@@ -4,6 +4,7 @@ import {
   useActivePlugin,
 } from "@docusaurus/plugin-content-docs/client";
 
+import { STUDY_PATH } from "./Flashcards/address";
 import { SESSION_PATH } from "./Practice/session";
 
 /**
@@ -18,11 +19,17 @@ export function useActiveDoc() {
   return useActiveDocContext(plugin?.pluginId).activeDoc;
 }
 
-/** Whether the page has the book's text or questions on it: a chapter, a
- *  practice set, or a practice session (src/components/Practice), which is
- *  not a docs page. Ask AI and the reader settings show there. */
+/** Whether a path is a page's own, with or without a slash at its end. */
+export function isAt(pathname: string, page: string): boolean {
+  return pathname.replace(/\/+$/, "") === page;
+}
+
+/** Whether the page has the book's text or questions on it: a chapter or a
+ *  practice set, or a practice session (src/components/Practice) or the
+ *  flashcards (src/components/Flashcards), which are not docs pages. Ask AI
+ *  and the reader settings show there. */
 export function useIsBookPage(): boolean {
   const { pathname } = useLocation();
   const activeDoc = useActiveDoc();
-  return Boolean(activeDoc) || pathname.replace(/\/+$/, "") === SESSION_PATH;
+  return Boolean(activeDoc) || isAt(pathname, SESSION_PATH) || isAt(pathname, STUDY_PATH);
 }

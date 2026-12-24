@@ -425,7 +425,7 @@ function ReaderSettingsButton(): React.JSX.Element {
       <button
         ref={buttonRef}
         type="button"
-        className={clsx("clean-btn", styles.toggle)}
+        className={clsx("clean-btn", "cpab-tap", styles.toggle)}
         aria-label="Reader settings"
         title="Reader settings"
         aria-haspopup="dialog"

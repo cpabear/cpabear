@@ -9,8 +9,11 @@
    teal, Warning and Caution orange, Danger red. Practice questions use the
    right and wrong colors. Admonition fills are faint, so body text keeps at
    least 13:1 on them in light mode and 11:1 in dark mode; every title and
-   colored text passes 4.5:1 on its own fill. Keep DESIGN.md in step. */
-:root {
+   colored text passes 4.5:1 on its own fill. Keep DESIGN.md in step.
+   The exam view (.exam-frame) stays light in dark mode, so it takes these
+   values again under it, for the explanations it shows after an answer. */
+:root,
+.exam-frame {
   --ifm-color-primary: #008940;
   --ifm-color-primary-dark: #007b3a;
   --ifm-color-primary-darker: #007436;
@@ -71,7 +74,9 @@
   /* A question's ID under its label: pale on purpose, so it stays out of
      the way of the label and the question (2.0:1 on the page). */
   --cpab-question-id: #b4b9c1;
+}
 
+:root {
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 
@@ -244,19 +249,22 @@ h6 {
   --ifm-link-hover-color: var(--cpab-link-on-fill);
 }
 
-/* Links in chapter text are underlined, so they never depend on color
+/* Links in chapter text, and on the pages written in Markdown (the license,
+   changelog, terms, and privacy pages), are underlined, so they never depend on color
    alone (green is also the hue of a right answer). The
    underline rests in the link accent (half the link color in dark mode)
    and takes the link's own color on hover. Heading anchors (#) are left
    alone. */
-.markdown a:not(.hash-link) {
+.markdown a:not(.hash-link),
+.mdx-page article a:not(.hash-link) {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
   text-decoration-color: var(--cpab-link-underline);
 }
 
-.markdown a:not(.hash-link):hover {
+.markdown a:not(.hash-link):hover,
+.mdx-page article a:not(.hash-link):hover {
   text-decoration-color: currentColor;
 }
 
@@ -355,15 +363,15 @@ th {
   --ifm-table-head-background: transparent;
 }
 
-/* Tables take their natural width (wrapping and scrolling when they do not
-   fit) and are centered. Tables no wider than half the text
+/* Tables stand a line and a half of text clear of what is above and below
+   them, in chapters and in practice questions alike, and take their natural
+   width (wrapping and scrolling when they do not fit), centered. Tables no wider than half the text
    column get data-narrow from src/clientModules/tableLayout.ts and sit at the
    list indent instead. */
 .markdown table {
   width: fit-content;
   max-width: 100%;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 1.5em auto;
 }
 
 .markdown table[data-narrow] {
@@ -505,6 +513,20 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: calc(var(--ifm-h1-font-size) * var(--cpab-text-scale));
 }
 
+/* The terms and the privacy policy (wrapperClassName in their front matter)
+   are long and made to be scanned, so their sections stand well apart. */
+.legal-page article h2 {
+  margin-top: 3.5rem;
+}
+
+.legal-page article h3 {
+  margin-top: 2.5rem;
+}
+
+.legal-page article h2 + h3 {
+  margin-top: 1.5rem;
+}
+
 .markdown h2 {
   font-size: calc(var(--ifm-h2-font-size) * var(--cpab-text-scale));
 }
@@ -612,6 +634,26 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 
 .navbar-sidebar__close:hover {
   background: var(--ifm-color-emphasis-200);
+}
+
+/* Touch screens: a control smaller than a fingertip keeps its look and takes
+   taps on 44px around its center. */
+@media (pointer: coarse) {
+  :where(.cpab-tap, .navbar__toggle, .navbar-sidebar__close) {
+    position: relative;
+  }
+
+  .cpab-tap::before,
+  .navbar__toggle::before,
+  .navbar-sidebar__close::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+    transform: translate(-50%, -50%);
+  }
 }
 
 /* Sidebar and mobile drawer menu items: a touch lighter than Infima's 500 */

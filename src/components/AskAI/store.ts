@@ -49,9 +49,10 @@ export const ASK_AI_NAME = "Ask AI";
 
 export type QuestionAttachment = {
   id: string;
-  /** As the page labels it, such as "Practice Question 3" or "Question 2". */
+  /** As the page labels it, such as "Practice Question 3" or "Question 2", or
+   *  a flashcard's title. */
   label: string;
-  kind: "multiple-choice" | "problem" | "simulation";
+  kind: "multiple-choice" | "problem" | "simulation" | "flashcard";
   /** Whether a multiple-choice question is worked with numbers (page.ts),
    *  which decides whether a step-by-step solution is offered. Set when the
    *  panel opens. */
@@ -243,7 +244,7 @@ const nextKey = () => `m${keyPrefix}${++keyCounter}`;
 // Each multiple-choice question reports the choice the reader picked, and
 // each task-based simulation the reader's responses, so a message about it
 // says how far they are, even when they went on after opening Ask AI. In the
-// exam view, the screen says so itself (screen.ts).
+// exam view and the flashcards, the screen says so itself (screen.ts).
 const works = new Map<string, ReaderWork>();
 
 export function reportAnswer(id: string, picked: number | null): void {
@@ -662,7 +663,8 @@ type Resume = {
   draft: string;
   /** The question the panel suggested questions for. */
   target: QuestionAttachment | null;
-  place: Place;
+  /** Null in the exam view and the flashcards, which keep their own. */
+  place: Place | null;
 };
 
 /** Where the reader was on the page: the question the panel suggested
@@ -670,9 +672,8 @@ type Resume = {
  *  the page they had scrolled. */
 type Place = { id: string; top: number } | { y: number };
 
-function placeOnPage(): Place {
-  // In the exam view the page is hidden, and the screen keeps its own place.
-  if (getAskScreen()) return { y: 0 };
+function placeOnPage(): Place | null {
+  if (getAskScreen()) return null;
   const root = state.target ? document.getElementById(state.target.id) : null;
   return root
     ? { id: state.target!.id, top: root.getBoundingClientRect().top }
@@ -713,8 +714,8 @@ function returnToPlace(place: Place): void {
 }
 
 /** What to do just before the reader leaves the page to sign in: the exam
- *  view and practice sessions keep the reader's work, to bring back
- *  (src/components/Practice/keptWork.ts). */
+ *  view, practice sessions, and the flashcards keep the reader's work, to
+ *  bring back (src/components/Practice/keptWork.ts). */
 const leaving = new Set<() => void>();
 
 export function onLeaveToSignIn(keep: () => void): () => void {
@@ -923,10 +924,17 @@ export function currentView() {
   return readView(workOn);
 }
 
+/** The chat's question, as a message goes with it. In the exam view and the
+ *  flashcards, which show one question at a time, a chat's question stays
+ *  behind once the reader moves on: "why?" is about the one on screen. */
+function attachedQuestion(): QuestionAttachment | null {
+  const { question } = state;
+  return question && getAskScreen() && !questionNear(question.id) ? null : question;
+}
+
 function contextForRequest(view: ReturnType<typeof currentView>): ChatContext {
-  const question = state.question
-    ? { id: state.question.id, ...workOn(state.question.id) }
-    : null;
+  const attached = attachedQuestion();
+  const question = attached ? { id: attached.id, ...workOn(attached.id) } : null;
   return {
     path: window.location.pathname,
     section: currentSection(),
@@ -1034,7 +1042,7 @@ export async function ask(input: {
   };
 
   const where = state.contextOff ? null : whereNow(view);
-  const question = state.questionSent ? null : state.question;
+  const question = state.questionSent ? null : attachedQuestion();
   // The chat's question while the reader is still near it, else the
   // question they are on, else none: a section.
   const about =

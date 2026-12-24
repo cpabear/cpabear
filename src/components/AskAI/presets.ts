@@ -1,12 +1,13 @@
 // The questions Ask AI offers as one-click buttons on a multiple-choice
-// question or a task-based simulation. Other chats (an open-ended question,
+// question, a task-based simulation, or a flashcard. Other chats (an open-ended question,
 // or the section the reader is on) start from the message box alone. The panel shows a preset's label
 // and sends only its ID; the chat API (worker/chat.ts) sends the model the
 // prompt kept here. A stable ID per preset lets the API record which preset
 // each message used, and names the answers written ahead of time for it
 // (saved.ts). Change a prompt's wording freely, but give it a new ID if it
 // starts asking for something else. A simulation's presets have no answers
-// written ahead of time: "Check my responses" depends on the reader's work.
+// written ahead of time ("Check my responses" depends on the reader's work),
+// and neither do a flashcard's.
 
 import { MEMORY_AIDS } from "./memory-aids";
 
@@ -102,6 +103,43 @@ export function simulationPresets(responded: boolean): SimulationPreset[] {
   );
 }
 
+/** A preset for a flashcard, offered always, or only while the card is face
+ *  up, with its answer still to recall. */
+export type FlashcardPreset = Omit<Preset, "when"> & { when?: "face-up" };
+
+export const FLASHCARD_PRESETS: FlashcardPreset[] = [
+  {
+    id: "card-hint",
+    label: "Give me a hint",
+    prompt:
+      "Give me a hint for this flashcard, so that I can recall its answer myself: the idea it turns on, or a question that leads to it. Do not give the answer away. Keep it to two or three sentences.",
+    when: "face-up",
+  },
+  {
+    id: "card-explain",
+    label: "Explain the answer",
+    prompt:
+      "Explain this flashcard's answer: the idea in plain English, the rule, and the reason for it. Go further than the card does.",
+  },
+  {
+    id: "card-example",
+    label: "Show me an example",
+    prompt:
+      "Show me a short worked example of what this flashcard tests, with round numbers where it takes numbers. If the card already has an example, use different facts.",
+  },
+  {
+    id: "card-confused",
+    label: "What is this often confused with?",
+    prompt:
+      "Say what candidates most often confuse with what this flashcard tests, such as a similar term or a neighboring rule. Contrast the two, and say how to tell them apart in an exam question.",
+  },
+];
+
+/** A flashcard's presets, in order. */
+export function flashcardPresets(turned: boolean): FlashcardPreset[] {
+  return FLASHCARD_PRESETS.filter((preset) => !preset.when || !turned);
+}
+
 /** The most presets a chat starts with. */
 export const FIRST_PRESETS = 3;
 
@@ -132,10 +170,10 @@ export function isCalculationChoices(choices: string[]): boolean {
   return choices.length > 0 && amounts * 2 > choices.length;
 }
 
-export function presetById(
-  id: string | null | undefined,
-): Preset | SimulationPreset | undefined {
+export type AnyPreset = Preset | SimulationPreset | FlashcardPreset;
+
+export function presetById(id: string | null | undefined): AnyPreset | undefined {
   return id
-    ? [...PRESETS, ...SIMULATION_PRESETS].find((preset) => preset.id === id)
+    ? [...PRESETS, ...SIMULATION_PRESETS, ...FLASHCARD_PRESETS].find((preset) => preset.id === id)
     : undefined;
 }

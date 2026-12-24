@@ -1,6 +1,6 @@
-// A reader's work on a practice page, kept across the trip to the sign-in
-// page and back (goToSignIn in src/components/AskAI/store.ts). Otherwise
-// leaving a practice page drops it. Each part of the page keeps its own piece
+// A reader's work on a practice page or the flashcards, kept across the trip
+// to the sign-in page and back (goToSignIn in src/components/AskAI/store.ts).
+// Otherwise leaving a practice page drops it. Each part of the page keeps its own piece
 // and takes it back once, on the same address.
 
 const KEY = "cpabear-practice-work";

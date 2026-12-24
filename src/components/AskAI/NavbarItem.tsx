@@ -32,7 +32,7 @@ export default function AskAINavbarItem({
     <div className={styles.navWrapper} data-ask-ai-control="">
       <button
         type="button"
-        className={clsx("clean-btn", styles.navToggle)}
+        className={clsx("clean-btn", "cpab-tap", styles.navToggle)}
         aria-label={label}
         title={label}
         aria-expanded={open}

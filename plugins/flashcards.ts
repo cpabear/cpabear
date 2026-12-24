@@ -1,7 +1,10 @@
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
-import { plainText } from "./book-refs";
+import type { AskAiQuestion } from "../src/components/AskAI/protocol";
+import { cardKey, STUDY_PATH } from "../src/components/Flashcards/address";
+import { ASK_AI_DIR } from "./ask-ai-context";
+import { hash, plainText } from "./book-refs";
 import { sectionOf } from "./question-ids";
 
 // Flashcards (a prototype): /flashcards picks what to study, and
@@ -29,6 +32,9 @@ import { sectionOf } from "./question-ids";
 // exam section (its cards' titles), and a file for each chapter (its cards'
 // text). So a whole section opens on its outline alone, and each chapter's
 // text follows as the reader gets to it.
+//
+// The build also writes each chapter's cards for Ask AI, which reads the card
+// on the reader's screen (ask-ai-context/cards/<uid>.json, for the Worker).
 
 export const FLASHCARDS_DIR = "flashcards";
 
@@ -269,6 +275,10 @@ const PLUGIN = "flashcards";
 const DATA = `@generated/${PLUGIN}/default`;
 
 export default function flashcards(context: LoadContext): Plugin {
+  /** Each chapter's cards as Ask AI reads them, by the chapter's uid and then
+   *  the card's key (src/components/Flashcards/address.ts). */
+  const forAskAi = new Map<string, Record<string, AskAiQuestion>>();
+
   return {
     name: PLUGIN,
 
@@ -284,6 +294,7 @@ export default function flashcards(context: LoadContext): Plugin {
       const fileOf = (doc: Doc) => path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
       const errors: string[] = [];
       const used = new Set<string>();
+      forAskAi.clear();
 
       const chapterOf = (
         id: string,
@@ -300,6 +311,7 @@ export default function flashcards(context: LoadContext): Plugin {
 
         const outline: ChapterOutline = { groups: [], cards: [] };
         const cards: ChapterCards = {};
+        const asked: Record<string, AskAiQuestion> = {};
 
         const deckFile = path.join(
           context.siteDir,
@@ -323,9 +335,19 @@ export default function flashcards(context: LoadContext): Plugin {
             if (at < 0) at = outline.groups.push(group) - 1;
             outline.cards.push([cardId, title, at]);
             cards[cardId] = { front, back, section: [section, text] };
+            asked[cardKey(uid, cardId)] = {
+              kind: "flashcard",
+              page: uid,
+              section,
+              hash: hash([title, front, back].join("\n")),
+              title,
+              front,
+              back,
+            };
           }
         }
         if (outline.cards.length === 0) return null;
+        forAskAi.set(uid, asked);
         return {
           chapter: { uid, title: doc.title, url: doc.permalink, cards: outline.cards.length },
           outline,
@@ -376,7 +398,7 @@ export default function flashcards(context: LoadContext): Plugin {
       await Promise.all(files.map(([name, data]) => actions.createData(name, JSON.stringify(data))));
       for (const [route, component] of [
         ["/flashcards", "PickerPage"],
-        ["/flashcards/study", "StudyPage"],
+        [STUDY_PATH, "StudyPage"],
       ]) {
         actions.addRoute({
           path: route,
@@ -384,6 +406,14 @@ export default function flashcards(context: LoadContext): Plugin {
           exact: true,
           modules: { catalog: `${DATA}/catalog.json` },
         });
+      }
+    },
+
+    async postBuild({ outDir }) {
+      const dir = path.join(outDir, ASK_AI_DIR, "cards");
+      mkdirSync(dir, { recursive: true });
+      for (const [uid, cards] of forAskAi) {
+        writeFileSync(path.join(dir, `${uid}.json`), JSON.stringify(cards));
       }
     },
   };

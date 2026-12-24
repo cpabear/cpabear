@@ -25,7 +25,7 @@ function rem(): number {
 export function widthLimits(): { min: number; max: number } {
   const r = rem();
   const min = MIN_REM * r;
-  const kept = getAskScreen() ? ROOM_REM.exam : ROOM_REM.page;
+  const kept = getAskScreen()?.kind === "exam" ? ROOM_REM.exam : ROOM_REM.page;
   const room = document.documentElement.clientWidth - kept * r;
   return { min, max: Math.max(min, Math.min(MAX_REM * r, room)) };
 }

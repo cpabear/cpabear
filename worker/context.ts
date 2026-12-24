@@ -20,6 +20,7 @@ import {
   type SavedAnswers,
 } from "../src/components/AskAI/saved";
 import { responsesText, simulationText } from "../src/components/Exam/simulation/text";
+import { cardChapter } from "../src/components/Flashcards/address";
 import type { PracticeCatalog } from "../src/components/Practice/session";
 import type { Env } from "./env";
 
@@ -89,10 +90,17 @@ export async function loadPage(
   return readAsset<AskAiPage>(env, `pages/${uid}.json`);
 }
 
+/** A practice question, simulation, or exercise by its ID, or a flashcard by
+ *  its key. */
 export async function loadQuestion(
   env: Env,
   id: string,
 ): Promise<AskAiQuestion | null> {
+  const uid = cardChapter(id);
+  if (uid) {
+    const cards = await readAsset<Record<string, AskAiQuestion>>(env, `cards/${uid}.json`);
+    return cards && Object.hasOwn(cards, id) ? cards[id] : null;
+  }
   if (!QUESTION_ID.test(id)) return null;
   const shard = await readAsset<Record<string, AskAiQuestion>>(
     env,
@@ -243,6 +251,15 @@ export function questionBlock(id: string, question: AskAiQuestion): string {
     return [
       `<question id="${id}" kind="simulation">`,
       simulationText(question.task),
+      "</question>",
+    ].join("\n");
+  }
+  if (question.kind === "flashcard") {
+    return [
+      `<question id="${id}" kind="flashcard" title="${attribute(question.title)}">`,
+      `The card's question: ${question.front}`,
+      "",
+      `The card's answer: ${question.back}`,
       "</question>",
     ].join("\n");
   }

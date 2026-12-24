@@ -70,10 +70,11 @@ const TOPICS: Topic[] = [
           between the choices and Space selects one.
         </p>
         <p>
-          The result shows at once: the correct choice is marked in green and, if you chose a
-          different one, yours in red. Under the choices are an explanation of the answer and what
-          each choice gets right or wrong. To answer again, select Try Again, or Reset Question
-          after a correct answer.
+          The result shows at once, as it does in the textbook: the correct choice is marked in
+          green and, if you chose a different one, yours in red. What each choice gets right or
+          wrong is under it, with questions you can ask Ask AI under yours, and an explanation of
+          the whole question follows. To answer again, select Try Again, or Reset Question after a
+          correct answer.
         </p>
         <p>
           The exam shows no results, and there you can change an answer until you submit the
